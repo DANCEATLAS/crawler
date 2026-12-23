@@ -1,13 +1,66 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Thrusting motions, often involving symbolic weapons like machetes",
+      "difficulty": "advanced",
+      "footwork": "Fast footwork combined with pirouettes",
+      "formation_and_space": "Within the Vodou peristyle",
+      "hips_and_torso": "Swaying and strong thrusting",
+      "levels_and_jumps": "Pirouettes",
+      "partnering": "None",
+      "posture": "Muscular and virile",
+      "signature_moves": [
+        {
+          "description": "Muscular movements of the shoulders, often referred to as Nago Zepol.",
+          "name": "Shoulder undulations"
+        },
+        {
+          "description": "Strong, aggressive forward motions of the body.",
+          "name": "Thrusting"
+        }
+      ],
+      "tempo_feel": "Shifts between heavy/slow and fast/hot",
+      "what_to_avoid": "Avoid casual or disrespectful imitation; the dance is a sacred vehicle for spirit possession."
+    },
+    "music_profile": {
+      "instruments": [
+        "Three Rada cowhide-head drums",
+        "Iron zin (ceremonial pot)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "militant",
+        "masculine",
+        "powerful",
+        "demanding",
+        "hot"
+      ],
+      "musical_form": "Call and response with specific rhythmic shifts",
+      "reference_recordings": [],
+      "rhythm_pattern": "Nago Grand Coup and Nago Chaud",
+      "sound_description": "The sound is defined by the resonance of cowhide-head drums playing either heavy, slow beats or rapid, driving rhythms. It is punctuated by the ritual call 'Awo che Nago' and the metallic presence of iron ritual objects.",
+      "tempo_bpm": "Variable",
+      "vocal_style": "Ritual calls and welcoming songs (Haut Chant Nago)"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Ritual circle or individual manifestation within a peristyle",
+      "level_notes": "Technique is muscular and demanding, requiring significant core and shoulder isolation.",
+      "rhythm": "Nago Grand Coup (slow/heavy) and Nago Chaud (fast)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4607ebc13f03ff2ede4973440184703ab35c40494c201581b9c0c59793e59aa3",
+  "fingerprint": "5ed21ae32ae610092426ff7b762a4671812f70d4b8eda706ada6418bde77c205",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +68,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "music_structure: meter",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +85,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there archival recordings of Nago-specific ceremonies in Northern Haiti to distinguish them from the assimilated Rada-Nago versions? Evidence needed: https://en.wikipedia.org/wiki/Nago_lwa"
     ]
   },
   "id": "atlas:nago-haiti",
@@ -44,9 +96,19 @@
     "Video model observations are candidates, not motion capture or expert verification."
   ],
   "music_options": [],
-  "name": "Nago (Vodou)",
-  "open_questions": [],
-  "research_file": null,
+  "name": "Nago (Haiti)",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "9637e8cca66299ec",
+      "next_evidence": "https://en.wikipedia.org/wiki/Nago_lwa",
+      "question": "Are there archival recordings of Nago-specific ceremonies in Northern Haiti to distinguish them from the assimilated Rada-Nago versions?",
+      "source": "https://en.wikipedia.org/wiki/Nago_lwa",
+      "status": "candidate_unreviewed",
+      "why_needed": "To identify the specific movement differences between the 'pure' Nago nation and the assimilated versions."
+    }
+  ],
+  "research_file": "research_results/nago-haiti.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +118,10 @@
     "session_modes": []
   },
   "slug": "nago-haiti",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nago_lwa",
+    "https://www.wikidata.org/wiki/Q137360645"
+  ],
   "state": "teaching_withheld",
   "video_evidence": []
 }

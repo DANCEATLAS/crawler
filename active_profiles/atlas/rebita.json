@@ -1,13 +1,57 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "Circle of couples with a coordinator in the center.",
+      "hips_and_torso": "The dance centers on the umbigada, a touch of the bellies.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Couples dance together in a circle.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A touch of the bellies between partners.",
+          "name": "Massemba"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "concertina",
+        "horns",
+        "guitars"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A blend of local Angolan rhythms with European instrumentation, specifically featuring the concertina.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Circle of couples",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "715d1be14ac4616d22a68e6991d31266e27dc723ba2a356feb1c34f29402fcb1",
+  "fingerprint": "3472fa358c70287ce2c4d6412f1690114d769c8db24b7e86663dac1cf7570d8f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +59,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic signatures of Rebita music? Evidence needed: Musicological analysis of Luandan dance hall recordings."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +89,18 @@
   ],
   "music_options": [],
   "name": "Rebita",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "9be3ebce495e35b1",
+      "next_evidence": "Musicological analysis of Luandan dance hall recordings.",
+      "question": "What are the specific rhythmic signatures of Rebita music?",
+      "source": "https://en.wikipedia.org/wiki/Rebita",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources mention instruments but not the rhythmic structure required for teaching."
+    }
+  ],
+  "research_file": "research_results/rebita.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +112,8 @@
   "slug": "rebita",
   "sources": [
     "https://en.wikipedia.org/wiki/Rebita",
-    "https://ich.unesco.org/en/"
+    "https://www.wikidata.org/wiki/Q19899689",
+    "https://pt.wikipedia.org/wiki/Masemba"
   ],
   "state": "researching",
   "video_evidence": []

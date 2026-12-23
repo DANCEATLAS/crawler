@@ -1,13 +1,88 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Often held at the sides or used to subtly manage the skirt (women) or held behind the back or at the waist (men), depending on regional style.",
+      "difficulty": "advanced",
+      "footwork": "Intricate zapateado involving the heels (talones) hitting the floor to provide a percussive layer to the music.",
+      "formation_and_space": "Couples dancing in a designated space, often centered on a small wooden tarima.",
+      "hips_and_torso": "Stable and controlled; the energy is concentrated from the knees down.",
+      "levels_and_jumps": "Primarily low to the ground to maintain contact with the resonant tarima.",
+      "partnering": "Partners face each other, mirroring steps and occasionally circling, but maintaining a respectful distance.",
+      "posture": "Upright, elegant, and formal, with the torso remaining relatively stable while the legs perform rapid movements.",
+      "signature_moves": [
+        {
+          "description": "Rapid, rhythmic striking of the heels against the wooden platform.",
+          "name": "Zapateado"
+        }
+      ],
+      "tempo_feel": "Fast and driving, but with a distinct 'softening' or 'lightening' of the steps during vocal passages.",
+      "what_to_avoid": "Avoid heavy stomping during the vocal sections; the dance must 'soften' to respect the singers."
+    },
+    "music_profile": {
+      "instruments": [
+        "Violin",
+        "Jarana huasteca",
+        "Quinta huapanguera"
+      ],
+      "meter": "6/8 and 3/4",
+      "mood_keywords": [
+        "energetic",
+        "festive",
+        "rhythmic",
+        "witty"
+      ],
+      "musical_form": "Instrumental introductions and interludes (violin) alternating with sung verses (coplas)",
+      "reference_recordings": [
+        {
+          "artist": "Various Trio Huastecos",
+          "title": "El Querreque"
+        },
+        {
+          "artist": "José Pablo Moncayo",
+          "title": "Huapango"
+        }
+      ],
+      "rhythm_pattern": "Sesquialtera (alternating duple and triple feel)",
+      "sound_description": "A bright, driving sound dominated by the agile, often improvised melody of a violin, supported by the percussive strumming of the jarana and the deep, resonant thrum of the huapanguera. The texture is punctuated by high-pitched falsetto vocals and the sharp, rhythmic clatter of feet on wood.",
+      "tempo_bpm": "120-180",
+      "vocal_style": "Falsetto, often in duet or alternating verses"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Zapateado (rhythmic heel strikes on the tarima)",
+        "Softened zapateado during vocal sections",
+        "Partnered mirroring and circling",
+        "Coordinated pauses when the violin stops"
+      ],
+      "formation": "Couples (man and woman)",
+      "level_notes": "Beginners focus on the basic 6/8 heel-toe rhythm before attempting the complex syncopation of the sesquialtera.",
+      "rhythm": "Complex sesquialtera (alternating 6/8 and 3/4 meters)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4b52de0e0154789cecef0c808a5be50629e1538b621b01cfcc493aafa27325b6",
+  "fingerprint": "f12ae51356e0df8a369e07bc86637073fc6fb597c496472d0c1afaa7888d3a70",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +90,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic counts for the 'zapateado' steps in the 6/8 vs 3/4 sections? Evidence needed: https://en.wikipedia.org/wiki/Huapango"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +107,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there archival recordings of Raúl Pazzi Sequera's early performances to establish the baseline for the Veracruzano style? Evidence needed: https://es.wikipedia.org/wiki/Huapango"
     ]
   },
   "id": "atlas:huapango",
@@ -44,9 +118,28 @@
     "Video model observations are candidates, not motion capture or expert verification."
   ],
   "music_options": [],
-  "name": "Huapango (Son Huasteco)",
-  "open_questions": [],
-  "research_file": null,
+  "name": "Huapango",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "2ad0aeeb06f959bc",
+      "next_evidence": "https://es.wikipedia.org/wiki/Huapango",
+      "question": "Are there archival recordings of Raúl Pazzi Sequera's early performances to establish the baseline for the Veracruzano style?",
+      "source": "https://es.wikipedia.org/wiki/Huapango",
+      "status": "candidate_unreviewed",
+      "why_needed": "To distinguish between modern competitive 'academic' styles and the original community forms."
+    },
+    {
+      "domain": "research",
+      "id": "48572be9877d17a5",
+      "next_evidence": "https://en.wikipedia.org/wiki/Huapango",
+      "question": "What are the specific rhythmic counts for the 'zapateado' steps in the 6/8 vs 3/4 sections?",
+      "source": "https://en.wikipedia.org/wiki/Huapango",
+      "status": "candidate_unreviewed",
+      "why_needed": "To create a functional teaching ladder for the movement profile."
+    }
+  ],
+  "research_file": "research_results/huapango.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +149,13 @@
     "session_modes": []
   },
   "slug": "huapango",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Huapango",
+    "https://www.wikidata.org/wiki/Q3089524",
+    "https://es.wikipedia.org/wiki/Huapango",
+    "https://fr.wikipedia.org/wiki/Huapango",
+    "https://it.wikipedia.org/wiki/Huapango"
+  ],
   "state": "researching",
   "video_evidence": []
 }

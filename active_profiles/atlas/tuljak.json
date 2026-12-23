@@ -1,13 +1,53 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Danced in pairs by courting couples.",
+          "source": "https://en.wikipedia.org/wiki/Anna_Raudkats"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "courting couples",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "courting couples",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "couples",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "49413db47e2d7f4561e008aaf4e5283bcfc42aeac1252bd005fce692a430ad2a",
+  "fingerprint": "c2278b92d80db392deef8b6661c26c5734c83c76d9e420ce7e9ac3735d7a2470",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +55,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: footwork, posture, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: Which specific musical arrangements or choral scores accompany the traditional performance of Tuljak? Evidence needed: Sheet music or sound recordings from the Estonian Song and Dance Festival archives."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +74,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the precise footwork counts, arm positions, and partner movement transitions in Anna Raudkats' choreography of Tuljak? Evidence needed: Video notation or instructional manuals published by Estonian dance festival foundations."
     ]
   },
   "id": "atlas:tuljak",
@@ -45,8 +86,27 @@
   ],
   "music_options": [],
   "name": "Tuljak",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "6904b9290103beaa",
+      "next_evidence": "Video notation or instructional manuals published by Estonian dance festival foundations.",
+      "question": "What are the precise footwork counts, arm positions, and partner movement transitions in Anna Raudkats' choreography of Tuljak?",
+      "source": "https://en.wikipedia.org/wiki/Anna_Raudkats",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to build actionable lesson steps, movement profiles, and senior/children adaptations."
+    },
+    {
+      "domain": "research",
+      "id": "197788041866ecfc",
+      "next_evidence": "Sheet music or sound recordings from the Estonian Song and Dance Festival archives.",
+      "question": "Which specific musical arrangements or choral scores accompany the traditional performance of Tuljak?",
+      "source": "https://en.wikipedia.org/wiki/Anna_Raudkats",
+      "status": "candidate_unreviewed",
+      "why_needed": "Necessary to populate music_profile details including meter, tempo BPM, and instrumentation."
+    }
+  ],
+  "research_file": "research_results/tuljak.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +117,8 @@
   },
   "slug": "tuljak",
   "sources": [
-    "https://www.wikidata.org/wiki/Q57303018",
-    "https://www.emic.ee/?sisu=heliloojad&mid=58&id=19&lang=eng&action=view&method=biograafia"
+    "https://en.wikipedia.org/wiki/Anna_Raudkats",
+    "https://www.wikidata.org/wiki/Q57303018"
   ],
   "state": "researching",
   "video_evidence": []

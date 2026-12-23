@@ -1,6 +1,6 @@
 # Passepied — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage; teaching steps written out; what to avoid / common mistakes
 
@@ -321,9 +321,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 476 tutorial(s) of the folk-circle family studied · videos studied: 476
+Source: 487 tutorial(s) of the folk-circle family studied · videos studied: 487
 Counting: count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; hop back; un dos; let's go; putar; adelante atrs
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; right left right; hop back; un dos; let's go; putar
 
 Sources (8): https://en.wikipedia.org/wiki/Passepied; https://www.wikidata.org/wiki/Q902965; https://fr.wikipedia.org/wiki/Passepied; https://es.wikipedia.org/wiki/Paspié; https://pt.wikipedia.org/wiki/Passepied; https://de.wikipedia.org/wiki/Passepied; https://archive.org/details/modernpianocompo02unse; https://archive.org/details/concertfoliofoli00elma

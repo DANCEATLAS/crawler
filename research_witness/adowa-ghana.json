@@ -1,0 +1,155 @@
+{
+ "slug": "adowa-ghana",
+ "version": 4,
+ "fingerprint": "83772065df56ad30",
+ "asked_at": "2026-12-23T18:55:17Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Adowa_dance",
+   "kind": "encyclopedia",
+   "chars": 1791
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_Adowa",
+   "kind": "encyclopedia",
+   "chars": 4341
+  },
+  {
+   "url": "https://archive.org/details/NPDP19351014",
+   "kind": "book",
+   "chars": 4353
+  },
+  {
+   "url": "https://archive.org/details/NPCM19351008",
+   "kind": "book",
+   "chars": 3280
+  },
+  {
+   "url": "https://archive.org/details/NPSH19360301",
+   "kind": "book",
+   "chars": 2160
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ280078",
+   "kind": "study",
+   "chars": 336,
+   "index": "eric",
+   "title": "African Music through the Eyes of a Child."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Adowa is a popular traditional dance of the Akan people of Ghana, performed at cultural ceremonies like festivals, funerals, engagements, and celebrations.",
+   "stands_on": "https://en.wikipedia.org/wiki/Adowa_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The leader and chorus are almost always middle-aged women, who accompany themselves with hand-clapping and/or a double bell or a single bell.",
+   "stands_on": "https://en.wikipedia.org/wiki/Adowa_dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Danse_Adowa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le chant principal et le chœur sont souvent assurés par des femmes d'âge moyen. Elles peuvent accompagner le chant par des battements de mains, une double cloche appelée dawure ou une cloche simple appelée atoke."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The performer first has to apply pressure and move his or her right foot forward.",
+   "stands_on": "https://en.wikipedia.org/wiki/Adowa_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "L'adowa est une danse traditionnelle et une forme musicale du peuple Akan, principalement associée au Ghana.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danse_Adowa",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Plusieurs traditions orales rattachent l'origine de l'adowa aux mouvements d'une antilope, appelée adowa en akan.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danse_Adowa",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "L'African Music Museum cite les tambours atumpan, apentemma, petia, brenko et donno, ainsi que les cloches dawuru et atoke.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danse_Adowa",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "En 2025, le boxeur Freezy Macbones entre sur le ring avec une mise en scène inspirée de la culture ashanti et de l'adowa.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danse_Adowa",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 1,
+  "otherwise": 0,
+  "part": 4,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Danse_Adowa",
+   "quote": "L’adowa est une danse traditionnelle et une forme musicale du peuple Akan, principalement associée au Ghana.",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://eric.ed.gov/?id=EJ280078",
+   "quote": "Seventh and eighth grade students, with no prior musical training, learned to play African instruments and dance the Adowa, a traditional dance of the Ashanti people of Ghana.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Adowa_dance",
+   "quote": "Adowa is a popular traditional dance of the Akan people of Ghana, performed at cultural ceremonies like festivals, funerals, engagements, and celebrations.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://eric.ed.gov/?id=EJ280078",
+   "quote": "Seventh and eighth grade students, with no prior musical training, learned to play African instruments and dance the Adowa, a traditional dance of the Ashanti people of Ghana.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Adowa_dance",
+   "quote": "An Adowa ensemble consists of a lead singer, a chorus, and percussion instruments.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 1
+ }
+}

@@ -1,13 +1,55 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Synchronized hand movements moving in coordination with head, waist, and feet.",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Multiple dancers performing synchronously; historically associated with earth circles (myewaing aka).",
+      "hips_and_torso": "Synchronized waist movements coordinated with head, feet, and hands.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "None; group unison dance.",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "Rhythmic and synchronized to percussive drum beats.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Hsaing waing",
+        "Drums"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "percussive",
+        "rhythmic",
+        "synchronized"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic percussive patterns provided by drums and hsaing waing orchestra.",
+      "sound_description": "The music of yein is defined by the percussive, rhythmic driving force of the traditional Burmese hsaing waing orchestra and traditional drums, creating structured beats for group synchrony.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Group formation dancing in synchronized unison; historically performed in earth circles (myewaing aka).",
+      "level_notes": "Requires high group synchronization to move heads, waists, feet, and hands simultaneously.",
+      "rhythm": "Rhythmic percussive meter driven by hsaing waing orchestra or traditional drums."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "c523aec042c56cc8f7f7c98098e87890118fee545239ea64a9ef1c59d3634725",
+  "fingerprint": "483a148bbb51756ed43ff8814543d152932ae1265f841c014c58c60037a26b5a",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +57,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +75,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact hand gestures and footwork sequences used by dancers during modern yein performances? Evidence needed: Video documentation or instructional manuals from Burmese cultural institutions."
     ]
   },
   "id": "atlas:yein",
@@ -45,8 +87,18 @@
   ],
   "music_options": [],
   "name": "Yein",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "aaf2d45caf6d2f4f",
+      "next_evidence": "Video documentation or instructional manuals from Burmese cultural institutions.",
+      "question": "What are the exact hand gestures and footwork sequences used by dancers during modern yein performances?",
+      "source": "https://en.wikipedia.org/wiki/Yein",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement technique is currently undocumented in text sources, preventing step-by-step instruction development."
+    }
+  ],
+  "research_file": "research_results/yein.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +108,10 @@
     "session_modes": []
   },
   "slug": "yein",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yein",
+    "https://www.wikidata.org/wiki/Q13073485"
+  ],
   "state": "researching",
   "video_evidence": []
 }

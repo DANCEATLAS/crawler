@@ -3,30 +3,26 @@
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
   "topics": 147,
-  "read": 138,
-  "next": 4,
+  "read": 142,
+  "next": 0,
   "waiting": 0,
   "thin": 5,
   "no_sources": 0,
   "unanswered": 0,
   "owner_topics": 78,
-  "owner_read": 71,
-  "papers": 84,
-  "papers_shown": 84,
-  "findings_checked": 633,
+  "owner_read": 75,
+  "papers": 87,
+  "papers_shown": 87,
+  "findings_checked": 655,
   "searches": 58,
-  "searches_asked": 44
+  "searches_asked": 45
  },
  "a_night": {
   "topics": 6,
   "papers": 4
  },
  "next": [
-  "what_learners_say_helped_them_learn_to_dance",
-  "how_a_figure_moves_when_it_talks",
-  "a_figure_almost_human",
-  "the_smallest_reactions",
-  "reading_a_feeling_from_a_voice"
+  "what_learners_say_helped_them_learn_to_dance"
  ],
  "groups": [
   {
@@ -3000,36 +2996,228 @@
     {
      "key": "how_a_figure_moves_when_it_talks",
      "name": "how a figure moves when it talks",
-     "state": "next",
+     "state": "read",
      "tags": [
       "mirror_view"
+     ],
+     "on": "2026-12-23",
+     "principle": "A virtual figure's non-verbal behaviors, such as backchannel smiles and mimicry, enhance the user's perception of the agent's humanness and empathy, though these effects are complex and depend on the user.",
+     "when_it_does_not_apply": "Findings regarding backchannel smiles and mimicry are based on preprints that have not been peer-reviewed. The effects of mimicry may vary by gender, with stronger associations observed in female participants.",
+     "findings": [
+      {
+       "finding": "Adding backchannel smiles to an embodied agent makes it appear more human-like and attractive for non-personal conversations.",
+       "quote": "Our user study by transferring generated smiles to an embodied agent suggests that agent with backchannel smiles is perceived to be more human-like and is an attractive alternative for non-personal conversations over agent without backchannel smiles.",
+       "source": "https://arxiv.org/abs/2402.08837"
+      },
+      {
+       "finding": "Verbal attunement is a stronger driver of perceived empathy than behavioral mimicry, though mimicry has a marginal relationship with perceived humanness.",
+       "quote": "Results showed that verbal attunement was the most reliable driver of perceived empathy. Behavioral mimicry showed a marginal relationship with perceived humanness, while greater mimicry exposure showed preliminary, exploratory positive associations with empathy, positivity, and humanness",
+       "source": "https://arxiv.org/abs/2609.27246"
+      },
+      {
+       "finding": "Changes in an agent's gaze duration can affect a user's sense of presence even if the user does not consciously notice the difference.",
+       "quote": "The lack of influence of gaze duration on parameters of fear might be explained by the fact that participants did not consciously detect the differences in gaze duration. However, the impact on some parameters (e. g. presence) suggests that participants noticed differences in gaze duration on a subliminal level.",
+       "source": "https://europepmc.org/article/MED/36191863"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://arxiv.org/abs/2402.08837",
+       "title": "Learning to Generate Context-Sensitive Backchannel Smiles for Embodied AI Agents with Applications in Mental Health Dialogues",
+       "authors": "Maneesh Bilalpur, Mert Inan, Dorsa Zeinali, Jeffrey F. Cohn, Malihe Alikhani",
+       "year": "2024",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://arxiv.org/abs/2609.27246",
+       "title": "Listening and Mirroring: The Effects of Verbal Attunement and Behavioral Mimicry on Social and Empathic Perceptions of Embodied AI Agents in VR",
+       "authors": "Nathalia Gomez, Haig Shamlian, Omar Khan, Tiffany D. Do",
+       "year": "2026",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/36191863",
+       "title": "Fear, psychophysiological arousal, and cognitions during a virtual social skills training in social anxiety disorder while manipulating gaze duration",
+       "authors": "Reichenberger J, Wechsler TF, Diemer J, Mühlberger A, Notzon S.",
+       "year": "2022",
+       "journal": "Biological psychology"
+      }
      ]
     },
     {
      "key": "a_figure_almost_human",
      "name": "a figure almost human",
-     "state": "next",
+     "state": "read",
      "tags": [
       "character_and_attitude"
+     ],
+     "on": "2026-12-23",
+     "principle": "The uncanny valley occurs when an entity's appearance and motion are mismatched or atypical, creating cognitive conflict and a sense of unease in human observers.",
+     "when_it_does_not_apply": "Autistic individuals may perceive the uncanny valley differently, sometimes reporting stronger discomfort with real human faces than with artificial ones.",
+     "findings": [
+      {
+       "finding": "The uncanny valley is triggered when a figure's appearance and movement are inconsistent, such as a human-looking entity that moves mechanically.",
+       "quote": "the uncanny valley is elicited when something which looks mechanical moves human-like, or, the converse, something which looks human moves mechanically.",
+       "source": "https://en.wikipedia.org/wiki/Uncanny_valley"
+      },
+      {
+       "finding": "Brain activity shows increased prediction error when an android appears human but moves in a non-biological, mechanical way.",
+       "quote": "distinctive responses were found to the mismatch between appearance and motion: whereas suppression effects for the human and robot were similar to each other, they were stronger for the android",
+       "source": "https://europepmc.org/article/MED/21515639"
+      },
+      {
+       "finding": "Inconsistencies in facial features, such as mismatched eye size or texture, can increase the perception of eeriness in computer-generated characters.",
+       "quote": "a mismatch in the size and texture of the eyes and face was especially prone to make a character eerie.",
+       "source": "https://europepmc.org/article/MED/25506126"
+      },
+      {
+       "finding": "Attributing the capacity for experience to a machine can make it feel unnerving, regardless of its humanlike appearance.",
+       "quote": "machines become unnerving when people ascribe to them experience (the capacity to feel and sense), rather than agency (the capacity to act and do).",
+       "source": "https://europepmc.org/article/MED/22784682"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Uncanny_valley",
+       "title": "Uncanny valley",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/21515639",
+       "title": "The thing that should not be: predictive coding and the uncanny valley in perceiving human and humanoid robot actions",
+       "authors": "Saygin AP, Chaminade T, Ishiguro H, Driver J, Frith C.",
+       "year": "2012",
+       "journal": "Social cognitive and affective neuroscience"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/25506126",
+       "title": "Too real for comfort? Uncanny responses to computer generated faces",
+       "authors": "MacDorman KF, Green RD, Ho CC, Koch CT.",
+       "year": "2009",
+       "journal": "Computers in human behavior"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/22784682",
+       "title": "Feeling robots and human zombies: mind perception and the uncanny valley",
+       "authors": "Gray K, Wegner DM.",
+       "year": "2012",
+       "journal": "Cognition"
+      }
      ]
     },
     {
      "key": "the_smallest_reactions",
      "name": "the smallest reactions",
-     "state": "next",
+     "state": "read",
      "tags": [
       "names_the_feeling"
      ],
-     "on": "2026-12-16"
+     "on": "2026-12-23",
+     "principle": "Microexpressions are involuntary, fleeting facial movements lasting less than half a second that reveal genuine emotions a person is attempting to conceal.",
+     "when_it_does_not_apply": "Findings from Li et al. (2019), Verma et al. (2023), and Liong et al. (2021) are based on preprints that have not been peer-reviewed.",
+     "findings": [
+      {
+       "finding": "Microexpressions are involuntary, brief facial expressions that occur when an individual attempts to hide their true emotional response.",
+       "quote": "It is the innate result of a voluntary and an involuntary emotional response occurring simultaneously and conflicting with one another. It occurs when the amygdala responds appropriately to the stimuli that the individual experiences and wishes to conceal this specific emotion.",
+       "source": "https://en.wikipedia.org/wiki/Microexpression"
+      },
+      {
+       "finding": "These expressions are difficult to detect because they last less than 0.5 seconds and have low intensity, often requiring high-speed cameras or frame-by-frame analysis.",
+       "quote": "Microexpression AU detection is challenging due to the small quantity of micro-expression databases, low intensity, short duration of facial muscle change, and class imbalance.",
+       "source": "https://arxiv.org/abs/1907.05023"
+      },
+      {
+       "finding": "Individuals with high alexithymia show reduced performance in recognizing these subtle emotional cues.",
+       "quote": "On the behavioral tasks, as expected, alexithymics performed worse on recognition of micro expressions and emotional mentalizing.",
+       "source": "https://europepmc.org/article/MED/19492045"
+      },
+      {
+       "finding": "Training tools can help improve the ability of individuals, including those with schizophrenia, to recognize these micro-expressions.",
+       "quote": "Patients with schizophrenia make significant improvements in emotion recognition following training with this tool, suggesting that brief remediation therapy may be a valuable adjunct to existing treatment programmes.",
+       "source": "https://europepmc.org/article/MED/17076965"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Microexpression",
+       "title": "Microexpression",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      },
+      {
+       "url": "https://arxiv.org/abs/1907.05023",
+       "title": "Micro-expression Action Unit Detection with Spatio-temporal Adaptive Pooling",
+       "authors": "Yante Li, Xiaohua Huang, Guoying Zhao",
+       "year": "2019",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/19492045",
+       "title": "Dealing with feelings: characterization of trait alexithymia on emotion regulation strategies and cognitive-emotional processing",
+       "authors": "Swart M, Kortekaas R, Aleman A.",
+       "year": "2009",
+       "journal": "PloS one"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/17076965",
+       "title": "A pilot study to investigate the effectiveness of emotion recognition remediation in schizophrenia using the micro-expression training tool",
+       "authors": "Russell TA, Chu E, Phillips ML.",
+       "year": "2006",
+       "journal": "The British journal of clinical psychology"
+      }
+     ]
     },
     {
      "key": "reading_a_feeling_from_a_voice",
      "name": "reading a feeling from a voice",
-     "state": "next",
+     "state": "read",
      "tags": [
       "names_the_feeling"
      ],
-     "on": "2026-12-16"
+     "on": "2026-12-23",
+     "principle": "Recognizing emotions from voice is difficult outside of controlled laboratory settings because models often struggle to generalize across different speakers, languages, and recording conditions.",
+     "when_it_does_not_apply": "The findings are based on research papers, several of which are preprints that have not yet undergone formal peer review.",
+     "findings": [
+      {
+       "finding": "Models trained on one dataset often perform poorly when applied to different speakers or languages.",
+       "quote": "The performance of such systems has been shown to drop significantly in cross-corpus and cross-language scenarios.",
+       "source": "https://arxiv.org/abs/1801.06353"
+      },
+      {
+       "finding": "Transformer-based models show robustness but may still lack fairness toward individual speakers.",
+       "quote": "Our investigations reveal that transformer-based architectures are more robust compared to a CNN-based baseline and fair with respect to gender groups, but not towards individual speakers.",
+       "source": "https://europepmc.org/article/MED/37015129"
+      },
+      {
+       "finding": "Multi-task learning and adversarial methods are being developed to improve how models handle diverse, real-world data.",
+       "quote": "In order to improve the generalisation capabilities of the emotion models, we propose to use Multi-Task Learning (MTL) and use gender and naturalness as auxiliary tasks",
+       "source": "https://arxiv.org/abs/1708.03920"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://arxiv.org/abs/1801.06353",
+       "title": "Transfer Learning for Improving Speech Emotion Classification Accuracy",
+       "authors": "Siddique Latif, Rajib Rana, Shahzad Younis, Junaid Qadir, Julien Epps",
+       "year": "2018",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/37015129",
+       "title": "Dawn of the Transformer Era in Speech Emotion Recognition: Closing the Valence Gap",
+       "authors": "Wagner J, Triantafyllopoulos A, Wierstorf H, Schmitt M, Burkhardt F, Eyben F, Schuller BW.",
+       "year": "2023",
+       "journal": "IEEE transactions on pattern analysis and machine intelligence"
+      },
+      {
+       "url": "https://arxiv.org/abs/1708.03920",
+       "title": "Towards Speech Emotion Recognition \"in the wild\" using Aggregated Corpora and Deep Multi-Task Learning",
+       "authors": "Jaebok Kim, Gwenn Englebienne, Khiet P. Truong, Vanessa Evers",
+       "year": "2017",
+       "journal": "arXiv (a preprint: not reviewed)"
+      }
+     ]
     },
     {
      "key": "dancing_together_and_pain",
@@ -7364,6 +7552,144 @@
  ],
  "papers": [
   {
+   "key": "paper-med-25803301",
+   "title": "Why do you dance? Development of the Dance Motivation Inventory (DMI)",
+   "on": "2026-12-23",
+   "tags": [
+    "fun_and_energy",
+    "social_connection",
+    "reason_to_return"
+   ],
+   "authors": "Maraz A, Király O, Urbán R, Griffiths MD, Demetrovics Z.",
+   "year": "2015",
+   "journal": "PloS one",
+   "url": "https://europepmc.org/article/MED/25803301",
+   "cited_by": 23,
+   "principle": "People are motivated to dance by a variety of psychological and social factors, with mood enhancement being the most significant driver for recreational dancers.",
+   "for_the_teacher": [
+    "Design lessons that emphasize the mood-boosting aspects of movement to align with the primary motivation of recreational dancers.",
+    "Incorporate social elements into the learning experience to support the motivation of students seeking connection.",
+    "Create an environment that allows for escapism, helping students focus fully on the dance to improve their psychological wellbeing."
+   ],
+   "when_it_does_not_apply": "The study focused specifically on recreational social dancers (salsa and ballroom) and may not reflect the motivations of professional dancers or those in other dance genres.",
+   "findings": [
+    {
+     "finding": "Mood enhancement is the primary reason individuals engage in recreational social dancing.",
+     "quote": "Mood Enhancement was the strongest motivational factor for both males and females, although motives differed according to gender.",
+     "source": "https://europepmc.org/article/MED/25803301"
+    },
+    {
+     "finding": "Dancing intensity is driven by specific motivational factors including mood, social connection, and the desire to escape.",
+     "quote": "Dancing intensity was predicted by three motivational factors: Mood Enhancement, Socialising, and Escapism.",
+     "source": "https://europepmc.org/article/MED/25803301"
+    },
+    {
+     "finding": "Recreational dancing is associated with positive psychological outcomes such as reduced anxiety and improved self-esteem.",
+     "quote": "Dancing is a popular form of physical exercise and studies have show that dancing can decrease anxiety, increase self-esteem, and improve psychological wellbeing.",
+     "source": "https://europepmc.org/article/MED/25803301"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/25803301",
+     "title": "Why do you dance? Development of the Dance Motivation Inventory (DMI)",
+     "authors": "Maraz A, Király O, Urbán R, Griffiths MD, Demetrovics Z.",
+     "year": "2015",
+     "journal": "PloS one"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-36271367",
+   "title": "Efficacy and evaluation of therapeutic exercises on adults with Parkinson's disease: a systematic review and network meta-analysis",
+   "on": "2026-12-23",
+   "tags": [
+    "body_adaptation",
+    "fun_and_energy"
+   ],
+   "authors": "Yang Y, Wang G, Zhang S, Wang H, Zhou W, Ren F, Liang H, Wu D, Ji X, Hashimoto M, Wei J.",
+   "year": "2022",
+   "journal": "BMC geriatrics",
+   "url": "https://europepmc.org/article/MED/36271367",
+   "cited_by": 49,
+   "principle": "Different types of therapeutic exercise provide specific benefits for motor and non-motor symptoms in adults with Parkinson's disease.",
+   "for_the_teacher": [
+    "Incorporate dance-based movements to support the mental well-being and mood of students with Parkinson's disease.",
+    "Include power-based movements to help students maintain or improve their motor symptoms and muscle strength.",
+    "Integrate balance and gait-focused exercises to help students improve their walking stability and distance."
+   ],
+   "when_it_does_not_apply": "The findings are specific to adults aged 50 years or older with Parkinson's disease.",
+   "findings": [
+    {
+     "finding": "Dance is the most effective exercise type for improving depression in adults with Parkinson's disease.",
+     "quote": "For non-motor symptoms, Dance showed the best benefits for depression (-1.71, [-2.79 to -0.73]).",
+     "source": "https://europepmc.org/article/MED/36271367"
+    },
+    {
+     "finding": "Power training is highly effective for improving motor symptoms and muscle strength.",
+     "quote": "power training (PT) had the best benefits for motor symptoms compared with the control group (CON), with SMDs (95% CrI) (-1.46, [-2.18 to -0.74]).",
+     "source": "https://europepmc.org/article/MED/36271367"
+    },
+    {
+     "finding": "Body weight support treadmill training is the most effective intervention for improving balance and gait.",
+     "quote": "Body weight support treadmill training (BWS_TT) showed the best improvement in balance (1.55, [0.72 to 2.37]), gait velocity (1.15 [0.57 to 1.31]) and walking distance (1.96, [1.18 to 2.73])",
+     "source": "https://europepmc.org/article/MED/36271367"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/36271367",
+     "title": "Efficacy and evaluation of therapeutic exercises on adults with Parkinson's disease: a systematic review and network meta-analysis",
+     "authors": "Yang Y, Wang G, Zhang S, Wang H, Zhou W, Ren F, Liang H, Wu D, Ji X, Hashimoto M, Wei J.",
+     "year": "2022",
+     "journal": "BMC geriatrics"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-25565627",
+   "title": "Dance/movement therapy for improving psychological and physical outcomes in cancer patients",
+   "on": "2026-12-23",
+   "tags": [
+    "learner_as_dancer",
+    "rest_and_kindness",
+    "feel_and_groove"
+   ],
+   "authors": "Bradt J, Shim M, Goodill SW.",
+   "year": "2015",
+   "journal": "The Cochrane database of systematic reviews",
+   "url": "https://europepmc.org/article/MED/25565627",
+   "cited_by": 54,
+   "principle": "Dance and movement therapy can help individuals reconnect with their bodies and improve their quality of life, though evidence for specific clinical outcomes remains limited.",
+   "for_the_teacher": [
+    "Focus on exercises that encourage learners to reconnect with their bodies and express themselves freely.",
+    "Create a supportive environment that helps learners build self-confidence through movement.",
+    "Prioritize activities that promote a sense of overall quality of life rather than focusing solely on specific physical metrics."
+   ],
+   "when_it_does_not_apply": "The current evidence base is very low quality, and studies have not consistently shown effects on depression, stress, anxiety, fatigue, body image, or specific physical outcomes like range of motion.",
+   "findings": [
+    {
+     "finding": "Dance and movement therapy is used by cancer patients to improve their relationship with their bodies and build confidence.",
+     "quote": "Cancer patients use dance/movement therapy to learn to accept and reconnect with their bodies, build new self-confidence, enhance self-expression, address feelings of isolation, depression, anger and fear",
+     "source": "https://europepmc.org/article/MED/25565627"
+    },
+    {
+     "finding": "Some evidence suggests that dance and movement therapy may have a positive impact on the quality of life for participants.",
+     "quote": "The data of one study with moderate risk of bias suggested that dance/movement therapy had a large beneficial effect on 37 participants' quality of life (QoL)",
+     "source": "https://europepmc.org/article/MED/25565627"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/25565627",
+     "title": "Dance/movement therapy for improving psychological and physical outcomes in cancer patients",
+     "authors": "Bradt J, Shim M, Goodill SW.",
+     "year": "2015",
+     "journal": "The Cochrane database of systematic reviews"
+    }
+   ]
+  },
+  {
    "key": "paper-med-29176669",
    "title": "Modulation of individual auditory-motor coordination dynamics through interpersonal visual coupling",
    "on": "2026-12-23",
@@ -10924,6 +11250,6 @@
    ]
   }
  ],
- "fingerprint": "bf5963e554f01e05",
+ "fingerprint": "52c35b84c6e1dc77",
  "updated": "2026-12-23"
 }

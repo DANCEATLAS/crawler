@@ -121,7 +121,7 @@ NARRATION: Step 1: Maintain upright, rigid posture with arms held straight at si
 NARRATION: Step 2: Turn feet outward and cross legs, keeping knees close together.
 NARRATION: Footwork from the sources: Balls of feet, turned out, crossed legs, knees close together.
 NARRATION: Drill: Standing tall with arms at sides
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-2-2-3-3-2-3-4-2-3 · repetitions: 3
@@ -145,6 +145,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Videotaping of competitions is forbidden under CLRG rules.
+NARRATION: Teachers of this dance warn against: feet, knees, and ankles not held tightly together
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Rhythmic tapping of feet while seated to maintain tempo. · For children: Rhythm-based games focusing on simple step patterns.
 MUSIC: silence
@@ -192,7 +193,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain upright, rigid posture with arms held straight at sides.
 NARRATION: Step 2: Turn feet outward and cross legs, keeping knees close together.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-2-2-3-3-2-3-4-2-3 · repetitions: 3
@@ -217,6 +218,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Videotaping of competitions is forbidden under CLRG rules.
+NARRATION: Teachers of this dance warn against: feet, knees, and ankles not held tightly together
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Rhythmic tapping of feet while seated to maintain tempo. · For children: Rhythm-based games focusing on simple step patterns.
 MUSIC: silence
@@ -264,7 +266,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute rhythmic footwork on the balls of the feet.
 NARRATION: Step 2: Repeat 8-bar sequences on the right foot, then the left.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-2-2-3-3-2-3-4-2-3 · repetitions: 3
@@ -286,6 +288,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Videotaping of competitions is forbidden under CLRG rules.
+NARRATION: Teachers of this dance warn against: feet, knees, and ankles not held tightly together
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Rhythmic tapping of feet while seated to maintain tempo. · For children: Rhythm-based games focusing on simple step patterns.
 MUSIC: silence
@@ -329,9 +332,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-2-2-3-3-2-3-4-2-3
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: ready and 1 2 3
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 3
+Cues: ready and 1 2 3; front-back-front; rocking front-back-front
+Common mistakes the studied teachers name: feet, knees, and ankles not held tightly together
 
 Sources (2): https://en.wikipedia.org/wiki/Irish_stepdance; https://www.wikidata.org/wiki/Q1865501

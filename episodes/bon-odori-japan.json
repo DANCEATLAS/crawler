@@ -2,7 +2,7 @@
  "slug": "bon-odori-japan",
  "name": "Bon Odori",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-23T18:45:01Z",
  "researched_at": "2026-12-19T16:46:03Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -862,12 +862,12 @@
   ]
  },
  "teaching_formula": {
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "4 tutorial(s) of this dance studied",
+  "videos_studied": 4,
   "counting": "rhythm",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back",
+   "views used by most teachers: front, back, mirror",
    "tempo progression: slow → full"
   ],
   "cues": [
@@ -879,17 +879,19 @@
    "coal over right shoulder coal over left shoulder",
    "shade eyes and step back right left",
    "push push spread arms out",
-   "dig with your right",
-   "throw over your shoulder",
-   "look back",
-   "push"
+   "migi ni yotsu",
+   "hidari ni yotsu",
+   "hatsu de mawatte",
+   "migi ni go-go"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "breakdown",
+   "count_in",
    "context",
-   "music_practice"
+   "music_practice",
+   "follow_along"
   ],
   "steps_as_taught": [
    {
@@ -923,14 +925,24 @@
     "description": "Push forward twice, then spread arms out."
    },
    {
+    "name": "Side steps",
+    "counts": "4",
+    "description": "Four steps to the right followed by four steps to the left."
+   },
+   {
+    "name": "Turn",
+    "counts": "8",
+    "description": "A full turn performed over eight counts."
+   },
+   {
+    "name": "Arm movements",
+    "counts": "various",
+    "description": "Specific arm gestures including 'go-go' and 'kurukuru' motions."
+   },
+   {
     "name": "Tanko Bushi (Coal Miners Dance)",
     "counts": "right-left",
     "description": "Digging coal, throwing over shoulder, looking back, pushing, safe, and clapping."
-   },
-   {
-    "name": "Sakura",
-    "counts": "right-left",
-    "description": "Moon arms, looking back, swaying, sakura taps, and shoulder turns."
    }
   ]
  },
@@ -950,6 +962,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "8dde95ebb2350e0be2eb4e051c83c594c1048d18abab858ac3e807041b966344",
+ "input_fingerprint": "81ca879d204ff51b5fd4db46d3c9eab590ee4825102c0600d032505cbbf36436",
  "hero_checked": "pass"
 }

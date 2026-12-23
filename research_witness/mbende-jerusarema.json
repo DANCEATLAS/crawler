@@ -1,0 +1,144 @@
+{
+ "slug": "mbende-jerusarema",
+ "version": 4,
+ "fingerprint": "fe4bc93945c1e42e",
+ "asked_at": "2026-12-23T18:52:45Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Mbende_Jerusarema_dance",
+   "kind": "encyclopedia",
+   "chars": 7321
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Mbende-Jerusarema",
+   "kind": "encyclopedia",
+   "chars": 3215
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00169",
+   "kind": "register",
+   "chars": 2003
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Mbende Jerusarema is practiced by the Zezuru Shona people living in eastern Zimbabwe, particularly in Murewa and Uzumba-Maramba-Pfungwe districts.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mbende_Jerusarema_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The original name Mbende means fast-running mouse or mole, serving as a symbol of rapidity, fertility, sexuality, and family.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mbende_Jerusarema_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Missionaries disapproved of the dance's sexually explicit moves and banned it in the 1910s.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Mbende-Jerusarema",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Village chiefs asked that the dance be permitted for Christmas celebrations under the name Jerusarema.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mbende_Jerusarema_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music relies on one master drummer and features no songs or lyrics.",
+   "stands_on": "https://ich.unesco.org/en/RL/00169",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Men crouch while jerking both arms and kicking the ground with their right leg to imitate a burrowing mole.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mbende_Jerusarema_dance",
+   "said_too": [
+    {
+     "source": "https://ich.unesco.org/en/RL/00169",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "In the course of the dance, men often crouch while jerking both arms and vigorously kicking the ground with the right leg in imitation of a burrowing mole."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The mutumba drum is carved from the mutiti or mutsvanzwa tree due to its strength and resonance capabilities.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mbende_Jerusarema_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Master drummer Douglas Vembe contributed to the dance's UNESCO inscription.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Mbende-Jerusarema",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Mbende Jerusarema was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity in 2008.",
+   "stands_on": "https://ich.unesco.org/en/RL/00169",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 1,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Mbende-Jerusarema",
+   "quote": "La musique ne compte pas de paroles.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://fr.wikipedia.org/wiki/Mbende-Jerusarema",
+   "quote": "Les hommes peuvent frapper le sol de la jambe droite, comme une taupe creusant le sol.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://fr.wikipedia.org/wiki/Mbende-Jerusarema",
+   "quote": "Le tambour, mutumba, provient de l'arbre mutiti ou mutsvanzwa.",
+   "why": "part"
+  },
+  {
+   "statement": 8,
+   "source": "https://fr.wikipedia.org/wiki/Mbende-Jerusarema",
+   "quote": "Elle intègre la liste représentative du patrimoine culturel immatériel de l'humanité en 2008.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

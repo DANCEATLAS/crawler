@@ -1,0 +1,883 @@
+{
+ "slug": "azonto-ghana",
+ "name": "Azonto",
+ "pack_version": "e2",
+ "built_at": "2026-12-23T18:45:01Z",
+ "researched_at": "2026-12-23T17:14:42Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic, charismatic Ghanaian dancer who emphasizes humor, facial expression, and playfulness.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Azonto",
+   "Apaa",
+   "Azonto dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Azonto",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "From Accra Streets to the World Stage",
+     "This is Azonto. 2000s–2010s."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (7hb-yqY7IPQ)",
+     "Title card: Azonto · Ghana · 2000s–2010s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Azonto emerged around the year 2000 in the Greater Accra Region of Ghana, specifically within coastal Ga settlements such as Bukom, James Town, Chorkor, Swalaba, Teshie, Nungua, and Tema.",
+     "The dance draws directly from Kpanlogo, a traditional Ghanaian dance associated with local fishing communities.",
+     "Prior to its mainstream naming, residents of Bukom and Swalaba called the style Apaa, a word meaning 'to work'."
+    ],
+    "on_screen": [
+     "Map: Ghana · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Azonto is a highly expressive, communicative dance centered around humor, self-expression, and coded messaging.",
+     "In competitive street battles and school dance clashes, dancers use exaggerated mime gestures and playful facial expressions to mock, taunt, or destabilize their opponents.",
+     "In social party settings, the dance serves as a vehicle for charm, flirtation, and humor.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: YEWOKUROM INTERNATIONAL- NEW YORK- AZONTO IN AMERICA (https://archive.org/details/YEWOKUROMINTERNATIONAL-NEWYORK-AZONTOINAMERICA)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The mechanical foundation of Azonto rests on an asymmetrical stance: one foot stays stiff and planted firmly on the floor, while the other rests on its ball to let the dancer twist and pivot.",
+     "Dancers keep their knees bent and engage continuous hip movements.",
+     "The upper body features slouched shoulders, and the head is tilted to one side with a flirtatious, confident, or playful facial expression.",
+     "Watch for Ironing, Driving, Washing."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (7hb-yqY7IPQ)",
+     "Captions name each signature move as it appears",
+     "Formation: Solo performance, head-to-head battle stance, or social circles"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Azonto is both a dance style and a distinct Ghanaian music genre characterized by fast-paced tempos and upbeat rhythmic tracks.",
+     "Early tracks that laid the foundation include 'Azonto' by R2Bees and 'Lapaz Toyota' by Guru.",
+     "Listen for the Electronic synthesizers, Drum machine percussion, Bassline, Vocal chants and rap.",
+     "The pulse is 4/4.",
+     "Fast-paced West African urban pop featuring energetic drum machine loops, syncopated synth hooks, and rhythmic rap vocals designed to drive continuous social dancing."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: U Go Kill Me — Sarkodie feat. EL (prod. by NshonnaMusick); Lapaz Toyota — Guru; Azonto — R2Bees",
+     "Waveform or rhythm-pattern graphic: Upbeat contemporary West African club beat layering traditional Ga rhythmic structures with fast electronic percussion"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Azonto is an urban street and social dance performed in everyday attire without specialized traditional costumes.",
+     "It thrives in high school courtyards, community centers, night clubs, party venues, and open street spaces in Accra and worldwide.",
+     "The dance is frequently captured in casual, homemade instructional videos, music videos, and on international television broadcasts, such as football stadium camera coverage of goal celebrations."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures in the global rise of Azonto include Ghanaian national team footballer Asamoah Gyan, whose televised goal celebrations brought the dance to worldwide sports audiences.",
+     "Musical figures central to creating and popularizing Azonto tracks include Sarkodie, EL, producer NshonnaMusick, Guru, R2Bees, Fuse ODG, Castro, Gasmilla, Stay Jay, Buk Bak, and Sister Deborah (Deborah Owusu-Bonsu).",
+     "Azonto developed regional and stylistic variations as it moved from its roots in Bukom, James Town, and Chorkor out to international diaspora communities in the United Kingdom, Germany, and the United States.",
+     "Azonto directly descends from Apaa, an expressive Ga community dance style whose name translates to 'work'."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Azonto is parent of Kpanlogo: Azonto evolved directly from Kpanlogo, a traditional Ga drum-and-dance form from coastal Ghana.",
+     "Azonto is sibling of Alkayida: Alkayida emerged in Ghana as another modern urban street dance style following Azonto."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Plant one foot firmly on the ground while resting the opposite foot on the ball to pivot and twist",
+     "Bend the knees and slouch the shoulders while tilting the head to one side",
+     "Count it: the teacher does not use a formal counting scheme, instead u.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a traditional Ga fishing dance evolved into Apaa and exploded globally as the viral Ghanaian movement phenomenon Azonto.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic foot pivot and slouched posture",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic foot pivot and slouched posture.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic, charismatic Ghanaian dancer who emphasizes humor, facial expression, and playfulness."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Slouched shoulders with knees bent and head turned to one side featuring a flirtatious or defiant expression",
+      "Flowing circular motions moving between the head and waist while miming everyday actions",
+      "Active hip movements paired with continuous knee bends"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: the teacher does not use a formal counting scheme, instead u. The meter is 4/4.",
+      "Rhythm pattern: Upbeat contemporary West African club beat layering traditional Ga rhythmic structures with fast electronic percussion.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Plant one foot firmly on the ground while resting the opposite foot on the ball to pivot and twist",
+      "Step 2: Bend the knees and slouch the shoulders while tilting the head to one side",
+      "Footwork from the sources: One foot is stiff and planted while the opposite foot stays on its ball to allow continuous pivoting and twisting",
+      "Drill: Practice planting the right foot and twisting on the ball of the left foot"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "the teacher does not use a formal counting scheme, instead u",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute circular hand motions flowing between head height and waist height",
+      "Step 4: Mime a daily task such as driving, ironing, washing clothes, or styling hair while pivoting",
+      "Drill: Add slouched shoulders, bent knees, and head tilt with facial expressions"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "the teacher does not use a formal counting scheme, instead u",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigid, stiff posture; the body must maintain slouch, active hips, and facial expression",
+      "Teachers of this dance warn against: standing up straight while doing the twist"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform circular hand mime gestures (ironing, driving, washing) from a seated position while tapping alternating feet. · For children: Guess the Job: children dance the Azonto foot pivot while miming different professions for others to guess."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform circular hand mime gestures (ironing, driving, washing) from a seated position while tapping alternating feet.",
+      "For children: Guess the Job: children dance the Azonto foot pivot while miming different professions for others to guess."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: the teacher does not use a formal counting scheme, instead u.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic foot pivot and slouched posture.",
+      "Azonto is a highly expressive, communicative dance centered around humor, self-expression, and coded messaging.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Integrate circular hand gestures and daily mime routines",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Integrate circular hand gestures and daily mime routines.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic, charismatic Ghanaian dancer who emphasizes humor, facial expression, and playfulness."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Slouched shoulders with knees bent and head turned to one side featuring a flirtatious or defiant expression",
+      "Flowing circular motions moving between the head and waist while miming everyday actions",
+      "Active hip movements paired with continuous knee bends"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: the teacher does not use a formal counting scheme, instead u. The meter is 4/4.",
+      "Rhythm pattern: Upbeat contemporary West African club beat layering traditional Ga rhythmic structures with fast electronic percussion.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Plant one foot firmly on the ground while resting the opposite foot on the ball to pivot and twist",
+      "Step 2: Bend the knees and slouch the shoulders while tilting the head to one side",
+      "Drill: Combine foot pivots with the driving mime gesture"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "the teacher does not use a formal counting scheme, instead u",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute circular hand motions flowing between head height and waist height",
+      "Step 4: Mime a daily task such as driving, ironing, washing clothes, or styling hair while pivoting",
+      "Ironing: Miming the back-and-forth motion of pressing clothes while pivoting on the ball of the foot",
+      "Driving: Miming holding and turning a steering wheel paired with hip twists",
+      "Drill: Transition between ironing, washing, and praying gestures while keeping rhythm"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "the teacher does not use a formal counting scheme, instead u",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigid, stiff posture; the body must maintain slouch, active hips, and facial expression",
+      "Teachers of this dance warn against: standing up straight while doing the twist"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform circular hand mime gestures (ironing, driving, washing) from a seated position while tapping alternating feet. · For children: Guess the Job: children dance the Azonto foot pivot while miming different professions for others to guess."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform circular hand mime gestures (ironing, driving, washing) from a seated position while tapping alternating feet.",
+      "For children: Guess the Job: children dance the Azonto foot pivot while miming different professions for others to guess."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: the teacher does not use a formal counting scheme, instead u.",
+      "Full tempo, the whole sequence, twice. Formation: Solo performance, head-to-head battle stance, or social circles"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate circular hand gestures and daily mime routines.",
+      "Key figures in the global rise of Azonto include Ghanaian national team footballer Asamoah Gyan, whose televised goal celebrations brought the dance to worldwide sports audiences.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute rapid transitions and battle improvisation",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute rapid transitions and battle improvisation.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic, charismatic Ghanaian dancer who emphasizes humor, facial expression, and playfulness."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Slouched shoulders with knees bent and head turned to one side featuring a flirtatious or defiant expression",
+      "Flowing circular motions moving between the head and waist while miming everyday actions",
+      "Active hip movements paired with continuous knee bends"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: the teacher does not use a formal counting scheme, instead u. The meter is 4/4.",
+      "Rhythm pattern: Upbeat contemporary West African club beat layering traditional Ga rhythmic structures with fast electronic percussion.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Execute circular hand motions flowing between head height and waist height",
+      "Step 2: Mime a daily task such as driving, ironing, washing clothes, or styling hair while pivoting",
+      "Drill: Perform fast multi-level mime switches during freestyle battles"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "the teacher does not use a formal counting scheme, instead u",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Washing: Miming scrubbing clothes or washing hands with circular arm gestures",
+      "Drill: Incorporate complex footwork variations and acrobatic accents"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "the teacher does not use a formal counting scheme, instead u",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigid, stiff posture; the body must maintain slouch, active hips, and facial expression",
+      "Teachers of this dance warn against: standing up straight while doing the twist"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform circular hand mime gestures (ironing, driving, washing) from a seated position while tapping alternating feet. · For children: Guess the Job: children dance the Azonto foot pivot while miming different professions for others to guess."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform circular hand mime gestures (ironing, driving, washing) from a seated position while tapping alternating feet.",
+      "For children: Guess the Job: children dance the Azonto foot pivot while miming different professions for others to guess."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: the teacher does not use a formal counting scheme, instead u.",
+      "Full tempo, the whole sequence, twice. Formation: Solo performance, head-to-head battle stance, or social circles"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute rapid transitions and battle improvisation.",
+      "Azonto directly descends from Apaa, an expressive Ga community dance style whose name translates to 'work'.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "4/4",
+  "rhythm_pattern": "Upbeat contemporary West African club beat layering traditional Ga rhythmic structures with fast electronic percussion",
+  "instruments": [
+   "Electronic synthesizers",
+   "Drum machine percussion",
+   "Bassline",
+   "Vocal chants and rap"
+  ],
+  "vocal_style": "Expressive rap, call-and-response vocals, and comedic spoken phrases",
+  "musical_form": "Verse-chorus structure with repetitive rhythmic hooks built for continuous dancing",
+  "mood": [
+   "Upbeat",
+   "Humorous",
+   "Energetic",
+   "Playful",
+   "Expressive"
+  ],
+  "sound_description": "Fast-paced West African urban pop featuring energetic drum machine loops, syncopated synth hooks, and rhythmic rap vocals designed to drive continuous social dancing.",
+  "listen_before_composing": [
+   "U Go Kill Me — Sarkodie feat. EL (prod. by NshonnaMusick)",
+   "Lapaz Toyota — Guru",
+   "Azonto — R2Bees",
+   "Uncle Obama — Sister Deborah"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Azonto (Ghana). Meter 4/4. Rhythm pattern: Upbeat contemporary West African club beat layering traditional Ga rhythmic structures with fast electronic percussion. Instruments: Electronic synthesizers, Drum machine percussion, Bassline, Vocal chants and rap. Vocal style: Expressive rap, call-and-response vocals, and comedic spoken phrases. Form: Verse-chorus structure with repetitive rhythmic hooks built for continuous dancing. Mood: Upbeat, Humorous, Energetic, Playful, Expressive. It should sound like this: Fast-paced West African urban pop featuring energetic drum machine loops, syncopated synth hooks, and rhythmic rap vocals designed to drive continuous social dancing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "7hb-yqY7IPQ",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Azonto is an urban street and social dance performed in everyday attire without specialized traditional costumes. It thrives in high school courtyards, community centers, night clubs, party venues, and open street spaces in Accra and worldwide. The dance is frequently captured in casual, homemade instructional videos, music videos, and on international television broadcasts, such as football stadium camera coverage of goal celebrations.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AGhanaians_dancing_azonto.png"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ghanaians_dancing_azonto.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ghanaians_dancing_azonto.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Wikinomedia / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGhanaians_dancing_azonto.png",
+    "description": "Group of dancers showcasing the azonto moves."
+   }
+  ],
+  "footage": [
+   {
+    "title": "YEWOKUROM INTERNATIONAL- NEW YORK- AZONTO IN AMERICA",
+    "url": "https://archive.org/details/YEWOKUROMINTERNATIONAL-NEWYORK-AZONTOINAMERICA",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Close-up on foot twisting on its ball while the other remains planted",
+   "Expressive facial smirks and head tilts",
+   "Sweeping hand gestures miming household work"
+  ],
+  "costume_notes": "Azonto is an urban street and social dance performed in everyday attire without specialized traditional costumes. It thrives in high school courtyards, community centers, night clubs, party venues, and open street spaces in Accra and worldwide. The dance is frequently captured in casual, homemade instructional videos, music videos, and on international television broadcasts, such as football stadium camera coverage of goal celebrations.",
+  "setting_notes": "Azonto is a highly expressive, communicative dance centered around humor, self-expression, and coded messaging. In competitive street battles and school dance clashes, dancers use exaggerated mime gestures and playful facial expressions to mock, taunt, or destabilize their opponents. In social party settings, the dance serves as a vehicle for charm, flirtation, and humor. It functions both as an emblem of Ghanaian cultural identity for populations abroad and as a symbol of modern cosmopolitan style within Ghana.",
+  "map": {
+   "country": "Ghana",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
+  "counting": "the teacher does not use a formal counting scheme, instead u",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, mirror",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "lift your heel off the ground",
+   "don't forget to twist your feet guys",
+   "punch down",
+   "step and tap",
+   "reach and pull",
+   "push down",
+   "right left",
+   "lean back"
+  ],
+  "common_mistakes": [
+   "standing up straight while doing the twist"
+  ],
+  "segment_order": [
+   "intro",
+   "layering",
+   "breakdown",
+   "recap",
+   "music_practice"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "The Azonto Foot",
+    "counts": "uncounted",
+    "description": "Lift heel slightly and twist while putting weight on the other foot."
+   },
+   {
+    "name": "Azonto Foot + Up and Down",
+    "counts": "uncounted",
+    "description": "Azonto foot combined with bending knees up and down."
+   },
+   {
+    "name": "Azonto Step",
+    "counts": "uncounted",
+    "description": "Basic left to right step."
+   },
+   {
+    "name": "Basic step and tap",
+    "counts": "",
+    "description": "A side-to-side step with a tap, incorporating a lean."
+   },
+   {
+    "name": "Reach and pull",
+    "counts": "",
+    "description": "Arm movements coordinated with the basic step."
+   },
+   {
+    "name": "Twist",
+    "counts": "",
+    "description": "A twisting motion of the hips and legs while bent."
+   },
+   {
+    "name": "Push down",
+    "counts": "",
+    "description": "A downward pushing motion with the arms while twisting."
+   },
+   {
+    "name": "Lean back",
+    "counts": "",
+    "description": "A rhythmic movement leaning back while stepping."
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Azonto",
+  "https://www.wikidata.org/wiki/Q4832826",
+  "https://fr.wikipedia.org/wiki/Azonto"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "dbabbabccf9c81295003d456edd2797640d8835dedb43e8b148dbbe08a2d8976",
+ "hero_checked": "pass"
+}

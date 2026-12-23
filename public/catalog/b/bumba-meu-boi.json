@@ -55,7 +55,8 @@
   "what_teachers_say": [
    "1, 2, 3",
    "Pisa e arrasta",
-   "Frente e pra trás"
+   "Frente e pra trás",
+   "Bumba meu boi"
   ],
   "pictures_teachers_use": [],
   "care": [],
@@ -87,9 +88,19 @@
     "youtube_id": "nk9lFzGhNHg",
     "title": "Quer aprender uma coreografia de Bumba Meu Boi do Maranhão? Basta assistir esse vídeo até ",
     "level": "beginner",
+    "published": "2020-06-21",
+    "minutes": 12,
     "counting": "1-2-3",
     "works": "Clear numbering of each step variation",
     "hinders": "Repetitive verbal explanations that can feel lengthy"
+   },
+   {
+    "youtube_id": "yOdncKAHVTg",
+    "title": "Ensinando como dançar bumba meu boi.",
+    "level": "beginner",
+    "counting": "the teacher does not use a formal counting scheme, relying i",
+    "works": "The repetitive nature of the steps makes them easy to follow.",
+    "hinders": "The lack of verbal explanation or breakdown of the steps might make it difficult for beginners to grasp the nuances."
    }
   ]
  },
@@ -125,7 +136,7 @@
    {
     "slug": "xaxado",
     "name": "Xaxado",
-    "ready": false,
+    "ready": true,
     "why": [
      "same country",
      "same family of dances",
@@ -208,7 +219,7 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -259,12 +270,16 @@
     }
    },
    "steps": {
-    "grade": "read",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "shifting weight rapidly from side to side",
+     "second": "shifting weight and tapping the feet"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -311,10 +326,10 @@
   },
   "counts": {
    "held": 1,
-   "general": 4,
+   "general": 5,
    "otherwise": 0,
    "read": 2,
-   "not_compared": 1,
+   "not_compared": 0,
    "one": 4
   }
  },

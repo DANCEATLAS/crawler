@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "ori-tahiti",
  "name": "Ori Tahiti",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PF"
@@ -302,36 +302,154 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 11,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
-   }
-  ]
+  "via": {
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "4SHWDDtRHsk",
+   "url": "https://www.youtube.com/watch?v=4SHWDDtRHsk",
+   "title": "'Ori Tahiti for Beginners | Basics and Fundamentals",
+   "channel": "Kanani Lokelani Asuega",
+   "analysed_on": "2026-12-23",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the class."
+    },
+    {
+     "t": "1:41",
+     "seconds": 101,
+     "segment": "warmup",
+     "note": "Teacher leads a series of stretches."
+    },
+    {
+     "t": "2:48",
+     "seconds": 168,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the first hip movement."
+    },
+    {
+     "t": "3:47",
+     "seconds": 227,
+     "segment": "breakdown",
+     "note": "Teacher breaks down a second hip movement."
+    },
+    {
+     "t": "5:08",
+     "seconds": 308,
+     "segment": "breakdown",
+     "note": "Teacher breaks down a third hip movement."
+    },
+    {
+     "t": "5:35",
+     "seconds": 335,
+     "segment": "breakdown",
+     "note": "Teacher breaks down a fourth hip movement."
+    },
+    {
+     "t": "6:31",
+     "seconds": 391,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the basic hip circle."
+    },
+    {
+     "t": "7:12",
+     "seconds": 432,
+     "segment": "breakdown",
+     "note": "Teacher explains the basic stance and posture."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Hip roll",
+     "counts": "1-2-3-4",
+     "description": "Rolling the hips back and forth."
+    },
+    {
+     "name": "Hip push",
+     "counts": "1-2-3-4",
+     "description": "Pushing the hips to the side while in a crossed-leg stance."
+    },
+    {
+     "name": "Basic stance",
+     "counts": "1-2-3-4",
+     "description": "Standing with feet flat, knees bent, and core engaged."
+    }
+   ],
+   "cues": [
+    "Keep your chest tall",
+    "Keep your breath fluid",
+    "Keep your toes forward",
+    "Push your hips"
+   ],
+   "images": [
+    "long line of stars",
+    "get your toes wet"
+   ],
+   "common_mistakes": [
+    "knees too low",
+    "upper body not engaged"
+   ],
+   "safety": [
+    "If it's hurting, you know that you're actually stretching."
+   ],
+   "teacher_style": "The teacher is encouraging and emphasizes the importance of proper body alignment and muscle engagement. She uses a friendly, instructional tone, frequently checking in with the student's physical sensations.",
+   "distinctive_method": "The teacher emphasizes the importance of 'feeling' the movement and adjusting the body to find the right stretch, rather than just focusing on the visual aspect of the dance.",
+   "what_works": [
+    "The teacher breaks down movements into small, manageable parts.",
+    "She provides clear, step-by-step instructions for each movement."
+   ],
+   "what_hinders": [
+    "The video is a replay of a live class, which can make it feel less focused than a dedicated tutorial."
+   ],
+   "evidence": [
+    {
+     "start_s": 248,
+     "end_s": 258,
+     "topic": "movement",
+     "observation": "Teacher demonstrates a hip roll by lifting one knee and rotating the hip.",
+     "viewpoint": "side",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 351,
+     "end_s": 360,
+     "topic": "movement",
+     "observation": "Teacher demonstrates a hip push by crossing one leg over the other and pushing the hip to the side.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/ori-tahiti.json"
  },
- "fingerprint": "855721c127ef28f5",
+ "fingerprint": "172836a3bfcf3b91",
  "updated": "2026-12-23"
 }

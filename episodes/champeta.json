@@ -1,0 +1,834 @@
+{
+ "slug": "champeta",
+ "name": "Champeta",
+ "pack_version": "e2",
+ "built_at": "2026-12-23T18:45:01Z",
+ "researched_at": "2026-12-23T17:15:46Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic barrio dance teacher and picó veteran from Cartagena who communicates technical musical cues with humour, cultural pride, and street wisdom.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Champeta",
+   "terapia",
+   "terapia criolla",
+   "terapia colombiana",
+   "champeta criolla"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Champeta",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Machete Rhythm of Cartagena",
+     "This is Champeta. 1970s-present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (xDIEdEV42ZE)",
+     "Title card: Champeta · Colombia · 1970s-present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The term champeta originally named a short, curved knife used as a kitchen tool, agricultural implement, and weapon in the Colombian Caribbean.",
+     "Before the 1920s, economic elites in Cartagena coined the derogatory term 'champetudo' to dismiss poor Afro-descendant residents living in peripheral areas such as Isla Caimán (now Olaya) and El Pozón, linking them to poverty and vulgarity."
+    ],
+    "on_screen": [
+     "Map: Colombia · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally titled terapia ('therapy'), the dance served as an emotional release and physical escape from poverty, inequality, and systemic neglect faced by Afro-descendant populations in Colombia.",
+     "Lyrical themes and party gatherings directly challenge social marginalization, articulating community resilience and working-class pride.",
+     "Celebrations occur during weekend neighbourhood gatherings, picó sound competitions, and regional festivities, serving as an enduring assertion of Black Caribbean identity.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Champeta is performed either in couples or solo during street verbenas and dance club settings.",
+     "Dancers execute energetic, agitated, and sensual movements, heavily driven by the rhythm of the music.",
+     "Specific recognized dance figures include 'Cama', 'Sacerdote', 'Caballito', and 'Caracol'.",
+     "Watch for Cama, Caballito, Caracol."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (xDIEdEV42ZE)",
+     "Captions name each signature move as it appears",
+     "Formation: Unrestricted open-air street or dance-floor layout arranged informally around large speaker stacks"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Champeta arrangements place the rhythmic foundation above melodic or harmonic layers.",
+     "A standard track is organized into three sequential sections: the introductory music, the melodic chorus, and el espeluque, which is characterized by heavy, repetitive rhythms and digitally inserted rhythmic counter-interruptions known as placas.",
+     "Listen for the Voice, Electric guitar, Electric bass, Drum kit.",
+     "The pulse is 4/4 at about 112 beats a minute.",
+     "A high-impact sound-system sound driven by prominent electric bass and repeating syncopated conga slaps beneath bright, high-register electric guitar riffs. Synthesizer accents and sharp audio effects punctuate the mix until the track collapses into the driving, frantic percussive loop of the espeluque."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Paola — El Sayayín; El Avioncito — Giblack; Yo soy Champetúo — El Michel",
+     "Waveform or rhythm-pattern graphic: Heavy syncopated Afro-Caribbean pulse derived from soukous and chalupa, shifting into rapid repetitive percussive breaks (espeluque) with syncopated digital interruptions (placas)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Champeta is centered around open-air street parties (perreos or verbenas) and dedicated music clubs.",
+     "The core physical fixture is the picó: massive, colorful loudspeaker systems mounted on structures or pick-ups bearing competitive titles such as El Conde, El Rey de Rocha, and El Huracán.",
+     "Dance venues range from outdoor casetas in Cartagena's outlying districts to historic venues such as Bazurto Social Club in Cartagena's Bazurto neighborhood and club Campanario in Bogotá's zona rosa."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key pioneers include Viviano Torres, who formed Anne Swing in the late 1980s, achieving international chart presence.",
+     "The core tradition originated in the peripheral neighborhoods of Cartagena de Indias and the nearby maroon municipality of San Basilio de Palenque.",
+     "Champeta descends genealogically from traditional Afro-Colombian music including chalupa, bullerengue, mapalé, and zambapalo, alongside Congolese soukous, West African highlife and jùjú, South African mbaqanga, and Antillean compás, zouk, and ragga."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Champeta is influence of Soukous: Congolese soukous guitar melodies and dance rhythms were imported to Cartagena and formed the musical bedrock of champeta.",
+     "Champeta is parent of Chalupa: Traditional Afro-Colombian chalupa rhythm merged with Afro-Cuban percussion in San Basilio de Palenque to spawn chalusonga, the precursor of champeta.",
+     "Champeta is influence of Mapalé: The fast, athletic Afro-Colombian coastal dance mapalé directly informed the frantic hip and foot speed seen in el espeluque.",
+     "Champeta is influence of Bullerengue: Traditional Afro-Colombian drum-and-vocal genre from the Caribbean coast cited as a foundational rhythmic influence on terapia criolla."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Base groove: Grounded bounce syncing weight transfers to the heavy bass line",
+     "Caballito: Trotting step variation alternating rhythmic leg taps with hip counter-motion",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how Cartagena's Afro-descendant barrios transformed an elite insult and towering sound systems into Colombia's most cathartic street dance.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the grounded pelvic rhythm and basic walking bounce.",
+   "level": "Level 1: The Terapia Base",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the grounded pelvic rhythm and basic walking bounce..",
+      "Level: Level 1: The Terapia Base. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic barrio dance teacher and picó veteran from Cartagena who communicates technical musical cues with humour, cultural pride, and street wisdom."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Grounded, bent-knee athletic stance with a mobile pelvis and relaxed upper torso",
+      "Held dynamically in mid-range for partner balance or extended outwards in solo expressive gestures",
+      "Sensual, undulating, and sharp polyrhythmic hip isolations coordinating with pelvic counter-movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Heavy syncopated Afro-Caribbean pulse derived from soukous and chalupa, shifting into rapid repetitive percussive breaks (espeluque) with syncopated digital interruptions (placas).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 78 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Base groove: Grounded bounce syncing weight transfers to the heavy bass line",
+      "Step 2: Caballito: Trotting step variation alternating rhythmic leg taps with hip counter-motion",
+      "Footwork from the sources: Rhythmic stepping shifting between syncopated weight shifts and quick running or trotting foot placements",
+      "Drill: Four-count soft knee bounce syncing downbeats with pelvic weight shifts."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Caracol: Sinuous winding spiral motion through the hips and torso",
+      "Step 4: Cama: Close-partnered low-center-of-gravity syncopated rocking step",
+      "Drill: Weight transfers forward and back to the bass line."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Isolating relaxed hip circles while maintaining a solid base."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Do not stiffen the knees or disengage the core; champeta requires a grounded, relaxed pelvic release."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform hip rocks and upper body sways seated upright on a stable chair, tapping heels to the 4/4 bass pulse. · For children: Play 'Picó Freeze': children dance freely mimicking the Caballito trotting step, freezing completely in place whenever the DJ drops a 'placa' sound effect."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform hip rocks and upper body sways seated upright on a stable chair, tapping heels to the 4/4 bass pulse.",
+      "For children: Play 'Picó Freeze': children dance freely mimicking the Caballito trotting step, freezing completely in place whenever the DJ drops a 'placa' sound effect."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 112 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the grounded pelvic rhythm and basic walking bounce..",
+      "Originally titled terapia ('therapy'), the dance served as an emotional release and physical escape from poverty, inequality, and systemic neglect faced by Afro-descendant populations in Colombia.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute the classic named champeta patterns.",
+   "level": "Level 2: Signature Barrio Figures",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute the classic named champeta patterns..",
+      "Level: Level 2: Signature Barrio Figures. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic barrio dance teacher and picó veteran from Cartagena who communicates technical musical cues with humour, cultural pride, and street wisdom."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Grounded, bent-knee athletic stance with a mobile pelvis and relaxed upper torso",
+      "Held dynamically in mid-range for partner balance or extended outwards in solo expressive gestures",
+      "Sensual, undulating, and sharp polyrhythmic hip isolations coordinating with pelvic counter-movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Heavy syncopated Afro-Caribbean pulse derived from soukous and chalupa, shifting into rapid repetitive percussive breaks (espeluque) with syncopated digital interruptions (placas).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 78 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Espeluque acceleration: Fast rapid-fire footwork and shaking movements responding to repetitive percussive bursts",
+      "Drill: The Caballito drill: alternating syncopated trotting steps."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Cama: A tight, sensuous partner figure characterized by close bodily contact and synchronized pelvic motions.",
+      "Caballito: A rhythmic trotting or galloping step mirroring the cadence of a small horse.",
+      "Drill: The Caracol figure: fluid lateral spiral isolations through the hips."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Transitioning between solo spatial footwork and close partner frame."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Do not stiffen the knees or disengage the core; champeta requires a grounded, relaxed pelvic release."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform hip rocks and upper body sways seated upright on a stable chair, tapping heels to the 4/4 bass pulse. · For children: Play 'Picó Freeze': children dance freely mimicking the Caballito trotting step, freezing completely in place whenever the DJ drops a 'placa' sound effect."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform hip rocks and upper body sways seated upright on a stable chair, tapping heels to the 4/4 bass pulse.",
+      "For children: Play 'Picó Freeze': children dance freely mimicking the Caballito trotting step, freezing completely in place whenever the DJ drops a 'placa' sound effect."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Unrestricted open-air street or dance-floor layout arranged informally around large speaker stacks"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 112 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the classic named champeta patterns..",
+      "Key pioneers include Viviano Torres, who formed Anne Swing in the late 1980s, achieving international chart presence.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Handle the acceleration of tempo and rapid placas.",
+   "level": "Level 3: Surviving El Espeluque",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Handle the acceleration of tempo and rapid placas..",
+      "Level: Level 3: Surviving El Espeluque. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic barrio dance teacher and picó veteran from Cartagena who communicates technical musical cues with humour, cultural pride, and street wisdom."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Grounded, bent-knee athletic stance with a mobile pelvis and relaxed upper torso",
+      "Held dynamically in mid-range for partner balance or extended outwards in solo expressive gestures",
+      "Sensual, undulating, and sharp polyrhythmic hip isolations coordinating with pelvic counter-movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Heavy syncopated Afro-Caribbean pulse derived from soukous and chalupa, shifting into rapid repetitive percussive breaks (espeluque) with syncopated digital interruptions (placas).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 78 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Cama: Close-partnered low-center-of-gravity syncopated rocking step",
+      "Step 2: Espeluque acceleration: Fast rapid-fire footwork and shaking movements responding to repetitive percussive bursts",
+      "Drill: Reaction drill: immediate freeze or burst on simulated placa interruptions."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Caracol: A spiraling or winding movement through the waist and hips.",
+      "Sacerdote: A distinct traditional movement figure named among classic champeta steps.",
+      "Drill: Rapid-fire low foot switches matching high-tempo conga loops."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Full social flow combining basic steps with spontaneous espeluque frenzy."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Do not stiffen the knees or disengage the core; champeta requires a grounded, relaxed pelvic release."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform hip rocks and upper body sways seated upright on a stable chair, tapping heels to the 4/4 bass pulse. · For children: Play 'Picó Freeze': children dance freely mimicking the Caballito trotting step, freezing completely in place whenever the DJ drops a 'placa' sound effect."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform hip rocks and upper body sways seated upright on a stable chair, tapping heels to the 4/4 bass pulse.",
+      "For children: Play 'Picó Freeze': children dance freely mimicking the Caballito trotting step, freezing completely in place whenever the DJ drops a 'placa' sound effect."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Unrestricted open-air street or dance-floor layout arranged informally around large speaker stacks"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 112 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Handle the acceleration of tempo and rapid placas..",
+      "Champeta descends genealogically from traditional Afro-Colombian music including chalupa, bullerengue, mapalé, and zambapalo, alongside Congolese soukous, West African highlife and jùjú, South African mbaqanga, and Antillean compás, zouk, and ragga.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 112,
+  "meter": "4/4",
+  "rhythm_pattern": "Heavy syncopated Afro-Caribbean pulse derived from soukous and chalupa, shifting into rapid repetitive percussive breaks (espeluque) with syncopated digital interruptions (placas)",
+  "instruments": [
+   "Voice",
+   "Electric guitar",
+   "Electric bass",
+   "Drum kit",
+   "Congas",
+   "Synthesizer"
+  ],
+  "vocal_style": "Contestatory, storytelling, melodic choruses interspersed with rapid spoken calls and popular coastal vernacular",
+  "musical_form": "Three-part structure: introduction, chorus, and el espeluque (repetitive driving climax)",
+  "mood": [
+   "energetic",
+   "rebellious",
+   "sensual",
+   "festive",
+   "cathartic"
+  ],
+  "sound_description": "A high-impact sound-system sound driven by prominent electric bass and repeating syncopated conga slaps beneath bright, high-register electric guitar riffs. Synthesizer accents and sharp audio effects punctuate the mix until the track collapses into the driving, frantic percussive loop of the espeluque.",
+  "listen_before_composing": [
+   "Paola — El Sayayín",
+   "El Avioncito — Giblack",
+   "Yo soy Champetúo — El Michel"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Champeta (Colombia). Meter 4/4. Tempo about 112 bpm. Rhythm pattern: Heavy syncopated Afro-Caribbean pulse derived from soukous and chalupa, shifting into rapid repetitive percussive breaks (espeluque) with syncopated digital interruptions (placas). Instruments: Voice, Electric guitar, Electric bass, Drum kit, Congas, Synthesizer. Vocal style: Contestatory, storytelling, melodic choruses interspersed with rapid spoken calls and popular coastal vernacular. Form: Three-part structure: introduction, chorus, and el espeluque (repetitive driving climax). Mood: energetic, rebellious, sensual, festive, cathartic. It should sound like this: A high-impact sound-system sound driven by prominent electric bass and repeating syncopated conga slaps beneath bright, high-register electric guitar riffs. Synthesizer accents and sharp audio effects punctuate the mix until the track collapses into the driving, frantic percussive loop of the espeluque. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 78
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 112
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "xDIEdEV42ZE",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Champeta is centered around open-air street parties (perreos or verbenas) and dedicated music clubs. The core physical fixture is the picó: massive, colorful loudspeaker systems mounted on structures or pick-ups bearing competitive titles such as El Conde, El Rey de Rocha, and El Huracán. Dance venues range from outdoor casetas in Cartagena's outlying districts to historic venues such as Bazurto Social Club in Cartagena's Bazurto neighborhood and club Campanario in Bogotá's zona rosa. Dancers historically wore standard coastal working-class urban apparel, later incorporating stylized urban street and folkloric dress.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABazurto-champeta-wall.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Bazurto-champeta-wall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Bazurto-champeta-wall.jpg/1280px-Bazurto-champeta-wall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Lombana / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABazurto-champeta-wall.jpg",
+    "description": "Posters advertising Champeta concerts at the Bazurto Market in Cartagena de Indias."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Vibrant, hand-painted artwork covering towering multi-meter picó speaker boxes.",
+   "Sweat glistening on dancers under incandescent streetlights in an unpaved verbena plaza.",
+   "Spinning vinyl records of vintage Congolese soukous alongside modern soundboards.",
+   "The wide, gleaming blade of a traditional kitchen champeta knife."
+  ],
+  "costume_notes": "Champeta is centered around open-air street parties (perreos or verbenas) and dedicated music clubs. The core physical fixture is the picó: massive, colorful loudspeaker systems mounted on structures or pick-ups bearing competitive titles such as El Conde, El Rey de Rocha, and El Huracán. Dance venues range from outdoor casetas in Cartagena's outlying districts to historic venues such as Bazurto Social Club in Cartagena's Bazurto neighborhood and club Campanario in Bogotá's zona rosa. Dancers historically wore standard coastal working-class urban apparel, later incorporating stylized urban street and folkloric dress.",
+  "setting_notes": "Originally titled terapia ('therapy'), the dance served as an emotional release and physical escape from poverty, inequality, and systemic neglect faced by Afro-descendant populations in Colombia. Lyrical themes and party gatherings directly challenge social marginalization, articulating community resilience and working-class pride. Celebrations occur during weekend neighbourhood gatherings, picó sound competitions, and regional festivities, serving as an enduring assertion of Black Caribbean identity.",
+  "map": {
+   "country": "Colombia",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "209 tutorial(s) of the street-urban family studied",
+  "videos_studied": 209,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "one two three four",
+   "cross",
+   "5-6-7-8",
+   "bend your knees",
+   "let's go",
+   "lean back",
+   "hit",
+   "slow down",
+   "stop",
+   "shoulders back",
+   "out",
+   "5 6 7 8"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "layering",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Champeta",
+  "https://www.wikidata.org/wiki/Q1061165",
+  "https://es.wikipedia.org/wiki/Champeta",
+  "https://fr.wikipedia.org/wiki/Champeta",
+  "https://pt.wikipedia.org/wiki/Champeta",
+  "https://de.wikipedia.org/wiki/Champeta",
+  "https://archive.org/details/9789585003941"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "560d1486d9df929e3e64fc8fdabd2a2adba234fc8f08eb00df904086c065fe30",
+ "hero_checked": "pass"
+}

@@ -1,13 +1,89 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Loose, casual arm gestures derived from hip-hop dance styles.",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Back-to-front partner alignment, solo spot dancing, or group lines alternating dancers.",
+      "hips_and_torso": "Front-to-back pelvic thrusting, circular hip swivels, and vigorous pelvis grinding.",
+      "levels_and_jumps": "Levels shift between standing, low bent-over squats, and occasional floor work where one partner lies down.",
+      "partnering": "Grinding back-to-front contact where the forward dancer directs movement, pacing, and boundary termination.",
+      "posture": "Slightly bent-over torso with knees continuously flexed downward and upward.",
+      "signature_moves": [
+        {
+          "description": "Swiveling and thrusting the hips front-to-back against a partner's pelvis or into open space.",
+          "name": "Pelvic grinding"
+        },
+        {
+          "description": "Rhythmic downward and upward flexing of the knees borrowed from salsa and merengue bounce.",
+          "name": "Knee flexing bounce"
+        },
+        {
+          "description": "A line formation where multiple dancers grind in a sequence alternating genders.",
+          "name": "Emparedado"
+        }
+      ],
+      "tempo_feel": "Can range from slow and sensual grinding to rapid, aggressive thrusting.",
+      "what_to_avoid": "Never initiate physical grinding without explicit partner consent; the leading partner retains full agency to walk away at any time."
+    },
+    "music_profile": {
+      "instruments": [
+        "Drum machines",
+        "Synthesizers",
+        "Samplers",
+        "Electronic bass"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Sensual",
+        "Aggressive",
+        "Erotic",
+        "Provocative",
+        "Energetic"
+      ],
+      "musical_form": "Verse-chorus structure driven by looping percussive dembow grooves",
+      "reference_recordings": [
+        {
+          "artist": "Bad Bunny",
+          "title": "Yo Perreo Sola"
+        },
+        {
+          "artist": "DJ Blass",
+          "title": "Sandunguero Vol. 1"
+        },
+        {
+          "artist": "DJ Blass",
+          "title": "Sandunguero Vol. 2"
+        },
+        {
+          "artist": "Don Omar ft. Daddy Yankee",
+          "title": "La noche esta buena"
+        }
+      ],
+      "rhythm_pattern": "Dembow syncopated kick-and-snare pattern",
+      "sound_description": "A synthetic urban Caribbean production dominated by punchy electronic dembow beats, rolling sub-bass, and rapid Spanish lyrical rhyming.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Fast Spanish rap delivery, call-and-response chants, and melodic urban vocal hooks"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Solo, back-to-front partnered couple, or group line ('emparedado').",
+      "level_notes": "Beginners start with upright hip swivels and knee bounces before attempting deep hinges or partner grinding.",
+      "rhythm": "Syncopated reggaeton dembow rhythm, ranging from slow and romantic to fast aggressive tempos."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "a4cfa9e57a175cc168588219a7ca941c4132166b4b1025315b898abba67be4cb",
+  "fingerprint": "e1810eebee53825ace0d210354de32bfaf1da106b8eccf0da313a336da75b25a",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +91,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -58,7 +132,10 @@
   "slug": "sandungueo",
   "sources": [
     "https://en.wikipedia.org/wiki/Sandungueo",
-    "Source: Sandungueo on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Sandungueo"
+    "https://www.wikidata.org/wiki/Q1967893",
+    "https://es.wikipedia.org/wiki/Sandungueo",
+    "https://fr.wikipedia.org/wiki/Perreo",
+    "https://de.wikipedia.org/wiki/Perreo"
   ],
   "state": "researching",
   "video_evidence": []

@@ -1,13 +1,59 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Two concentric circles rotating around a central axis",
+      "hips_and_torso": "Hip shakes performed when meeting a partner",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Turning to face a partner when circles meet",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A vocal refrain performed while turning to face a partner.",
+          "name": "Hiri, ha'a, ha'a"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "percussion",
+        "ukulele"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "joyful",
+        "communal"
+      ],
+      "musical_form": "Call-and-response",
+      "reference_recordings": [],
+      "rhythm_pattern": "Call-and-response",
+      "sound_description": "Percussion-heavy ensemble with rhythmic vocal chanting and occasional ukulele accompaniment.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Strong, clear recitation by a leader with group response"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Two concentric circles (men and women)",
+      "level_notes": "Considered one of the least technically demanding forms of 'Ori Tahiti.",
+      "rhythm": "Call-and-response vocal rhythm"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4b9f30b8dee342002b64e4fcdef9a7f0c9ec1ed2763e9bf9ed6c727b1c84dc7f",
+  "fingerprint": "0871f1479c3b818fb67688cc30e5c223624443e40062f04506172c37f5f1996f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +61,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific, documented footwork patterns for the Hivinau that distinguish it from simple walking? Evidence needed: Instructional manuals or dance notation from the Conservatoire Artistique de Polynésie française."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +91,18 @@
   ],
   "music_options": [],
   "name": "Hivinau",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "b8936d01b2b0473e",
+      "next_evidence": "Instructional manuals or dance notation from the Conservatoire Artistique de Polynésie française.",
+      "question": "Are there specific, documented footwork patterns for the Hivinau that distinguish it from simple walking?",
+      "source": "https://fr.wikipedia.org/wiki/Hivinau",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources describe the movement as circular rotation but lack technical detail on the steps."
+    }
+  ],
+  "research_file": "research_results/hivinau.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +114,8 @@
   "slug": "hivinau",
   "sources": [
     "https://en.wikipedia.org/wiki/Hivinau",
-    "https://sfdh.us/encyclopedia/tahiti_in_music_and_dance_smith.html"
+    "https://www.wikidata.org/wiki/Q3138703",
+    "https://fr.wikipedia.org/wiki/Hivinau"
   ],
   "state": "researching",
   "video_evidence": []

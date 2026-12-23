@@ -1,13 +1,94 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Male: Hands on waist or miming taking off a coat. Partnering: Hands on partner's sides.",
+      "difficulty": "intermediate",
+      "footwork": "Jumps and stomps for the male; light, circling steps for the female.",
+      "formation_and_space": "Pairs; female circles male; combined rotation in space.",
+      "hips_and_torso": "Stable torso during stomps; rotational movement during partner turns.",
+      "levels_and_jumps": "Frequent small jumps for the male dancer.",
+      "partnering": "Close hold for rotation, similar to a Ländler.",
+      "posture": "Male: Proud, upright, chest out. Female: Light and agile.",
+      "signature_moves": [
+        {
+          "description": "Male dancer performs heavy rhythmic stomps to emphasize the hemiola.",
+          "name": "The Boastful Stomp"
+        },
+        {
+          "description": "Female dancer lightly orbits the male to ridicule his display of pride.",
+          "name": "The Mocking Circle"
+        }
+      ],
+      "tempo_feel": "Fiery and rapid.",
+      "what_to_avoid": "Avoid losing the 3/4 pulse during the 2/4 hemiola sections; avoid overly serious expressions as the dance is humorous."
+    },
+    "music_profile": {
+      "instruments": [
+        "Violin",
+        "Clarinet",
+        "Double bass",
+        "Piano (classical)",
+        "Orchestra (classical)"
+      ],
+      "meter": "Mixed (2/4 and 3/4)",
+      "mood_keywords": [
+        "fiery",
+        "humorous",
+        "boastful",
+        "rapid",
+        "volatile"
+      ],
+      "musical_form": "Often A-B-A or 8-measure phrases",
+      "reference_recordings": [
+        {
+          "artist": "Antonín Dvořák",
+          "title": "Slavonic Dances Op. 46, No. 1 & 8"
+        },
+        {
+          "artist": "Bedřich Smetana",
+          "title": "The Bartered Bride: Furiant"
+        }
+      ],
+      "rhythm_pattern": "2+2+2+3+3",
+      "sound_description": "A rapid, energetic sound characterized by sudden shifts in accentuation that make a triple-meter pulse feel like duple units. The melody is often rising and dramatic, supported by a stomping, rhythmic bass.",
+      "tempo_bpm": "140",
+      "vocal_style": "Light and humorous, often repeating disyllabic words"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Male: Heavy stomps and jumps in place with hands on waist",
+        "Female: Light stepping while circling the male partner",
+        "Both: Partner hold (hands on sides) for Ländler-style rotation"
+      ],
+      "formation": "Pairs",
+      "level_notes": "Requires high rhythmic agility to handle the 2+2+2+3+3/4 shifts.",
+      "rhythm": "Alternating 2/4 and 3/4; hemiola patterns"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "c821c0ed460215944be7c860ecef23aab90521d89b8b07fea78201143bbd43af",
+  "fingerprint": "519eb1ffe4ecf92cb790620883715aeb40ac89a581e3ce08af0443ad20d4d6a1",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +96,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific hand placements for the 'Ländler-style' partner hold mentioned in the sources? Evidence needed: https://en.wikipedia.org/wiki/Furiant"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +113,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there archival recordings of the 'Latovák' variant to compare its 2+2+3+3/4 rhythm with the standard Furiant? Evidence needed: https://en.wikipedia.org/wiki/Furiant"
     ]
   },
   "id": "atlas:furiant",
@@ -45,8 +125,27 @@
   ],
   "music_options": [],
   "name": "Furiant",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "86981b1f3f5b879d",
+      "next_evidence": "https://en.wikipedia.org/wiki/Furiant",
+      "question": "Are there archival recordings of the 'Latovák' variant to compare its 2+2+3+3/4 rhythm with the standard Furiant?",
+      "source": "https://en.wikipedia.org/wiki/Furiant",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate rhythmic instruction for regional variations."
+    },
+    {
+      "domain": "research",
+      "id": "94b2cc64a9dc4019",
+      "next_evidence": "https://en.wikipedia.org/wiki/Furiant",
+      "question": "What are the specific hand placements for the 'Ländler-style' partner hold mentioned in the sources?",
+      "source": "https://en.wikipedia.org/wiki/Furiant",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure the partnering technique is taught with historical accuracy."
+    }
+  ],
+  "research_file": "research_results/furiant.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +157,11 @@
   "slug": "furiant",
   "sources": [
     "https://en.wikipedia.org/wiki/Furiant",
-    "Source: Furiant on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Furiant"
+    "https://www.wikidata.org/wiki/Q1432836",
+    "https://es.wikipedia.org/wiki/Furiant",
+    "https://fr.wikipedia.org/wiki/Furiant",
+    "https://pt.wikipedia.org/wiki/Furiant",
+    "https://de.wikipedia.org/wiki/Furiant"
   ],
   "state": "researching",
   "video_evidence": []

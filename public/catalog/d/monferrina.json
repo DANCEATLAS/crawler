@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "monferrina",
  "name": "Monferrina",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IT"
@@ -11,12 +11,22 @@
   "slug": "monferrina",
   "name": "Monferrina",
   "country": "Italy",
+  "country_code": "IT",
+  "flag_emoji": "🇮🇹",
   "region": "Piedmont (Montferrat)",
+  "family": "folk-circle",
   "era": "18th c.",
   "tagline": "The Savoy 6/8 couple dance",
   "profile": "The Savoy 6/8 couple dance — Monferrina (Italy, Piedmont (Montferrat)). Full sourced 9-field A+ profile in research artifact W9; concise schema stub pending text expansion.",
   "aliases": [
-   "Monferrina"
+   "Monferrina",
+   "manfrina",
+   "monfrina",
+   "manfredina",
+   "monfreda",
+   "manfrone",
+   "baragazzina",
+   "giardiniera"
   ],
   "related": [
    "flamenco",
@@ -24,11 +34,33 @@
    "sevillanas",
    "ballet"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Monferrina",
+   "https://www.wikidata.org/wiki/Q3320628",
+   "https://it.wikipedia.org/wiki/Monferrina"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Monferrina",
+  "wikidata_qid": "Q3320628",
   "unesco": false,
   "hero_video_youtube_id": "Gaxf2F51GII",
   "image_significance": "The Savoy 6/8 couple dance. A representative image shows folk dress and patterned partner or group figures — Piedmont (Montferrat), Italy.",
   "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-23T17:32:46Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Monferrina traces its origins to the Monferrato hills of Piedmont, where it emerged as a vibrant expression of rural social life. By the late 18th century, its popularity had transcended regional borders, spreading throughout Lombardy, Emilia-Romagna, and Friuli-Venezia Giulia. It even crossed the English Channel, appearing in Wheatstone's Country Dances for 1810 under names like 'monfrina' and 'manfredina.' Musicologist Curt Sachs noted that its two-part structure—a procession followed by a couple figure—suggests a deep antiquity shared with other Italian folk forms like the trescone and giga. In its native Piedmont, the dance is traditionally accompanied by singing, creating a communal atmosphere where multiple couples participate simultaneously.\n\nIn execution, the Monferrina begins with a formal yet lively promenade. Couples move arm-in-arm in a circular path using a rhythmic march step. This introductory phase sets the spatial boundaries of the dance before transitioning into more intimate couple work. Partners then join both hands to perform a cross-step with bent knees. This section is often theatrical, incorporating bows and mimed gestures of teasing and coaxing, which highlight the dance's role as a vehicle for courtship and social interaction. The movement is energetic, requiring coordination between the upper body gestures and the precise footwork of the lower body.\n\nRegional variations offer distinct technical challenges, most notably in the 'Quattro Province' (Four Provinces) area of the Apennines. Here, the dance utilizes a specific 'step of the Four Provinces,' a three-point support movement starting with a long upbeat followed by two short bounces. This specialized step was developed to allow dancers to maintain speed and balance on difficult surfaces such as stone courtyards or grassy fields. In this variant, the dance can be performed in pairs or in a larger circle. The circle version involves a promenade followed by a 'balletto' where dancers face a partner, exchange places, and repeat the sequence with a new partner, mirroring the structure of the 'alessandrina.'\n\nIn the Bolognese Apennines, the dance is known as the 'manfrone' and is part of the 'balli staccati' (detached dances) repertoire. These versions can be performed by a single couple, a quartet, or a larger group. Notable variants like the 'ven Mingon' or 'runcastelda' demonstrate the dance's adaptability to different social configurations. When performed by a large number of dancers in a circle, the traditional 'tresca' (a more chaotic concluding figure) is sometimes omitted due to space constraints. Regardless of the region, the music remains central, typically provided by a duo of piffero (a traditional oboe) and accordion, providing the driving 6/8 pulse necessary for the athletic bouncing steps.",
+  "album_candidates": [
+   {
+    "title": "Traditional Music from Piedmont",
+    "artist": "Various",
+    "source": "https://en.wikipedia.org/wiki/Monferrina",
+    "verified": false
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -40,6 +72,221 @@
    "waltz",
    "sevillanas",
    "ballet"
+  ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Originating in Monferrato, Piedmont, the dance spread across Northern Italy and Switzerland. It gained international vogue in the late 18th and early 19th centuries, becoming a staple of English country dance collections by 1810. Curt Sachs identifies its structure as evidence of its ancient roots in Italian folk tradition.",
+   "how_it_is_danced": "The dance starts with two circular promenades by couples arm-in-arm using a lively march step. Partners then join hands for a cross-step with bent knees, often incorporating bows and mimed teasing. In the Four Provinces, it uses a specific bouncing step with three supports (one long, two short) to navigate uneven ground.",
+   "music_and_instruments": "The dance is defined by a 6/8 time signature. In Piedmont, it is often accompanied by singing. In the Apennine regions, the standard ensemble consists of a piffero (traditional oboe) and an accordion, providing a fast, rhythmic drive for the dancers.",
+   "costume_and_setting": "Traditionally performed in communal spaces such as village squares, courtyards, and meadows. The 'Four Provinces' step specifically evolved to handle the 'disagevoli' (uncomfortable) terrains of rural life, such as cobblestones and fields.",
+   "occasions_and_meaning": "The Monferrina is a social and courtship dance. The mimed 'teasing and coaxing' gestures suggest a narrative of romantic pursuit. Its name has entered the Italian lexicon to describe a theatrical or long-winded performance intended to persuade someone.",
+   "notable_figures": "While individual folk dancers are rarely recorded in historical texts, the composer Muzio Clementi famously codified the style for the piano in his '12 Monferrine, Op. 49'.",
+   "regional_variants": "Variants include the 'manfrone' of the Bolognese Apennines, the 'manfréṅna bulgnaiṡa', and the 'giardiniera'. The Four Provinces version is distinct for its specific bouncing step and circle-dance formations.",
+   "lineage": "It shares structural similarities with other ancient Italian dances like the trescone, giga, and bergamesco. It is also closely related to the 'alessandrina' in its circle-dance patterns."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Circular promenade arm-in-arm with a march step",
+    "Face partner and join both hands",
+    "Cross-step with bent knees",
+    "Mimed teasing and coaxing gestures",
+    "Bowing to partner"
+   ],
+   "rhythm": "6/8 time with a lively, bouncing pulse",
+   "formation": "Couples in a circle, moving counter-clockwise",
+   "level_notes": "Requires coordination for the bouncing 'Four Provinces' step and athletic stamina for the tempo."
+  },
+  "claims": [
+   {
+    "text": "The dance is a lively Italian folk form in 6/8 time originating from Monferrato.",
+    "source": "https://en.wikipedia.org/wiki/Monferrina"
+   },
+   {
+    "text": "It became a popular country dance in late 18th-century England.",
+    "source": "https://en.wikipedia.org/wiki/Monferrina"
+   },
+   {
+    "text": "The dance features a two-part structure: a promenade followed by a couple figure.",
+    "source": "https://en.wikipedia.org/wiki/Monferrina"
+   },
+   {
+    "text": "The Italian idiom 'fare la manfrina' is derived from the name of this dance.",
+    "source": "https://it.wikipedia.org/wiki/Monferrina"
+   },
+   {
+    "text": "The Four Provinces variant uses a specific bouncing step for difficult terrain.",
+    "source": "https://it.wikipedia.org/wiki/Monferrina"
+   },
+   {
+    "text": "The music is typically played by a piffero and accordion duo.",
+    "source": "https://it.wikipedia.org/wiki/Monferrina"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific lyrics for the Piedmontese singing accompaniment are not provided.",
+   "Detailed diagrams of the 'cross-step' are not in the text sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "120-140",
+   "meter": "6/8",
+   "rhythm_pattern": "Compound duple with a strong emphasis on the upbeat in the Four Provinces variant.",
+   "instruments": [
+    "Piffero",
+    "Accordion",
+    "Voice"
+   ],
+   "vocal_style": "Traditional Piedmontese singing, often accompanying the dance in its home region.",
+   "musical_form": "Two-part structure: a processional march followed by a faster couple figure.",
+   "mood_keywords": [
+    "lively",
+    "spirited",
+    "theatrical",
+    "rhythmic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Monferrina (Smithsonian recording)",
+     "artist": "Traditional"
+    }
+   ],
+   "sound_description": "A bright, driving 6/8 melody led by the piercing tone of the piffero, supported by the rhythmic bellows of the accordion, often featuring repetitive, catchy folk motifs."
+  },
+  "movement_profile": {
+   "posture": "Upright but flexible, ready for bouncing; knees are frequently bent during the couple figures.",
+   "footwork": "A 'passo tipico' involving three supports: the first is long (on the upbeat) followed by two short, bouncing steps.",
+   "arms_and_hands": "Arm-in-arm during promenades; both hands joined during cross-steps; expressive miming during teasing sequences.",
+   "hips_and_torso": "Active engagement to maintain balance during the rapid bouncing steps.",
+   "formation_and_space": "Couples move in a large counter-clockwise circle; can transition between group circles and independent pairs.",
+   "partnering": "Frequent changes of partner in circle variants; face-to-face interaction with hand-holding and miming.",
+   "tempo_feel": "Lively and athletic, requiring quick foot release from the ground.",
+   "signature_moves": [
+    {
+     "name": "Passo delle Quattro Province",
+     "description": "A bouncing three-step sequence designed for uneven terrain."
+    },
+    {
+     "name": "Mimed Teasing",
+     "description": "Gestures of coaxing and playful avoidance between partners."
+    }
+   ],
+   "levels_and_jumps": "Low-to-medium bounces (saltini); no high aerial jumps but constant vertical vibration.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid flat-footedness; the dance requires staying on the balls of the feet to manage the 'rimbalzo' (bounce)."
+  },
+  "episode_brief": {
+   "title_hook": "The Dance of the Bouncing Hills",
+   "logline": "Discover the high-energy courtship dance that turned a Piedmontese hill tradition into an English ballroom craze and an Italian linguistic idiom.",
+   "beats": [
+    "The camera opens on the rolling vineyards of Monferrato, the dance's namesake.",
+    "A duo of piffero and accordion begins a sharp 6/8 rhythm in a stone courtyard.",
+    "Dancers demonstrate the 'Four Provinces' step, showing how it handles the uneven cobbles.",
+    "The transition from the formal promenade to the playful, mimed teasing of the couple figure.",
+    "A montage showing the dance's spread to 19th-century London ballrooms via historical sheet music.",
+    "A local elder explains the phrase 'fare la manfrina' while young dancers perform the 'manfrone' variant."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "Master the 6/8 promenade",
+     "drills": [
+      "Marching in time to the 6/8 beat",
+      "Walking in a counter-clockwise circle arm-in-arm",
+      "Maintaining upright posture while moving"
+     ]
+    },
+    {
+     "level": "2",
+     "goal": "The Bouncing Step",
+     "drills": [
+      "Practicing the long-short-short weight transfer",
+      "Adding the 'rimbalzo' (bounce) on the short steps",
+      "Executing the step while moving forward"
+     ]
+    },
+    {
+     "level": "3",
+     "goal": "Partner Interaction",
+     "drills": [
+      "The two-hand cross-step with bent knees",
+      "Coordinating the mimed teasing gestures with footwork",
+      "Executing the partner exchange in a circle formation"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Close-ups of feet bouncing on uneven stone",
+    "The piffero player's fingers",
+    "Couples arm-in-arm in a sunlit circle",
+    "Historical 1810 dance manuals"
+   ],
+   "instructor_persona": "A vigorous local dancer from the Apennines who emphasizes the connection between the rugged landscape and the athletic bounce of the feet.",
+   "music_cue": "A traditional piffero melody that starts with a solo upbeat before the accordion kicks in with a driving 6/8 pulse."
+  },
+  "connections": [
+   {
+    "name": "Alessandrina",
+    "relation": "sibling",
+    "note": "Shares the same circle-dance structure and partner-exchange patterns."
+   },
+   {
+    "name": "Giga",
+    "relation": "sibling",
+    "note": "Identified by Curt Sachs as sharing the same ancient two-part Italian folk structure."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the 6/8 march with feet while seated; use hands for the mimed teasing and coaxing gestures.",
+    "standing_version": "Promenade at a walking pace without the bounce; use a chair for balance during the cross-steps.",
+    "tempo_and_range": "Reduce tempo to a slow 6/8; limit the range of the cross-step to avoid knee strain.",
+    "counts": "1-2-3, 4-5-6 (standard 6/8 pulse)",
+    "avoid": [
+     "Bouncing (rimbalzo)",
+     "Deep knee bends",
+     "Rapid partner switching"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' promenade where the leader chooses the mimed gesture (teasing, bowing, laughing).",
+    "duration_minutes": "3",
+    "counts": "1-2-3, 4-5-6",
+    "avoid": [
+     "Complex 'Four Provinces' footwork",
+     "High-speed accordion sections"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-23T17:32:46Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
   ]
  },
  "performances": [
@@ -94,6 +341,15 @@
    }
   }
  ],
- "fingerprint": "d06c582bfbd665e3",
- "updated": "2026-11-30"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/monferrina.json"
+ },
+ "fingerprint": "ac2cf2576459c9a2",
+ "updated": "2026-12-23"
 }

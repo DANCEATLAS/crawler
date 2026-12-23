@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kullawada",
  "name": "Kullawada",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BO"
@@ -11,12 +11,19 @@
   "slug": "kullawada",
   "name": "Kullawada",
   "country": "Bolivia",
+  "country_code": "BO",
+  "flag_emoji": "🇧🇴",
   "region": "Altiplano (Aymara)",
+  "family": "folk-circle",
   "era": "pre-Hispanic",
   "tagline": "The Aymara weavers' spindle dance",
   "profile": "The Aymara weavers' spindle dance — Kullawada (Bolivia, Altiplano (Aymara)). Full sourced 9-field A+ profile in research artifact W8; concise schema stub pending text expansion.",
   "aliases": [
-   "Kullawada"
+   "Kullawada",
+   "Kullawa",
+   "Kullahuada",
+   "Cullaguada",
+   "Danza de los Tejedores"
   ],
   "related": [
    "samba",
@@ -24,11 +31,58 @@
    "tango",
    "candombe"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kullawada",
+   "https://www.wikidata.org/wiki/Q3200329",
+   "https://es.wikipedia.org/wiki/Kullawada",
+   "https://fr.wikipedia.org/wiki/Kullawa"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kullawada",
+  "wikidata_qid": "Q3200329",
   "unesco": false,
   "hero_video_youtube_id": "m7VxHeObLu4",
   "image_significance": "The Aymara weavers' spindle dance. A representative image shows colorful regional costume and lively partner or troupe footwork — Altiplano (Aymara), Bolivia.",
   "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.5,
+  "last_researched_at": "2026-12-23T17:34:30Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Kullawada is a profound expression of Aymara identity, rooted in the textile traditions that have sustained the Andean Altiplano since the Pre-Hispanic era. Its name derives from the Aymara word 'kullawa' or 'kullaka,' meaning sister, though it specifically refers to the community of weavers and spinners. Historically, the dance is linked to the 'obrajes'—colonial textile workshops—where indigenous workers were forced into labor. Over centuries, the dance transitioned from a functional representation of labor into a ritual of the mestizo merchant class, particularly in La Paz. By the 19th and 20th centuries, it became a vehicle for social ostentation, where the quality of embroidery and the inclusion of precious metals in the costume signaled the dancer's economic status.\n\nIn performance, the Kullawada is defined by its processional nature, known as the 'entrada.' Dancers move in organized blocks, maintaining a steady, rhythmic pace that allows for the display of their heavy, ornate clothing. The central motif is the 'kapu' or 'rueca' (spinning wheel), which dancers carry and manipulate to simulate the act of drawing and twisting wool. This movement is synchronized with a characteristic shoulder shimmy and precise footwork. The dance is not merely a solo display but a collective movement that reflects the communal nature of Aymara textile production, even as it incorporates satirical elements directed at colonial authorities.\n\nModern iterations of the dance have introduced specific social archetypes. The 'Waphuri' acts as the master of ceremonies, traditionally satirizing Spanish or Criollo men with a mask featuring an exaggeratedly long nose. In recent decades, the 'Waphuri Galán' has emerged as a significant figure within the LGBT community in Bolivia, transforming the character into a flamboyant, transformist icon. Meanwhile, characters like the 'Awila'—a man dressed as an old woman carrying a doll—represent social narratives such as single motherhood or the 'khencha' (unlucky) woman. Today, the Kullawada remains a cornerstone of major festivals like the Carnival of Oruro and the Fiesta del Gran Poder, serving as a living archive of Andean history, from Inca nobility to modern urban identity.",
+  "album_candidates": [
+   {
+    "title": "Lo Mejor de la Kullawada",
+    "artist": "Varios Artistas",
+    "source": "https://es.wikipedia.org/wiki/Kullawada",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Hermosa_Kullawada_Pace%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Hermosa_Kullawada_Pace%C3%B1a.jpg/1280px-Hermosa_Kullawada_Pace%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2048,
+    "height": 1441,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Cahuana Ordoño Eddy / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHermosa_Kullawada_Pace%C3%B1a.jpg",
+    "description": "La Paz Bolivia 2015"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Kullawada_UNMSM_-_Candelaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Kullawada_UNMSM_-_Candelaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 768,
+    "height": 432,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Elizabeth Condori\n\nNatali Conde / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKullawada_UNMSM_-_Candelaria.jpg",
+    "description": "Con la canción Pedidos del corazón empieza la fiesta en la danza Kullawada, que representa a los tejederos e hilanderos del altiplano."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -41,6 +95,248 @@
    "tango",
    "candombe"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance has two primary historical narratives. The Bolivian position traces it to the San Vicente de Collagua community in Viacha and the textile workshops (obrajes) of La Paz in the 19th century. The Peruvian position links it to the Inca era, where Aymara weavers were brought to Cusco to dance for the Inca nobility. Both agree it represents the 'Kullawas' (spinners) of the Lake Titicaca region.",
+   "how_it_is_danced": "Dancers perform in gender-segregated blocks, moving forward in a processional style. The primary action involves holding a 'kapu' (distaff/spinning wheel) and mimicking the motion of spinning wool. This is accompanied by frequent, rhythmic movements of the shoulders. The choreography is designed for the 'entrada' (entry) into religious festivals, moving through streets in a synchronized formation.",
+   "music_and_instruments": "The dance is typically accompanied by large brass bands (bandas de bronce) common in Andean carnivals. The music is festive and rhythmic, usually in a 2/4 or 6/8 meter, providing a steady pulse for the processional walking steps and shoulder movements.",
+   "costume_and_setting": "The 'kh'ara' (hat) is rectangular and heavily decorated with beads and pearl fringes. Dancers wear silk blouses (jubón) with heart-shaped chest pieces, and women wear colorful knee-length 'urkhu' (polleras). Accessories include 'llijlla' (small embroidered mantles) and 'monederos' (long wool pouches) hanging from the waist to show wealth.",
+   "occasions_and_meaning": "It is performed during major Catholic-Andean syncretic festivals such as the Carnival of Oruro, Fiesta del Gran Poder (La Paz), and the Feast of the Virgin of Candelaria (Puno). It represents ethnic pride, the importance of the textile economy, and has evolved into a dance of courtship and social prestige for young singles.",
+   "notable_figures": "The 'Waphuri' is the lead character, traditionally a satirical take on a Spanish man with a long-nosed mask. In the 21st century, the 'Waphuri Galán' has become a prominent figure, often associated with LGBT transformist performers in Bolivia.",
+   "regional_variants": "In Bolivia, the dance is centered in La Paz and Oruro, emphasizing mestizo urban prestige. In Peru, it is a staple of the Puno region, particularly during the Candelaria festival, where it retains strong links to the indigenous communities around Lake Titicaca.",
+   "lineage": "The dance descends from Pre-Hispanic Aymara textile rituals. It was influenced by colonial-era satire of Spanish overseers and 19th-century mestizo merchant culture, eventually becoming a 'Traje de Luces' (Suit of Lights) dance due to its ornate embroidery."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Processional walking step in time with the brass band",
+    "Rhythmic shoulder shimmy (moving shoulders forward and back)",
+    "Spinning motion with the kapu (distaff) held in the hands",
+    "Side-to-side swaying while maintaining the block formation"
+   ],
+   "rhythm": "Steady 2/4 or 6/8 festive pulse",
+   "formation": "Gender-segregated blocks (columns of men and columns of women)",
+   "level_notes": "The difficulty lies in maintaining the weight of the ornate costume while performing continuous shoulder movements."
+  },
+  "claims": [
+   {
+    "text": "The name Kullawada is derived from the Aymara word for sister.",
+    "source": "https://en.wikipedia.org/wiki/Kullawada"
+   },
+   {
+    "text": "The dance represents the pre-Hispanic textile activity of the Andean region.",
+    "source": "https://en.wikipedia.org/wiki/Kullawada"
+   },
+   {
+    "text": "In Bolivia, the dance is legally recognized as cultural heritage.",
+    "source": "https://es.wikipedia.org/wiki/Kullawada"
+   },
+   {
+    "text": "The costume features a distinctive rectangular hat.",
+    "source": "https://es.wikipedia.org/wiki/Kullawada"
+   },
+   {
+    "text": "The Waphuri character satirizes Spanish or Criollo men.",
+    "source": "https://es.wikipedia.org/wiki/Kullawada"
+   },
+   {
+    "text": "The dance is performed in blocks of women and men emulating spinning.",
+    "source": "https://es.wikipedia.org/wiki/Kullawada"
+   },
+   {
+    "text": "The Waphuri Galán is a modern LGBT transformation of the lead character.",
+    "source": "https://es.wikipedia.org/wiki/Kullawada"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Hermosa Kullawada Paceña.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Hermosa_Kullawada_Pace%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Hermosa_Kullawada_Pace%C3%B1a.jpg/1280px-Hermosa_Kullawada_Pace%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2048,
+    "height": 1441,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Cahuana Ordoño Eddy",
+    "description": "La Paz Bolivia 2015",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHermosa_Kullawada_Pace%C3%B1a.jpg",
+    "attribution": "Cahuana Ordoño Eddy / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Kullawada UNMSM - Candelaria.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Kullawada_UNMSM_-_Candelaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Kullawada_UNMSM_-_Candelaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 768,
+    "height": 432,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elizabeth Condori\n\nNatali Conde",
+    "description": "Con la canción Pedidos del corazón empieza la fiesta en la danza Kullawada, que representa a los tejederos e hilanderos del altiplano.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKullawada_UNMSM_-_Candelaria.jpg",
+    "attribution": "Elizabeth Condori\n\nNatali Conde / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "90-110",
+   "meter": "2/4 or 6/8",
+   "rhythm_pattern": "Constant, driving eighth-note pulse typical of Andean brass bands",
+   "instruments": [
+    "Trumpets",
+    "Trombones",
+    "Tubas",
+    "Bombo (bass drum)",
+    "Snare drum",
+    "Cymbals"
+   ],
+   "vocal_style": "Instrumental-focused; occasional group shouts or chants",
+   "musical_form": "Binary or Ternary repetitive sections for long-distance procession",
+   "mood_keywords": [
+    "festive",
+    "stately",
+    "rhythmic",
+    "triumphant"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Kullawada Tradicional",
+     "artist": "Banda Intercontinental Poopó"
+    }
+   ],
+   "sound_description": "A powerful, brass-heavy sound with a dominant bass drum pulse. The melodies are often pentatonic or minor-key but played with high energy and bright timbres."
+  },
+  "movement_profile": {
+   "posture": "Upright and proud, slightly stiff to support the weight of the chest piece and hat.",
+   "footwork": "Rhythmic marching steps, often with a slight bounce or lift on the beat.",
+   "arms_and_hands": "Hands hold the kapu (distaff); arms move in a circular or pulling motion to mimic spinning wool.",
+   "hips_and_torso": "The torso remains mostly stable while the shoulders perform frequent, repeated shimmies.",
+   "formation_and_space": "Linear blocks or columns that move through city streets; dancers maintain tight spacing.",
+   "partnering": "None; dancers perform in unison within their gender blocks.",
+   "tempo_feel": "Deliberate and grounded, matching the heavy brass instrumentation.",
+   "signature_moves": [
+    {
+     "name": "El Hilado",
+     "description": "The circular motion of the hands mimicking the twisting of wool onto a spindle."
+    },
+    {
+     "name": "Hombreo",
+     "description": "The rapid, rhythmic forward-and-back movement of the shoulders."
+    }
+   ],
+   "levels_and_jumps": "Low levels; no jumps; focus is on the horizontal procession.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid leaning forward; the rectangular hat must remain level. Do not drop the kapu."
+  },
+  "episode_brief": {
+   "title_hook": "The Golden Thread of the Andes",
+   "logline": "Follow the Aymara weavers as they transform ancient labor into a glittering street spectacle of power and satire.",
+   "beats": [
+    "A close-up of a hand spinning raw wool in a rural Altiplano community.",
+    "The transition to a workshop in La Paz where a dancer pins silver coins to a velvet vest.",
+    "The first blast of the brass band as the Kullawada block enters the Oruro Carnival.",
+    "The Waphuri character weaving through the crowd, satirizing colonial masters with his long nose.",
+    "A young dancer explaining how the dance is used for courtship and showing off family wealth.",
+    "The 'Waphuri Galán' taking the stage, showing the modern LGBT evolution of the tradition."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "The Pulse",
+     "goal": "Master the basic processional walk",
+     "drills": [
+      "Marching in place to a 2/4 beat",
+      "Walking forward with a slight lift on the 'and' count",
+      "Maintaining a straight spine while walking"
+     ]
+    },
+    {
+     "level": "The Loom",
+     "goal": "Incorporate the spinning gestures",
+     "drills": [
+      "Holding an imaginary distaff at chest height",
+      "Circular hand rotations in time with the feet",
+      "Synchronizing the 'pulling' motion of the wool with the step"
+     ]
+    },
+    {
+     "level": "The Shimmy",
+     "goal": "Add the signature shoulder movement",
+     "drills": [
+      "Isolating the shoulders for forward/back movement",
+      "Double-time shoulder shimmies over a slow walk",
+      "Combining the kapu motion with the shoulder shimmy"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The rectangular 'kh'ara' hat with swinging pearl fringes",
+    "Heart-shaped embroidered chest pieces",
+    "The oversized 'kapu' spinning wheel of the Waphuri",
+    "Clouds of dust kicked up by marching boots on cobblestones"
+   ],
+   "instructor_persona": "A veteran 'caporal' or lead dancer from a La Paz fraternity, emphasizing both the precision of the weave and the pride of the Aymara people.",
+   "music_cue": "A sudden, loud trumpet fanfare followed by a heavy bass drum 'thump-thump' rhythm."
+  },
+  "connections": [
+   {
+    "name": "Llamerada",
+    "relation": "sibling",
+    "note": "Both represent Andean pastoral/economic activities (llama herding vs. weaving)."
+   },
+   {
+    "name": "Morenada",
+    "relation": "shares_region",
+    "note": "Both are 'Traje de Luces' dances performed at the Carnival of Oruro."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm.",
+    "standing_version": "Slow-paced marching without the heavy weight of the full costume; use a lightweight stick instead of a heavy kapu.",
+    "tempo_and_range": "Reduce tempo by 20%; limit shoulder movement range to avoid neck strain.",
+    "counts": "Simple 1-2 marching counts.",
+    "avoid": [
+     "Heavy headwear",
+     "Long-distance walking",
+     "Rapid shoulder shimmies"
+    ]
+   },
+   "children": {
+    "game_version": "A 'weaving' relay where children must mimic the spinning motion while walking to a finish line.",
+    "duration_minutes": "15",
+    "counts": "1-2, 1-2-3 (stop and shimmy)",
+    "avoid": [
+     "Heavy embroidery",
+     "Complex satirical characters"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-23T17:34:30Z",
+  "qc_score": 9.5
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
+  "ritual_context": true
  },
  "performances": [
   {
@@ -95,6 +391,15 @@
    }
   }
  ],
- "fingerprint": "89a6ac7e70b256b3",
- "updated": "2026-11-29"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/kullawada.json"
+ },
+ "fingerprint": "a5dce4f178cda9d0",
+ "updated": "2026-12-23"
 }

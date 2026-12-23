@@ -1,74 +1,77 @@
 # Pangalay — episode pack
 
-*Status: draft · built 2026-12-23 · judge 9.35 · 16/16 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the costume & setting section; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A skilled Tausūg dancer and cultural bearer from the Sulu Archipelago, patient and precise, emphasizing respect for tradition
-**Say it:** Pangalay, Daling-Daling, Mengalai
+**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Say it:** Pangalay, Daling-Daling, Mengalai, Umaral, Igal
 
 ## Episode 1 · Meet Pangalay · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: Pangalay: The Dance of Celestial Fingers
-NARRATION: This is Pangalay. pre-Islamic.
+NARRATION: The Celestial Fingernails of Sulu
+NARRATION: This is Pangalay. Pre-Islamic.
 ON SCREEN: Hero video, first 10 seconds (lt6pSzfAPwk)
-ON SCREEN: Title card: Pangalay · Philippines · pre-Islamic
+ON SCREEN: Title card: Pangalay · Philippines · Pre-Islamic
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Pangalay originates from the Tausūg people of the Sulu Archipelago and the Bajau of Sabah, with roots in pre-Islamic and Buddhist concepts of celestial angels (Vidhyadhari/Biddadari).
-NARRATION: It shares similarities with classical Balinese and Thai dances and incorporates martial arts influences.
-NARRATION: The dance has been practiced historically at weddings and festive events, preserving cultural identity through its distinctive hand and arm movements enhanced by brass fingernails.
+NARRATION: The dance originates from the Tausūg people of the Sulu Archipelago and the Bajau of Sabah.
+NARRATION: Its conceptual roots lie in pre-Islamic and Buddhist traditions regarding celestial angels.
+NARRATION: The dance is historically linked to martial arts traditions such as kuntao.
 ON SCREEN: Map: Philippines · Southeast Asia
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Pangalay is performed mainly at weddings and other festive occasions, symbolizing grace and cultural identity.
-NARRATION: Its movements evoke celestial angels from pre-Islamic and Buddhist traditions, reflecting spiritual and ancestral connections.
+NARRATION: Pangalay is performed at weddings and festive events.
+NARRATION: It embodies the concept of celestial angels and reflects the cultural heritage of the Tausūg and Bajau peoples.
 NARRATION: Today it is a living tradition.
-ON SCREEN: Footage — MISSING (use images)
+ON SCREEN: Footage: Palabuniyan Kulintang Ensemble Performances (https://archive.org/details/calauem_002369)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: Watch for Janggay flutter, Shoulder wave.
+NARRATION: Dancers utilize brass fingernail extensions called janggay.
+NARRATION: The movement focuses on the shoulders, elbows, and wrists, requiring high levels of flexibility.
+NARRATION: The male variant, Pangasik, incorporates martial movements, while the Pakiring variant emphasizes hip swaying.
+NARRATION: Watch for Kiring-kiring.
 ON SCREEN: Hero video full screen, 30–45 s (lt6pSzfAPwk)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
-NEEDS: how_it_is_danced
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Traditional Pangalay music is often accompanied by vocal songs in the Sama language, such as Kiriring Pakiriring for the Pakiring variant.
-NARRATION: Bamboo castanets may be used by Sama-Bajau performers instead of fingernails for percussive effect.
-NARRATION: Listen for the Bamboo castanets (sometimes used by Sama-Bajau), Vocal singing in Sama language.
-NARRATION: The music features gentle folk vocals in the Sama language, often accompanied by bamboo castanets producing a light percussive texture, creating a rhythmic yet delicate atmosphere that complements the dance's fluid arm and hand movements.
+NARRATION: The dance is often accompanied by the folk song 'Kiriring Pakiriring' in the Sama language.
+NARRATION: In some Sama-Bajau traditions, bamboo castanets are used as musical accompaniment or as a substitute for fingernail extensions.
+NARRATION: Listen for the bamboo castanets.
 ON SCREEN: Instrument names on screen as each is mentioned
-ON SCREEN: Listen later: Dayang Dayang — Gaya Band; Kiriring Pakiriring — Nur-Ainun Pangilan (Hainun)
+ON SCREEN: Listen later: Dayang Dayang — Hainun
 ON SCREEN: Waveform or rhythm-pattern graphic: 
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
 NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
+NARRATION: Performers wear brass fingernail extensions known as janggay.
+NARRATION: The dance is performed at weddings and festive events.
 ON SCREEN: Image gallery: 2 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
-NEEDS: costume_and_setting, images
+NEEDS: images
 
 ### 7. The people (60 s) · `people`
-NARRATION: Nur-Ainun Pangilan (stage name Hainun), a Sama Dilaut singer from Sitangkai, Tawi-Tawi, recorded the original Kiriring Pakiriring song in 1996, which inspired the popular Dayang Dayang track.
-NARRATION: Pakiring is a variant emphasizing hip swaying (kiring-kiring), practiced in Mindanao, Sulu, and Sabah.
-NARRATION: Pangalay is part of the Philippine folk dance tradition, related to the Sama-Bajau dances Umaral/Igal and influenced by pre-Islamic and Buddhist cultural concepts.
+NARRATION: Hainun (Nur-Ainun Pangilan), a Sama Dilaut singer from Sitangkai, Tawi-Tawi, who recorded the original version of the song associated with the Pakiring variant.
+NARRATION: Variants include the male-focused Pangasik, the mixed-gender Pangiluk, and the hip-swaying Pakiring.
+NARRATION: The dance is a traditional Philippine folk dance with historical connections to classical Southeast Asian dance forms and martial arts.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Pangalay is sibling of Umaral/Igal: Similar dances by the Sama-Bajau peoples using bamboo castanets instead of fingernails.
-NARRATION: Pangalay is variant of Pakiring: Emphasizes hip swaying and uses Kiriring Pakiriring song.
-NARRATION: Pangalay is shares movement of Classical Balinese dance: Similar arm and hand articulation and fluidity.
-NARRATION: Pangalay is shares movement of Thai classical dance: Comparable delicate hand and wrist movements.
+NARRATION: Pangalay is variant of Pangasik: The male equivalent of the Pangalay featuring more martial movements.
+NARRATION: Pangalay is variant of Pangiluk: A mixed-gender form of the Pangalay.
+NARRATION: Pangalay is variant of Pakiring: A variant emphasizing hip swaying.
+NARRATION: Pangalay is variant of Umaral: Sama-Bajau name for the dance.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
@@ -79,7 +82,7 @@ MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
-NARRATION: Explore the fluid, intricate finger and arm movements of Pangalay, the Tausūg dance that channels ancient celestial spirits through brass fingernails.
+NARRATION: Discover the fluid, martial-inspired grace of the Pangalay, a dance of angels from the Sulu Sea.
 NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
@@ -88,15 +91,14 @@ MUSIC: theme (20 s)
 
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: the first steps of Pangalay.
-NARRATION: Level: beginner. Difficulty of the dance overall: Intermediate due to required dexterity and flexibility.
-NARRATION: Your instructor: A skilled Tausūg dancer and cultural bearer from the Sulu Archipelago, patient and precise, emphasizing respect for tradition
+NARRATION: Level: beginner. 
+NARRATION: Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright with relaxed shoulders; arms extended with fluid articulation
-NARRATION: Emphasis on slow, controlled movements of shoulders, elbows, wrists, and fingers; use of brass fingernail extensions (janggay) to accentuate finger gestures
-NARRATION: Minimal hip movement except in Pakiring variant which emphasizes sideways swaying (kiring-kiring)
+NARRATION: Fluid, undulating movements of the shoulders, elbows, and wrists; use of brass fingernail extensions (janggay).
+NARRATION: Sideways swaying of the hips in the Pakiring variant.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -130,9 +132,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Outsiders should respect cultural context and avoid inappropriate use of sacred or ceremonial elements; no specific restrictions described
-ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Correction withheld until evidence is available
 MUSIC: silence
+NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 1 and 2.
@@ -143,7 +145,7 @@ MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the first steps of Pangalay.
-NARRATION: Pangalay is performed mainly at weddings and other festive occasions, symbolizing grace and cultural identity.
+NARRATION: Pangalay is performed at weddings and festive events.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -153,15 +155,14 @@ MUSIC: theme (10 s)
 
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Pangalay.
-NARRATION: Level: intermediate. Difficulty of the dance overall: Intermediate due to required dexterity and flexibility.
-NARRATION: Your instructor: A skilled Tausūg dancer and cultural bearer from the Sulu Archipelago, patient and precise, emphasizing respect for tradition
+NARRATION: Level: intermediate. 
+NARRATION: Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright with relaxed shoulders; arms extended with fluid articulation
-NARRATION: Emphasis on slow, controlled movements of shoulders, elbows, wrists, and fingers; use of brass fingernail extensions (janggay) to accentuate finger gestures
-NARRATION: Minimal hip movement except in Pakiring variant which emphasizes sideways swaying (kiring-kiring)
+NARRATION: Fluid, undulating movements of the shoulders, elbows, and wrists; use of brass fingernail extensions (janggay).
+NARRATION: Sideways swaying of the hips in the Pakiring variant.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -181,8 +182,7 @@ COUNTS: 1-2-3-4 / 1 and 2 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Janggay flutter: Delicate finger fluttering enhanced by brass fingernail extensions
-NARRATION: Shoulder wave: Smooth, rolling shoulder movements coordinating with arm gestures
+NARRATION: Kiring-kiring: Sideways swaying movement of the hips.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -197,9 +197,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Outsiders should respect cultural context and avoid inappropriate use of sacred or ceremonial elements; no specific restrictions described
-ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Correction withheld until evidence is available
 MUSIC: silence
+NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 1 and 2.
@@ -210,7 +210,7 @@ MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the building the dance of Pangalay.
-NARRATION: Nur-Ainun Pangilan (stage name Hainun), a Sama Dilaut singer from Sitangkai, Tawi-Tawi, recorded the original Kiriring Pakiriring song in 1996, which inspired the popular Dayang Dayang track.
+NARRATION: Hainun (Nur-Ainun Pangilan), a Sama Dilaut singer from Sitangkai, Tawi-Tawi, who recorded the original version of the song associated with the Pakiring variant.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -220,15 +220,14 @@ MUSIC: theme (10 s)
 
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Pangalay.
-NARRATION: Level: advanced. Difficulty of the dance overall: Intermediate due to required dexterity and flexibility.
-NARRATION: Your instructor: A skilled Tausūg dancer and cultural bearer from the Sulu Archipelago, patient and precise, emphasizing respect for tradition
+NARRATION: Level: advanced. 
+NARRATION: Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright with relaxed shoulders; arms extended with fluid articulation
-NARRATION: Emphasis on slow, controlled movements of shoulders, elbows, wrists, and fingers; use of brass fingernail extensions (janggay) to accentuate finger gestures
-NARRATION: Minimal hip movement except in Pakiring variant which emphasizes sideways swaying (kiring-kiring)
+NARRATION: Fluid, undulating movements of the shoulders, elbows, and wrists; use of brass fingernail extensions (janggay).
+NARRATION: Sideways swaying of the hips in the Pakiring variant.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -248,8 +247,7 @@ COUNTS: 1-2-3-4 / 1 and 2 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Janggay flutter: Delicate finger fluttering enhanced by brass fingernail extensions
-NARRATION: Shoulder wave: Smooth, rolling shoulder movements coordinating with arm gestures
+NARRATION: Kiring-kiring: Sideways swaying movement of the hips.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -264,9 +262,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Outsiders should respect cultural context and avoid inappropriate use of sacred or ceremonial elements; no specific restrictions described
-ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Correction withheld until evidence is available
 MUSIC: silence
+NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 1 and 2.
@@ -277,7 +275,7 @@ MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the dancing it fully of Pangalay.
-NARRATION: Pangalay is part of the Philippine folk dance tradition, related to the Sama-Bajau dances Umaral/Igal and influenced by pre-Islamic and Buddhist cultural concepts.
+NARRATION: The dance is a traditional Philippine folk dance with historical connections to classical Southeast Asian dance forms and martial arts.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -285,24 +283,24 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Pangalay (Philippines). Instruments: Bamboo castanets (sometimes used by Sama-Bajau), Vocal singing in Sama language. Vocal style: Folk singing in Sama language. Form: Traditional folk song form. Mood: graceful, fluid, festive. It should sound like this: The music features gentle folk vocals in the Sama language, often accompanied by bamboo castanets producing a light percussive texture, creating a rhythmic yet delicate atmosphere that complements the dance's fluid arm and hand movements. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Pangalay (Philippines). Instruments: bamboo castanets. Vocal style: Sama language folk singing. Mood: festive. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
 Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
-Listen before composing (never copy): Dayang Dayang — Gaya Band; Kiriring Pakiriring — Nur-Ainun Pangilan (Hainun)
+Listen before composing (never copy): Dayang Dayang — Hainun
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 
 ## Visual brief
 
-Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
+Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performers wear brass fingernail extensions known as janggay. The dance is performed at weddings and festive events.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'lt6pSzfAPwk', 'checked_by_vision_model': True, 'title': 'BIANCA Umali & MIGUEL Tanfelix DANCE the ‘PANGALAY’ -- a traditional dance in the Sulu Archipelago!'}
 Images: 2 licensed — BrokenSphere / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); CEphoto, Uwe Aranas / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
-Footage: MISSING
-Motifs: Close-ups of brass fingernails, Flowing arm waves, Colorful traditional costumes, Wedding celebrations, Hip swaying in Pakiring
-
+Footage: Palabuniyan Kulintang Ensemble Performances — https://archive.org/details/calauem_002369
+Motifs: Brass fingernail extensions catching the light, Fluid, wave-like arm movements, Coastal scenery of the Sulu Archipelago
+Costume notes: Performers wear brass fingernail extensions known as janggay. The dance is performed at weddings and festive events.
 
 Rules: Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen. No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe. Licensed images and footage are shown with their attribution and licence text.
 

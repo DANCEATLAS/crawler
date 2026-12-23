@@ -1,0 +1,326 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "isicathamiya-south-africa",
+ "name": "Isicathamiya",
+ "on_the_starting_line": false,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 3,
+  "one_witness": 12,
+  "missing": 14
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "held",
+   "value": "Isicathamiya",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "South Africa, Africa",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A cappella choral music featuring tight vocal harmonies, a tenor lead, and a distinct bass section, characterized by a blend of traditional Zulu polyphony and Western choral influence.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at about 117 beats a minute (or half, or double)",
+   "witnesses": [
+    "a measure of Homeless, Ladysmith Black Mambazo"
+   ],
+   "beats_a_minute": [
+    108,
+    126
+   ],
+   "measured": [
+    117.0
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "missing"
+  },
+  "counted": {
+   "state": "missing"
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Call-and-response polyphony",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "missing"
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "31bfcb7f-3d61-4f70-982d-b50f667016c8"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Voice",
+    "Banjo (rare)",
+    "Piano (rare)"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "SATB (tenor lead, falsetto soprano, alto, bass)",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 1,
+    "minor": 0,
+    "keys": {
+     "F# major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Call-and-response",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 226,
+    "middle": 226,
+    "longest": 226
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "held",
+   "value": [
+    {
+     "name": "Ladysmith Black Mambazo",
+     "musicbrainz": "c1982570-8efb-4cf7-bb5b-c9c026c0e8f4",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Brothers With Voices",
+     "musicbrainz": "0b6ac11f-3c58-4065-8af7-def7e40dfd5d",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
+  },
+  "albums": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Shaka Zulu",
+     "by": "Ladysmith Black Mambazo",
+     "year": "1987",
+     "wikidata": "Q1287477",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ezinkulu",
+     "by": "Ladysmith Black Mambazo",
+     "year": "1979",
+     "wikidata": "Q5423294",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ibhayibheli Liyindlela",
+     "by": "Ladysmith Black Mambazo",
+     "year": "1984",
+     "wikidata": "Q5984015",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ilembe",
+     "by": "Ladysmith Black Mambazo",
+     "year": "2007",
+     "wikidata": "Q5997511",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Indlela yaseZulwini",
+     "by": "Ladysmith Black Mambazo",
+     "year": "1978",
+     "wikidata": "Q6025396",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Induku Zethu",
+     "by": "Ladysmith Black Mambazo",
+     "year": "1983",
+     "wikidata": "Q6027333",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Inkazimulo",
+     "by": "Ladysmith Black Mambazo",
+     "year": "1985",
+     "wikidata": "Q16986710",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Lihl' Ixhiba Likagogo",
+     "by": "Ladysmith Black Mambazo",
+     "year": "2000",
+     "wikidata": "Q6546941",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Live at the Royal Albert Hall",
+     "by": "Ladysmith Black Mambazo",
+     "year": "1999",
+     "wikidata": "Q6656992",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Long Walk to Freedom",
+     "by": "Ladysmith Black Mambazo",
+     "year": "2006",
+     "wikidata": "Q6673356",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
+  },
+  "recordings": {
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Homeless",
+     "performer": "Ladysmith Black Mambazo",
+     "musicbrainz": "31bfcb7f-3d61-4f70-982d-b50f667016c8",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Diamonds on the Soles of Her Shoes",
+     "performer": "Paul Simon & Ladysmith Black Mambazo",
+     "musicbrainz": "49dcf98e-d743-4a37-bc2b-5d686f4ba757",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "missing"
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "South Africa, Africa",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-23"
+}

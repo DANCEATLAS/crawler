@@ -1,13 +1,89 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex ballroom holds",
+          "Lengthy instrumental sections without active movement"
+        ],
+        "counts": "Simple 8-count walks followed by 4-count turns.",
+        "duration_minutes": "15",
+        "game_version": "The 'Paseo Parade': Children take turns leading the promenade and striking a 'beauty pose' when the music changes."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid waltz turns",
+          "Long periods of standing without support"
+        ],
+        "counts": "Focus on the 1-2 binary count of the rhythmic section.",
+        "seated_version": "Perform the paseo arm movements and torso sways while seated; focus on the rhythmic hand-clapping of the merengue section.",
+        "standing_version": "Perform the paseo walk at a reduced pace; replace waltz turns with simple side-to-side steps while maintaining a light hold.",
+        "tempo_and_range": "Reduce tempo by 20%; limit the range of the promenade walk."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Formal ballroom hold (closed position) during the rhythmic section",
+      "difficulty": "intermediate",
+      "footwork": "Walking steps for the paseo; waltz-like turning steps for the merengue section",
+      "formation_and_space": "Couples circling the room (sequence dance)",
+      "hips_and_torso": "Stable and formal; no emphasized hip movement described",
+      "levels_and_jumps": "None; grounded ballroom movement",
+      "partnering": "Couples dancing together; lady is displayed during the paseo",
+      "posture": "Proper ballroom stance; upright and elegant",
+      "signature_moves": [
+        {
+          "description": "An 8-measure elegant walk circling the room to display the lady's beauty.",
+          "name": "Paseo"
+        },
+        {
+          "description": "The rhythmic section involving waltz-like turns in a proper ballroom hold.",
+          "name": "Merengue"
+        }
+      ],
+      "tempo_feel": "Elegant and slow during paseo; swifter and rhythmic during the merengue",
+      "what_to_avoid": "Avoid informal posture or lack of synchronization during the transition from paseo to the rhythmic section."
+    },
+    "music_profile": {
+      "instruments": [
+        "Piano",
+        "Bombardino",
+        "Strings",
+        "Snare drum (for roll)"
+      ],
+      "meter": "Binary",
+      "mood_keywords": [
+        "Elegant",
+        "Romantic",
+        "Festive",
+        "Sophisticated"
+      ],
+      "musical_form": "Sectional (Paseo + three themes); often includes a coda",
+      "reference_recordings": [],
+      "rhythm_pattern": "Syncopated creolized rhythms; 8-measure paseo followed by 16-measure themes",
+      "sound_description": "An orchestral or piano-led sound characterized by a formal, unmetered introductory snare roll and paseo, transitioning into a rhythmic, syncopated section often featuring a melodic brass solo.",
+      "tempo_bpm": "",
+      "vocal_style": "Instrumental (traditionally not sung)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Paseo: Elegant promenade circling the room for 8 measures",
+        "Proper Stance: Partners take a formal ballroom hold",
+        "Waltz-style turns: Executing rotational steps during the rhythmic section"
+      ],
+      "formation": "Couples in a circle for paseo; ballroom hold for turns",
+      "level_notes": "Focus on the transition from the unmetered walk to the rhythmic waltz turns.",
+      "rhythm": "Binary meter; 8-measure introduction followed by 16-measure themes"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "623339e514f83d1df696cdd284894ff7dca8e137582d0e6a92b0f499c0964ed3",
+  "fingerprint": "f630358af570cb1a9de8692ce1b6ab696c2cc1d415b4d3e562dc0cb8410cee14",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +91,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific hand gestures or fan protocols used by the ladies during the paseo? Evidence needed: https://en.wikipedia.org/wiki/Danza"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +108,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific foot placements during the 34-measure merengue section? Evidence needed: https://en.wikipedia.org/wiki/Danza"
     ]
   },
   "id": "atlas:danza-pr",
@@ -45,8 +120,27 @@
   ],
   "music_options": [],
   "name": "Danza (Puerto Rico)",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "96b98167d06453e4",
+      "next_evidence": "https://en.wikipedia.org/wiki/Danza",
+      "question": "What are the specific foot placements during the 34-measure merengue section?",
+      "source": "https://en.wikipedia.org/wiki/Danza",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source only describes them as 'waltz-like', which is insufficient for technical instruction."
+    },
+    {
+      "domain": "research",
+      "id": "b6d2a8e71e68f3bc",
+      "next_evidence": "https://en.wikipedia.org/wiki/Danza",
+      "question": "Are there specific hand gestures or fan protocols used by the ladies during the paseo?",
+      "source": "https://en.wikipedia.org/wiki/Danza",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions the lady 'displaying her beauty' but does not detail the physical vocabulary of this display."
+    }
+  ],
+  "research_file": "research_results/danza-pr.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +150,9 @@
     "session_modes": []
   },
   "slug": "danza-pr",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Danza"
+  ],
   "state": "researching",
   "video_evidence": []
 }

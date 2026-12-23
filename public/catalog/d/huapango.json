@@ -1,23 +1,29 @@
 {
  "contract": "da_dance_v1",
  "slug": "huapango",
- "name": "Huapango (Son Huasteco)",
- "state": "listed",
+ "name": "Huapango",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MX"
  ],
  "card": {
   "slug": "huapango",
-  "name": "Huapango (Son Huasteco)",
+  "name": "Huapango",
   "country": "Mexico",
+  "country_code": "MX",
+  "flag_emoji": "🇲🇽",
   "region": "Huasteca",
+  "family": "folk-circle",
   "era": "traditional",
   "tagline": "Falsetto son with platform zapateado",
   "profile": "Falsetto son with platform zapateado — Huapango (Son Huasteco) (Mexico, Huasteca). Full sourced 9-field profile in research artifact; concise schema stub pending text expansion.",
   "aliases": [
    "Huapango (Son Huasteco)",
-   "Huapango"
+   "Huapango",
+   "Son huasteco",
+   "Huapango huasteco",
+   "Cuauhpanco"
   ],
   "related": [
    "salsa",
@@ -25,11 +31,70 @@
    "lindy-hop",
    "hip-hop"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Huapango",
+   "https://www.wikidata.org/wiki/Q3089524",
+   "https://es.wikipedia.org/wiki/Huapango",
+   "https://fr.wikipedia.org/wiki/Huapango",
+   "https://it.wikipedia.org/wiki/Huapango"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Huapango",
+  "wikidata_qid": "Q3089524",
   "unesco": false,
   "hero_video_youtube_id": "yKXezL5dlxc",
   "image_significance": "Falsetto son with platform zapateado. A representative image shows a social-floor or street setting in contemporary dress — Huasteca, Mexico.",
   "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-23T17:38:42Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Huapango is a foundational pillar of Mexican folk identity, emerging from the 17th-century fusion of Spanish musical traditions—such as the fandango, seguidilla, and flamenco—with indigenous rhythmic sensibilities. Its name, rooted in the Nahuatl language, signifies its physical essence: the wooden stage (tarima) that serves as both a dance floor and a musical instrument. This tradition is most vibrantly preserved in the Huasteca region, spanning the states of Veracruz, San Luis Potosí, Hidalgo, Tamaulipas, Querétaro, and Puebla. Historically, the dance was the centerpiece of community celebrations where the 'trio huasteco' provided the soundtrack, featuring a violin for melody and two distinct guitars—the jarana huasteca and the quinta huapanguera—to drive the harmony and rhythm.\n\nTechnically, the Huapango is defined by the zapateado, a rhythmic striking of the heels against the floor. The dance is performed by couples who maintain a formal yet spirited connection. A unique structural rule governs the performance: when the musicians sing, typically in a high-pitched falsetto, the violin ceases its melody and the dancers reduce the volume of their footwork, allowing the lyrics to take center stage. These lyrics often involve improvised verses or 'décimas,' particularly in the 'arribeño' style, where singers engage in witty, competitive repartee known as 'repartées.' This interaction creates a living dialogue between the music, the voice, and the percussive feet of the dancers.\n\nDuring the 20th century, the Huapango underwent significant formalization and diversification. The mid-century saw the rise of academic folk dance groups and national competitions, most notably the National Huapango Dance Contest in San Joaquín, Querétaro, often called the 'Cathedral of Huapango.' This period solidified specific regional styles, such as the 'estilo tamaulipeco,' characterized by elegant leather or suede attire, and the 'estilo veracruzano,' which features white guayaberas and intricate lace-like embroidery. Beyond the traditional trios, the rhythm was adapted by Mariachi ensembles—who emphasized the falsetto and removed the zapateado for stage performance—and by Northern 'conjunto' groups, who introduced the accordion and saxophone to create the fast-paced huapango norteño.\n\nToday, the Huapango remains a living tradition, oscillating between its roots as a communal social dance and its status as a highly technical competitive art form. It has even crossed into the realm of classical music through José Pablo Moncayo’s 1941 symphonic masterpiece, 'Huapango,' which brought the rhythms of the Veracruz coast to international concert halls. Whether performed in a dusty village square on a simple wooden plank or on a brightly lit stage in San Joaquín, the dance continues to be a primary vehicle for cultural reclamation and regional pride across the Mexican Huasteca.",
+  "album_candidates": [
+   {
+    "title": "Anthology of Mexican Sones",
+    "artist": "Various Artists",
+    "source": "https://en.wikipedia.org/wiki/Huapango",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Mariachi_singer%2C_Chicago%2C_Illinois%2C_USA_-_20060814.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Mariachi_singer%2C_Chicago%2C_Illinois%2C_USA_-_20060814.jpg/1280px-Mariachi_singer%2C_Chicago%2C_Illinois%2C_USA_-_20060814.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2160,
+    "height": 1440,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Codo . / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMariachi_singer%2C_Chicago%2C_Illinois%2C_USA_-_20060814.jpg",
+    "description": "A mariachi singer in Chicago, Illinois, USA."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/HuapangoAcuarela.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/HuapangoAcuarela.JPG/1280px-HuapangoAcuarela.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2592,
+    "height": 3872,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHuapangoAcuarela.JPG",
+    "description": "Three musicians playing Huapango music (from Veracruz) at the Museo Nacional de Acuarela in Coyoacan, Mexico City"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/MAPElNorte101.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/MAPElNorte101.JPG/1280px-MAPElNorte101.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 6016,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMAPElNorte101.JPG",
+    "description": "Fringed leather jackets called a cueras and outfit for dancing to huapangos and sones from Tamaulipas at the El Norte, su materia, su artesania at the Museo de Arte Popular in Mexico City"
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -42,6 +107,230 @@
    "lindy-hop",
    "hip-hop"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The Huapango originated in the 17th century as an adaptation of European instruments and forms—including the fandango, malagueña, and seguidilla—to the indigenous traditions of the Mexican Huasteca. The term likely comes from the Nahuatl 'cuauhpanco' (on the wood), though some suggest it is a contraction of 'Huasteca' and 'Pango' (the Pánuco River). In the 20th century, figures like Raúl Pazzi Sequera helped transition the dance from a community social practice to a formalized stage art, leading to the creation of regional styles and national competitions.",
+   "how_it_is_danced": "Danced by men and women in couples, the primary movement is the zapateado, a series of rhythmic heel strikes. The dance's intensity is dictated by the music: during instrumental violin sections, the zapateado is vigorous and intricate; when the singing begins, the dancers soften their steps to allow the voices to be heard. The rhythm is a complex 6/8 or 3/4 sesquialtera, requiring dancers to navigate alternating duple and triple meters. In competitive regional styles, the posture is upright and elegant, with specific footwork patterns that vary by state.",
+   "music_and_instruments": "The traditional ensemble is the 'trio huasteco,' comprising a violin for the melody, a jarana huasteca (small five-stringed instrument) for harmony, and a quinta huapanguera (large five- or eight-stringed guitar) for the deep rhythmic base. The music is characterized by the use of falsetto singing and improvised verses. In other variants, such as huapango norteño, the instrumentation shifts to accordion, bajo sexto, double bass, and saxophone, while mariachi versions include trumpets and vihuela.",
+   "costume_and_setting": "The setting is traditionally a wooden platform called a tarima. Costumes vary by region: the Tamaulipas style features elegant leather or suede outfits with white floral applications and black or white boots. The Veracruz style is known for white guayaberas and hats for men, while women wear skirts with two flounces, a quexquémetl (poncho-like garment), and a petob headdress. These costumes were often formalized in the mid-20th century for stage and competition use.",
+   "occasions_and_meaning": "Huapango is performed at patron saint festivals, family celebrations, and dedicated 'encuentros' (gatherings). It serves as a vehicle for cultural identity and community storytelling, with lyrics often recounting local anecdotes or declarations of love. The National Huapango Dance Contest in San Joaquín is a major annual event where the dance is celebrated as a peak of regional heritage.",
+   "notable_figures": "Raúl Pazzi Sequera (1928-2018) was a pivotal dancer and promoter from Pánuco, Veracruz, who helped popularize the dance nationally. Guillermo Velázquez is a key figure in the 'arribeño' style. In the classical world, composer José Pablo Moncayo immortalized the rhythm in his 1941 orchestral work 'Huapango.'",
+   "regional_variants": "Major styles include the Veracruzano (known for white lace and refined steps), Tamaulipeco (leather attire and improvised lyrics), Potosino (from San Luis Potosí), Hidalguense, Queretano, and Poblano. Other musical variants include the fast-paced Huapango Norteño and the vocal-heavy Huapango de Mariachi.",
+   "lineage": "The dance descends from 17th-century Spanish folk dances like the fandango and flamenco, merged with indigenous Mexican influences. It has influenced modern Mexican genres and was even adapted by Leonard Bernstein for the song 'America' in West Side Story."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Zapateado (rhythmic heel strikes on the tarima)",
+    "Softened zapateado during vocal sections",
+    "Partnered mirroring and circling",
+    "Coordinated pauses when the violin stops"
+   ],
+   "rhythm": "Complex sesquialtera (alternating 6/8 and 3/4 meters)",
+   "formation": "Couples (man and woman)",
+   "level_notes": "Beginners focus on the basic 6/8 heel-toe rhythm before attempting the complex syncopation of the sesquialtera."
+  },
+  "claims": [
+   {
+    "text": "The name Huapango comes from the Nahuatl word for 'on top of the wood'.",
+    "source": "https://en.wikipedia.org/wiki/Huapango"
+   },
+   {
+    "text": "The traditional ensemble is a trio consisting of violin, huapanguera, and jarana.",
+    "source": "https://en.wikipedia.org/wiki/Huapango"
+   },
+   {
+    "text": "Dancers soften their steps when the musicians begin to sing.",
+    "source": "https://en.wikipedia.org/wiki/Huapango"
+   },
+   {
+    "text": "The dance is performed by men and women in pairs.",
+    "source": "https://en.wikipedia.org/wiki/Huapango"
+   },
+   {
+    "text": "The music features a mix of duple and triple meters.",
+    "source": "https://en.wikipedia.org/wiki/Huapango"
+   },
+   {
+    "text": "The Tamaulipas style is noted for leather or suede clothing.",
+    "source": "https://es.wikipedia.org/wiki/Huapango"
+   },
+   {
+    "text": "San Joaquín is considered the 'cathedral' of the dance.",
+    "source": "https://es.wikipedia.org/wiki/Huapango"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Mariachi singer, Chicago, Illinois, USA - 20060814.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Mariachi_singer%2C_Chicago%2C_Illinois%2C_USA_-_20060814.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Mariachi_singer%2C_Chicago%2C_Illinois%2C_USA_-_20060814.jpg/1280px-Mariachi_singer%2C_Chicago%2C_Illinois%2C_USA_-_20060814.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2160,
+    "height": 1440,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Codo .",
+    "description": "A mariachi singer in Chicago, Illinois, USA.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMariachi_singer%2C_Chicago%2C_Illinois%2C_USA_-_20060814.jpg",
+    "attribution": "Codo . / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:HuapangoAcuarela.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/HuapangoAcuarela.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/HuapangoAcuarela.JPG/1280px-HuapangoAcuarela.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2592,
+    "height": 3872,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "AlejandroLinaresGarcia",
+    "description": "Three musicians playing Huapango music (from Veracruz) at the Museo Nacional de Acuarela in Coyoacan, Mexico City",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHuapangoAcuarela.JPG",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:MAPElNorte101.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/MAPElNorte101.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/MAPElNorte101.JPG/1280px-MAPElNorte101.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 6016,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "AlejandroLinaresGarcia",
+    "description": "Fringed leather jackets called a cueras and outfit for dancing to huapangos and sones from Tamaulipas at the El Norte, su materia, su artesania at the Museo de Arte Popular in Mexico City",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMAPElNorte101.JPG",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Specific step-by-step footwork counts for teaching are not detailed in the sources.",
+   "Specific safety 'what to avoid' beyond the musical softening is not explicitly stated."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "120-180",
+   "meter": "6/8 and 3/4",
+   "rhythm_pattern": "Sesquialtera (alternating duple and triple feel)",
+   "instruments": [
+    "Violin",
+    "Jarana huasteca",
+    "Quinta huapanguera"
+   ],
+   "vocal_style": "Falsetto, often in duet or alternating verses",
+   "musical_form": "Instrumental introductions and interludes (violin) alternating with sung verses (coplas)",
+   "mood_keywords": [
+    "energetic",
+    "festive",
+    "rhythmic",
+    "witty"
+   ],
+   "reference_recordings": [
+    {
+     "title": "El Querreque",
+     "artist": "Various Trio Huastecos"
+    },
+    {
+     "title": "Huapango",
+     "artist": "José Pablo Moncayo"
+    }
+   ],
+   "sound_description": "A bright, driving sound dominated by the agile, often improvised melody of a violin, supported by the percussive strumming of the jarana and the deep, resonant thrum of the huapanguera. The texture is punctuated by high-pitched falsetto vocals and the sharp, rhythmic clatter of feet on wood."
+  },
+  "movement_profile": {
+   "posture": "Upright, elegant, and formal, with the torso remaining relatively stable while the legs perform rapid movements.",
+   "footwork": "Intricate zapateado involving the heels (talones) hitting the floor to provide a percussive layer to the music.",
+   "arms_and_hands": "Often held at the sides or used to subtly manage the skirt (women) or held behind the back or at the waist (men), depending on regional style.",
+   "hips_and_torso": "Stable and controlled; the energy is concentrated from the knees down.",
+   "formation_and_space": "Couples dancing in a designated space, often centered on a small wooden tarima.",
+   "partnering": "Partners face each other, mirroring steps and occasionally circling, but maintaining a respectful distance.",
+   "tempo_feel": "Fast and driving, but with a distinct 'softening' or 'lightening' of the steps during vocal passages.",
+   "signature_moves": [
+    {
+     "name": "Zapateado",
+     "description": "Rapid, rhythmic striking of the heels against the wooden platform."
+    }
+   ],
+   "levels_and_jumps": "Primarily low to the ground to maintain contact with the resonant tarima.",
+   "difficulty": "advanced",
+   "what_to_avoid": "Avoid heavy stomping during the vocal sections; the dance must 'soften' to respect the singers."
+  },
+  "episode_brief": {
+   "title_hook": "The Wood that Sings",
+   "logline": "Discover how a simple wooden plank becomes a percussion instrument in the high-speed, falsetto-driven world of the Mexican Huapango.",
+   "beats": [
+    "A close-up of a craftsman finishing a wooden tarima in the Huasteca heat.",
+    "The first strike of a heel: explaining the Nahuatl origin of 'Cuauhpanco'.",
+    "The Trio Huasteco tunes up: introducing the violin, jarana, and huapanguera.",
+    "The 'Softening': a scene showing dancers quieting their feet the moment the falsetto begins.",
+    "The Duel: two singers engage in a witty 'repartée' through improvised verse.",
+    "Regional Showcase: a montage of the leather-clad Tamaulipas style vs. the white lace of Veracruz.",
+    "The Cathedral: the high-stakes atmosphere of the San Joaquín national competition."
+   ],
+   "lesson_ladder": [],
+   "visual_motifs": [
+    "Dust rising from the edges of a wooden tarima",
+    "The blurred motion of black leather boots",
+    "Extreme close-up of violin strings vibrating",
+    "The intricate embroidery of a Veracruzano quexquémetl"
+   ],
+   "instructor_persona": "",
+   "music_cue": "Start with a solo violin introduction of 'El Querreque', building into the full trio with zapateado."
+  },
+  "connections": [
+   {
+    "name": "Fandango",
+    "relation": "parent",
+    "note": "The Spanish fandango is a primary ancestor of the Huapango's structure and festive context."
+   },
+   {
+    "name": "Son Huasteco",
+    "relation": "variant",
+    "note": "Often used interchangeably, though Son Huasteco specifically refers to the musical style."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-23T17:38:42Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
+  "via": {
+   "signature_moves": "performance"
+  }
  },
  "performances": [
   {
@@ -96,6 +385,15 @@
    }
   }
  ],
- "fingerprint": "7e7ac6bb417ed5af",
- "updated": "2026-11-28"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/huapango.json"
+ },
+ "fingerprint": "042c1391f69f5d60",
+ "updated": "2026-12-23"
 }

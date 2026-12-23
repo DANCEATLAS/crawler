@@ -1,13 +1,98 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy embroidery",
+          "Complex satirical characters"
+        ],
+        "counts": "1-2, 1-2-3 (stop and shimmy)",
+        "duration_minutes": "15",
+        "game_version": "A 'weaving' relay where children must mimic the spinning motion while walking to a finish line."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Heavy headwear",
+          "Long-distance walking",
+          "Rapid shoulder shimmies"
+        ],
+        "counts": "Simple 1-2 marching counts.",
+        "seated_version": "Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm.",
+        "standing_version": "Slow-paced marching without the heavy weight of the full costume; use a lightweight stick instead of a heavy kapu.",
+        "tempo_and_range": "Reduce tempo by 20%; limit shoulder movement range to avoid neck strain."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands hold the kapu (distaff); arms move in a circular or pulling motion to mimic spinning wool.",
+      "difficulty": "intermediate",
+      "footwork": "Rhythmic marching steps, often with a slight bounce or lift on the beat.",
+      "formation_and_space": "Linear blocks or columns that move through city streets; dancers maintain tight spacing.",
+      "hips_and_torso": "The torso remains mostly stable while the shoulders perform frequent, repeated shimmies.",
+      "levels_and_jumps": "Low levels; no jumps; focus is on the horizontal procession.",
+      "partnering": "None; dancers perform in unison within their gender blocks.",
+      "posture": "Upright and proud, slightly stiff to support the weight of the chest piece and hat.",
+      "signature_moves": [
+        {
+          "description": "The circular motion of the hands mimicking the twisting of wool onto a spindle.",
+          "name": "El Hilado"
+        },
+        {
+          "description": "The rapid, rhythmic forward-and-back movement of the shoulders.",
+          "name": "Hombreo"
+        }
+      ],
+      "tempo_feel": "Deliberate and grounded, matching the heavy brass instrumentation.",
+      "what_to_avoid": "Avoid leaning forward; the rectangular hat must remain level. Do not drop the kapu."
+    },
+    "music_profile": {
+      "instruments": [
+        "Trumpets",
+        "Trombones",
+        "Tubas",
+        "Bombo (bass drum)",
+        "Snare drum",
+        "Cymbals"
+      ],
+      "meter": "2/4 or 6/8",
+      "mood_keywords": [
+        "festive",
+        "stately",
+        "rhythmic",
+        "triumphant"
+      ],
+      "musical_form": "Binary or Ternary repetitive sections for long-distance procession",
+      "reference_recordings": [
+        {
+          "artist": "Banda Intercontinental Poopó",
+          "title": "Kullawada Tradicional"
+        }
+      ],
+      "rhythm_pattern": "Constant, driving eighth-note pulse typical of Andean brass bands",
+      "sound_description": "A powerful, brass-heavy sound with a dominant bass drum pulse. The melodies are often pentatonic or minor-key but played with high energy and bright timbres.",
+      "tempo_bpm": "90-110",
+      "vocal_style": "Instrumental-focused; occasional group shouts or chants"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Processional walking step in time with the brass band",
+        "Rhythmic shoulder shimmy (moving shoulders forward and back)",
+        "Spinning motion with the kapu (distaff) held in the hands",
+        "Side-to-side swaying while maintaining the block formation"
+      ],
+      "formation": "Gender-segregated blocks (columns of men and columns of women)",
+      "level_notes": "The difficulty lies in maintaining the weight of the ornate costume while performing continuous shoulder movements.",
+      "rhythm": "Steady 2/4 or 6/8 festive pulse"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b80c302fe351ee71513198535adc3ddaa05f1e6e9de0dd7820a99205b71c6254",
+  "fingerprint": "07ea033b3d555733f13d9c78f6e2c2219fe89a0a97ac297b208ecd8868bfc0a0",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +100,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific 'weaving' patterns formed by the blocks of dancers (e.g., crossing lines) that mimic textile structures? Evidence needed: https://en.wikipedia.org/wiki/Kullawada"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +117,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork counts for the 'entrada' versus the 'estacionaria' (stationary) phase of the dance? Evidence needed: https://es.wikipedia.org/wiki/Kullawada"
     ]
   },
   "id": "atlas:kullawada",
@@ -45,8 +129,27 @@
   ],
   "music_options": [],
   "name": "Kullawada",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "821791e7ff00b058",
+      "next_evidence": "https://es.wikipedia.org/wiki/Kullawada",
+      "question": "What are the specific footwork counts for the 'entrada' versus the 'estacionaria' (stationary) phase of the dance?",
+      "source": "https://es.wikipedia.org/wiki/Kullawada",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources describe 'marching' but not the specific syncopation or weight shifts needed for interactive teaching."
+    },
+    {
+      "domain": "research",
+      "id": "657de288dda10317",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kullawada",
+      "question": "Are there specific 'weaving' patterns formed by the blocks of dancers (e.g., crossing lines) that mimic textile structures?",
+      "source": "https://en.wikipedia.org/wiki/Kullawada",
+      "status": "candidate_unreviewed",
+      "why_needed": "Choreographic formations are mentioned as 'blocks' but spatial paths mimicking weaving would be a key teaching element."
+    }
+  ],
+  "research_file": "research_results/kullawada.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +159,12 @@
     "session_modes": []
   },
   "slug": "kullawada",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kullawada",
+    "https://www.wikidata.org/wiki/Q3200329",
+    "https://es.wikipedia.org/wiki/Kullawada",
+    "https://fr.wikipedia.org/wiki/Kullawa"
+  ],
   "state": "researching",
   "video_evidence": []
 }

@@ -4,7 +4,6 @@
  "name": "Irish stepdance",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
- "same_as": "irish-step-dance",
  "countries": [
   "IE"
  ],
@@ -377,6 +376,109 @@
  },
  "lessons": [
   {
+   "youtube_id": "KV4ZH0meh10",
+   "url": "https://www.youtube.com/watch?v=KV4ZH0meh10",
+   "title": "How to Do a Rock Move | Irish Step Dancing",
+   "channel": "Howcast",
+   "analysed_on": "2026-12-23",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "and-1-and-2-and-3",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "The teacher introduces the rock move and its purpose."
+    },
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "context",
+     "note": "The teacher explains the importance of using support when learning the move."
+    },
+    {
+     "t": "0:33",
+     "seconds": 33,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the steps of the rock move."
+    },
+    {
+     "t": "1:06",
+     "seconds": 66,
+     "segment": "full_demo",
+     "note": "The teacher shows the move in real-time."
+    },
+    {
+     "t": "1:46",
+     "seconds": 106,
+     "segment": "slow_practice",
+     "note": "The teacher demonstrates the move in slow motion."
+    },
+    {
+     "t": "2:02",
+     "seconds": 122,
+     "segment": "other",
+     "note": "The teacher explains how to switch sides and repeat the move."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Rock move",
+     "counts": "and-1-and-2-and-3",
+     "description": "A series of three rocking movements on the side of the ankle."
+    }
+   ],
+   "cues": [
+    "front-back-front",
+    "rocking front-back-front"
+   ],
+   "images": [
+    "rolling over on the side or lateral part of the ankle"
+   ],
+   "common_mistakes": [
+    "feet, knees, and ankles not held tightly together"
+   ],
+   "safety": [
+    "hold onto another person, a bar, a tabletop, or a counter for support"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions while a second dancer demonstrates the movements. She emphasizes safety and proper technique throughout the lesson.",
+   "distinctive_method": "The teacher uses a second dancer to demonstrate the movements while she provides verbal instructions, allowing for a clear view of the steps from different angles.",
+   "what_works": [
+    "clear verbal explanations",
+    "demonstration by a second dancer",
+    "slow-motion breakdown"
+   ],
+   "what_hinders": [
+    "lack of music to practice with"
+   ],
+   "evidence": [
+    {
+     "start_s": 33,
+     "end_s": 43,
+     "topic": "movement",
+     "observation": "The teacher explains the initiation of the rock step while the demonstrator performs it.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 130,
+     "end_s": 140,
+     "topic": "movement",
+     "observation": "The teacher explains the side view of the rock step while the demonstrator performs it.",
+     "viewpoint": "side",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "oWDxLxFFpZY",
    "url": "https://www.youtube.com/watch?v=oWDxLxFFpZY",
    "title": "How to Do a Beginner Routine | Irish Step Dancing",
@@ -505,6 +607,6 @@
   "polished": false,
   "file": "episodes/step-dance-ireland.json"
  },
- "fingerprint": "00fbdd84be8e1bfd",
+ "fingerprint": "5d6e7ca6c32493ce",
  "updated": "2026-12-23"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "festejo",
  "name": "Festejo",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PE"
@@ -11,9 +11,19 @@
   "slug": "festejo",
   "name": "Festejo",
   "country": "Peru",
+  "country_code": "PE",
+  "flag_emoji": "🇵🇪",
   "region": "Afro-Peruvian central coast",
+  "family": "african-diaspora",
   "era": "documented 19th c.; revived mid-20th c.",
-  "profile": "Afro-Peruvian festive music-and-dance developed by enslaved West Africans; no musical example predates 1800 and the modern form is a mid-20th-c. reconstruction — original choreography largely lost by ~1900, standardized from 1949 with revival by José Durand, Porfirio Vásquez and Nicomedes & Victoria Santa Cruz. Dual music+dance.",
+  "tagline": "The rhythmic heart of Afro-Peruvian identity driven by the cajón and quijada.",
+  "profile": "Festejo is a vibrant Afro-Peruvian dance and music genre from the central coast, specifically Lima, Cañete, and Chincha. Characterized by its 6/8 polyrhythmic drive, the dance features agile hip movements, small jumps, and playful displacements that mirror the percussion of the cajón and quijada. While its roots trace back to the 17th century and 19th-century lyrics exist, the modern form was reconstructed during a mid-20th-century cultural revival led by the Santa Cruz and Vásquez families. It serves as a powerful expression of Black Peruvian resistance, joy, and cultural heritage, often performed at festivals like the Black Art Festival of Cañete.",
+  "insight": "By the early 1900s, festejo's original choreography was almost entirely lost; the high-energy steps seen today were standardized in 1949 at the Peruvian Folk Music and Dance School.",
+  "aliases": [
+   "festejo afroperuano",
+   "musica negra",
+   "Afro-Peruvian festejo"
+  ],
   "related": [
    "marinera",
    "cachua",
@@ -21,6 +31,14 @@
    "thirra",
    "apu-inka"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Festejo",
+   "https://www.wikidata.org/wiki/Q5445668",
+   "https://es.wikipedia.org/wiki/Festejo",
+   "https://fr.wikipedia.org/wiki/Festejo",
+   "https://it.wikipedia.org/wiki/Festejo"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Festejo",
   "wikidata_qid": "Q5445668",
   "unesco": false,
   "hero_video_youtube_id": "PK2TbtquNr4",
@@ -30,8 +48,24 @@
    "captions": [],
    "curated_at": null
   },
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-23T17:38:05Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The festejo is the representative dance of the Black criollo population of the Peruvian coast, primarily rooted in the regions of Lima and Ica. While some theories suggest the dance originated in Lima as early as the mid-17th century, no musical evidence exists to confirm its form prior to 1800. Instead, the genre as it is known today emerged from 19th-century lyrical traditions and was significantly reshaped during a mid-20th-century cultural revival. This movement, led by intellectuals and artists like Victoria and Nicomedes Santa Cruz, aimed to restore African heritage in Peru by reinterpreting historically disempowered traditions. In 1949, Porfirio Vásquez began generating a standardized choreography at the Peruvian Folk Music and Dance School to replace the original movements that musicologist William Tompkins noted had been almost completely lost by the turn of the century.\n\nTechnically, the dance is defined by its high energy and rhythmic precision. Dancers typically perform on the tips of their toes, executing small jumps and quick turns while maintaining a constant dialogue with the percussion. The movement is characterized by 'contoneos de cadera' (hip swaying) and pelvic-ventral motions that are mirrored in the arms. For women, the manipulation of colorful skirts or polleras is a central expressive element. The dance often alternates between stationary steps and dynamic displacements, functioning as a courtship ritual filled with vigor and youth. While it may have originally been a solo male dance featuring acrobatic contortions, modern festejo is frequently performed by couples or groups in both social and staged settings.\n\nMusic is the core of the festejo, built upon a 6/8 meter that emphasizes complex polyrhythms. The primary instruments are the cajón (a wooden box drum), the quijada de burro (the jawbone of a donkey with rattling teeth), and the cajita (a small wooden box played with a stick). These are complemented by acoustic guitar and choral singing, often featuring a 'fuga' or call-and-response section. In recent decades, instruments like congas and bongos have been added to enhance the rhythmic texture for stage performances. The lyrics frequently celebrate the emancipation of slaves or recount the historical struggles and daily life of Afro-Peruvian communities, such as the famous song 'Compadre Nicolas' which speaks of the news of abolition.\n\nCostumes for the festejo are inspired by the 19th-century watercolors of Pancho Fierro, reflecting the attire of African descendants during the late Vice-royalty and early Republic eras. Men wear wide-sleeved shirts, vests, and trousers with lace or ruffles at the ankles, often tied with a sash at the waist. Women wear headscarves, colorful dresses or skirts with long white petticoats (fustanes), and often perform barefoot. Since the 1970s, a 'valentina style' has also become popular for women, featuring colorful bras and shorter skirts. Today, the dance remains a living tradition, most vibrantly practiced in San Luis de Cañete and the El Carmen District of Chincha, where it continues to evolve through global influences while remaining a cornerstone of Afro-Peruvian pride.",
+  "album_candidates": [
+   {
+    "title": "Black Rhythms of Peru",
+    "artist": "Various (Heidi Feldman collection)",
+    "source": "https://en.wikipedia.org/wiki/Festejo",
+    "verified": false
+   }
+  ],
+  "publish_gate": "publish",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -44,6 +78,229 @@
    "kantu",
    "thirra",
    "apu-inka"
+  ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Rooted in the 17th-century arrival of enslaved people from Congo, Angola, and Mozambique, festejo developed in coastal urban centers like Lima. While 19th-century lyrics are documented, the modern performance style was consolidated after 1949 to prevent the total disappearance of the tradition.",
+   "how_it_is_danced": "Dancers move on their toes with small jumps and quick turns. The choreography involves agile pelvic-ventral movements and hip swaying, with arm gestures following the rhythm. It alternates between stationary improvisation and playful displacements across the floor.",
+   "music_and_instruments": "The rhythm is a 6/8 meter driven by the cajón, quijada de burro (donkey jawbone), and cajita. Acoustic guitar provides melodic support, while congas and bongos are often added in modern staged versions to increase rhythmic complexity.",
+   "costume_and_setting": "Inspired by 19th-century imagery, men wear wide-sleeved shirts and trousers with ankle ruffles. Women wear headscarves and colorful skirts with white petticoats. Performances occur at social gatherings and festivals, notably in Cañete and Chincha.",
+   "occasions_and_meaning": "Festejo celebrates Afro-Peruvian identity, emancipation, and cultural resilience. It is often performed as a courtship dance, characterized by themes of virility, youth, and fertility, and is a staple of the Festival de Arte Negro.",
+   "notable_figures": "Key figures in the mid-20th century revival include José Durand, Porfirio Vásquez, Victoria Santa Cruz, Nicomedes Santa Cruz, and Ronaldo Campos. Composers like Caitro Soto and Pepe Villalobos also shaped the modern repertoire.",
+   "regional_variants": "The most traditional forms are preserved in San Luis de Cañete and El Carmen (Chincha). A specific 'valentina style' for women, featuring distinct costumes, emerged in the 1970s.",
+   "lineage": "Festejo is a core genre of 'música criolla' and Afro-Peruvian music, sharing roots with landó and zamacueca. It has influenced modern Peruvian pop and continues to adapt through globalization."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Small jumps on the tips of the toes",
+    "Pelvic-ventral swaying (contoneos de cadera)",
+    "Quick turns while maintaining rhythmic footwork",
+    "Playful displacements (moving across the floor)",
+    "Skirt manipulation (for women) or arm mirroring of hip motion"
+   ],
+   "rhythm": "6/8 or 12/8 polyrhythmic meter",
+   "formation": "Pairs, solo, or groups",
+   "level_notes": "Focus on the connection between the cajón strike and the hip movement."
+  },
+  "claims": [
+   {
+    "text": "The original choreography was largely lost by the early 20th century.",
+    "source": "https://en.wikipedia.org/wiki/Festejo"
+   },
+   {
+    "text": "Standardized choreography began to be developed in 1949.",
+    "source": "https://en.wikipedia.org/wiki/Festejo"
+   },
+   {
+    "text": "The dance involves small jumps on the tips of the toes.",
+    "source": "https://en.wikipedia.org/wiki/Festejo"
+   },
+   {
+    "text": "The music is based on a 6/8 rhythm.",
+    "source": "https://fr.wikipedia.org/wiki/Festejo"
+   },
+   {
+    "text": "The quijada de burro is a key instrument used to emphasize the rhythm.",
+    "source": "https://fr.wikipedia.org/wiki/Festejo"
+   },
+   {
+    "text": "The dance is currently performed in its traditional form in San Luis de Cañete and El Carmen.",
+    "source": "https://en.wikipedia.org/wiki/Festejo"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific BPM ranges are not provided in the sources.",
+   "Detailed 'what to avoid' for safety or cultural reasons is not explicitly listed."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "6/8",
+   "rhythm_pattern": "Polyrhythmic with repeated passes after four or eight measures",
+   "instruments": [
+    "cajón",
+    "quijada de burro",
+    "cajita",
+    "guitar",
+    "congas",
+    "bongo"
+   ],
+   "vocal_style": "Choral call-and-response (fuga)",
+   "musical_form": "Strophic with a choral refrain and a final 'fuga' section",
+   "mood_keywords": [
+    "energetic",
+    "festive",
+    "erotic",
+    "joyful",
+    "vigorous"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Compadre Nicolas",
+     "artist": "not described in sources"
+    },
+    {
+     "title": "Festejo congorito",
+     "artist": "Los Trovadores del Perú"
+    }
+   ],
+   "sound_description": "A driving 6/8 percussion-heavy sound dominated by the woody thud of the cajón and the sharp rattle of the quijada, layered with melodic acoustic guitar and festive choral vocals."
+  },
+  "movement_profile": {
+   "posture": "Agile and dynamic, often on the tips of the toes",
+   "footwork": "Small jumps and quick turns; alternating between in-place steps and displacements",
+   "arms_and_hands": "Arms mirror the movements of the hips; women manipulate their skirts (polleras)",
+   "hips_and_torso": "Prominent pelvic-ventral movements and hip swaying (contoneos)",
+   "formation_and_space": "Pairs or solo; involves playful displacements across the dance floor",
+   "partnering": "Courtship-based; dancers interact with themes of virility and attraction",
+   "tempo_feel": "High energy and celebratory",
+   "signature_moves": [
+    {
+     "name": "Contoneos de cadera",
+     "description": "Rhythmic swaying of the hips synchronized with the percussion"
+    },
+    {
+     "name": "Valentina style",
+     "description": "A modern female style characterized by specific colorful costumes and expressive movements"
+    }
+   ],
+   "levels_and_jumps": "Frequent small jumps on the toes",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Rhythm of Resistance",
+   "logline": "Discover how a nearly lost dance was reconstructed to become the vibrant heartbeat of Afro-Peruvian identity.",
+   "beats": [
+    "The sound of the quijada (jawbone) rattling in a crowded Lima plaza",
+    "Archival footage or imagery of Pancho Fierro's 19th-century watercolors",
+    "The 1949 standardization at the National School of Folklore",
+    "A masterclass in the 'contoneos' hip movement in Chincha",
+    "The crowning of 'Miss Festejo' at the Black Art Festival in Cañete",
+    "A modern fusion performance showing global influences on the 6/8 rhythm"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the 6/8 basic pulse",
+     "drills": [
+      "Clapping the basic 6/8 pattern of the cajón",
+      "Small rhythmic bounces on the balls of the feet",
+      "Basic hip swaying in time with the quijada rattle"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Coordinate hips and displacements",
+     "drills": [
+      "Walking displacements while maintaining hip motion",
+      "Executing a quick turn on the toes without losing the beat",
+      "Coordinating arm movements to mirror the pelvic sway"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Improvisation and performance",
+     "drills": [
+      "Solo improvisational 'contortions' in the center of a circle",
+      "Courtship dialogue with a partner using skirt/arm gestures",
+      "Executing the 'fuga' section with high-speed footwork"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The wooden texture of the cajón",
+    "Swirling colorful skirts (polleras)",
+    "The white teeth of the quijada de burro",
+    "Bare feet on coastal sand or wooden floors"
+   ],
+   "instructor_persona": "A charismatic Afro-Peruvian 'maestro' from Chincha who emphasizes the connection between the drum and the soul.",
+   "music_cue": "A sudden transition from a solo cajón intro to a full choral 'fuga' with driving 6/8 percussion."
+  },
+  "connections": [
+   {
+    "name": "Landó",
+    "relation": "sibling",
+    "note": "Both are core Afro-Peruvian genres revived in the mid-20th century."
+   },
+   {
+    "name": "Zamacueca",
+    "relation": "influence",
+    "note": "Festejo shares historical roots and rhythmic elements with the older zamacueca."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Focus on arm movements mirroring the hip rhythm and rhythmic clapping or tapping of the feet while seated.",
+    "standing_version": "Reduced range of hip motion; avoid jumps on the toes to protect balance and ankles.",
+    "tempo_and_range": "Slower tempo; smaller displacements.",
+    "counts": "Simple 1-2-3, 4-5-6 counts.",
+    "avoid": [
+     "Jumps",
+     "Rapid turns",
+     "Extreme pelvic tilts"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' game where children mimic the 'contoneos' and animal-like agility of the dancers.",
+    "duration_minutes": "15",
+    "counts": "6-count phrases",
+    "avoid": [
+     "Overly suggestive movements",
+     "Complex polyrhythms"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-23T17:38:05Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
   ]
  },
  "performances": [
@@ -92,6 +349,15 @@
    }
   }
  ],
- "fingerprint": "b9b861b9af6502bf",
- "updated": "2026-11-26"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/festejo.json"
+ },
+ "fingerprint": "435c2b5b75ad52f8",
+ "updated": "2026-12-23"
 }

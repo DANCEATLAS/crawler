@@ -1,0 +1,476 @@
+{
+ "contract": "da_dance_v1",
+ "slug": "hora-romania",
+ "name": "Hora",
+ "state": "building",
+ "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "hora-dance",
+ "countries": [
+  "RO"
+ ],
+ "card": {
+  "slug": "hora-romania",
+  "name": "Hora",
+  "country": "Romania",
+  "country_code": "RO",
+  "region": "Europe",
+  "family": "folk-circle",
+  "flag_emoji": "🇷🇴",
+  "era": "Ancient origins; modern forms documented from the 19th century",
+  "tagline": "Southeast Europe's circle dance of community and shared pulse.",
+  "profile": "The hora is a traditional circle dance widespread across Southeast Europe, including Romania, Moldova, Bulgaria, North Macedonia, and Greece, as well as among Ashkenazi, Sephardic, and Roma communities. Dancers link hands or arms to form a closed or open circle, stepping forward and backward as the circle rotates. Traditionally performed at rural weddings, village festivals, and national holidays, it brings entire communities together in a shared movement pattern. Music for the hora relies on folk instruments such as the violin, cymbalom, accordion, pan pipes, and brass, creating an energetic and rhythmic atmosphere.",
+  "insight": "In 1859, the composition 'Hora Unirii' transformed the rural circle dance into a patriotic hymn uniting Wallachia and Moldavia.",
+  "aliases": [
+   "horă",
+   "horo",
+   "oro",
+   "horah",
+   "Hora Mare"
+  ],
+  "related": [
+   "Kolo",
+   "Khorovod",
+   "Perinița",
+   "Syrtos",
+   "Tresenica",
+   "Horon"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hora_(dance)",
+   "https://www.wikidata.org/wiki/Q653485",
+   "https://es.wikipedia.org/wiki/Hora_(baile)",
+   "https://fr.wikipedia.org/wiki/Hora_(danse)",
+   "https://de.wikipedia.org/wiki/Horo_(Tanz)",
+   "https://archive.org/details/lunariodeunsiglo00su"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hora_(dance)",
+  "wikidata_qid": "Q653485",
+  "unesco": false,
+  "hero_video_youtube_id": "kU11n-JbIgQ",
+  "tier": "content_ready",
+  "publish_gate": "publish",
+  "_is_sacred": false,
+  "is_sacred": false,
+  "updated_at": "2026-12-23",
+  "origin": "pipeline",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-23T17:21:15Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The hora represents one of the most enduring circle dance traditions across Southeast Europe, with deep historical roots derived etymologically from the Ancient Greek khorós. Practised across Romania, Moldova, Bulgaria (horo), North Macedonia (oro), Greece, Turkey (horon), and within Ashkenazi Jewish, Sephardic Jewish, and Roma communities, the dance serves as a powerful instrument of social cohesion. In Romanian and Moldovan tradition, the closed or open circle usually moves counterclockwise or clockwise, drawing villagers and festival attendees into a single continuous chain.\n\nHistorically, the hora functioned as both social entertainment and a symbol of collective identity. In 1859, when Wallachia and Moldavia united to form the Principality of Romania, the 'Hora Unirii' ('Hora of the Union') became an influential patriotic song and national symbol. Decades later, during the 2006/2007 New Year's Eve celebration marking Romania and Bulgaria's accession to the European Union, dancers gathered on the boulevards of Bucharest to perform the 'Hora Bucuriei' ('Hora of Joy') to the tune of Ode to Joy.\n\nMusically, the hora is driven by traditional Balkan and klezmer instrumental ensembles. Typical instrumentation includes the cymbalom, accordion, violin, viola, double bass, saxophone, trumpet, and pan pipes. In Bulgarian horo variations, step combinations range from simple three-step patterns to complex multi-step sequences, where the leader at the right end of the line directs spiral or serpentine formations across the dance floor. In Jewish klezmer traditions, the triple-meter horah or zhok often serves as a slow prelude leading into upbeat duple-meter dances like the freylekh or bulgar.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Hora_din_Dealul_Spirei%2C_1857.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Hora_din_Dealul_Spirei%2C_1857.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 650,
+    "height": 429,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHora_din_Dealul_Spirei%2C_1857.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Tanec_folk_ensemble_Macedonia_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/af/Tanec_folk_ensemble_Macedonia_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 845,
+    "height": 634,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Chajeshukarie (talk) / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATanec_folk_ensemble_Macedonia_1.jpg",
+    "description": "Tanec (Танец) the award winning folklore ensemble from Skopje, Republic of Macedonia. author Chajeshukarie 13:34, 27 March 2007 (UTC)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jan_Mrkvi%C4%8Dka-Shopsko_horo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jan_Mrkvi%C4%8Dka-Shopsko_horo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 600,
+    "height": 405,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Ivan Mrkvička / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJan_Mrkvi%C4%8Dka-Shopsko_horo.jpg",
+    "description": "Ivan Mrkvicka. \"Shoppe dance\"."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Prilep-f%C3%AAte_1919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Prilep-f%C3%AAte_1919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1074,
+    "height": 680,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Auteur anonyme - éditeur inidentifiable / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APrilep-f%C3%AAte_1919.jpg",
+    "description": "Fête à Prilep (Macédoine) avant 1919"
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-11-08T17:22:21Z",
+   "soft_fail": [
+    "named"
+   ]
+  },
+  "tutorials": [
+   {
+    "youtube_id": "dKZX8kuuiL8",
+    "title": "Hora Chadera - IFD Israeli folk dancing for beginners",
+    "channel": "Gadi Bitton - גדי ביטון",
+    "level": "beginner",
+    "lesson_status": "in_review"
+   }
+  ],
+  "related_slugs": [
+   "kolo",
+   "khorovod",
+   "perinia",
+   "syrtos",
+   "tresenica",
+   "pontic-greek-folk-dance"
+  ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Etymologically derived from the Ancient Greek khorós (meaning dance or circle), the dance carries deep historical presence throughout Southeastern Europe. It evolved across centuries in agrarian communities as a primary form of communal celebration. In 1859, 'Hora Unirii' marked the historic union of Wallachia and Moldavia, embedding the dance into Romanian national consciousness. In the 1920s, choreographer Baruch Agadati adapted Romanian hora traditions into 'Hora Agadati', which helped establish the horah as a foundational element of modern Israeli folk dance.",
+   "how_it_is_danced": "Dancers form a closed or open circle, holding hands or interlocking arms at shoulder height. In standard Romanian variants, participants move in a continuous sequence consisting of three steps forward and one step back, driving the circle in a counterclockwise or clockwise direction. Bulgarian and Macedonian variants introduce diverse step counts ranging from three to eight steps forward and one to six steps back, often led by a designated leader who winds the line into tight spirals or serpentine paths.",
+   "music_and_instruments": "Accompaniment is provided by live instrumental ensembles featuring the cymbalom, accordion, violin, viola, double bass, saxophone, trumpet, and pan pipes. Musicians frequently play continuous melodies that transition seamlessly over 10 to 15 minutes, allowing dancers to sustain their momentum throughout large public gatherings.",
+   "costume_and_setting": "The dance is performed in open village squares, community halls, urban boulevards, and wedding reception venues. Participants wear traditional regional folk attire during cultural festivals, or contemporary formal wear during family celebrations such as weddings and b'nai mitzvah.",
+   "occasions_and_meaning": "The hora marks major life transitions and civic events, including weddings, christenings, name-days, national holidays, and New Year's celebrations. It signifies unity, equality, and mutual support within the community, bringing together individuals of all ages into a shared physical chain.",
+   "notable_figures": "Early 20th-century filmmakers the Manaki brothers captured historic Aromanian hora circles in the Pindus region. Choreographer Baruch Agadati and composer Uriya Boskovitz were instrumental in adapting Moldavian and Romanian hora melodies into early 20th-century Israeli folk dance traditions.",
+   "regional_variants": "Regional forms include the Romanian Hora Mare and Perinița, the Bulgarian Pravo Horo and Gankino Horo, the Macedonian Teshkoto and Kopatchkata (an all-male belt-hold dance from Dramche), the Turkish Horon along the Black Sea coast, and the Jewish Klezmer and Diasporic horah.",
+   "lineage": "Traces its lineage to ancient Greek round dances (khorós/khoreía) and shared Balkan circle dance traditions. It stands alongside related South Slavic round dances such as the Serbian and Croatian kolo."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Step right foot forward diagonally to the left.",
+    "Step left foot forward to follow the right foot.",
+    "Step right foot forward once more.",
+    "Step left foot back to complete the sequence."
+   ],
+   "rhythm": "Duple or triple meter depending on regional variation; frequently steady duple time in Romanian folk variants.",
+   "formation": "Closed circle or open winding line holding hands or interlocking arms.",
+   "level_notes": "Accessible to beginners in simple three-step form; advanced regional variations involve complex syncopations and fast footwork."
+  },
+  "claims": [
+   {
+    "text": "Hora is a traditional circle dance performed across Southeast Europe.",
+    "source": "https://en.wikipedia.org/wiki/Hora_(dance)"
+   },
+   {
+    "text": "The name hora derives from the Greek word khorós.",
+    "source": "https://en.wikipedia.org/wiki/Hora_(dance)"
+   },
+   {
+    "text": "Romanian hora dancers hold hands in a circle moving forward three steps and back one step.",
+    "source": "https://en.wikipedia.org/wiki/Hora_(dance)"
+   },
+   {
+    "text": "The dance is accompanied by traditional folk instruments including cymbalom and accordion.",
+    "source": "https://en.wikipedia.org/wiki/Hora_(dance)"
+   },
+   {
+    "text": "Hora Unirii became a Romanian patriotic song following the 1859 union of Wallachia and Moldavia.",
+    "source": "https://en.wikipedia.org/wiki/Hora_(dance)"
+   },
+   {
+    "text": "The hora remains living today at weddings and village festivals.",
+    "source": "https://fr.wikipedia.org/wiki/Hora_(danse)"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Hora din Dealul Spirei, 1857.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Hora_din_Dealul_Spirei%2C_1857.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Hora_din_Dealul_Spirei%2C_1857.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 650,
+    "height": 429,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHora_din_Dealul_Spirei%2C_1857.jpg",
+    "attribution": "Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Tanec folk ensemble Macedonia 1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Tanec_folk_ensemble_Macedonia_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/af/Tanec_folk_ensemble_Macedonia_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 845,
+    "height": 634,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Chajeshukarie (talk)",
+    "description": "Tanec (Танец) the award winning folklore ensemble from Skopje, Republic of Macedonia. author Chajeshukarie 13:34, 27 March 2007 (UTC)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATanec_folk_ensemble_Macedonia_1.jpg",
+    "attribution": "Chajeshukarie (talk) / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Jan Mrkvička-Shopsko horo.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jan_Mrkvi%C4%8Dka-Shopsko_horo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jan_Mrkvi%C4%8Dka-Shopsko_horo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 600,
+    "height": 405,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Ivan Mrkvička",
+    "description": "Ivan Mrkvicka. \"Shoppe dance\".",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJan_Mrkvi%C4%8Dka-Shopsko_horo.jpg",
+    "attribution": "Ivan Mrkvička / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Prilep-fête 1919.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Prilep-f%C3%AAte_1919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Prilep-f%C3%AAte_1919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1074,
+    "height": 680,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Auteur anonyme - éditeur inidentifiable",
+    "description": "Fête à Prilep (Macédoine) avant 1919",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APrilep-f%C3%AAte_1919.jpg",
+    "attribution": "Auteur anonyme - éditeur inidentifiable / Wikimedia Commons / Public domain"
+   }
+  ],
+  "gaps": [
+   "Specific catalogued audio recording titles in sources"
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "110-140",
+   "meter": "2/4 or 3/8",
+   "rhythm_pattern": "Steady rhythmic pulses driving step-together-step patterns with accentuation on forward steps.",
+   "instruments": [
+    "cymbalom",
+    "accordion",
+    "violin",
+    "viola",
+    "double bass",
+    "saxophone",
+    "trumpet",
+    "pan pipes"
+   ],
+   "vocal_style": "Communal singing along with instrumental accompaniment.",
+   "musical_form": "Continuous strophic melodies repeating with increasing intensity and tempo.",
+   "mood_keywords": [
+    "joyful",
+    "communal",
+    "festive",
+    "energetic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Bright ensemble sound led by violin, pan pipes, or accordion playing lively melodies over rhythmic cymbalom and bass backing."
+  },
+  "movement_profile": {
+   "posture": "Upright posture with arms connected at shoulder height or holding hands in a circle.",
+   "footwork": "Sequence of three steps forward diagonally or sideways followed by one step back.",
+   "arms_and_hands": "Joined hands held low or at shoulder level, or interlocking arms behind back or on shoulders.",
+   "hips_and_torso": "Torso remains relatively stable facing the center or direction of travel.",
+   "formation_and_space": "Large concentric circles or winding line moving clockwise or counterclockwise across the floor.",
+   "partnering": "Communal group partnering linked through hand or shoulder holds.",
+   "tempo_feel": "Bouncy, rhythmic, and continuous.",
+   "signature_moves": [
+    {
+     "name": "Three-forward one-back step",
+     "description": "Standard step pattern advancing the circle forward three counts before taking one step back."
+    }
+   ],
+   "levels_and_jumps": "Grounded footwork with light springing steps; minimal high jumping in basic forms.",
+   "difficulty": "beginner",
+   "what_to_avoid": "Avoid pulling back against adjacent dancers or breaking the continuous line."
+  },
+  "episode_brief": {
+   "title_hook": "The Endless Circle: Dancing the Balkan Hora",
+   "logline": "Explore how a village circle dance became a historic symbol of national unity and celebration across Southeast Europe.",
+   "beats": [
+    "Scene opens on a village festival circle linking generations in continuous movement.",
+    "Archival look at the 1859 union of Wallachia and Moldavia and the historic 'Hora Unirii'.",
+    "Demonstration of basic three-step movement and circle navigation.",
+    "Exploration of regional Balkan instruments from pan pipes to cymbalom.",
+    "Final celebration showing massive concentric circles winding through a public square."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the core step sequence",
+     "drills": [
+      "Practice three steps forward diagonally left and one step back in place.",
+      "Maintain rhythm while joining hands in a stationary group circle.",
+      "Rotate the circle counterclockwise using steady light steps."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Interlocked hands rotating in slow motion.",
+    "Spiral formations winding and unwinding.",
+    "Cymbalom hammers striking strings in tempo."
+   ],
+   "instructor_persona": "An energetic Balkan folk dance leader focused on community connection and clear spatial alignment.",
+   "music_cue": "Uplifting violin and accordion melody entering at 120 BPM in 2/4 meter."
+  },
+  "connections": [
+   {
+    "name": "Kolo",
+    "relation": "sibling",
+    "note": "South Slavic circle dance tradition sharing structural and rhythmic similarities."
+   },
+   {
+    "name": "Khorovod",
+    "relation": "sibling",
+    "note": "Eastern European circle dance sharing ancient Greek round dance heritage."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform step motions seated by tapping right foot forward three times and left foot back once while holding hands in a seated circle.",
+    "standing_version": "Execute slow steps holding a chair back for support without lateral travelling.",
+    "tempo_and_range": "Reduced tempo (80-90 BPM) with smaller step length.",
+    "counts": "Count 1-2-3 forward, Count 4 back.",
+    "avoid": [
+     "Rapid direction changes",
+     "Sudden pulling on partners' arms"
+    ]
+   },
+   "children": {
+    "game_version": "'Follow the Leader Spiral' where children form a human chain that winds into a coil and unwinds without breaking hands.",
+    "duration_minutes": "10",
+    "counts": "1-2-3 forward, 4 back.",
+    "avoid": [
+     "Excessive pulling during speed accelerations"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-23T17:21:15Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "study_video": "lesson"
+  }
+ },
+ "lessons": [
+  {
+   "youtube_id": "dKZX8kuuiL8",
+   "url": "https://www.youtube.com/watch?v=dKZX8kuuiL8",
+   "title": "Hora Chadera - IFD Israeli folk dancing for beginners",
+   "channel": "Gadi Bitton - גדי ביטון",
+   "analysed_on": "2026-11-28",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Teacher introduces the dance title and background information"
+    },
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "breakdown",
+     "note": "Step by step breakdown of the first part"
+    },
+    {
+     "t": "0:42",
+     "seconds": 42,
+     "segment": "breakdown",
+     "note": "Breakdown of the second part"
+    },
+    {
+     "t": "1:06",
+     "seconds": 66,
+     "segment": "breakdown",
+     "note": "Breakdown of the last part"
+    },
+    {
+     "t": "1:59",
+     "seconds": 119,
+     "segment": "music_practice",
+     "note": "Practice with drum accompaniment"
+    }
+   ],
+   "steps": [
+    {
+     "name": "forward steps with heel",
+     "counts": "1-2-3-4 heel",
+     "description": "Four steps forward ending with a heel dig"
+    },
+    {
+     "name": "step behind close",
+     "counts": "1-2 1-2-3-4",
+     "description": "Stepping behind and closing in place"
+    }
+   ],
+   "cues": [
+    "1 2 3 4 heel",
+    "step behind step and close",
+    "sway and sway"
+   ],
+   "images": [
+    "hassidic style of dance"
+   ],
+   "common_mistakes": [
+    "starting with left instead of right after closing with left"
+   ],
+   "teacher_style": "The instructor demonstrates the steps solo while explaining them verbally and then practices with live percussion accompaniment. He guides the students through each section of the choreography with clear phrasing.",
+   "distinctive_method": "integrating live drum accompaniment during the practice phase to help students maintain tempo.",
+   "what_works": [
+    "clear verbal explanations of foot placement",
+    "repetition with music"
+   ],
+   "what_hinders": [
+    "moving directly into full speed music practice"
+   ],
+   "evidence": [
+    {
+     "start_s": 6,
+     "end_s": 41,
+     "topic": "teaching",
+     "observation": "Instructor demonstrates the first part of the dance facing forward, explaining hand and foot positions.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight transfer details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/hora-romania.json"
+ },
+ "fingerprint": "1689f9173887c6f0",
+ "updated": "2026-12-23"
+}

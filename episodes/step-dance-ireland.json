@@ -2,7 +2,7 @@
  "slug": "step-dance-ireland",
  "name": "Irish stepdance",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-23T18:45:03Z",
  "researched_at": "2026-12-21T20:29:55Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -280,7 +280,7 @@
       "Drill: Standing tall with arms at sides"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -324,7 +324,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Videotaping of competitions is forbidden under CLRG rules."
+      "Videotaping of competitions is forbidden under CLRG rules.",
+      "Teachers of this dance warn against: feet, knees, and ankles not held tightly together"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -428,7 +429,7 @@
       "Step 2: Turn feet outward and cross legs, keeping knees close together."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -473,7 +474,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Videotaping of competitions is forbidden under CLRG rules."
+      "Videotaping of competitions is forbidden under CLRG rules.",
+      "Teachers of this dance warn against: feet, knees, and ankles not held tightly together"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -577,7 +579,7 @@
       "Step 2: Repeat 8-bar sequences on the right foot, then the left."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -619,7 +621,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Videotaping of competitions is forbidden under CLRG rules."
+      "Videotaping of competitions is forbidden under CLRG rules.",
+      "Teachers of this dance warn against: feet, knees, and ankles not held tightly together"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -813,21 +816,29 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-2-2-3-3-2-3-4-2-3",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
-   "tempo progression: slow → full"
+   "views used by most teachers: front, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
   ],
   "cues": [
-   "ready and 1 2 3"
+   "ready and 1 2 3",
+   "front-back-front",
+   "rocking front-back-front"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "feet, knees, and ankles not held tightly together"
+  ],
   "segment_order": [
    "intro",
+   "context",
    "breakdown",
+   "full_demo",
+   "slow_practice",
    "follow_along"
   ],
   "steps_as_taught": [
@@ -842,6 +853,11 @@
     "counts": "1-2-3-4-5-6-7",
     "description": "a series of hops and steps moving to the side; arms at sides",
     "t": "1:11"
+   },
+   {
+    "name": "Rock move",
+    "counts": "and-1-and-2-and-3",
+    "description": "A series of three rocking movements on the side of the ankle."
    }
   ]
  },
@@ -858,6 +874,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "2eb2d0d162d3223e725b767e31d94cf82e4562bf714cf11d58d64b77b468f019",
+ "input_fingerprint": "ef2e198a7714afed32acfc2abbfaf9797e3817f3be923d71d4fe748a86c8bb40",
  "hero_checked": "fail"
 }

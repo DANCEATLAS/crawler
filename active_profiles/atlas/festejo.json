@@ -1,13 +1,104 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Overly suggestive movements",
+          "Complex polyrhythms"
+        ],
+        "counts": "6-count phrases",
+        "duration_minutes": "15",
+        "game_version": "A 'follow the leader' game where children mimic the 'contoneos' and animal-like agility of the dancers."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid turns",
+          "Extreme pelvic tilts"
+        ],
+        "counts": "Simple 1-2-3, 4-5-6 counts.",
+        "seated_version": "Focus on arm movements mirroring the hip rhythm and rhythmic clapping or tapping of the feet while seated.",
+        "standing_version": "Reduced range of hip motion; avoid jumps on the toes to protect balance and ankles.",
+        "tempo_and_range": "Slower tempo; smaller displacements."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms mirror the movements of the hips; women manipulate their skirts (polleras)",
+      "difficulty": "intermediate",
+      "footwork": "Small jumps and quick turns; alternating between in-place steps and displacements",
+      "formation_and_space": "Pairs or solo; involves playful displacements across the dance floor",
+      "hips_and_torso": "Prominent pelvic-ventral movements and hip swaying (contoneos)",
+      "levels_and_jumps": "Frequent small jumps on the toes",
+      "partnering": "Courtship-based; dancers interact with themes of virility and attraction",
+      "posture": "Agile and dynamic, often on the tips of the toes",
+      "signature_moves": [
+        {
+          "description": "Rhythmic swaying of the hips synchronized with the percussion",
+          "name": "Contoneos de cadera"
+        },
+        {
+          "description": "A modern female style characterized by specific colorful costumes and expressive movements",
+          "name": "Valentina style"
+        }
+      ],
+      "tempo_feel": "High energy and celebratory",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "cajón",
+        "quijada de burro",
+        "cajita",
+        "guitar",
+        "congas",
+        "bongo"
+      ],
+      "meter": "6/8",
+      "mood_keywords": [
+        "energetic",
+        "festive",
+        "erotic",
+        "joyful",
+        "vigorous"
+      ],
+      "musical_form": "Strophic with a choral refrain and a final 'fuga' section",
+      "reference_recordings": [
+        {
+          "artist": "not described in sources",
+          "title": "Compadre Nicolas"
+        },
+        {
+          "artist": "Los Trovadores del Perú",
+          "title": "Festejo congorito"
+        }
+      ],
+      "rhythm_pattern": "Polyrhythmic with repeated passes after four or eight measures",
+      "sound_description": "A driving 6/8 percussion-heavy sound dominated by the woody thud of the cajón and the sharp rattle of the quijada, layered with melodic acoustic guitar and festive choral vocals.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Choral call-and-response (fuga)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Small jumps on the tips of the toes",
+        "Pelvic-ventral swaying (contoneos de cadera)",
+        "Quick turns while maintaining rhythmic footwork",
+        "Playful displacements (moving across the floor)",
+        "Skirt manipulation (for women) or arm mirroring of hip motion"
+      ],
+      "formation": "Pairs, solo, or groups",
+      "level_notes": "Focus on the connection between the cajón strike and the hip movement.",
+      "rhythm": "6/8 or 12/8 polyrhythmic meter"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "cd4214ae8a7fdf8c8fd5c2cc9b694132b2196ff8e6f660f46d72f626f0888ac5",
+  "fingerprint": "66f7e564e7df798acf9fae5aa8c0d877827bfc69c6b97109d0ac60cdedf1b2b3",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +106,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific differences between the 'valentina style' and the traditional Cañete style movements? Evidence needed: https://es.wikipedia.org/wiki/Festejo"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +124,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there specific footwork patterns (zapateo) that are distinct to Festejo versus other Afro-Peruvian dances? Evidence needed: https://es.wikipedia.org/wiki/Festejo"
     ]
   },
   "id": "atlas:festejo",
@@ -45,8 +136,27 @@
   ],
   "music_options": [],
   "name": "Festejo",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "c2267835d2a88d2f",
+      "next_evidence": "https://es.wikipedia.org/wiki/Festejo",
+      "question": "What are the specific differences between the 'valentina style' and the traditional Cañete style movements?",
+      "source": "https://es.wikipedia.org/wiki/Festejo",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate regional variants for advanced learners."
+    },
+    {
+      "domain": "video",
+      "id": "00ae277b6efb8c92",
+      "next_evidence": "https://es.wikipedia.org/wiki/Festejo",
+      "question": "Are there specific footwork patterns (zapateo) that are distinct to Festejo versus other Afro-Peruvian dances?",
+      "source": "https://es.wikipedia.org/wiki/Festejo",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention 'small jumps' but lack specific step names or counts for a lesson ladder."
+    }
+  ],
+  "research_file": "research_results/festejo.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +166,13 @@
     "session_modes": []
   },
   "slug": "festejo",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Festejo",
+    "https://www.wikidata.org/wiki/Q5445668",
+    "https://es.wikipedia.org/wiki/Festejo",
+    "https://fr.wikipedia.org/wiki/Festejo",
+    "https://it.wikipedia.org/wiki/Festejo"
+  ],
   "state": "researching",
   "video_evidence": []
 }

@@ -31,6 +31,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-22"
+  },
+  {
+   "start": 600,
+   "end": 902,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 1,
+   "outside_the_stretch": 0,
+   "limits": "This stretch contains spoken meditation and imagery without any physical dancing or movement steps demonstrated.",
+   "made_for": "Relaxing Guided Meditation for Balancing Energy",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said to anyone",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-23"
   }
  ],
  "moves": [
@@ -121,10 +142,21 @@
    "reader": "gemini-3.1-flash-lite",
    "checker": "gemini-3.5-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "14:19",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher assures the learners that their bodies already know how to find balance and just need a little attention and encouragement.",
+   "cue": "your body knows how to find balance",
+   "case": "These learners want to find balance in their energy.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {},
- "read_to": 600,
+ "read_to": 902,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "people seeking relaxation and energy balance"

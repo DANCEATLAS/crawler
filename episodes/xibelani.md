@@ -1,48 +1,52 @@
 # Xibelani — episode pack
 
-*Status: draft · built 2026-12-23 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; two or more connections; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; notable figures; lineage; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** An energetic Tsonga cultural dancer sharing traditional hip technique and community heritage.
 **Say it:** Xibelani, Shibelani, Shibelana, Shibelane
 
 ## Episode 1 · Meet Xibelani · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: Tracing its roots to 15th-century southern Mozambique, the dance's name translates from Xitsonga as "hitting to the rhythm."
+NARRATION: Rhythms of the Tinguvu
 NARRATION: This is Xibelani. 15th century or earlier.
 ON SCREEN: Hero video, first 10 seconds (wENXN_g4mtM)
 ON SCREEN: Title card: Xibelani · South Africa · 15th century or earlier
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: The history of the xibelani dance reaches back to the early coastal societies of southern Mozambique from the 1400s or earlier, where tribes experimented with wooden instruments and percussion.
-NARRATION: The Chopi people became central to this development through the timbila, now a UNESCO Masterpiece of the Oral and Intangible Heritage of Humanity.
-NARRATION: Over centuries, the tradition took deep root among the Tsonga women of Limpopo and Mpumalanga.
+NARRATION: The history of the Xibelani dance traces back to the coastal regions of southern Mozambique in the 1400s or earlier, when local groups experimented with percussion instruments including wooden marimbas, traditional drums, and the timbila xylophone associated with the indigenous Chopi people.
+NARRATION: The name of the dance originates from the native Xitsonga language, translating to concepts like "hitting to the rhythm" (derived from phrases such as "xi Bela ni vunanga").
 ON SCREEN: Map: South Africa · Africa
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Tsonga girls learn xibelani to express pride in their cultural heritage.
-NARRATION: It is performed during specific cultural practices such as mkhinyavezo and Ku chachula, accompanies dances like makhwaya and mchongolo, and features prominently at xiseveseve parties, church services, and rituals.
+NARRATION: Learning the Xibelani dance is a customary rite of expression for Tsonga girls to articulate cultural pride.
+NARRATION: It is featured during specific cultural events such as mkhinyavezo and Ku chachula, and serves as an accompaniment to other traditional dances like makhwaya and mchongolo.
+NARRATION: Modern revivals, particularly around Giyani, have integrated Xibelani into social gatherings (xiseveseve), church services, and sacred rituals, opening the dance to broad community participation.
 NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: The dance style requires the performer to shake their hips in tune with the rhythm while using the entire body to guide the movement.
-NARRATION: Dancers tie a voluminous skirt around the waist to visually amplify the rapid, high-speed shaking motion, which follows a complicated routine customary to the Tsonga people.
+NARRATION: In the Xibelani dance, performers tie the weighted tinguvu skirt around the waist to visually expand the hips and amplify their motion.
+NARRATION: The fundamental technique relies on a rapid shaking movement originating at the waist and hips, while the entire body guides and balances the momentum.
+NARRATION: Dancers perform to fast rhythms, taking turns stepping out in front of the orchestra or musical ensemble to perform fast, complex routines.
 ON SCREEN: Hero video full screen, 30–45 s (wENXN_g4mtM)
 ON SCREEN: Signature moves — MISSING
+ON SCREEN: Formation: Solo turn-taking performed directly in front of the musical orchestra or group.
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: signature_moves
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Performances are driven by traditional percussion, including the mbila xylophone and swigubu drum, supplemented by hand clapping and whistles.
-NARRATION: Singers engage in call-and-response patterns.
+NARRATION: Historically, Xibelani dancers moved to orchestras featuring the mbila (xylophone) and swigubu (drum), accompanied by hand clapping, vocal calls, whistles, and call-and-response singing led by women.
+NARRATION: In contemporary practice, the dance is performed to distinct Tsonga music genres, including Tsonga ndzhumbha (Xitsonga traditional music) and Tsonga disco.
+NARRATION: Listen for the mbila, swigubu, whistles, hand clapping.
+NARRATION: A fast percussive soundscape featuring xylophone (mbila) and drum (swigubu) instrumentation, sharp whistle bursts, hand clapping, and female call-and-response singing or electronic Tsonga disco beats.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -50,21 +54,18 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Dancers wear a specialized skirt called a tinguvu.
-NARRATION: Historically made from grass, strings, wool, and various fibers, modern tinguvu are long, strong cloth garments designed to create a visual swirl when the hips shake.
-NARRATION: Performances occur outdoors during community gatherings, inside churches, at ritual events, and on stages alongside Tsonga bands.
+NARRATION: The defining element of the performance is the skirt, referred to specifically as the tinguvu, though often called xibelani as well.
+NARRATION: Historically constructed from grass, wool, fibers, and string, modern tinguvu are volumetric garments tailored from durable cloth or densely woven wool, produced by hand or machine.
+NARRATION: They feature vibrant multicolored designs structured to swell and swirl outward during rapid hip movement.
 ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
 
 ### 7. The people (60 s) · `people`
-NARRATION: The Chopi people are documented as the historical source for the foundational musical and percussion forms associated with the wider tradition.
-NARRATION: The dance is practiced across the Limpopo and Mpumalanga provinces of South Africa, with historical ties extending into southern Mozambique.
-NARRATION: Linked historically with the musical traditions of the Chopi people and modernly associated with Tsonga ndzhumbha and Tsonga disco.
 ON SCREEN: Names on screen as they are spoken
-ON SCREEN: Variant names as a small list
 MUSIC: underscore
+NEEDS: notable_figures, lineage
 
 ### 8. Family tree (40 s) · `family`
 ON SCREEN: Connections — MISSING
@@ -78,6 +79,7 @@ MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
+NARRATION: Explore the vibrant Tsonga tradition of Xibelani, where fast percussive rhythms meet the swirling motion of the weighted tinguvu skirt.
 NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
@@ -86,15 +88,16 @@ MUSIC: theme (20 s)
 
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: the first steps of Xibelani.
-NARRATION: Level: beginner. 
-NARRATION: Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: An energetic Tsonga cultural dancer sharing traditional hip technique and community heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-ON SCREEN: Demonstration withheld until posture is sourced
+NARRATION: The whole body is used to guide movements, rooted at the waist to emphasize hip shaking.
+NARRATION: Rapid shaking initiated from the waist and hips to create dynamic swirl in the skirt.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
-NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
 NARRATION: Count: 1-2-3-4.
@@ -140,7 +143,7 @@ MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the first steps of Xibelani.
-NARRATION: Tsonga girls learn xibelani to express pride in their cultural heritage.
+NARRATION: Learning the Xibelani dance is a customary rite of expression for Tsonga girls to articulate cultural pride.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -150,15 +153,16 @@ MUSIC: theme (10 s)
 
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Xibelani.
-NARRATION: Level: intermediate. 
-NARRATION: Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: An energetic Tsonga cultural dancer sharing traditional hip technique and community heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-ON SCREEN: Demonstration withheld until posture is sourced
+NARRATION: The whole body is used to guide movements, rooted at the waist to emphasize hip shaking.
+NARRATION: Rapid shaking initiated from the waist and hips to create dynamic swirl in the skirt.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
-NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
 NARRATION: Count: 1-2-3-4.
@@ -197,14 +201,13 @@ MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
-NARRATION: Full tempo, the whole sequence, twice.
+NARRATION: Full tempo, the whole sequence, twice. Formation: Solo turn-taking performed directly in front of the musical orchestra or group.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the building the dance of Xibelani.
-NARRATION: The Chopi people are documented as the historical source for the foundational musical and percussion forms associated with the wider tradition.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -214,15 +217,16 @@ MUSIC: theme (10 s)
 
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Xibelani.
-NARRATION: Level: advanced. 
-NARRATION: Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: An energetic Tsonga cultural dancer sharing traditional hip technique and community heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-ON SCREEN: Demonstration withheld until posture is sourced
+NARRATION: The whole body is used to guide movements, rooted at the waist to emphasize hip shaking.
+NARRATION: Rapid shaking initiated from the waist and hips to create dynamic swirl in the skirt.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
-NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
 NARRATION: Count: 1-2-3-4.
@@ -261,14 +265,13 @@ MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
-NARRATION: Full tempo, the whole sequence, twice.
+NARRATION: Full tempo, the whole sequence, twice. Formation: Solo turn-taking performed directly in front of the musical orchestra or group.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the dancing it fully of Xibelani.
-NARRATION: Linked historically with the musical traditions of the Chopi people and modernly associated with Tsonga ndzhumbha and Tsonga disco.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -276,7 +279,7 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Xibelani (South Africa). New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Xibelani (South Africa). Instruments: mbila, swigubu, whistles, hand clapping. Vocal style: Call-and-response singing. Form: Call-and-response vocal structure accompanied by rhythmic percussive instrumentation.. Mood: energetic, festive, percussive, celebratory. It should sound like this: A fast percussive soundscape featuring xylophone (mbila) and drum (swigubu) instrumentation, sharp whistle bursts, hand clapping, and female call-and-response singing or electronic Tsonga disco beats. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
 Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
@@ -290,8 +293,8 @@ Care: every element traceable to the costume notes or a licensed image; nothing 
 Hero video: {'youtube_id': 'wENXN_g4mtM', 'checked_by_vision_model': True, 'title': None}
 Images: 1 licensed — Maxakadzi / Wikimedia Commons / CC BY 4.0 (CC BY 4.0)
 Footage: MISSING
-
-Costume notes: Dancers wear a specialized skirt called a tinguvu. Historically made from grass, strings, wool, and various fibers, modern tinguvu are long, strong cloth garments designed to create a visual swirl when the hips shake. Performances occur outdoors during community gatherings, inside churches, at ritual events, and on stages alongside Tsonga bands.
+Motifs: Swirling colorful tinguvu skirts expanding on fast hip rotations., Close-ups of percussive mbila xylophone playing., Women engaging in call-and-response singing and hand clapping.
+Costume notes: The defining element of the performance is the skirt, referred to specifically as the tinguvu, though often called xibelani as well. Historically constructed from grass, wool, fibers, and string, modern tinguvu are volumetric garments tailored from durable cloth or densely woven wool, produced by hand or machine. They feature vibrant multicolored designs structured to swell and swirl outward during rapid hip movement. Performances take place in open community settings, traditional ritual sites, modern church gatherings, and stage environments.
 
 Rules: Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen. No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe. Licensed images and footage are shown with their attribution and licence text.
 

@@ -47,7 +47,12 @@
     "https://europepmc.org/article/MED/42965663",
     "https://europepmc.org/article/MED/42930022",
     "https://europepmc.org/article/MED/42814913",
-    "https://europepmc.org/article/MED/42774925"
+    "https://europepmc.org/article/MED/42774925",
+    "https://arxiv.org/abs/2609.21107",
+    "https://arxiv.org/abs/2609.19505",
+    "https://europepmc.org/article/MED/42646371",
+    "https://europepmc.org/article/MED/42613638",
+    "https://europepmc.org/article/MED/42565133"
    ],
    "makers_of_music": [
     "https://europepmc.org/article/MED/43189484",
@@ -88,7 +93,7 @@
   "last_read": {
    "makers_of_motion": "2026-12-21",
    "why_people_stay": "2026-12-22",
-   "teaching_with_devices": "2026-12-15",
+   "teaching_with_devices": "2026-12-23",
    "makers_of_music": "2026-12-16",
    "children_and_devices": "2026-12-17",
    "natural_behaviour_with_a_person": "2026-12-18",
@@ -98,7 +103,7 @@
   "read": {
    "makers_of_motion": 10,
    "why_people_stay": 10,
-   "teaching_with_devices": 5,
+   "teaching_with_devices": 10,
    "makers_of_music": 5,
    "children_and_devices": 5,
    "natural_behaviour_with_a_person": 5,
@@ -108,7 +113,7 @@
   "kept": {
    "makers_of_motion": 6,
    "why_people_stay": 8,
-   "teaching_with_devices": 3,
+   "teaching_with_devices": 5,
    "makers_of_music": 3,
    "children_and_devices": 2,
    "natural_behaviour_with_a_person": 1,
@@ -595,6 +600,38 @@
      "read": "gemini-3.5-flash-lite",
      "confirmed": "gemini-3.1-flash-lite"
     }
+   },
+   {
+    "on": "2026-12-23",
+    "subject": "teaching_with_devices",
+    "title": "FenceXR: AR Movement Replay for Error-Detection Training and Spatially Grounded Feedback",
+    "published": "2026-09-16",
+    "journal": "arXiv (a preprint: not reviewed)",
+    "address": "https://arxiv.org/abs/2609.19505",
+    "says": "An AR movement replay system raised unaided error-detection accuracy from 37.5% to 64.1% among novice fencers after a single session.",
+    "touches": "T2",
+    "how": "supports",
+    "why": "Shows that AR movement replay improves error-detection training for beginners.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-23",
+    "subject": "teaching_with_devices",
+    "title": "Virtual Reality Training for Post-Stroke Upper Limb Hemiparesis",
+    "published": "2026-08-12",
+    "journal": "Neurology international",
+    "address": "https://europepmc.org/article/MED/42646371",
+    "says": "Immersive virtual reality promotes attention, motivation, and upper limb motor function improvement in post-stroke hemiparetic patients.",
+    "touches": "P5",
+    "how": "supports",
+    "why": "Provides evidence on how immersive virtual reality assists motor recovery for injured bodies.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
    }
   ],
   "nights": [
@@ -742,8 +779,23 @@
     ],
     "how": "read",
     "kept": 4
+   },
+   {
+    "day": "2026-12-23",
+    "subject": "teaching_with_devices",
+    "from_the_second_index": 7,
+    "in_the_index": 32,
+    "given_newest_first": false,
+    "new": 5,
+    "readings": 2,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "how": "read",
+    "kept": 2
    }
   ],
-  "turn": 10
+  "turn": 11
  }
 }

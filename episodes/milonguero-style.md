@@ -1,6 +1,6 @@
 # Milonguero style — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; two or more connections
 
@@ -314,7 +314,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1169 tutorials across the atlas studied · videos studied: 1169
+Source: 1182 tutorials across the atlas studied · videos studied: 1182
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 5-6-7-8; 1 2 3 4; one two three four; bend your knees; 1 2 3; let's go; one two three; cross; one two

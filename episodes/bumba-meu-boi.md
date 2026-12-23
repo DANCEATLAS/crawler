@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Marching entrance: syncopated forward walking step keeping time with percussion rhythm
 NARRATION: Vaqueiro bounce: low-to-the-ground springing step on alternating feet with torso tilted slightly forward
-NARRATION: Count it: 1-2-3.
+NARRATION: Count it: the teacher does not use a formal counting scheme, relying i.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3.
+NARRATION: Count: the teacher does not use a formal counting scheme, relying i.
 NARRATION: Rhythm pattern: Syncopated polyrhythmic accents driven by wood matracas, zabumba drums, and hand-shaken maracás..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -124,7 +124,7 @@ NARRATION: Drill: Matraca clap cadence drill
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, relying i · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Ox charge (Miolo): bent-knee wide stance shifting weight rapidly from side to side while bobbing the frame
@@ -132,7 +132,7 @@ NARRATION: Step 4: Circular celebration step: alternating side-steps moving coun
 NARRATION: Drill: Basic traveling march in tempo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, relying i · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -151,7 +151,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic upper-body movements and call-and-response singing while clapping or striking handheld rhythm sticks from a sturdy chair. · For children: A dramatic tag and freeze game where children portray cowboys, healers, and the sleeping ox that leaps awake on a musical cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, relying i.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -182,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3.
+NARRATION: Count: the teacher does not use a formal counting scheme, relying i.
 NARRATION: Rhythm pattern: Syncopated polyrhythmic accents driven by wood matracas, zabumba drums, and hand-shaken maracás..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -197,7 +197,7 @@ NARRATION: Drill: Low bouncing vaqueiro footwork
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, relying i · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Ox charge (Miolo): bent-knee wide stance shifting weight rapidly from side to side while bobbing the frame
@@ -208,7 +208,7 @@ NARRATION: Drill: Whip-cracking gestural timing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, relying i · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -227,7 +227,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic upper-body movements and call-and-response singing while clapping or striking handheld rhythm sticks from a sturdy chair. · For children: A dramatic tag and freeze game where children portray cowboys, healers, and the sleeping ox that leaps awake on a musical cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, relying i.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Courtyard or open street ring (arraial) with a central performance clearing and fluid movement into the surrounding spectator space.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -258,7 +258,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3.
+NARRATION: Count: the teacher does not use a formal counting scheme, relying i.
 NARRATION: Rhythm pattern: Syncopated polyrhythmic accents driven by wood matracas, zabumba drums, and hand-shaken maracás..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -273,7 +273,7 @@ NARRATION: Drill: Wide-stance lateral weight transfer
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, relying i · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Toque de Matraca: Synchronized striking of two hardwood blocks above waist height while stepping in time with the ensemble.
@@ -281,7 +281,7 @@ NARRATION: Drill: Spin and charge foot sequencing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, relying i · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -300,7 +300,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic upper-body movements and call-and-response singing while clapping or striking handheld rhythm sticks from a sturdy chair. · For children: A dramatic tag and freeze game where children portray cowboys, healers, and the sleeping ox that leaps awake on a musical cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, relying i.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Courtyard or open street ring (arraial) with a central performance clearing and fluid movement into the surrounding spectator space.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -337,9 +337,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: the teacher does not use a formal counting scheme, relying i
 Demonstration: views used by most teachers: front, back, side; tempo progression: full; repetitions per step: about 8
-Cues: 1 2 3; pisa e arrasta; frente e pra trs
+Cues: bumba meu boi; passa pra frente; passa pra trs; bate o p; 1 2 3; pisa e arrasta; frente e pra trs
 
 Sources (7): https://en.wikipedia.org/wiki/Bumba_Meu_Boi; https://www.wikidata.org/wiki/Q2301861; https://pt.wikipedia.org/wiki/Bumba_meu_boi; https://es.wikipedia.org/wiki/Bumba-meu-boi; https://fr.wikipedia.org/wiki/Bumba-meu-boi; https://de.wikipedia.org/wiki/Bumba-meu-boi; https://ich.unesco.org/en/RL/01510

@@ -1,0 +1,455 @@
+{
+ "slug": "sufi-whirling",
+ "name": "Sufi Whirling",
+ "pack_version": "e2",
+ "built_at": "2026-12-23T18:45:03Z",
+ "researched_at": "2026-12-23T17:40:36Z",
+ "qc_score": 9.7,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Sufi Whirling",
+   "Sema",
+   "Sama",
+   "Sufi turning",
+   "Tanoura"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Sufi Whirling",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Science of the Soul's Spin",
+     "This is Sufi Whirling. 13th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (hkuimX1bh6g)",
+     "Title card: Sufi Whirling · Turkey · 13th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Founded by the mystic poet Rumi in the 13th century, the whirling dervishes were organized into fraternities (tariqa) where members followed a sheikh.",
+     "The practice stems from a 'chain of order' (silsila) connecting the member to the Prophet.",
+     "In 1925, Turkey banned these fraternities, forcing the practice into small villages until a 1954 decree allowed limited performances for tourism."
+    ],
+    "on_screen": [
+     "Map: Turkey · Middle East",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Whirling is a form of dhikr (remembrance) performed within a Sema ceremony to reach a connection with Allah.",
+     "The rotation symbolizes planets orbiting the sun.",
+     "The act of crossing arms initially represents the number one, testifying to God's unity.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: The dance (https://archive.org/details/Flickr-14285389916)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The rotation occurs on the ball of the left foot, which stays in contact with the floor.",
+     "The right foot provides the impetus through a full 360-degree step.",
+     "Dancers tilt their heads 25 degrees and keep eyes semi-open to avoid vertigo.",
+     "Watch for Sema rotation."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (hkuimX1bh6g)",
+     "Captions name each signature move as it appears",
+     "Formation: Dervishes move in repetitive circles, symbolically imitating planets orbiting the sun."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The ceremony begins with the 'na't-i sharif', a hymn written by Rumi.",
+     "Music includes 'subtle sounds' intended to nourish the soul, often featuring the ney flute and drums.",
+     "Listen for the Ney, Naghara (drum), Bells, Shehnai.",
+     "The music begins with a solemn hymn in honor of the Prophet, transitioning into repetitive, rhythmic patterns that accelerate to support the dervish's trance-like state."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Repetitive circles, often starting with a slow hymn and ending with short enthusiastic songs"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The Mevlevi wear a 'sikke' (felt hat) representing the ego's tombstone, a 'tennure' (white skirt) representing the ego's shroud, and a 'khirqa' (black cloak) removed before whirling.",
+     "The Egyptian Tanoura variant uses multicolored skirts, with each color representing a different Sufi order."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Jalaluddin Rumi is the 13th-century founder of the order.",
+     "Modern record holders include Nicole McLaren, who achieved 3,552 rotations in one hour in 2015, and Shafik Ibrahim Abd El Hamed, who recorded 2,905 rotations.",
+     "The Egyptian Tanoura is a colorful, often secularized folk version.",
+     "The practice descends from the Prophet through a series of saints and the specific silsila (chain) of the Mevlevi and Rifa'i-Marufi orders."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Sufi Whirling is variant of Tanoura: An Egyptian folk adaptation featuring multicolored skirts and secular performance elements.",
+     "Sufi Whirling is variant of Dhamaal: A Pakistani Sufi practice involving ecstatic whirling to heavy drum beats at shrines."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "This is a religious meditation (dhikr) intended for spiritual connection with Allah; outsiders should view it with respect and avoid treating it as mere entertainment in sacred contexts."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how 13th-century mystics mastered the physics of rotation to reach a state of divine ecstasy.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Repetitive circles, often starting with a slow hymn and ending with short enthusiastic songs",
+  "instruments": [
+   "Ney",
+   "Naghara (drum)",
+   "Bells",
+   "Shehnai"
+  ],
+  "vocal_style": "Devotional recitation and hymns (na't-i sharif)",
+  "musical_form": "Begins with a hymn, followed by instrumental sections that increase in tempo",
+  "mood": [
+   "meditative",
+   "ecstatic",
+   "devotional",
+   "spiritual"
+  ],
+  "sound_description": "The music begins with a solemn hymn in honor of the Prophet, transitioning into repetitive, rhythmic patterns that accelerate to support the dervish's trance-like state.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Sufi Whirling (Turkey). Rhythm pattern: Repetitive circles, often starting with a slow hymn and ending with short enthusiastic songs. Instruments: Ney, Naghara (drum), Bells, Shehnai. Vocal style: Devotional recitation and hymns (na't-i sharif). Form: Begins with a hymn, followed by instrumental sections that increase in tempo. Mood: meditative, ecstatic, devotional, spiritual. It should sound like this: The music begins with a solemn hymn in honor of the Prophet, transitioning into repetitive, rhythmic patterns that accelerate to support the dervish's trance-like state. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "hkuimX1bh6g",
+   "checked_by_vision_model": false,
+   "title": "The Sufi Whirling Dervishes - Istanbul, Turkey"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The Mevlevi wear a 'sikke' (felt hat) representing the ego's tombstone, a 'tennure' (white skirt) representing the ego's shroud, and a 'khirqa' (black cloak) removed before whirling. The Egyptian Tanoura variant uses multicolored skirts, with each color representing a different Sufi order.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AWhirlingdervishes.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AWhirling_dervishes%2C_Rumi_Fest_2007.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AWhirling_Dervishes_2.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Whirlingdervishes.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Whirlingdervishes.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "myself / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWhirlingdervishes.JPG",
+    "description": "Whirling Dervishes from Turkey. They belong to a Sufi Islamic sect called the Mevlevi founded by the famous philosopher Mevlana. Picture was taken from the top viewing gallery."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Whirling_dervishes%2C_Rumi_Fest_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Whirling_dervishes%2C_Rumi_Fest_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "diaz / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWhirling_dervishes%2C_Rumi_Fest_2007.jpg",
+    "description": "Whirling dervishes or Darveshes, Rumi Fest 2007."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Whirling_Dervishes_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Whirling_Dervishes_2.JPG/1280px-Whirling_Dervishes_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Vladimer Shioshvili / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWhirling_Dervishes_2.JPG",
+    "description": "Followers of the Sufi Mysticism. Two different groups give concerts at the Sirkeci Railway Station in Istanbul on different days of the week. One hour session starts with a Sufi concert and is followed by the ceremony called Sema."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Turkish_whirling_dervishes_of_Mevlevi_Order%2C_bowing_in_unison_during_the_Sema_ceremony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Turkish_whirling_dervishes_of_Mevlevi_Order%2C_bowing_in_unison_during_the_Sema_ceremony.jpg/1280px-Turkish_whirling_dervishes_of_Mevlevi_Order%2C_bowing_in_unison_during_the_Sema_ceremony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Quinn Dombrowski / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATurkish_whirling_dervishes_of_Mevlevi_Order%2C_bowing_in_unison_during_the_Sema_ceremony.jpg",
+    "description": "Turkish whirling dervishes of Mevlevi Order, bowing in unison during the Sema ceremony at Chicago Turkish Festival."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Dervishes_Avanos.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Dervishes_Avanos.JPG/1280px-Dervishes_Avanos.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Schorle / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADervishes_Avanos.JPG",
+    "description": "Semâ ceremony at the Dervishes Culture Center at Avanos, Turkey.  A huge \"Thank You\" to the dervishes for the opportunity to make this foto at their holy ceremony."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Dansende_derwisjen_Rijksmuseum_SK-A-4081.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Dansende_derwisjen_Rijksmuseum_SK-A-4081.jpeg/1280px-Dansende_derwisjen_Rijksmuseum_SK-A-4081.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Jean Baptiste Vanmour / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADansende_derwisjen_Rijksmuseum_SK-A-4081.jpeg",
+    "description": "Derwishen of islamitische heiligmannen namen in het religieus tolerante Istanbul een bijzondere plaats in. Net als christelijke monniken zwierven sommige derwishen over het platteland of door de stad, terwijl anderen in gemeenschappen of ordes leefden. De bekenste orde is die van de Mevlevi-derwishen, de volgelingen van de filosoof en mystieke dichter Jalal ad-Din Rumi (1207-1273), die ook wel Mev"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Tanoura_Dance%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Tanoura_Dance%2C_Egypt.jpg/1280px-Tanoura_Dance%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Tsidoti / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATanoura_Dance%2C_Egypt.jpg",
+    "description": "This is an image of Cultural Fashion or Adornment from"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Whirling_Dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Whirling_Dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Viapastrengo / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWhirling_Dancer.jpg",
+    "description": "My photo of a whirling dance artist performing a whirling dance."
+   }
+  ],
+  "footage": [
+   {
+    "title": "The dance",
+    "url": "https://archive.org/details/Flickr-14285389916",
+    "year": 2014,
+    "license": "https://creativecommons.org/licenses/by-nd/2.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "File:Istanbul Whirling Dervishes.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Istanbul_Whirling_Dervishes.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 3.0",
+    "attribution": "Kamil PINARCI / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Karabas-i Veli Dergahı Sema Gösterisi.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Karabas-i_Veli_Dergah%C4%B1_Sema_G%C3%B6sterisi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "yasin ilcebay / Wikimedia Commons / CC BY 3.0"
+   }
+  ],
+  "motifs": [
+   "The tall felt sikke hat",
+   "The blurring white skirts",
+   "The contrast between the still sheikh and the whirling dervishes",
+   "The specific hand orientation (up/down)"
+  ],
+  "costume_notes": "The Mevlevi wear a 'sikke' (felt hat) representing the ego's tombstone, a 'tennure' (white skirt) representing the ego's shroud, and a 'khirqa' (black cloak) removed before whirling. The Egyptian Tanoura variant uses multicolored skirts, with each color representing a different Sufi order.",
+  "setting_notes": "Whirling is a form of dhikr (remembrance) performed within a Sema ceremony to reach a connection with Allah. The rotation symbolizes planets orbiting the sun. The act of crossing arms initially represents the number one, testifying to God's unity.",
+  "map": {
+   "country": "Turkey",
+   "region": "Middle East",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "117 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 117,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "the hero video's vision check"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sufi_whirling",
+  "https://www.wikidata.org/wiki/Q4120716",
+  "https://it.wikipedia.org/wiki/Derviscio_rotante"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "c8a68989e0331412edea238ba1572845e8d39ab62d5fbf3cf83deb4803dc60be",
+ "hero_checked": null
+}

@@ -1,0 +1,181 @@
+{
+ "slug": "sankirtana-manipur-india",
+ "version": 4,
+ "fingerprint": "c6e6e04f4102e6e0",
+ "asked_at": "2026-12-23T19:04:18Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Meitei_Sankirtana",
+   "kind": "encyclopedia",
+   "chars": 3209
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Sankirtana",
+   "kind": "encyclopedia",
+   "chars": 2901
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Sankirtan",
+   "kind": "encyclopedia",
+   "chars": 1181
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00843",
+   "kind": "register",
+   "chars": 1370
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Sankirtana is a performing art involving ritual singing, drumming, and dancing performed in temples and domestic spaces in Manipur.",
+   "stands_on": "https://en.wikipedia.org/wiki/Meitei_Sankirtana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The performances narrate the stories of Krishna and frequently move spectators to tears.",
+   "stands_on": "https://en.wikipedia.org/wiki/Meitei_Sankirtana",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Sankirtan",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Através dos desempenhos que exibem devoção e energia religiosa sem precedentes, os artistas narram as muitas histórias de Krishna, que muitas vezes movem os espectadores até as lágrimas."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Sankirtana is practiced by Meitei Vaishnavas in Manipur and in neighboring Tripura and Assam.",
+   "stands_on": "https://en.wikipedia.org/wiki/Meitei_Sankirtana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The fusion of Nat Sankirtana with Huiyen Lallong, Lai Haraoba, and Raaslila created classical Manipuri dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Meitei_Sankirtana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The theology of Krishna is central, assimilating features from pre-Vaishnavite music and dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Meitei_Sankirtana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A standard performance features two drummers and around ten singer-dancers encircled by devotees.",
+   "stands_on": "https://ich.unesco.org/en/RL/00843",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Sankirtana is offered at life-cycle rites such as ear-piercing, sacred thread investiture, marriage, and death rituals.",
+   "stands_on": "https://en.wikipedia.org/wiki/Meitei_Sankirtana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition is regarded as the visible manifestation of God.",
+   "stands_on": "https://ich.unesco.org/en/RL/00843",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Meitei_Sankirtana",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Thus pervading the life of the Manipuri Vaishnava, Sankirtana is regarded as the visible manifestation of God."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Sankirtana",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Le Sankirtana est perçu comme une manifestation divine perceptible."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The earliest kirtana was performed in the fifteenth century under King Kiyamba in Vishnupur.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Sankirtana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Nata Sankirtana was introduced by Rajarshi Bhagyachandra during the reign of King Chandrakirti.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Sankirtana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Knowledge and skills are traditionally passed down from master to disciple.",
+   "stands_on": "https://ich.unesco.org/en/RL/00843",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Sankirtana",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Des efforts actifs de préservation sont effectués, notamment dans la transmission des savoirs de maître à disciple."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The performance continues to be practiced in the twenty-first century.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Sankirtana",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 10,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 4,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://ich.unesco.org/en/RL/00843",
+   "quote": "The dignity and flow of aesthetic and religious energy is unparalleled, moving audience members to tears and frequently to prostrate themselves before the performers.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://pt.wikipedia.org/wiki/Sankirtan",
+   "quote": "É praticada principalmente pela comunidade Vaishnava em Manipur e pela população Vaishnava Manipuri instalada nos estados vizinhos de Tripura e Assam.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://fr.wikipedia.org/wiki/Sankirtana",
+   "quote": "Dans une grande salle ou dans une cour, devant une assemblée, deux joueurs de tambour et environ dix chanteurs/danseurs se produisent .",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

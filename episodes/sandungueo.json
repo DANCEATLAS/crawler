@@ -1,0 +1,855 @@
+{
+ "slug": "sandungueo",
+ "name": "Sandungueo",
+ "pack_version": "e2",
+ "built_at": "2026-12-23T18:45:03Z",
+ "researched_at": "2026-12-23T16:58:06Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic San Juan street dancer and cultural historian who emphasizes rhythm, pelvis control, and respectful partnering boundaries.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Sandungueo",
+   "perreo",
+   "el culeo",
+   "booty dancing",
+   "grinding"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Sandungueo",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance that Shook San Juan",
+     "This is Sandungueo. Late 20th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (P6goMQGA60w)",
+     "Title card: Sandungueo · Puerto Rico · Late 20th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Sandungueo emerged in the late 1980s and 1990s in Puerto Rico as an urban social dance closely tied to reggaeton.",
+     "It combined local Caribbean party practices with the grinding and booty dancing of United States hip-hop culture and dancehall.",
+     "Music producer DJ Blass was pivotal in formalizing its sound via his Sandunguero series, while the website Sandungueo.com spread the style globally."
+    ],
+    "on_screen": [
+     "Map: Puerto Rico · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally danced for social recreation, flirtation, and youth clubbing, sandungueo has also functioned as a tool of bodily autonomy and political expression.",
+     "It sparked widespread moral panics among conservative leaders in Puerto Rico, Cuba, and the US, but was prominently mobilized during the 2019 San Juan political protests that led to Governor Ricardo Rosselló's resignation.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Perreo Y Marroneo Riquisimo En Una Fiesta🔥 (https://archive.org/details/Httpswww.youtube.comwatchv4ShsWyihsQ4)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed either solo or in pairs, typically in a back-to-front orientation where one partner bends forward, flexing the knees downward and upward, while grinding and swiveling the hips vigorously against the rear partner's crotch.",
+     "The male partner often moves loosely with typical street gestures, while the grinding partner leads the tempo and movement path.",
+     "Variations include face-to-face thigh locks, floor-based hip circling, group lines (emparedado or sandwich), and solo hip emphasis.",
+     "Watch for Pelvic grinding, Knee flexing bounce, Emparedado."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (P6goMQGA60w)",
+     "Captions name each signature move as it appears",
+     "Formation: Back-to-front partner alignment, solo spot dancing, or group lines alternating dancers."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Sandungueo is performed directly to reggaeton and dembow beats.",
+     "Rhythms range from slow and romantic grooves to fast, aggressive cadences driven by synthetic drum machines, heavy basslines, and sampled Jamaican dancehall riddims.",
+     "Listen for the Drum machines, Synthesizers, Samplers, Electronic bass.",
+     "The pulse is 4/4.",
+     "A synthetic urban Caribbean production dominated by punchy electronic dembow beats, rolling sub-bass, and rapid Spanish lyrical rhyming."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Yo Perreo Sola — Bad Bunny; Sandunguero Vol. 1 — DJ Blass; Sandunguero Vol. 2 — DJ Blass",
+     "Waveform or rhythm-pattern graphic: Dembow syncopated kick-and-snare pattern"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "There is no formal traditional dress; dancers wear contemporary urban streetwear suited to nightclubs, discotheques, block parties, and street rallies.",
+     "Venues range from dimly lit Caribbean clubs to public squares during political protests."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include music producer DJ Blass (Sandunguero Vol. 1 and 2), reggaeton pioneer Ivy Queen, Bad Bunny (who championed solo perreo with 'Yo Perreo Sola'), Ms Nina (pioneering neoperreo), and political opponent Senator Velda González.",
+     "Variants include Doble Paso, a faster and more intense tempo variation popular among Puerto Rican youth; Neoperreo, a feminist subgenre emphasizing female control; and Cuban timba-influenced styles integrating despelote and tembleque.",
+     "Sandungueo draws choreographic lineage from Caribbean waistline whining, salsa and merengue knee flexing, and Jamaican dancehall, cross-pollinated with American hip-hop grinding, freak dancing, and twerking."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Sandungueo is influence of Dancehall: Provided foundational dembow riddims and Caribbean waistline whining movements.",
+     "Sandungueo is sibling of Twerking: Shares sexually suggestive hip and gluteal isolation techniques from African-diasporic urban roots.",
+     "Sandungueo is influence of Salsa: Contributed knee-flexing and rhythmic hip swivels, though sandungueo departs from front-to-front frame."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From Puerto Rican underground clubs to political demonstrations, discover how perreo transformed street grinding into a cultural battleground of female agency.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "the first steps of Sandungueo",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: the first steps of Sandungueo.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic San Juan street dancer and cultural historian who emphasizes rhythm, pelvis control, and respectful partnering boundaries."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Slightly bent-over torso with knees continuously flexed downward and upward.",
+      "Loose, casual arm gestures derived from hip-hop dance styles.",
+      "Front-to-back pelvic thrusting, circular hip swivels, and vigorous pelvis grinding."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Dembow syncopated kick-and-snare pattern.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Never initiate physical grinding without explicit partner consent; the leading partner retains full agency to walk away at any time."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the first steps of Sandungueo.",
+      "Traditionally danced for social recreation, flirtation, and youth clubbing, sandungueo has also functioned as a tool of bodily autonomy and political expression.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Sandungueo",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Sandungueo.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic San Juan street dancer and cultural historian who emphasizes rhythm, pelvis control, and respectful partnering boundaries."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Slightly bent-over torso with knees continuously flexed downward and upward.",
+      "Loose, casual arm gestures derived from hip-hop dance styles.",
+      "Front-to-back pelvic thrusting, circular hip swivels, and vigorous pelvis grinding."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Dembow syncopated kick-and-snare pattern.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Pelvic grinding: Swiveling and thrusting the hips front-to-back against a partner's pelvis or into open space.",
+      "Knee flexing bounce: Rhythmic downward and upward flexing of the knees borrowed from salsa and merengue bounce."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Never initiate physical grinding without explicit partner consent; the leading partner retains full agency to walk away at any time."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Back-to-front partner alignment, solo spot dancing, or group lines alternating dancers."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Sandungueo.",
+      "Key figures include music producer DJ Blass (Sandunguero Vol. 1 and 2), reggaeton pioneer Ivy Queen, Bad Bunny (who championed solo perreo with 'Yo Perreo Sola'), Ms Nina (pioneering neoperreo), and political opponent Senator Velda González.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Sandungueo",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Sandungueo.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic San Juan street dancer and cultural historian who emphasizes rhythm, pelvis control, and respectful partnering boundaries."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Slightly bent-over torso with knees continuously flexed downward and upward.",
+      "Loose, casual arm gestures derived from hip-hop dance styles.",
+      "Front-to-back pelvic thrusting, circular hip swivels, and vigorous pelvis grinding."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Dembow syncopated kick-and-snare pattern.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Emparedado: A line formation where multiple dancers grind in a sequence alternating genders."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Never initiate physical grinding without explicit partner consent; the leading partner retains full agency to walk away at any time."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Back-to-front partner alignment, solo spot dancing, or group lines alternating dancers."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Sandungueo.",
+      "Sandungueo draws choreographic lineage from Caribbean waistline whining, salsa and merengue knee flexing, and Jamaican dancehall, cross-pollinated with American hip-hop grinding, freak dancing, and twerking.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "4/4",
+  "rhythm_pattern": "Dembow syncopated kick-and-snare pattern",
+  "instruments": [
+   "Drum machines",
+   "Synthesizers",
+   "Samplers",
+   "Electronic bass"
+  ],
+  "vocal_style": "Fast Spanish rap delivery, call-and-response chants, and melodic urban vocal hooks",
+  "musical_form": "Verse-chorus structure driven by looping percussive dembow grooves",
+  "mood": [
+   "Sensual",
+   "Aggressive",
+   "Erotic",
+   "Provocative",
+   "Energetic"
+  ],
+  "sound_description": "A synthetic urban Caribbean production dominated by punchy electronic dembow beats, rolling sub-bass, and rapid Spanish lyrical rhyming.",
+  "listen_before_composing": [
+   "Yo Perreo Sola — Bad Bunny",
+   "Sandunguero Vol. 1 — DJ Blass",
+   "Sandunguero Vol. 2 — DJ Blass",
+   "La noche esta buena — Don Omar ft. Daddy Yankee"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Sandungueo (Puerto Rico). Meter 4/4. Rhythm pattern: Dembow syncopated kick-and-snare pattern. Instruments: Drum machines, Synthesizers, Samplers, Electronic bass. Vocal style: Fast Spanish rap delivery, call-and-response chants, and melodic urban vocal hooks. Form: Verse-chorus structure driven by looping percussive dembow grooves. Mood: Sensual, Aggressive, Erotic, Provocative, Energetic. It should sound like this: A synthetic urban Caribbean production dominated by punchy electronic dembow beats, rolling sub-bass, and rapid Spanish lyrical rhyming. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "P6goMQGA60w",
+   "checked_by_vision_model": true,
+   "title": "Las eras del sandungueo boricua 🇵🇷🔥🇵🇷❤️‍🔥 #dance #sandungueo #viralvideo"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "There is no formal traditional dress; dancers wear contemporary urban streetwear suited to nightclubs, discotheques, block parties, and street rallies. Venues range from dimly lit Caribbean clubs to public squares during political protests.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AA_couple_dancing_perreo.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AGrinding_couple.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/A_couple_dancing_perreo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e3/A_couple_dancing_perreo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Carlos Carvacho from Santiago, Chile / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AA_couple_dancing_perreo.jpg",
+    "description": "A couple dancing perreo."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Grinding_couple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Grinding_couple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Jason RollisonThe original uploader was Guerillero at  Wikimedia Commons. / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGrinding_couple.jpg",
+    "description": "A man and woman grinding."
+   }
+  ],
+  "footage": [
+   {
+    "title": "Perreo Y Marroneo Riquisimo En Una Fiesta🔥",
+    "url": "https://archive.org/details/Httpswww.youtube.comwatchv4ShsWyihsQ4",
+    "year": 2017,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "perreo lap dance",
+    "url": "https://archive.org/details/larissa-moraes-sexy-lapdance",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "perreo lap dance comp",
+    "url": "https://archive.org/details/lapdance-anal-4-us-google-chrome-2025-08-13-01-04-36",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "perreo lap dance",
+    "url": "https://archive.org/details/alberto-dj-con-kitty-chupito-erotico",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Crowded, neon-lit Caribbean nightclubs with bass pulsing through the floor.",
+   "Side profiles of knees rhythmically bouncing in unison with dembow beats.",
+   "Archival footage of the 2019 San Juan political street perreo."
+  ],
+  "costume_notes": "There is no formal traditional dress; dancers wear contemporary urban streetwear suited to nightclubs, discotheques, block parties, and street rallies. Venues range from dimly lit Caribbean clubs to public squares during political protests.",
+  "setting_notes": "Traditionally danced for social recreation, flirtation, and youth clubbing, sandungueo has also functioned as a tool of bodily autonomy and political expression. It sparked widespread moral panics among conservative leaders in Puerto Rico, Cuba, and the US, but was prominently mobilized during the 2019 San Juan political protests that led to Governor Ricardo Rosselló's resignation.",
+  "map": {
+   "country": "Puerto Rico",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "209 tutorial(s) of the street-urban family studied",
+  "videos_studied": 209,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "one two three four",
+   "cross",
+   "5-6-7-8",
+   "bend your knees",
+   "let's go",
+   "lean back",
+   "hit",
+   "slow down",
+   "stop",
+   "shoulders back",
+   "out",
+   "5 6 7 8"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "layering",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "teaching steps written out"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sandungueo",
+  "https://www.wikidata.org/wiki/Q1967893",
+  "https://es.wikipedia.org/wiki/Sandungueo",
+  "https://fr.wikipedia.org/wiki/Perreo",
+  "https://de.wikipedia.org/wiki/Perreo"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "e349f39aa57ae5be17b4b24b208e09b9c239f03ee786fd889ed480baf98ccb7c",
+ "hero_checked": "pass"
+}

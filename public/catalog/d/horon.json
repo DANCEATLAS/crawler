@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "horon",
  "name": "Horon",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "TR"
@@ -11,9 +11,20 @@
   "slug": "horon",
   "name": "Horon",
   "country": "Turkey",
+  "country_code": "TR",
+  "flag_emoji": "🇹🇷",
   "region": "Eastern Black Sea (Pontic)",
+  "family": "folk-circle",
   "era": "term attested 1303",
-  "profile": "Group folk dances of Turkey’s Eastern Black Sea region in circle/line formation with rapid footwork, jumps and shoulder shimmies; from Greek choros, Pontic Greek roots, 50+ regional variants, typically to kemençe or tulum. NOT UNESCO — the 2021 inscription claim is false.",
+  "tagline": "Fast, trembling circle dance of the Eastern Black Sea.",
+  "profile": "Horon is a traditional Turkish folk dance originating along the Eastern Black Sea coast from the border of Samsun to the Georgian border. Performed by men, women, or mixed groups in lines or circles, the dance accelerates as musicians play instruments like the kemençe, tulum, or davul-zurna. Dancers link hands, vibrating their shoulders and bodies with sudden squats and swift leg movements. It forms a key part of local weddings, engagement ceremonies, highland festivals, and military send-offs.",
+  "insight": "Danced along Turkey's Eastern Black Sea coast, over 50 variations of horon feature synchronized shoulder tremblings that pop-culture lore attributes to the nervous wriggling of anchovies caught in fishing nets.",
+  "aliases": [
+   "Horan",
+   "Karadeniz horonu",
+   "Laz horon",
+   "Khoron"
+  ],
   "related": [
    "sufi-whirling",
    "turkish-folk-dance",
@@ -21,6 +32,13 @@
    "animal-dance",
    "bar"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Horon",
+   "https://www.wikidata.org/wiki/Q3567511",
+   "https://de.wikipedia.org/wiki/Horon_(Tanz)"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Horon",
+  "wikidata_qid": "Q3567511",
   "unesco": false,
   "hero_video_youtube_id": "Ld0Q3RlDqQs",
   "image_significance": {
@@ -29,8 +47,40 @@
    "captions": [],
    "curated_at": null
   },
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-23T17:17:36Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "### Origins and History\nThe term horon derives from the Greek choros, meaning dance, with its earliest recorded Turkic usage appearing in the Codex Cumanicus in 1303. In the provinces of Ordu and Giresun, the tradition is locally referred to as horan. Historically performed mainly by fishermen along the Eastern Black Sea coast of Turkey, horon represents the Turkish equivalent of the Pontian Greek serra war dance and bears resemblance to the ancient Greek Pyrrhic armed dance. \n\n### How It Is Danced\nHoron is performed by a group of dancers without a fixed limit on participant numbers, arranged in a straight line or a circle while holding hands. The performance initiates with dancers stepping forward and backward, progressively gathering speed. Dancers execute synchronized arm swings up and down, sudden squats, fast shoulder shimmies known as tremoulo, and continuous trembling of the entire body. As the progression continues, dancers draw close together, holding hands while executing rapid leg movements before resuming sweeping arm swings toward the conclusion. Technique details such as precise step counts are not described in sources.\n\n### Music and Instruments\nMusic for horon is either purely instrumental or accompanied by vocal türkü. The primary instrumental accompaniment includes the kemençe—a three-stringed bowed box-necked lute—alongside the clarinet, tulum (bagpipe), and davul-zurna combination. As the musician increases the tempo on the instrument, the dancers continuously accelerate their movements to mirror the rising musical velocity.\n\n### Costume and Setting\nMale dancers traditionally dress in pitch-black costumes adorned with silver sashes and bands, wearing hood-like hoods. The setting spans community gatherings across the Eastern Black Sea region, ranging from coastal villages to mountain pastures.\n\n### Occasions and Meaning\nHoron is widely performed at family and civic milestones, including weddings, engagement ceremonies, military send-off ceremonies, and regional highland festivals. Folk tradition views the distinct, jerky shoulder tremors of the dance as inspired by the nervous agitation of anchovies trapped in fishing nets.\n\n### Notable Figures\nnot described in sources\n\n### Regional Variants\nMore than 50 variations of horon exist within a single region. Depending on local customs and events, performance variations include male-only horon, female-only horon (girl horon), and mixed male-female groups (karma horon). In Ordu and Giresun, the variant name horan is used.\n\n### Lineage\nHoron belongs to the Turkish folk dance family, sharing historical roots with Pontic Greek dances such as the serra and Pyrrhic armed dances. It shares thematic similarities with regional folk dances like dabke, khigga, and tamzara.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Horon_karadeniz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Horon_karadeniz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 800,
+    "height": 536,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Macukali / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHoron_karadeniz.jpg",
+    "description": "Horon a Pontic folk dance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Turkey_folk_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Turkey_folk_dance.jpg/1280px-Turkey_folk_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5472,
+    "height": 3648,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Biser Todorov / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATurkey_folk_dance.jpg",
+    "description": "Children from Turkey perform folk dance"
+   }
+  ],
+  "publish_gate": "publish",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -43,6 +93,213 @@
    "animal-dance",
    "armenian-dance"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The term horon derives from the Greek choros, meaning dance, with its earliest recorded Turkic usage appearing in the Codex Cumanicus in 1303. In the provinces of Ordu and Giresun, the tradition is locally referred to as horan. Historically performed mainly by fishermen along the Eastern Black Sea coast of Turkey, horon represents the Turkish equivalent of the Pontian Greek serra war dance and bears resemblance to the ancient Greek Pyrrhic armed dance.",
+   "how_it_is_danced": "Horon is performed by a group of dancers without a fixed limit on participant numbers, arranged in a straight line or a circle while holding hands. The performance initiates with dancers stepping forward and backward, progressively gathering speed. Dancers execute synchronized arm swings up and down, sudden squats, fast shoulder shimmies known as tremoulo, and continuous trembling of the entire body. As the progression continues, dancers draw close together, holding hands while executing rapid leg movements before resuming sweeping arm swings toward the conclusion. Technique details such as precise step counts are not described in sources.",
+   "music_and_instruments": "Music for horon is either purely instrumental or accompanied by vocal türkü. The primary instrumental accompaniment includes the kemençe—a three-stringed bowed box-necked lute—alongside the clarinet, tulum (bagpipe), and davul-zurna combination. As the musician increases the tempo on the instrument, the dancers continuously accelerate their movements to mirror the rising musical velocity.",
+   "costume_and_setting": "Male dancers traditionally dress in pitch-black costumes adorned with silver sashes and bands, wearing hood-like hoods. The setting spans community gatherings across the Eastern Black Sea region, ranging from coastal villages to mountain pastures.",
+   "occasions_and_meaning": "Horon is widely performed at family and civic milestones, including weddings, engagement ceremonies, military send-off ceremonies, and regional highland festivals. Folk tradition views the distinct, jerky shoulder tremors of the dance as inspired by the nervous agitation of anchovies trapped in fishing nets.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "More than 50 variations of horon exist within a single region. Depending on local customs and events, performance variations include male-only horon, female-only horon (girl horon), and mixed male-female groups (karma horon). In Ordu and Giresun, the variant name horan is used.",
+   "lineage": "Horon belongs to the Turkish folk dance family, sharing historical roots with Pontic Greek dances such as the serra and Pyrrhic armed dances. It shares thematic similarities with regional folk dances like dabke, khigga, and tamzara."
+  },
+  "teaching": {
+   "rhythm": "Accelerating meter accompanied by kemençe, tulum, or davul-zurna",
+   "formation": "Line or circle holding hands",
+   "level_notes": "Requires high speed, agility, and shoulder tremor control",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
+  },
+  "claims": [
+   {
+    "text": "Horon is a group of traditional folk dances from the Eastern Black Sea Region in Turkey.",
+    "source": "https://en.wikipedia.org/wiki/Horon"
+   },
+   {
+    "text": "The term horon derives from the Greek word choros, with its earliest Turkic appearance in 1303.",
+    "source": "https://en.wikipedia.org/wiki/Horon"
+   },
+   {
+    "text": "In Ordu and Giresun provinces, the dance is called horan.",
+    "source": "https://en.wikipedia.org/wiki/Horon"
+   },
+   {
+    "text": "Over 50 variations of horon have been identified in a single region.",
+    "source": "https://en.wikipedia.org/wiki/Horon"
+   },
+   {
+    "text": "Horon involves fast shoulder shimmy, trembling of the entire body, and sudden squats.",
+    "source": "https://en.wikipedia.org/wiki/Horon"
+   },
+   {
+    "text": "Horon was traditionally danced mainly by fishermen along the Eastern Black Sea coast.",
+    "source": "https://de.wikipedia.org/wiki/Horon_(Tanz)"
+   },
+   {
+    "text": "Male dancers traditionally wear pitch-black costumes with silver sashes and hoods.",
+    "source": "https://de.wikipedia.org/wiki/Horon_(Tanz)"
+   },
+   {
+    "text": "Dancers link hands in a line or circle, accelerating as the musician plays faster on the kemençe.",
+    "source": "https://de.wikipedia.org/wiki/Horon_(Tanz)"
+   },
+   {
+    "text": "The shoulder movements are popularly believed to be inspired by anchovies twitching in nets.",
+    "source": "https://de.wikipedia.org/wiki/Horon_(Tanz)"
+   }
+  ],
+  "citation": {
+   "claims": 9,
+   "supported": 9,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Horon karadeniz.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Horon_karadeniz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Horon_karadeniz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 800,
+    "height": 536,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Macukali",
+    "description": "Horon a Pontic folk dance",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHoron_karadeniz.jpg",
+    "attribution": "Macukali / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Turkey folk dance.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Turkey_folk_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Turkey_folk_dance.jpg/1280px-Turkey_folk_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5472,
+    "height": 3648,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Biser Todorov",
+    "description": "Children from Turkey perform folk dance",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATurkey_folk_dance.jpg",
+    "attribution": "Biser Todorov / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Precise footwork mechanics and counts are not described in sources",
+   "Tempo in BPM and exact musical meters are not described in sources"
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Accelerating tempo played continuously faster by the musician",
+   "instruments": [
+    "kemençe",
+    "tulum",
+    "davul",
+    "zurna",
+    "clarinet"
+   ],
+   "vocal_style": "Instrumental or accompanied by türkü (chanted/singing poetry)",
+   "musical_form": "Continuous acceleration driving dance intensity",
+   "mood_keywords": [
+    "energetic",
+    "intense",
+    "fast",
+    "driving"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A driving, rapidly accelerating sound led by the rhythmic bowing of the three-stringed kemençe or the drone of the tulum bagpipe, accompanied by drum or wind instruments."
+  },
+  "movement_profile": {
+   "posture": "Upright line formation transitioning to close-packed posture during rapid leg work",
+   "footwork": "not described in sources",
+   "arms_and_hands": "Holding hands in line or circle; swinging arms up and down synchronously",
+   "hips_and_torso": "Trembling of the entire body with fast shoulder shimmy (tremoulo)",
+   "formation_and_space": "Straight line or semicircle/circle, moving forward and backward, drawing close together",
+   "partnering": "Group line/circle formation holding hands",
+   "tempo_feel": "Continuously accelerating from slow initial steps to intense rapid speed",
+   "signature_moves": [
+    {
+     "name": "Tremoulo",
+     "description": "Fast shoulder shimmy and full body trembling"
+    },
+    {
+     "name": "Synchronized Arm Swing",
+     "description": "Arms swinging up and down synchronously while linked in line"
+    },
+    {
+     "name": "Sudden Squat",
+     "description": "Abrupt dropping into a squat position during line progression"
+    }
+   ],
+   "levels_and_jumps": "Includes sudden squats and upright standing work; jumps not described in sources",
+   "difficulty": "advanced",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "Vibrating Shoulders of the Black Sea",
+   "logline": "Discover Horon, the rapid line dance of Turkey's Eastern Black Sea where linked dancers mirror accelerating musical speeds through shoulder shimmies and sudden squats.",
+   "beats": [
+    "Introduction to the Black Sea coast and the sound of the three-stringed kemençe",
+    "Dancers linking hands to form a straight line and circle",
+    "Demonstration of the shoulder shimmy (tremoulo) and body trembling",
+    "The accelerating drum beat leading into sudden squats and close-knit leg movements",
+    "A community celebration featuring male, female, and mixed horon groups"
+   ],
+   "visual_motifs": [
+    "Pitch-black traditional costumes with silver sashes",
+    "Bowed kemençe playing in accelerating tempo",
+    "Linked hands moving in synchronized upward arm swings"
+   ],
+   "instructor_persona": "An energetic Black Sea folk tradition leader guiding dancers through group coordination and rapid timing",
+   "music_cue": "A single kemençe bowing an accelerating melody alongside a davul drum beat"
+  },
+  "connections": [
+   {
+    "name": "Serra",
+    "relation": "variant",
+    "note": "Horon is the Turkish equivalent of the Pontian Greek serra war dance."
+   },
+   {
+    "name": "Dabke",
+    "relation": "sibling",
+    "note": "Shares line dance characteristics with Middle Eastern folk dances."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
+  "researched_at": "2026-12-23T17:17:36Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
+  "via": {
+   "rhythm": "performance"
+  }
  },
  "performances": [
   {
@@ -100,6 +357,15 @@
    }
   }
  ],
- "fingerprint": "a66f42120d2a7e55",
- "updated": "2026-11-28"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 8,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/horon.json"
+ },
+ "fingerprint": "a84d54d5df3d5d34",
+ "updated": "2026-12-23"
 }

@@ -11,7 +11,7 @@
 ## Episode 1 · Meet Abayı · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Humor of Middle Age in Shaki
+NARRATION: The humor of middle age in Shaki.
 NARRATION: This is Abayı. Traditional.
 ON SCREEN: Hero video, first 10 seconds (Lw9W3d8YFD0)
 ON SCREEN: Title card: Abayı · Azerbaijan · Traditional
@@ -19,7 +19,7 @@ MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
 NARRATION: Abayı originates in the Shaki and Zaqatala regions of Azerbaijan.
-NARRATION: The dance takes its name from local terminology for middle-aged people, called Abayı. Shaki composers created the melody.
+NARRATION: The dance takes its name from local terminology where middle-aged people are called "Abayı." Shaki composers created the melody.
 NARRATION: Historically, Abayı begins as a group performance before evolving into an individual solo dance style.
 ON SCREEN: Map: Azerbaijan · Europe
 ON SCREEN: Image — MISSING
@@ -29,14 +29,14 @@ MUSIC: underscore
 NARRATION: The primary subject matter of Abayı is middle age.
 NARRATION: The dance serves as an entertaining performance that humorously portrays the middle-aged phase of life.
 NARRATION: The practice brings health benefits including cardiovascular improvement, muscle and bone strengthening, increased flexibility, better coordination, built endurance, and stress reduction.
-NARRATION: Today it remains a living tradition.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Middle-aged men or women perform the dance at a slow tempo.
 NARRATION: Performers use slightly exaggerated and humorous movements to convey the theme of middle age.
-NARRATION: Dancers originally executed the form in groups, while modern practice focuses on individual solo performance.
+NARRATION: Originally executed in group formations, modern practice focuses on individual solo performance.
 NARRATION: Watch for middle-age exaggeration.
 ON SCREEN: Hero video full screen, 30–45 s (Lw9W3d8YFD0)
 ON SCREEN: Captions name each signature move as it appears
@@ -44,10 +44,10 @@ ON SCREEN: Formation: Individual solo dance space; historically performed in gro
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Shaki composers created the melody of Abayı.
-NARRATION: Performers dance to a slow tempo accompanied by traditional Azerbaijani instruments: the long-necked plucked lute, known as the tar; the bowed spike fiddle, or kamancha; the plucked folk lute, or saz; and the frame drum, known as the daf.
+NARRATION: Shaki composers wrote the melody of Abayı.
+NARRATION: The performance is set to a slow tempo and is traditionally accompanied by Azerbaijani musical instruments: the long-necked plucked lute (tar), bowed spike fiddle (kamancha), plucked folk lute (saz), and frame drum (daf).
 NARRATION: Listen for the tar, kamancha, saz, and daf.
-NARRATION: Shaki musicians composed the melody. The daf provides rhythmic framing alongside the melodic interplay of the tar, saz, and kamancha at a slow, measured tempo suitable for comedic pantomime.
+NARRATION: The music features melody composed by Shaki musicians, driven by the rhythmic framing of the daf alongside the melodic interplay of the tar, saz, and kamancha at a slow, measured tempo suitable for comedic pantomime.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -61,7 +61,7 @@ MUSIC: underscore
 NEEDS: costume_and_setting, images
 
 ### 7. The people (60 s) · `people`
-NARRATION: Abayı belongs to the Azerbaijani folk dance tradition. It originates as a traditional group dance in Shaki and Zaqatala before evolving into its present individual solo form.
+NARRATION: Abayı belongs to the Azerbaijani folk dance tradition, originating as a traditional group dance in Shaki and Zaqatala before evolving into its present individual solo form.
 ON SCREEN: Names on screen as they are spoken
 MUSIC: underscore
 NEEDS: notable_figures
@@ -80,16 +80,16 @@ NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover Abayı, an Azerbaijani solo dance from Shaki and Zaqatala that turns the posture and gestures of middle age into slow-paced comic art.
-NARRATION: Two references are listed with the profile.
+NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
 ## Chapter 1 · First steps — the first steps of Abayı · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 covers the first steps of Abayı.
-NARRATION: The overall difficulty level is beginner.
-NARRATION: Your instructor is encouraging and expressive, emphasizing theatrical humor, character interpretation, and relaxed movement over rigid technical precision.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Abayı.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: An encouraging, expressive instructor who emphasizes theatrical humor, character interpretation, and relaxed movement over rigid technical precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -126,13 +126,13 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid fast tempos and aggressive athletic movements that detract from the slow, humorous characterization.
+NARRATION: Avoid fast tempo or aggressive athletic movements that detract from the slow, humorous characterization.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Listen to the count-in.
-NARRATION: Perform the full sequence at full tempo, twice.
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
@@ -148,9 +148,9 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Abayı · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 focuses on building the dance of Abayı.
-NARRATION: The overall difficulty level is beginner.
-NARRATION: Your instructor is encouraging and expressive, emphasizing theatrical humor, character interpretation, and relaxed movement over rigid technical precision.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Abayı.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: An encouraging, expressive instructor who emphasizes theatrical humor, character interpretation, and relaxed movement over rigid technical precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -174,7 +174,7 @@ MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Use middle-age exaggeration by adding humorous, exaggerated physical gestures that illustrate the mannerisms of middle age.
+NARRATION: Middle-age exaggeration: Humorous, exaggerated physical gestures illustrating the mannerisms of middle age.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -188,13 +188,13 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid fast tempos and aggressive athletic movements that detract from the slow, humorous characterization.
+NARRATION: Avoid fast tempo or aggressive athletic movements that detract from the slow, humorous characterization.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Listen to the count-in.
-NARRATION: Perform the full sequence at full tempo, twice, utilizing individual solo dance space while noting it was historically performed in groups.
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Individual solo dance space; historically performed in groups.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
@@ -209,9 +209,9 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Abayı · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 is about dancing Abayı fully.
-NARRATION: The overall difficulty level is beginner.
-NARRATION: Your instructor is encouraging and expressive, emphasizing theatrical humor, character interpretation, and relaxed movement over rigid technical precision.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Abayı.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: An encouraging, expressive instructor who emphasizes theatrical humor, character interpretation, and relaxed movement over rigid technical precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -235,7 +235,7 @@ MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Use middle-age exaggeration by adding humorous, exaggerated physical gestures that illustrate the mannerisms of middle age.
+NARRATION: Middle-age exaggeration: Humorous, exaggerated physical gestures illustrating the mannerisms of middle age.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -249,13 +249,13 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid fast tempos and aggressive athletic movements that detract from the slow, humorous characterization.
+NARRATION: Avoid fast tempo or aggressive athletic movements that detract from the slow, humorous characterization.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Listen to the count-in.
-NARRATION: Perform the full sequence at full tempo, twice, utilizing individual solo dance space while noting it was historically performed in groups.
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Individual solo dance space; historically performed in groups.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
@@ -291,9 +291,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 476 tutorial(s) of the folk-circle family studied · videos studied: 476
+Source: 487 tutorial(s) of the folk-circle family studied · videos studied: 487
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; hop back; un dos; let's go; putar; adelante atrs
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; right left right; hop back; un dos; let's go; putar
 
 Sources (2): https://en.wikipedia.org/wiki/Abayi; https://www.wikidata.org/wiki/Q4663610

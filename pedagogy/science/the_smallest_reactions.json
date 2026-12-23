@@ -4,7 +4,8 @@
  "tags": [
   "names_the_feeling"
  ],
- "written_at": "2026-12-16T06:09:47Z",
+ "written_at": "2026-12-23T18:11:01Z",
+ "question": 2,
  "sources": [
   {
    "url": "https://en.wikipedia.org/wiki/Microexpression",
@@ -13,6 +14,33 @@
    "authors": "Wikipedia contributors",
    "year": "",
    "journal": "Wikipedia",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/1907.05023",
+   "kind": "preprint",
+   "title": "Micro-expression Action Unit Detection with Spatio-temporal Adaptive Pooling",
+   "authors": "Yante Li, Xiaohua Huang, Guoying Zhao",
+   "year": "2019",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2303.13653",
+   "kind": "preprint",
+   "title": "Efficient Neural Architecture Search for Emotion Recognition",
+   "authors": "Monu Verma, Murari Mandal, Satish Kumar Reddy, Yashwanth Reddy Meedimale, Santosh Kumar Vipparthi",
+   "year": "2023",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2106.06489",
+   "kind": "preprint",
+   "title": "Shallow Optical Flow Three-Stream CNN for Macro- and Micro-Expression Spotting from Long Videos",
+   "authors": "Gen-Bing Liong, John See, Lai-Kuan Wong",
+   "year": "2021",
+   "journal": "arXiv (a preprint: not reviewed)",
    "cited_by": 0
   },
   {
@@ -52,10 +80,39 @@
    "cited_by": 51
   }
  ],
- "quotes_offered": 0,
- "findings": [],
- "principle": "The provided sources study microexpressions, psychological traits like alexithymia, and emotion recognition algorithms, but do not contain research about learning or teaching movement, music, or the wish to keep practising.",
- "for_the_teacher": [],
- "when_it_does_not_apply": "",
- "status": "thin"
+ "read_from": [
+  "arXiv",
+  "Europe PMC"
+ ],
+ "quotes_offered": 4,
+ "findings": [
+  {
+   "finding": "Microexpressions are involuntary, brief facial expressions that occur when an individual attempts to hide their true emotional response.",
+   "quote": "It is the innate result of a voluntary and an involuntary emotional response occurring simultaneously and conflicting with one another. It occurs when the amygdala responds appropriately to the stimuli that the individual experiences and wishes to conceal this specific emotion.",
+   "source": "https://en.wikipedia.org/wiki/Microexpression"
+  },
+  {
+   "finding": "These expressions are difficult to detect because they last less than 0.5 seconds and have low intensity, often requiring high-speed cameras or frame-by-frame analysis.",
+   "quote": "Microexpression AU detection is challenging due to the small quantity of micro-expression databases, low intensity, short duration of facial muscle change, and class imbalance.",
+   "source": "https://arxiv.org/abs/1907.05023"
+  },
+  {
+   "finding": "Individuals with high alexithymia show reduced performance in recognizing these subtle emotional cues.",
+   "quote": "On the behavioral tasks, as expected, alexithymics performed worse on recognition of micro expressions and emotional mentalizing.",
+   "source": "https://europepmc.org/article/MED/19492045"
+  },
+  {
+   "finding": "Training tools can help improve the ability of individuals, including those with schizophrenia, to recognize these micro-expressions.",
+   "quote": "Patients with schizophrenia make significant improvements in emotion recognition following training with this tool, suggesting that brief remediation therapy may be a valuable adjunct to existing treatment programmes.",
+   "source": "https://europepmc.org/article/MED/17076965"
+  }
+ ],
+ "principle": "Microexpressions are involuntary, fleeting facial movements lasting less than half a second that reveal genuine emotions a person is attempting to conceal.",
+ "for_the_teacher": [
+  "The AI should be aware that a person may be concealing their true feelings through involuntary microexpressions.",
+  "The AI should not assume it can accurately interpret these fleeting expressions without specialized, high-speed analysis.",
+  "The AI should maintain a supportive environment, as it cannot fully control or perfectly read the user's hidden emotional state."
+ ],
+ "when_it_does_not_apply": "Findings from Li et al. (2019), Verma et al. (2023), and Liong et al. (2021) are based on preprints that have not been peer-reviewed.",
+ "status": "ok"
 }

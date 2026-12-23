@@ -1,0 +1,131 @@
+{
+ "slug": "seis-puerto-rico",
+ "version": 4,
+ "fingerprint": "890703aae41e24bb",
+ "asked_at": "2026-12-23T18:52:58Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Seis",
+   "kind": "encyclopedia",
+   "chars": 3109
+  },
+  {
+   "url": "https://archive.org/details/acuerdo_034_2019_res_059_2019",
+   "kind": "book",
+   "chars": 4400
+  },
+  {
+   "url": "https://revistas.um.es/educatio/article/view/187141",
+   "kind": "study",
+   "chars": 844,
+   "index": "doaj",
+   "title": "Educación musical desde una perspectiva del movimiento"
+  },
+  {
+   "url": "https://dumas.ccsd.cnrs.fr/dumas-05003001v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Le tango queer à Buenos Aires. Défendre ses droits par l’art de visibiliser les corps invisibilisés / Queer tango in Buenos Aires. Defending rights through the art of making invisible bodies, visible"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED209024",
+   "kind": "study",
+   "chars": 1296,
+   "index": "eric",
+   "title": "The Music of Puerto Rico; A Classroom Music Handbook."
+  },
+  {
+   "url": "https://doi.org/10.19179/2319-0868.652",
+   "kind": "study",
+   "chars": 785,
+   "index": "doaj",
+   "title": "SISTEMA LABAN/BARTENIEFF DE ANÁLISE DE MOVIMENTO: Grandes Temas - Caminhos para uma Prática Criativa de Dança na Educação Infantil"
+  },
+  {
+   "url": "https://hal.science/hal-04825529v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Musique et littérature en Guyane : explorer la transdiction / الموسيقى والأدب في غيانا: استكشاف النقل almusiqaa wal'adab fi ghiana: astikshaf alnaql"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The seis is a type of Puerto Rican Jíbaro dance music closely associated with the décima, originating in the latter half of the 17th century in the southern part of Spain.",
+   "stands_on": "https://en.wikipedia.org/wiki/Seis",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The seis is influenced by Spanish, African, and Taino cultures, with Arabian aspects coming from Spain where Muslims or Moors ruled for over 700 years.",
+   "stands_on": "https://en.wikipedia.org/wiki/Seis",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The word means six, which may have come from the custom of having six couples perform the dance, though many more couples eventually became quite common.",
+   "stands_on": "https://en.wikipedia.org/wiki/Seis",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Men and women form separate lines down the hall or in an open place of beaten earth, one group facing the other, approaching and crossing each other while tapping out the rhythm with their feet.",
+   "stands_on": "https://en.wikipedia.org/wiki/Seis",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The melodies and harmonies are simple, usually performed on the cuatro, guitar, bongó, and güiro, accompanied by a solo voice.",
+   "stands_on": "https://en.wikipedia.org/wiki/Seis",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The seis con décima is one of the types that is not danced to and it is the slowest.",
+   "stands_on": "https://en.wikipedia.org/wiki/Seis",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 1,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://eric.ed.gov/?id=ED209024",
+   "quote": "The document supplies: a brief history of Puerto Rico and Puerto Rican music; descriptions and drawings of popular musical instruments (guiro, maracas, caracol, drum or maguey, cuatro, tiple, bordonua, tres, guitar, bomba drums, congas, cla",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 7,
+  "hal": 2,
+  "eric": 1
+ }
+}

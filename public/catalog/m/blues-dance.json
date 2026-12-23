@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "blues-dance",
  "name": "Blues dance",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 6,
-  "missing": 23
+  "one_witness": 8,
+  "missing": 21
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -59,7 +59,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Vegas Blues Dance, in a filmed lesson"
+   ],
+   "count": 4,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "missing"
@@ -68,7 +74,48 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Slow Drag",
+     "counts": "1-2-3-4",
+     "teacher": "Vegas Blues Dance",
+     "lesson": "-kR1-n6RUe0"
+    },
+    {
+     "step": "Tuck Turn",
+     "counts": "1-2-3-4",
+     "teacher": "Vegas Blues Dance",
+     "lesson": "-kR1-n6RUe0"
+    },
+    {
+     "step": "Inside Turn",
+     "counts": "1-2-3-4",
+     "teacher": "Vegas Blues Dance",
+     "lesson": "-kR1-n6RUe0"
+    },
+    {
+     "step": "Rock and Rotate",
+     "counts": "1-2-3-4",
+     "teacher": "Vegas Blues Dance",
+     "lesson": "-kR1-n6RUe0"
+    },
+    {
+     "step": "Pop Turn",
+     "counts": "1-2-3-4",
+     "teacher": "Vegas Blues Dance",
+     "lesson": "-kR1-n6RUe0"
+    },
+    {
+     "step": "Boogie Drop",
+     "counts": "1-2-3-4",
+     "teacher": "Vegas Blues Dance",
+     "lesson": "-kR1-n6RUe0"
+    }
+   ],
+   "witnesses": [
+    "the teacher Vegas Blues Dance, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -151,5 +198,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }

@@ -1,64 +1,86 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "",
+        "duration_minutes": "",
+        "game_version": ""
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "",
+        "seated_version": "",
+        "standing_version": "",
+        "tempo_and_range": ""
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
     "movement_profile": {
-      "arms_and_hands": "Arms held high above the head, hands playing castanets",
-      "difficulty": "intermediate",
-      "footwork": "Small, sharp leaps and rapid heel-toe steps",
-      "formation_and_space": "Couples or groups, circular paths",
-      "hips_and_torso": "Controlled, upright",
-      "levels_and_jumps": "High frequency of small jumps",
-      "partnering": "Coordinated, often mirroring",
-      "posture": "Upright, proud, and vertical",
+      "arms_and_hands": "Arms raised in a curve; hands playing castanets",
+      "difficulty": "advanced",
+      "footwork": "Small hopping steps (sautillant) resembling a varied waltz",
+      "formation_and_space": "Danced in pairs forming various group figures",
+      "hips_and_torso": "Stable torso to support rapid leg movements and jumps",
+      "levels_and_jumps": "Frequent small vertical leaps",
+      "partnering": "Facing partner, often mirroring steps",
+      "posture": "Upright and vertical with arms held high above the head",
       "signature_moves": [
         {
-          "description": "Small, vertical jumps that define the dance's airy quality.",
-          "name": "Leaping steps"
+          "description": "A vertical jump that is the fundamental characteristic of the dance",
+          "name": "Salto"
         }
       ],
-      "tempo_feel": "Fast and energetic",
-      "what_to_avoid": "Avoid slouching; maintain vertical alignment."
+      "tempo_feel": "Fast and athletic",
+      "what_to_avoid": "Avoid heavy landing; the dance should appear airy and vertical."
     },
     "music_profile": {
       "instruments": [
         "Guitar",
         "Bandurria",
         "Lute",
-        "Dulzaina",
-        "Drums"
+        "Accordion",
+        "Castanets"
       ],
       "meter": "3/4 or 6/8",
       "mood_keywords": [
-        "Energetic",
-        "Proud",
-        "Rhythmic"
+        "energetic",
+        "patriotic",
+        "rhythmic",
+        "festive"
       ],
-      "musical_form": "Instrumental introduction followed by sung verses and chorus",
+      "musical_form": "Instrumental introduction, chorus (estribillo), and verses (coplas)",
       "reference_recordings": [
         {
-          "artist": "Traditional",
+          "artist": "Mikhail Glinka",
           "title": "La Jota Aragonesa"
         }
       ],
-      "rhythm_pattern": "Driving, rhythmic pulse marked by strings and percussion",
-      "sound_description": "A lively, percussive sound dominated by the bright, metallic strumming of bandurrias and guitars, punctuated by the sharp click of castanets.",
-      "tempo_bpm": "not described in sources",
-      "vocal_style": "Eight-syllable quartets with assonant rhyme"
+      "rhythm_pattern": "Triple meter with strong accents for jumping",
+      "sound_description": "A bright, driving string-heavy sound dominated by the rapid plucking of bandurrias and lutes, punctuated by the sharp, rhythmic clatter of castanets and powerful, open-voiced singing.",
+      "tempo_bpm": "",
+      "vocal_style": "Powerful solo or duo singing of eight-syllable quartets"
     },
     "teaching": {
       "basic_steps": [
-        "Small, rhythmic leaps",
-        "Heel-toe footwork patterns",
-        "Circular movements reminiscent of a waltz"
+        "Maintain upright posture with arms curved above the head",
+        "Execute small, continuous hopping steps in triple meter",
+        "Coordinate footwork with rhythmic castanet strikes",
+        "Perform lateral movements and turns while facing a partner"
       ],
-      "formation": "Couples or groups, often facing each other",
-      "level_notes": "Requires high stamina and agility due to the leaping nature of the steps.",
-      "rhythm": "3/4 or 6/8 time"
+      "formation": "Pairs or group figures",
+      "level_notes": "Requires high cardiovascular endurance due to constant jumping.",
+      "rhythm": "Triple meter (3/4 or 6/8)"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "542ccc4e3107001673e07ddc443a2b2dc4f5db50d5de43f009231df94270ff84",
+  "fingerprint": "8b0f36acb72c32f51d0a21913b37cf27289a31f369e8a3751993ea770361043a",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -66,7 +88,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific technical differences in footwork between the 'pure' styles of Calanda and Zaragoza? Evidence needed: https://fr.wikipedia.org/wiki/Jota"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -80,7 +103,9 @@
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
-    "video": []
+    "video": [
+      "Investigate: Are there archival recordings of the 'Jota Hurtada' of Albarracín to compare its movement to the standard Aragonese Jota? Evidence needed: https://fr.wikipedia.org/wiki/Jota"
+    ]
   },
   "id": "atlas:jota-aragonesa",
   "kind": "atlas",
@@ -90,7 +115,26 @@
   ],
   "music_options": [],
   "name": "Jota Aragonesa",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "85c24e7dafa3836f",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Jota",
+      "question": "What are the specific technical differences in footwork between the 'pure' styles of Calanda and Zaragoza?",
+      "source": "https://fr.wikipedia.org/wiki/Jota",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instructional material for different regional variants."
+    },
+    {
+      "domain": "video",
+      "id": "b5d8324cb0469c8e",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Jota",
+      "question": "Are there archival recordings of the 'Jota Hurtada' of Albarracín to compare its movement to the standard Aragonese Jota?",
+      "source": "https://fr.wikipedia.org/wiki/Jota",
+      "status": "candidate_unreviewed",
+      "why_needed": "To document the evolution and variation of the dance's 'stolen' or 'hurtada' style."
+    }
+  ],
   "research_file": "research_results/jota-aragonesa.json",
   "runtime_active": false,
   "scope": {
@@ -107,6 +151,7 @@
     "https://es.wikipedia.org/wiki/Jota_(música)",
     "https://fr.wikipedia.org/wiki/Jota",
     "https://pt.wikipedia.org/wiki/Jota_(música)",
+    "https://de.wikipedia.org/wiki/Jota_(Tanz)",
     "https://archive.org/details/birch_122up"
   ],
   "state": "researching",

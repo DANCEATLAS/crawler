@@ -72,8 +72,8 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
-| **L0.1** The best teacher | partial | 270 | 10 | 208 | 52 |
-| **L0.2** The widest knowledge | partial | 298 | 24 | 90 | 184 |
+| **L0.1** The best teacher | partial | 270 | 11 | 211 | 48 |
+| **L0.2** The widest knowledge | partial | 299 | 24 | 90 | 185 |
 | **L0.3** Its behaviour fitted to each person | nothing | 113 | 4 | 28 | 81 |
 | **L0.4** People want to keep using it | nothing | 63 | 2 | 8 | 53 |
 
@@ -94,9 +94,9 @@ The weakest links: the lines where nothing exists that the most of the launch re
 _Counted every night by `places` from the map kept by hand (`pipeline_state/places.json`). An answer to the owner says these four first (rule 14)._
 
 1. The places: 86 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 24 are free to read and are not read; 8 wait for a step of the owner's; 19 are closed; 16 were never asked.
-2. The taking: of the 19 places read, what the place says is taken from 10; 4 are read only for whether they state what a profile already states; 5 are only looked at or measured.
-3. The one body: of 1508 published dances, 677 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 3806 times, and nothing compares them 3544 times. Of 10092 statements in words, 69 are held by a second kind of source.
-4. To the agent: 210 dances have a small ready file for an agent; 210 of those files say, subject by subject, what stands behind what they state, and in 88 a second kind of source holds something; 0 agents were ever given the door.
+2. The taking: of the 19 places read, what the place says is taken from 11; 3 are read only for whether they state what a profile already states; 5 are only looked at or measured.
+3. The one body: of 1552 published dances, 700 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 3774 times, and nothing compares them 3457 times. Of 10374 statements in words, 88 are held by a second kind of source.
+4. To the agent: 229 dances have a small ready file for an agent; 229 of those files say, subject by subject, what stands behind what they state, and in 95 a second kind of source holds something; 0 agents were ever given the door.
 
 **The walls, and whose each is to move**
 - The assistant works only when the owner writes, and once a month. The night's machine repeats what it was built to do; it does not make itself better. _The owner's: regular work for the assistant, once the next wall has moved_
@@ -111,29 +111,29 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 95, worse: 11, new: 227, gone: 7
+better: 102, worse: 11, new: 228, gone: 7
+- better: **T2.5** from partial to nightly (2026-12-23)
+- better: **T.topic.a_figure_almost_human** from nothing to partial (2026-12-23)
+- better: **T.topic.how_a_figure_moves_when_it_talks** from nothing to partial (2026-12-23)
+- better: **T.topic.reading_a_feeling_from_a_voice** from nothing to partial (2026-12-23)
+- better: **T.topic.the_smallest_reactions** from nothing to partial (2026-12-23)
+- better: **X.chair.teacher_of_thirty_years** from nothing to partial (2026-12-23)
+- better: **N.stage.pedagogy** from partial to nightly (2026-12-23)
 - worse: **T.topic.why_learners_stop_coming_to_dance_classes** from partial to nothing (2026-12-23)
 - better: **T.topic.what_learners_find_hard_in_a_dance_class** from nothing to partial (2026-12-23)
 - better: **T.topic.a_machine_that_speaks_first** from nothing to partial (2026-12-23)
-- better: **T.topic.what_keeps_people_from_dancing** from nothing to partial (2026-12-23)
-- better: **N1.9** from partial to nightly (2026-12-23)
-- better: **C7.3** from partial to nightly (2026-12-23)
-- better: **T1.2** from partial to nightly (2026-12-23)
-- better: **O5.4** from paper to partial (2026-12-23)
-- better: **T.topic.mentoring** from nothing to partial (2026-12-23)
-- better: **T.topic.online_dance_learning** from nothing to partial (2026-12-23)
-- and 96 more: `CHECKLIST.md` has each
+- and 103 more: `CHECKLIST.md` has each
 
 ## What waits for a session
 
-- Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: 11.
+- Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: 12.
   - **P5.m1** Joint stress metrics for specific physical conditions like prosthetic hips are mapped to ensure safe movement instruction.
   - **T12.m1** A defined set of benchmark dialogue prompts that test the agent's ability to handle frustration and confusion.
   - **T12.m2** A grading script that checks if the agent's replies violate any safety or medical advice rules.
   - **E5.m1** Recognizing a bored learner who has not yet walked away
   - **X1.6.1.m1** Each fact carries its precise geographic place, date of record, cultural group, and specific dance variant version.
-  - and 6 more: `CHECKLIST.md` has each
-- Candidates of the red team waiting for a judgement: 22.
+  - and 7 more: `CHECKLIST.md` has each
+- Candidates of the red team waiting for a judgement: 31.
 - Lines never gone over by a session: 796.
 - What only the owner can decide, and is not decided:
   - **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? (never put to him)
@@ -233,7 +233,7 @@ better: 95, worse: 11, new: 227, gone: 7
 - [ ] **P8** Remembering the person: what is kept, with consent, and carried to another platform
 - [~] **P9** The person's language and manners: the mother tongue; praise and correction differ between cultures
 
-### T. The mentor: how dancing is taught (41 lines: 1 work, 17 in part, 23 do not)
+### T. The mentor: how dancing is taught (41 lines: 2 work, 16 in part, 23 do not)
 - [~] **T1** The crowd wisdom of the best teachers: lessons studied, practices drawn, the mavericks found
   - [~] **T1.1** The learner's voice without the video service's comments: what teachers say on film, studies, our own learners
   - [x] **T1.2** When it is hard: the difficulty as teachers name it on film, what they do at the hard moment, what they offer; three teachers or more
@@ -251,7 +251,7 @@ better: 95, worse: 11, new: 227, gone: 7
   - [ ] **T2.2** A subject on which nothing stood is looked at, not asked again in the same words a month later
   - [ ] **T2.3** What a note tells the mentor to do is checked against its finding: today a note's quotes are checked and its instructions are not
   - [ ] **T2.4** What leans on the field of human-like AI is read last, and only with questions the night leaves unused (the owner, 17 December: 'not that …
-  - [~] **T2.5** The reader of studies asks the index that holds its subject: teaching and the learner's side are asked of the index of education research
+  - [x] **T2.5** The reader of studies asks the index that holds its subject: teaching and the learner's side are asked of the index of education research
 - [ ] **T20** Dancing taught as a universal language (17 November)
 - [ ] **T21** Ease and openness to learning: what puts a person at ease before the first step; learning joined with movement; a side of study and a side …
 - [ ] **T22** Teaching a person a good image of themselves: what the research holds on it is joined into one way of teaching (the owner, 17 December …
@@ -639,17 +639,17 @@ better: 95, worse: 11, new: 227, gone: 7
 ## The lines the machine counts (721), by kind
 
 Each is bound to a thing the machine makes or keeps (a stage of the night, a subject of study, a hole, an open item of the ledger) and takes its state from it. `CHECKLIST.md` writes each one out.
-- `topic`: 147 lines: 0 work, 140 in part, 7 do not
+- `topic`: 147 lines: 0 work, 144 in part, 3 do not
 - `hole`: 119 lines: 0 work, 0 in part, 119 do not
 - `board`: 110 lines: 41 work, 35 in part, 34 do not
 - `ledger`: 88 lines: 0 work, 0 in part, 88 do not
-- `stage`: 47 lines: 30 work, 13 in part, 4 do not
+- `stage`: 47 lines: 31 work, 12 in part, 4 do not
 - `need`: 44 lines: 0 work, 16 in part, 28 do not
 - `practice`: 43 lines: 0 work, 43 in part, 0 do not
 - `drill`: 40 lines: 4 work, 18 in part, 18 do not
 - `card`: 29 lines: 0 work, 14 in part, 15 do not
-- `chair`: 27 lines: 0 work, 11 in part, 16 do not
+- `chair`: 27 lines: 0 work, 12 in part, 15 do not
 - `watch`: 14 lines: 0 work, 8 in part, 6 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 74268 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 74360 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

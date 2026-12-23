@@ -1,13 +1,100 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex power moves",
+          "High-risk acrobatics"
+        ],
+        "counts": "Simple 4-count patterns.",
+        "duration_minutes": "15",
+        "game_version": "Freeze dance game using basic toprock steps."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Floor work",
+          "High-impact jumps",
+          "Weight-bearing on wrists"
+        ],
+        "counts": "Simplified 4-count rhythm.",
+        "seated_version": "Seated toprock movements focusing on arm and torso rhythm.",
+        "standing_version": "Modified toprock with support, avoiding floor transitions.",
+        "tempo_and_range": "Reduced tempo, limited range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Used for weight-bearing, balance, and expressive gestures.",
+      "difficulty": "intermediate",
+      "footwork": "Circular patterns on the floor using hands and feet for support.",
+      "formation_and_space": "The cipher (circle) is the primary spatial path.",
+      "hips_and_torso": "Flexible and strong, used to initiate rotations and maintain balance.",
+      "levels_and_jumps": "Transitions between standing (toprock) and floor (downrock) levels.",
+      "partnering": "Primarily solo, though battles involve interaction between dancers.",
+      "posture": "Athletic and grounded, with a low center of gravity.",
+      "signature_moves": [
+        {
+          "description": "A foundational floorwork sequence of six steps.",
+          "name": "Six-step"
+        },
+        {
+          "description": "A power move where the dancer rotates on their upper back.",
+          "name": "Windmill"
+        }
+      ],
+      "tempo_feel": "Fast and responsive to the rhythmic breaks in the music.",
+      "what_to_avoid": "Improper technique during power moves can lead to wrist, shoulder, and neck injuries."
+    },
+    "music_profile": {
+      "instruments": [
+        "Turntables",
+        "Drum machines",
+        "Bass guitar",
+        "Percussion"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Energetic",
+        "Rhythmic",
+        "Aggressive",
+        "Funky"
+      ],
+      "musical_form": "Loop-based, focusing on extended drum breaks.",
+      "reference_recordings": [
+        {
+          "artist": "Incredible Bongo Band",
+          "title": "Apache"
+        },
+        {
+          "artist": "Babe Ruth",
+          "title": "The Mexican"
+        }
+      ],
+      "rhythm_pattern": "Syncopated, heavy emphasis on the 'break' or drum fill.",
+      "sound_description": "A driving, percussive sound dominated by looped drum breaks, heavy basslines, and funk-inspired instrumentation designed to keep dancers moving.",
+      "tempo_bpm": "Typically 90-115 BPM",
+      "vocal_style": "Often instrumental, or featuring rhythmic rap vocals."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Toprock: Rhythmic standing footwork to establish the beat.",
+        "Six-step: A fundamental floorwork pattern involving six distinct steps around the body.",
+        "Baby Freeze: A basic static pose with the body supported by hands and knees.",
+        "Windmill: A power move involving continuous rotation on the upper back."
+      ],
+      "formation": "The cipher (a circle of dancers and observers).",
+      "level_notes": "Beginners should focus on toprock and basic footwork transitions before attempting power moves.",
+      "rhythm": "4/4 time, typically syncopated with a focus on the drum break."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "5d9240d07884c0420a3c683e57b4906dcd83c42ade9090add6996a5027e0c138",
+  "fingerprint": "8b1e1cae68a450f3b3383e747a55eb02a0ab8c1327669d178d4f183f26235254",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +102,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific biomechanical risks associated with common power moves for non-professional dancers? Evidence needed: Sports medicine literature on breakdancing injuries."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,7 +129,17 @@
   ],
   "music_options": [],
   "name": "Breaking",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "6aadaa132cfc1ebf",
+      "next_evidence": "Sports medicine literature on breakdancing injuries.",
+      "question": "What are the specific biomechanical risks associated with common power moves for non-professional dancers?",
+      "source": "https://en.wikipedia.org/wiki/Breakdancing",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure safe teaching practices for seniors and children."
+    }
+  ],
   "research_file": "research_results/breaking.json",
   "runtime_active": false,
   "scope": {
@@ -57,7 +152,14 @@
   "slug": "breaking",
   "sources": [
     "https://en.wikipedia.org/wiki/Breakdancing",
-    "Source: Breakdancing on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Breakdancing"
+    "https://www.wikidata.org/wiki/Q169737",
+    "https://es.wikipedia.org/wiki/Breakdance",
+    "https://fr.wikipedia.org/wiki/Breakdance",
+    "https://pt.wikipedia.org/wiki/Breakdance",
+    "https://de.wikipedia.org/wiki/Breakdance",
+    "https://archive.org/details/OralLiteratureInAfrica",
+    "https://archive.org/details/smash-hits-1981-06-11",
+    "https://archive.org/details/stankentonthisis00spar"
   ],
   "state": "researching",
   "video_evidence": [

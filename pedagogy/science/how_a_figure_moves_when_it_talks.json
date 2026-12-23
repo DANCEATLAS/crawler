@@ -1,0 +1,104 @@
+{
+ "key": "how_a_figure_moves_when_it_talks",
+ "topic": "how a figure moves when it talks",
+ "tags": [
+  "mirror_view"
+ ],
+ "written_at": "2026-12-23T18:10:48Z",
+ "question": 2,
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2402.08837",
+   "kind": "preprint",
+   "title": "Learning to Generate Context-Sensitive Backchannel Smiles for Embodied AI Agents with Applications in Mental Health Dialogues",
+   "authors": "Maneesh Bilalpur, Mert Inan, Dorsa Zeinali, Jeffrey F. Cohn, Malihe Alikhani",
+   "year": "2024",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2609.27246",
+   "kind": "preprint",
+   "title": "Listening and Mirroring: The Effects of Verbal Attunement and Behavioral Mimicry on Social and Empathic Perceptions of Embodied AI Agents in VR",
+   "authors": "Nathalia Gomez, Haig Shamlian, Omar Khan, Tiffany D. Do",
+   "year": "2026",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/1909.08766",
+   "kind": "preprint",
+   "title": "A High-Fidelity Open Embodied Avatar with Lip Syncing and Expression Capabilities",
+   "authors": "Deepali Aneja, Daniel McDuff, Shital Shah",
+   "year": "2019",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://europepmc.org/article/MED/24747729",
+   "kind": "paper",
+   "title": "Deficient gaze pattern during virtual multiparty conversation in patients with schizophrenia",
+   "authors": "Han K, Shin J, Yoon SY, Jang DP, Kim JJ.",
+   "year": "2014",
+   "journal": "Computers in biology and medicine",
+   "cited_by": 8
+  },
+  {
+   "url": "https://europepmc.org/article/MED/38075672",
+   "kind": "paper",
+   "title": "Depression detection using virtual avatar communication and eye tracking",
+   "authors": "Takemoto A, Aispuriete I, Niedra L, Dreimane LF.",
+   "year": "2023",
+   "journal": "Journal of eye movement research",
+   "cited_by": 6
+  },
+  {
+   "url": "https://europepmc.org/article/MED/36191863",
+   "kind": "paper",
+   "title": "Fear, psychophysiological arousal, and cognitions during a virtual social skills training in social anxiety disorder while manipulating gaze duration",
+   "authors": "Reichenberger J, Wechsler TF, Diemer J, Mühlberger A, Notzon S.",
+   "year": "2022",
+   "journal": "Biological psychology",
+   "cited_by": 6
+  },
+  {
+   "url": "https://europepmc.org/article/MED/32070963",
+   "kind": "paper",
+   "title": "The Security-Utility Trade-off for Iris Authentication and Eye Animation for Social Virtual Avatars",
+   "authors": "John B, Jorg S, Koppal S, Jain E.",
+   "year": "2020",
+   "journal": "IEEE transactions on visualization and computer graphics",
+   "cited_by": 6
+  }
+ ],
+ "read_from": [
+  "arXiv",
+  "Europe PMC"
+ ],
+ "quotes_offered": 3,
+ "findings": [
+  {
+   "finding": "Adding backchannel smiles to an embodied agent makes it appear more human-like and attractive for non-personal conversations.",
+   "quote": "Our user study by transferring generated smiles to an embodied agent suggests that agent with backchannel smiles is perceived to be more human-like and is an attractive alternative for non-personal conversations over agent without backchannel smiles.",
+   "source": "https://arxiv.org/abs/2402.08837"
+  },
+  {
+   "finding": "Verbal attunement is a stronger driver of perceived empathy than behavioral mimicry, though mimicry has a marginal relationship with perceived humanness.",
+   "quote": "Results showed that verbal attunement was the most reliable driver of perceived empathy. Behavioral mimicry showed a marginal relationship with perceived humanness, while greater mimicry exposure showed preliminary, exploratory positive associations with empathy, positivity, and humanness",
+   "source": "https://arxiv.org/abs/2609.27246"
+  },
+  {
+   "finding": "Changes in an agent's gaze duration can affect a user's sense of presence even if the user does not consciously notice the difference.",
+   "quote": "The lack of influence of gaze duration on parameters of fear might be explained by the fact that participants did not consciously detect the differences in gaze duration. However, the impact on some parameters (e. g. presence) suggests that participants noticed differences in gaze duration on a subliminal level.",
+   "source": "https://europepmc.org/article/MED/36191863"
+  }
+ ],
+ "principle": "A virtual figure's non-verbal behaviors, such as backchannel smiles and mimicry, enhance the user's perception of the agent's humanness and empathy, though these effects are complex and depend on the user.",
+ "for_the_teacher": [
+  "Use backchannel smiles during conversation to increase the user's perception of the figure as human-like.",
+  "Prioritize verbally attuned responses over behavioral mimicry to foster a sense of empathy.",
+  "Maintain consistent gaze patterns, as subtle changes in gaze duration can influence the user's sense of presence even if they are not consciously aware of it."
+ ],
+ "when_it_does_not_apply": "Findings regarding backchannel smiles and mimicry are based on preprints that have not been peer-reviewed. The effects of mimicry may vary by gender, with stronger associations observed in female participants.",
+ "status": "ok"
+}

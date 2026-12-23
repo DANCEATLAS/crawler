@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "nestinarstvo",
  "name": "Nestinarstvo",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BG"
@@ -12,7 +12,9 @@
   "name": "Nestinarstvo",
   "country": "Bulgaria",
   "country_code": "BG",
+  "flag_emoji": "🇧🇬",
   "region": "Strandzha (Bulgari)",
+  "family": "ritual-sacred",
   "era": "Probable Thracian fire-cult roots; first documented 1862",
   "tagline": "Strandzha barefoot fire-dancing rite for Sts Constantine & Helena.",
   "profile": "A barefoot firewalking ritual with ecstatic dance, the climax of the Panagyr on the feast of Saints Constantine and Helena (3-4 June, Orthodox calendar) in the village of Bulgari in the Strandzha region of south-east Bulgaria. After a morning procession with sacred icons to a holy spring (with drum and bagpipe), the nestinari enter a trance and tread a ring of glowing embers carrying the icons, led by the sacred drum, to ensure the community's health and fertility (UNESCO; English Wikipedia).",
@@ -21,7 +23,8 @@
    "Anastenaria (Greek)",
    "Nestinarstvo",
    "Нестинарство",
-   "firewalking rite"
+   "firewalking rite",
+   "Anastenaria"
   ],
   "related": [
    "Anastenaria",
@@ -30,7 +33,13 @@
   ],
   "sources": [
    "https://ich.unesco.org/en/RL/nestinarstvo-messages-from-the-past-the-panagyr-of-saints-constantine-and-helena-in-the-village-of-bulgari-00191",
-   "https://en.wikipedia.org/wiki/Anastenaria"
+   "https://en.wikipedia.org/wiki/Anastenaria",
+   "https://www.wikidata.org/wiki/Q29083",
+   "https://es.wikipedia.org/wiki/Nestinarstvo",
+   "https://pt.wikipedia.org/wiki/Nestinarstvo",
+   "https://de.wikipedia.org/wiki/Nestinarstwo",
+   "https://it.wikipedia.org/wiki/Nestinari",
+   "https://ich.unesco.org/en/RL/00191"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Anastenaria",
   "wikidata_qid": "Q29083",
@@ -43,6 +52,32 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.4,
+  "last_researched_at": "2026-12-23T17:52:16Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Nestinarstvo is an ancient fire-dancing ritual rooted in the Strandzha Mountains of south-east Bulgaria and certain villages of northern Greece. The annual ritual cycle centers around the veneration of Saints Constantine and Helena, aligning with Orthodox calendar dates such as May 21 and June 3 to 4. Historically, the right to perform the ritual was strictly hereditary, passed down from parent to child within specific families who maintained a sacred domestic chapel known as the stolnina. Inside this small shrine, holy icons adorned with red kerchiefs and votive offerings were kept alongside a sacred drum believed to possess curative properties. The festival cycle begins with morning processions where villagers, led by a priest and the head nestinar, travel to a holy spring to receive blessed water and partake in an animal offering. After sunset, the community builds a large fire in the village square and dances the horo in a circle until the wood burns down to a bed of glowing-red coals. At this juncture, the nestinari enter a state of ecstatic trance, lifting the heavy icons with both hands and stepping barefoot onto the scorching embers with small, measured steps. The auditory landscape driving this intense choreography is defined by the resonant pulse of the tapan drum and the piercing drone of the gaida bagpipe. While commercialization in the twentieth century introduced tourist performances along the Bulgarian Black Sea coast, authentic rituals survive in select mountain settlements such as Bulgari in Bulgaria and villages like Ayia Eleni, Langadas, and Kerkini in Greece. The tradition represents a profound cultural synthesis, officially recognized through its inscription on the UNESCO Intangible Cultural Heritage list in 2009, preserving a rare living link to historical fire-cult practices in the Balkans.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Nestinar.bulgari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/98/Nestinar.bulgari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 980,
+    "height": 562,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Apokalipto / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANestinar.bulgari.jpg",
+    "description": "Firedancers in the Anestenaria fire-walking ecstatic dance ritual in Balgari village, Bulgaria"
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "This is a sacred religious ritual involving Orthodox saints, holy icons, and spiritual trance; outsiders must observe respectfully and must not imitate or commercialize the firewalking.",
+  "movie_ready": false,
+  "tradition_status": "living",
+  "teaching_held": {
+   "why": "own"
+  },
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -50,57 +85,136 @@
    "soft_fail": []
   }
  },
- "performances": [
-  {
-   "youtube_id": "WOyEg8X1DsQ",
-   "url": "https://www.youtube.com/watch?v=WOyEg8X1DsQ",
-   "analysed_on": "2026-12-04",
-   "observation": {
-    "setting": "Open-air nighttime gathering on grass surrounding a large bed of glowing red embers, marked off with red and white tape; a large crowd of spectators stands and sits behind the barrier recording with mobile phone lights.",
-    "dancers": "A mixed group of adult men and women, plus one child carried by a dancer; performing as soloists walking or moving across the fire bed.",
-    "formation_and_space": "Individual movement across and around a central rectangular bed of glowing embers.",
-    "posture": "Upright torso, upright carriage, with bare feet stepping directly onto the hot coals.",
-    "footwork": "Barefoot walking and light stepping across the glowing embers, alternating feet in rhythmic contact with the hot coals.",
-    "arms_and_hands": "Arms held up or out; some dancers carry framed icons or hold a child in their arms.",
-    "hips_and_torso": "Torso remains upright and relatively still while walking.",
-    "partnering": "None between dancers; one adult carries a child.",
-    "levels_jumps_turns": "Upright standing level; walking across embers with occasional turns.",
-    "costume_and_props": "Traditional-style white shirts, trousers or skirts with red-and-white patterned sashes or aprons, and head coverings; bare feet; holding icons or a child.",
-    "cannot_infer": "Precise footwork details on the embers obscured by smoke and rapid camera movement.",
-    "music_heard": {
-     "instruments": [
-      "drum",
-      "bagpipe"
-     ],
-     "vocals": "none",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 19,
-      "end_s": 24,
-      "what": "A male dancer barefoot walking rapidly across the glowing bed of red embers."
-     },
-     {
-      "start_s": 28,
-      "end_s": 34,
-      "what": "A female dancer holding an icon aloft while stepping across the embers."
-     },
-     {
-      "start_s": 215,
-      "end_s": 227,
-      "what": "A female dancer carrying a child in her arms while stepping onto the hot coals."
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "The origins of Nestinarstvo are traced by some researchers to ancient Thracian fire-cults, though concrete archaeological proof remains scarce. Local folklore preserves a medieval legend from the village of Kosti where villagers braved a burning church of Saint Constantine and heard saints' voices calling from within. The tradition was widely documented across Eastern Thrace by the early twentieth century, with communities later migrating to Greece following the Balkan Wars and the 1923 population exchanges. In 2009, the ritual was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity.",
+   "how_it_is_danced": "The ritual culminates after sunset when participants form a silent circle around a bed of burning coals. The nestinari enter a trance, take up sacred icons with both hands, and step barefoot onto the glowing embers using small, delicate steps. They move across the coals while holding the icons aloft, accompanied by the driving rhythm of a sacred drum and bagpipe.",
+   "music_and_instruments": "The musical accompaniment for Nestinarstvo is provided primarily by the tapan (sacred drum) and the gaida (bagpipe). The rhythmic beating of the drum guides the dancers' entry into trance and sets the temporal pulse for the firewalking phase, while the bagpipe provides a continuous modal drone.",
+   "costume_and_setting": "The ritual takes place in the open village square or plaza before the local population and visitors. Sacred items are housed in a village konaki shrine or a private stolnina chapel. Icons used in the procession are decorated with red kerchiefs and votive offerings attached by community members.",
+   "occasions_and_meaning": "The primary occasions are the annual Panagyr festivals held on January for Saint Athanasius and notably on May 21 or June 3 to 4 for Saints Constantine and Helena. The ritual is performed to secure health, well-being, and agricultural fertility for the entire village community.",
+   "notable_figures": "The tradition was historically led by a head nestinar whose role was strictly hereditary, passing only to a son or daughter when the predecessor became too old or ill to perform. The head nestinar maintained the stolnina chapel and initiated other practitioners through ritual incensation.",
+   "regional_variants": "In Bulgaria, the ritual survives authentically in Strandzha Mountain villages such as Bulgari, Gramatikovo, Slivarovo, Kondolovo, Kosti, and Brodilovo. In Greece, displaced populations practice the related Anastenaria variant in northern villages including Ayia Eleni, Langadas, Meliki, Mavrolefki, and Kerkini.",
+   "lineage": "Nestinarstvo links ancient Thracian pyrobatic folk practices and Eastern Orthodox Christian saint veneration, maintaining an unbroken lineage in isolated Strandzha communities and refugee diaspora settlements in Greece."
+  },
+  "claims": [
+   {
+    "text": "The fire-dancing rite is celebrated as the climax of the annual Panagyr ritual on the feast days of Saints Constantine and Helena.",
+    "source": "https://ich.unesco.org/en/RL/00191"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "It is a traditional barefoot firewalking ritual accompanied by ecstatic dance found in northern Greece and southern Bulgaria.",
+    "source": "https://en.wikipedia.org/wiki/Anastenaria"
+   },
+   {
+    "text": "Each community maintains a shrine called the konaki where holy icons are kept.",
+    "source": "https://en.wikipedia.org/wiki/Anastenaria"
+   },
+   {
+    "text": "The festival in the Strandzha mountains takes place annually from May 21 to 23.",
+    "source": "https://de.wikipedia.org/wiki/Nestinarstwo"
+   },
+   {
+    "text": "The ritual blends Eastern Orthodox beliefs with older pagan traditions of the Strandzha region.",
+    "source": "https://es.wikipedia.org/wiki/Nestinarstvo"
+   },
+   {
+    "text": "The climax ember dance is accompanied by the sound of the sacred drum.",
+    "source": "https://pt.wikipedia.org/wiki/Nestinarstvo"
+   },
+   {
+    "text": "Nestinarstvo survives today in Bulgari, a small village of only one hundred persons.",
+    "source": "https://ich.unesco.org/en/RL/00191"
    }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Nestinar.bulgari.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Nestinar.bulgari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/98/Nestinar.bulgari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 980,
+    "height": 562,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Apokalipto",
+    "description": "Firedancers in the Anestenaria fire-walking ecstatic dance ritual in Balgari village, Bulgaria",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANestinar.bulgari.jpg",
+    "attribution": "Apokalipto / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Exact musical meter and tempo BPM values are not specified in the current sources.",
+   "Detailed footwork counts and torso movement descriptions are absent from ethnographic texts."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "Thracian lyre",
+    "drum",
+    "tapan",
+    "bagpipe",
+    "gaida"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "ecstatic",
+    "sacred",
+    "solemn"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The sound combines the driving pulse of a sacred drum (tapan) with the resonant drone of a bagpipe (gaida), accompanying the dancers as they circle the embers."
+  },
+  "episode_brief": {
+   "title_hook": "Walking on Fire in Strandzha",
+   "logline": "An exploration of the sacred fire-dancing rite dedicated to Saints Constantine and Helena in the mountains of Bulgaria.",
+   "beats": [],
+   "visual_motifs": [
+    "Glowing red embers at night",
+    "Icons adorned with red kerchiefs",
+    "Village procession with gaida and tapan"
+   ],
+   "music_cue": "Traditional gaida bagpipe drone accompanied by the steady pulse of the tapan drum."
+  },
+  "connections": [
+   {
+    "name": "Anastenaria",
+    "relation": "variant",
+    "note": "The Greek counterpart of Nestinarstvo practiced by refugees from Eastern Thrace."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-23T17:52:16Z",
+  "qc_score": 9.4
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
+  "via": {
+   "signature_moves": "performance",
+   "rhythm": "performance"
   }
- ],
- "fingerprint": "73c324b214e93194",
- "updated": "2026-12-04"
+ },
+ "teaching_withheld": "This is a sacred religious ritual involving Orthodox saints, holy icons, and spiritual trance; outsiders must observe respectfully and must not imitate or commercialize the firewalking.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 6,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/nestinarstvo.json"
+ },
+ "fingerprint": "99137a408ff7ba97",
+ "updated": "2026-12-23"
 }

@@ -40,6 +40,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Jenkka",
   "wikidata_qid": "Q7127157",
   "unesco": false,
+  "hero_video_youtube_id": "5SsYz5wZs-E",
+  "video_stack": [
+   {
+    "youtube_id": "5SsYz5wZs-E",
+    "role": "hero",
+    "title": "Letkis Jenka Dance 🇫🇮🇸🇪 #finland #swedish #danceshorts",
+    "channel": "Beach Adventures with Kris ESC",
+    "hd": true
+   },
+   {
+    "youtube_id": "Vpyz61pwmhI",
+    "role": "rendition",
+    "title": "Flamingo letkajenkka",
+    "channel": "Natalia Bayir",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -74,9 +91,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-22T19:20:17Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-23T18:04:58Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -305,16 +323,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -326,11 +340,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/jenkka.json"
  },
- "fingerprint": "68a098222c170f11",
+ "fingerprint": "8de92e9e166bdb3d",
  "updated": "2026-12-23"
 }

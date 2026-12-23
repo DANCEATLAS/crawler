@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-23 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An enthusiastic musicologist and dancer familiar with Surinamese Creoles' musical traditions and diaspora history.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Break the Body: The High-Octane Brass Sound of Suriname
 NARRATION: This is Kaseko. 1930s-present.
-ON SCREEN: Hero video, first 10 seconds (n0mQMxkYVbk)
+ON SCREEN: Hero video, first 10 seconds (ncIjq3huO3o)
 ON SCREEN: Title card: Kaseko · Suriname · 1930s-present
 MUSIC: theme (30 s)
 
@@ -31,7 +31,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video full screen, 30–45 s (n0mQMxkYVbk)
+ON SCREEN: Hero video full screen, 30–45 s (ncIjq3huO3o)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced, signature_moves
@@ -282,7 +282,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'n0mQMxkYVbk', 'checked_by_vision_model': False, 'title': 'Bahun Baje Kina Kaseko Song Dance Video by Subhadra Dahal | Nepali Girls Dance on New Viral Song'}
+Hero video: {'youtube_id': 'ncIjq3huO3o', 'checked_by_vision_model': True, 'title': '🇸🇷Naks Kaseko Loco,optreden Onafhankelijkheidsplein #suriname'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Large skratji bass drums played with steady rhythmic propulsion, Vibrant brass section horns gleaming in festive street light, Call-and-response vocalists engaging with lively crowds

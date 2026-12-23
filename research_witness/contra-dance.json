@@ -1,0 +1,173 @@
+{
+ "slug": "contra-dance",
+ "version": 4,
+ "fingerprint": "c982d99546dca53c",
+ "asked_at": "2026-12-23T18:46:50Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Contra_dance",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Contredanse",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Contra_danza_(Estados_Unidos)",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Contradança",
+   "kind": "encyclopedia",
+   "chars": 981
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Contra_Dance",
+   "kind": "encyclopedia",
+   "chars": 5266
+  },
+  {
+   "url": "https://archive.org/details/danceman099",
+   "kind": "book",
+   "chars": 2190
+  },
+  {
+   "url": "http://www.folklore.ee/tagused/nr41/pomozi.pdf",
+   "kind": "study",
+   "chars": 1456,
+   "index": "doaj",
+   "title": "Eesti kaerajaanid ja tantsutüpoloogia"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Contra dance is an American folk dance composed of long lines of couples with mixed European origins.",
+   "stands_on": "https://en.wikipedia.org/wiki/Contra_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Each full repetition of a contra dance pattern takes 64 beats before repeating with a new couple.",
+   "stands_on": "https://en.wikipedia.org/wiki/Contra_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Musicians playing for contra dances typically perform traditional fiddle reels and jigs.",
+   "stands_on": "https://en.wikipedia.org/wiki/Contra_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1926 Henry Ford published a book describing steps for contra and folk dances as part of his revival movement.",
+   "stands_on": "https://en.wikipedia.org/wiki/Contra_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Contra_danza_(Estados_Unidos)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Ford también publicó un libro titulado Good Morning: After a Sleep of Twenty-Five Years, Old-Fashioned Dancing Is Being Revived en 1926 en el que se detallan los pasos de algunas contra danzas."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Ed Larkin Old Time Contra Dancers were founded in Vermont in 1934 to preserve New England dances.",
+   "stands_on": "https://en.wikipedia.org/wiki/Contra_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Herbie Gaudreau created the Becket formation in 1958 with partners standing side by side facing across.",
+   "stands_on": "https://en.wikipedia.org/wiki/Contra_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Gender-free role terms began in 1989 when Chris Ricciotti introduced armbands and barearms in Boston.",
+   "stands_on": "https://en.wikipedia.org/wiki/Contra_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers move in a flowing step where the ball of the foot touches down before the heel.",
+   "stands_on": "https://de.wikipedia.org/wiki/Contra_Dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Contra dance is currently practiced by active communities in more than two hundred American towns and cities.",
+   "stands_on": "https://en.wikipedia.org/wiki/Contra_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Contra_danza_(Estados_Unidos)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La contra danza es una forma popular de recreación que disfrutan personas de todas las edades en más de 200 ciudades y pueblos de los Estados Unidos (a partir de 2020)"
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 2,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Contra_Dance",
+   "quote": "Die komplette Figurenfolge enthält somit 64 Schritte.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Contra_danza_(Estados_Unidos)",
+   "quote": "La música que se interpreta incluye, entre otras, melodías folclóricas irlandesas, escocesas, de antaño y franco-canadienses. El violín se considera el instrumento principal",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Contra_danza_(Estados_Unidos)",
+   "quote": "La tradición de la contra danza de Nueva Inglaterra también se mantuvo en Vermont gracias a los Ed Larkin Old Time Contra Dancers, formados por Edwin Loyal Larkin en 1934.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Contra_danza_(Estados_Unidos)",
+   "quote": "Se introdujo la formación Becket, con las parejas al lado de la otra en la línea en lugar de opuestas.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,6 +1,6 @@
 # Currulao — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 12/12 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 10.0 · 12/12 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
 
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Face partner in loose couple formation and establish a slender, upright posture with ritual seriousness.
 NARRATION: Advance and retreat sequentially along direct lines toward and away from partner.
-NARRATION: Count it: .
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -120,9 +120,10 @@ NARRATION: Step 1: Face partner in loose couple formation and establish a slende
 NARRATION: Step 2: Advance and retreat sequentially along direct lines toward and away from partner.
 NARRATION: Footwork from the sources: Sequence of advancing and retreating steps, agile turns, kicks, knee bends, and jumps.
 NARRATION: Drill: Practice the upright, slender stance with focused ritual facial presence.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Trace rotating circular paths that weave into figures of eight across the floor.
@@ -130,6 +131,7 @@ NARRATION: Step 4: Execute crossings and intersections between partners while ma
 NARRATION: Drill: Walk linear advances and retreats confronting a partner.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,13 +144,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the dance's harmony with uncoordinated excessive force; avoid breaking the ritual seriousness of the facial expression.
+NARRATION: Teachers of this dance warn against: sending the entire body backwards
+NARRATION: Teachers of this dance warn against: crossing the foot
+NARRATION: Teachers of this dance warn against: lifting the hips
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the advances, retreats, and figure-eight floor sweeps using torso leans and sweeping arm gestures while seated, executing the handkerchief fanning and snapping routines on an even count. · For children: Play 'Catch the Handkerchief', where dancers must complete their figure-eight rotation and snap their handkerchief across to their partner without crossing into the other's circle.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the advances, retreats, and figure-eight floor sweeps using torso leans and sweeping arm gestures while seated, executing the handkerchief fanning and snapping routines on an even count. · For children: Play 'Catch the Handkerchief', where dancers must complete their figure-eight rotation and snap their handkerchief across to their partner without crossing into the other's circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -179,7 +184,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -189,9 +194,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Male role incorporates vigorous kicks, knee bends, spins, jumps, and sharp handkerchief flourishes while female role glides smoothly and calmly.
 NARRATION: Drill: Execute basic handkerchief fanning and snapping motions.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ocho: Spatial pathway tracing small interlocking circles that form a figure eight.
@@ -200,6 +206,7 @@ NARRATION: Drill: Coordinate handkerchief waving while passing through partner i
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -212,13 +219,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the dance's harmony with uncoordinated excessive force; avoid breaking the ritual seriousness of the facial expression.
+NARRATION: Teachers of this dance warn against: sending the entire body backwards
+NARRATION: Teachers of this dance warn against: crossing the foot
+NARRATION: Teachers of this dance warn against: lifting the hips
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the advances, retreats, and figure-eight floor sweeps using torso leans and sweeping arm gestures while seated, executing the handkerchief fanning and snapping routines on an even count. · For children: Play 'Catch the Handkerchief', where dancers must complete their figure-eight rotation and snap their handkerchief across to their partner without crossing into the other's circle.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the advances, retreats, and figure-eight floor sweeps using torso leans and sweeping arm gestures while seated, executing the handkerchief fanning and snapping routines on an even count. · For children: Play 'Catch the Handkerchief', where dancers must complete their figure-eight rotation and snap their handkerchief across to their partner without crossing into the other's circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Small circles weaving into a figure eight, incorporating group confrontations, linear advances, retreats, and partner crossings.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -249,7 +259,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -260,9 +270,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Execute crossings and intersections between partners while manipulating a handkerchief.
 NARRATION: Step 2: Male role incorporates vigorous kicks, knee bends, spins, jumps, and sharp handkerchief flourishes while female role glides smoothly and calmly.
 NARRATION: Drill: Drill male kicks and knee bends without sacrificing postural balance.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Patadas y flexiones: Forceful kicks and deep knee bends performed by the male dancer during courtship displays.
@@ -270,6 +281,7 @@ NARRATION: Drill: Refine the female smooth traveling step along circular paths.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -282,13 +294,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the dance's harmony with uncoordinated excessive force; avoid breaking the ritual seriousness of the facial expression.
+NARRATION: Teachers of this dance warn against: sending the entire body backwards
+NARRATION: Teachers of this dance warn against: crossing the foot
+NARRATION: Teachers of this dance warn against: lifting the hips
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the advances, retreats, and figure-eight floor sweeps using torso leans and sweeping arm gestures while seated, executing the handkerchief fanning and snapping routines on an even count. · For children: Play 'Catch the Handkerchief', where dancers must complete their figure-eight rotation and snap their handkerchief across to their partner without crossing into the other's circle.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the advances, retreats, and figure-eight floor sweeps using torso leans and sweeping arm gestures while seated, executing the handkerchief fanning and snapping routines on an even count. · For children: Play 'Catch the Handkerchief', where dancers must complete their figure-eight rotation and snap their handkerchief across to their partner without crossing into the other's circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Small circles weaving into a figure eight, incorporating group confrontations, linear advances, retreats, and partner crossings.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -325,9 +340,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 85 tutorial(s) of the african-diaspora family studied · videos studied: 85
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; bend your knees; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; flexin de rodillas; movimiento de cadera; lado lado
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3
+Demonstration: views used by most teachers: front; tempo progression: slow
+Cues: 1-2-3; left right left; derecho izquierdo
+Common mistakes the studied teachers name: sending the entire body backwards; crossing the foot; lifting the hips
 
 Sources (4): https://en.wikipedia.org/wiki/Music_of_Latin_America; https://www.wikidata.org/wiki/Q5794983; https://es.wikipedia.org/wiki/Currulao; https://archive.org/details/honoringafrocol1226beta

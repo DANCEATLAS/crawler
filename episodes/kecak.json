@@ -1,0 +1,469 @@
+{
+ "slug": "kecak",
+ "name": "Kecak",
+ "pack_version": "e2",
+ "built_at": "2026-12-23T18:45:02Z",
+ "researched_at": "2026-12-23T17:50:52Z",
+ "qc_score": 9.85,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Kecak",
+   "Ketjak",
+   "Kechak",
+   "Ramayana Monkey Chant",
+   "Tari Kecak"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Kecak",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Monkey Chant of Bali",
+     "This is Kecak. 1930s."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (mGIlkmQX-g0)",
+     "Title card: Kecak · Indonesia · 1930s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Kecak originated from the sanghyang, a trance-inducing exorcism ritual.",
+     "In the 1930s, Walter Spies and Wayan Limbak adapted the ritual into a Ramayana-based drama for international audiences, though local innovation had begun in the 1920s."
+    ],
+    "on_screen": [
+     "Map: Indonesia · Southeast Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance depicts the Ramayana epic, specifically the battle between Rama and Ravana.",
+     "It is performed daily for cultural and entertainment purposes, particularly for tourists, and retains links to trance rituals.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Kecak Cultural Presentation during social event of Wikimedia ESEAP Conference 2018 in Bali, Indonesia.webm (https://upload.wikimedia.org/wikipedia/commons/7/76/Kecak_Cultural_Presentation_during_social_event_of_Wikimedia_ESEAP_Conference_2018_in_Bali%2C_Indonesia.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Performers sit or stand in concentric circles, moving their torsos and arms rhythmically.",
+     "The chorus chants 'cak' in harmony, with the rhythm and tempo increasing throughout the performance.",
+     "Specific roles include a leader who commands the chorus and a narrator (dalang).",
+     "Watch for Fire-kicking."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (mGIlkmQX-g0)",
+     "Captions name each signature move as it appears",
+     "Formation: Concentric circles around a central lamp"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "There are no musical instruments.",
+     "The music is entirely vocal, consisting of percussive 'cak' chanting, melodic vocalizations, and rhythmic commands provided by the chorus members.",
+     "Listen for the None (human voice only).",
+     "The pulse is Polyrhythmic.",
+     "A dense, polyrhythmic wall of human voices chanting 'cak' in unison and counterpoint, punctuated by sharp vocal commands and melodic narration."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Kecak from Bali — David Lewiston",
+     "Waveform or rhythm-pattern graphic: Continuous 'cak-a-chak' syncopation"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performers wear checked loincloths (poleng) and are bare-chested.",
+     "Performances occur in temples, on dedicated dance stages, or at beaches, often illuminated by traditional coconut oil lamps."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Walter Spies (German painter/musician), Wayan Limbak (Indonesian dancer), I Wayan Dibia (scholar/choreographer).",
+     "Sanghyang (trance ritual) to contemporary Kecak dance-drama."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Kecak is parent of Sanghyang: Kecak evolved from this trance-inducing exorcism ritual.",
+     "Kecak is influence of Baris: Movements from this dance were incorporated into the Kecak chorus leader's role."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Kecak has roots in the sanghyang trance ritual; some sections involve trance states and blessings by priests."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the vocal power of Kecak, a dance-drama where the human voice replaces the orchestra.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "Polyrhythmic",
+  "rhythm_pattern": "Continuous 'cak-a-chak' syncopation",
+  "instruments": [
+   "None (human voice only)"
+  ],
+  "vocal_style": "Percussive chanting, melodic soloing, and rhythmic commands",
+  "musical_form": null,
+  "mood": [
+   "Intense",
+   "Rhythmic",
+   "Dramatic"
+  ],
+  "sound_description": "A dense, polyrhythmic wall of human voices chanting 'cak' in unison and counterpoint, punctuated by sharp vocal commands and melodic narration.",
+  "listen_before_composing": [
+   "Kecak from Bali — David Lewiston"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Kecak (Indonesia). Meter Polyrhythmic. Rhythm pattern: Continuous 'cak-a-chak' syncopation. Instruments: None (human voice only). Vocal style: Percussive chanting, melodic soloing, and rhythmic commands. Mood: Intense, Rhythmic, Dramatic. It should sound like this: A dense, polyrhythmic wall of human voices chanting 'cak' in unison and counterpoint, punctuated by sharp vocal commands and melodic narration. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "mGIlkmQX-g0",
+   "checked_by_vision_model": false,
+   "title": "バリ島ウルワツ寺院ケチャダンス"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Performers wear checked loincloths (poleng) and are bare-chested. Performances occur in temples, on dedicated dance stages, or at beaches, often illuminated by traditional coconut oil lamps.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ATraditional_indonesian_instruments04.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ASita_captive.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKecak_in_Pura_Dalem_Ubud_1.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Traditional_indonesian_instruments04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Traditional_indonesian_instruments04.jpg/1280px-Traditional_indonesian_instruments04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "fir0002  flagstaffotos [at] gmail.com\n\t\tCanon 20D + Tamron 28-75mm f/2.8 / Wikimedia Commons / GFDL 1.2",
+    "license": "GFDL 1.2",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATraditional_indonesian_instruments04.jpg",
+    "description": "The gong group of the gamelan at the Indonesian Embassy in Australia"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Sita_captive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Sita_captive.jpg/1280px-Sita_captive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "casey yancey / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASita_captive.jpg",
+    "description": "Dance performance of the Ramayana on Bali.\n\nOriginal caption: sita is held prisoner in a park and Rahwana's nephew, Trijata tries to convince her to marry Rahwana...Sita becomes depressed and thinks Rama has forgotten her..IMG_4400"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Kecak_in_Pura_Dalem_Ubud_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Kecak_in_Pura_Dalem_Ubud_1.jpg/1280px-Kecak_in_Pura_Dalem_Ubud_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Flying Pharmacist / Wikimedia Commons / CC BY-SA 2.5",
+    "license": "CC BY-SA 2.5",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKecak_in_Pura_Dalem_Ubud_1.jpg",
+    "description": "Kecak Dance at the Pura Dalem Temple in Ubud Bali"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "description": "bali ubud danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Kecak_Kanisius.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/15/Kecak_Kanisius.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Danu Widjajanto / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKecak_Kanisius.jpg",
+    "description": "Kecak Dance in Kanisius, Jakarta"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Kecak_dancers_cliffside_Uluwatu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Kecak_dancers_cliffside_Uluwatu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Rollan Budi from Kuta, Bali,, Indonesia / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKecak_dancers_cliffside_Uluwatu.jpg",
+    "description": "Kecak dance performed at Uluwatu Temple amphitheatre"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/17_Years_of_Sekar_Jepun_2014-11-01_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/17_Years_of_Sekar_Jepun_2014-11-01_01.jpg/1280px-17_Years_of_Sekar_Jepun_2014-11-01_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Crisco 1492 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A17_Years_of_Sekar_Jepun_2014-11-01_01.jpg",
+    "description": "Sanata Dharma University's Sekar Jepun, a Balinese dance troupe, celebrates its 17th anniversary. Shown here is poet Monika N. Arundhati, who danced the Legong Bapang Saba."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Tari_Lengger.jpg/1280px-Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Haridi123 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Lengger.jpg",
+    "description": "kesenian khas kabupaten wonosobo salah satunya adalah Tari lengger. kesenian ini hampir dimainkan di dalam berbagai acara budaya di setiap daerah di Wonosobo"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Kecak Cultural Presentation during social event of Wikimedia ESEAP Conference 2018 in Bali, Indonesia.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Kecak_Cultural_Presentation_during_social_event_of_Wikimedia_ESEAP_Conference_2018_in_Bali%2C_Indonesia.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Exec8 / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "Kecak Dance",
+    "url": "https://archive.org/details/horacelongKecakDance",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc-sa/2.5/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "kekak and fire dance",
+    "url": "https://archive.org/details/kekak_and_fire_dance_1",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Kecak and Fire dance",
+    "url": "https://archive.org/details/HoraceLongKecakandFiredance_0",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc-sa/2.5/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "kecak and fire dance",
+    "url": "https://archive.org/details/horacelongkecakandfiredance",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc-sa/2.5/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "2004-02-17_1841.58_Kecak",
+    "url": "https://archive.org/details/MatthewSpong20040217184158Kecak",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Checked loincloths",
+   "Concentric circles",
+   "Coconut oil lamp"
+  ],
+  "costume_notes": "Performers wear checked loincloths (poleng) and are bare-chested. Performances occur in temples, on dedicated dance stages, or at beaches, often illuminated by traditional coconut oil lamps.",
+  "setting_notes": "The dance depicts the Ramayana epic, specifically the battle between Rama and Ravana. It is performed daily for cultural and entertainment purposes, particularly for tourists, and retains links to trance rituals.",
+  "map": {
+   "country": "Indonesia",
+   "region": "Southeast Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "117 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 117,
+  "counting": "count the Polyrhythmic bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "the hero video's vision check"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kecak",
+  "https://www.wikidata.org/wiki/Q1737691",
+  "https://es.wikipedia.org/wiki/Kechak",
+  "https://fr.wikipedia.org/wiki/Kecak",
+  "https://de.wikipedia.org/wiki/Kecak"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "dbf26fe27245b8c750544da65475d0e3bbfef2fdeeb534eb2333fd1b61bf7e7e",
+ "hero_checked": null
+}

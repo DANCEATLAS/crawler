@@ -204,7 +204,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -214,47 +214,67 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "sitting in rows",
+     "second": "single line of dancers sitting"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "group unison",
+     "second": "perform as a group"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Seated cross-legged",
+     "second": "sitting on the floor with their legs crossed"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Rhythmic clapping and synchronized arm gestures",
+     "second": "synchronized arm and hand movements, including clapping"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "students are sitting on the floor",
+     "second": "dancers remain seated throughout"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -278,14 +298,18 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "shallow gong",
+     "second": "percussion"
+    }
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -297,14 +321,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 3,
+   "general": 3,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 9,
+   "read": 3,
+   "not_compared": 0,
    "one": 3
   }
  },
  "more": "d/dikir-barat.json",
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }

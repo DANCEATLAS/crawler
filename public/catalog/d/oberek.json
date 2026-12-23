@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "oberek",
  "name": "Oberek",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PL"
@@ -11,12 +11,18 @@
   "slug": "oberek",
   "name": "Oberek",
   "country": "Poland",
+  "country_code": "PL",
+  "flag_emoji": "🇵🇱",
   "region": "Mazovia",
+  "family": "folk-circle",
   "era": "attested 1679",
   "tagline": "The fastest of Poland's five national dances",
   "profile": "The fastest of Poland's five national dances — Oberek (Poland, Mazovia). Full sourced 9-field A+ profile in research artifact W7; concise schema stub pending text expansion.",
   "aliases": [
-   "Oberek"
+   "Oberek",
+   "obertas",
+   "ober",
+   "obyrtka"
   ],
   "related": [
    "flamenco",
@@ -24,11 +30,48 @@
    "sevillanas",
    "ballet"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oberek",
+   "https://www.wikidata.org/wiki/Q921932",
+   "https://es.wikipedia.org/wiki/Oberek",
+   "https://de.wikipedia.org/wiki/Oberek",
+   "https://it.wikipedia.org/wiki/Oberek"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Oberek",
+  "wikidata_qid": "Q921932",
   "unesco": false,
   "hero_video_youtube_id": "8KBngyBQVX0",
   "image_significance": "The fastest of Poland's five national dances. A representative image shows folk dress and patterned partner or group figures — Mazovia, Poland.",
   "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-23T17:36:38Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Oberek, also known as obertas or ober, represents the most energetic tier of the Polish national dance hierarchy. Originating in the rural landscapes of Mazovia (Masowien), it emerged as a village dance performed by couples to the accompaniment of a small band known as a kapela. In its traditional central Polish form, the music is dominated by the violin, providing a driving, triple-meter foundation for the dancers' movements. The dance's identity is inextricably linked to the concept of rotation; its very name is derived from the Polish word for 'spinning,' which serves as the primary motor of the choreography. Unlike its slower relative, the kujawiak, the Oberek demands high physical endurance and technical agility to maintain its rapid pace.\n\nIn the 19th century, the Oberek transitioned from a local folk practice to a recognized national symbol of Poland, joining the ranks of the polonaise, mazurka, kujawiak, and krakowiak. This period saw the dance influence high art, with composers such as Fryderyk Chopin, Henryk Wieniawski, and Grażyna Bacewicz incorporating its frantic rhythms into classical compositions. Visual artists like Józef Chełmoński and Zofia Stryjeńska further immortalized the dance, capturing the blurred motion and traditional costumes associated with the Mazovian peasantry. These artistic representations often highlight the 'trampling' (stamping) and vocal shouts that punctuate the music, adding a percussive layer to the instrumental melody.\n\nTechnically, the Oberek is performed by couples who move across the floor in a series of quick steps and constant turns. The beauty of the performance is often judged by the individual talent of the dancers in maintaining balance and coordination at extreme speeds. It frequently incorporates acrobatic elements, including lifts and jumps, which distinguish it from the more grounded Polish waltz. While the folk version remains rooted in village traditions, professional ensembles like Mazowsze and Śląsk have developed highly choreographed stage versions that emphasize the spectacular nature of these lifts and the synchronized patterns of the group.\n\nBeyond the borders of Poland, the dance found a second life in the United States. Brought by immigrants in the late 19th and early 20th centuries, the Polish-American Oberek evolved into a popular social dance. While the steps and music were slightly altered to fit the repertoire of American polka bands, it retained its core identity as a fast, spinning dance. Today, it remains the second-most popular dance in Polish-American music circles, trailing only the polka. Whether performed in a community hall in Chicago or on a stage in Warsaw, the Oberek continues to be a living expression of Polish kinetic energy and cultural identity.",
+  "album_candidates": [
+   {
+    "title": "Mazurki",
+    "artist": "Artur Dutkiewicz",
+    "source": "https://de.wikipedia.org/wiki/Oberek",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/02015_024_Feierlichkeiten_zum_Unabh%C3%A4ngigkeitstag_in_Sanok_-_Volkstanz_%22Oberek%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/02015_024_Feierlichkeiten_zum_Unabh%C3%A4ngigkeitstag_in_Sanok_-_Volkstanz_%22Oberek%22.jpg/1280px-02015_024_Feierlichkeiten_zum_Unabh%C3%A4ngigkeitstag_in_Sanok_-_Volkstanz_%22Oberek%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3400,
+    "height": 2252,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Silar / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A02015_024_Feierlichkeiten_zum_Unabh%C3%A4ngigkeitstag_in_Sanok_-_Volkstanz_%22Oberek%22.jpg",
+    "description": "Volkstanz \"Oberek\""
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -42,6 +85,219 @@
    "ballet"
   ]
  },
- "fingerprint": "041b4c72427a00ab",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The Oberek originated in the villages of Mazovia, a province in central Poland. Its earliest recorded mention as 'obertas' dates back to 1679. It is one of the five national dances of Poland, alongside the polonaise, mazurka, kujawiak, and krakowiak. In the late 19th and early 20th centuries, Polish immigrants introduced the dance to the United States, where it became a staple of the Polish-American social scene.",
+   "how_it_is_danced": "The dance is performed by couples and is characterized by quick steps and constant rotation. Dancers move in a triple-meter rhythm, executing frequent spins, jumps, and lifts. The performance often includes 'trampling' (stamping) and vocal shouts or refrains. The quality of the dance is measured by the dancers' ability to maintain these rotations at a very fast tempo.",
+   "music_and_instruments": "Traditionally, Oberek music is played by a small village band called a 'kapela,' which in central Poland is typically led by the violin. The music is in triple meter (3/8 or 3/4 time) and is significantly faster than a Polish waltz. Over time, the dance evolved from a vocal-accompanied form to a primarily instrumental one. In the United States, it is commonly performed by polka bands.",
+   "costume_and_setting": "In its folk form, the Oberek is associated with the traditional dress of the Mazovia region. On stage, professional ensembles like Mazowsze use stylized versions of these folk costumes. Historically, it was a village dance performed in rural settings, but it is now seen in concert halls, social ballrooms, and at Polish-American festivals.",
+   "occasions_and_meaning": "As a national dance, the Oberek serves as a symbol of Polish identity and vitality. It is performed at festive occasions, weddings, and cultural celebrations. In the Polish-American community, it is a key social dance that maintains a connection to ancestral heritage.",
+   "notable_figures": "Polish composers such as Fryderyk Chopin, Oskar Kolberg, Henryk Wieniawski, and Grażyna Bacewicz have composed works based on the Oberek. In the jazz realm, Artur Dutkiewicz has incorporated the form. Visual artists like Józef Chełmoński and Zofia Stryjeńska have famously depicted the dance in paintings and illustrations.",
+   "regional_variants": "The primary variant is the Polish-American Oberek, which features slightly different steps and music adapted for polka bands. Within Poland, the dance is performed both as an authentic folk tradition and as a choreographed stage version by national ensembles like Mazowsze and Śląsk.",
+   "lineage": "The Oberek belongs to the mazurka family of rhythms. It is closely related to the mazur (mazurka) and the kujawiak, sharing some steps with the former but performed at a much higher velocity."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Quick running steps in triple meter",
+    "Constant rotational turns as a couple",
+    "Rhythmic stamping (trampling)",
+    "Acrobatic lifts and jumps"
+   ],
+   "rhythm": "Fast triple meter (3/8 or 3/4)",
+   "formation": "Couples moving around the floor",
+   "level_notes": "Requires high cardiovascular endurance and balance for rapid spinning."
+  },
+  "claims": [
+   {
+    "text": "The name Oberek is derived from the Polish word for spinning.",
+    "source": "https://en.wikipedia.org/wiki/Oberek"
+   },
+   {
+    "text": "It is the fastest of the five national dances of Poland.",
+    "source": "https://en.wikipedia.org/wiki/Oberek"
+   },
+   {
+    "text": "The dance originated in the villages of the Mazovia region.",
+    "source": "https://de.wikipedia.org/wiki/Oberek"
+   },
+   {
+    "text": "Traditional accompaniment is provided by a small band dominated by the violin.",
+    "source": "https://en.wikipedia.org/wiki/Oberek"
+   },
+   {
+    "text": "The dance involves constant rotation and rhythmic stamping.",
+    "source": "https://de.wikipedia.org/wiki/Oberek"
+   },
+   {
+    "text": "It is the second most popular dance in Polish-American music after the polka.",
+    "source": "https://en.wikipedia.org/wiki/Oberek"
+   },
+   {
+    "text": "The dance is characterized by a triple meter with specific accents.",
+    "source": "https://it.wikipedia.org/wiki/Oberek"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:02015 024 Feierlichkeiten zum Unabhängigkeitstag in Sanok - Volkstanz \"Oberek\".jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/02015_024_Feierlichkeiten_zum_Unabh%C3%A4ngigkeitstag_in_Sanok_-_Volkstanz_%22Oberek%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/02015_024_Feierlichkeiten_zum_Unabh%C3%A4ngigkeitstag_in_Sanok_-_Volkstanz_%22Oberek%22.jpg/1280px-02015_024_Feierlichkeiten_zum_Unabh%C3%A4ngigkeitstag_in_Sanok_-_Volkstanz_%22Oberek%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3400,
+    "height": 2252,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Silar",
+    "description": "Volkstanz \"Oberek\"",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A02015_024_Feierlichkeiten_zum_Unabh%C3%A4ngigkeitstag_in_Sanok_-_Volkstanz_%22Oberek%22.jpg",
+    "attribution": "Silar / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Specific footwork patterns (step-by-step) are not detailed in the sources beyond 'quick steps'.",
+   "Detailed descriptions of specific lifts are not provided."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "Very fast",
+   "meter": "3/8 or 3/4",
+   "rhythm_pattern": "Triple meter with characteristic accents on weak beats of even bars",
+   "instruments": [
+    "Violin",
+    "Accordion (in modern/American bands)",
+    "Bass",
+    "Drums (in polka bands)"
+   ],
+   "vocal_style": "Originally included singing; now primarily instrumental with occasional shouts",
+   "musical_form": "Dance form based on the mazurka family",
+   "mood_keywords": [
+    "lively",
+    "energetic",
+    "frantic",
+    "joyful"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Warsaw Oberek",
+     "artist": "Artur Dutkiewicz Trio"
+    },
+    {
+     "title": "Oberek for Violin and Piano",
+     "artist": "Grażyna Bacewicz"
+    }
+   ],
+   "sound_description": "A high-speed instrumental whirlwind dominated by a driving violin melody in triple time, often punctuated by the percussive sound of dancers' stamps and vocal shouts."
+  },
+  "movement_profile": {
+   "posture": "Upright but dynamic to accommodate rapid spinning and lifts",
+   "footwork": "Quick steps and constant turns",
+   "arms_and_hands": "Used to maintain balance during spins and to facilitate partner lifts",
+   "hips_and_torso": "Rotation-centered movement",
+   "formation_and_space": "Couples rotating and traveling across the dance floor",
+   "partnering": "Close couple hold for spinning; male dancers typically perform lifts",
+   "tempo_feel": "Extremely fast and energetic",
+   "signature_moves": [
+    {
+     "name": "Spinning (Obracanie)",
+     "description": "Rapid rotation of the couple while moving across the floor"
+    },
+    {
+     "name": "Lifts",
+     "description": "Acrobatic maneuvers where one partner is lifted off the ground"
+    }
+   ],
+   "levels_and_jumps": "Frequent jumps and high-level acrobatic lifts",
+   "difficulty": "advanced",
+   "what_to_avoid": "Dizziness from rapid spinning; ensure proper technique for lifts to avoid injury"
+  },
+  "episode_brief": {
+   "title_hook": "The Whirlwind of Mazovia",
+   "logline": "Discover the high-speed world of the Oberek, Poland's fastest national dance, where spinning is an art form and gravity is optional.",
+   "beats": [
+    "Introduction to the Mazovian countryside where the dance began",
+    "The sound of the village 'kapela' and the dominant violin",
+    "The physics of the spin: how dancers maintain balance at high speeds",
+    "The transition from village floor to the national stage with the Mazowsze ensemble",
+    "The Oberek in America: how immigrants kept the tradition alive in polka halls",
+    "A demonstration of the signature acrobatic lifts"
+   ],
+   "lesson_ladder": [],
+   "visual_motifs": [
+    "Blurred skirts and boots during rapid spins",
+    "The intense focus of a violinist's hands",
+    "Dust rising from rhythmic stamping on a wooden floor",
+    "Dancers suspended in mid-air during a lift"
+   ],
+   "instructor_persona": "A high-energy lead dancer from a national folk ensemble who emphasizes both the athletic rigor and the joyful spirit of the dance.",
+   "music_cue": "A traditional violin-led Oberek that starts fast and accelerates into a frantic finale."
+  },
+  "connections": [
+   {
+    "name": "Mazurka",
+    "relation": "sibling",
+    "note": "Both belong to the same family of Polish triple-meter dances."
+   },
+   {
+    "name": "Kujawiak",
+    "relation": "sibling",
+    "note": "The Oberek is the fast counterpart to the much slower Kujawiak."
+   },
+   {
+    "name": "Polka",
+    "relation": "shares_music",
+    "note": "In the US, Obereks are frequently played by Polka bands."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-23T17:36:38Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/oberek.json"
+ },
+ "fingerprint": "7d8e98faa576284a",
+ "updated": "2026-12-23"
 }

@@ -2,7 +2,7 @@
  "slug": "jenkka",
  "name": "Jenkka",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-23T18:45:02Z",
  "researched_at": "2026-12-20T16:44:07Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -68,7 +68,7 @@
      "This is Jenkka. Mid-19th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (5SsYz5wZs-E)",
      "Title card: Jenkka · Finland · Mid-19th century to present"
     ],
     "music": "theme (30 s)"
@@ -114,7 +114,7 @@
      "Watch for Jenkka Run, Pivot Turn."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (5SsYz5wZs-E)",
      "Captions name each signature move as it appears",
      "Formation: Couples move counter-clockwise around the room in the line of dance."
     ],
@@ -721,7 +721,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "5SsYz5wZs-E",
+   "checked_by_vision_model": true,
+   "title": "Letkis Jenka Dance 🇫🇮🇸🇪 #finland #swedish #danceshorts"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -768,8 +772,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "476 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 476,
+  "source": "487 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 487,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -785,11 +789,11 @@
    "5-6-7-8",
    "remate",
    "un dos tres",
+   "right left right",
    "hop back",
    "un dos",
    "let's go",
-   "putar",
-   "adelante atrs"
+   "putar"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -806,7 +810,6 @@
  },
  "gaps": [
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -819,6 +822,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "8d11b0d70409694425ef2e357cf68be400f9563f946256b39fd0afaaf28c6f21",
- "hero_checked": "fail"
+ "input_fingerprint": "e0511d6b4050bb87c5965dd77dfd1754a5c5132aa0c4cda2430f416f9e3ad6e5",
+ "hero_checked": "pass"
 }

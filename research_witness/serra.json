@@ -1,0 +1,130 @@
+{
+ "slug": "serra",
+ "version": 4,
+ "fingerprint": "ec1fd4a5156e4f08",
+ "asked_at": "2026-12-23T19:06:55Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Serra_(dance)",
+   "kind": "encyclopedia",
+   "chars": 874
+  },
+  {
+   "url": "https://archive.org/details/todosalbailejugu524serr",
+   "kind": "book",
+   "chars": 574
+  },
+  {
+   "url": "https://www.e-revistes.uji.es/index.php/asparkia/article/view/3765",
+   "kind": "study",
+   "chars": 775,
+   "index": "doaj",
+   "title": "Reseña del libro “Ocaña. Voces, ecos y distorsiones”"
+  },
+  {
+   "url": "https://theses.hal.science/tel-02100898v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Archéologie de l'expression : l'impact poétique des scénarios rupestres de la Serra da Capivara sur l'invention corporelle de l'acteur-performer / Archaeology of expression : the poetical impact of th"
+  },
+  {
+   "url": "https://doi.org/10.33871/2317417X.2023.19.2.8465",
+   "kind": "study",
+   "chars": 1452,
+   "index": "doaj",
+   "title": "História e perspectiva do forró no norte do Espírito Santo"
+  },
+  {
+   "url": "https://doi.org/10.36253/techne-10977",
+   "kind": "study",
+   "chars": 3000,
+   "index": "doaj",
+   "title": "Architecture between heteronomy and self-generation"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Serra (Pontic: Σέρρα) is a Pontic Greek war dance of ancient Greek origin, from the Pontus region of the Black Sea.",
+   "stands_on": "https://en.wikipedia.org/wiki/Serra_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Its name comes from the Serra river, in the region of Trapezounda.",
+   "stands_on": "https://en.wikipedia.org/wiki/Serra_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Serra is a men's dance, danced hand by hand.",
+   "stands_on": "https://en.wikipedia.org/wiki/Serra_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The rhythm starts in 7/16 and becomes an even meter when the dance speeds up.",
+   "stands_on": "https://en.wikipedia.org/wiki/Serra_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Pontic Lyra often accompanies this dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Serra_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "This dance is sometimes confused with the Atsiapat, which precedes it.",
+   "stands_on": "https://en.wikipedia.org/wiki/Serra_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Serra is a subclass of ancient Greek war dances, related to the Pyrrhichios dance tradition.",
+   "stands_on": "https://www.wikidata.org/wiki/Q3564398",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 1,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://theses.hal.science/tel-02100898v1",
+   "quote": "Archéologie de l'expression : l'impact poétique des scénarios rupestres de la Serra da Capivara sur l'invention corporelle de l'acteur-performer / Archaeology of expression : the poetical impact of the rock art scenarios from the Serra da C",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 3,
+  "hal": 1,
+  "eric": 0
+ }
+}

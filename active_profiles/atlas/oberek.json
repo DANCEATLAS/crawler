@@ -1,13 +1,93 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Used to maintain balance during spins and to facilitate partner lifts",
+      "difficulty": "advanced",
+      "footwork": "Quick steps and constant turns",
+      "formation_and_space": "Couples rotating and traveling across the dance floor",
+      "hips_and_torso": "Rotation-centered movement",
+      "levels_and_jumps": "Frequent jumps and high-level acrobatic lifts",
+      "partnering": "Close couple hold for spinning; male dancers typically perform lifts",
+      "posture": "Upright but dynamic to accommodate rapid spinning and lifts",
+      "signature_moves": [
+        {
+          "description": "Rapid rotation of the couple while moving across the floor",
+          "name": "Spinning (Obracanie)"
+        },
+        {
+          "description": "Acrobatic maneuvers where one partner is lifted off the ground",
+          "name": "Lifts"
+        }
+      ],
+      "tempo_feel": "Extremely fast and energetic",
+      "what_to_avoid": "Dizziness from rapid spinning; ensure proper technique for lifts to avoid injury"
+    },
+    "music_profile": {
+      "instruments": [
+        "Violin",
+        "Accordion (in modern/American bands)",
+        "Bass",
+        "Drums (in polka bands)"
+      ],
+      "meter": "3/8 or 3/4",
+      "mood_keywords": [
+        "lively",
+        "energetic",
+        "frantic",
+        "joyful"
+      ],
+      "musical_form": "Dance form based on the mazurka family",
+      "reference_recordings": [
+        {
+          "artist": "Artur Dutkiewicz Trio",
+          "title": "Warsaw Oberek"
+        },
+        {
+          "artist": "Grażyna Bacewicz",
+          "title": "Oberek for Violin and Piano"
+        }
+      ],
+      "rhythm_pattern": "Triple meter with characteristic accents on weak beats of even bars",
+      "sound_description": "A high-speed instrumental whirlwind dominated by a driving violin melody in triple time, often punctuated by the percussive sound of dancers' stamps and vocal shouts.",
+      "tempo_bpm": "Very fast",
+      "vocal_style": "Originally included singing; now primarily instrumental with occasional shouts"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Quick running steps in triple meter",
+        "Constant rotational turns as a couple",
+        "Rhythmic stamping (trampling)",
+        "Acrobatic lifts and jumps"
+      ],
+      "formation": "Couples moving around the floor",
+      "level_notes": "Requires high cardiovascular endurance and balance for rapid spinning.",
+      "rhythm": "Fast triple meter (3/8 or 3/4)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "a28778dff3be9f2154326c5003f6f8da208885222164ac3e7defb7b39205ebb4",
+  "fingerprint": "61b21e0f069ce8f5aa49ed1eeeea02a6749535b63d4118fb5cf5ddb1dd95ea6c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +95,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific names and mechanics of the 'acrobatic lifts' mentioned? Evidence needed: https://en.wikipedia.org/wiki/Oberek"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +112,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork counts for the basic Oberek step compared to the Mazur? Evidence needed: https://en.wikipedia.org/wiki/Oberek"
     ]
   },
   "id": "atlas:oberek",
@@ -45,7 +124,26 @@
   ],
   "music_options": [],
   "name": "Oberek",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "4c5e30c957c6e357",
+      "next_evidence": "https://en.wikipedia.org/wiki/Oberek",
+      "question": "What are the specific footwork counts for the basic Oberek step compared to the Mazur?",
+      "source": "https://en.wikipedia.org/wiki/Oberek",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources state they share steps but the Oberek is faster; precise counts are needed for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "2fdd68e4cfe399f5",
+      "next_evidence": "https://en.wikipedia.org/wiki/Oberek",
+      "question": "What are the specific names and mechanics of the 'acrobatic lifts' mentioned?",
+      "source": "https://en.wikipedia.org/wiki/Oberek",
+      "status": "candidate_unreviewed",
+      "why_needed": "Safety and technical accuracy for the movement profile and lesson ladder."
+    }
+  ],
   "research_file": "research_results/oberek.json",
   "runtime_active": false,
   "scope": {
@@ -56,7 +154,13 @@
     "session_modes": []
   },
   "slug": "oberek",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Oberek",
+    "https://www.wikidata.org/wiki/Q921932",
+    "https://es.wikipedia.org/wiki/Oberek",
+    "https://de.wikipedia.org/wiki/Oberek",
+    "https://it.wikipedia.org/wiki/Oberek"
+  ],
   "state": "researching",
   "video_evidence": []
 }

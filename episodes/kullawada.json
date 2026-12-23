@@ -1,0 +1,839 @@
+{
+ "slug": "kullawada",
+ "name": "Kullawada",
+ "pack_version": "e2",
+ "built_at": "2026-12-23T18:45:02Z",
+ "researched_at": "2026-12-23T17:34:30Z",
+ "qc_score": 9.5,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A veteran 'caporal' or lead dancer from a La Paz fraternity, emphasizing both the precision of the weave and the pride of the Aymara people.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Kullawada",
+   "Kullawa",
+   "Kullahuada",
+   "Cullaguada",
+   "Danza de los Tejedores"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Kullawada",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Golden Thread of the Andes",
+     "This is Kullawada. Pre-Hispanic to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (m7VxHeObLu4)",
+     "Title card: Kullawada · Bolivia · Pre-Hispanic to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance has two primary historical narratives.",
+     "The Bolivian position traces it to the San Vicente de Collagua community in Viacha and the textile workshops (obrajes) of La Paz in the 19th century.",
+     "The Peruvian position links it to the Inca era, where Aymara weavers were brought to Cusco to dance for the Inca nobility."
+    ],
+    "on_screen": [
+     "Map: Bolivia · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "It is performed during major Catholic-Andean syncretic festivals such as the Carnival of Oruro, Fiesta del Gran Poder (La Paz), and the Feast of the Virgin of Candelaria (Puno).",
+     "It represents ethnic pride, the importance of the textile economy, and has evolved into a dance of courtship and social prestige for young singles.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers perform in gender-segregated blocks, moving forward in a processional style.",
+     "The primary action involves holding a 'kapu' (distaff/spinning wheel) and mimicking the motion of spinning wool.",
+     "This is accompanied by frequent, rhythmic movements of the shoulders.",
+     "Watch for El Hilado, Hombreo."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (m7VxHeObLu4)",
+     "Captions name each signature move as it appears",
+     "Formation: Linear blocks or columns that move through city streets; dancers maintain tight spacing."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is typically accompanied by large brass bands (bandas de bronce) common in Andean carnivals.",
+     "The music is festive and rhythmic, usually in a 2/4 or 6/8 meter, providing a steady pulse for the processional walking steps and shoulder movements.",
+     "Listen for the Trumpets, Trombones, Tubas, Bombo (bass drum).",
+     "The pulse is 2/4 or 6/8 at about 100 beats a minute.",
+     "A powerful, brass-heavy sound with a dominant bass drum pulse. The melodies are often pentatonic or minor-key but played with high energy and bright timbres."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Kullawada Tradicional — Banda Intercontinental Poopó",
+     "Waveform or rhythm-pattern graphic: Constant, driving eighth-note pulse typical of Andean brass bands"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The 'kh'ara' (hat) is rectangular and heavily decorated with beads and pearl fringes.",
+     "Dancers wear silk blouses (jubón) with heart-shaped chest pieces, and women wear colorful knee-length 'urkhu' (polleras).",
+     "Accessories include 'llijlla' (small embroidered mantles) and 'monederos' (long wool pouches) hanging from the waist to show wealth."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The 'Waphuri' is the lead character, traditionally a satirical take on a Spanish man with a long-nosed mask.",
+     "In the 21st century, the 'Waphuri Galán' has become a prominent figure, often associated with LGBT transformist performers in Bolivia.",
+     "In Bolivia, the dance is centered in La Paz and Oruro, emphasizing mestizo urban prestige.",
+     "The dance descends from Pre-Hispanic Aymara textile rituals."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Kullawada is sibling of Llamerada: Both represent Andean pastoral/economic activities (llama herding vs. weaving).",
+     "Kullawada is shares region of Morenada: Both are 'Traje de Luces' dances performed at the Carnival of Oruro."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Processional walking step in time with the brass band",
+     "Rhythmic shoulder shimmy (moving shoulders forward and back)",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Follow the Aymara weavers as they transform ancient labor into a glittering street spectacle of power and satire.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic processional walk",
+   "level": "The Pulse",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic processional walk.",
+      "Level: The Pulse. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A veteran 'caporal' or lead dancer from a La Paz fraternity, emphasizing both the precision of the weave and the pride of the Aymara people."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and proud, slightly stiff to support the weight of the chest piece and hat.",
+      "Hands hold the kapu (distaff); arms move in a circular or pulling motion to mimic spinning wool.",
+      "The torso remains mostly stable while the shoulders perform frequent, repeated shimmies."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 6/8.",
+      "Rhythm pattern: Constant, driving eighth-note pulse typical of Andean brass bands.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Processional walking step in time with the brass band",
+      "Step 2: Rhythmic shoulder shimmy (moving shoulders forward and back)",
+      "Footwork from the sources: Rhythmic marching steps, often with a slight bounce or lift on the beat.",
+      "Drill: Marching in place to a 2/4 beat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Spinning motion with the kapu (distaff) held in the hands",
+      "Step 4: Side-to-side swaying while maintaining the block formation",
+      "Drill: Walking forward with a slight lift on the 'and' count"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintaining a straight spine while walking"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid leaning forward; the rectangular hat must remain level. Do not drop the kapu."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm. · For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm.",
+      "For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic processional walk.",
+      "It is performed during major Catholic-Andean syncretic festivals such as the Carnival of Oruro, Fiesta del Gran Poder (La Paz), and the Feast of the Virgin of Candelaria (Puno).",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Incorporate the spinning gestures",
+   "level": "The Loom",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Incorporate the spinning gestures.",
+      "Level: The Loom. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A veteran 'caporal' or lead dancer from a La Paz fraternity, emphasizing both the precision of the weave and the pride of the Aymara people."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and proud, slightly stiff to support the weight of the chest piece and hat.",
+      "Hands hold the kapu (distaff); arms move in a circular or pulling motion to mimic spinning wool.",
+      "The torso remains mostly stable while the shoulders perform frequent, repeated shimmies."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 6/8.",
+      "Rhythm pattern: Constant, driving eighth-note pulse typical of Andean brass bands.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Processional walking step in time with the brass band",
+      "Step 2: Rhythmic shoulder shimmy (moving shoulders forward and back)",
+      "Drill: Holding an imaginary distaff at chest height"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Spinning motion with the kapu (distaff) held in the hands",
+      "Step 4: Side-to-side swaying while maintaining the block formation",
+      "El Hilado: The circular motion of the hands mimicking the twisting of wool onto a spindle.",
+      "Hombreo: The rapid, rhythmic forward-and-back movement of the shoulders.",
+      "Drill: Circular hand rotations in time with the feet"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Synchronizing the 'pulling' motion of the wool with the step"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid leaning forward; the rectangular hat must remain level. Do not drop the kapu."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm. · For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm.",
+      "For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Linear blocks or columns that move through city streets; dancers maintain tight spacing."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Incorporate the spinning gestures.",
+      "The 'Waphuri' is the lead character, traditionally a satirical take on a Spanish man with a long-nosed mask.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Add the signature shoulder movement",
+   "level": "The Shimmy",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Add the signature shoulder movement.",
+      "Level: The Shimmy. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A veteran 'caporal' or lead dancer from a La Paz fraternity, emphasizing both the precision of the weave and the pride of the Aymara people."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and proud, slightly stiff to support the weight of the chest piece and hat.",
+      "Hands hold the kapu (distaff); arms move in a circular or pulling motion to mimic spinning wool.",
+      "The torso remains mostly stable while the shoulders perform frequent, repeated shimmies."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 6/8.",
+      "Rhythm pattern: Constant, driving eighth-note pulse typical of Andean brass bands.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Spinning motion with the kapu (distaff) held in the hands",
+      "Step 2: Side-to-side swaying while maintaining the block formation",
+      "Drill: Isolating the shoulders for forward/back movement"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "El Hilado: The circular motion of the hands mimicking the twisting of wool onto a spindle.",
+      "Hombreo: The rapid, rhythmic forward-and-back movement of the shoulders.",
+      "Drill: Double-time shoulder shimmies over a slow walk"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combining the kapu motion with the shoulder shimmy"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid leaning forward; the rectangular hat must remain level. Do not drop the kapu."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm. · For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm.",
+      "For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Linear blocks or columns that move through city streets; dancers maintain tight spacing."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Add the signature shoulder movement.",
+      "The dance descends from Pre-Hispanic Aymara textile rituals.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 100,
+  "meter": "2/4 or 6/8",
+  "rhythm_pattern": "Constant, driving eighth-note pulse typical of Andean brass bands",
+  "instruments": [
+   "Trumpets",
+   "Trombones",
+   "Tubas",
+   "Bombo (bass drum)",
+   "Snare drum",
+   "Cymbals"
+  ],
+  "vocal_style": "Instrumental-focused; occasional group shouts or chants",
+  "musical_form": "Binary or Ternary repetitive sections for long-distance procession",
+  "mood": [
+   "festive",
+   "stately",
+   "rhythmic",
+   "triumphant"
+  ],
+  "sound_description": "A powerful, brass-heavy sound with a dominant bass drum pulse. The melodies are often pentatonic or minor-key but played with high energy and bright timbres.",
+  "listen_before_composing": [
+   "Kullawada Tradicional — Banda Intercontinental Poopó"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Kullawada (Bolivia). Meter 2/4 or 6/8. Tempo about 100 bpm. Rhythm pattern: Constant, driving eighth-note pulse typical of Andean brass bands. Instruments: Trumpets, Trombones, Tubas, Bombo (bass drum), Snare drum, Cymbals. Vocal style: Instrumental-focused; occasional group shouts or chants. Form: Binary or Ternary repetitive sections for long-distance procession. Mood: festive, stately, rhythmic, triumphant. It should sound like this: A powerful, brass-heavy sound with a dominant bass drum pulse. The melodies are often pentatonic or minor-key but played with high energy and bright timbres. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 70
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 100
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "m7VxHeObLu4",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "The 'kh'ara' (hat) is rectangular and heavily decorated with beads and pearl fringes. Dancers wear silk blouses (jubón) with heart-shaped chest pieces, and women wear colorful knee-length 'urkhu' (polleras). Accessories include 'llijlla' (small embroidered mantles) and 'monederos' (long wool pouches) hanging from the waist to show wealth.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AHermosa_Kullawada_Pace%C3%B1a.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKullawada_UNMSM_-_Candelaria.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Hermosa_Kullawada_Pace%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Hermosa_Kullawada_Pace%C3%B1a.jpg/1280px-Hermosa_Kullawada_Pace%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Cahuana Ordoño Eddy / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHermosa_Kullawada_Pace%C3%B1a.jpg",
+    "description": "La Paz Bolivia 2015"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Kullawada_UNMSM_-_Candelaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Kullawada_UNMSM_-_Candelaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Elizabeth Condori\n\nNatali Conde / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKullawada_UNMSM_-_Candelaria.jpg",
+    "description": "Con la canción Pedidos del corazón empieza la fiesta en la danza Kullawada, que representa a los tejederos e hilanderos del altiplano."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The rectangular 'kh'ara' hat with swinging pearl fringes",
+   "Heart-shaped embroidered chest pieces",
+   "The oversized 'kapu' spinning wheel of the Waphuri",
+   "Clouds of dust kicked up by marching boots on cobblestones"
+  ],
+  "costume_notes": "The 'kh'ara' (hat) is rectangular and heavily decorated with beads and pearl fringes. Dancers wear silk blouses (jubón) with heart-shaped chest pieces, and women wear colorful knee-length 'urkhu' (polleras). Accessories include 'llijlla' (small embroidered mantles) and 'monederos' (long wool pouches) hanging from the waist to show wealth.",
+  "setting_notes": "It is performed during major Catholic-Andean syncretic festivals such as the Carnival of Oruro, Fiesta del Gran Poder (La Paz), and the Feast of the Virgin of Candelaria (Puno). It represents ethnic pride, the importance of the textile economy, and has evolved into a dance of courtship and social prestige for young singles.",
+  "map": {
+   "country": "Bolivia",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "487 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 487,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "remate",
+   "un dos tres",
+   "right left right",
+   "hop back",
+   "un dos",
+   "let's go",
+   "putar"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kullawada",
+  "https://www.wikidata.org/wiki/Q3200329",
+  "https://es.wikipedia.org/wiki/Kullawada",
+  "https://fr.wikipedia.org/wiki/Kullawa"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "4d64a4d5b1edd52a2d2b17dbf50a137eb7c7a91ea9a0bc2c415689f1b9e3c6ae",
+ "hero_checked": "pass"
+}

@@ -1,13 +1,109 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex verse memorization during initial stages",
+          "Overtight spatial packing"
+        ],
+        "counts": "Simple 1-2-3 walking counts.",
+        "duration_minutes": "20",
+        "game_version": "Handkerchief Flag Game: Children form sets of four and practice caller-response figures, competing to build the neatest handkerchief canopy when ¡Aura! is called."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Sudden high jumps",
+          "Rapid directional turns",
+          "Hard stamping footwork"
+        ],
+        "counts": "Counted in 3-beat measure pulses (1-2-3).",
+        "seated_version": "Dancers sit in a wide circle holding handkerchiefs, executing arm sweeps, partner framing, and overhead canopy motifs on command.",
+        "standing_version": "Perform walking figures and handkerchief waving at a reduced stride without rapid jumps or heavy zapateado stamping.",
+        "tempo_and_range": "Moderate 3/4 tempo; keep arm movements below shoulder height if needed to prevent strain."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Mastering the basic 3/4 walking step with handkerchief framing.",
+          "source": "https://es.wikipedia.org/wiki/Peric%C3%B3n_(danza)"
+        },
+        {
+          "description": "Executing figure-eight spatial paths in coordination with partner.",
+          "source": "https://es.wikipedia.org/wiki/Peric%C3%B3n_(danza)"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Both hands active; one holding a silk handkerchief aloft or waving in stylized arcs, framing figures and interweaving during group formations.",
+      "difficulty": "intermediate",
+      "footwork": "Walking steps (pasos caminados), sweeping brushing steps (escobillados), and full-foot stamping (zapateados).",
+      "formation_and_space": "Quadrilateral layout of independent couples executing circular counter-rotations, figure-eights, diagonal changes, and center canopy convergence.",
+      "hips_and_torso": "Upright torso with gentle rotations to follow diagonal pathways and partner turns.",
+      "levels_and_jumps": "Primarily grounded walking and sweeping; culminates in Chilean variants with a high, flat-footed jump landing on parallel feet.",
+      "partnering": "Loose, non-contact partner interaction guided by eye contact, caller commands, and shared handkerchief motifs.",
+      "posture": "Erect, proud posture with held handkerchiefs framing the body and partner.",
+      "signature_moves": [
+        {
+          "description": "Couples converge in the center raising and intertwining blue and white handkerchiefs to form a canopy resembling the national flag.",
+          "name": "El Pabellón"
+        },
+        {
+          "description": "Dancers trace interlocking figure-eight floor patterns across the four corners of the dance space.",
+          "name": "Figura en ocho"
+        }
+      ],
+      "tempo_feel": "Stately, moderate pulse that accelerates during final group figures.",
+      "what_to_avoid": "Avoid breaking formation spatial alignment, dropping handkerchiefs, or anticipating caller commands before the aura prompt."
+    },
+    "music_profile": {
+      "instruments": [
+        "Guitar",
+        "Tiple",
+        "Piano",
+        "Accordion"
+      ],
+      "meter": "3/4",
+      "mood_keywords": [
+        "Stately",
+        "Patriotic",
+        "Joyful",
+        "Ceremonial"
+      ],
+      "musical_form": "Sectional quadrille music with distinct melodic phrases and callers' pauses culminating in an energetic aura section.",
+      "reference_recordings": [
+        {
+          "artist": "Gerardo Grasso",
+          "title": "Pericón Nacional"
+        },
+        {
+          "artist": "José Podestá",
+          "title": "Pericón por María"
+        }
+      ],
+      "rhythm_pattern": "Triple-meter rhythmic pulse driven by strummed folk guitars with clear phrase cadences for spoken calls.",
+      "sound_description": "Crisp guitar strumming and piano phrasing in a steady triple meter, punctuated by caller commands and spoken verse recitations.",
+      "tempo_bpm": "90-108",
+      "vocal_style": "Instrumental performance interrupted by spoken poetic recitations (relaciones) between couples."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Paso caminado: Stately walking step executed in triple meter following caller commands.",
+        "Escobillado: Light sweeping footwork brushing the floor in cadence with partner movements.",
+        "Zapateado: Grounded full-foot stamping pattern used during dynamic accents.",
+        "Figura en ocho: Tracing a figure-eight spatial path across the dance floor while waving handkerchiefs."
+      ],
+      "formation": "Square or rectangular quadrille formation composed of independent couples (traditionally eight couples).",
+      "level_notes": "Requires spatial awareness, group synchronization, hand-eye coordination with silk handkerchiefs, and memorization of spoken callers' commands.",
+      "rhythm": "Triple meter (3/4 time) at a stately, moderate tempo."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "70e0fc2fb6a35665d9b21c4b77e6f9788cc10b0841f0dc5225e7e8c79c8276e4",
+  "fingerprint": "852db66e72004822532abb5119e7acff90f9a79f748f0944d4b55487e5412cc7",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +111,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, social_formats, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -57,8 +150,10 @@
   },
   "slug": "pericon",
   "sources": [
-    "https://es.wikipedia.org/wiki/Peric%C3%B3n_(danza)",
-    "https://rea.ceibal.edu.uy/elp/danzas-de-la-patria-vieja/el_pericn.html"
+    "https://en.wikipedia.org/wiki/Latin_dance",
+    "https://www.wikidata.org/wiki/Q6072465",
+    "https://es.wikipedia.org/wiki/Pericón_(danza)",
+    "https://archive.org/details/ElPericon_RicardoEscuder"
   ],
   "state": "researching",
   "video_evidence": []

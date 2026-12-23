@@ -1,0 +1,150 @@
+{
+ "slug": "sattriya",
+ "version": 4,
+ "fingerprint": "0c585f3f3c7a71f6",
+ "asked_at": "2026-12-23T19:00:20Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Sattriya",
+   "kind": "encyclopedia",
+   "chars": 12877
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Sattriya",
+   "kind": "encyclopedia",
+   "chars": 614
+  },
+  {
+   "url": "https://archive.org/details/celebrationoflif0000pani",
+   "kind": "book",
+   "chars": 3853
+  },
+  {
+   "url": "https://archive.org/details/sattriyadance00cent",
+   "kind": "book",
+   "chars": 3549
+  },
+  {
+   "url": "https://archive.org/details/sgng.10418-an-analytical-and-critical-study-of-bharatanatyam-adavus-and-satt",
+   "kind": "book",
+   "chars": 3816
+  },
+  {
+   "url": "https://doi.org/10.1007/s43926-024-00072-7",
+   "kind": "study",
+   "chars": 2081,
+   "index": "doaj",
+   "title": "MCM- $$V_b$$ V b F: dance hand gestures recognition with vision based features"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.dib.2023.109878",
+   "kind": "study",
+   "chars": 1199,
+   "index": "doaj",
+   "title": "A dataset of Sattriya dance: Classical dance of Assam"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Sattriya was recognized as a classical dance of India by the Sangeet Natak Akademi in 2000.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sattriya",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Sattriya was initially created by 15th-16th century polymath Srimanta Sankardev as part of Bhaona performances.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sattriya",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In monasteries, Sattriya is performed before a copy of the Bhagavata Purana in the Manikut corner rather than an idol.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sattriya",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The foundational exercises of Sattriya are called Mati Akhara, totaling 64 in number.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sattriya",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The primary percussion instrument is the two-faced drum called the khol.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sattriya",
+   "said_too": [
+    {
+     "source": "https://archive.org/details/celebrationoflif0000pani",
+     "kind": "book",
+     "the_same_encyclopedia": false,
+     "quote": "The dance is accompanied by singing and percussion music of Khol, the drum with two faces much like the Pung of Manipur, and Manjira , small cymbals."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Sattriya costumes utilize Assam mulberry silk (Pat) and golden muga silk.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sattriya",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Bhaona performances within sattras, female roles were traditionally played by boys.",
+   "stands_on": "https://archive.org/details/celebrationoflif0000pani",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "9th century C.E. copper-plate inscriptions of King Vanamalavarman refer to dancing women in Kamarupa.",
+   "stands_on": "https://archive.org/details/sattriyadance00cent",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 5,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 3,
+  "same": 1,
+  "otherwise": 0,
+  "part": 0,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://archive.org/details/sattriyadance00cent",
+   "quote": "The Sattriya dance form was introduced in the 15th century C.E. by the great Vaishnava saint and reformer of Assam, Shrimanta Shankaradeva (1449-1568 C.E.) as a powerful medium for propagation of the Vaishnava faith.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 6,
+   "source": "https://en.wikipedia.org/wiki/Sattriya",
+   "quote": "Once the domain of male monks, it is now performed by male as well as female dancers.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kalbelia-india",
  "name": "Kalbelia",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -450,20 +450,147 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "SypNK7RtMg8",
+   "url": "https://www.youtube.com/watch?v=SypNK7RtMg8",
+   "title": "Kalbelia dance tutorial: 3 beginner hand movements",
+   "channel": "Indian folk dance with Swapnil",
+   "analysed_on": "2026-12-23",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the lesson topic."
+    },
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "recap",
+     "note": "The teacher reviews the three basic footwork patterns learned in a previous video."
+    },
+    {
+     "t": "1:04",
+     "seconds": 64,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the first hand movement."
+    },
+    {
+     "t": "2:00",
+     "seconds": 120,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the second hand movement."
+    },
+    {
+     "t": "3:02",
+     "seconds": 182,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the third hand movement."
+    },
+    {
+     "t": "3:37",
+     "seconds": 217,
+     "segment": "other",
+     "note": "The teacher shares cultural context and encourages viewers to continue learning."
+    }
+   ],
+   "steps": [
+    {
+     "name": "First hand movement",
+     "counts": "1-8",
+     "description": "Opening hands to the side with palms facing out, then bringing them in to form a flower shape."
+    },
+    {
+     "name": "Second hand movement",
+     "counts": "1-8",
+     "description": "Scooping hands to the side, turning them towards the body, and closing them with a slight jerk."
+    },
+    {
+     "name": "Third hand movement",
+     "counts": "1-8",
+     "description": "Pushing palms upwards and then turning them to open into a flower shape."
+    }
+   ],
+   "cues": [
+    "open the hands",
+    "bring the palm in",
+    "scooping my hands",
+    "push the palms up",
+    "turn flower"
+   ],
+   "images": [
+    "Alapadma or the flower",
+    "sliding under something"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions for specific hand movements. He maintains a friendly and encouraging tone throughout the tutorial.",
+   "distinctive_method": "The teacher explicitly links hand movements to specific, previously learned footwork patterns, creating a cohesive routine.",
+   "what_works": [
+    "The teacher breaks down complex movements into simple, manageable steps.",
+    "The teacher provides clear verbal cues and demonstrates each movement slowly."
+   ],
+   "what_hinders": [
+    "The video lacks a full-speed demonstration with music, which would help viewers understand the flow of the dance."
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the camera and explains the lesson plan.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 20,
+     "end_s": 36,
+     "topic": "movement",
+     "observation": "The teacher demonstrates three different footwork patterns.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 104,
+     "end_s": 134,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the first hand movement while counting.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 209,
+     "end_s": 237,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the second hand movement while counting.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 307,
+     "end_s": 336,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the third hand movement while counting.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "taDnjYl5b38",
    "url": "https://www.youtube.com/watch?v=taDnjYl5b38",
@@ -640,6 +767,6 @@
   "polished": false,
   "file": "episodes/kalbelia-india.json"
  },
- "fingerprint": "bda45095e1502dcd",
- "updated": "2026-12-22"
+ "fingerprint": "20185d7083ce6fb4",
+ "updated": "2026-12-23"
 }

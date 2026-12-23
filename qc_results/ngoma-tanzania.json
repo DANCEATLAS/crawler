@@ -1,0 +1,119 @@
+{
+ "slug": "ngoma-tanzania",
+ "qc_at": "2026-12-23T18:00:01Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "publish",
+ "qc_score": 9.7,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Ngoma"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "56"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "204"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In President Julius Nyerere's vision following Tanzanian independence, tradition"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "608"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "2949"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "8/8 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Tanzania"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Africa"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": "foundational"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "6 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['ceremon', 'funeral'] read=open"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 8,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 10,
+  "verdict": "publish",
+  "notes": "The profile is exceptionally well-researched, accurately reflecting the complex, multi-faceted nature of ngoma. It correctly identifies the term as a cultural complex rather than a single dance, while providing specific examples of regional variants and historical adaptations. The distinction between instrumented and uninstrumented forms is clear and helpful for a beginner."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": "open",
+ "reasons": [
+  "judge_score=9.7"
+ ],
+ "citation": {
+  "claims": 8,
+  "supported": 8,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-23T17:12:11Z"
+}

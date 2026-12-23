@@ -37,6 +37,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Rumba_flamenca",
   "wikidata_qid": "Q3321920",
   "unesco": false,
+  "hero_video_youtube_id": "oUExfRjeYOw",
+  "video_stack": [
+   {
+    "youtube_id": "oUExfRjeYOw",
+    "role": "hero",
+    "title": "Mirador San nicolas Albaycin en Granada, rumba improvisada con Gitanos Lisa carmen",
+    "channel": "Lisa Carmen La Carmencika",
+    "hd": true
+   },
+   {
+    "youtube_id": "JzYAdeko_6w",
+    "role": "rendition",
+    "title": "Rumba flamenca",
+    "channel": "Elena Minaeva",
+    "hd": true
+   },
+   {
+    "youtube_id": "owBb-Ff_iZ4",
+    "role": "rendition",
+    "title": "Morenita  ~ rumba Española ~ video de baile flamenco /  Spanish  rumba with flamenco video",
+    "channel": "Beautiful Summer Sunset Melodies",
+    "hd": true
+   },
+   {
+    "youtube_id": "X2OP2_cB5gw",
+    "role": "rendition",
+    "title": "Rumba Flamenca for Beginners (Entre dos Aguas)",
+    "channel": "Rina Orellana Flamenco",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -98,6 +129,21 @@
   "movie_ready": false,
   "tradition_status": "living",
   "read_open": true,
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-23T18:07:17Z",
+   "soft_fail": []
+  },
+  "tutorials": [
+   {
+    "youtube_id": "uLkIa5TZ-cc",
+    "title": "Aprende a bailar rumba con 4 pasos básicos - FLAMENCO",
+    "channel": "Jose Manuel Álvarez",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "flamenco",
    "catalan-rumba",
@@ -302,7 +348,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -332,30 +378,147 @@
    {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "9yErBeNqkrQ",
+   "url": "https://www.youtube.com/watch?v=9yErBeNqkrQ",
+   "title": "Cómo Bailar RUMBA FLAMENCA: Pataíta para PRINCIPIANTES #1",
+   "channel": "FlamencoSon",
+   "analysed_on": "2026-12-23",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "The teacher performs a short rumba flamenca sequence."
+    },
+    {
+     "t": "0:47",
+     "seconds": 47,
+     "segment": "intro",
+     "note": "The teacher introduces the lesson and explains the goal of learning a rumba flamenca pataíta."
+    },
+    {
+     "t": "1:10",
+     "seconds": 70,
+     "segment": "context",
+     "note": "The teacher explains the structure of the lesson, including steps, arm movements, and practice."
+    },
+    {
+     "t": "2:20",
+     "seconds": 140,
+     "segment": "breakdown",
+     "note": "The teacher explains the importance of posture, including keeping knees slightly bent."
+    },
+    {
+     "t": "3:49",
+     "seconds": 229,
+     "segment": "other",
+     "note": "The teacher gives advice on engaging the core and maintaining a good posture."
+    },
+    {
+     "t": "4:27",
+     "seconds": 267,
+     "segment": "breakdown",
+     "note": "The teacher introduces the rumba flamenca rhythmic pattern."
+    },
+    {
+     "t": "6:12",
+     "seconds": 372,
+     "segment": "count_in",
+     "note": "The teacher counts out the rhythm for the students to follow."
+    },
+    {
+     "t": "7:06",
+     "seconds": 426,
+     "segment": "breakdown",
+     "note": "The teacher explains the basic front marking step."
+    }
+   ],
+   "steps": [
+    {
+     "name": "marcaje básico frontal",
+     "counts": "1-2-3-4",
+     "description": "A basic marking step performed with the whole foot."
+    }
+   ],
+   "cues": [
+    "mantén las rodillas ligeramente flexionadas",
+    "mantén las abdominales contraídas",
+    "golpea con toda la planta del pie"
+   ],
+   "images": [
+    "es como hacer sentadillas flamencas"
+   ],
+   "common_mistakes": [
+    "not keeping knees slightly bent, which causes small, unwanted jumps",
+    "giving small, unwanted pulls when marking"
+   ],
+   "safety": [
+    "keep knees slightly bent to avoid injury",
+    "keep the back straight to avoid lower back pain"
+   ],
+   "teacher_style": "The teacher is encouraging and breaks down movements into manageable, bite-sized pieces. She emphasizes proper posture and technique to ensure students build a strong foundation.",
+   "distinctive_method": "The teacher uses the metaphor of 'flamenco squats' to explain the importance of keeping the knees bent.",
+   "what_works": [
+    "The teacher breaks down the movements into small, easy-to-follow steps.",
+    "The teacher explains the 'why' behind the technique, which helps with understanding."
+   ],
+   "what_hinders": [
+    "The video is in Spanish, which may be a barrier for non-Spanish speakers."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "The teacher performs a short rumba flamenca sequence, demonstrating fluid hip and arm movements.",
+     "viewpoint": "mirror",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 220,
+     "end_s": 250,
+     "topic": "teaching",
+     "observation": "The teacher explains the importance of keeping knees slightly bent for balance and to avoid unwanted jumps.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 315,
+     "end_s": 335,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the mistake of not keeping knees bent, showing how it causes small, unwanted jumps.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/rumba-flamenca.json"
  },
- "fingerprint": "77c3e000a7629248",
+ "fingerprint": "721072b475365bee",
  "updated": "2026-12-23"
 }

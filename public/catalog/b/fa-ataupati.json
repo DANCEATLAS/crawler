@@ -157,7 +157,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -167,7 +167,7 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -188,26 +188,38 @@
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "grounded, athletic stance",
+     "second": "knees bent in a wide stance"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "clapping",
+     "second": "clap sharply against hands"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Stomp and clap combo",
+     "second": "Stomping and stepping"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -243,7 +255,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -255,14 +267,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 1,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 8,
+   "read": 3,
+   "not_compared": 2,
    "one": 5
   }
  },
  "more": "d/fa-ataupati.json",
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }

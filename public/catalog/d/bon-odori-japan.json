@@ -626,6 +626,98 @@
    }
   },
   {
+   "youtube_id": "I6KZRaKeeRk",
+   "url": "https://www.youtube.com/watch?v=I6KZRaKeeRk",
+   "title": "【盆ダンス講座】ダンシング・ヒーローでみんな踊ろう！BON Dance Tutorial｜盆踊り Dancing Hero",
+   "channel": "ごん乃屋omusubi",
+   "analysed_on": "2026-12-23",
+   "level": "beginner",
+   "language": "Japanese",
+   "counting_scheme": "the teacher uses descriptive phrases for each movement, such",
+   "parts": [
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the steps slowly with a mirrored view."
+    },
+    {
+     "t": "1:15",
+     "seconds": 75,
+     "segment": "count_in",
+     "note": "A countdown from 5 to 1 signals the start of the practice."
+    },
+    {
+     "t": "1:21",
+     "seconds": 81,
+     "segment": "follow_along",
+     "note": "The teacher and three students perform the full dance routine together."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Side steps",
+     "counts": "4",
+     "description": "Four steps to the right followed by four steps to the left."
+    },
+    {
+     "name": "Turn",
+     "counts": "8",
+     "description": "A full turn performed over eight counts."
+    },
+    {
+     "name": "Arm movements",
+     "counts": "various",
+     "description": "Specific arm gestures including 'go-go' and 'kurukuru' motions."
+    }
+   ],
+   "cues": [
+    "Migi ni yotsu",
+    "Hidari ni yotsu",
+    "Hatsu de mawatte",
+    "Migi ni go-go",
+    "Hidari ni go-go",
+    "Migi ni kurukuru fu",
+    "Hidari ni kurukuru fu",
+    "Choyochon ga chyon"
+   ],
+   "images": [
+    "The teacher compares the arm movements to the motion of a 'Dancing Hero' and uses the imagery of 'kurukuru' to describe "
+   ],
+   "teacher_style": "The teacher is energetic and encouraging, using clear, rhythmic verbal cues to guide the students. She maintains a friendly, approachable demeanor throughout the tutorial, ensuring the pace is manageable for learners.",
+   "distinctive_method": "The teacher uses descriptive, rhythmic Japanese phrases instead of standard numerical counts to guide the dance steps.",
+   "what_works": [
+    "The use of a mirrored view makes it easy to follow the movements.",
+    "The breakdown of the dance into smaller, manageable segments helps with learning."
+   ],
+   "what_hinders": [
+    "The lack of standard numerical counts might be confusing for those accustomed to traditional dance instruction."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 9,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the dance steps in a mirrored format, allowing viewers to easily mimic her movements.",
+     "viewpoint": "mirror",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 121,
+     "end_s": 130,
+     "topic": "movement",
+     "observation": "The teacher and students perform the dance in unison, moving in a circle.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "PPmh2eiXUnY",
    "url": "https://www.youtube.com/watch?v=PPmh2eiXUnY",
    "title": "SENIOR BON DANCE TUTORIAL",
@@ -875,6 +967,6 @@
   "polished": false,
   "file": "episodes/bon-odori-japan.json"
  },
- "fingerprint": "97faeea852d4d0ff",
+ "fingerprint": "287acb98b570806a",
  "updated": "2026-12-23"
 }

@@ -1,6 +1,6 @@
 # Cajun Jitterbug — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the occasions & meaning section; the music & instruments section; the costume & setting section; notable figures
 
@@ -324,9 +324,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 204 tutorial(s) of the street-urban family studied · videos studied: 204
+Source: 209 tutorial(s) of the street-urban family studied · videos studied: 209
 Counting: count the 6-count bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; cross; 5-6-7-8; bend your knees; let's go; hit; slow down; stop; shoulders back; out; 5 6 7 8; side step
+Cues: one two three four; cross; 5-6-7-8; bend your knees; let's go; lean back; hit; slow down; stop; shoulders back; out; 5 6 7 8
 
 Sources (2): https://en.wikipedia.org/wiki/Cajun_Jitterbug; https://www.wikidata.org/wiki/Q5018008

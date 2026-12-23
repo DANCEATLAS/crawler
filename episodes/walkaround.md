@@ -1,6 +1,6 @@
 # walkaround — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 9.45 · 9/9 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-23 · judge 9.45 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -113,9 +113,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 204 tutorial(s) of the street-urban family studied · videos studied: 204
+Source: 209 tutorial(s) of the street-urban family studied · videos studied: 209
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; cross; 5-6-7-8; bend your knees; let's go; hit; slow down; stop; shoulders back; out; 5 6 7 8; side step
+Cues: one two three four; cross; 5-6-7-8; bend your knees; let's go; lean back; hit; slow down; stop; shoulders back; out; 5 6 7 8
 
 Sources (3): https://en.wikipedia.org/wiki/Walkaround; https://www.wikidata.org/wiki/Q7962157; https://fr.wikipedia.org/wiki/Walkaround

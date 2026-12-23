@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-22T20:17:31Z_
+_Generated 2026-12-23T19:13:59Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -92,6 +92,7 @@ _Generated 2026-12-22T20:17:31Z_
 | doina | reject | 9.7 | judge_score=9.7, not_a_dance |  |
 | guarania | reject | 9.7 | judge_score=9.7, not_a_dance |  |
 | diski-dance | reject | 9.7 | judge_score=9.7, not_a_dance |  |
+| fado-dance | reject | 9.7 | judge_score=9.7, not_a_dance |  |
 | right-and-left-grand | reject | 9.65 | insight_concrete, sacred_handled, judge_score=9.65, doubts=1, not_a_dance, sacred |  |
 | grapevine | reject | 9.6 | country, sections_filled, judge_score=9.6, not_a_dance |  |
 | coaster-step | reject | 9.6 | insight_concrete, banned_phrasing, judge_score=9.6, not_a_dance |  |
@@ -302,7 +303,6 @@ _Generated 2026-12-22T20:17:31Z_
 | dance-technology | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | galicia-spain | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | georgian-language | reject | 8.65 | not_duplicate, judge_score=8.65, not_a_dance | georgian-folk-dance |
-| greek-language | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 

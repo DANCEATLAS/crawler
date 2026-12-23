@@ -1,10 +1,10 @@
 {
  "slug": "jatjatin-dance",
- "qc_at": "2026-11-02T14:47:02Z",
+ "qc_at": "2026-12-23T17:56:17Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
- "qc_score": 9.45,
+ "qc_score": 9.3,
  "gates": [
   {
    "gate": "has_name",
@@ -34,12 +34,12 @@
   {
    "gate": "profile_long_len",
    "ok": true,
-   "detail": "2069"
+   "detail": "2748"
   },
   {
    "gate": "sections_filled",
    "ok": true,
-   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures"
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning"
   },
   {
    "gate": "citations",
@@ -74,7 +74,7 @@
   {
    "gate": "no_repetition",
    "ok": true,
-   "detail": "3 paras"
+   "detail": "2 paras"
   },
   {
    "gate": "not_duplicate",
@@ -84,29 +84,31 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'sacred', 'ceremon', 'deity', 'god', 'worship', 'religious']"
+   "detail": "sacred=True cues=['ritual', 'sacred', 'deity', 'god', 'religious'] read=None"
   }
  ],
  "judge": {
   "accuracy": 10,
   "respect": 10,
   "specificity": 9,
-  "teaching_value": 8,
+  "teaching_value": 7,
   "is_a_dance": true,
   "factual_doubt": [],
   "harm_or_disrespect": [],
   "duplicate_suspicion": null,
   "insight_ok": true,
   "album_doubt": [],
+  "adaptations_safe": true,
   "overall": 9,
   "verdict": "publish",
-  "notes": "Solidly researched and respectful profile of the Jat-Jatin tradition from Mithila. All details tightly match the evidence provided."
+  "notes": "Accurate, culturally respectful portrayal of the Mithila Jatjatin dance, handling its sacred rain ritual and seasonal migration themes with proper context and detail."
  },
- "judge_reused": true,
+ "judge_reused": false,
  "duplicate_of": null,
  "is_sacred": true,
+ "restriction": null,
  "reasons": [
-  "judge_score=9.45",
+  "judge_score=9.3",
   "sacred"
  ],
  "citation": {
@@ -114,5 +116,5 @@
   "supported": 6,
   "rate": 1.0
  },
- "researched_at": "2026-10-28T16:23:54Z"
+ "researched_at": "2026-12-23T17:45:55Z"
 }

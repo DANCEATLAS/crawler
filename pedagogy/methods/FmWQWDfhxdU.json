@@ -51,10 +51,26 @@
   "mentor": {
    "voice": [
     "warm",
-    "precise"
+    "precise",
+    "patient"
    ],
    "beliefs": [],
-   "feelings": []
+   "feelings": [],
+   "moments": [
+    {
+     "t": "0:00",
+     "moment": "opening",
+     "says": "The teacher introduces herself and her assistants, welcoming the viewer to the first lesson of a three-part series on the Jarabe Tapatío.",
+     "tag": "quick_win"
+    },
+    {
+     "t": "0:23",
+     "moment": "before_hard_part",
+     "says": "The teacher breaks down the basic footwork into slow, manageable segments, demonstrating the movement clearly from the front and side.",
+     "tag": "progression"
+    }
+   ],
+   "what_stays": "The teacher leaves the learner feeling capable and prepared to master the foundational steps of this traditional dance."
   },
   "learner_voice": {
    "struggles": [],
@@ -66,5 +82,13 @@
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1
+ "attempts": 1,
+ "mentor_look": {
+  "at": "2026-12-23T18:17:42Z",
+  "attempts": 1,
+  "status": "ok",
+  "moments": 2,
+  "beliefs": 0,
+  "feelings": 0
+ }
 }

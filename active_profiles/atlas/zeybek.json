@@ -1,13 +1,101 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Excessive torque on knees during floor drops"
+        ],
+        "counts": "Simplified 1-2-3-4-5-6-7-8-9 rhythmic counting",
+        "duration_minutes": "15",
+        "game_version": "Eagle Stance Game: children walk proudly with eagle arms to the 9-beat rhythm and freeze like statues on the 9th beat pause"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep knee drops to the floor",
+          "Fast turns",
+          "Jumps"
+        ],
+        "counts": "Count 1 to 9 steadily, stepping on slow beats 1, 3, 5, and holding on 7-9",
+        "seated_version": "Perform the arm extensions and open hand gestures at shoulder level from a chair, swaying torso to the 9-beat count",
+        "standing_version": "Execute slow promenades without deep knee drops, using a chair back for support during turns",
+        "tempo_and_range": "Slower tempo (Ağır Zeybek style) with reduced step size and partial knee bends"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms extended broad at shoulder height with elbows flexible and open hands raised to head level, mimicking an eagle",
+      "difficulty": "intermediate",
+      "footwork": "Large grounded steps, deep single-knee drops to the ground, deliberate pauses, dynamic turns, and energetic leaps in fast variants",
+      "formation_and_space": "Solo or semi-circle facing inward; dancers move independently across open space without touching",
+      "hips_and_torso": "Stable, held torso; subtle shoulder shakes in fast variants",
+      "levels_and_jumps": "Transitions between high upright promenades, medium step suspensions, low floor knee drops, and occasional leaps in lively variants",
+      "partnering": "None; unpartnered solo or group circle performance",
+      "posture": "Upright, tall torso conveying pride and heroism, with chest open",
+      "signature_moves": [
+        {
+          "description": "Slow, majestic walking promenade establishing pride before main steps",
+          "name": "Gezinleme"
+        },
+        {
+          "description": "Deep single-knee bend touching or lowering close to the floor while keeping chest high",
+          "name": "Diz Çökme"
+        }
+      ],
+      "tempo_feel": "Slow and suspended in Ağır Zeybek; brisk and agile in Kıvrak Zeybek",
+      "what_to_avoid": "Avoid rushing the 9-beat rhythm; do not collapse chest during knee drops; refrain from holding hands with other dancers"
+    },
+    "music_profile": {
+      "instruments": [
+        "davul",
+        "zurna",
+        "bağlama",
+        "kabak kemane",
+        "kaşık"
+      ],
+      "meter": "9/8 or 9/4",
+      "mood_keywords": [
+        "dignified",
+        "heroic",
+        "proud",
+        "solemn",
+        "energetic"
+      ],
+      "musical_form": "Introductory slow promenade section followed by main rhythmic movement cycles",
+      "reference_recordings": [
+        {
+          "artist": "Traditional Aegean",
+          "title": "Sarı Zeybek"
+        },
+        {
+          "artist": "Traditional Aegean",
+          "title": "Harmandalı Zeybeği"
+        }
+      ],
+      "rhythm_pattern": "2+2+2+3 or 3+2+2+2 asymmetrical 9-beat count",
+      "sound_description": "Resonant bass pulses from the davul drum driving an uneven 9-beat meter, overlaid by piercing melodic ornamentations from the zurna horn or expressive strumming on the long-necked bağlama lute.",
+      "tempo_bpm": "60-140 BPM depending on variant (Ağır vs Kıvrak)",
+      "vocal_style": "Spontaneous shouts or vocal calls (nara); primarily instrumental with occasional folk vocals"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Gezinleme (Promenade): Walk forward with slow, deliberate, proud strides holding arms extended at shoulder height",
+        "Kolları Açma: Raise arms to shoulder height with elbows slightly bent and open hands at head level",
+        "Diz Çökme: Drop deeply onto one knee while keeping upper torso tall and proud",
+        "Dönüş (Turn): Pivot slowly on one foot maintaining wide arm extension"
+      ],
+      "formation": "Solo dancer or semi-circle of independent dancers moving without physical contact",
+      "level_notes": "Beginners focus on mastering the 9-beat balance and slow promenade before attempting deep knee drops and dramatic pauses.",
+      "rhythm": "Asymmetrical 9-beat meter (9/4 or 9/8, counted as 2+2+2+3 or 3+2+2+2)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "8e486a1b5ff9054f22e0c5da66db566b8f08b48be28c8208c16179afa8b3d823",
+  "fingerprint": "79e1832ab834c4d5f51d4478016a1e021276b71aa83e8ddf3e306e0a19b8ab47",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +103,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -56,7 +141,12 @@
     "session_modes": []
   },
   "slug": "zeybek",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Zeybek_(dance)",
+    "https://www.wikidata.org/wiki/Q15861367",
+    "https://fr.wikipedia.org/wiki/Zeybek",
+    "https://de.wikipedia.org/wiki/Zeybek_(Tanz)"
+  ],
   "state": "researching",
   "video_evidence": []
 }

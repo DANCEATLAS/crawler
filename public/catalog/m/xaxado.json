@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "xaxado",
  "name": "Xaxado",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 6,
-  "missing": 23
+  "one_witness": 8,
+  "missing": 21
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -48,7 +48,13 @@
    "state": "missing"
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Ascom UFPE, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "missing"
@@ -57,7 +63,36 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Miudinho",
+     "counts": "3 tempos",
+     "teacher": "Ascom UFPE",
+     "lesson": "v31obeZx0-E"
+    },
+    {
+     "step": "Xaxado Batido",
+     "counts": "1-2-3",
+     "teacher": "Ascom UFPE",
+     "lesson": "v31obeZx0-E"
+    },
+    {
+     "step": "Xaxado Corrido",
+     "counts": "1-2-3",
+     "teacher": "Ascom UFPE",
+     "lesson": "v31obeZx0-E"
+    },
+    {
+     "step": "Xaxado Corta Jaca",
+     "counts": "1-2-3",
+     "teacher": "Ascom UFPE",
+     "lesson": "v31obeZx0-E"
+    }
+   ],
+   "witnesses": [
+    "the teacher Ascom UFPE, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -161,5 +196,5 @@
   "the_tradition_is_named": "Brazil, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }

@@ -1,0 +1,150 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Solo female performance focusing on narrative hand and hip gestures.",
+          "source": "https://en.wikipedia.org/wiki/Ura_(dance)"
+        },
+        {
+          "description": "Mixed gender performance in the 'ura piani' variant.",
+          "source": "https://en.wikipedia.org/wiki/Ura_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands give off different gestures to tell a tale, mimicking the ocean, birds, and flowers.",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Solo or group; variants include stilt dancing (ura rore).",
+      "hips_and_torso": "Women move the hips and legs to tell a story; men keep the upper body steady while flapping knees.",
+      "levels_and_jumps": "Men operate at a low level (semi-crouch); ura rore involves elevated levels on stilts.",
+      "partnering": "Ura piani involves both men and women in a sexually charged variant.",
+      "posture": "Women maintain a steady upper body; men perform in a semi-crouched position.",
+      "signature_moves": [
+        {
+          "description": "Men vigorously flap their knees in a semi-crouched position while holding the upper body steady.",
+          "name": "Knee flapping"
+        },
+        {
+          "description": "The drum dance component focusing on rapid hip movements synchronized with percussion.",
+          "name": "Ura pa'u"
+        }
+      ],
+      "tempo_feel": "Intense and energetic, dictated by the drumming ensemble.",
+      "what_to_avoid": "Avoid excessive upper body movement during hip or knee isolations."
+    },
+    "music_profile": {
+      "instruments": [
+        "pate taki (lead wooden gong)",
+        "pate takirua (support lead)",
+        "tokere (wooden gong)",
+        "pate akaoro (wooden gong)",
+        "pa'u (skin drum)",
+        "mango (skin drum)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "intense",
+        "rhythmic",
+        "narrative",
+        "energetic"
+      ],
+      "musical_form": "Three components: korero (legends), kaparima (action songs), and ura pa'u (drum dance).",
+      "reference_recordings": [],
+      "rhythm_pattern": "Intense polyrhythmic drumming led by the pate taki.",
+      "sound_description": "The sound is dominated by the sharp, percussive 'clack' of wooden gongs (pate) and the deep resonance of skin drums (pa'u). It transitions from spoken or chanted legends into melodic songs, culminating in high-speed, complex drum patterns.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Chanted legends (korero) and melodic action songs (kaparima)."
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Usually performed by a solo female or groups; variants like ura piani involve men and women together.",
+      "level_notes": "Requires high lower-body stamina and coordination between hand gestures and hip rhythms.",
+      "rhythm": "Driven by intense, polyrhythmic drumming from wooden gongs and skin drums."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "4f4b86ac8b541aad42ac765a75bf4bb379679e62966c3f626396883321a657a0",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What is the standard BPM range for the 'ura pa'u' component? Evidence needed: https://en.wikipedia.org/wiki/Ura_(dance)"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns used by female dancers to support the hip oscillations? Evidence needed: https://en.wikipedia.org/wiki/Ura_(dance)"
+    ]
+  },
+  "id": "atlas:ura-cook-islands",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Ura",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "541269cb075706ff",
+      "next_evidence": "https://en.wikipedia.org/wiki/Ura_(dance)",
+      "question": "What are the specific footwork patterns used by female dancers to support the hip oscillations?",
+      "source": "https://en.wikipedia.org/wiki/Ura_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions 'moving the legs' but does not describe the steps, which is essential for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "6bfa07c508e35a18",
+      "next_evidence": "https://en.wikipedia.org/wiki/Ura_(dance)",
+      "question": "What is the standard BPM range for the 'ura pa'u' component?",
+      "source": "https://en.wikipedia.org/wiki/Ura_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure the music profile is accurate for composers or interactive rhythm matching."
+    }
+  ],
+  "research_file": "research_results/ura-cook-islands.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "ura-cook-islands",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ura_(dance)",
+    "https://www.wikidata.org/wiki/Q17059176"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

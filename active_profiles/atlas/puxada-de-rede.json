@@ -1,13 +1,52 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "mimics the pulling of a fishing net",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "somber",
+        "reverent",
+        "rhythmic"
+      ],
+      "musical_form": "songs about fishing, the sea, and Iemanja",
+      "reference_recordings": [],
+      "rhythm_pattern": "two rhythms",
+      "sound_description": "The music is defined by two rhythms accompanying songs that focus on the sea and the act of fishing, featuring call-and-response patterns.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "call and response"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "Two rhythms"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "0bbab1df8a560a0306354df11de738dae4f1ba770d8e247e44a565d24a52732b",
+  "fingerprint": "3620c50cc04f19aa537caa70ae82c3b8be909f297e19499241f875991df1040f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +54,11 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific physical movements or footwork patterns that constitute the 'net-pulling' action? Evidence needed: Ethnographic video documentation of traditional Bahian Puxada de Rede performances.",
+      "Investigate: Which musical instruments are traditionally used to accompany the two rhythms of the dance? Evidence needed: Musical transcriptions or field recordings of Puxada de Rede performances."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +85,27 @@
   ],
   "music_options": [],
   "name": "Puxada de Rede",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "f1c0e775e2a33226",
+      "next_evidence": "Ethnographic video documentation of traditional Bahian Puxada de Rede performances.",
+      "question": "What are the specific physical movements or footwork patterns that constitute the 'net-pulling' action?",
+      "source": "https://en.wikipedia.org/wiki/Puxada_de_Rede",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instructional material for the movement_profile."
+    },
+    {
+      "domain": "research",
+      "id": "ee3faf861cffab80",
+      "next_evidence": "Musical transcriptions or field recordings of Puxada de Rede performances.",
+      "question": "Which musical instruments are traditionally used to accompany the two rhythms of the dance?",
+      "source": "https://en.wikipedia.org/wiki/Puxada_de_Rede",
+      "status": "candidate_unreviewed",
+      "why_needed": "To complete the music_profile for accurate recreation."
+    }
+  ],
+  "research_file": "research_results/puxada-de-rede.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +116,10 @@
   },
   "slug": "puxada-de-rede",
   "sources": [
-    "https://en.wikipedia.org/wiki/Puxada_de_rede",
-    "https://mandingueira.ca/tag/puxada-de-rede/"
+    "https://en.wikipedia.org/wiki/Puxada_de_Rede",
+    "https://www.wikidata.org/wiki/Q7262556",
+    "https://pt.wikipedia.org/wiki/Puxada_de_rede"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

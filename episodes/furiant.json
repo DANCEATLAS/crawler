@@ -1,0 +1,830 @@
+{
+ "slug": "furiant",
+ "name": "Furiant",
+ "pack_version": "e2",
+ "built_at": "2026-12-23T18:45:02Z",
+ "researched_at": "2026-12-23T17:44:40Z",
+ "qc_score": 9.1,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A lively Czech folklorist with a sharp sense of humor and a deep knowledge of 19th-century village social hierarchies.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Furiant",
+   "Sedlák",
+   "Kozel",
+   "Furie"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Furiant",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The word 'furiant' denotes a boastful farmer; the dance mocks this arrogance with the male dancer jumping and stomping while his partner circles him with light, mocking steps.",
+     "This is Furiant. 19th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (fiDQXlllfSk)",
+     "Title card: Furiant · Czech Republic · 19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Furiant has been recorded in the Czech language since the end of the 18th century, appearing in Jan Antoš' 1777 opera 'De Rebellione Boemica Rusticorum'.",
+     "Its origins are contested; while some suggest it evolved from the Latin 'furians' or the German 'Furie' recorded by Türk in 1789, Czech scholars like John Tyrrell argue that the earliest Czech records describe a light, humorous dance distinct from the 'furious' German style.",
+     "It was popular across Bohemia, Moravia, and Slovakia throughout the 19th century."
+    ],
+    "on_screen": [
+     "Map: Czech Republic · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The Furiant serves as a social satire, mocking the smug arrogance associated with wealthy farmers.",
+     "The lyrics of accompanying songs, such as 'Sedlák, sedlák, sedlák', often call the farmer foolish or a 'big man' in a ridiculing tone.",
+     "It is a dance of humor and high energy, used to express community identity and social critique.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Danced in pairs, the Furiant begins with the male dancer imitating a proud farmer through jumps and stomps, often with hands on his waist or while taking off his coat.",
+     "The female dancer steps in a lighter manner, circling the male dancer and in place.",
+     "The two then join together, with the male placing hands on the female's sides to dance in a manner similar to a Ländler or Sousedská.",
+     "Watch for The Boastful Stomp, The Mocking Circle."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (fiDQXlllfSk)",
+     "Captions name each signature move as it appears",
+     "Formation: Pairs; female circles male; combined rotation in space."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is defined by a rapid tempo and shifting meters, typically alternating 2/4 and 3/4 time.",
+     "A common structure is three duple units followed by two triple units (2+2+2+3+3/4).",
+     "Listen for the Violin, Clarinet, Double bass, Piano (classical).",
+     "The pulse is Mixed (2/4 and 3/4) at about 140 beats a minute.",
+     "A rapid, energetic sound characterized by sudden shifts in accentuation that make a triple-meter pulse feel like duple units. The melody is often rising and dramatic, supported by a stomping, rhythmic bass."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Slavonic Dances Op. 46, No. 1 & 8 — Antonín Dvořák; The Bartered Bride: Furiant — Bedřich Smetana; Czech Dances — Bedřich Smetana, Emil Leichner (1995)",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dance is rooted in Bohemian rural life, specifically associated with the 'sedlák' (farmer).",
+     "Sources mention the male dancer taking off his coat as a gesture of pride or display during the performance.",
+     "It was performed at village gatherings and later transitioned to urban ballrooms as part of the 'Česká beseda' suite."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Bedřich Smetana and Antonín Dvořák are the primary figures who codified the Furiant for the concert hall.",
+     "Smetana's 'The Bartered Bride' and Dvořák's 'Slavonic Dances' (Op. 46 and 72) are the most famous examples.",
+     "Variants exist across Bohemia, Moravia, Slovakia, and Bavaria.",
+     "The Furiant is a member of the family of Bohemian folk dances with mixed meters, closely related to the Sousedská (a slower neighbor's dance) and the Polka."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Furiant is sibling of Sousedská: Often paired together as the two primary Czech national dances.",
+     "Furiant is sibling of Polka: Another characteristic Czech dance often appearing alongside the Furiant.",
+     "Furiant is shares music of Dumka: Frequently precedes the Furiant in classical compositions to provide emotional contrast."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Male: Heavy stomps and jumps in place with hands on waist",
+     "Female: Light stepping while circling the male partner",
+     "Count it: count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the dance that turned rural mockery into a fiery symbol of Czech national identity.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "the first steps of Furiant",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: the first steps of Furiant.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A lively Czech folklorist with a sharp sense of humor and a deep knowledge of 19th-century village social hierarchies."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Male: Proud, upright, chest out. Female: Light and agile.",
+      "Male: Hands on waist or miming taking off a coat. Partnering: Hands on partner's sides.",
+      "Stable torso during stomps; rotational movement during partner turns."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars. The meter is Mixed (2/4 and 3/4).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Male: Heavy stomps and jumps in place with hands on waist",
+      "Step 2: Female: Light stepping while circling the male partner",
+      "Footwork from the sources: Jumps and stomps for the male; light, circling steps for the female."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Both: Partner hold (hands on sides) for Ländler-style rotation"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid losing the 3/4 pulse during the 2/4 hemiola sections; avoid overly serious expressions as the dance is humorous."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the first steps of Furiant.",
+      "The Furiant serves as a social satire, mocking the smug arrogance associated with wealthy farmers.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Furiant",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Furiant.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A lively Czech folklorist with a sharp sense of humor and a deep knowledge of 19th-century village social hierarchies."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Male: Proud, upright, chest out. Female: Light and agile.",
+      "Male: Hands on waist or miming taking off a coat. Partnering: Hands on partner's sides.",
+      "Stable torso during stomps; rotational movement during partner turns."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars. The meter is Mixed (2/4 and 3/4).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Male: Heavy stomps and jumps in place with hands on waist",
+      "Step 2: Female: Light stepping while circling the male partner"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Both: Partner hold (hands on sides) for Ländler-style rotation",
+      "The Boastful Stomp: Male dancer performs heavy rhythmic stomps to emphasize the hemiola.",
+      "The Mocking Circle: Female dancer lightly orbits the male to ridicule his display of pride."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid losing the 3/4 pulse during the 2/4 hemiola sections; avoid overly serious expressions as the dance is humorous."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Pairs; female circles male; combined rotation in space."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Furiant.",
+      "Bedřich Smetana and Antonín Dvořák are the primary figures who codified the Furiant for the concert hall.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Furiant",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Furiant.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A lively Czech folklorist with a sharp sense of humor and a deep knowledge of 19th-century village social hierarchies."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Male: Proud, upright, chest out. Female: Light and agile.",
+      "Male: Hands on waist or miming taking off a coat. Partnering: Hands on partner's sides.",
+      "Stable torso during stomps; rotational movement during partner turns."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars. The meter is Mixed (2/4 and 3/4).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Female: Light stepping while circling the male partner",
+      "Step 2: Both: Partner hold (hands on sides) for Ländler-style rotation"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "The Boastful Stomp: Male dancer performs heavy rhythmic stomps to emphasize the hemiola.",
+      "The Mocking Circle: Female dancer lightly orbits the male to ridicule his display of pride."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid losing the 3/4 pulse during the 2/4 hemiola sections; avoid overly serious expressions as the dance is humorous."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Pairs; female circles male; combined rotation in space."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Furiant.",
+      "The Furiant is a member of the family of Bohemian folk dances with mixed meters, closely related to the Sousedská (a slower neighbor's dance) and the Polka.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 140,
+  "meter": "Mixed (2/4 and 3/4)",
+  "rhythm_pattern": null,
+  "instruments": [
+   "Violin",
+   "Clarinet",
+   "Double bass",
+   "Piano (classical)",
+   "Orchestra (classical)"
+  ],
+  "vocal_style": "Light and humorous, often repeating disyllabic words",
+  "musical_form": "Often A-B-A or 8-measure phrases",
+  "mood": [
+   "fiery",
+   "humorous",
+   "boastful",
+   "rapid",
+   "volatile"
+  ],
+  "sound_description": "A rapid, energetic sound characterized by sudden shifts in accentuation that make a triple-meter pulse feel like duple units. The melody is often rising and dramatic, supported by a stomping, rhythmic bass.",
+  "listen_before_composing": [
+   "Slavonic Dances Op. 46, No. 1 & 8 — Antonín Dvořák",
+   "The Bartered Bride: Furiant — Bedřich Smetana",
+   "Czech Dances — Bedřich Smetana, Emil Leichner (1995)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Furiant (Czech Republic). Meter Mixed (2/4 and 3/4). Tempo about 140 bpm. Instruments: Violin, Clarinet, Double bass, Piano (classical), Orchestra (classical). Vocal style: Light and humorous, often repeating disyllabic words. Form: Often A-B-A or 8-measure phrases. Mood: fiery, humorous, boastful, rapid, volatile. It should sound like this: A rapid, energetic sound characterized by sudden shifts in accentuation that make a triple-meter pulse feel like duple units. The melody is often rising and dramatic, supported by a stomping, rhythmic bass. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 98
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 140
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "fiDQXlllfSk",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "The dance is rooted in Bohemian rural life, specifically associated with the 'sedlák' (farmer). Sources mention the male dancer taking off his coat as a gesture of pride or display during the performance. It was performed at village gatherings and later transitioned to urban ballrooms as part of the 'Česká beseda' suite.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ASedlak%2C_Sedlak_from_Kantareto.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AV%C3%A1clav_Bro%C5%BE%C3%ADk%2C_Peasants_proceeding_to_their_work.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A3.9.23_Opera_v_Sarce_Bartered_Bride_229_%2853166615315%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Sedlak%2C_Sedlak_from_Kantareto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Sedlak%2C_Sedlak_from_Kantareto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Filip, Filip - Kantareto, 1948.djvu: Jan FILIP (1911–1971), Karel FILIP (1915–2001)\nderivative work: Shehorn (talk) / Wikimedia Commons / CC BY-SA 3.0 cz",
+    "license": "CC BY-SA 3.0 cz",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASedlak%2C_Sedlak_from_Kantareto.jpg",
+    "description": "Songbook—Czechoslovak folg songs in Esperanto. The song Mastro, bienmastro (Sedlák, sedlák) from the page 39."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/V%C3%A1clav_Bro%C5%BE%C3%ADk%2C_Peasants_proceeding_to_their_work.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/V%C3%A1clav_Bro%C5%BE%C3%ADk%2C_Peasants_proceeding_to_their_work.jpg/1280px-V%C3%A1clav_Bro%C5%BE%C3%ADk%2C_Peasants_proceeding_to_their_work.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Václav Brožík / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AV%C3%A1clav_Bro%C5%BE%C3%ADk%2C_Peasants_proceeding_to_their_work.jpg",
+    "description": "reproduction of a picture by Václav Brožík, from the book Modern and contemporary Czech Art"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/3.9.23_Opera_v_Sarce_Bartered_Bride_229_%2853166615315%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/3.9.23_Opera_v_Sarce_Bartered_Bride_229_%2853166615315%29.jpg/1280px-3.9.23_Opera_v_Sarce_Bartered_Bride_229_%2853166615315%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Donald Judge / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A3.9.23_Opera_v_Sarce_Bartered_Bride_229_%2853166615315%29.jpg",
+    "description": "3.9.23 Opera v Sarce Bartered Bride 229"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Zden%C4%9Bk_Fibich_%E2%80%93_Jan_Vil%C3%ADmek_%E2%80%93_%C4%8Cesk%C3%A9_album_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Zden%C4%9Bk_Fibich_%E2%80%93_Jan_Vil%C3%ADmek_%E2%80%93_%C4%8Cesk%C3%A9_album_%28cropped%29.jpg/1280px-Zden%C4%9Bk_Fibich_%E2%80%93_Jan_Vil%C3%ADmek_%E2%80%93_%C4%8Cesk%C3%A9_album_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Jan Vilímek (1860–1938) / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AZden%C4%9Bk_Fibich_%E2%80%93_Jan_Vil%C3%ADmek_%E2%80%93_%C4%8Cesk%C3%A9_album_%28cropped%29.jpg",
+    "description": "Portrét Zdeňka Fibicha od Jana Vilímka."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "A man removing a heavy coat with a flourish",
+   "Dust rising from heavy boot stomps",
+   "The contrast between heavy male boots and light female shoes",
+   "Sheet music showing the shift from 2/4 to 3/4"
+  ],
+  "costume_notes": "The dance is rooted in Bohemian rural life, specifically associated with the 'sedlák' (farmer). Sources mention the male dancer taking off his coat as a gesture of pride or display during the performance. It was performed at village gatherings and later transitioned to urban ballrooms as part of the 'Česká beseda' suite.",
+  "setting_notes": "The Furiant serves as a social satire, mocking the smug arrogance associated with wealthy farmers. The lyrics of accompanying songs, such as 'Sedlák, sedlák, sedlák', often call the farmer foolish or a 'big man' in a ridiculing tone. It is a dance of humor and high energy, used to express community identity and social critique.",
+  "map": {
+   "country": "Czech Republic",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "487 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 487,
+  "counting": "count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "remate",
+   "un dos tres",
+   "right left right",
+   "hop back",
+   "un dos",
+   "let's go",
+   "putar"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Furiant",
+  "https://www.wikidata.org/wiki/Q1432836",
+  "https://es.wikipedia.org/wiki/Furiant",
+  "https://fr.wikipedia.org/wiki/Furiant",
+  "https://pt.wikipedia.org/wiki/Furiant",
+  "https://de.wikipedia.org/wiki/Furiant"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "9a4c4b7c4eaa63c4915fbd8ee080d6de4b1f679b87a47f30e76181bdb1788751",
+ "hero_checked": "pass"
+}

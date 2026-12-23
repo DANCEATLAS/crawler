@@ -1,0 +1,147 @@
+{
+ "slug": "rabinal-achi-dance-drama-tradition",
+ "version": 4,
+ "fingerprint": "2812cf84d0b444c3",
+ "asked_at": "2026-12-23T19:00:03Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Rabinal_Ach%C3%AD",
+   "kind": "encyclopedia",
+   "chars": 5277
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Rabinal_achí",
+   "kind": "encyclopedia",
+   "chars": 4331
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Rabinal_Achí",
+   "kind": "encyclopedia",
+   "chars": 610
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Rabinal_Achí",
+   "kind": "encyclopedia",
+   "chars": 2270
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Rab'inal_Achí",
+   "kind": "encyclopedia",
+   "chars": 3082
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00144",
+   "kind": "register",
+   "chars": 2146
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Rabinal Achí is a pre-Hispanic Maya theatrical dance-drama from the fifteenth century performed in Rabinal, Baja Verapaz, Guatemala.",
+   "stands_on": "https://en.wikipedia.org/wiki/Rabinal_Achí",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The original native title of the tradition is Xajoj Tun, translating to Dance of the Tun or wooden drum.",
+   "stands_on": "https://en.wikipedia.org/wiki/Rabinal_Achí",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The annual performance occurs on January 25 to honor Saint Paul, the patron saint of the community.",
+   "stands_on": "https://en.wikipedia.org/wiki/Rabinal_Achí",
+   "said_too": [
+    {
+     "source": "https://ich.unesco.org/en/RL/00144",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "Since colonization in the sixteenth century, the Rabinal Achí dance has been performed on Saint Paul’s day on 25 January."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The narrative details a historical feud where Kʼicheʼ Achí is tried and sacrificed after destroying cities and trying to kidnap Rabinaleb children.",
+   "stands_on": "https://en.wikipedia.org/wiki/Rabinal_Achí",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The movement in the performance is cyclical, featuring dancers moving in a circle while the two princes face each other in the center.",
+   "stands_on": "https://en.wikipedia.org/wiki/Rabinal_Achí",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The drama survived in secret from 1625 until 1856 when Charles Étienne Brasseur de Bourbourg translated it based on the narration of Bartolo Sis.",
+   "stands_on": "https://es.wikipedia.org/wiki/Rabinal_achí",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "By participating in the masked dance, living performers establish communion with the spirits of their deceased ancestors, known as rajawales.",
+   "stands_on": "https://ich.unesco.org/en/RL/00144",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In a 1955 staging by the Dirección General de Bellas Artes, performers observed thirty days of sexual abstinence before and after, as well as twenty days of spiritual preparation.",
+   "stands_on": "https://en.wikipedia.org/wiki/Rabinal_Achí",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 1,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Rabinal_achí",
+   "quote": "Es un drama dinástico de los maya kek’ que data del siglo XV",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Rabinal_achí",
+   "quote": "El nombre original en maya Achí es: Xajoj Tun, que significa Danza del tun (tambor).",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://ich.unesco.org/en/RL/00144",
+   "quote": "K’iche’ Achí is captured and put on trial for attempting to steal Rabinaleb’ children, a grave violation of Maya law.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

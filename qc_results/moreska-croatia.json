@@ -1,6 +1,6 @@
 {
  "slug": "moreska-croatia",
- "qc_at": "2026-12-16T05:51:25Z",
+ "qc_at": "2026-12-23T17:59:26Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=[] read=None"
+   "detail": "sacred=True cues=[] read=restricted"
   }
  ],
  "judge": {
@@ -103,12 +103,13 @@
   "verdict": "publish",
   "notes": "Exceptional profile, perfectly aligned with evidence claims. Highly specific, historically rich, and structurally sound."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": false,
- "restriction": null,
+ "is_sacred": true,
+ "restriction": "restricted",
  "reasons": [
-  "judge_score=9.7"
+  "judge_score=9.7",
+  "sacred"
  ],
  "citation": {
   "claims": 8,

@@ -1,0 +1,115 @@
+{
+ "slug": "velakali",
+ "version": 4,
+ "fingerprint": "eb4eb3fe3e6e778e",
+ "asked_at": "2026-12-23T19:00:48Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Velakali",
+   "kind": "encyclopedia",
+   "chars": 3996
+  },
+  {
+   "url": "https://archive.org/details/celebrationoflif0000pani",
+   "kind": "book",
+   "chars": 3825
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Velakali is a traditional martial dance of the Nair community in Kerala.",
+   "stands_on": "https://en.wikipedia.org/wiki/Velakali",
+   "said_too": [
+    {
+     "source": "https://archive.org/details/celebrationoflif0000pani",
+     "kind": "book",
+     "the_same_encyclopedia": false,
+     "quote": "In the Alleppey district of southern Kerala, the Nair community traditionally perform the Velakali dance."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involves dancers representing the Kauravas and retreating before Pandava effigies.",
+   "stands_on": "https://en.wikipedia.org/wiki/Velakali",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance movements are closely related to the martial art Kalarippayattu.",
+   "stands_on": "https://archive.org/details/celebrationoflif0000pani",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Velakali music is purely rhythmic and lacks emotional expression or lyrics.",
+   "stands_on": "https://en.wikipedia.org/wiki/Velakali",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was revived at the Sree Padmanabhaswamy Temple in 2011 after a long break.",
+   "stands_on": "https://en.wikipedia.org/wiki/Velakali",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Performers wear red headgear and bead garlands over bare chests.",
+   "stands_on": "https://en.wikipedia.org/wiki/Velakali",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is living and currently practiced.",
+   "stands_on": "https://en.wikipedia.org/wiki/Velakali",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 4,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 1,
+  "otherwise": 0,
+  "part": 1,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://archive.org/details/celebrationoflif0000pani",
+   "quote": "The dance has elements of theatre, since it depicts the fight between the Kauravas and Pandavas of the epic poem Mahabharata. The dancers represent the Kauravas. The Pandavas are represented not by men but by dummy figures.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://archive.org/details/celebrationoflif0000pani",
+   "quote": "The dance is similar to Kolkali, but the songs are different and are sung to the rhythm provided only by the cymbals.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

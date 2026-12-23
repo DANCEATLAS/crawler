@@ -1,13 +1,90 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex partner holds"
+        ],
+        "counts": "Simple 4-count rhythms.",
+        "duration_minutes": "3",
+        "game_version": "A game of 'Tag' using the Coquette pursuit step."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Fast pivots",
+          "Jumping"
+        ],
+        "counts": "Standard 1-2, 1-2-3 syncopation.",
+        "seated_version": "Focus on upper body syncopation and 'arms akimbo' gestures while seated.",
+        "standing_version": "Reduced tempo Two-step without the high-impact hops.",
+        "tempo_and_range": "Slow the jazz tempo; limit the 'pursuit' distance."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms akimbo during solo pursuit; standard lead-follow handholds during partnered sections.",
+      "difficulty": "intermediate",
+      "footwork": "Originally a syncopated Two-step; involves quick, rhythmic weight shifts.",
+      "formation_and_space": "Couples moving around a dance floor, breaking into solo spots.",
+      "hips_and_torso": "Active and rhythmic, reflecting the 'animal dance' influences like the Grizzly Bear.",
+      "levels_and_jumps": "Low to the ground with occasional hops or trots.",
+      "partnering": "The defining feature is the 'breakaway' where partners separate.",
+      "posture": "Upright but relaxed, ready for sudden shifts in direction.",
+      "signature_moves": [
+        {
+          "description": "The moment partners release their hold to dance individually.",
+          "name": "The Break"
+        },
+        {
+          "description": "The lady escapes solo while the gent pursues with arms akimbo.",
+          "name": "The Coquette"
+        }
+      ],
+      "tempo_feel": "Fast and bouncy.",
+      "what_to_avoid": "Avoid rigid ballroom posture; the dance requires the 'swing' feel and syncopation."
+    },
+    "music_profile": {
+      "instruments": [
+        "Trumpet",
+        "Saxophone",
+        "Piano",
+        "Drums",
+        "Trombone"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "energetic",
+        "syncopated",
+        "joyful",
+        "rebellious"
+      ],
+      "musical_form": "Standard jazz AABA or blues structures.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Syncopated, emphasizing the off-beats typical of 1920s jazz.",
+      "sound_description": "A driving, upbeat jazz sound with heavy syncopation and brass-forward melodies that encourage rhythmic footwork.",
+      "tempo_bpm": "160-200",
+      "vocal_style": "Often instrumental, but can accompany jazz vocals or Calypso in regional variants."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Syncopated Two-step foundation",
+        "The Break: Partner release into solo space",
+        "The Pursuit: Lead follows follow with arms akimbo",
+        "Reconnection: Returning to closed or open handhold"
+      ],
+      "formation": "Partner dance that alternates between closed position and solo separation",
+      "level_notes": "Requires a strong sense of jazz timing and the ability to improvise during the solo 'break' phase.",
+      "rhythm": "Syncopated 4/4 jazz rhythm"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "c8040d12a33557947f99eca67652e97f6afe770e4d8c3d3c7c3af78e2c35e8b7",
+  "fingerprint": "7da5d8b65a19d0a7df0992791a85972dc857c34d9704796b2c692dea89d9e703",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +92,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How does the Aruban 'Sweet Breakaway' movement physically differ from the 1920s New York swing Breakaway? Evidence needed: https://archive.org/details/BNA-DIG-ARUBIANA-3835"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +109,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there surviving film clips of the 1927 Manhattan Casino marathons showing the Breakaway specifically? Evidence needed: https://en.wikipedia.org/wiki/Breakaway_(dance)"
     ]
   },
   "id": "atlas:breakaway",
@@ -45,8 +121,27 @@
   ],
   "music_options": [],
   "name": "Breakaway",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "20a3e7c468b75598",
+      "next_evidence": "https://en.wikipedia.org/wiki/Breakaway_(dance)",
+      "question": "Are there surviving film clips of the 1927 Manhattan Casino marathons showing the Breakaway specifically?",
+      "source": "https://en.wikipedia.org/wiki/Breakaway_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To verify the exact transition from Two-step to the 'break' movement."
+    },
+    {
+      "domain": "research",
+      "id": "1fe2b570c0a8b0c8",
+      "next_evidence": "https://archive.org/details/BNA-DIG-ARUBIANA-3835",
+      "question": "How does the Aruban 'Sweet Breakaway' movement physically differ from the 1920s New York swing Breakaway?",
+      "source": "https://archive.org/details/BNA-DIG-ARUBIANA-3835",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources suggest a shared name but different cultural contexts (Calypso vs Jazz)."
+    }
+  ],
+  "research_file": "research_results/breakaway.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +153,8 @@
   "slug": "breakaway",
   "sources": [
     "https://en.wikipedia.org/wiki/Breakaway_(dance)",
-    "Source: Breakaway (dance) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Breakaway_(dance)"
+    "https://www.wikidata.org/wiki/Q4959382",
+    "https://archive.org/details/BNA-DIG-ARUBIANA-3835"
   ],
   "state": "researching",
   "video_evidence": [

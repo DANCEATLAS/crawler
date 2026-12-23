@@ -8119,25 +8119,25 @@
  },
  "pangalay": {
   "version": 1,
-  "fingerprint": "dc122274574424c5",
-  "asked_at": "2026-12-11T03:52:28Z",
+  "fingerprint": "f1abeefb5bc0735f",
+  "asked_at": "2026-12-23T17:53:42Z",
   "readings": [
    {
     "verdict": "open",
     "quotes": [
-     "Pangalay is traditionally performed during weddings and other festive occasions, serving as a cultural expression of grace and social celebration."
+     "In practice, the dance is predominantly performed during weddings and other significant festive events within the community."
     ],
     "quotes_not_in_the_profile": 0,
-    "why": "The profile describes the dance as a living tradition performed at weddings and festive occasions without any restrictions.",
+    "why": "The profile describes the dance as a social and festive performance practiced within the community.",
     "model": "gemini-3.1-flash-lite"
    },
    {
     "verdict": "open",
     "quotes": [
-     "Pangalay is traditionally performed during weddings and other festive occasions, serving as a cultural expression of grace and social celebration."
+     "In practice, the dance is predominantly performed during weddings and other significant festive events within the community."
     ],
     "quotes_not_in_the_profile": 0,
-    "why": "The profile describes the dance as being performed socially during weddings and festive occasions without any restrictions.",
+    "why": "The profile shows the dance is performed at weddings and festive events without any restrictions.",
     "model": "gemini-3.5-flash-lite"
    }
   ],
@@ -15450,9 +15450,19 @@
  "moreska-croatia": {
   "version": 1,
   "fingerprint": "44b24a9e88aa62bb",
-  "asked_at": "2026-12-23T03:46:45Z",
-  "readings": [],
-  "verdict": "failed"
+  "asked_at": "2026-12-23T17:53:48Z",
+  "readings": [
+   {
+    "verdict": "restricted",
+    "quotes": [
+     "Performers must be native to Korčula, and participation remains a matter of deep pride for local families."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that performers must be native to the specific town of Korčula, restricting participation to a designated group.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "restricted"
  },
  "otole-dance": {
   "version": 1,
@@ -16401,6 +16411,248 @@
     ],
     "quotes_not_in_the_profile": 0,
     "why": "The profile describes the dance as having evolved to encompass social and competitive roles and being performed publicly by sports teams today, with no restrictions mentioned.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "jota-aragonesa": {
+  "version": 1,
+  "fingerprint": "1c6db4eb50d752d5",
+  "asked_at": "2026-12-23T17:53:28Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "The dance is performed at festivals, contests, and theatrical events.",
+     "In contrast, social versions practiced at local festivals may be less formal but maintain the characteristic energy and rhythmic drive."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as being performed in social, festival, and stage settings without any restrictions.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "In contrast, social versions practiced at local festivals may be less formal but maintain the characteristic energy and rhythmic drive.",
+     "Whether performed in the streets of Zaragoza during the Fiestas del Pilar or on international stages, the Jota Aragonesa remains a powerful expression of community cohesion and the enduring spirit of the Aragonese people."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as practiced socially at festivals and on international stages without any restrictions.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "xibelani": {
+  "version": 1,
+  "fingerprint": "aef04ae0f8b845a5",
+  "asked_at": "2026-12-23T17:53:43Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Modern revivals, particularly around Giyani, have integrated Xibelani into social gatherings (xiseveseve), church services, and sacred rituals, opening the dance to broad community participation."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile explicitly states that the dance has been opened to broad community participation.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Modern revivals, particularly around Giyani, have integrated Xibelani into social gatherings (xiseveseve), church services, and sacred rituals, opening the dance to broad community participation."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states the dance has been integrated into social and community gatherings, opening it to broad community participation without any restrictions.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "ardah": {
+  "version": 1,
+  "fingerprint": "8978807b67b8ed92",
+  "asked_at": "2026-12-23T17:53:52Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "It is now performed at a variety of social and state occasions, including weddings, national holidays, and major cultural events."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a widely practiced cultural tradition performed at public social and state events.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "It is now performed at a variety of social and state occasions, including weddings, national holidays, and major cultural events."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as performed at social and state occasions, making it open.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "kolo-serbia": {
+  "version": 1,
+  "fingerprint": "99594c75cc75b216",
+  "asked_at": "2026-12-23T17:54:46Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "The Kolo is an essential element of social life, executed at weddings, family festivities, civil gatherings, and religious ceremonies.",
+     "Professional state-sponsored ensembles—such as Kolo and Venac in Serbia, Lado in Croatia, and Tanec in North Macedonia—alongside numerous amateur cultural-artistic societies (KUDs) continuously preserve, stage, and transmit these dance traditions across national and international platforms."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a widespread social practice performed at various public events and transmitted by numerous amateur and professional groups.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "The Kolo is an essential element of social life, executed at weddings, family festivities, civil gatherings, and religious ceremonies.",
+     "Professional state-sponsored ensembles—such as Kolo and Venac in Serbia, Lado in Croatia, and Tanec in North Macedonia—alongside numerous amateur cultural-artistic societies (KUDs) continuously preserve, stage, and transmit these dance traditions across national and international platforms."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states the dance is performed socially and on stage by amateur and professional groups.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "kozachok": {
+  "version": 1,
+  "fingerprint": "1a07f22bcd3bffb3",
+  "asked_at": "2026-12-23T17:55:35Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, the Kozachok remains a vital part of the East Slavic folk canon, represented by numerous regional variants such as the Kuban and Terek versions, which reflect the historical migration and settlement patterns of Ukrainian populations in the Caucasus and Southern Russia."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a vital part of the folk canon and mentions its performance in various settings without any restrictions.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, the Kozachok remains a vital part of the East Slavic folk canon, represented by numerous regional variants such as the Kuban and Terek versions, which reflect the historical migration and settlement patterns of Ukrainian populations in the Caucasus and Southern Russia."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a living folk canon performed today without any restrictions.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "kullawada": {
+  "version": 1,
+  "fingerprint": "cda483430f45c715",
+  "asked_at": "2026-12-23T17:55:48Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, the Kullawada remains a cornerstone of major festivals like the Carnival of Oruro and the Fiesta del Gran Poder, serving as a living archive of Andean history, from Inca nobility to modern urban identity."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a living tradition performed at major public festivals and social events.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, the Kullawada remains a cornerstone of major festivals like the Carnival of Oruro and the Fiesta del Gran Poder, serving as a living archive of Andean history, from Inca nobility to modern urban identity."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states the dance is performed at major public festivals today and shows no restrictions against outsiders learning or performing it.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "ngoma-tanzania": {
+  "version": 1,
+  "fingerprint": "bcbba4042b9d3611",
+  "asked_at": "2026-12-23T17:55:56Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Regulated by the National Arts Council (BASATA), ngoma serves as both an educational subject in primary and tertiary schools and an official symbol of Tanzanian national heritage.",
+     "The government sanctioned the free practice of ethnic dance traditions and established dedicated institutions, culminating in the Bagamoyo Arts and Cultural Institute to train professional artists."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes ngoma as a subject taught in schools and professional institutes, and as a public performance for various social and national occasions.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "In Tanzania, the tradition accompanies life-cycle events including first menstruation, births, and funeral rites.",
+     "Regulated by the National Arts Council (BASATA), ngoma serves as both an educational subject in primary and tertiary schools and an official symbol of Tanzanian national heritage."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as taught in schools and performed publicly for national celebrations and social events without any restrictions.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "ura-cook-islands": {
+  "version": 1,
+  "fingerprint": "15890c7c356e0e53",
+  "asked_at": "2026-12-23T17:56:05Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "While described as having origins in sacred ritual, it is currently a popular traditional and public dance.",
+     "Performances are most prominent in Rarotonga, often in community or competitive settings."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile explicitly states that the dance is currently a popular public and competitive performance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "While described as having origins in sacred ritual, it is currently a popular traditional and public dance.",
+     "Performances are most prominent in Rarotonga, often in community or competitive settings."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that the dance is popular, public, and performed in community or competitive settings today.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "yein": {
+  "version": 1,
+  "fingerprint": "943c22dd8ad77ca0",
+  "asked_at": "2026-12-23T17:56:10Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "The dance remains a prominent group form in Burmese performance culture, transitioning from historical ritual and court contexts into contemporary public celebrations."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a contemporary public performance form.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "The dance remains a prominent group form in Burmese performance culture, transitioning from historical ritual and court contexts into contemporary public celebrations."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that the dance has transitioned into contemporary public celebrations and is performed as a prominent group form.",
     "model": "gemini-3.5-flash-lite"
    }
   ],

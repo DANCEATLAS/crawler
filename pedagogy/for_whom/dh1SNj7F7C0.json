@@ -67,6 +67,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-22"
+  },
+  {
+   "start": 600,
+   "end": 938,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 1,
+   "outside_the_stretch": 0,
+   "limits": "The stretch does not show any modifications for learners who cannot keep up with the advanced pace.",
+   "made_for": "Advanced Dance Workout",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere",
+    "said to anyone"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-23"
   }
  ],
  "moves": [
@@ -80,13 +101,24 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "14:41",
+   "who": "",
+   "kind": "when_it_is_hard",
+   "says": "The teacher tells learners they can relax their arms if they start feeling tired and focus on their feet, knees, and hips instead.",
+   "cue": "relax them",
+   "case": "These learners are doing a strenuous advanced cardio dance workout.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {
   "0": 2
  },
  "made_for": "advanced dancers",
- "read_to": 600,
+ "read_to": 938,
  "speakers": [],
  "people_of_the_craft": []
 }

@@ -1,13 +1,65 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Danced by many couples in strict parallel line formations.",
+          "source": "https://en.wikipedia.org/wiki/Georgian_dance"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Distinctive long sleeves highlighting fluid arm movements.",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Multiple couples arranged in strict graphic lines and precise geometric formations.",
+      "hips_and_torso": "Controlled torso stability maintained throughout line changes.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Couples dance in matching formations with maintained formal distance.",
+      "posture": "Upright body posture, accentuated by high headwear and long sleeves.",
+      "signature_moves": [],
+      "tempo_feel": "Stately, smooth, and measured.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "panduri",
+        "chonguri",
+        "salamuri",
+        "duduki",
+        "doli",
+        "garmoni"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "stately",
+        "harmonious",
+        "graphic",
+        "formal"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Accompanied by traditional Caucasian lutes (panduri, chonguri), accordion (garmoni), and rhythmic percussion from the doli drum.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Parallel lines of multiple couples",
+      "level_notes": "Requires strict synchronization and precise spatial alignment within large group formations.",
+      "rhythm": "Structured steady folk meter"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "41840c780543d85fc0ddbe19e3031c81f390ed7a6cbce918155ab364aa54017e",
+  "fingerprint": "5df6f952d6b2eab4cb5239c2f823c392aab7371f05122f9134a0fb7ce475c9fc",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +67,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +85,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact step patterns and footwork counts performed by male and female dancers in Simdi line formations? Evidence needed: Instructional dance manuals or video recordings of Simdi performed by the Sukhishvili Georgian National Ballet."
     ]
   },
   "id": "atlas:simdi",
@@ -45,7 +97,17 @@
   ],
   "music_options": [],
   "name": "Simdi",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "f47ace4b13158d8d",
+      "next_evidence": "Instructional dance manuals or video recordings of Simdi performed by the Sukhishvili Georgian National Ballet.",
+      "question": "What are the exact step patterns and footwork counts performed by male and female dancers in Simdi line formations?",
+      "source": "https://en.wikipedia.org/wiki/Georgian_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork mechanics are not detailed in the textual sources, preventing step-by-step instructional breakdowns."
+    }
+  ],
   "research_file": "research_results/simdi.json",
   "runtime_active": false,
   "scope": {
@@ -57,8 +119,9 @@
   },
   "slug": "simdi",
   "sources": [
-    "https://en.wikipedia.org/wiki/Simd_(dance)",
-    "https://georgiaabout.com/2014/12/16/ossetian-folk-dance/"
+    "https://en.wikipedia.org/wiki/Georgian_dance",
+    "https://www.wikidata.org/wiki/Q3647082",
+    "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne"
   ],
   "state": "researching",
   "video_evidence": []

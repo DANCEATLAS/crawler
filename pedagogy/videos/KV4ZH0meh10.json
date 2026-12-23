@@ -1,0 +1,139 @@
+{
+ "youtube_id": "KV4ZH0meh10",
+ "slug": "step-dance-ireland",
+ "dance": "Irish stepdance",
+ "title": "How to Do a Rock Move | Irish Step Dancing",
+ "channel": "Howcast",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-23T18:27:43Z",
+ "url": "https://www.youtube.com/watch?v=KV4ZH0meh10",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher provides clear, step-by-step instructions while a second dancer demonstrates the movements. She emphasizes safety and proper technique throughout the lesson.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:04",
+    "segment": "intro",
+    "note": "The teacher introduces the rock move and its purpose."
+   },
+   {
+    "t": "0:17",
+    "segment": "context",
+    "note": "The teacher explains the importance of using support when learning the move."
+   },
+   {
+    "t": "0:33",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the steps of the rock move."
+   },
+   {
+    "t": "1:06",
+    "segment": "full_demo",
+    "note": "The teacher shows the move in real-time."
+   },
+   {
+    "t": "1:46",
+    "segment": "slow_practice",
+    "note": "The teacher demonstrates the move in slow motion."
+   },
+   {
+    "t": "2:02",
+    "segment": "other",
+    "note": "The teacher explains how to switch sides and repeat the move."
+   }
+  ],
+  "counting_scheme": "and-1-and-2-and-3",
+  "cues": [
+   "front-back-front",
+   "rocking front-back-front"
+  ],
+  "metaphors": [
+   "rolling over on the side or lateral part of the ankle"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side"
+   ],
+   "tempo_progression": [
+    "full",
+    "slow"
+   ],
+   "repetitions_per_step": 3
+  },
+  "common_mistakes": [
+   "feet, knees, and ankles not held tightly together"
+  ],
+  "safety": [
+   "hold onto another person, a bar, a tabletop, or a counter for support"
+  ],
+  "steps_taught": [
+   {
+    "name": "Rock move",
+    "counts": "and-1-and-2-and-3",
+    "description": "A series of three rocking movements on the side of the ankle."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "clear verbal explanations",
+    "demonstration by a second dancer",
+    "slow-motion breakdown"
+   ],
+   "what_hinders": [
+    "lack of music to practice with"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:12",
+    "text": "they're testing the strength and flexibility of lateral motion in their ankle"
+   },
+   {
+    "t": "0:20",
+    "text": "it is recommended that you hold on to another person, a bar, a tabletop"
+   },
+   {
+    "t": "1:22",
+    "text": "it's very important when doing the rock step for security and safety reasons"
+   },
+   {
+    "t": "2:17",
+    "text": "you can certainly do more or fewer rocks, but three is typically considered a complete series"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 33,
+    "end_s": 43,
+    "topic": "movement",
+    "observation": "The teacher explains the initiation of the rock step while the demonstrator performs it.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 130,
+    "end_s": 140,
+    "topic": "movement",
+    "observation": "The teacher explains the side view of the rock step while the demonstrator performs it.",
+    "viewpoint": "side",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a second dancer to demonstrate the movements while she provides verbal instructions, allowing for a clear view of the steps from different angles."
+ },
+ "attempts": 1
+}

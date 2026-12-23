@@ -2,7 +2,7 @@
  "slug": "highland-fling",
  "name": "Highland Fling",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-23T18:45:02Z",
  "researched_at": "2026-12-21T19:43:31Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -762,25 +762,33 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front",
-   "tempo progression: full",
+   "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
    "push that turnout",
    "point in front",
-   "point behind"
+   "point behind",
+   "point out to second",
+   "hop and bring your foot to the back",
+   "hop bring your foot to the front",
+   "bring it back with a hop",
+   "turn all the way around once",
+   "place your toe in third",
+   "place it on the heel in the exact same spot"
   ],
   "common_mistakes": [],
   "segment_order": [
-   "context",
    "intro",
-   "breakdown"
+   "context",
+   "breakdown",
+   "recap"
   ],
   "steps_as_taught": [
    {
@@ -802,6 +810,31 @@
     "name": "Last Shedding",
     "counts": "8 counts",
     "description": "A variation of the shedding step used at the end of the dance."
+   },
+   {
+    "name": "Bow",
+    "counts": "8",
+    "description": "A formal bow performed with hands on the waist."
+   },
+   {
+    "name": "Shedding",
+    "counts": "1-2-3-4",
+    "description": "A movement involving pointing to second, hopping, and placing the foot to the back and front."
+   },
+   {
+    "name": "Highland Fling Turn",
+    "counts": "1-2-3-4",
+    "description": "A full turn using the shedding movement."
+   },
+   {
+    "name": "Toe-Heel",
+    "counts": "1-2-3-4",
+    "description": "A movement involving hopping and placing the toe in third position, then the heel in the same spot."
+   },
+   {
+    "name": "Crossover",
+    "counts": "1-2-3-4",
+    "description": "A movement involving pointing to second, switching feet, and hopping to place the foot in third."
    }
   ]
  },
@@ -820,6 +853,6 @@
  "claims_verified": 10,
  "claims": 10,
  "polished": false,
- "input_fingerprint": "609ec48258311bdcc0c6f74ea35db43d98b3851b29530bc605bc776c204fb109",
+ "input_fingerprint": "44e6351e40c8eb3de26906bb1757153b090d7ab0161f8e4c3bf8e059d9ab933f",
  "hero_checked": "pass"
 }

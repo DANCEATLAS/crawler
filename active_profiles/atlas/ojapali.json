@@ -1,13 +1,60 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "An ensemble led by one oja accompanied by four or five chorus members (pali), with the chief chorister (Daina-pali) standing to the right of the lead performer.",
+          "source": "https://en.wikipedia.org/wiki/Ojapali"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Gestures accompanying sung narrative and story dramatisation",
+      "difficulty": "advanced",
+      "footwork": "technique not described in sources",
+      "formation_and_space": "An oja in front/centre with four or five pali; the Daina-pali stands to the right of the oja",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Interactive repartee and narrative dialogue between oja and Daina-pali",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "khutitaal"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "devotional",
+        "narrative",
+        "dramatic",
+        "rhythmic"
+      ],
+      "musical_form": "Narrative epic storytelling with alternating lead sung verses and chorus responses",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic timekeeping driven by khutitaal small cymbals",
+      "sound_description": "Sung Assamese narrative verses accompanied by the distinct ringing pulse of khutitaal cymbals and spoken dramatic dialogue between the lead singer and the chorus.",
+      "tempo_bpm": "",
+      "vocal_style": "Sung verses combined with spoken dialogue, explanation, and narrative repartee"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Lead oja supported by four or five pali in a line or group, with Daina-pali on the right",
+      "level_notes": "Requires mastery of sung narrative, khutitaal timing, hand gestures, and repartee dialogue.",
+      "rhythm": "Rhythmic pulse provided by small cymbals (khutitaal)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "82491519361003fac20b031a9ad7b21507b12ba939e909420eb8eaf8119beeeb",
+  "fingerprint": "01b6b82c28e6fa91bfeb7a3c544edbec208b83e7649524873bd3a924093fa46f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +62,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +80,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific step patterns and footwork counts characterize Byah versus Sukananni Ojapali? Evidence needed: Field video recordings documenting traditional Ojapali footwork and mudra breakdowns."
     ]
   },
   "id": "atlas:ojapali",
@@ -45,7 +92,17 @@
   ],
   "music_options": [],
   "name": "Ojapali",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "6420dd1b1243fcc8",
+      "next_evidence": "Field video recordings documenting traditional Ojapali footwork and mudra breakdowns.",
+      "question": "What specific step patterns and footwork counts characterize Byah versus Sukananni Ojapali?",
+      "source": "https://en.wikipedia.org/wiki/Ojapali",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement technique details are absent from textual sources, preventing step-by-step choreographic analysis."
+    }
+  ],
   "research_file": "research_results/ojapali.json",
   "runtime_active": false,
   "scope": {
@@ -58,8 +115,8 @@
   "slug": "ojapali",
   "sources": [
     "https://en.wikipedia.org/wiki/Ojapali",
-    "https://en.wikipedia.org/wiki/Sangeet_Natak_Akademi"
+    "https://www.wikidata.org/wiki/Q7081597"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

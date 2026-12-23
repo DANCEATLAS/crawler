@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "rebita",
  "name": "Rebita",
- "state": "listed",
+ "state": "not_published",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AO"
@@ -41,6 +41,10 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "review",
+  "qc_score": 7.65,
+  "last_researched_at": "2026-12-23T17:51:35Z",
+  "pipeline_version": "v3.3",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -52,6 +56,42 @@
    "kazukuta",
    "samba"
   ]
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 9,
+  "of": 15,
+  "missing": [
+   {
+    "key": "published",
+    "label": "passed every quality gate and the independent judge"
+   },
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "rhythm": "performance"
+  }
  },
  "performances": [
   {
@@ -94,6 +134,6 @@
    }
   }
  ],
- "fingerprint": "99e2300c81e70ce2",
- "updated": "2026-12-05"
+ "fingerprint": "f41ab3ed1aaae922",
+ "updated": "2026-12-23"
 }

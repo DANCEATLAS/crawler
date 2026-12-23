@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 2,
   "one_witness": 9,
-  "missing": 20
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Lambada",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -124,7 +128,31 @@
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Lambada",
+     "by": "Kaoma",
+     "year": "1989",
+     "wikidata": "Q701766",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Lambada 3000",
+     "by": "Kaoma",
+     "year": "2009",
+     "wikidata": "Q25406132",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
    "state": "missing"
@@ -166,5 +194,5 @@
   "the_tradition_is_named": "Brazil, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }

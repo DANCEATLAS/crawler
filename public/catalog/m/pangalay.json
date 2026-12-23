@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "pangalay",
  "name": "Pangalay",
- "on_the_starting_line": true,
+ "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 2,
-  "one_witness": 8,
-  "missing": 19
+  "one_witness": 6,
+  "missing": 21
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -30,11 +30,7 @@
    ]
   },
   "described": {
-   "state": "one witness",
-   "value": "The music features gentle folk vocals in the Sama language, often accompanied by bamboo castanets producing a light percussive texture, creating a rhythmic yet delicate atmosphere that complements the dance's fluid arm and hand movements.",
-   "witnesses": [
-    "the dance's research"
-   ]
+   "state": "missing"
   }
  },
  "time": {
@@ -113,8 +109,7 @@
   "instruments": {
    "state": "one witness",
    "value": [
-    "Bamboo castanets (sometimes used by Sama-Bajau)",
-    "Vocal singing in Sama language"
+    "bamboo castanets"
    ],
    "witnesses": [
     "the dance's research"
@@ -123,7 +118,7 @@
   },
   "voice": {
    "state": "one witness",
-   "value": "Folk singing in Sama language",
+   "value": "Sama language folk singing",
    "witnesses": [
     "the dance's research"
    ]
@@ -140,11 +135,7 @@
  },
  "form": {
   "form": {
-   "state": "one witness",
-   "value": "Traditional folk song form",
-   "witnesses": [
-    "the dance's research"
-   ]
+   "state": "missing"
   },
   "length": {
    "state": "missing"
@@ -209,5 +200,5 @@
   "the_tradition_is_named": "Philippines, Southeast Asia",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-19"
+ "updated": "2026-12-23"
 }

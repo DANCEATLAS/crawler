@@ -1,13 +1,99 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Dips",
+          "Complex floorwork"
+        ],
+        "counts": "Simplified 4-count sequences.",
+        "duration_minutes": "15-20 minutes.",
+        "game_version": "A 'freeze-pose' game inspired by fashion modeling."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Floorwork",
+          "Dips",
+          "Jumps",
+          "Balance-intensive moves"
+        ],
+        "counts": "Standard 4/4 counts.",
+        "seated_version": "Focus on hand performance and upper body posing while seated.",
+        "standing_version": "Simplified posing without floorwork or deep squats.",
+        "tempo_and_range": "Reduced tempo; focus on fluid arm movements."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Angular movements, hand performance, tutting, and locking.",
+      "difficulty": "advanced",
+      "footwork": "Duckwalk (squatting, kicking feet) and Catwalk (crossing legs, hip thrusts).",
+      "formation_and_space": "Linear paths, often performed in a 'battle' formation.",
+      "hips_and_torso": "Exaggerated hip thrusts and fluid transitions in Vogue Femme.",
+      "levels_and_jumps": "Floor performance is essential; dips involve rapid descent to the floor.",
+      "partnering": "Competitive duels; 'pinning' an opponent.",
+      "posture": "Linear, angular, and rigid, often mimicking fashion model poses.",
+      "signature_moves": [
+        {
+          "description": "A ground-level stunt where the dancer spirals to the floor, tucking one leg and extending the other.",
+          "name": "Dip"
+        },
+        {
+          "description": "Squatting on heels and kicking feet forward on the beat.",
+          "name": "Duckwalk"
+        }
+      ],
+      "tempo_feel": "Fast, precise, and rhythmic.",
+      "what_to_avoid": "Avoid improper landing during dips to prevent knee injury."
+    },
+    "music_profile": {
+      "instruments": [
+        "Synthesizers",
+        "Drum machines"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "extravagant",
+        "competitive",
+        "sharp"
+      ],
+      "musical_form": "Repetitive, high-energy dance tracks.",
+      "reference_recordings": [
+        {
+          "artist": "Madonna",
+          "title": "Vogue"
+        },
+        {
+          "artist": "Malcolm McLaren",
+          "title": "Deep in Vogue"
+        }
+      ],
+      "rhythm_pattern": "Driving house beat with syncopated accents.",
+      "sound_description": "High-energy house music characterized by repetitive, driving percussion and sharp, metallic 'HA!' sound effects that serve as rhythmic cues for dancers.",
+      "tempo_bpm": "120-130",
+      "vocal_style": "Spoken word, rhythmic chanting, or vocal samples."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Catwalk: Exaggerated feminine walk with crossed legs and hip thrusts.",
+        "Duckwalk: Squatting on heels and kicking feet forward on the beat.",
+        "Hand Performance: Using hands and wrists to tell a story or throw shade.",
+        "Floorwork: Sensual movement, twisting, and rolling on the ground.",
+        "Spins and Dips: Spiraling down to the floor, tucking one leg while extending the other."
+      ],
+      "formation": "Solo competition or battle.",
+      "level_notes": "Requires high flexibility for New Way and core strength/balance for Vogue Femme.",
+      "rhythm": "4/4 house beat with 'HA!' accents."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7de193792788226732b0ade322807153ed16e4081c5c6a8c0824bffce36bb3a8",
+  "fingerprint": "22de5d143049f7b2760bab8222ab7ce6f035c35dba0d9a2a4c71e71c734b0092",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +101,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -46,7 +129,7 @@
   "music_options": [],
   "name": "Vogueing",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/vogueing.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +141,11 @@
   "slug": "vogueing",
   "sources": [
     "https://en.wikipedia.org/wiki/Vogue_(dance)",
-    "Source: Vogue (dance) on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Vogue_(dance)"
+    "https://www.wikidata.org/wiki/Q1112128",
+    "https://es.wikipedia.org/wiki/Vogue_(baile)",
+    "https://fr.wikipedia.org/wiki/Vogue_(danse)",
+    "https://pt.wikipedia.org/wiki/Vogue_(dança)",
+    "https://de.wikipedia.org/wiki/Vogue_(Tanz)"
   ],
   "state": "researching",
   "video_evidence": [

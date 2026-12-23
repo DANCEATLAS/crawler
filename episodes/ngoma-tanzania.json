@@ -1,0 +1,833 @@
+{
+ "slug": "ngoma-tanzania",
+ "name": "Ngoma",
+ "pack_version": "e2",
+ "built_at": "2026-12-23T18:45:03Z",
+ "researched_at": "2026-12-23T17:12:11Z",
+ "qc_score": 9.7,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced master teacher from the Bagamoyo Arts and Cultural Institute grounded in Tanzanian regional rhythms.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Ngoma",
+   "ng'oma music",
+   "ing'oma music",
+   "ngoma dance",
+   "Bantu drum-dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Ngoma",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Beat That Built a Nation",
+     "This is Ngoma. Pre-colonial to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (e-HKfb9M6Us)",
+     "Title card: Ngoma · Tanzania · Pre-colonial to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Before European colonization, ngoma operated as the dominant cultural framework across the African Great Lakes region.",
+     "Its foundational social function was facilitating structured interaction between elders and youth, allowing senior community members to educate and evaluate younger generations.",
+     "Colonial authorities subsequently outlawed traditional ngoma performances, alleging that the practice was unchristian and counter to civilization."
+    ],
+    "on_screen": [
+     "Map: Tanzania · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Ngoma marks pivotal personal transitions and public community gatherings.",
+     "In Tanzania, the tradition accompanies life-cycle events including first menstruation, births, and funeral rites.",
+     "It is equally central to secular festivities, regional competitions, political rallies, and national holidays.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Traditional Dance and Music from Tanzania (https://archive.org/details/dni.ncaa.ICCR-453-VHS)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Ngoma dance technique divides broadly between instrumented traditions and non-instrumented forms.",
+     "In instrumented styles, choreographies feature prominent, rapid movements of the hips and waist coordinated with complex drum rhythms.",
+     "In non-instrumented forms, dancers perform without drums or stringed instruments, utilizing high vertical jumping, rhythmic foot stomping, and vocal polyphony.",
+     "Watch for Hip articulation, Rhythmic stomping and jumping."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (e-HKfb9M6Us)",
+     "Captions name each signature move as it appears",
+     "Formation: Group formations ranging from open ritual spaces to stage settings and competitive lines."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music and movement in ngoma are structurally inseparable.",
+     "The musical foundation relies heavily on ensembles of wooden ngoma drums of varying sizes and pitches.",
+     "Listen for the Ngoma drums, Traditional string instruments, Horns, Guitar.",
+     "Resonant wooden drum beats layered with vocal polyphony, traditional horns, and stringed instruments. In uninstrumented variants, sound is generated by vocal chants and synchronized, heavy foot stomping."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Polyrhythmic percussion layered with vocal call-and-response or uninstrumented rhythmic stomping."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Costuming reflects both historic traditions and political adaptations.",
+     "Traditional settings range from village ceremonial grounds to stage auditoriums and academic institutes.",
+     "Historically, costumes utilized local materials suited to specific ethnic ceremonies."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Julius Nyerere, the first president of Tanzania, served as a primary political advocate for ngoma, championing traditional forms like Gombe Sugu and Mangala over Western popular dance in his 1962 inaugural address.",
+     "Mwasaburi Ali played a prominent role within TANU dance and taarab groups, utilizing performance to organize women and raise funds for the independence movement.",
+     "Regional variants span multiple East African ethnic groups.",
+     "Ngoma belongs to the broader Bantu drum-dance complex of East and Southern Africa."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Ngoma is child of Mganda: A colonial-era adaptation of ngoma incorporating Western military dress and brass instruments.",
+     "Ngoma is child of Dansi: Tanzanian urban dance jazz that evolved out of mganda ngoma band performances.",
+     "Ngoma is variant of Ambrokoi: An uninstrumented Maasai dance variant of ngoma featuring vertical jumping and vocal percussion.",
+     "Ngoma is variant of Ligihu: An uninstrumented Ngoni dance variant of ngoma emphasizing rhythmic stomping and vocal accompaniment."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how Tanzania's ngoma tradition survived colonial bans to become the central rhythm of national identity and everyday celebration.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "the first steps of Ngoma",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: the first steps of Ngoma.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced master teacher from the Bagamoyo Arts and Cultural Institute grounded in Tanzanian regional rhythms."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Prominent hip movements in traditional instrumented forms."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2 / 1-2-3 / gi-ta-ta gi-ta.",
+      "Rhythm pattern: Polyrhythmic percussion layered with vocal call-and-response or uninstrumented rhythmic stomping..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2 / 1-2-3 / gi-ta-ta gi-ta",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2 / 1-2-3 / gi-ta-ta gi-ta",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2 / 1-2-3 / gi-ta-ta gi-ta.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the first steps of Ngoma.",
+      "Ngoma marks pivotal personal transitions and public community gatherings.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Ngoma",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Ngoma.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced master teacher from the Bagamoyo Arts and Cultural Institute grounded in Tanzanian regional rhythms."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Prominent hip movements in traditional instrumented forms."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2 / 1-2-3 / gi-ta-ta gi-ta.",
+      "Rhythm pattern: Polyrhythmic percussion layered with vocal call-and-response or uninstrumented rhythmic stomping..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2 / 1-2-3 / gi-ta-ta gi-ta",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Hip articulation: Prominent isolation and movement of the hips used in instrumented ngoma forms.",
+      "Rhythmic stomping and jumping: High vertical jumps and heavy foot stomps characteristic of uninstrumented variants like Ambrokoi and Ligihu."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2 / 1-2-3 / gi-ta-ta gi-ta",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2 / 1-2-3 / gi-ta-ta gi-ta.",
+      "Full tempo, the whole sequence, twice. Formation: Group formations ranging from open ritual spaces to stage settings and competitive lines."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Ngoma.",
+      "Julius Nyerere, the first president of Tanzania, served as a primary political advocate for ngoma, championing traditional forms like Gombe Sugu and Mangala over Western popular dance in his 1962 inaugural address.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Ngoma",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Ngoma.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced master teacher from the Bagamoyo Arts and Cultural Institute grounded in Tanzanian regional rhythms."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Prominent hip movements in traditional instrumented forms."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2 / 1-2-3 / gi-ta-ta gi-ta.",
+      "Rhythm pattern: Polyrhythmic percussion layered with vocal call-and-response or uninstrumented rhythmic stomping..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2 / 1-2-3 / gi-ta-ta gi-ta",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Hip articulation: Prominent isolation and movement of the hips used in instrumented ngoma forms.",
+      "Rhythmic stomping and jumping: High vertical jumps and heavy foot stomps characteristic of uninstrumented variants like Ambrokoi and Ligihu."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2 / 1-2-3 / gi-ta-ta gi-ta",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2 / 1-2-3 / gi-ta-ta gi-ta.",
+      "Full tempo, the whole sequence, twice. Formation: Group formations ranging from open ritual spaces to stage settings and competitive lines."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Ngoma.",
+      "Ngoma belongs to the broader Bantu drum-dance complex of East and Southern Africa.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Polyrhythmic percussion layered with vocal call-and-response or uninstrumented rhythmic stomping.",
+  "instruments": [
+   "Ngoma drums",
+   "Traditional string instruments",
+   "Horns",
+   "Guitar",
+   "Keyboard"
+  ],
+  "vocal_style": "Choral singing and rhythmic chanting, used alongside drums or as sole accompaniment.",
+  "musical_form": "Call-and-response vocal structures overlaid onto repetitive drum patterns or body percussion.",
+  "mood": [
+   "celebratory",
+   "energetic",
+   "rhythmic",
+   "communal",
+   "competitive"
+  ],
+  "sound_description": "Resonant wooden drum beats layered with vocal polyphony, traditional horns, and stringed instruments. In uninstrumented variants, sound is generated by vocal chants and synchronized, heavy foot stomping.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Ngoma (Tanzania). Rhythm pattern: Polyrhythmic percussion layered with vocal call-and-response or uninstrumented rhythmic stomping.. Instruments: Ngoma drums, Traditional string instruments, Horns, Guitar, Keyboard. Vocal style: Choral singing and rhythmic chanting, used alongside drums or as sole accompaniment.. Form: Call-and-response vocal structures overlaid onto repetitive drum patterns or body percussion.. Mood: celebratory, energetic, rhythmic, communal, competitive. It should sound like this: Resonant wooden drum beats layered with vocal polyphony, traditional horns, and stringed instruments. In uninstrumented variants, sound is generated by vocal chants and synchronized, heavy foot stomping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "e-HKfb9M6Us",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Costuming reflects both historic traditions and political adaptations. Traditional settings range from village ceremonial grounds to stage auditoriums and academic institutes. Historically, costumes utilized local materials suited to specific ethnic ceremonies. During the colonial era, the mganda variant introduced full Western military uniforms and brass-band attire to mimic colonial parades. Contemporary commercial troupes often wear coordinated vibrant fabrics representing diverse Tanzanian regions during public exhibitions and national celebrations.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ANgoma_Tanzania.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Ngoma_Tanzania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ngoma_Tanzania.jpg/1280px-Ngoma_Tanzania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Frank / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANgoma_Tanzania.jpg",
+    "description": "Ngoma dancers warming up"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Traditional Dance and Music from Tanzania",
+    "url": "https://archive.org/details/dni.ncaa.ICCR-453-VHS",
+    "year": 1988,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Carved wooden ngoma drums being struck in unison",
+   "Fast hip isolations in synchronized group formations",
+   "Dancers performing high vertical leaps during uninstrumented routines",
+   "Vibrant traditional and modern stage costumes on community performers"
+  ],
+  "costume_notes": "Costuming reflects both historic traditions and political adaptations. Traditional settings range from village ceremonial grounds to stage auditoriums and academic institutes. Historically, costumes utilized local materials suited to specific ethnic ceremonies. During the colonial era, the mganda variant introduced full Western military uniforms and brass-band attire to mimic colonial parades. Contemporary commercial troupes often wear coordinated vibrant fabrics representing diverse Tanzanian regions during public exhibitions and national celebrations.",
+  "setting_notes": "Ngoma marks pivotal personal transitions and public community gatherings. In Tanzania, the tradition accompanies life-cycle events including first menstruation, births, and funeral rites. It is equally central to secular festivities, regional competitions, political rallies, and national holidays. Regulated by the National Arts Council (BASATA), ngoma serves as both an educational subject in primary and tertiary schools and an official symbol of Tanzanian national heritage.",
+  "map": {
+   "country": "Tanzania",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2 / 1-2-3 / gi-ta-ta gi-ta",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "one two three",
+   "gi-ta-ta gi-ta",
+   "mujibha",
+   "one two"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "layering",
+   "slow_practice",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Jeketera Basic",
+    "counts": "1-2 (forward) 1-2-3 (back)",
+    "description": "Two steps forward starting with the left foot, followed by three steps back."
+   },
+   {
+    "name": "Jeketera with Hop",
+    "counts": "1-2 gi-ta-ta gi-ta",
+    "description": "Basic forward steps with rhythmic hopping patterns during the backward transition."
+   },
+   {
+    "name": "Mujibha Closing",
+    "counts": "1-2 mujibha",
+    "description": "Closing step featuring hopping backwards and arm movements."
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "teaching steps written out",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ngoma_music",
+  "https://www.wikidata.org/wiki/Q109589714"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "41baa261fbda44325984608b03fdf7f93786eff314cd4e3841197fd8e2e9f63b",
+ "hero_checked": "pass"
+}

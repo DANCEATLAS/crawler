@@ -43,7 +43,7 @@ NEEDS: how_it_is_danced
 NARRATION: The dance is accompanied by string and woodwind instruments instead of drums, distinguishing it from many African-derived dances.
 NARRATION: The specific instruments, rhythm patterns, and tempo are not detailed in the sources.
 NARRATION: Listen for the string and woodwind instruments.
-NARRATION: Music features string and woodwind instruments, supporting formal French-style figures and African improvisation without drum rhythms.
+NARRATION: The music features string and woodwind instruments, supporting formal French-style figures and African improvisation without drum rhythms.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -59,13 +59,13 @@ NEEDS: costume_and_setting, images
 ### 7. The people (60 s) · `people`
 NARRATION: The National Troupe of Haiti played a key role in reviving Affranchi in the 1950s.
 NARRATION: The dance influenced the tumba francesa in Cuba, which shares the African improvisation element but uses drums instead of strings and woodwinds.
-NARRATION: Affranchi is a Haitian folk dance with roots in colonial free people of color culture, blending French formal dance figures with African improvisation, and influencing diaspora dances like Cuba's tumba francesa.
+NARRATION: Affranchi is a Haitian folk dance with roots in colonial free people of color culture, blending French formal dance figures with African improvisation, influencing diaspora dances like Cuba's tumba francesa.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Affranchi is a sibling of tumba francesa, sharing African improvisation but using drums, and developed in Cuba by Haitian refugees.
+NARRATION: Affranchi is a sibling of the tumba francesa, sharing African improvisation but using drums, developed in Cuba by Haitian refugees.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
@@ -85,9 +85,9 @@ MUSIC: theme (20 s)
 ## Chapter 1 · First steps — the first steps of Affranchi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: the first steps of Affranchi.
-NARRATION: Level: beginner. 
-NARRATION: Your instructor: A Haitian cultural historian and dance practitioner
+NARRATION: Chapter 1, first steps. Today we cover the first steps of Affranchi.
+NARRATION: Level: beginner.
+NARRATION: Your instructor is a Haitian cultural historian and dance practitioner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,8 +117,8 @@ MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
+NARRATION: Do Step A, then Step B, without stopping. Start slow.
+NARRATION: Now move to half tempo. Now full tempo.
 NARRATION: The instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
@@ -146,9 +146,9 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Affranchi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Affranchi.
-NARRATION: Level: intermediate. 
-NARRATION: Your instructor: A Haitian cultural historian and dance practitioner
+NARRATION: Chapter 2, building the dance. Today we build the dance of Affranchi.
+NARRATION: Level: intermediate.
+NARRATION: Your instructor is a Haitian cultural historian and dance practitioner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -174,14 +174,14 @@ NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: French-style figures require formal, upright movements with a held torso.
-NARRATION: African improvisation uses free, expressive movements in the final set.
+NARRATION: African improvisation involves free, expressive movements in the final set.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
+NARRATION: Do Step A, then Step B, without stopping. Start slow.
+NARRATION: Now move to half tempo. Now full tempo.
 NARRATION: The instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
@@ -209,7 +209,7 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Affranchi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3. Dancing it fully. Today, dancing Affranchi fully.
+NARRATION: Chapter 3, dancing it fully. Today we dance Affranchi in full.
 NARRATION: Level: advanced.
 NARRATION: Your instructor is a Haitian cultural historian and dance practitioner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -237,14 +237,14 @@ NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: French-style figures require formal, upright movements with a held torso.
-NARRATION: African improvisation uses free, expressive movements in the final set.
+NARRATION: African improvisation involves free, expressive movements in the final set.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
+NARRATION: Do Step A, then Step B, without stopping. Start slow.
+NARRATION: Now move to half tempo. Now full tempo.
 NARRATION: The instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
@@ -292,9 +292,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 476 tutorial(s) of the folk-circle family studied · videos studied: 476
+Source: 487 tutorial(s) of the folk-circle family studied · videos studied: 487
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; hop back; un dos; let's go; putar; adelante atrs
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; right left right; hop back; un dos; let's go; putar
 
 Sources (2): https://en.wikipedia.org/wiki/Affranchi_(dance); https://www.wikidata.org/wiki/Q16147009

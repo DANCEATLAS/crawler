@@ -292,9 +292,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 476 tutorial(s) of the folk-circle family studied · videos studied: 476
+Source: 487 tutorial(s) of the folk-circle family studied · videos studied: 487
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; hop back; un dos; let's go; putar; adelante atrs
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; right left right; hop back; un dos; let's go; putar
 
 Sources (7): https://en.wikipedia.org/wiki/Chutney_music; https://www.wikidata.org/wiki/Q1090048; https://fr.wikipedia.org/wiki/Chutney_(genre_musical); https://pt.wikipedia.org/wiki/Música_chutney; https://de.wikipedia.org/wiki/Chutney_(Musik); https://archive.org/details/NPDP19251022; https://archive.org/details/WWU_1950053101

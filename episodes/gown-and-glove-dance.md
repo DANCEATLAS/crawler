@@ -306,9 +306,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 204 tutorial(s) of the street-urban family studied · videos studied: 204
+Source: 209 tutorial(s) of the street-urban family studied · videos studied: 209
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; cross; 5-6-7-8; bend your knees; let's go; hit; slow down; stop; shoulders back; out; 5 6 7 8; side step
+Cues: one two three four; cross; 5-6-7-8; bend your knees; let's go; lean back; hit; slow down; stop; shoulders back; out; 5 6 7 8
 
 Sources (2): https://en.wikipedia.org/wiki/Gown-and-glove_striptease; https://www.wikidata.org/wiki/Q5590103

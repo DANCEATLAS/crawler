@@ -2,7 +2,7 @@
  "slug": "maculele-dance",
  "name": "Maculelê (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-23T18:45:03Z",
  "researched_at": "2026-12-08T22:00:50Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Maculelê (dance). 18th-20th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (3ea5lVezHjo)",
      "Title card: Maculelê (dance) · Brazil · 18th-20th century"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Batida de Grima, Jogo de Facões."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (3ea5lVezHjo)",
      "Captions name each signature move as it appears",
      "Formation: Circular roda spatial arrangement; pair combat dancing in center circle."
     ],
@@ -713,7 +713,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "3ea5lVezHjo",
+   "checked_by_vision_model": false,
+   "title": "5 Minute Basic Brazilian Dance | Maculele | Brazilian Warrior Workout"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -769,8 +773,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "111 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 111,
+  "source": "117 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 117,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -807,7 +811,7 @@
  },
  "gaps": [
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -822,6 +826,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "545a70e64d263788095af258da9c416be86a0eab15c098ca349240a129fa4ceb",
- "hero_checked": null
+ "input_fingerprint": "2a04c577167d9053f5a2d5e92b9b4acf6ee1fe36aeb0ab53f5c3441341550614",
+ "hero_checked": "fail"
 }

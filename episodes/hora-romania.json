@@ -1,0 +1,853 @@
+{
+ "slug": "hora-romania",
+ "name": "Hora",
+ "pack_version": "e2",
+ "built_at": "2026-12-23T18:45:02Z",
+ "researched_at": "2026-12-23T17:21:15Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic Balkan folk dance leader focused on community connection and clear spatial alignment.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Hora",
+   "horă",
+   "horo",
+   "oro",
+   "horah"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Hora",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Endless Circle: Dancing the Balkan Hora",
+     "This is Hora. Ancient origins; modern forms documented from the 19th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (kU11n-JbIgQ)",
+     "Title card: Hora · Romania · Ancient origins; modern forms documented from the 19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Etymologically derived from the Ancient Greek khorós (meaning dance or circle), the dance carries deep historical presence throughout Southeastern Europe.",
+     "It evolved across centuries in agrarian communities as a primary form of communal celebration.",
+     "In 1859, 'Hora Unirii' marked the historic union of Wallachia and Moldavia, embedding the dance into Romanian national consciousness."
+    ],
+    "on_screen": [
+     "Map: Romania · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The hora marks major life transitions and civic events, including weddings, christenings, name-days, national holidays, and New Year's celebrations.",
+     "It signifies unity, equality, and mutual support within the community, bringing together individuals of all ages into a shared physical chain.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Zavilo Se Vito Horo [ 2020: 2021] [ Www. Etoile. App] (https://archive.org/details/zavilo-se-vito-horo-2020-2021-www.-etoile.-app)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers form a closed or open circle, holding hands or interlocking arms at shoulder height.",
+     "In standard Romanian variants, participants move in a continuous sequence consisting of three steps forward and one step back, driving the circle in a counterclockwise or clockwise direction.",
+     "Bulgarian and Macedonian variants introduce diverse step counts ranging from three to eight steps forward and one to six steps back, often led by a designated leader who winds the line into tight spirals or serpentine paths.",
+     "Watch for Three-forward one-back step."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (kU11n-JbIgQ)",
+     "Captions name each signature move as it appears",
+     "Formation: Large concentric circles or winding line moving clockwise or counterclockwise across the floor."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Accompaniment is provided by live instrumental ensembles featuring the cymbalom, accordion, violin, viola, double bass, saxophone, trumpet, and pan pipes.",
+     "Musicians frequently play continuous melodies that transition seamlessly over 10 to 15 minutes, allowing dancers to sustain their momentum throughout large public gatherings.",
+     "Listen for the cymbalom, accordion, violin, viola.",
+     "The pulse is 2/4 or 3/8 at about 125 beats a minute.",
+     "Bright ensemble sound led by violin, pan pipes, or accordion playing lively melodies over rhythmic cymbalom and bass backing."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Steady rhythmic pulses driving step-together-step patterns with accentuation on forward steps."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dance is performed in open village squares, community halls, urban boulevards, and wedding reception venues.",
+     "Participants wear traditional regional folk attire during cultural festivals, or contemporary formal wear during family celebrations such as weddings and b'nai mitzvah."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Early 20th-century filmmakers the Manaki brothers captured historic Aromanian hora circles in the Pindus region.",
+     "Choreographer Baruch Agadati and composer Uriya Boskovitz were instrumental in adapting Moldavian and Romanian hora melodies into early 20th-century Israeli folk dance traditions.",
+     "Regional forms include the Romanian Hora Mare and Perinița, the Bulgarian Pravo Horo and Gankino Horo, the Macedonian Teshkoto and Kopatchkata (an all-male belt-hold dance from Dramche), the Turkish Horon along the Black Sea coast, and the Jewish Klezmer and Diasporic horah.",
+     "Traces its lineage to ancient Greek round dances (khorós/khoreía) and shared Balkan circle dance traditions."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Hora is sibling of Kolo: South Slavic circle dance tradition sharing structural and rhythmic similarities.",
+     "Hora is sibling of Khorovod: Eastern European circle dance sharing ancient Greek round dance heritage."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Step right foot forward diagonally to the left.",
+     "Step left foot forward to follow the right foot.",
+     "Count it: 1-2-3-4.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore how a village circle dance became a historic symbol of national unity and celebration across Southeast Europe.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the core step sequence",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the core step sequence.",
+      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Your instructor: An energetic Balkan folk dance leader focused on community connection and clear spatial alignment."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright posture with arms connected at shoulder height or holding hands in a circle.",
+      "Joined hands held low or at shoulder level, or interlocking arms behind back or on shoulders.",
+      "Torso remains relatively stable facing the center or direction of travel."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4. The meter is 2/4 or 3/8.",
+      "Rhythm pattern: Steady rhythmic pulses driving step-together-step patterns with accentuation on forward steps..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 87 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step right foot forward diagonally to the left.",
+      "Step 2: Step left foot forward to follow the right foot.",
+      "Footwork from the sources: Sequence of three steps forward diagonally or sideways followed by one step back.",
+      "Drill: Practice three steps forward diagonally left and one step back in place."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step right foot forward once more.",
+      "Step 4: Step left foot back to complete the sequence.",
+      "Drill: Maintain rhythm while joining hands in a stationary group circle."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Rotate the circle counterclockwise using steady light steps."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid pulling back against adjacent dancers or breaking the continuous line.",
+      "Teachers of this dance warn against: starting with left instead of right after closing with left"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform step motions seated by tapping right foot forward three times and left foot back once while holding hands in a seated circle. · For children: 'Follow the Leader Spiral' where children form a human chain that winds into a coil and unwinds without breaking hands."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform step motions seated by tapping right foot forward three times and left foot back once while holding hands in a seated circle.",
+      "For children: 'Follow the Leader Spiral' where children form a human chain that winds into a coil and unwinds without breaking hands."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 125 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the core step sequence.",
+      "The hora marks major life transitions and civic events, including weddings, christenings, name-days, national holidays, and New Year's celebrations.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Hora",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Hora.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
+      "Your instructor: An energetic Balkan folk dance leader focused on community connection and clear spatial alignment."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright posture with arms connected at shoulder height or holding hands in a circle.",
+      "Joined hands held low or at shoulder level, or interlocking arms behind back or on shoulders.",
+      "Torso remains relatively stable facing the center or direction of travel."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4. The meter is 2/4 or 3/8.",
+      "Rhythm pattern: Steady rhythmic pulses driving step-together-step patterns with accentuation on forward steps..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 87 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step right foot forward diagonally to the left.",
+      "Step 2: Step left foot forward to follow the right foot."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step right foot forward once more.",
+      "Step 4: Step left foot back to complete the sequence.",
+      "Three-forward one-back step: Standard step pattern advancing the circle forward three counts before taking one step back."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid pulling back against adjacent dancers or breaking the continuous line.",
+      "Teachers of this dance warn against: starting with left instead of right after closing with left"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform step motions seated by tapping right foot forward three times and left foot back once while holding hands in a seated circle. · For children: 'Follow the Leader Spiral' where children form a human chain that winds into a coil and unwinds without breaking hands."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform step motions seated by tapping right foot forward three times and left foot back once while holding hands in a seated circle.",
+      "For children: 'Follow the Leader Spiral' where children form a human chain that winds into a coil and unwinds without breaking hands."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4.",
+      "Full tempo, the whole sequence, twice. Formation: Large concentric circles or winding line moving clockwise or counterclockwise across the floor."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 125 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Hora.",
+      "Early 20th-century filmmakers the Manaki brothers captured historic Aromanian hora circles in the Pindus region.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Hora",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Hora.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: An energetic Balkan folk dance leader focused on community connection and clear spatial alignment."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright posture with arms connected at shoulder height or holding hands in a circle.",
+      "Joined hands held low or at shoulder level, or interlocking arms behind back or on shoulders.",
+      "Torso remains relatively stable facing the center or direction of travel."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4. The meter is 2/4 or 3/8.",
+      "Rhythm pattern: Steady rhythmic pulses driving step-together-step patterns with accentuation on forward steps..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 87 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step right foot forward once more.",
+      "Step 2: Step left foot back to complete the sequence."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Three-forward one-back step: Standard step pattern advancing the circle forward three counts before taking one step back."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid pulling back against adjacent dancers or breaking the continuous line.",
+      "Teachers of this dance warn against: starting with left instead of right after closing with left"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform step motions seated by tapping right foot forward three times and left foot back once while holding hands in a seated circle. · For children: 'Follow the Leader Spiral' where children form a human chain that winds into a coil and unwinds without breaking hands."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform step motions seated by tapping right foot forward three times and left foot back once while holding hands in a seated circle.",
+      "For children: 'Follow the Leader Spiral' where children form a human chain that winds into a coil and unwinds without breaking hands."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4.",
+      "Full tempo, the whole sequence, twice. Formation: Large concentric circles or winding line moving clockwise or counterclockwise across the floor."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 125 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Hora.",
+      "Traces its lineage to ancient Greek round dances (khorós/khoreía) and shared Balkan circle dance traditions.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 125,
+  "meter": "2/4 or 3/8",
+  "rhythm_pattern": "Steady rhythmic pulses driving step-together-step patterns with accentuation on forward steps.",
+  "instruments": [
+   "cymbalom",
+   "accordion",
+   "violin",
+   "viola",
+   "double bass",
+   "saxophone",
+   "trumpet",
+   "pan pipes"
+  ],
+  "vocal_style": "Communal singing along with instrumental accompaniment.",
+  "musical_form": "Continuous strophic melodies repeating with increasing intensity and tempo.",
+  "mood": [
+   "joyful",
+   "communal",
+   "festive",
+   "energetic"
+  ],
+  "sound_description": "Bright ensemble sound led by violin, pan pipes, or accordion playing lively melodies over rhythmic cymbalom and bass backing.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Hora (Romania). Meter 2/4 or 3/8. Tempo about 125 bpm. Rhythm pattern: Steady rhythmic pulses driving step-together-step patterns with accentuation on forward steps.. Instruments: cymbalom, accordion, violin, viola, double bass, saxophone, trumpet, pan pipes. Vocal style: Communal singing along with instrumental accompaniment.. Form: Continuous strophic melodies repeating with increasing intensity and tempo.. Mood: joyful, communal, festive, energetic. It should sound like this: Bright ensemble sound led by violin, pan pipes, or accordion playing lively melodies over rhythmic cymbalom and bass backing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 87
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 125
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "kU11n-JbIgQ",
+   "checked_by_vision_model": false,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "The dance is performed in open village squares, community halls, urban boulevards, and wedding reception venues. Participants wear traditional regional folk attire during cultural festivals, or contemporary formal wear during family celebrations such as weddings and b'nai mitzvah.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AHora_din_Dealul_Spirei%2C_1857.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ATanec_folk_ensemble_Macedonia_1.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AJan_Mrkvi%C4%8Dka-Shopsko_horo.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Hora_din_Dealul_Spirei%2C_1857.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Hora_din_Dealul_Spirei%2C_1857.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHora_din_Dealul_Spirei%2C_1857.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Tanec_folk_ensemble_Macedonia_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/af/Tanec_folk_ensemble_Macedonia_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Chajeshukarie (talk) / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATanec_folk_ensemble_Macedonia_1.jpg",
+    "description": "Tanec (Танец) the award winning folklore ensemble from Skopje, Republic of Macedonia. author Chajeshukarie 13:34, 27 March 2007 (UTC)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jan_Mrkvi%C4%8Dka-Shopsko_horo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jan_Mrkvi%C4%8Dka-Shopsko_horo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Ivan Mrkvička / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJan_Mrkvi%C4%8Dka-Shopsko_horo.jpg",
+    "description": "Ivan Mrkvicka. \"Shoppe dance\"."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Prilep-f%C3%AAte_1919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Prilep-f%C3%AAte_1919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Auteur anonyme - éditeur inidentifiable / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APrilep-f%C3%AAte_1919.jpg",
+    "description": "Fête à Prilep (Macédoine) avant 1919"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Zavilo Se Vito Horo [ 2020: 2021] [ Www. Etoile. App]",
+    "url": "https://archive.org/details/zavilo-se-vito-horo-2020-2021-www.-etoile.-app",
+    "year": 2020,
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Interlocked hands rotating in slow motion.",
+   "Spiral formations winding and unwinding.",
+   "Cymbalom hammers striking strings in tempo."
+  ],
+  "costume_notes": "The dance is performed in open village squares, community halls, urban boulevards, and wedding reception venues. Participants wear traditional regional folk attire during cultural festivals, or contemporary formal wear during family celebrations such as weddings and b'nai mitzvah.",
+  "setting_notes": "The hora marks major life transitions and civic events, including weddings, christenings, name-days, national holidays, and New Year's celebrations. It signifies unity, equality, and mutual support within the community, bringing together individuals of all ages into a shared physical chain.",
+  "map": {
+   "country": "Romania",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "1 2 3 4 heel",
+   "step behind step and close",
+   "sway and sway"
+  ],
+  "common_mistakes": [
+   "starting with left instead of right after closing with left"
+  ],
+  "segment_order": [
+   "intro",
+   "breakdown",
+   "music_practice"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "forward steps with heel",
+    "counts": "1-2-3-4 heel",
+    "description": "Four steps forward ending with a heel dig"
+   },
+   {
+    "name": "step behind close",
+    "counts": "1-2 1-2-3-4",
+    "description": "Stepping behind and closing in place"
+   }
+  ]
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "the hero video's vision check"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hora_(dance)",
+  "https://www.wikidata.org/wiki/Q653485",
+  "https://es.wikipedia.org/wiki/Hora_(baile)",
+  "https://fr.wikipedia.org/wiki/Hora_(danse)",
+  "https://de.wikipedia.org/wiki/Horo_(Tanz)",
+  "https://archive.org/details/lunariodeunsiglo00su"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "bdedd18787b55bc88aac2f0fdb2869abd30f744034ce5129d589591baa348792",
+ "hero_checked": "fail"
+}

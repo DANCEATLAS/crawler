@@ -1,34 +1,34 @@
 {
- "updated_at": "2026-12-22T16:56:47Z",
- "qc_records_considered": 1799,
+ "updated_at": "2026-12-23T16:43:06Z",
+ "qc_records_considered": 1850,
  "gate_failures": [
   [
    "sections_filled",
-   194
+   212
   ],
   [
    "not_duplicate",
-   193
+   190
   ],
   [
    "banned_phrasing",
-   171
+   168
   ],
   [
    "insight_concrete",
-   95
+   101
   ],
   [
    "citations",
-   91
-  ],
-  [
-   "country",
-   66
+   94
   ],
   [
    "profile_long_len",
-   66
+   73
+  ],
+  [
+   "country",
+   64
   ],
   [
    "sources",
@@ -36,67 +36,67 @@
   ],
   [
    "sacred_handled",
-   31
+   30
   ],
   [
-   "region",
-   6
+   "tagline_len",
+   5
   ]
  ],
  "reasons": [
   [
    "sacred",
-   412
+   410
   ],
   [
    "not_a_dance",
-   325
+   322
   ],
   [
    "sections_filled",
-   194
+   212
   ],
   [
    "not_duplicate",
-   193
+   190
   ],
   [
    "banned_phrasing",
-   171
+   168
   ],
   [
    "insight_concrete",
-   95
+   101
   ],
   [
    "citations",
-   91
+   94
   ],
   [
    "doubts=1",
-   85
-  ],
-  [
-   "country",
-   66
+   83
   ],
   [
    "profile_long_len",
-   66
+   73
+  ],
+  [
+   "country",
+   64
   ]
  ],
  "judge_notes": [
   [
    "judge notes mention 'missing'",
-   22
+   24
   ],
   [
    "judge notes mention 'unsupported'",
-   20
+   22
   ],
   [
    "judge notes mention 'thin'",
-   19
+   18
   ],
   [
    "judge notes mention 'placeholder'",
@@ -105,6 +105,10 @@
   [
    "judge notes mention 'generic'",
    5
+  ],
+  [
+   "judge notes mention 'inaccura'",
+   2
   ],
   [
    "doubt: Technique not described in sources.",
@@ -121,97 +125,94 @@
   [
    "doubt: Sayaw sa Bangko is a traditional folk dance from Pangasinan, Philippines.",
    1
-  ],
-  [
-   "doubt: The dance is performed on a narrow wooden bench about six inches wide.",
-   1
   ]
  ],
  "episode_gaps_top": [
   [
    "a verified recording to listen to",
-   1292
+   1328
   ],
   [
    "tempo (bpm)",
-   1209
+   1244
   ],
   [
    "licensed reference footage",
-   988
+   1015
   ],
   [
    "licensed images (3 needed)",
-   981
+   1013
   ],
   [
    "meter",
-   848
+   873
   ],
   [
    "two or more connections",
-   610
+   628
   ],
   [
-   "notable figures",
-   335
+   "teaching steps written out",
+   435
   ],
   [
    "what to avoid / common mistakes",
-   315
+   388
+  ],
+  [
+   "notable figures",
+   349
   ],
   [
    "instruments",
-   300
+   304
   ],
   [
    "the costume & setting section",
-   294
+   303
   ],
   [
    "signature moves",
-   289
-  ],
-  [
-   "the how-it-is-danced section",
-   284
+   294
   ]
  ],
  "avoid": [
-  "fewer than four sections had real content — fill every section the sources allow; say 'not described in sources' only when they truly do not (194 pages in 30 days)",
-  "banned phrasing slipped in — no hype, no 'the sources say', no AI talk (171 pages in 30 days)",
-  "the insight line was vague — put a person, a place, a year or a number in it (95 pages in 30 days)",
-  "too few claims had an exact quote from a source — give 6 or more claims, each with its verbatim quote (91 pages in 30 days)"
+  "fewer than four sections had real content — fill every section the sources allow; say 'not described in sources' only when they truly do not (212 pages in 30 days)",
+  "banned phrasing slipped in — no hype, no 'the sources say', no AI talk (168 pages in 30 days)",
+  "the insight line was vague — put a person, a place, a year or a number in it (101 pages in 30 days)",
+  "too few claims had an exact quote from a source — give 6 or more claims, each with its verbatim quote (94 pages in 30 days)",
+  "profile_long was too short — 600 to 1200 words of continuous prose from the sections (73 pages in 30 days)"
  ],
  "help_most": [
   {
    "gap": "a verified recording to listen to",
-   "pages": 1292,
+   "pages": 1328,
    "what_helps": "a recording title the composer can verify in MusicBrainz (an album or single named in a source)"
   },
   {
    "gap": "tempo (bpm)",
-   "pages": 1209,
+   "pages": 1244,
    "what_helps": "a source that states the tempo — a teacher's page or a music reference, added via pipeline_state/sources_extra.json"
   },
   {
    "gap": "licensed reference footage",
-   "pages": 988,
+   "pages": 1015,
    "what_helps": "a Commons video or an Internet Archive film naming the dance in its title"
   },
   {
    "gap": "licensed images (3 needed)",
-   "pages": 981,
+   "pages": 1013,
    "what_helps": "a Wikimedia Commons category or file link in an editor note"
   },
   {
    "gap": "meter",
-   "pages": 848,
+   "pages": 873,
    "what_helps": "a source that states the time signature"
   },
   {
    "gap": "two or more connections",
-   "pages": 610,
+   "pages": 628,
    "what_helps": "sources that relate the dance to its relatives"
   }
  ]

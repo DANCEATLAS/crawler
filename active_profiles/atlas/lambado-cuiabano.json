@@ -1,13 +1,52 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "fast-paced",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "fast",
+        "swinging",
+        "energetic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A fast, swinging rhythm characterized by a fusion of Pará-influenced lambada and regional Mato Grosso rasqueado.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "romantic or playful"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "cbc306cb7da6e6e2feca927d583d592483c21501e5437c1bbf70c7b9079ef5d1",
+  "fingerprint": "0199b0516a46e3c117b1f1c30ea4eb592e4d6f8cb0ef5a01548d6fee259f8f3e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +54,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "music_structure: meter, rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -46,7 +84,7 @@
   "music_options": [],
   "name": "Lambadao cuiabano",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/lambado-cuiabano.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +96,8 @@
   "slug": "lambado-cuiabano",
   "sources": [
     "https://en.wikipedia.org/wiki/Lambad%C3%A3o_cuiabano",
-    "https://www.cuiaba.mt.gov.br/"
+    "https://www.wikidata.org/wiki/Q10316114",
+    "https://pt.wikipedia.org/wiki/Lambadão_cuiabano"
   ],
   "state": "researching",
   "video_evidence": [

@@ -1,13 +1,96 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex 'Four Provinces' footwork",
+          "High-speed accordion sections"
+        ],
+        "counts": "1-2-3, 4-5-6",
+        "duration_minutes": "3",
+        "game_version": "A 'follow the leader' promenade where the leader chooses the mimed gesture (teasing, bowing, laughing)."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Bouncing (rimbalzo)",
+          "Deep knee bends",
+          "Rapid partner switching"
+        ],
+        "counts": "1-2-3, 4-5-6 (standard 6/8 pulse)",
+        "seated_version": "Perform the 6/8 march with feet while seated; use hands for the mimed teasing and coaxing gestures.",
+        "standing_version": "Promenade at a walking pace without the bounce; use a chair for balance during the cross-steps.",
+        "tempo_and_range": "Reduce tempo to a slow 6/8; limit the range of the cross-step to avoid knee strain."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arm-in-arm during promenades; both hands joined during cross-steps; expressive miming during teasing sequences.",
+      "difficulty": "intermediate",
+      "footwork": "A 'passo tipico' involving three supports: the first is long (on the upbeat) followed by two short, bouncing steps.",
+      "formation_and_space": "Couples move in a large counter-clockwise circle; can transition between group circles and independent pairs.",
+      "hips_and_torso": "Active engagement to maintain balance during the rapid bouncing steps.",
+      "levels_and_jumps": "Low-to-medium bounces (saltini); no high aerial jumps but constant vertical vibration.",
+      "partnering": "Frequent changes of partner in circle variants; face-to-face interaction with hand-holding and miming.",
+      "posture": "Upright but flexible, ready for bouncing; knees are frequently bent during the couple figures.",
+      "signature_moves": [
+        {
+          "description": "A bouncing three-step sequence designed for uneven terrain.",
+          "name": "Passo delle Quattro Province"
+        },
+        {
+          "description": "Gestures of coaxing and playful avoidance between partners.",
+          "name": "Mimed Teasing"
+        }
+      ],
+      "tempo_feel": "Lively and athletic, requiring quick foot release from the ground.",
+      "what_to_avoid": "Avoid flat-footedness; the dance requires staying on the balls of the feet to manage the 'rimbalzo' (bounce)."
+    },
+    "music_profile": {
+      "instruments": [
+        "Piffero",
+        "Accordion",
+        "Voice"
+      ],
+      "meter": "6/8",
+      "mood_keywords": [
+        "lively",
+        "spirited",
+        "theatrical",
+        "rhythmic"
+      ],
+      "musical_form": "Two-part structure: a processional march followed by a faster couple figure.",
+      "reference_recordings": [
+        {
+          "artist": "Traditional",
+          "title": "Monferrina (Smithsonian recording)"
+        }
+      ],
+      "rhythm_pattern": "Compound duple with a strong emphasis on the upbeat in the Four Provinces variant.",
+      "sound_description": "A bright, driving 6/8 melody led by the piercing tone of the piffero, supported by the rhythmic bellows of the accordion, often featuring repetitive, catchy folk motifs.",
+      "tempo_bpm": "120-140",
+      "vocal_style": "Traditional Piedmontese singing, often accompanying the dance in its home region."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Circular promenade arm-in-arm with a march step",
+        "Face partner and join both hands",
+        "Cross-step with bent knees",
+        "Mimed teasing and coaxing gestures",
+        "Bowing to partner"
+      ],
+      "formation": "Couples in a circle, moving counter-clockwise",
+      "level_notes": "Requires coordination for the bouncing 'Four Provinces' step and athletic stamina for the tempo.",
+      "rhythm": "6/8 time with a lively, bouncing pulse"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "0fe7504a64f91516700066fef35ee33d1f2deff1910a74d12b5327d5f5b71d13",
+  "fingerprint": "868456de7330e9d9c31738f03e187ca138f196ea4df6724adc13c4320a7de480",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +98,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 'mimed teasing' gestures used in the Piedmontese version versus the Bolognese 'manfrone'? Evidence needed: https://en.wikipedia.org/wiki/Monferrina"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +115,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How high is the 'rimbalzo' (bounce) in the Four Provinces step when performed on cobblestones versus grass? Evidence needed: https://it.wikipedia.org/wiki/Monferrina"
     ]
   },
   "id": "atlas:monferrina",
@@ -45,8 +127,27 @@
   ],
   "music_options": [],
   "name": "Monferrina",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "29534a333c0be8c2",
+      "next_evidence": "https://it.wikipedia.org/wiki/Monferrina",
+      "question": "How high is the 'rimbalzo' (bounce) in the Four Provinces step when performed on cobblestones versus grass?",
+      "source": "https://it.wikipedia.org/wiki/Monferrina",
+      "status": "candidate_unreviewed",
+      "why_needed": "To calibrate the physics for an interactive motion sensor or animation."
+    },
+    {
+      "domain": "research",
+      "id": "19a6cf3e1db705bb",
+      "next_evidence": "https://en.wikipedia.org/wiki/Monferrina",
+      "question": "What are the specific 'mimed teasing' gestures used in the Piedmontese version versus the Bolognese 'manfrone'?",
+      "source": "https://en.wikipedia.org/wiki/Monferrina",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate cultural variations for the theatrical component of the dance."
+    }
+  ],
+  "research_file": "research_results/monferrina.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +157,11 @@
     "session_modes": []
   },
   "slug": "monferrina",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Monferrina",
+    "https://www.wikidata.org/wiki/Q3320628",
+    "https://it.wikipedia.org/wiki/Monferrina"
+  ],
   "state": "researching",
   "video_evidence": []
 }

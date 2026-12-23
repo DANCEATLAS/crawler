@@ -1,13 +1,110 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex rapid footwork",
+          "Exaggerated pelvic movements"
+        ],
+        "counts": "Simplified 1-2-3 rhythm.",
+        "duration_minutes": "15",
+        "game_version": "'Rooster and Hen Pursuit': Dancers take turns mimicking evasive courtship pathways using handkerchiefs without touching."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid turns",
+          "High-impact zapateo footwork",
+          "Unstable backward steps"
+        ],
+        "counts": "Standard 6/8 meter counted as a smooth 1-2-3, 4-5-6.",
+        "seated_version": "Perform overhead handkerchief flourishes and shoulder/torso rotations while seated comfortably.",
+        "standing_version": "Maintain gentle weight shifts and handkerchief movement while limiting fast turns and heavy percussive tapping.",
+        "tempo_and_range": "Reduce musical tempo by 20% and limit shoulder and overhead arm extension to a comfortable range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Handkerchief movement: Waving a white handkerchief overhead in syncopated rhythms.",
+          "source": "https://en.wikipedia.org/wiki/Zamacueca"
+        },
+        {
+          "description": "Zapateo footwork: Rhythmic percussive tapping steps.",
+          "source": "https://es.wikipedia.org/wiki/Zamacueca"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Right hand holds and energetically waves a white handkerchief above the head; left arm positioned naturally at the waist or side.",
+      "difficulty": "intermediate",
+      "footwork": "Percussive heel-and-toe rhythmic tapping (zapateo) with quick bouncing steps.",
+      "formation_and_space": "Open pair facing each other, navigating circular pathways around one another.",
+      "hips_and_torso": "Rhythmic pelvic movements and torso turns illustrating courtship evasion and pursuit.",
+      "levels_and_jumps": "Grounded footwork with subtle spring-like steps derived from jota influences; no high jumps.",
+      "partnering": "Non-contact partner dance involving eye contact, handkerchief signals, and spatial maneuvering.",
+      "posture": "Upright torso with fluid pelvic flexibility and right arm extended overhead.",
+      "signature_moves": [
+        {
+          "description": "Continuous waving of a white handkerchief in the right hand above head height.",
+          "name": "Pañuelo al aire"
+        },
+        {
+          "description": "Rhythmic percussive footwork tapping against the floor.",
+          "name": "Zapateo"
+        },
+        {
+          "description": "A complete single turn executed while facing the partner.",
+          "name": "Vuelta simple"
+        }
+      ],
+      "tempo_feel": "Lively, syncopated, and driving.",
+      "what_to_avoid": "Avoid physical touching with the partner and direct physical pelvic contact."
+    },
+    "music_profile": {
+      "instruments": [
+        "Guitar",
+        "Harp",
+        "Cajón peruano",
+        "Lute"
+      ],
+      "meter": "6/8",
+      "mood_keywords": [
+        "festive",
+        "seductive",
+        "syncopated",
+        "expressive",
+        "spirited"
+      ],
+      "musical_form": "Sectional verse-refrain structure often concluding with an accelerated climax (resbalosa or fuga).",
+      "reference_recordings": [
+        {
+          "artist": "Federico Guzmán",
+          "title": "Zamacueca"
+        }
+      ],
+      "rhythm_pattern": "Syncopated triple/compound meter driven by cajón beat, guitar strumming, and percussive accents.",
+      "sound_description": "A vibrant blend of rhythmic acoustic guitar, percussive harp tapping, and resonant wood-box drumming on the cajón, supporting counterpoint vocals in minor modes.",
+      "tempo_bpm": "100",
+      "vocal_style": "Counterpoint vocal style (canto de jarana) using minor keys with expressive modulations."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Hold a white handkerchief in the right hand and wave it in open figures above head level.",
+        "Execute single or double turns while maintaining body orientation toward your partner.",
+        "Perform percussive ground tapping (zapateo) inspired by Spanish jota footwork.",
+        "Incorporate subtle pélvic rhythmic movements while maintaining partner distance."
+      ],
+      "formation": "Open couple (pareja suelta) dance without physical contact.",
+      "level_notes": "Requires coordination of upper-body handkerchief movements with rhythmic percussive footwork.",
+      "rhythm": "Syncopated 6/8 or 3/4 time signature characterized by percussive accents."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "5f3dc794565167bbaa229bbd18a86f3b4b9ff48df1257272dba4366345259a1d",
+  "fingerprint": "4404e376da932d9bfde2ae3a7e3963ce0f6dd2eb3ed1951f74ab19dfacd00107",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +112,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, social_formats, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +128,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact step counts and spatial paths used in traditional limeña zamacueca vs. modern marinera limeña? Evidence needed: Archival choreography notation or direct instructional video field recordings of traditional limeña master dancers."
     ]
   },
   "id": "atlas:zamacueca",
@@ -45,7 +140,17 @@
   ],
   "music_options": [],
   "name": "Zamacueca",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "e1cc2990cb50bd86",
+      "next_evidence": "Archival choreography notation or direct instructional video field recordings of traditional limeña master dancers.",
+      "question": "What are the exact step counts and spatial paths used in traditional limeña zamacueca vs. modern marinera limeña?",
+      "source": "https://fr.wikipedia.org/wiki/Zamacueca",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to build precise step-by-step interactive visual learning modules."
+    }
+  ],
   "research_file": "research_results/zamacueca.json",
   "runtime_active": false,
   "scope": {
@@ -56,7 +161,13 @@
     "session_modes": []
   },
   "slug": "zamacueca",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Zamacueca",
+    "https://www.wikidata.org/wiki/Q2738178",
+    "https://es.wikipedia.org/wiki/Zamacueca",
+    "https://fr.wikipedia.org/wiki/Zamacueca",
+    "https://it.wikipedia.org/wiki/Zamacueca"
+  ],
   "state": "researching",
   "video_evidence": []
 }

@@ -1,6 +1,6 @@
 # Blues dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. One-step or two-step weight shifts
 NARRATION: Knee articulation for Snake Hips
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome at 62 bpm
@@ -119,17 +119,17 @@ NARRATION: Step 1: One-step or two-step weight shifts
 NARRATION: Step 2: Knee articulation for Snake Hips
 NARRATION: Footwork from the sources: Simple one-step or two-step variations allowing for wide musical interpretation.
 NARRATION: Drill: Find the athletic stance: weight on balls of feet, knees bent, hips back.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pelvic figure-eight motions for Fish Tail
 NARRATION: Drill: Practice simple one-step weight transfers to a 4/4 rhythm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,13 +142,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: A loss of coolness and control; throwing the body around completely.
+NARRATION: Teachers of this dance warn against: trying to step around our partner
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform upper-body weight shifts and chest/rib cage isolations while seated firmly in a chair with feet flat or on the balls of the feet. · For children: A call-and-response rhythm game where children match simple one-step footwork and isolated torso movements to a slow 4/4 beat.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform upper-body weight shifts and chest/rib cage isolations while seated firmly in a chair with feet flat or on the balls of the feet. · For children: A call-and-response rhythm game where children match simple one-step footwork and isolated torso movements to a slow 4/4 beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 90 bpm
@@ -179,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome at 62 bpm
@@ -189,10 +190,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: One-step or two-step weight shifts
 NARRATION: Step 2: Knee articulation for Snake Hips
 NARRATION: Drill: Isolate chest and rib cage movements independently of footwork.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pelvic figure-eight motions for Fish Tail
@@ -202,7 +203,7 @@ NARRATION: Drill: Execute the Snake Hips drill with feet together and alternatin
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -215,13 +216,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: A loss of coolness and control; throwing the body around completely.
+NARRATION: Teachers of this dance warn against: trying to step around our partner
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform upper-body weight shifts and chest/rib cage isolations while seated firmly in a chair with feet flat or on the balls of the feet. · For children: A call-and-response rhythm game where children match simple one-step footwork and isolated torso movements to a slow 4/4 beat.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform upper-body weight shifts and chest/rib cage isolations while seated firmly in a chair with feet flat or on the balls of the feet. · For children: A call-and-response rhythm game where children match simple one-step footwork and isolated torso movements to a slow 4/4 beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partner dance in close or open hold, moving progressively or staying in place ('Dance on a Dime').
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 90 bpm
@@ -252,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome at 62 bpm
@@ -262,10 +264,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Knee articulation for Snake Hips
 NARRATION: Step 2: Pelvic figure-eight motions for Fish Tail
 NARRATION: Drill: Perform the Fish Tail figure-eight pelvic motion smoothly.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Funky Butt: Grinding the rear end around in a rhythmic motion.
@@ -273,7 +275,7 @@ NARRATION: Drill: Integrate ballroom fluid spins and dips while maintaining a co
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -285,13 +287,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: A loss of coolness and control; throwing the body around completely.
+NARRATION: Teachers of this dance warn against: trying to step around our partner
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform upper-body weight shifts and chest/rib cage isolations while seated firmly in a chair with feet flat or on the balls of the feet. · For children: A call-and-response rhythm game where children match simple one-step footwork and isolated torso movements to a slow 4/4 beat.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform upper-body weight shifts and chest/rib cage isolations while seated firmly in a chair with feet flat or on the balls of the feet. · For children: A call-and-response rhythm game where children match simple one-step footwork and isolated torso movements to a slow 4/4 beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partner dance in close or open hold, moving progressively or staying in place ('Dance on a Dime').
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 90 bpm
@@ -330,9 +333,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 85 tutorial(s) of the african-diaspora family studied · videos studied: 85
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; bend your knees; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; flexin de rodillas; movimiento de cadera; lado lado
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4
+Demonstration: views used by most teachers: front; tempo progression: slow; repetitions per step: about 2
+Cues: step pulse step pulse; collect our weight on one foot; make sure the elbow is pointing down
+Common mistakes the studied teachers name: trying to step around our partner
 
 Sources (3): https://en.wikipedia.org/wiki/Blues_dance; https://www.wikidata.org/wiki/Q886025; https://de.wikipedia.org/wiki/Blues_(Tanz)

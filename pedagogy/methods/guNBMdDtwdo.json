@@ -6,9 +6,9 @@
  "teacher": "ROOSAMEKTO MAMEK",
  "teacher_key": "roosamekto-mamek",
  "teacher_score": 38.5,
- "analysed_at": "2026-11-25T21:04:55Z",
+ "analysed_at": "2026-12-23T18:16:10Z",
  "url": "https://www.youtube.com/watch?v=guNBMdDtwdo",
- "comments_read": 54,
+ "comments_read": 0,
  "schema": 3,
  "window": {
   "start_s": 0,
@@ -17,38 +17,46 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher breaks down the learning process into four logical steps: chunking the choreography into 8-count sections, learning the specific names of the steps, practicing without music, and finally, repeating the full routine with music to build muscle memory.",
-  "signature": "The teacher explicitly explains the 'why' behind his teaching method, specifically the concept of 'muscle memory' in the body, to help learners understand how to practice effectively.",
+  "teacher_system": "The teacher breaks down the choreography into small, manageable sections of eight counts. He then advises learners to memorize the specific names of the steps within these sections. Finally, he encourages practicing the sequence without music before integrating it with the music through repetition.",
+  "signature": "The teacher emphasizes the importance of 'muscle memory' and 'dry runs' (practicing without music) to internalize the choreography.",
   "screen": {
    "views": [
+    "front",
     "split_screen"
    ],
    "on_screen": [
     "step_names",
     "captions"
    ],
-   "editing": []
+   "editing": [
+    "loop_replay"
+   ]
   },
   "practices": [
    {
     "tag": "chunking",
     "t": "1:39",
-    "what": "The teacher advises breaking down the choreography into smaller, manageable sections of 8 counts to make it easier to memorize."
+    "what": "The teacher advises breaking down the choreography into smaller sections of eight counts to make it easier to memorize."
    },
    {
-    "tag": "names_the_feeling",
-    "t": "2:39",
-    "what": "The teacher suggests learning the specific names of the dance steps to help with memorization."
+    "tag": "repetition",
+    "t": "2:04",
+    "what": "The teacher suggests practicing each section repeatedly until it is fully mastered before moving on to the next."
    },
    {
     "tag": "repetition",
     "t": "3:49",
-    "what": "The teacher recommends practicing the choreography without music, starting slowly and gradually increasing the speed."
+    "what": "The teacher advises performing the choreography without music (dry run) to focus on the movements."
    },
    {
-    "tag": "music_early",
-    "t": "4:30",
-    "what": "The teacher advises practicing the full routine with music once the steps are memorized, repeating it multiple times to build muscle memory."
+    "tag": "tempo_ramp",
+    "t": "4:16",
+    "what": "The teacher suggests starting with a slow tempo and gradually increasing it to match the music's speed."
+   },
+   {
+    "tag": "repetition",
+    "t": "4:40",
+    "what": "The teacher recommends practicing the full sequence with the music multiple times to build muscle memory."
    }
   ],
   "adaptations": [],
@@ -75,7 +83,7 @@
     },
     {
      "t": "5:12",
-     "belief": "The teacher believes that repeating movements builds muscle memory, which allows the body to perform steps automatically without conscious thought.",
+     "belief": "The teacher believes that repeating movements helps train both the brain and the body's muscle memory.",
      "about": "how_people_learn"
     }
    ],
@@ -97,40 +105,16 @@
    "what_stays": "The teacher leaves the learner feeling capable of mastering any choreography through structured breakdown and repetition."
   },
   "learner_voice": {
-   "struggles": [
-    {
-     "theme": "Difficulty distinguishing between specific step names",
-     "tag": "other",
-     "count": 1
-    }
-   ],
-   "clicked": [
-    {
-     "theme": "The tips provided were clear and helpful for memorization",
-     "tag": "other",
-     "count": 5
-    }
-   ],
-   "requests": [
-    {
-     "theme": "Request for guidance on how to count music",
-     "tag": "counts_and_rhythm",
-     "count": 1
-    }
-   ],
-   "meant": [
-    {
-     "theme": "Learners feel supported and grateful for the teacher's guidance",
-     "tag": "praise_and_expectancy",
-     "count": 10
-    }
-   ]
+   "struggles": [],
+   "clicked": [],
+   "requests": [],
+   "meant": []
   },
-  "limits": "The video is a tutorial on how to learn, not a demonstration of specific dance steps, so it does not show the teacher performing the steps he names."
+  "limits": "The video is a tutorial on how to memorize choreography, not a dance lesson itself, so it does not show the teacher dancing or teaching specific steps."
  },
  "kind": "teacher_talk",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-25T21:12:46Z",
   "attempts": 1,

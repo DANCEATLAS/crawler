@@ -1,13 +1,54 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "closed circle",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "vigorous steps",
+      "partnering": "male dancers leading female partners",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "none during the dance"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "silent",
+        "spontaneous",
+        "energetic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The dance is performed in total silence, with the only rhythmic sound produced by the dancers' movements and the impact of their footwear on the ground.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "closed circle",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "067d7b1aaa51ac7e639f0c5a73b76868486af1c9bf765004a5e665e0a455246b",
+  "fingerprint": "d69df29e5040f07cf312630173d1cbab91dd815a5cebed35f0d87d554a3f06fb",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +56,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -46,7 +86,7 @@
   "music_options": [],
   "name": "Nijemo Kolo",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/nijemo-kolo.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +97,10 @@
   },
   "slug": "nijemo-kolo",
   "sources": [
-    "https://ich.unesco.org/en/RL/nijemo-kolo-silent-circle-dance-of-the-dalmatian-hinterland-00359",
-    "https://en.wikipedia.org/wiki/Nijemo_kolo"
+    "https://en.wikipedia.org/wiki/Nijemo_kolo",
+    "https://www.wikidata.org/wiki/Q7034534",
+    "https://fr.wikipedia.org/wiki/Nijemo_Kolo",
+    "https://ich.unesco.org/en/RL/00359"
   ],
   "state": "researching",
   "video_evidence": []

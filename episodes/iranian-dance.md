@@ -113,7 +113,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1169 tutorials across the atlas studied · videos studied: 1169
+Source: 1182 tutorials across the atlas studied · videos studied: 1182
 Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 5-6-7-8; 1 2 3 4; one two three four; bend your knees; 1 2 3; let's go; one two three; cross; one two

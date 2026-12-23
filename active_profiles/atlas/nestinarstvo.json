@@ -1,13 +1,63 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "holding the icon with both hands",
+      "difficulty": "advanced",
+      "footwork": "barefoot, small steps on hot coals",
+      "formation_and_space": "circle formed silently around burning embers, followed by entering the coals individually",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "ground level stepping on coals",
+      "partnering": "solo dancing within the circle and over coals",
+      "posture": "erect or slightly leaning while holding heavy icons, entering a trance with small steps",
+      "signature_moves": [
+        {
+          "description": "Walking barefoot over glowing-red coals while carrying holy icons.",
+          "name": "Ember treading"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Do not disrupt the sacred ritual, imitate trance commercially without tradition, or touch holy icons inappropriately."
+    },
+    "music_profile": {
+      "instruments": [
+        "Thracian lyre",
+        "drum",
+        "tapan",
+        "bagpipe",
+        "gaida"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "ecstatic",
+        "sacred",
+        "solemn"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The sound combines the driving pulse of a sacred drum (tapan) with the resonant drone of a bagpipe (gaida), accompanying the dancers as they circle the embers.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "circle around burning embers",
+      "level_notes": "withheld (sacred or restricted dance)",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "8b27704679794f65d333916561c19ed089f3d3cfd536fb1e46a0b2af678855c9",
+  "fingerprint": "a3b9a64c42cd7e33a1d567918eac7b86f63cdf775dbdf56a685847699645150d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +65,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "music_structure: meter, rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -27,7 +75,8 @@
       "language: current human review with evidence and scope",
       "rights: current human review with evidence and scope",
       "social_accessibility: current human review with evidence and scope",
-      "Declare languages, audiences, session modes and territories covered by review"
+      "Declare languages, audiences, session modes and territories covered by review",
+      "Investigate: How can ethnographic archives document the precise acoustic parameters of the tapan and gaida during the trance phase without intruding on the ritual? Evidence needed: Field recordings and ethnomusicological surveys from the Regional Historical Museum Burgas."
     ],
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
@@ -45,8 +94,18 @@
   ],
   "music_options": [],
   "name": "Nestinarstvo",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "review",
+      "id": "0d239870405eafed",
+      "next_evidence": "Field recordings and ethnomusicological surveys from the Regional Historical Museum Burgas.",
+      "question": "How can ethnographic archives document the precise acoustic parameters of the tapan and gaida during the trance phase without intruding on the ritual?",
+      "source": "https://ich.unesco.org/en/RL/00191",
+      "status": "candidate_unreviewed",
+      "why_needed": "Music profile lacks precise meter and tempo counts required for formal reconstruction."
+    }
+  ],
+  "research_file": "research_results/nestinarstvo.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +116,14 @@
   },
   "slug": "nestinarstvo",
   "sources": [
-    "https://ich.unesco.org/en/RL/nestinarstvo-messages-from-the-past-the-panagyr-of-saints-constantine-and-helena-in-the-village-of-bulgari-00191",
-    "https://en.wikipedia.org/wiki/Anastenaria"
+    "https://en.wikipedia.org/wiki/Anastenaria",
+    "https://www.wikidata.org/wiki/Q29083",
+    "https://es.wikipedia.org/wiki/Nestinarstvo",
+    "https://pt.wikipedia.org/wiki/Nestinarstvo",
+    "https://de.wikipedia.org/wiki/Nestinarstwo",
+    "https://it.wikipedia.org/wiki/Nestinari",
+    "https://ich.unesco.org/en/RL/00191"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

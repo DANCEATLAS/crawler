@@ -1,0 +1,871 @@
+{
+ "slug": "vogueing",
+ "name": "Vogueing",
+ "pack_version": "e2",
+ "built_at": "2026-12-23T18:45:04Z",
+ "researched_at": "2026-12-23T17:49:09Z",
+ "qc_score": 8.9,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A seasoned ballroom performer with deep knowledge of house culture and technical precision.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Vogueing",
+   "voguing",
+   "vogue"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Vogueing",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Strike a Pose: The Language of the Ballroom",
+     "This is Vogueing. 1960s-present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (LASW2R6PAlc)",
+     "Title card: Vogueing · United States · 1960s-present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Vogueing arose from the Harlem ballroom culture of the 1960s, a space for Black and Latino LGBTQ+ individuals.",
+     "It evolved from 'presentation' to competitive dance battles, with some accounts suggesting influences from prison dance and ancient Egyptian hieroglyphs."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Balls serve as both competitive sports and community gatherings.",
+     "The dance is a form of performance art where participants 'throw shade' through movement and demonstrate 'realness' or gender performance.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Voguing Masquerade Ball 2.webm (https://upload.wikimedia.org/wikipedia/commons/3/37/Voguing_Masquerade_Ball_2.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is categorized into three styles: Old Way (precision, symmetry, pinning opponents), New Way (rigid movements, limb contortions, geometric illusions), and Vogue Femme (extreme fluidity, exaggerated feminine movements).",
+     "Vogue Femme is defined by five elements: Duckwalk, Catwalk, Hands, Floorwork, and Spins and Dips.",
+     "Watch for Dip, Duckwalk."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (LASW2R6PAlc)",
+     "Captions name each signature move as it appears",
+     "Formation: Linear paths, often performed in a 'battle' formation."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music is typically house-influenced, featuring sharp, rhythmic beats.",
+     "The 'HA!'—a metallic crash or vocal cue—is a critical rhythmic marker used to accent specific movements like dips.",
+     "Listen for the Synthesizers, Drum machines.",
+     "The pulse is 4/4 at about 125 beats a minute.",
+     "High-energy house music characterized by repetitive, driving percussion and sharp, metallic 'HA!' sound effects that serve as rhythmic cues for dancers."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Vogue — Madonna; Deep in Vogue — Malcolm McLaren; Vogue — Madonna (1990)",
+     "Waveform or rhythm-pattern graphic: Driving house beat with syncopated accents."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performances occur at 'balls,' where dancers often wear extravagant, fashion-inspired attire.",
+     "The setting is competitive, with judges evaluating participants based on categories and performance quality."
+    ],
+    "on_screen": [
+     "Image gallery: 5 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Willi Ninja, Jose Gutierez Xtravaganza, Luis Camacho.",
+     "New York City is the mecca.",
+     "Evolved from 1960s ballroom 'presentation,' influenced by fashion modeling, prison dance, and later, elements of jazz, ballet, and modern dance."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Vogueing is shares music of Waacking: Both are expressive dance forms that emerged from queer club scenes."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Catwalk: Exaggerated feminine walk with crossed legs and hip thrusts.",
+     "Duckwalk: Squatting on heels and kicking feet forward on the beat.",
+     "Count it: 1-2-3-4-5-6-7-8.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the high-stakes world of vogueing, where fashion poses become a powerful language of identity and survival.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master basic hand performance and posing.",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master basic hand performance and posing..",
+      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A seasoned ballroom performer with deep knowledge of house culture and technical precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Linear, angular, and rigid, often mimicking fashion model poses.",
+      "Angular movements, hand performance, tutting, and locking.",
+      "Exaggerated hip thrusts and fluid transitions in Vogue Femme."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8. The meter is 4/4.",
+      "Rhythm pattern: Driving house beat with syncopated accents..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 87 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Catwalk: Exaggerated feminine walk with crossed legs and hip thrusts.",
+      "Step 2: Duckwalk: Squatting on heels and kicking feet forward on the beat.",
+      "Footwork from the sources: Duckwalk (squatting, kicking feet) and Catwalk (crossing legs, hip thrusts).",
+      "Drill: Mirror posing"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Hand Performance: Using hands and wrists to tell a story or throw shade.",
+      "Step 4: Floorwork: Sensual movement, twisting, and rolling on the ground.",
+      "Drill: Hand isolation exercises"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid improper landing during dips to prevent knee injury.",
+      "Teachers of this dance warn against: dropping the chin instead of keeping the head lifted",
+      "Teachers of this dance warn against: doing the arm movement too quickly without upper back support"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on hand performance and upper body posing while seated. · For children: A 'freeze-pose' game inspired by fashion modeling."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on hand performance and upper body posing while seated.",
+      "For children: A 'freeze-pose' game inspired by fashion modeling."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 125 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master basic hand performance and posing..",
+      "Balls serve as both competitive sports and community gatherings.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Learn the Catwalk and basic floor transitions.",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Learn the Catwalk and basic floor transitions..",
+      "Level: Intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A seasoned ballroom performer with deep knowledge of house culture and technical precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Linear, angular, and rigid, often mimicking fashion model poses.",
+      "Angular movements, hand performance, tutting, and locking.",
+      "Exaggerated hip thrusts and fluid transitions in Vogue Femme."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8. The meter is 4/4.",
+      "Rhythm pattern: Driving house beat with syncopated accents..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 87 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Spins and Dips: Spiraling down to the floor, tucking one leg while extending the other.",
+      "Drill: Cross-step walk"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Dip: A ground-level stunt where the dancer spirals to the floor, tucking one leg and extending the other.",
+      "Duckwalk: Squatting on heels and kicking feet forward on the beat.",
+      "Drill: Floor rolls"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid improper landing during dips to prevent knee injury.",
+      "Teachers of this dance warn against: dropping the chin instead of keeping the head lifted",
+      "Teachers of this dance warn against: doing the arm movement too quickly without upper back support"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on hand performance and upper body posing while seated. · For children: A 'freeze-pose' game inspired by fashion modeling."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on hand performance and upper body posing while seated.",
+      "For children: A 'freeze-pose' game inspired by fashion modeling."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Linear paths, often performed in a 'battle' formation."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 125 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Learn the Catwalk and basic floor transitions..",
+      "Willi Ninja, Jose Gutierez Xtravaganza, Luis Camacho.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute the Duckwalk and safe Dip technique.",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute the Duckwalk and safe Dip technique..",
+      "Level: Advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A seasoned ballroom performer with deep knowledge of house culture and technical precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Linear, angular, and rigid, often mimicking fashion model poses.",
+      "Angular movements, hand performance, tutting, and locking.",
+      "Exaggerated hip thrusts and fluid transitions in Vogue Femme."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8. The meter is 4/4.",
+      "Rhythm pattern: Driving house beat with syncopated accents..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 87 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Floorwork: Sensual movement, twisting, and rolling on the ground.",
+      "Step 2: Spins and Dips: Spiraling down to the floor, tucking one leg while extending the other.",
+      "Drill: Squat balance"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Dip: A ground-level stunt where the dancer spirals to the floor, tucking one leg and extending the other.",
+      "Duckwalk: Squatting on heels and kicking feet forward on the beat.",
+      "Drill: Controlled descent drills"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid improper landing during dips to prevent knee injury.",
+      "Teachers of this dance warn against: dropping the chin instead of keeping the head lifted",
+      "Teachers of this dance warn against: doing the arm movement too quickly without upper back support"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on hand performance and upper body posing while seated. · For children: A 'freeze-pose' game inspired by fashion modeling."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on hand performance and upper body posing while seated.",
+      "For children: A 'freeze-pose' game inspired by fashion modeling."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Linear paths, often performed in a 'battle' formation."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 125 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the Duckwalk and safe Dip technique..",
+      "Evolved from 1960s ballroom 'presentation,' influenced by fashion modeling, prison dance, and later, elements of jazz, ballet, and modern dance.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 125,
+  "meter": "4/4",
+  "rhythm_pattern": "Driving house beat with syncopated accents.",
+  "instruments": [
+   "Synthesizers",
+   "Drum machines"
+  ],
+  "vocal_style": "Spoken word, rhythmic chanting, or vocal samples.",
+  "musical_form": "Repetitive, high-energy dance tracks.",
+  "mood": [
+   "extravagant",
+   "competitive",
+   "sharp"
+  ],
+  "sound_description": "High-energy house music characterized by repetitive, driving percussion and sharp, metallic 'HA!' sound effects that serve as rhythmic cues for dancers.",
+  "listen_before_composing": [
+   "Vogue — Madonna",
+   "Deep in Vogue — Malcolm McLaren",
+   "Vogue — Madonna (1990)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Vogueing (United States). Meter 4/4. Tempo about 125 bpm. Rhythm pattern: Driving house beat with syncopated accents.. Instruments: Synthesizers, Drum machines. Vocal style: Spoken word, rhythmic chanting, or vocal samples.. Form: Repetitive, high-energy dance tracks.. Mood: extravagant, competitive, sharp. It should sound like this: High-energy house music characterized by repetitive, driving percussion and sharp, metallic 'HA!' sound effects that serve as rhythmic cues for dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 87
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 125
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "LASW2R6PAlc",
+   "checked_by_vision_model": false,
+   "title": "(Official Choreography) @madonna - \"Vogue\" Cover"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Performances occur at 'balls,' where dancers often wear extravagant, fashion-inspired attire. The setting is competitive, with judges evaluating participants based on categories and performance quality.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AVoguing_Masquerade_Ball_%2830471245675%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AVoguing_Masquerade_Ball_%2830471245435%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "William H. Johnson / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg",
+    "description": "Artist: William H. Johnson, born Florence, SC 1901-died Central Islip, NY 1970\nType: Graphic Arts-Print\nDate: ca. 1941-1942\nTopic: Figure group\n     Ethnic\\African-American\n     Recreation\\dancing\n     Object\\musical instrument\\drum\n     Object\\musical instrument\\horn\nObject number: 1971.136\nMedium: serigraph on paper\nCredit Line: Smithsonian American Art Museum, Gift of Mrs. Douglas E. Younger\nPe"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Voguing_Masquerade_Ball_%2830471245675%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Voguing_Masquerade_Ball_%2830471245675%29.jpg/1280px-Voguing_Masquerade_Ball_%2830471245675%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "S Pakhrin from DC, USA / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVoguing_Masquerade_Ball_%2830471245675%29.jpg",
+    "description": "by LGBT folks at National Museum of African Arts"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Voguing_Masquerade_Ball_%2830471245435%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Voguing_Masquerade_Ball_%2830471245435%29.jpg/1280px-Voguing_Masquerade_Ball_%2830471245435%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "S Pakhrin from DC, USA / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVoguing_Masquerade_Ball_%2830471245435%29.jpg",
+    "description": "by LGBT folks at National Museum of African Arts"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Voguing_Masquerade_Ball_%2830384506411%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Voguing_Masquerade_Ball_%2830384506411%29.jpg/1280px-Voguing_Masquerade_Ball_%2830384506411%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "S Pakhrin from DC, USA / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVoguing_Masquerade_Ball_%2830384506411%29.jpg",
+    "description": "by LGBT folks at National Museum of African Arts"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Voguing_Masquerade_Ball_%2830471230845%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Voguing_Masquerade_Ball_%2830471230845%29.jpg/1280px-Voguing_Masquerade_Ball_%2830471230845%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "S Pakhrin from DC, USA / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVoguing_Masquerade_Ball_%2830471230845%29.jpg",
+    "description": "by LGBT folks at National Museum of African Arts"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Voguing Masquerade Ball 2.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Voguing_Masquerade_Ball_2.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 2.0",
+    "attribution": "S Pakhrin / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Voguing Masquerade Ball 5.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Voguing_Masquerade_Ball_5.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 2.0",
+    "attribution": "S Pakhrin / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Voguing Masquerade Ball 3.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Voguing_Masquerade_Ball_3.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 2.0",
+    "attribution": "S Pakhrin / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "motifs": [
+   "Fashion magazine covers",
+   "Ballroom runway",
+   "Angular silhouettes"
+  ],
+  "costume_notes": "Performances occur at 'balls,' where dancers often wear extravagant, fashion-inspired attire. The setting is competitive, with judges evaluating participants based on categories and performance quality.",
+  "setting_notes": "Balls serve as both competitive sports and community gatherings. The dance is a form of performance art where participants 'throw shade' through movement and demonstrate 'realness' or gender performance.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4-5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full",
+   "repetitions per step: about 8"
+  ],
+  "cues": [
+   "frame your face",
+   "use your upper back muscles",
+   "push with the heel of your hand"
+  ],
+  "common_mistakes": [
+   "dropping the chin instead of keeping the head lifted",
+   "doing the arm movement too quickly without upper back support"
+  ],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Vogue Frame",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Framing the face with palms facing out and thumbs out"
+   }
+  ]
+ },
+ "gaps": [
+  "the hero video's vision check",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vogue_(dance)",
+  "https://www.wikidata.org/wiki/Q1112128",
+  "https://es.wikipedia.org/wiki/Vogue_(baile)",
+  "https://fr.wikipedia.org/wiki/Vogue_(danse)",
+  "https://pt.wikipedia.org/wiki/Vogue_(dança)",
+  "https://de.wikipedia.org/wiki/Vogue_(Tanz)"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "1f537f80ceec4808881501826b2cb62070b90e795c816947dab9b00f31e45f2c",
+ "hero_checked": null
+}

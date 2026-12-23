@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "currulao",
  "name": "Currulao",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CO",
@@ -476,22 +476,166 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
-   }
-  ],
   "via": {
-   "rhythm": "performance"
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "RSvawKDFCsI",
+   "url": "https://www.youtube.com/watch?v=RSvawKDFCsI",
+   "title": "Tutorial Yo también bailo Currulao",
+   "channel": "6ta Bienal Internacional de Danza de Cali Cali",
+   "analysed_on": "2026-12-23",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "The teachers introduce themselves and the dance."
+    },
+    {
+     "t": "0:41",
+     "seconds": 41,
+     "segment": "context",
+     "note": "The teachers explain the purpose of the tutorial."
+    },
+    {
+     "t": "1:01",
+     "seconds": 61,
+     "segment": "other",
+     "note": "The teachers list the necessary elements for the dance."
+    },
+    {
+     "t": "1:16",
+     "seconds": 76,
+     "segment": "breakdown",
+     "note": "The teachers break down the first basic step."
+    },
+    {
+     "t": "2:21",
+     "seconds": 141,
+     "segment": "breakdown",
+     "note": "The teachers break down the variant of the first basic step."
+    },
+    {
+     "t": "3:31",
+     "seconds": 211,
+     "segment": "mistakes",
+     "note": "The teachers point out common mistakes in the first basic step."
+    },
+    {
+     "t": "4:29",
+     "seconds": 269,
+     "segment": "breakdown",
+     "note": "The teachers break down the second basic step, the zapateo."
+    },
+    {
+     "t": "6:06",
+     "seconds": 366,
+     "segment": "other",
+     "note": "The teachers explain how to use the elements."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso 1",
+     "counts": "1-2-3",
+     "description": "A basic step involving dragging the foot."
+    },
+    {
+     "name": "Paso 1 - Variante",
+     "counts": "1-2-3",
+     "description": "A variant of the first basic step involving outlining the foot forward."
+    },
+    {
+     "name": "Zapateo",
+     "counts": "1-2-3",
+     "description": "A step involving a small jumping action and alternating feet."
+    }
+   ],
+   "cues": [
+    "1-2-3",
+    "left, right, left",
+    "derecho, izquierdo"
+   ],
+   "images": [
+    "the canoe is narrow",
+    "movement of bodies of water",
+    "movement of the tide",
+    "movements of the river"
+   ],
+   "common_mistakes": [
+    "sending the entire body backwards",
+    "crossing the foot",
+    "lifting the hips"
+   ],
+   "safety": [
+    "avoid sending the entire body backwards as if you were going to fall",
+    "avoid crossing the foot"
+   ],
+   "teacher_style": "The teachers provide clear, step-by-step instructions with a focus on both technical precision and cultural context. They use a combination of verbal explanations and visual demonstrations to ensure the students understand the nuances of the dance.",
+   "distinctive_method": "The teachers use the onomatopoeia 'what's wrong with you?' to teach the rhythm and the meaning of the zapateo step.",
+   "what_works": [
+    "clear verbal instructions",
+    "demonstrations from the front",
+    "breaking down the steps into smaller parts"
+   ],
+   "what_hinders": [
+    "the video is in Spanish, which may be a barrier for non-Spanish speakers"
+   ],
+   "evidence": [
+    {
+     "start_s": 121,
+     "end_s": 130,
+     "topic": "movement",
+     "observation": "The teachers demonstrate the alignment of the feet.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 134,
+     "end_s": 148,
+     "topic": "movement",
+     "observation": "The teachers demonstrate the first basic step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 237,
+     "end_s": 247,
+     "topic": "movement",
+     "observation": "The teachers demonstrate the variant of the first basic step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 339,
+     "end_s": 355,
+     "topic": "teaching",
+     "observation": "The teacher explains the common mistakes in the first basic step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "71hH12fD8oM",
@@ -553,6 +697,6 @@
   "polished": false,
   "file": "episodes/currulao.json"
  },
- "fingerprint": "6cbaa6bcc2a2243c",
- "updated": "2026-12-22"
+ "fingerprint": "59dab8f9b5f62313",
+ "updated": "2026-12-23"
 }

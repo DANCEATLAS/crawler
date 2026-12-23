@@ -1,0 +1,123 @@
+{
+ "slug": "breakaway",
+ "qc_at": "2026-12-23T18:02:42Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "publish",
+ "qc_score": 8.75,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Breakaway"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "58"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "150"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In 1927, the Breakaway was the name of swing before Shorty George renamed it the"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "549"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "3796"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "5/6 rate=0.833"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "United States"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "North America"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": "foundational"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "6 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=[] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 8,
+  "respect": 10,
+  "specificity": 9,
+  "teaching_value": 8,
+  "is_a_dance": true,
+  "factual_doubt": [
+   "The claim regarding the Aruban 'Sweet Breakaway' as a specific ethnographic phenomenon is not supported by the provided evidence and appears to be a conflation of terms.",
+   "The assertion that the Breakaway is the 'missing link' is a historical interpretation rather than a verifiable fact."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": "Lindy Hop",
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 8,
+  "verdict": "publish",
+  "notes": "The profile is well-researched and captures the historical transition from Two-step to Lindy Hop effectively. The Aruban reference is unsupported by the provided evidence and should be treated with caution, but the core dance history is accurate and respectful."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "judge_score=8.75",
+  "doubts=2"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 5,
+  "rate": 0.833
+ },
+ "researched_at": "2026-12-23T17:42:48Z"
+}

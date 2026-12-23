@@ -1,13 +1,64 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Rhythmic arm and hand movements, trembling hands",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Concentric circles around a central lamp",
+      "hips_and_torso": "Rhythmic swaying to the left and right",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Seated or standing in circles, torso upright",
+      "signature_moves": [
+        {
+          "description": "A trance-state movement performed by the dancer playing Hanuman.",
+          "name": "Fire-kicking"
+        }
+      ],
+      "tempo_feel": "Gradual acceleration",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "None (human voice only)"
+      ],
+      "meter": "Polyrhythmic",
+      "mood_keywords": [
+        "Intense",
+        "Rhythmic",
+        "Dramatic"
+      ],
+      "musical_form": "Choral drama",
+      "reference_recordings": [
+        {
+          "artist": "David Lewiston",
+          "title": "Kecak from Bali"
+        }
+      ],
+      "rhythm_pattern": "Continuous 'cak-a-chak' syncopation",
+      "sound_description": "A dense, polyrhythmic wall of human voices chanting 'cak' in unison and counterpoint, punctuated by sharp vocal commands and melodic narration.",
+      "tempo_bpm": "Variable (starts slow, increases)",
+      "vocal_style": "Percussive chanting, melodic soloing, and rhythmic commands"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Concentric circles",
+      "level_notes": "Withheld (sacred or restricted dance)",
+      "rhythm": "Polyrhythmic 'cak' chanting"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ab233ad0f2011304c5f760e2c4375be4af1e4c4c3b07477ae43044d2d3488247",
+  "fingerprint": "934e6141bff70c69ef6c6b38800d0c5715ec69368249005b6bd933f2bd56fd70",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +66,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific, non-sacred pedagogical methods for teaching the 'cak' rhythm to beginners? Evidence needed: Interviews with contemporary Balinese dance instructors."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,7 +95,17 @@
   ],
   "music_options": [],
   "name": "Kecak",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "a46def7b5132346c",
+      "next_evidence": "Interviews with contemporary Balinese dance instructors.",
+      "question": "Are there specific, non-sacred pedagogical methods for teaching the 'cak' rhythm to beginners?",
+      "source": "https://en.wikipedia.org/wiki/Kecak",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide educational material without violating the sacred nature of the trance-based performance."
+    }
+  ],
   "research_file": "research_results/kecak.json",
   "runtime_active": false,
   "scope": {
@@ -58,8 +118,11 @@
   "slug": "kecak",
   "sources": [
     "https://en.wikipedia.org/wiki/Kecak",
-    "https://www.academia.edu/92810883/The_Genesis_of_a_Dance_Genre_Walter_Spies_and_the_Kecak"
+    "https://www.wikidata.org/wiki/Q1737691",
+    "https://es.wikipedia.org/wiki/Kechak",
+    "https://fr.wikipedia.org/wiki/Kecak",
+    "https://de.wikipedia.org/wiki/Kecak"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

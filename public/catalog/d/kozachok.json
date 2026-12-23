@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kozachok",
  "name": "Kozachok",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "UA"
@@ -11,12 +11,19 @@
   "slug": "kozachok",
   "name": "Kozachok",
   "country": "Ukraine",
+  "country_code": "UA",
+  "flag_emoji": "🇺🇦",
   "region": "Dnieper",
+  "family": "folk-circle",
   "era": "Cossack era",
   "tagline": "Fast Cossack squat-kick couple dance",
   "profile": "Fast Cossack squat-kick couple dance — Kozachok (Ukraine, Dnieper). Full sourced 9-field A+ profile in research artifact W9; concise schema stub pending text expansion.",
   "aliases": [
-   "Kozachok"
+   "Kozachok",
+   "Kazachok",
+   "Kozachok Podilskyi",
+   "Vertepny Kozachok",
+   "Cosaque"
   ],
   "related": [
    "flamenco",
@@ -24,11 +31,55 @@
    "sevillanas",
    "ballet"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kozachok",
+   "https://www.wikidata.org/wiki/Q1734834",
+   "https://fr.wikipedia.org/wiki/Kazatchok",
+   "https://pt.wikipedia.org/wiki/Kozatchok",
+   "https://de.wikipedia.org/wiki/Kasatschok",
+   "https://it.wikipedia.org/wiki/Kazačok_(ballo)"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kozachok",
+  "wikidata_qid": "Q1734834",
   "unesco": false,
   "hero_video_youtube_id": "zBOvU22SIQE",
   "image_significance": "Fast Cossack squat-kick couple dance. A representative image shows folk dress and patterned partner or group figures — Dnieper, Ukraine.",
   "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.25,
+  "last_researched_at": "2026-12-23T17:39:28Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Kozachok emerged in the 16th century among the Cossack communities of Ukraine, Belarus, and Southern Russia. Its earliest documented forms are inextricably linked to the Vertep, a traditional itinerant puppet theatre. During these performances, the first act typically depicted the Nativity, while the second act featured secular, humorous stories involving Zaporozhian Cossacks who sang, played the bandura, and danced. This theatrical variant, known as the Vertepny Kozachok or 'Cossack puppet of the Vertep,' established the dance's reputation for expressing a proud and fiery temperament through rhythmic movement.\n\nBy the 17th and 18th centuries, the dance had transcended its folk origins to become a staple of European aristocratic culture. It was performed in the noble courts of France, Hungary, and Poland, often integrated into French ballets. The first known musical arrangement for the lute was composed by the Polish nobleman Kazimierz Stanisław Rudomina-Dusiacki in the 17th century, preserved in the 'Dusiacki-Buch' at the Berlin State Library. In the 19th century, the dance underwent a structural shift; while it began as a linear couple dance, it increasingly adopted circular formations that persist in modern folk interpretations. Its popularity in Western Europe saw a significant resurgence in 1814 following the presence of Russian troops in Paris.\n\nTechnically, the Kozachok is defined by its 2/4 meter and a structure that demands constant acceleration. In Ukrainian tradition, the music is typically set in a minor key, whereas Russian variants often utilize a major key. The dance is a game of imitation and leadership: the female dancer dictates the figures and tempo changes, which the male dancer must replicate. This interaction is often accompanied by a 'pryspivka,' a short and humorous song that enhances the jovial atmosphere. The movement vocabulary for men includes the 'prysiadka' (squat-thrusts) and 'virovochka,' while the woman’s role focuses on leading the linear path and maintaining the rhythmic drive through hand clapping.\n\nIn the 20th century, the dance was standardized by choreographer Vasyl Avramenko, who codified the 'Kozachok Podilskyi' based on regional courtship rituals from Podillia. This version, designed for one to four couples, drew from theatrical repertoires of the late 19th century. Today, the Kozachok remains a vital part of the East Slavic folk canon, represented by numerous regional variants such as the Kuban and Terek versions, which reflect the historical migration and settlement patterns of Ukrainian populations in the Caucasus and Southern Russia.",
+  "album_candidates": [
+   {
+    "title": "Malorossiysky kazatchok",
+    "artist": "Alexander Dargomyzhsky",
+    "source": "https://fr.wikipedia.org/wiki/Kazatchok",
+    "verified": false
+   },
+   {
+    "title": "Dance Suite",
+    "artist": "Anatoly Kolomiietz",
+    "source": "https://pt.wikipedia.org/wiki/Kozatchok",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Folk_dance_Kozachok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Folk_dance_Kozachok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 693,
+    "height": 800,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Илья Репин / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFolk_dance_Kozachok.jpg",
+    "description": "Folk dance Kozachok"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -44,6 +95,237 @@
    "sevillanas",
    "ballet"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Originating in the 16th century with the Cossacks, the dance is rooted in the 'Vertep' itinerant puppet theatre of Ukraine. It moved from folk celebrations to European noble courts in the 17th and 18th centuries, with early lute arrangements appearing in the 'Dusiacki-Buch'. It gained massive popularity in France after 1814.",
+   "how_it_is_danced": "It is a linear couple dance where the woman leads and the man follows, imitating her figures. She signals changes by clapping her hands. The tempo increases constantly throughout the performance. While originally linear, it evolved into a circular formation during the 19th century.",
+   "music_and_instruments": "Performed in 2/4 time, the music is typically in a minor key in Ukraine and a major key in Russia. Traditional accompaniment includes the bandura (a lute-zither) and 'pryspivka' (humorous songs). Notable composers like Tchaikovsky and Dargomyzhsky have created symphonic arrangements.",
+   "costume_and_setting": "Historically associated with the Zaporozhian Cossacks, the dance was performed in both festive village settings and royal courts. In the Vertep theatre, it was performed alongside puppets representing Cossack figures.",
+   "occasions_and_meaning": "The dance serves as a jovial courtship ritual. It represents the 'proud temperament' of the Cossacks and was often the secular, joyful conclusion to religious puppet plays during the 16th and 17th centuries.",
+   "notable_figures": "Kazimierz Stanisław Rudomina-Dusiacki composed the first known lute arrangement in the 17th century. In the 20th century, Vasyl Avramenko standardized the Kozachok Podilskyi variant.",
+   "regional_variants": "Variants include the Kozachok Podilskyi (Podillia), Kuban Kozachok (Krasnodar), and Terek Kozachok (North Caucasus). In the Carpathians, related dances include the Haiduk and Dzhuman.",
+   "lineage": "Derived from the Vertep puppet tradition; closely related to the Hopak but generally smoother and more lyrical. It influenced 18th-century Polish music and French ballet."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Bihunok (running step)",
+    "Dorizhka (pathway step)",
+    "Vykhyliasnyk",
+    "Virovochka (braiding step)",
+    "Prysiadka (squat-thrusts for men)"
+   ],
+   "rhythm": "2/4 time with a constantly increasing tempo (accelerando).",
+   "formation": "Originally linear couples; evolved into circular formations in the 19th century.",
+   "level_notes": "Beginners focus on the rhythmic imitation and hand-clapping signals; advanced dancers incorporate the athletic prysiadka."
+  },
+  "claims": [
+   {
+    "text": "The Kozachok originated with the Cossacks in the 16th century.",
+    "source": "https://en.wikipedia.org/wiki/Kozachok"
+   },
+   {
+    "text": "The woman leads the dance and the man follows her figures.",
+    "source": "https://en.wikipedia.org/wiki/Kozachok"
+   },
+   {
+    "text": "The dance is rooted in the Vertep itinerant puppet theatre.",
+    "source": "https://fr.wikipedia.org/wiki/Kazatchok"
+   },
+   {
+    "text": "The tempo of the dance increases constantly during performance.",
+    "source": "https://pt.wikipedia.org/wiki/Kozatchok"
+   },
+   {
+    "text": "Vasyl Avramenko standardized the Kozachok Podilskyi variant.",
+    "source": "https://en.wikipedia.org/wiki/Kozachok"
+   },
+   {
+    "text": "In the 19th century, the formation changed to a circle.",
+    "source": "https://fr.wikipedia.org/wiki/Kazatchok"
+   },
+   {
+    "text": "The dance is currently practiced and has been revived globally since the 1960s.",
+    "source": "https://fr.wikipedia.org/wiki/Kazatchok"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Folk dance Kozachok.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Folk_dance_Kozachok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Folk_dance_Kozachok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 693,
+    "height": 800,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Илья Репин",
+    "description": "Folk dance Kozachok",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFolk_dance_Kozachok.jpg",
+    "attribution": "Илья Репин / Wikimedia Commons / Public domain"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "Starts moderate, accelerating to very fast",
+   "meter": "2/4",
+   "rhythm_pattern": "Quick-paced, driving eighth notes with increasing intensity",
+   "instruments": [
+    "Bandura",
+    "Lute",
+    "Orchestral strings"
+   ],
+   "vocal_style": "Pryspivka (short, jovial, humorous songs)",
+   "musical_form": "Dance-song (танець-приспівка)",
+   "mood_keywords": [
+    "jovial",
+    "humorous",
+    "energetic",
+    "competitive"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Malorossiysky kazatchok",
+     "artist": "Alexander Dargomyzhsky"
+    },
+    {
+     "title": "3rd Symphony",
+     "artist": "Roman Simovytch"
+    }
+   ],
+   "sound_description": "A driving 2/4 rhythm that begins at a steady pace and relentlessly accelerates. In Ukraine, it is characterized by minor-key melodies played on the bandura, often punctuated by humorous vocal interjections."
+  },
+  "movement_profile": {
+   "posture": "Upright and proud, reflecting the Cossack temperament.",
+   "footwork": "Includes bihunok (running), dorizhka, and the male-specific prysiadka (squatting kicks).",
+   "arms_and_hands": "Arms often crossed over the chest; women use hand-clapping to signal tempo and figure changes.",
+   "hips_and_torso": "Stable torso during rapid footwork; men perform deep knee bends.",
+   "formation_and_space": "Linear couple dance where the woman leads the path; can also be performed in a circle.",
+   "partnering": "Imitative; the man follows the woman's lead and mimics her figures.",
+   "tempo_feel": "Relentless acceleration (accelerando).",
+   "signature_moves": [
+    {
+     "name": "Prysiadka",
+     "description": "A squat-thrust move where the dancer alternates between a deep crouch and extending legs."
+    },
+    {
+     "name": "Virovochka",
+     "description": "A 'braiding' step involving quick crossing of the feet."
+    }
+   ],
+   "levels_and_jumps": "Frequent level changes for men (from standing to squatting); jumps are common in the competitive sections.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid losing synchronization with the increasing tempo; men should avoid improper form during prysiadka to prevent knee strain."
+  },
+  "episode_brief": {
+   "title_hook": "The Puppet's Dance: From Theatre to Throne",
+   "logline": "Discover how a humorous puppet show dance became the favorite of European kings and a test of Cossack endurance.",
+   "beats": [
+    "A 16th-century Vertep puppet stage opens in a snowy Ukrainian village.",
+    "The 'Cossack' puppet begins to dance, mirrored by a real dancer in the crowd.",
+    "The scene shifts to the 17th-century court of France, where nobles attempt the same steps.",
+    "A demonstration of the 'leader-follower' dynamic: the woman claps, the man reacts.",
+    "The music begins to accelerate, showing the physical toll on the male dancer.",
+    "A montage of regional variants: from the snowy Carpathians to the southern Kuban."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "The Signal",
+     "goal": "Master the rhythmic hand-clap and the basic bihunok step.",
+     "drills": [
+      "Clapping on the '1' of a 2/4 beat",
+      "Walking in a line to an accelerating metronome",
+      "The basic bihunok (running step) in place"
+     ]
+    },
+    {
+     "level": "The Mirror",
+     "goal": "Practice the imitative partnership dynamic.",
+     "drills": [
+      "Follow-the-leader walking patterns",
+      "Synchronized dorizhka steps",
+      "Responding to a partner's clap with a change in direction"
+     ]
+    },
+    {
+     "level": "The Cossack Challenge",
+     "goal": "Introduce the athletic prysiadka and virovochka.",
+     "drills": [
+      "Slow-motion squat and kick (prysiadka) for balance",
+      "Rapid virovochka (braiding) footwork",
+      "Full speed acceleration sequence"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The bandura's strings",
+    "Hand-clapping in close-up",
+    "Dust rising from boots during a prysiadka",
+    "The transition from a puppet stage to a ballroom"
+   ],
+   "instructor_persona": "A spirited folk historian who balances the dance's theatrical humor with its athletic demands.",
+   "music_cue": "A solo bandura track that starts at 80 BPM and finishes at 160 BPM."
+  },
+  "connections": [
+   {
+    "name": "Hopak",
+    "relation": "sibling",
+    "note": "Both share Cossack origins and athletic moves like the prysiadka, though Kozachok is more lyrical."
+   },
+   {
+    "name": "Kolomyika",
+    "relation": "variant",
+    "note": "A related dance-song tradition found in the Pokuttia and Halychyna regions."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the hand-clapping signals and upper-body 'virovochka' arm movements while seated.",
+    "standing_version": "Focus on the linear walking steps (dorizhka) without the squatting moves.",
+    "tempo_and_range": "Maintain a constant, moderate tempo rather than accelerating.",
+    "counts": "Standard 1-2 counts without the double-time acceleration.",
+    "avoid": [
+     "Prysiadka (squats)",
+     "Jumps",
+     "Rapid acceleration"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' game where children must mimic the leader's claps and steps.",
+    "duration_minutes": "3",
+    "counts": "Simple 1-2, 1-2 counts.",
+    "avoid": [
+     "Strenuous deep squats",
+     "High-speed turns"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-23T17:39:28Z",
+  "qc_score": 9.25
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
+  "ritual_context": true
  },
  "performances": [
   {
@@ -103,6 +385,15 @@
    }
   }
  ],
- "fingerprint": "823c73def650551f",
- "updated": "2026-11-29"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/kozachok.json"
+ },
+ "fingerprint": "90b605e628e7364f",
+ "updated": "2026-12-23"
 }

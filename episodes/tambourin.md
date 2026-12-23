@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Pulse of Provence
 NARRATION: This is Tambourin. 11th century to present.
-ON SCREEN: Hero video, first 10 seconds (dBlp2_2ysMk)
+ON SCREEN: Hero video, first 10 seconds (sIzqZfeBbZ4)
 ON SCREEN: Title card: Tambourin · France · 11th century to present
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video full screen, 30–45 s (dBlp2_2ysMk)
+ON SCREEN: Hero video full screen, 30–45 s (sIzqZfeBbZ4)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced, signature_moves
@@ -288,7 +288,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'dBlp2_2ysMk', 'checked_by_vision_model': False, 'title': 'Tambourine Dance Pattern - Group A (Praise): Acts Dance'}
+Hero video: {'youtube_id': 'sIzqZfeBbZ4', 'checked_by_vision_model': False, 'title': 'Tambourine 🔥 #bobodancestudio'}
 Images: 3 licensed — Unknown early 1900s / Wikimedia Commons / Public domain (Public domain); Daderot / Wikimedia Commons / Public domain (Public domain); Finoskov / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: The cylindrical drum shape, The three-holed flute, The wooden massette beater
@@ -298,9 +298,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 476 tutorial(s) of the folk-circle family studied · videos studied: 476
+Source: 487 tutorial(s) of the folk-circle family studied · videos studied: 487
 Counting: count the duple meter bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; hop back; un dos; let's go; putar; adelante atrs
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; right left right; hop back; un dos; let's go; putar
 
 Sources (6): https://en.wikipedia.org/wiki/Tambourin; https://www.wikidata.org/wiki/Q19754610; https://fr.wikipedia.org/wiki/Tambourin_provençal; https://archive.org/details/b10024086; https://archive.org/details/birch_122up; https://archive.org/details/classicromanticp01unse

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "zeybek",
  "name": "Zeybek",
- "state": "listed",
+ "state": "not_published",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "TR"
@@ -29,6 +29,10 @@
   "image_significance": "The eagle-armed heroic solo of the efe. A representative image shows a line or row formation, often with canes, swords or flowing veils — Aegean, Turkey.",
   "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "review",
+  "qc_score": 0.0,
+  "last_researched_at": "2026-12-23T17:13:52Z",
+  "pipeline_version": "v3.3",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -40,6 +44,25 @@
    "hora",
    "dabke",
    "sufi-whirling"
+  ]
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "published",
+    "label": "passed every quality gate and the independent judge"
+   },
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
   ]
  },
  "performances": [
@@ -94,6 +117,6 @@
    }
   }
  ],
- "fingerprint": "6e0c1e873aa3b1c1",
- "updated": "2026-12-08"
+ "fingerprint": "49e8359dd88215b3",
+ "updated": "2026-12-23"
 }

@@ -1,0 +1,189 @@
+{
+ "slug": "voladores",
+ "version": 4,
+ "fingerprint": "1aad9d8e4e01b17c",
+ "asked_at": "2026-12-23T19:02:02Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Danza_de_los_Voladores",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Rito_de_los_voladores",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_du_volador",
+   "kind": "encyclopedia",
+   "chars": 3455
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Danza_del_Volador",
+   "kind": "encyclopedia",
+   "chars": 3702
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00175",
+   "kind": "register",
+   "chars": 1356
+  },
+  {
+   "url": "https://doi.org/10.22201/iia.24486221e.2018.1.62641",
+   "kind": "study",
+   "chars": 774,
+   "index": "doaj",
+   "title": "Koujpapataninij. La Danza de los Voladores, el tiempo y el territorio maseual"
+  },
+  {
+   "url": "https://perfilesla.flacso.edu.mx/index.php/perfilesla/article/view/127",
+   "kind": "study",
+   "chars": 1611,
+   "index": "doaj",
+   "title": "Las mujeres que vuelan: género y cambio cultural en Cuetzalan"
+  },
+  {
+   "url": "https://doi.org/10.22201/iia.24486221e.2018.2.63353",
+   "kind": "study",
+   "chars": 1161,
+   "index": "doaj",
+   "title": "Con la Danza de los Voladores en el Tajín vuela el viento “huracánico”"
+  },
+  {
+   "url": "https://doi.org/10.29112/ruae.v10i2.2559",
+   "kind": "study",
+   "chars": 1573,
+   "index": "doaj",
+   "title": "Objetos persona entre los tének de la Huasteca potosina, México"
+  },
+  {
+   "url": "https://doi.org/10.22201/iia.24486221e.2024.58.1.85378",
+   "kind": "study",
+   "chars": 1641,
+   "index": "doaj",
+   "title": "El palo volador: eje cósmico y marcador del espacio-tiempo mítico en la Sierra totonaca de Papantla"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The four flyers circle the central pole 13 times each to complete a total of 52 circuits matching the Aztec calendar round.",
+   "stands_on": "https://en.wikipedia.org/wiki/Danza_de_los_Voladores",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "During the voladores ritual, four young men climb a tall wooden pole cut from the forest with permission from mountain deities.",
+   "stands_on": "https://ich.unesco.org/en/RL/00175",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Instructor Jesús Arroyo Cerón died in 2006 after falling from a pole during the Cumbre Tajín festival.",
+   "stands_on": "https://en.wikipedia.org/wiki/Danza_de_los_Voladores",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Historically, three specific tree species were harvested to construct the ceremonial flying pole.",
+   "stands_on": "https://es.wikipedia.org/wiki/Rito_de_los_voladores",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The traditional Totonac volador hat features floral decorations for fertility and mirrors representing the sun.",
+   "stands_on": "https://en.wikipedia.org/wiki/Danza_de_los_Voladores",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Rito_de_los_voladores",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El traje de los danzantes es igual que en la ceremonia del volador con la variante de que el gorro es más grande porque tiene una estructura circular de papel que representa al arcoíris."
+    }
+   ]
+  },
+  {
+   "text": "In 2000, the Mexican government awarded the National Prize for Sciences and Arts to the Papantla Voladores Union.",
+   "stands_on": "https://es.wikipedia.org/wiki/Rito_de_los_voladores",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Danza de los Voladores remains an active Mesoamerican ritual performed in isolated regions across Mexico.",
+   "stands_on": "https://en.wikipedia.org/wiki/Danza_de_los_Voladores",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 7,
+  "same": 0,
+  "otherwise": 1,
+  "part": 4,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Rito_de_los_voladores",
+   "quote": "En marzo 2006, aged 70, he fell from a pole during the Cumbre Tajín celebrations and died.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Rito_de_los_voladores",
+   "quote": "cada danzante volador salta al vacío, sujetado por la cintura, boca abajo y afianzándose con las piernas y gira 13 veces cada uno de ellos silmulando descender por los 13 cielos del dios sol , que multiplicado por los cuatro voladores da el",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Danza_del_Volador",
+   "quote": "Der ausgesuchte Baumstamm musste mindestens 25 m hoch und die Seillänge genau abgemessen sein, damit die Voladores exakt 13 Umkreisungen des Stammes erreichen, welche multipliziert mit den vier Tänzern einen Zeitraum von 52 Jahren, d. h. ei",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Rito_de_los_voladores",
+   "quote": "La ceremonia comienza con la selección y tala de un árbol alto, de entre 18 y 40 metros, conocido como \"palo volador\" Antes de cortarlo, se realiza una ceremonia en la que se pide perdón al dios de la montaña, mostrando respeto por la natur",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Danza_de_los_Voladores",
+   "quote": "The tallest tree in the nearby forest is cut down, with the permission of the mountain god, stripped of branches and dragged to the village.",
+   "why": "no"
+  },
+  {
+   "statement": 6,
+   "source": "https://es.wikipedia.org/wiki/Rito_de_los_voladores",
+   "quote": "El rito de los voladores continúa siendo una tradición viva y relevante en la cultura mexicana.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 5,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 2,
-  "one_witness": 4,
-  "missing": 23
+  "one_witness": 8,
+  "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -30,7 +30,11 @@
    ]
   },
   "described": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "A fast percussive soundscape featuring xylophone (mbila) and drum (swigubu) instrumentation, sharp whistle bursts, hand clapping, and female call-and-response singing or electronic Tsonga disco beats.",
+   "witnesses": [
+    "the dance's research"
+   ]
   }
  },
  "time": {
@@ -89,10 +93,24 @@
  },
  "sound": {
   "instruments": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "mbila",
+    "swigubu",
+    "whistles",
+    "hand clapping"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
   },
   "voice": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Call-and-response singing",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "key_and_mode": {
    "state": "missing"
@@ -106,7 +124,11 @@
  },
  "form": {
   "form": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Call-and-response vocal structure accompanied by rhythmic percussive instrumentation.",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "length": {
    "state": "missing"
@@ -175,5 +197,5 @@
   "the_tradition_is_named": "South Africa, Tsonga (Limpopo & Mpumalanga)",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-20"
+ "updated": "2026-12-23"
 }

@@ -1,13 +1,63 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Initially crossed to represent the number one; later opened with right hand to heaven and left hand to earth.",
+      "difficulty": "advanced",
+      "footwork": "Rotation on the ball of the left foot; right foot provides 360-degree impetus steps.",
+      "formation_and_space": "Dervishes move in repetitive circles, symbolically imitating planets orbiting the sun.",
+      "hips_and_torso": "Continuous rotation around a central radical axis.",
+      "levels_and_jumps": "Ground-level rotation; no jumps described.",
+      "partnering": "None; individual meditation within a group setting.",
+      "posture": "Head tilted approximately 25 degrees; arms open with right palm up and left palm down.",
+      "signature_moves": [
+        {
+          "description": "Spinning on the left foot while the right foot provides the driving force.",
+          "name": "Sema rotation"
+        }
+      ],
+      "tempo_feel": "Sustained, high-speed rotation (up to 60 RPM).",
+      "what_to_avoid": "Avoid sudden head movements; maintain optical fixation to prevent nausea."
+    },
+    "music_profile": {
+      "instruments": [
+        "Ney",
+        "Naghara (drum)",
+        "Bells",
+        "Shehnai"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "meditative",
+        "ecstatic",
+        "devotional",
+        "spiritual"
+      ],
+      "musical_form": "Begins with a hymn, followed by instrumental sections that increase in tempo",
+      "reference_recordings": [],
+      "rhythm_pattern": "Repetitive circles, often starting with a slow hymn and ending with short enthusiastic songs",
+      "sound_description": "The music begins with a solemn hymn in honor of the Prophet, transitioning into repetitive, rhythmic patterns that accelerate to support the dervish's trance-like state.",
+      "tempo_bpm": "Accelerating from slow to high velocity",
+      "vocal_style": "Devotional recitation and hymns (na't-i sharif)"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Individual rotation while moving in a collective circle",
+      "level_notes": "Requires specialized training for the inner ear to manage prolonged rotation.",
+      "rhythm": "Repetitive, accelerating beats"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "dda66f699cddfb0edda0f226edc909ff6d6a4939deb8ce8075ab6da2acc92fce",
+  "fingerprint": "f278af92b59d9789ce5c1cc5b709018c46fd18780db2f2afb54c13bcd373516e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +65,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific musical time signatures used in the different stages of the Mevlevi Sema? Evidence needed: https://en.wikipedia.org/wiki/Sufi_whirling"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +83,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How does the footwork change as the tempo increases from the initial greeting to the full rotation? Evidence needed: https://en.wikipedia.org/wiki/Sufi_whirling"
     ]
   },
   "id": "atlas:sufi-whirling",
@@ -45,8 +95,27 @@
   ],
   "music_options": [],
   "name": "Sufi Whirling",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "3d4f8e62f4f727a4",
+      "next_evidence": "https://en.wikipedia.org/wiki/Sufi_whirling",
+      "question": "What are the specific musical time signatures used in the different stages of the Mevlevi Sema?",
+      "source": "https://en.wikipedia.org/wiki/Sufi_whirling",
+      "status": "candidate_unreviewed",
+      "why_needed": "To allow a composer to accurately recreate the rhythmic structure of the ceremony."
+    },
+    {
+      "domain": "video",
+      "id": "c12ad7c0b1e797a1",
+      "next_evidence": "https://en.wikipedia.org/wiki/Sufi_whirling",
+      "question": "How does the footwork change as the tempo increases from the initial greeting to the full rotation?",
+      "source": "https://en.wikipedia.org/wiki/Sufi_whirling",
+      "status": "candidate_unreviewed",
+      "why_needed": "The text describes the 360-degree step but not the acceleration mechanics."
+    }
+  ],
+  "research_file": "research_results/sufi-whirling.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +127,8 @@
   "slug": "sufi-whirling",
   "sources": [
     "https://en.wikipedia.org/wiki/Sufi_whirling",
-    "Source: Sufi whirling on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Sufi_whirling"
+    "https://www.wikidata.org/wiki/Q4120716",
+    "https://it.wikipedia.org/wiki/Derviscio_rotante"
   ],
   "state": "teaching_withheld",
   "video_evidence": []

@@ -1,0 +1,117 @@
+{
+ "slug": "bird-dance",
+ "version": 4,
+ "fingerprint": "06744276f72cf2ca",
+ "asked_at": "2026-12-23T19:02:28Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Chicken_Dance",
+   "kind": "encyclopedia",
+   "chars": 6575
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/El_baile_de_los_pajaritos",
+   "kind": "encyclopedia",
+   "chars": 3354
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/La_Danse_des_canards",
+   "kind": "encyclopedia",
+   "chars": 3637
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Baile_dos_Passarinhos",
+   "kind": "encyclopedia",
+   "chars": 1759
+  },
+  {
+   "url": "https://archive.org/details/yumanyaquimusic00dens",
+   "kind": "book",
+   "chars": 4396
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The dancers were young women, from one to five in number, standing in a row facing the singers.",
+   "stands_on": "https://archive.org/details/yumanyaquimusic00dens",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Bird dance lasted all night, and the songs were in regular sequence.",
+   "stands_on": "https://archive.org/details/yumanyaquimusic00dens",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Songs performed in the early portion of the night were begun softly and gradually increased in volume.",
+   "stands_on": "https://archive.org/details/yumanyaquimusic00dens",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The lead singer and each of his helpers had a gourd rattle.",
+   "stands_on": "https://archive.org/details/yumanyaquimusic00dens",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Cocopa songs of the Bird dance were learned by the singer when he was a 'helper'.",
+   "stands_on": "https://archive.org/details/yumanyaquimusic00dens",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 2,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://en.wikipedia.org/wiki/Chicken_Dance",
+   "quote": "A 1981 video from Top Of The Pops shows bird-costumed dancers miming as instrumentalists while the recording plays and young people dance on stage.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://en.wikipedia.org/wiki/Chicken_Dance",
+   "quote": "The \"Chicken Dance\" (known originally in German as  \"Der Ententanz\" (The Duck Dance), also known as \"The Birdie Song\") is an oom-pah song from 1957.",
+   "why": "no"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Chicken_Dance",
+   "quote": "A 1981 video from Top Of The Pops shows bird-costumed dancers miming as instrumentalists while the recording plays and young people dance on stage.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

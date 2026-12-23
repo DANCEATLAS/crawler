@@ -1,13 +1,77 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Performed by groups of men, women, or mixed gender groups forming a line or circle while holding hands.",
+          "source": "https://en.wikipedia.org/wiki/Horon"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Holding hands in line or circle; swinging arms up and down synchronously",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Straight line or semicircle/circle, moving forward and backward, drawing close together",
+      "hips_and_torso": "Trembling of the entire body with fast shoulder shimmy (tremoulo)",
+      "levels_and_jumps": "Includes sudden squats and upright standing work; jumps not described in sources",
+      "partnering": "Group line/circle formation holding hands",
+      "posture": "Upright line formation transitioning to close-packed posture during rapid leg work",
+      "signature_moves": [
+        {
+          "description": "Fast shoulder shimmy and full body trembling",
+          "name": "Tremoulo"
+        },
+        {
+          "description": "Arms swinging up and down synchronously while linked in line",
+          "name": "Synchronized Arm Swing"
+        },
+        {
+          "description": "Abrupt dropping into a squat position during line progression",
+          "name": "Sudden Squat"
+        }
+      ],
+      "tempo_feel": "Continuously accelerating from slow initial steps to intense rapid speed",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "kemençe",
+        "tulum",
+        "davul",
+        "zurna",
+        "clarinet"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "intense",
+        "fast",
+        "driving"
+      ],
+      "musical_form": "Continuous acceleration driving dance intensity",
+      "reference_recordings": [],
+      "rhythm_pattern": "Accelerating tempo played continuously faster by the musician",
+      "sound_description": "A driving, rapidly accelerating sound led by the rhythmic bowing of the three-stringed kemençe or the drone of the tulum bagpipe, accompanied by drum or wind instruments.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Instrumental or accompanied by türkü (chanted/singing poetry)"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Line or circle holding hands",
+      "level_notes": "Requires high speed, agility, and shoulder tremor control",
+      "rhythm": "Accelerating meter accompanied by kemençe, tulum, or davul-zurna"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ebed4073d3427c830a4e91771449709197eb1befbac24742aa8704372df6d363",
+  "fingerprint": "813d2010620798500ac1d806d61f4b1843478e10aa68479d5b538a9b6a31fa15",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +79,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +97,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific step patterns and counts executed by the feet during the fast phase of Horon? Evidence needed: Video documentation or instructional field guides detailing footwork mechanics of regional Horon variants."
     ]
   },
   "id": "atlas:horon",
@@ -45,7 +109,17 @@
   ],
   "music_options": [],
   "name": "Horon",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "68377b44fa9393f5",
+      "next_evidence": "Video documentation or instructional field guides detailing footwork mechanics of regional Horon variants.",
+      "question": "What are the specific step patterns and counts executed by the feet during the fast phase of Horon?",
+      "source": "https://en.wikipedia.org/wiki/Horon",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork details are not described in sources, preventing the creation of step-by-step instruction ladders or digital breakdown."
+    }
+  ],
   "research_file": "research_results/horon.json",
   "runtime_active": false,
   "scope": {
@@ -56,7 +130,11 @@
     "session_modes": []
   },
   "slug": "horon",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Horon",
+    "https://www.wikidata.org/wiki/Q3567511",
+    "https://de.wikipedia.org/wiki/Horon_(Tanz)"
+  ],
   "state": "researching",
   "video_evidence": []
 }

@@ -2,18 +2,21 @@
  "contract": "da_music_card_v1",
  "slug": "currulao",
  "name": "Currulao",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 4,
-  "missing": 25
+  "one_witness": 8,
+  "missing": 21
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "one witness",
+   "value": "Currulao",
+   "witnesses": [
+    "one catalogue"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -45,7 +48,13 @@
    "state": "missing"
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher 6ta Bienal Internacional de Danza de Cali Cali, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "missing"
@@ -54,7 +63,30 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Paso 1",
+     "counts": "1-2-3",
+     "teacher": "6ta Bienal Internacional de Danza de Cali Cali",
+     "lesson": "RSvawKDFCsI"
+    },
+    {
+     "step": "Paso 1 - Variante",
+     "counts": "1-2-3",
+     "teacher": "6ta Bienal Internacional de Danza de Cali Cali",
+     "lesson": "RSvawKDFCsI"
+    },
+    {
+     "step": "Zapateo",
+     "counts": "1-2-3",
+     "teacher": "6ta Bienal Internacional de Danza de Cali Cali",
+     "lesson": "RSvawKDFCsI"
+    }
+   ],
+   "witnesses": [
+    "the teacher 6ta Bienal Internacional de Danza de Cali Cali, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -113,7 +145,24 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "1-2-3",
+     "teachers": 1
+    },
+    {
+     "call": "derecho, izquierdo",
+     "teachers": 1
+    },
+    {
+     "call": "left, right, left",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -137,5 +186,5 @@
   "the_tradition_is_named": "Colombia & Ecuador, Pacific coast / Esmeraldas",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }

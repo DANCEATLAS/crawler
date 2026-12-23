@@ -316,6 +316,16 @@
     ]
    },
    {
+    "slug": "sandungueo",
+    "name": "Sandungueo",
+    "ready": false,
+    "why": [
+     "one influenced the other",
+     "same region",
+     "same meter"
+    ]
+   },
+   {
     "slug": "reggaeton",
     "name": "Reggaeton",
     "ready": false,
@@ -341,14 +351,6 @@
     "why": [
      "one influenced the other",
      "shared instruments: drum machine, synthesizer"
-    ]
-   },
-   {
-    "slug": "hip-hop",
-    "name": "Hip Hop Dance",
-    "ready": false,
-    "why": [
-     "listed as related on Dancehall's page"
     ]
    }
   ]
@@ -421,11 +423,15 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson"
     ],
+    "in_their_words": {
+     "first": "Bounce",
+     "second": "bouncing"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -474,13 +480,13 @@
   },
   "counts": {
    "held": 1,
-   "general": 0,
+   "general": 1,
    "otherwise": 0,
    "read": 1,
-   "not_compared": 2,
+   "not_compared": 1,
    "one": 8
   }
  },
  "more": "d/dancehall-jamaica.json",
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }

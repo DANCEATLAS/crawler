@@ -1,0 +1,155 @@
+{
+ "slug": "nestinarstvo",
+ "version": 4,
+ "fingerprint": "8063669b30673fa6",
+ "asked_at": "2026-12-23T18:58:25Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Anastenaria",
+   "kind": "encyclopedia",
+   "chars": 5006
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Nestinarstvo",
+   "kind": "encyclopedia",
+   "chars": 5848
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Nestinarstvo",
+   "kind": "encyclopedia",
+   "chars": 2037
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Nestinarstwo",
+   "kind": "encyclopedia",
+   "chars": 2503
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Nestinari",
+   "kind": "encyclopedia",
+   "chars": 3485
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00191",
+   "kind": "register",
+   "chars": 1353
+  },
+  {
+   "url": "https://hal.science/hal-05705929v1",
+   "kind": "study",
+   "chars": 2158,
+   "index": "hal",
+   "title": "Making Space and Time: Circular Movement and Spatial Experience in the Anastenaria Ritual"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The fire-dancing rite is celebrated as the climax of the annual Panagyr ritual on the feast days of Saints Constantine and Helena.",
+   "stands_on": "https://ich.unesco.org/en/RL/00191",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is a traditional barefoot firewalking ritual accompanied by ecstatic dance found in northern Greece and southern Bulgaria.",
+   "stands_on": "https://en.wikipedia.org/wiki/Anastenaria",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Each community maintains a shrine called the konaki where holy icons are kept.",
+   "stands_on": "https://en.wikipedia.org/wiki/Anastenaria",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The festival in the Strandzha mountains takes place annually from May 21 to 23.",
+   "stands_on": "https://de.wikipedia.org/wiki/Nestinarstwo",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://ich.unesco.org/en/RL/00191",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "The Nestinarstvo fire-dancing rite is the climax of the annual Panagyr ritual on the feast days of Saints Constantine and Helena (3 and 4 June) in the village of Bulgari"
+    }
+   ]
+  },
+  {
+   "text": "The ritual blends Eastern Orthodox beliefs with older pagan traditions of the Strandzha region.",
+   "stands_on": "https://es.wikipedia.org/wiki/Nestinarstvo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The climax ember dance is accompanied by the sound of the sacred drum.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Nestinarstvo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Nestinarstvo survives today in Bulgari, a small village of only one hundred persons.",
+   "stands_on": "https://ich.unesco.org/en/RL/00191",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Anastenaria",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "The rituals survive in more authentic form in five villages of northern Greece: Ayia Eleni, Langadas, Meliki, Mavrolefki, and Kerkini; and in six Bulgarian villages in the Strandzha Mountains: Balgari, Gramatikovo, Slivarovo, Kondolovo, Kosti, and Brodilovo."
+    }
+   ]
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 0,
+  "otherwise": 2,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Nestinarstvo",
+   "quote": "Por lo general, se practica en la plaza principal del pueblo frente a toda la población el día de los santos Constantino y Elena (la noche del 3 al 4 de junio) o el día del santo patrón del pueblo.",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://hal.science/hal-05705929v1",
+   "quote": "Mainly taking place on the saints’ feast day (21 May in Greece and 3 June in Bulgaria)",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Anastenaria",
+   "quote": "The Bulgarian and Greek villages perform a unique annual ritual cycle, which begins on May 21 and ends on May 23 every year.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 1,
+  "eric": 0
+ }
+}

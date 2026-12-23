@@ -1,0 +1,146 @@
+{
+ "slug": "cheoyongmu",
+ "version": 4,
+ "fingerprint": "40d18a436117f982",
+ "asked_at": "2026-12-23T19:02:32Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Cheoyongmu",
+   "kind": "encyclopedia",
+   "chars": 2206
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Cheoyongmu",
+   "kind": "encyclopedia",
+   "chars": 2518
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Cheoyongmu",
+   "kind": "encyclopedia",
+   "chars": 2208
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00189",
+   "kind": "register",
+   "chars": 1301
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Cheoyongmu is a Korean mask dance based on the legend of Cheoyong.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cheoyongmu",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Cheoyongmu",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Cheoyongmu ( coreano: 처용무  ) é uma dança coreana com máscaras baseada na lenda de Cheoyong (처용, 處容), um filho do Rei Dragão do Mar do Japão ."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is the oldest surviving Korean court dance created during the Unified Silla period.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cheoyongmu",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Cheoyongmu",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "É também a mais antiga dança da corte coreana criada durante o período Silla Unificado que existe aos dias de hoje ."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is always performed by five dancers, with noteworthy costumes and masks.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cheoyongmu",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Cheoyongmu",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "A dança é sempre executada por cinco dançarinos, e os seus trajes e máscaras são dignos de destaque."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Le cheoyongmu is a court dance that is represented on stage during contemporary times.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Cheoyongmu",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Cheoyongmu is a court dance today performed on stage but formerly used to dispel evil spirits.",
+   "stands_on": "https://ich.unesco.org/en/RL/00189",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Cheoyongmu",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Ancienne danse de Cour, qui est pratiquée sur scène à l'époque contemporaine, elle était empreinte d'une valeur rituelle : elle chassait les mauvais esprits."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers wear light wine-colored masks with white teeth, tin earrings, and lead bead necklaces.",
+   "stands_on": "https://ich.unesco.org/en/RL/00189",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 4,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://ich.unesco.org/en/RL/00189",
+   "quote": "the dance is performed by five men clad in white, blue, black, red and yellow to represent the four cardinal directions and the centre.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://ich.unesco.org/en/RL/00189",
+   "quote": "Cheoyongmu is a court dance today performed on stage but formerly used to dispel evil spirits and pray for tranquillity at royal banquets or during exorcism rites on New Year’s Eve to promote good fortune.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://fr.wikipedia.org/wiki/Cheoyongmu",
+   "quote": "Leurs costumes se composent en outre de colliers de plomb, de boucles d'oreilles en étain, de masques aux dents blanches qui évoquent un caractère divin",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

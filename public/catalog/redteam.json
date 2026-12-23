@@ -1,28 +1,28 @@
 {
  "contract": "da_redteam_v1",
  "what_this_is": "The red team's nightly hunt for what nobody has named. Each night one chair (someone who would see what we do not) is seated before one part of the vision, shown what the library holds there and the gaps already known, and asked by two different free models what is missing. What a chair names is a candidate: it is not believed until a working session confirms it with a figure and enters it in the register (VULNERABILITIES.md). Nothing here reaches a learner.",
- "nights": 11,
+ "nights": 12,
  "tonight": {
   "sat": true,
-  "chair": "competitive_dancer",
-  "who": "a competitive dancer who wants to be corrected precisely, not praised",
-  "part": "body_and_eyes",
+  "chair": "teacher_of_thirty_years",
+  "who": "a dance teacher of thirty years who has seen every way a beginner fails and leaves",
+  "part": "ground",
   "models": [
    "gemini-3.5-flash-lite",
    "gemini-3.1-flash-lite"
   ],
-  "named": 6,
-  "new": 6,
+  "named": 9,
+  "new": 9,
   "named_again": 0,
   "said_again_what_is_known": 0
  },
  "next": {
-  "chair": "teacher_of_thirty_years",
-  "part": "ground"
+  "chair": "glasses_engineer",
+  "part": "mentor"
  },
  "candidates": {
-  "named_so_far": 55,
-  "waiting_for_a_judgement": 22,
+  "named_so_far": 64,
+  "waiting_for_a_judgement": 31,
   "confirmed": 13,
   "already_known": 17,
   "dismissed": 3,
@@ -315,6 +315,123 @@
    "models": [
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "id": "R56",
+   "what": "The threshold of failure where a beginner quietly stops trying and walks away forever without complaining.",
+   "why": "Without knowing the exact moment a learner feels stupid and quits, the mentor will keep teaching while the room empties.",
+   "fill": "Interviews with thirty adult beginners after their very first failed class.",
+   "count": "30 recorded quitting points.",
+   "chairs": [
+    "teacher_of_thirty_years"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  {
+   "id": "R57",
+   "what": "The exact physical sign of panic in an adult beginner's face and shoulders.",
+   "why": "The mentor will push a frozen, terrified beginner into a second spin because it cannot see that the person has stopped breathing.",
+   "fill": "Observation notes from thirty years of live studio teaching under beginner stress.",
+   "count": "12 physical markers of hidden panic.",
+   "chairs": [
+    "teacher_of_thirty_years"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  {
+   "id": "R58",
+   "what": "The precise difference in wording between a beginner who does not understand and one who is angry.",
+   "why": "The mentor will reply with more technical steps when the learner actually needs reassurance and a slower voice.",
+   "fill": "Transcripts of studio corrections that successfully kept a frustrated student from leaving.",
+   "count": "50 pairs of failed vs saved interactions.",
+   "chairs": [
+    "teacher_of_thirty_years"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  {
+   "id": "R59",
+   "what": "The physical limit of shame in front of a mirror or a lens.",
+   "why": "A learner alone with glasses will close the app forever if forced to look at their uncoordinated reflection too early.",
+   "fill": "A strict rule limiting mirror-mode display during the first three sessions of any partner dance.",
+   "count": "1 rule of initial blindness.",
+   "chairs": [
+    "teacher_of_thirty_years"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  {
+   "id": "R60",
+   "what": "The exact second a beginner's feet begin to hurt without them noticing yet.",
+   "why": "The mentor will drive a lesson past the point of physical exhaustion because the user has no pain vocabulary.",
+   "fill": "Foot-pressure and posture collapse patterns gathered from tired evening classes.",
+   "count": "5 posture collapse indicators.",
+   "chairs": [
+    "teacher_of_thirty_years"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  {
+   "id": "R61",
+   "what": "The rule for when to stop teaching steps and just let the person sway to the music.",
+   "why": "Rigid technical correction destroys the joy of a beginner who only wanted to feel the rhythm for once in their life.",
+   "fill": "Studio logs of when a lesson plan was thrown away to save the student's mood.",
+   "count": "1 threshold of joy over correctness.",
+   "chairs": [
+    "teacher_of_thirty_years"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  {
+   "id": "R62",
+   "what": "The metabolic energy expenditure profile for each dance style",
+   "why": "The mentor may push a learner beyond their physical capacity, causing injury or abandonment, because it lacks baseline cardiovascular or muscular load data.",
+   "fill": "A MET (Metabolic Equivalent of Task) value assigned to each dance based on its duration and intensity level.",
+   "count": "1890 metabolic profiles",
+   "chairs": [
+    "teacher_of_thirty_years"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R63",
+   "what": "The haptic feedback vocabulary for non-visual instruction",
+   "why": "The mentor lacks a standard for translating movement cues into physical sensation, leaving blind or visually impaired learners without a path to learn.",
+   "fill": "A standardized library of haptic patterns mapped to specific movement vectors.",
+   "count": "1 universal haptic map",
+   "chairs": [
+    "teacher_of_thirty_years"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R64",
+   "what": "The 'Exit-Velocity' pedagogical threshold",
+   "why": "Beginners quit when they feel they have failed to reach a 'good enough' level; the system lacks a metric to identify when to simplify instruction.",
+   "fill": "A dropout-prevention algorithm measuring learner frustration via engagement speed and session duration.",
+   "count": "1 dropout threshold metric",
+   "chairs": [
+    "teacher_of_thirty_years"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "the_team_measures_itself": {
@@ -417,39 +534,36 @@
     "waiting": 6,
     "sat": 1,
     "to_replace": false
+   },
+   "teacher_of_thirty_years": {
+    "named": 9,
+    "confirmed": 0,
+    "already_known": 0,
+    "dismissed": 0,
+    "waiting": 9,
+    "sat": 1,
+    "to_replace": false
    }
   },
   "models": {
    "gemini-3.5-flash-lite": {
-    "named": 20,
+    "named": 26,
     "confirmed": 4,
     "already_known": 6,
     "dismissed": 2,
-    "waiting": 8
+    "waiting": 14
    },
    "gemini-3.1-flash-lite": {
-    "named": 35,
+    "named": 38,
     "confirmed": 9,
     "already_known": 11,
     "dismissed": 1,
-    "waiting": 14
+    "waiting": 17
    }
   },
   "chairs_to_replace": []
  },
  "chairs_named_as_missing": [
-  {
-   "by": "older_beginner",
-   "model": "gemini-3.5-flash-lite",
-   "on": "2026-12-16",
-   "who": "A physical therapist specializing in geriatric joint replacements"
-  },
-  {
-   "by": "older_beginner",
-   "model": "gemini-3.1-flash-lite",
-   "on": "2026-12-16",
-   "who": "A geriatric physical therapist specializing in home-safety modifications."
-  },
   {
    "by": "wheelchair_dancer",
    "model": "gemini-3.1-flash-lite",
@@ -509,6 +623,18 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-22",
    "who": "A biomechanics engineer specializing in human-computer interaction and motion capture."
+  },
+  {
+   "by": "teacher_of_thirty_years",
+   "model": "gemini-3.5-flash-lite",
+   "on": "2026-12-23",
+   "who": "A veteran studio receptionist who knows why people never came back for week two."
+  },
+  {
+   "by": "teacher_of_thirty_years",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-23",
+   "who": "A sports medicine physiotherapist specializing in dance biomechanics."
   }
  ],
  "said_to_be_wrong": [
@@ -523,7 +649,13 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-21",
    "says": "The list of 'what a child can do' assumes developmental capability is a static fact rather than a cultural interpretation that varies by region."
+  },
+  {
+   "chair": "teacher_of_thirty_years",
+   "model": "gemini-3.5-flash-lite",
+   "on": "2026-12-23",
+   "says": "B2: 'No figure can dance these dances' assumes motion is a solved math problem. The failure is not the avatar; it is that no machine knows how a human forgives their own clumsiness."
   }
  ],
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }

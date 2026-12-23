@@ -34,6 +34,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Serra_(dance)",
   "wikidata_qid": "Q3564398",
   "unesco": false,
+  "hero_video_youtube_id": "vwJCzPxhsjQ",
+  "video_stack": [
+   {
+    "youtube_id": "vwJCzPxhsjQ",
+    "role": "hero",
+    "title": "Πυρρίχιος χορός Σέρρα   Serra Pontian Dance",
+    "channel": "Konstantine",
+    "hd": true
+   },
+   {
+    "youtube_id": "forppAs5nGg",
+    "role": "rendition",
+    "title": "Eric Serra RXRA & Inva Mula 15/10/2015 Le Grand Rex Paris Le 5ème élément The Diva Dance",
+    "channel": "bernard dumas",
+    "hd": true
+   },
+   {
+    "youtube_id": "2AYrLtLW5bU",
+    "role": "rendition",
+    "title": "Pyrrhichios Serra Pontic Dance",
+    "channel": "Penelope Eleni",
+    "hd": true
+   },
+   {
+    "youtube_id": "vJbzez0uJIM",
+    "role": "rendition",
+    "title": "Pontian \"Serra\" Pyrrhic Dance, Athens 2004 Summer Olympics Closing Ceremony",
+    "channel": "The Pappas Post",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -70,6 +101,12 @@
   "tradition_status": "living",
   "teaching_held": {
    "why": "family"
+  },
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-23T18:07:26Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "atsiapat",
@@ -208,16 +245,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ]
  },
@@ -226,11 +259,11 @@
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/serra.json"
  },
- "fingerprint": "29c10ce5b750bf00",
+ "fingerprint": "86c55940defeaea6",
  "updated": "2026-12-23"
 }

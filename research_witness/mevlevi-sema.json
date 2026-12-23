@@ -1,0 +1,103 @@
+{
+ "slug": "mevlevi-sema",
+ "version": 4,
+ "fingerprint": "9eb23b461cbe9608",
+ "asked_at": "2026-12-23T18:58:11Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Mevlevi_Order",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00100",
+   "kind": "register",
+   "chars": 2033
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Mevlevi Order was founded by followers of 13th-century Persian poet Rumi in Konya.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mevlevi_Order",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 2005 UNESCO confirmed the Mevlevi Sema Ceremony as a Masterpiece of Intangible Heritage.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mevlevi_Order",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://ich.unesco.org/en/RL/00100",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "Mevlevi Sema ceremony \"TR\" 2008 Representative List"
+    }
+   ]
+  },
+  {
+   "text": "Semazens turn counter-clockwise on their left foot while using the right foot for propulsion.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mevlevi_Order",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The right palm points upward to receive grace while the left palm points downward.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mevlevi_Order",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Sufism and dervish lodges were banned in Turkey in September 1925 under the republic.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mevlevi_Order",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Traditional ayin music features at least one singer, a ney player, a kettledrummer, and a cymbal player.",
+   "stands_on": "https://ich.unesco.org/en/RL/00100",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 1,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://ich.unesco.org/en/RL/00100",
+   "quote": "As a result of secularization policies, all mevlevihane were closed in 1925.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

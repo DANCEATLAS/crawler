@@ -174,9 +174,9 @@
     ]
    },
    {
-    "slug": "cachucha-spain",
-    "name": "Cachucha",
-    "ready": false,
+    "slug": "jota-aragonesa",
+    "name": "Jota Aragonesa",
+    "ready": true,
     "why": [
      "siblings: they grew from one root",
      "same country",
@@ -184,9 +184,9 @@
     ]
    },
    {
-    "slug": "jota-aragonesa",
-    "name": "Jota Aragonesa",
-    "ready": true,
+    "slug": "cachucha-spain",
+    "name": "Cachucha",
+    "ready": false,
     "why": [
      "siblings: they grew from one root",
      "same country",
@@ -250,7 +250,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -260,42 +260,54 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Couples facing each other",
+     "second": "facing each other"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "otherwise",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Non-contact",
+     "second": "close proximity"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright",
+     "second": "upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson",
@@ -349,14 +361,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
-   "otherwise": 0,
-   "read": 1,
-   "not_compared": 9,
+   "held": 1,
+   "general": 1,
+   "otherwise": 1,
+   "read": 5,
+   "not_compared": 2,
    "one": 3
   }
  },
  "more": "d/fandango.json",
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }

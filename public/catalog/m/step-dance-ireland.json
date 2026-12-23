@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 9,
-  "missing": 20
+  "one_witness": 10,
+  "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -50,11 +50,11 @@
   },
   "counted": {
    "state": "one witness",
-   "value": "teachers count it aloud to two, four or eight",
+   "value": "teachers count it aloud to three or six",
    "witnesses": [
     "the teacher Howcast, in a filmed lesson"
    ],
-   "count": 4,
+   "count": 3,
    "say_otherwise": 0
   },
   "rhythm_cell": {
@@ -70,6 +70,12 @@
   "where_the_steps_land": {
    "state": "one witness",
    "value": [
+    {
+     "step": "Rock move",
+     "counts": "and-1-and-2-and-3",
+     "teacher": "Howcast",
+     "lesson": "KV4ZH0meh10"
+    },
     {
      "step": "skips",
      "counts": "1-2-3 / 2-2-3 / 3-2-3",
@@ -149,7 +155,20 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "front-back-front",
+     "teachers": 1
+    },
+    {
+     "call": "rocking front-back-front",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -173,5 +192,5 @@
   "the_tradition_is_named": "Ireland, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }

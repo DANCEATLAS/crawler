@@ -304,9 +304,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 476 tutorial(s) of the folk-circle family studied · videos studied: 476
+Source: 487 tutorial(s) of the folk-circle family studied · videos studied: 487
 Counting: count the measured compás bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; hop back; un dos; let's go; putar; adelante atrs
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; right left right; hop back; un dos; let's go; putar
 
 Sources (7): https://en.wikipedia.org/wiki/Taranto_(flamenco_style); https://www.wikidata.org/wiki/Q3981078; https://es.wikipedia.org/wiki/Taranto_(música); https://it.wikipedia.org/wiki/Taranto_(flamenco); https://archive.org/details/NPDP19401217; https://archive.org/details/NPDP19401115; https://archive.org/details/NPSH19401117

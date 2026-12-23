@@ -1,13 +1,100 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Strenuous deep squats",
+          "High-speed turns"
+        ],
+        "counts": "Simple 1-2, 1-2 counts.",
+        "duration_minutes": "3",
+        "game_version": "A 'follow the leader' game where children must mimic the leader's claps and steps."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Prysiadka (squats)",
+          "Jumps",
+          "Rapid acceleration"
+        ],
+        "counts": "Standard 1-2 counts without the double-time acceleration.",
+        "seated_version": "Perform the hand-clapping signals and upper-body 'virovochka' arm movements while seated.",
+        "standing_version": "Focus on the linear walking steps (dorizhka) without the squatting moves.",
+        "tempo_and_range": "Maintain a constant, moderate tempo rather than accelerating."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms often crossed over the chest; women use hand-clapping to signal tempo and figure changes.",
+      "difficulty": "intermediate",
+      "footwork": "Includes bihunok (running), dorizhka, and the male-specific prysiadka (squatting kicks).",
+      "formation_and_space": "Linear couple dance where the woman leads the path; can also be performed in a circle.",
+      "hips_and_torso": "Stable torso during rapid footwork; men perform deep knee bends.",
+      "levels_and_jumps": "Frequent level changes for men (from standing to squatting); jumps are common in the competitive sections.",
+      "partnering": "Imitative; the man follows the woman's lead and mimics her figures.",
+      "posture": "Upright and proud, reflecting the Cossack temperament.",
+      "signature_moves": [
+        {
+          "description": "A squat-thrust move where the dancer alternates between a deep crouch and extending legs.",
+          "name": "Prysiadka"
+        },
+        {
+          "description": "A 'braiding' step involving quick crossing of the feet.",
+          "name": "Virovochka"
+        }
+      ],
+      "tempo_feel": "Relentless acceleration (accelerando).",
+      "what_to_avoid": "Avoid losing synchronization with the increasing tempo; men should avoid improper form during prysiadka to prevent knee strain."
+    },
+    "music_profile": {
+      "instruments": [
+        "Bandura",
+        "Lute",
+        "Orchestral strings"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "jovial",
+        "humorous",
+        "energetic",
+        "competitive"
+      ],
+      "musical_form": "Dance-song (танець-приспівка)",
+      "reference_recordings": [
+        {
+          "artist": "Alexander Dargomyzhsky",
+          "title": "Malorossiysky kazatchok"
+        },
+        {
+          "artist": "Roman Simovytch",
+          "title": "3rd Symphony"
+        }
+      ],
+      "rhythm_pattern": "Quick-paced, driving eighth notes with increasing intensity",
+      "sound_description": "A driving 2/4 rhythm that begins at a steady pace and relentlessly accelerates. In Ukraine, it is characterized by minor-key melodies played on the bandura, often punctuated by humorous vocal interjections.",
+      "tempo_bpm": "Starts moderate, accelerating to very fast",
+      "vocal_style": "Pryspivka (short, jovial, humorous songs)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Bihunok (running step)",
+        "Dorizhka (pathway step)",
+        "Vykhyliasnyk",
+        "Virovochka (braiding step)",
+        "Prysiadka (squat-thrusts for men)"
+      ],
+      "formation": "Originally linear couples; evolved into circular formations in the 19th century.",
+      "level_notes": "Beginners focus on the rhythmic imitation and hand-clapping signals; advanced dancers incorporate the athletic prysiadka.",
+      "rhythm": "2/4 time with a constantly increasing tempo (accelerando)."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "e931e0323afd2649e1948e7783846a917ede856cb0739914d59f240b08a0177f",
+  "fingerprint": "f5d3068e39ba75f131b135099ca09288047a9d7734afd4f4994524912c342ba6",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +102,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific footwork counts for the 'vykhyliasnyk' step? Evidence needed: https://en.wikipedia.org/wiki/Kozachok"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +119,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there archival recordings of Vasyl Avramenko's original Kozachok Podilskyi choreography? Evidence needed: https://en.wikipedia.org/wiki/Kozachok"
     ]
   },
   "id": "atlas:kozachok",
@@ -45,7 +131,26 @@
   ],
   "music_options": [],
   "name": "Kozachok",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "ee541fa995cbad30",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kozachok",
+      "question": "Are there archival recordings of Vasyl Avramenko's original Kozachok Podilskyi choreography?",
+      "source": "https://en.wikipedia.org/wiki/Kozachok",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure the 'standardized' version taught matches the historical codification."
+    },
+    {
+      "domain": "research",
+      "id": "91b8b3339378250f",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kozachok",
+      "question": "What are the specific footwork counts for the 'vykhyliasnyk' step?",
+      "source": "https://en.wikipedia.org/wiki/Kozachok",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources name the step but do not provide the rhythmic breakdown for interactive teaching."
+    }
+  ],
   "research_file": "research_results/kozachok.json",
   "runtime_active": false,
   "scope": {
@@ -56,7 +161,14 @@
     "session_modes": []
   },
   "slug": "kozachok",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kozachok",
+    "https://www.wikidata.org/wiki/Q1734834",
+    "https://fr.wikipedia.org/wiki/Kazatchok",
+    "https://pt.wikipedia.org/wiki/Kozatchok",
+    "https://de.wikipedia.org/wiki/Kasatschok",
+    "https://it.wikipedia.org/wiki/Kazačok_(ballo)"
+  ],
   "state": "researching",
   "video_evidence": []
 }

@@ -300,9 +300,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 476 tutorial(s) of the folk-circle family studied · videos studied: 476
+Source: 487 tutorial(s) of the folk-circle family studied · videos studied: 487
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; hop back; un dos; let's go; putar; adelante atrs
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; right left right; hop back; un dos; let's go; putar
 
 Sources (8): https://en.wikipedia.org/wiki/Square_dance; https://www.wikidata.org/wiki/Q1156994; https://es.wikipedia.org/wiki/Square_dance; https://fr.wikipedia.org/wiki/Square_dance; https://de.wikipedia.org/wiki/Square_Dance; https://archive.org/details/advancedsquareda002160mbp; https://archive.org/details/Lab_News_C1_to_C18_January_19_1951_to_September_14_1951_combined; https://archive.org/details/squaredanceusamu00putn

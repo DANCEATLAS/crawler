@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "nijemo-kolo",
  "name": "Nijemo Kolo",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "HR"
@@ -12,16 +12,21 @@
   "name": "Nijemo Kolo",
   "country": "Croatia",
   "country_code": "HR",
+  "flag_emoji": "🇭🇷",
   "region": "Dalmatian hinterland",
+  "family": "folk-circle",
   "era": "Traditional (pre-20th c.) to present",
-  "tagline": "Silent circle dance of the Dalmatian hinterland.",
-  "profile": "A closed-circle couple dance from the Dalmatian hinterland (Dalmatinska zagora) of southern Croatia, performed essentially without musical accompaniment - the rhythm set by the dancers' steps. Male dancers lead female partners in vigorous, spontaneous, seemingly rule-free steps that publicly test the woman's skill; the lead is the kolovoda. It may be framed by ojkanje, rera or ganga singing or the diple (twin-reed shepherd's flute). Danced at fairs, weddings, carnivals and saint's-day celebrations (English Wikipedia; UNESCO).",
-  "insight": "Inscribed on the UNESCO Representative List in 2011 (file 00359); its silence may have originated as a way for peasants to dance despite prohibitions, the rhythmic thumping of shoes itself a form of defiance (UNESCO).",
+  "tagline": "A silent, spontaneous circle dance from the Dalmatian hinterland of Croatia.",
+  "profile": "Nijemo Kolo is a traditional circle dance from the Dalmatian hinterland of Croatia, recognized by UNESCO for its unique lack of musical accompaniment. Performed in a closed circle, male dancers lead their female partners through vigorous, spontaneous steps that serve as a social mechanism for courtship and village identity. While the dance itself is silent, it is often framed by vocal or instrumental performances during local festivals, weddings, and saint-day celebrations.",
+  "insight": "The dance is performed entirely without music, with the rhythm dictated solely by the dancers' movements and the sound of their traditional leather slippers, known as opanci, striking the ground.",
   "aliases": [
    "mutavo kolo",
    "gluvo kolo",
    "suplje kolo",
-   "silent circle dance"
+   "silent circle dance",
+   "silent kolo",
+   "gluvanac",
+   "gluvak"
   ],
   "related": [
    "Moreska",
@@ -30,7 +35,10 @@
   ],
   "sources": [
    "https://ich.unesco.org/en/RL/nijemo-kolo-silent-circle-dance-of-the-dalmatian-hinterland-00359",
-   "https://en.wikipedia.org/wiki/Nijemo_kolo"
+   "https://en.wikipedia.org/wiki/Nijemo_kolo",
+   "https://www.wikidata.org/wiki/Q7034534",
+   "https://fr.wikipedia.org/wiki/Nijemo_Kolo",
+   "https://ich.unesco.org/en/RL/00359"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Nijemo_kolo",
   "wikidata_qid": "Q7034534",
@@ -44,10 +52,30 @@
   },
   "lat": 43.7044,
   "lng": 16.6386,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.15,
+  "last_researched_at": "2026-12-23T17:53:15Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Nijemo Kolo, also known as the silent circle dance, originates from the Dalmatian hinterland in southern Croatia. It is a traditional dance form that has been preserved through generations and is currently recognized on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity. The dance is characterized by its total lack of musical accompaniment during the performance, a defining feature that distinguishes it from other regional kolo dances. While vocal or instrumental performances may precede or follow the dance, the time spent in the circle is defined by silence, with the rhythm provided only by the dancers' movements and the sound of their footwear striking the ground.\n\nThe dance is performed in a closed circle formation. Male dancers lead their female partners through steps that are described as energetic, spontaneous, and often daunting. There are no strictly defined rules for the steps, which allows the male dancer to test the skill and agility of his female partner in a public setting. This spontaneity is a core component of the dance, though in recent years, some of the movements have become standardized through the influence of cultural clubs. Despite this shift, many villages in the Dalmatian hinterland continue to preserve the traditional, spontaneous execution of the dance.\n\nNijemo Kolo serves several social functions within the community. It is a primary venue for young men and women to meet and interact. Furthermore, the dance acts as a marker of village identity; the specific way the dance is performed can vary from one village to another, allowing residents to distinguish their local traditions from those of their neighbors. It is traditionally performed at a variety of festive occasions, including carnivals, fairs, feast days, and weddings. The dancers typically wear traditional leather slippers known as opanci, which are essential to the performance. The Vrlika variant of the dance is noted as being the oldest form of this tradition.\n\nToday, the dance remains a living tradition. It is performed by local village groups at festivals, competitions, and church celebrations. While it was historically transmitted informally from generation to generation, modern transmission often occurs through organized cultural clubs. The dance remains a significant element of Croatian cultural heritage, representing both the historical social structures of the Dalmatian hinterland and the ongoing commitment of local communities to maintain their distinct regional customs.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Dinarska_nosnja_KUU_Zvona_Zagore_Knin_04082011_4910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/45/Dinarska_nosnja_KUU_Zvona_Zagore_Knin_04082011_4910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 665,
+    "height": 1000,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Roberta F. / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADinarska_nosnja_KUU_Zvona_Zagore_Knin_04082011_4910.jpg",
+    "description": "Mirlovačka nošnja, jedna je od inačica nošnje dinarskog područja. Muška se nošnja sastoji od: \ncrvene kape (s hrvatskim pleterom)\nkošulje bijele s ogrcom\nkrožeta s tokama\ngaća na promaju s nazuvcima (u donjem dijelu)\nbrusa kaparana (kaparan s resama)\npasa\nbijelih vunenih čarapa (tkalci)"
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -57,6 +85,156 @@
   "related_slugs": [
    "moreska"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originates from the Dalmatian hinterland of southern Croatia. It was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity in 2011.",
+   "how_it_is_danced": "Dancers form a closed circle. Men lead female partners through vigorous and spontaneous steps. The dance is performed in total silence, without musical accompaniment.",
+   "music_and_instruments": "There is no music during the dance. Vocal or instrumental performances may occur before or after the dance, but the performance itself is silent.",
+   "costume_and_setting": "Dancers wear traditional leather slippers called opanci. It is performed at fairs, weddings, carnivals, and saint-day celebrations.",
+   "occasions_and_meaning": "The dance serves as a social meeting point for young men and women and as a way for villages to express and distinguish their local identities.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "The silent circle dance of Vrlika is noted as the oldest variant.",
+   "lineage": "It is a subclass of the Croatian folk dance known as Kolo."
+  },
+  "teaching": {
+   "rhythm": "not described in sources",
+   "formation": "closed circle",
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
+  },
+  "claims": [
+   {
+    "text": "Nijemo Kolo is a silent dance originating from the Dalmatian hinterland in southern Croatia.",
+    "source": "https://en.wikipedia.org/wiki/Nijemo_kolo"
+   },
+   {
+    "text": "The dance is performed in a closed circle by men leading their female partners.",
+    "source": "https://ich.unesco.org/en/RL/00359"
+   },
+   {
+    "text": "The defining feature is that it is performed without music.",
+    "source": "https://ich.unesco.org/en/RL/00359"
+   },
+   {
+    "text": "The Vrlika variant is considered the oldest.",
+    "source": "https://fr.wikipedia.org/wiki/Nijemo_Kolo"
+   },
+   {
+    "text": "It is traditionally performed at various festive occasions including weddings and carnivals.",
+    "source": "https://ich.unesco.org/en/RL/00359"
+   },
+   {
+    "text": "The dance is used as a way to distinguish village identities.",
+    "source": "https://ich.unesco.org/en/RL/00359"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Dinarska nosnja KUU Zvona Zagore Knin 04082011 4910.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Dinarska_nosnja_KUU_Zvona_Zagore_Knin_04082011_4910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/45/Dinarska_nosnja_KUU_Zvona_Zagore_Knin_04082011_4910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 665,
+    "height": 1000,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Roberta F.",
+    "description": "Mirlovačka nošnja, jedna je od inačica nošnje dinarskog područja. Muška se nošnja sastoji od: \ncrvene kape (s hrvatskim pleterom)\nkošulje bijele s ogrcom\nkrožeta s tokama\ngaća na promaju s nazuvcima (u donjem dijelu)\nbrusa kaparana (kaparan s resama)\npasa\nbijelih vunenih čarapa (tkalci)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADinarska_nosnja_KUU_Zvona_Zagore_Knin_04082011_4910.jpg",
+    "attribution": "Roberta F. / Wikimedia Commons / CC BY-SA 3.0"
+   }
+  ],
+  "gaps": [
+   "Detailed footwork and specific rhythmic counts are not documented in the sources.",
+   "Specific musical notation or vocal styles for the preceding/following segments are not detailed.",
+   "Instructional drills or pedagogical methods are not described."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "none during the dance"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "silent",
+    "spontaneous",
+    "energetic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The dance is performed in total silence, with the only rhythmic sound produced by the dancers' movements and the impact of their footwear on the ground."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "closed circle",
+   "partnering": "male dancers leading female partners",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "vigorous steps",
+   "difficulty": "not described in sources",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "",
+   "logline": "",
+   "beats": [],
+   "visual_motifs": [],
+   "instructor_persona": "",
+   "music_cue": ""
+  },
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
+  "researched_at": "2026-12-23T17:53:15Z",
+  "qc_score": 9.15
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 10,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance"
+  }
  },
  "performances": [
   {
@@ -106,6 +284,15 @@
    }
   }
  ],
- "fingerprint": "1754072d3df25c0d",
- "updated": "2026-12-04"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 11,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/nijemo-kolo.json"
+ },
+ "fingerprint": "8edb0a0abb5a0a35",
+ "updated": "2026-12-23"
 }

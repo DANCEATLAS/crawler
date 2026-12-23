@@ -1,13 +1,69 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "couple dance",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "fast and gliding",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "violin",
+        "C-clarinet",
+        "double bass",
+        "saxophone",
+        "drums",
+        "guitar",
+        "accordion"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "rousing",
+        "energetic",
+        "festive"
+      ],
+      "musical_form": "Tutti-expositions and solos",
+      "reference_recordings": [
+        {
+          "artist": "Secondo Casadei",
+          "title": "Romagna mia"
+        },
+        {
+          "artist": "Raoul Casadei",
+          "title": "Ciao Mare"
+        }
+      ],
+      "rhythm_pattern": "cadenced rhythmic style",
+      "sound_description": "A fast-paced, melodic ensemble sound dominated by the C-clarinet and violin, supported by a rhythmic section of drums and bass.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "singer-led, introduced in the 1920s"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "couple dance",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "35f08d21d6b393b60a8057425440cd086bbc205e26bf00ee4fbff501af69722d",
+  "fingerprint": "fa74d070cf0fa7bf543645e80560f6b9e782dbfda0e8264f712c6e32205983a5",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +71,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific footwork patterns for the mazurka, polka, and waltz as performed within the liscio tradition? Evidence needed: Dance manuals or instructional videos from Romagna-based dance schools."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,7 +101,17 @@
   ],
   "music_options": [],
   "name": "Liscio",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "42d79459cc4fb5a3",
+      "next_evidence": "Dance manuals or instructional videos from Romagna-based dance schools.",
+      "question": "What are the specific footwork patterns for the mazurka, polka, and waltz as performed within the liscio tradition?",
+      "source": "https://it.wikipedia.org/wiki/Liscio_(genere_musicale)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate teaching materials for the movement_profile and basic_steps."
+    }
+  ],
   "research_file": "research_results/liscio.json",
   "runtime_active": false,
   "scope": {
@@ -58,7 +124,9 @@
   "slug": "liscio",
   "sources": [
     "https://en.wikipedia.org/wiki/Liscio",
-    "Source: Liscio on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Liscio"
+    "https://www.wikidata.org/wiki/Q16572889",
+    "https://it.wikipedia.org/wiki/Liscio_(genere_musicale)",
+    "https://de.wikipedia.org/wiki/Liscio"
   ],
   "state": "researching",
   "video_evidence": [

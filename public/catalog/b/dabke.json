@@ -175,6 +175,16 @@
     ]
    },
    {
+    "slug": "horon",
+    "name": "Horon",
+    "ready": false,
+    "why": [
+     "siblings: they grew from one root",
+     "same family of dances",
+     "both danced in a group"
+    ]
+   },
+   {
     "slug": "kolbasti",
     "name": "Kolbastı",
     "ready": false,
@@ -189,15 +199,6 @@
     "ready": false,
     "why": [
      "one influenced the other",
-     "same family of dances"
-    ]
-   },
-   {
-    "slug": "tarantella",
-    "name": "Tarantella",
-    "ready": true,
-    "why": [
-     "listed as related on its page",
      "same family of dances"
     ]
    }
@@ -238,17 +239,21 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
     ],
+    "in_their_words": {
+     "first": "weddings",
+     "second": "wedding reception"
+    },
     "grades": [
      "care.where_it_belongs"
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -262,33 +267,49 @@
     ]
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Communal linking",
+     "second": "hand-to-hand contact or arm links"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright",
+     "second": "Torso upright"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Hands are held firmly or arms are draped",
+     "second": "Arms held out and linked or holding hands"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "leg crossovers and knee lifts",
+     "second": "crossing feet, and lifting knees high"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -313,7 +334,7 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -327,11 +348,15 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson"
     ],
+    "in_their_words": {
+     "first": "leaning forward",
+     "second": "Leaning forward"
+    },
     "grades": [
      "core.avoid",
      "teach.what_goes_wrong"
@@ -339,14 +364,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 1,
+   "general": 5,
    "otherwise": 0,
-   "read": 1,
-   "not_compared": 11,
+   "read": 3,
+   "not_compared": 3,
    "one": 1
   }
  },
  "more": "d/dabke.json",
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }

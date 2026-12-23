@@ -22,11 +22,55 @@
    "limits": "The instructor teaches a sequence of club dance moves without making specific adaptations for particular learner groups.",
    "made_for": "ANYBODY",
    "on": "2026-12-22"
+  },
+  {
+   "start": 600,
+   "end": 1200,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 4,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any modifications for learners needing seated options or physical support.",
+   "made_for": "anybody",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented",
+    "said to anyone"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 2,
+   "on": "2026-12-23"
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "t": "11:37",
+   "who": "",
+   "kind": "pace_and_rest",
+   "says": "The teacher slows down the movement and repeats it from the back so the learners can follow along better.",
+   "cue": "A little bit slower",
+   "case": "These learners like to know what is going on.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "19:35",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher explains spotting during a spin to prevent the learners from getting dizzy.",
+   "cue": "Spotting",
+   "case": "These learners might get dizzy when they spin freely.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  }
+ ],
  "tries": {},
- "read_to": 600,
+ "read_to": 1200,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "ANYBODY"

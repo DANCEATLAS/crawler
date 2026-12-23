@@ -1078,13 +1078,10 @@
   "replaced_from": "prsP3jpUSFU"
  },
  "sandungueo": {
-  "checked_at": "2026-12-22T18:42:36Z",
-  "hero": "IgfxcLUJtrs",
-  "verdict": "fail",
-  "hard_fail": [
-   "dance_visible",
-   "looks_like_dance"
-  ],
+  "checked_at": "2026-12-23T18:04:30Z",
+  "hero": "P6goMQGA60w",
+  "verdict": "pass",
+  "hard_fail": [],
   "soft_fail": [
    "not_vertical",
    "camera_ok"
@@ -1098,31 +1095,30 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
+   "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
    "not_vertical": false,
    "camera_ok": false,
    "safe": true,
-   "looks_like_dance": false,
-   "vision_quality": 3
+   "looks_like_dance": true,
+   "vision_quality": 5
   },
   "vision": {
-   "dance_visible": false,
-   "people_count": 0,
+   "dance_visible": true,
+   "people_count": 5,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": true,
    "vertical_phone_video": true,
    "camera_quality": "shaky_or_blurry",
-   "traditional_or_authentic_context": false,
+   "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
-   "quality": 3,
-   "reason": "The image shows a concert stage with lasers, not the specific dance style Sandungueo."
+   "looks_like_named_dance": "yes",
+   "quality": 5,
+   "reason": "Shows people dancing sandungueo at an outdoor event in a party setting."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": []
  },
  "world-latin-dance-champions": {
   "checked_at": "2026-10-28T06:40:30Z",
@@ -2181,8 +2177,8 @@
   "history": []
  },
  "tambourin": {
-  "checked_at": "2026-12-22T18:40:33Z",
-  "hero": "dBlp2_2ysMk",
+  "checked_at": "2026-12-23T18:04:38Z",
+  "hero": "sIzqZfeBbZ4",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
@@ -2206,11 +2202,11 @@
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 7
+   "vision_quality": 6
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 1,
+   "people_count": 10,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
@@ -2219,8 +2215,8 @@
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 7,
-   "reason": "This is a modern praise dance performance using a tambourine, not the traditional French Provençal Tambourin dance."
+   "quality": 6,
+   "reason": "Modern K-pop style choreography in a dance studio, not traditional French Tambourin."
   },
   "history": [],
   "remove_from_db": false
@@ -20019,15 +20015,15 @@
   "history": []
  },
  "zella": {
-  "checked_at": "2026-12-22T18:42:54Z",
-  "hero": "5xHTaWjLRFM",
+  "checked_at": "2026-12-23T18:07:31Z",
+  "hero": "AYkm9wpXFdM",
   "verdict": "fail",
   "hard_fail": [
+   "dance_visible",
+   "not_poster",
    "looks_like_dance"
   ],
-  "soft_fail": [
-   "not_vertical"
-  ],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -20037,28 +20033,28 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": true,
+   "dance_visible": false,
    "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": false,
+   "not_poster": false,
+   "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 5
+   "vision_quality": 2
   },
   "vision": {
-   "dance_visible": true,
-   "people_count": 1,
+   "dance_visible": false,
+   "people_count": 4,
    "talking_head": false,
-   "text_poster_or_graphic": false,
+   "text_poster_or_graphic": true,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": true,
+   "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 5,
-   "reason": "Girl dancing outdoors, but clearly not Jamaican Zella dance."
+   "quality": 2,
+   "reason": "The thumbnail is a news-style graphic about criminal suspects, not a dance video."
   },
   "history": [],
   "remove_from_db": false
@@ -20242,11 +20238,10 @@
   "history": []
  },
  "kita": {
-  "checked_at": "2026-12-22T18:42:58Z",
-  "hero": "NMiGOx_5-pE",
+  "checked_at": "2026-12-23T18:07:40Z",
+  "hero": "-4egLz_e1pg",
   "verdict": "fail",
   "hard_fail": [
-   "dance_visible",
    "looks_like_dance"
   ],
   "soft_fail": [],
@@ -20259,18 +20254,18 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
+   "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 4
+   "vision_quality": 6
   },
   "vision": {
-   "dance_visible": false,
-   "people_count": 8,
+   "dance_visible": true,
+   "people_count": 5,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
@@ -20279,8 +20274,8 @@
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 4,
-   "reason": "The video shows a scene from an Indian/Pakistani dance performance with money scattered on the floor, not Haitian dance."
+   "quality": 6,
+   "reason": "Name collision: pop dance practice video, not Haitian Kita dance."
   },
   "history": [],
   "remove_from_db": false
@@ -28352,13 +28347,15 @@
   "history": []
  },
  "estampie-france": {
-  "checked_at": "2026-12-22T18:40:45Z",
-  "hero": "O-ztrcvSc60",
+  "checked_at": "2026-12-23T18:04:48Z",
+  "hero": "kwqAMcn7J4c",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
   ],
-  "soft_fail": [],
+  "soft_fail": [
+   "not_vertical"
+  ],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -28371,25 +28368,25 @@
    "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
-   "not_vertical": true,
+   "not_vertical": false,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 7
+   "vision_quality": 5
   },
   "vision": {
    "dance_visible": true,
    "people_count": 30,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": true,
-   "vertical_phone_video": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": true,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 7,
-   "reason": "The video shows a modern street dance battle, not the medieval Estampie dance."
+   "quality": 5,
+   "reason": "Modern dance competition at a college fest sharing the name Estampie, not medieval French dance."
   },
   "history": [],
   "remove_from_db": false
@@ -29575,19 +29572,34 @@
   "history": []
  },
  "habanera": {
-  "checked_at": "2026-12-22T19:22:32Z",
-  "hero": "1zsq3eGxDLM",
+  "checked_at": "2026-12-23T18:04:53Z",
+  "hero": "aFLeRIbZ1gU",
   "verdict": "fail",
   "hard_fail": [
-   "another_dance"
+   "looks_like_dance"
   ],
   "soft_fail": [],
   "checks": {
-   "another_dance": "a theatrical ballet solo performance based on Bizet's Carmen; Carmen Suite ballet choreography by Alberto Alonso"
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": false,
+   "vision_quality": 8
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 3,
+   "people_count": 9,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
@@ -29595,13 +29607,12 @@
    "camera_quality": "professional",
    "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "yes",
+   "looks_like_named_dance": "no",
    "quality": 8,
-   "reason": "Stage performance with dancers in costume, professional lighting and setup."
+   "reason": "Philippine folk dance sharing the name Habanera, not the Cuban original."
   },
   "history": [],
-  "remove_from_db": true,
-  "namesake": true
+  "remove_from_db": false
  },
  "haka": {
   "checked_at": "2026-11-08T17:21:58Z",
@@ -30601,33 +30612,56 @@
   "history": []
  },
  "jenkka": {
-  "checked_at": "2026-12-22T19:20:17Z",
-  "hero": "IDbIYXEsdx0",
-  "verdict": "fail",
+  "checked_at": "2026-12-23T18:04:58Z",
+  "hero": "5SsYz5wZs-E",
+  "verdict": "pass",
   "hard_fail": [
-   "another_dance"
+   "not_poster"
   ],
   "soft_fail": [],
   "checks": {
-   "another_dance": "Letkajenkka line dance; Letkajenkka line dance craze"
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": false,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 7
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 10,
+   "people_count": 1,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": false,
+   "vertical_phone_video": true,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "yes",
-   "quality": 6,
-   "reason": "Men dancing in a conga line formation, typical of Letkajenkka."
+   "quality": 7,
+   "reason": "The person is performing the characteristic Jenkka/Letkis dance step on a pier."
   },
-  "history": [],
-  "remove_from_db": true,
-  "namesake": true
+  "history": [
+   {
+    "replaced": "2UgHFFYC3RQ",
+    "with": "5SsYz5wZs-E",
+    "at": "2026-12-23T18:05:05Z",
+    "reason": [
+     "not_poster"
+    ]
+   }
+  ],
+  "replaced_from": "2UgHFFYC3RQ"
  },
  "jhumar-pakistan": {
   "checked_at": "2026-11-09T21:40:53Z",
@@ -31353,12 +31387,10 @@
   "history": []
  },
  "kaseko": {
-  "checked_at": "2026-12-22T18:40:54Z",
-  "hero": "n0mQMxkYVbk",
-  "verdict": "fail",
-  "hard_fail": [
-   "looks_like_dance"
-  ],
+  "checked_at": "2026-12-23T18:05:15Z",
+  "hero": "ncIjq3huO3o",
+  "verdict": "pass",
+  "hard_fail": [],
   "soft_fail": [
    "not_vertical"
   ],
@@ -31377,25 +31409,24 @@
    "not_vertical": false,
    "camera_ok": true,
    "safe": true,
-   "looks_like_dance": false,
-   "vision_quality": 6
+   "looks_like_dance": true,
+   "vision_quality": 7
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 2,
+   "people_count": 4,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": false,
+   "music_video_or_concert_crowd": true,
    "vertical_phone_video": true,
    "camera_quality": "steady_amateur",
-   "traditional_or_authentic_context": false,
+   "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
-   "quality": 6,
-   "reason": "The video shows Nepali dance, not the Afro-Surinamese Kaseko dance."
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "The video shows people dancing in a public square in Suriname, consistent with Kaseko dance music."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": []
  },
  "kathak-india": {
   "checked_at": "2026-11-09T21:42:10Z",
@@ -32379,14 +32410,14 @@
   "history": []
  },
  "kuduro-angola": {
-  "checked_at": "2026-11-09T21:45:17Z",
-  "hero": "yRl4hJopuwU",
+  "checked_at": "2026-12-23T18:05:19Z",
+  "hero": "rhN2AP3dsg4",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
   ],
   "soft_fail": [
-   "named"
+   "not_vertical"
   ],
   "checks": {
    "exists": true,
@@ -32396,29 +32427,29 @@
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
-   "named": false,
+   "named": true,
    "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
-   "not_vertical": true,
+   "not_vertical": false,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 8
+   "vision_quality": 7
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 5,
+   "people_count": 3,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": false,
+   "vertical_phone_video": true,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 8,
-   "reason": "A group of people performing a choreographed dance routine in a studio setting."
+   "quality": 7,
+   "reason": "This is a choreographed social media dance routine to a pop song, not authentic Angolan Kuduro."
   },
   "history": [],
   "remove_from_db": false
@@ -37293,13 +37324,15 @@
   "history": []
  },
  "sanam-uyghur": {
-  "checked_at": "2026-12-22T18:41:07Z",
-  "hero": "0Ebzxf1Abss",
+  "checked_at": "2026-12-23T18:05:36Z",
+  "hero": "Xu8h0CR3C4M",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
   ],
-  "soft_fail": [],
+  "soft_fail": [
+   "not_vertical"
+  ],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -37312,7 +37345,7 @@
    "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
-   "not_vertical": true,
+   "not_vertical": false,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
@@ -37324,13 +37357,13 @@
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": false,
-   "camera_quality": "professional",
+   "vertical_phone_video": true,
+   "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
    "quality": 8,
-   "reason": "The video features Indian television dancers, not the traditional Uyghur Sanam dance."
+   "reason": "The video shows a Bollywood-style dance performance, not the traditional Uyghur Sanam dance."
   },
   "history": [],
   "remove_from_db": false
@@ -45443,11 +45476,11 @@
   "remove_from_db": false
  },
  "street-dance": {
-  "checked_at": "2026-11-14T17:41:20Z",
-  "hero": "3AFSdw2bitE",
+  "checked_at": "2026-12-23T18:07:40Z",
+  "hero": "UFc6Q0UNkc8",
   "verdict": "pass",
-  "hard_fail": [],
-  "soft_fail": [],
+  "hard_fail": null,
+  "soft_fail": null,
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -45464,23 +45497,31 @@
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": true,
-   "vision_quality": 10
+   "vision_quality": 8
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 15,
+   "people_count": 10,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": true,
+   "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "professional",
-   "traditional_or_authentic_context": true,
+   "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "yes",
-   "quality": 10,
-   "reason": "High-quality professional footage of a street dance competition featuring a dancer on stage with an audience."
+   "quality": 8,
+   "reason": "Two dancers performing a public street dance routine with spectators."
   },
-  "history": []
+  "history": [
+   {
+    "replaced": "3AFSdw2bitE",
+    "with": "UFc6Q0UNkc8",
+    "at": "2026-12-23T18:07:45Z",
+    "reason": null
+   }
+  ],
+  "replaced_from": "3AFSdw2bitE"
  },
  "tari-piring": {
   "checked_at": "2026-11-14T17:41:22Z",
@@ -58395,47 +58436,45 @@
   "history": []
  },
  "khanchobany": {
-  "checked_at": "2026-12-22T18:41:19Z",
-  "hero": "AVFBxNPNPL4",
+  "checked_at": "2026-12-23T18:06:48Z",
+  "hero": "iHyuC5jzrkE",
   "verdict": "fail",
-  "hard_fail": [
-   "dance_visible",
-   "looks_like_dance"
-  ],
+  "hard_fail": [],
   "soft_fail": [
-   "not_vertical"
+   "hd",
+   "camera_ok"
   ],
   "checks": {
    "exists": true,
    "embeddable": true,
    "duration_ok": true,
-   "hd": true,
+   "hd": false,
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
+   "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
-   "not_vertical": false,
-   "camera_ok": true,
+   "not_vertical": true,
+   "camera_ok": false,
    "safe": true,
-   "looks_like_dance": false,
+   "looks_like_dance": true,
    "vision_quality": 4
   },
   "vision": {
-   "dance_visible": false,
-   "people_count": 3,
+   "dance_visible": true,
+   "people_count": 1,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": true,
-   "camera_quality": "steady_amateur",
+   "vertical_phone_video": false,
+   "camera_quality": "shaky_or_blurry",
    "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
+   "looks_like_named_dance": "yes",
    "quality": 4,
-   "reason": "The image shows musicians playing instruments, not dancers performing the Khanchobany dance."
+   "reason": "Blurry low quality video showing a dancer in traditional attire performing the Khanchobany dance."
   },
   "history": [],
   "remove_from_db": false
@@ -73485,8 +73524,8 @@
   "history": []
  },
  "saang": {
-  "checked_at": "2026-12-22T18:41:23Z",
-  "hero": "r7TG0dMNExM",
+  "checked_at": "2026-12-23T18:06:57Z",
+  "hero": "EhJWDoap3PM",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
@@ -73510,11 +73549,11 @@
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 8
+   "vision_quality": 7
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 8,
+   "people_count": 1,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
@@ -73523,8 +73562,8 @@
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 8,
-   "reason": "The video shows a modern Bollywood-style choreography class, not the traditional North Indian folk dance-theatre Saang."
+   "quality": 7,
+   "reason": "The video shows a Garba dance performance, not the traditional North Indian folk dance-theatre known as Saang."
   },
   "history": [],
   "remove_from_db": false
@@ -77917,6 +77956,129 @@
    "looks_like_named_dance": "yes",
    "quality": 4,
    "reason": "Dancers performing Panamanian cumbia on stage in traditional attire."
+  },
+  "history": []
+ },
+ "maculele-dance": {
+  "checked_at": "2026-12-23T18:07:10Z",
+  "hero": "3ea5lVezHjo",
+  "verdict": "fail",
+  "hard_fail": [
+   "looks_like_dance"
+  ],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": false,
+   "vision_quality": 8
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 4,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "professional",
+   "traditional_or_authentic_context": false,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "no",
+   "quality": 8,
+   "reason": "This is a fitness workout video using Maculelê elements, not a traditional cultural performance."
+  },
+  "history": [],
+  "remove_from_db": false
+ },
+ "rumba-flamenca": {
+  "checked_at": "2026-12-23T18:07:17Z",
+  "hero": "oUExfRjeYOw",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 8
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 11,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 8,
+   "reason": "Shows a woman dancing flamenco style with musicians in an authentic outdoor setting in Granada."
+  },
+  "history": []
+ },
+ "serra": {
+  "checked_at": "2026-12-23T18:07:26Z",
+  "hero": "vwJCzPxhsjQ",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 7
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 20,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "The image shows men performing the traditional Pontic Greek Serra dance in a cultural setting."
   },
   "history": []
  }

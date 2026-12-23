@@ -335,9 +335,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: front; tempo progression: full; repetitions per step: about 4
-Cues: push that turnout; point in front; point behind
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
+Cues: push that turnout; point in front; point behind; point out to second; hop and bring your foot to the back; hop bring your foot to the front; bring it back with a hop; turn all the way around once; place your toe in third; place it on the heel in the exact same spot
 
 Sources (6): https://en.wikipedia.org/wiki/Highland_Fling; https://www.wikidata.org/wiki/Q1617922; https://fr.wikipedia.org/wiki/Highland_Fling; https://de.wikipedia.org/wiki/Highland_Fling; https://archive.org/details/danceman086; https://archive.org/details/danceman044

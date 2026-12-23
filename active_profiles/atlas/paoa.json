@@ -1,13 +1,69 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands strike thighs to mark rhythm",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Circle formation with soloists in the center",
+      "hips_and_torso": "Tamure movements for soloists",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Mixed-gender duos may perform in the center",
+      "posture": "Seated on knees",
+      "signature_moves": [
+        {
+          "description": "Chorus members strike their thighs with their hands to maintain the rhythm.",
+          "name": "Thigh-slapping"
+        },
+        {
+          "description": "A dance style performed by soloists or pairs inside the circle.",
+          "name": "Tamure"
+        }
+      ],
+      "tempo_feel": "Rhythmic and scanning",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Human voice",
+        "Hands on thighs"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "Rhythmic",
+        "Communal",
+        "Repetitive"
+      ],
+      "musical_form": "Patautau (scanning refrain)",
+      "reference_recordings": [
+        {
+          "artist": "Groupe Iaora Tahiti (Gilles Holande)",
+          "title": "Pāʻōʻā"
+        }
+      ],
+      "rhythm_pattern": "Repetitive scanning refrain",
+      "sound_description": "The music is defined by a repetitive, scanning vocal refrain supported by the percussive, rhythmic slapping of hands against thighs.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Choral singing"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Circle",
+      "level_notes": "not described in sources",
+      "rhythm": "Repetitive scanning refrain (patautau)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "3f6d7273918d2492a83c97e84d9ca6d836b5178b8626d156fabdcce2852426f6",
+  "fingerprint": "3b35958116dacca6fa093472fdb19c148fd63c300b70504e8c343c7cbc4b24e5",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +71,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic patterns of the patautau refrain? Evidence needed: Musicological analysis of Heiva recordings."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +101,18 @@
   ],
   "music_options": [],
   "name": "Paoa",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "49507d2f4f4b701e",
+      "next_evidence": "Musicological analysis of Heiva recordings.",
+      "question": "What are the specific rhythmic patterns of the patautau refrain?",
+      "source": "https://fr.wikipedia.org/wiki/Pao'a",
+      "status": "candidate_unreviewed",
+      "why_needed": "To allow for accurate musical recreation."
+    }
+  ],
+  "research_file": "research_results/paoa.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +123,9 @@
   },
   "slug": "paoa",
   "sources": [
-    "https://en.wikipedia.org/wiki/Pa'o'a",
-    "https://www.thetahititraveler.com/general-information/art-culture/polynesian-dance-music/"
+    "https://en.wikipedia.org/wiki/P%C4%81%CA%BB%C5%8D%CA%BB%C4%81",
+    "https://www.wikidata.org/wiki/Q3362571",
+    "https://fr.wikipedia.org/wiki/Pao'a"
   ],
   "state": "researching",
   "video_evidence": []

@@ -121,11 +121,11 @@
    "day": "2026-12-22"
   },
   {
-   "lines": 1335,
+   "lines": 1336,
    "by_hand": 603,
-   "by_the_machine": 11,
-   "questions": 806,
-   "questions_by_the_machine": 83,
+   "by_the_machine": 12,
+   "questions": 808,
+   "questions_by_the_machine": 89,
    "ties": 1137,
    "hold": 12,
    "do_not_fit": 38,
@@ -798,7 +798,7 @@
   "N.stage.hero_qc": "partial",
   "N.stage.build": "nightly",
   "N.stage.teaching": "nightly",
-  "N.stage.pedagogy": "partial",
+  "N.stage.pedagogy": "nightly",
   "N.stage.footage": "nightly",
   "N.stage.pictures": "nightly",
   "N.stage.canon": "partial",
@@ -1172,7 +1172,7 @@
   "X.chair.musician_of_the_style": "partial",
   "X.chair.ethnomusicologist": "partial",
   "X.chair.competitive_dancer": "partial",
-  "X.chair.teacher_of_thirty_years": "nothing",
+  "X.chair.teacher_of_thirty_years": "partial",
   "X.chair.glasses_engineer": "nothing",
   "X.chair.motion_engineer": "nothing",
   "X.chair.voice_agent_engineer": "nothing",
@@ -1325,11 +1325,11 @@
   "T.topic.finding_what_a_person_likes_by_showing": "partial",
   "T.topic.signs_of_interest_in_a_person": "partial",
   "T.topic.reading_a_feeling_from_a_face": "partial",
-  "T.topic.the_smallest_reactions": "nothing",
-  "T.topic.reading_a_feeling_from_a_voice": "nothing",
+  "T.topic.the_smallest_reactions": "partial",
+  "T.topic.reading_a_feeling_from_a_voice": "partial",
   "T.topic.rapport_with_a_figure_on_a_screen": "partial",
-  "T.topic.how_a_figure_moves_when_it_talks": "nothing",
-  "T.topic.a_figure_almost_human": "nothing",
+  "T.topic.how_a_figure_moves_when_it_talks": "partial",
+  "T.topic.a_figure_almost_human": "partial",
   "T.topic.machines_that_befriend_and_loneliness": "partial",
   "T.topic.dependence_on_a_machine_that_talks": "partial",
   "T.topic.bonds_with_one_side_only": "partial",
@@ -1358,7 +1358,7 @@
   "T2.2": "nothing",
   "T2.3": "nothing",
   "T2.4": "paper",
-  "T2.5": "partial",
+  "T2.5": "nightly",
   "N.stage.witness": "partial",
   "N.stage.dossier": "partial",
   "N.hole.J32": "gap",
@@ -1468,7 +1468,8 @@
   "N15.m1": "unknown",
   "A10.m1": "unknown",
   "X1.13.5.m1": "unknown",
-  "W2.m1": "unknown"
+  "W2.m1": "unknown",
+  "X1.13.8.m1": "unknown"
  },
  "moved": [
   {
@@ -5446,6 +5447,62 @@
    "how": "worse",
    "from": "partial",
    "to": "nothing"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "N.stage.pedagogy",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "X.chair.teacher_of_thirty_years",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.the_smallest_reactions",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.reading_a_feeling_from_a_voice",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.how_a_figure_moves_when_it_talks",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.a_figure_almost_human",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T2.5",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "X1.13.8.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
   }
  ]
 }

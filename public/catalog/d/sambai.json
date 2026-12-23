@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sambai",
  "name": "Sambai",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BZ"
@@ -12,10 +12,13 @@
   "name": "Sambai",
   "country": "Belize",
   "country_code": "BZ",
+  "flag_emoji": "🇧🇿",
+  "region": "Caribbean",
+  "family": "african-diaspora",
   "era": "Rooted in 18th-c. Afro-Belizean Maroon/Creole culture (Gales Point Manatee); UNESCO-inscribed Dec 2025",
-  "tagline": "Afro-Creole full-moon fertility and courtship dance around a bonfire.",
-  "profile": "The sambai (also 'sambay') is a Creole/Kriol fertility dance from the village of Gales Point Manatee, performed during the full moon and at weddings or birthdays. Per Wikipedia (citing O'Donnell, Adventure Guide to Belize, 2002), it is a solitary dance originally performed by men but now by either gender: the dancer enters a ring of drummers to dance, and when finished points to another person who dances next. The National Kriol Council describes a circle gathered around a pinewood fire; music is led by the goombay (gumbeh) drum with call-and-response chants.",
-  "insight": "The National Kriol Council notes the sambai's link to the full-moon cycle parallels lunar crop cycles, reinforcing its identity as a fertility ritual. It was inscribed by UNESCO in December 2025 (20.COM) as part of 'Christmas Bram and Sambai' (ICH no. 02298) - Belize's second inscription after the 2008 Garifuna listing (UNESCO; National Kriol Council).",
+  "tagline": "An Afro-Creole night dance performed around a bonfire in Gales Point Manatee, Belize.",
+  "profile": "The Sambai is a traditional dance from the Gales Point Manatee village in Belize, deeply rooted in African heritage. It is performed at night, typically around a bonfire, and is historically associated with crop planting and courtship. The practice is part of the annual Christmas Bram and Sambai festivities, where community members engage in call-and-response singing and drumming. The tradition is maintained through observation, with men leading the drumming and instrument making while women preserve the songs and dances.",
+  "insight": "In Gales Point Manatee, the Sambai dance occurs at night around a bonfire, serving as a historical link to crop planting and courtship traditions within the Afro-Creole community.",
   "aliases": [
    "sambay",
    "Jump Sambai",
@@ -30,7 +33,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Sambai",
-   "http://nationalkriolcouncil.org/the_kriols/dance"
+   "http://nationalkriolcouncil.org/the_kriols/dance",
+   "https://www.wikidata.org/wiki/Q7408980",
+   "https://ich.unesco.org/en/RL/02298"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sambai",
   "wikidata_qid": "Q7408980",
@@ -47,10 +52,17 @@
   ],
   "lat": 17.18,
   "lng": -88.43,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.4,
+  "last_researched_at": "2026-12-23T17:48:48Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Sambai is a cultural practice centered in the village of Gales Point Manatee, located on a peninsula within the Southern Lagoon on the central coast of Belize. It is a tradition deeply rooted in African heritage, serving as a mechanism for promoting unity and maintaining a shared sense of identity among the local community. The dance is most prominently featured during the annual Christmas Bram and Sambai celebrations, which take place on December 25 and 26. \n\nDuring these festivities, the Bram involves participants traveling from house to house, singing and dancing in a call-and-response style. This procession is accompanied by locally crafted instruments, specifically the Gumbay and Sambai drums. Hosts in the village provide food and drinks to welcome the participants as they move from the northern point of the peninsula on Christmas Day to the southern end, reversing the route on Boxing Day. \n\nThe Sambai dance itself is performed at night, with participants gathering around a bonfire. Historically, the dance was associated with crop planting and courtship. During the event, drummers and singers perform a mix of traditional and modern songs that often address contemporary social issues. The festivities typically conclude with a circle dance that serves as a symbol of peace and unity. \n\nThe transmission of the Sambai is primarily achieved through observation, ensuring the continuity of the practice across generations. Within the community, there is a division of roles: men are responsible for leading the drumming and the construction of the instruments, while women are tasked with the transmission of the songs and dances, as well as raising awareness about the tradition. These celebrations are viewed as a vital link between the past and the present, helping the community mitigate the risks associated with development and globalization. \n\nBecause the sources are limited to the UNESCO documentation of the Christmas Bram and Sambai, many technical aspects of the dance remain undocumented. Specific details regarding footwork, posture, rhythm, and the precise mechanics of the circle dance are not described in the sources. Furthermore, while the dance is part of a living tradition, the sources do not provide a detailed history of its evolution or specific regional variants outside of the Gales Point Manatee context.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -61,6 +73,176 @@
    "punta"
   ]
  },
- "fingerprint": "0c46663aa1490f00",
- "updated": "2026-12-20"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The Sambai is rooted in African heritage and is practiced in the Gales Point Manatee village in Belize. It is historically linked to crop planting and courtship.",
+   "how_it_is_danced": "The dance takes place at night around a bonfire. It concludes with a circle dance symbolizing peace and unity. Specific footwork, posture, and gestures are not described in sources.",
+   "music_and_instruments": "Music is performed using Gumbay and Sambai drums. The style involves call-and-response singing, with drummers and singers performing both traditional and modern songs.",
+   "costume_and_setting": "The dance is performed at night around a bonfire in the village of Gales Point Manatee.",
+   "occasions_and_meaning": "The Sambai is part of the annual Christmas Bram and Sambai celebrations held on December 25 and 26. It serves to strengthen community bonds, promote unity, and connect the past with the present.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "not described in sources",
+   "lineage": "not described in sources"
+  },
+  "teaching": {
+   "rhythm": "not described in sources",
+   "formation": "circle dance",
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
+  },
+  "claims": [
+   {
+    "text": "The Sambai is a traditional dance from the Gales Point Manatee village in Belize.",
+    "source": "https://ich.unesco.org/en/RL/02298"
+   },
+   {
+    "text": "The dance is performed at night around a bonfire.",
+    "source": "https://ich.unesco.org/en/RL/02298"
+   },
+   {
+    "text": "The dance is historically associated with crop planting and courtship.",
+    "source": "https://ich.unesco.org/en/RL/02298"
+   },
+   {
+    "text": "The music is led by Gumbay and Sambai drums using a call-and-response style.",
+    "source": "https://ich.unesco.org/en/RL/02298"
+   },
+   {
+    "text": "Men lead the drumming and instrument making, while women transmit the songs and dances.",
+    "source": "https://ich.unesco.org/en/RL/02298"
+   },
+   {
+    "text": "The festivities conclude with a circle dance symbolizing peace and unity.",
+    "source": "https://ich.unesco.org/en/RL/02298"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific footwork and movement vocabulary",
+   "Detailed musical structure beyond instrumentation and vocal style",
+   "Historical timeline of the dance's development beyond its current status",
+   "Regional variations outside of Gales Point Manatee"
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "call-and-response",
+   "instruments": [
+    "Gumbay drum",
+    "Sambai drum"
+   ],
+   "vocal_style": "call-and-response",
+   "musical_form": "traditional and modern songs",
+   "mood_keywords": [
+    "communal",
+    "celebratory"
+   ],
+   "reference_recordings": [],
+   "sound_description": "not described in sources"
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "circle dance around a bonfire",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "not described in sources",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Bonfire Rhythms of Gales Point Manatee",
+   "logline": "Explore the Afro-Creole Sambai, a night-time dance tradition that unites a Belizean village through drumming and song.",
+   "beats": [
+    "Introduction to the village of Gales Point Manatee.",
+    "The significance of the Christmas Bram and Sambai.",
+    "The role of the Gumbay and Sambai drums.",
+    "The bonfire as a focal point for the dance.",
+    "The community structure of the dance (men drumming, women singing).",
+    "The closing circle dance."
+   ],
+   "visual_motifs": [
+    "Bonfire at night",
+    "Gumbay drums",
+    "Coastal village landscape"
+   ],
+   "instructor_persona": "not described in sources",
+   "music_cue": "not described in sources"
+  },
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
+  "researched_at": "2026-12-23T17:48:48Z",
+  "qc_score": 9.4
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 5,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "sound",
+    "label": "the instruments and what the music sounds like"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 13,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/sambai.json"
+ },
+ "fingerprint": "66f3ccb4ed47b1ab",
+ "updated": "2026-12-23"
 }

@@ -5,7 +5,7 @@
  "title": "Rigodon  - Tutorial; servizio a domicilio",
  "channel": "FOLK DEL CALZINO SPAIATO",
  "viewer_ratio": 0.25,
- "analysed_at": "2026-12-21T21:54:20Z",
+ "analysed_at": "2026-12-23T18:32:50Z",
  "url": "https://www.youtube.com/watch?v=cZkwk3n8cRA",
  "evidence_version": 2,
  "identity_card": true,
@@ -16,6 +16,124 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "failed",
- "attempts": 1
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher explains steps with cheerful enthusiasm, using a mannequin as a partner to demonstrate interactions. She breaks down the dance into walking, skipping, and turning parts with personal verbal encouragement.",
+  "language": "Italian",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:01",
+    "segment": "intro",
+    "note": "Teacher introduces the rigodon dance with friends from Verona and Monzambano."
+   },
+   {
+    "t": "0:22",
+    "segment": "breakdown",
+    "note": "Teacher demonstrates hopping and skipping steps in place."
+   },
+   {
+    "t": "1:09",
+    "segment": "breakdown",
+    "note": "Teacher demonstrates walking step to the left."
+   },
+   {
+    "t": "1:26",
+    "segment": "breakdown",
+    "note": "Teacher demonstrates turning around the mannequin with arm movements."
+   },
+   {
+    "t": "1:55",
+    "segment": "breakdown",
+    "note": "Teacher explains the man's part stepping to the right and left."
+   },
+   {
+    "t": "2:18",
+    "segment": "breakdown",
+    "note": "Teacher demonstrates the woman's part starting to the left."
+   },
+   {
+    "t": "2:34",
+    "segment": "music_practice",
+    "note": "Teacher practices the steps to recorded music with claps and dancing."
+   }
+  ],
+  "counting_scheme": "1-2-3-4",
+  "cues": [
+   "un due tre quattro"
+  ],
+  "metaphors": [
+   "tipo metà dell'asilo"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "pas de rigaudon",
+    "counts": "1-2-3-4",
+    "description": "Stepping and hopping in place."
+   },
+   {
+    "name": "camminata",
+    "counts": "1-2-3-4",
+    "description": "Walking step to the left and right."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear breakdown of steps",
+    "Visual demonstration with a mannequin"
+   ],
+   "what_hinders": [
+    "Slightly informal setting"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:15",
+    "text": "La danza è semplicitissima."
+   },
+   {
+    "t": "1:15",
+    "text": "Difficile? Direi di no."
+   },
+   {
+    "t": "2:30",
+    "text": "Speriamo che con la musica venga meglio."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 22,
+    "end_s": 39,
+    "topic": "movement",
+    "observation": "Teacher demonstrates skipping steps in place in front of camera.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact weight transfer details",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 109,
+    "end_s": 115,
+    "topic": "movement",
+    "observation": "Teacher demonstrates walking to the side past a mannequin.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "occlusion behind mannequin",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Using a mannequin on a pedestal as a static dance partner to show relative positioning during turns and figures."
+ },
+ "attempts": 2
 }

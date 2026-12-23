@@ -271,23 +271,143 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "signature_moves": "performance"
+   "signature_moves": "performance",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "YpBBtp2jjYo",
+   "url": "https://www.youtube.com/watch?v=YpBBtp2jjYo",
+   "title": "MAGUNATIP// How to dance// Malaysian Tradisional Dance",
+   "channel": "Ben Jatim Channel",
+   "analysed_on": "2026-12-23",
+   "level": "beginner",
+   "language": "Malay",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the basic step of the Magunatip dance."
+    },
+    {
+     "t": "0:31",
+     "seconds": 31,
+     "segment": "slow_practice",
+     "note": "The teacher performs the basic step at a slower tempo for the students to follow."
+    },
+    {
+     "t": "0:54",
+     "seconds": 54,
+     "segment": "follow_along",
+     "note": "The students practice the basic step while the bamboo poles are being rhythmically struck."
+    },
+    {
+     "t": "1:20",
+     "seconds": 80,
+     "segment": "follow_along",
+     "note": "The students continue to practice the basic step with the bamboo poles."
+    },
+    {
+     "t": "1:58",
+     "seconds": 118,
+     "segment": "follow_along",
+     "note": "The students practice the basic step with the bamboo poles."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Step",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "A series of hops and steps between the bamboo poles."
+    }
+   ],
+   "cues": [
+    "1-2-3-4-5-6-7-8"
+   ],
+   "common_mistakes": [
+    "Incorrect timing with the bamboo poles",
+    "Incorrect foot placement"
+   ],
+   "safety": [
+    "The teacher emphasizes the importance of timing to avoid getting feet caught between the bamboo poles."
+   ],
+   "teacher_style": "The teacher provides direct, hands-on instruction, demonstrating the steps and then guiding students through the rhythm. He actively corrects the students' timing and positioning to ensure they stay in sync with the bamboo poles.",
+   "distinctive_method": "The teacher uses a combination of demonstration and rhythmic counting to teach the dance, with a focus on timing and coordination.",
+   "what_works": [
+    "The teacher breaks down the steps into smaller, manageable parts.",
+    "The teacher demonstrates the steps at a slower tempo before increasing the speed."
+   ],
+   "what_hinders": [
+    "The video quality is low, making it difficult to see the footwork clearly.",
+    "The teacher does not provide verbal explanations for the steps, relying solely on demonstration."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic step of the Magunatip dance, showing the footwork and the rhythm.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 31,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "The teacher performs the basic step at a slower tempo, allowing the students to observe the movement clearly.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 54,
+     "end_s": 65,
+     "topic": "teaching",
+     "observation": "The teacher guides the students as they practice the basic step with the bamboo poles, ensuring they stay in sync.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 120,
+     "end_s": 130,
+     "topic": "teaching",
+     "observation": "The teacher continues to guide the students as they practice the basic step with the bamboo poles.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 158,
+     "end_s": 168,
+     "topic": "teaching",
+     "observation": "The teacher provides feedback to the students as they practice the basic step with the bamboo poles.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "0ZU7rAT6pTM",
@@ -353,6 +473,6 @@
   "polished": false,
   "file": "episodes/magunatip-sabah.json"
  },
- "fingerprint": "2a1c4445e9923832",
- "updated": "2026-12-22"
+ "fingerprint": "4f770593b9fca938",
+ "updated": "2026-12-23"
 }

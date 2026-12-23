@@ -1,0 +1,139 @@
+{
+ "slug": "makishi-zambia",
+ "version": 4,
+ "fingerprint": "bac5a3fc794fff6c",
+ "asked_at": "2026-12-23T18:55:28Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kuba_masquerade",
+   "kind": "encyclopedia",
+   "chars": 3206
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Mascarade_des_Makishi",
+   "kind": "encyclopedia",
+   "chars": 3207
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Mascarada_Makishi",
+   "kind": "encyclopedia",
+   "chars": 3187
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00140",
+   "kind": "register",
+   "chars": 2084
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Makishi masquerade is performed at the end of the mukanda, an annual initiation ritual for boys between the ages of eight and twelve.",
+   "stands_on": "https://ich.unesco.org/en/RL/00140",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Each initiate is assigned a specific masked character, which remains with him throughout the entire process.",
+   "stands_on": "https://ich.unesco.org/en/RL/00140",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Mascarada_Makishi",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Cada iniciado é associado a um personagem mascarado particular, que o acompanha durante todo o processo de iniciação."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Chisaluke represents a powerful and wealthy man with spiritual influence; the Mupala is the lord of the mukanda and protective spirit with supernatural abilities",
+   "stands_on": "https://ich.unesco.org/en/RL/00140",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Pwevo is a female character representing the ideal woman and is responsible for the musical accompaniment of the rituals and dances.",
+   "stands_on": "https://ich.unesco.org/en/RL/00140",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Mascarada_Makishi",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Pwevo é uma personagem feminina que representa a mulher ideal e é responsável pelo acompanhamento musical de ritos e danças."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The entire village attends the Makishi dance and pantomime- like performance until the graduates re-emerge from the camp",
+   "stands_on": "https://ich.unesco.org/en/RL/00140",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In former times, it took place over a period of several months and represented the raison d’être of the Makishi masquerade.",
+   "stands_on": "https://ich.unesco.org/en/RL/00140",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Mascarada_Makishi",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Em tempos anteriores, durava vários meses e representava o motivo da mascarada Makishi."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 3,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://pt.wikipedia.org/wiki/Mascarada_Makishi",
+   "quote": "Na Zâmbia, o povo Luvale celebra o festival Makishi ou mascarada Makishi como marco do fim do kumukanda ou mukanda (iniciação).",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://pt.wikipedia.org/wiki/Mascarada_Makishi",
+   "quote": "O Chisaluke representa um homem rico de grande poder, com influência espiritual; o Mupala é o \"senhor\" da mukanda e o espírito protetor, com habilidades sobrenaturais; Pwevo é uma personagem feminina que representa a mulher ideal e é respon",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://pt.wikipedia.org/wiki/Mascarada_Makishi",
+   "quote": "A cidade inteira assiste a dança e a representação da pantomima de Makishi até que os iniciados regressem do acampamento para se juntarem às suas comunidades como adultos.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

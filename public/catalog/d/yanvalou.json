@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "yanvalou",
  "name": "Yanvalou",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "HT"
@@ -11,12 +11,21 @@
   "slug": "yanvalou",
   "name": "Yanvalou",
   "country": "Haiti",
+  "country_code": "HT",
+  "flag_emoji": "🇭🇹",
   "region": "Caribbean",
+  "family": "ritual-sacred",
   "era": "pre-1804",
   "tagline": "Humble plea in Fon.",
   "profile": "Haitian Vodou Rada dance honoring Danbala; undulating spine. Sacred.",
   "aliases": [
-   "Yanvalou"
+   "Yanvalou",
+   "Yanvalou Fran",
+   "Yanvalou debout",
+   "Yanvalou des bas",
+   "Yanvalou z'epaules",
+   "Yanvalou Gede",
+   "Yanvalou Maskowan"
   ],
   "related": [
    "kompa",
@@ -24,6 +33,12 @@
    "rumba",
    "bolero"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yanvalou",
+   "https://www.wikidata.org/wiki/Q10394560"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Yanvalou",
+  "wikidata_qid": "Q10394560",
   "unesco": false,
   "hero_video_youtube_id": "fyny3Npb70o",
   "image_significance": {
@@ -32,6 +47,19 @@
   },
   "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.55,
+  "last_researched_at": "2026-12-23T17:48:13Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Yanvalou is a foundational rhythm and dance within the practice of Haitian Vodou, with its roots tracing back to the Fon and Mahi peoples of present-day Benin, West Africa. The name itself translates to 'humble plea' in the Fon language, reflecting its primary function as a communicative tool between the practitioner and the divine. Within the context of Haitian Rada rituals, the dance is performed to honor specific lwa, most notably Damballah, the serpent spirit associated with fertility, and Agwé, the deity of the sea. The dance is a living tradition, maintained through the performance of Rada rites in Haiti.\n\nThe physical execution of Yanvalou is defined by its slow, hypnotic quality, which is often compared to the movement of waves on the ocean. Dancers maintain a low center of gravity with knees bent, placing their hands on their knees to facilitate the primary movement: a continuous, fluid spinal undulation. This motion travels from the head down to the pelvis, creating a 'boneless' appearance that mimics the movement of a snake. This serpentine quality is central to the dance's identity, as it directly evokes the nature of the lwa Damballah.\n\nThere are several variations of the dance, each serving different ceremonial or rhythmic needs. Yanvalou Fran is considered the base version. Other forms include Yanvalou debout, which is performed standing, and Yanvalou des bas, which is performed in a squatting position. Yanvalou z'epaules focuses on shoulder movements. Specialized versions exist for specific ceremonies, such as Yanvalou Gede, a slower version of the Banda rhythm used during the Fet Gede, or 'Festival of the Dead.' A more advanced, rhythmically complex form known as Yanvalou Maskowan requires mastery of the other styles.\n\nThe music accompanying Yanvalou is provided by a specific ensemble of percussion instruments: the maman, the seconde (or segun), and the boula (or bass) drums, accompanied by an ogan, which is an iron bell. The rhythm is characterized by its slow, fluid pace. While the dance is highly structured in its physical requirements—specifically the spinal undulation and the low stance—the specific footwork is not described in the sources. The dance is not intended for entertainment, but rather as a spiritual connection to the deities, performed within the sacred space of the Vodou ceremony.",
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Yanvalou is a sacred dance performed during Rada rituals in Haitian Vodou.",
+  "movie_ready": false,
+  "tradition_status": "living",
+  "teaching_held": {
+   "why": "own"
+  },
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -45,61 +73,119 @@
    "bolero"
   ]
  },
- "performances": [
-  {
-   "youtube_id": "fyny3Npb70o",
-   "url": "https://www.youtube.com/watch?v=fyny3Npb70o",
-   "analysed_on": "2026-12-06",
-   "observation": {
-    "setting": "Indoors on a dark stage with a black curtain background",
-    "dancers": "One female dancer and one male percussionist",
-    "formation_and_space": "Solo dancer moving in place and traveling across the performance space",
-    "posture": "Torso upright with frequent flexing and undulating movements of the spine, knees slightly bent",
-    "footwork": "Stepping from side to side and pivoting on the balls of the feet in time with the drum beats",
-    "arms_and_hands": "Arms extended out to the sides with soft wrists, framing the body, or raised overhead with gentle hand movements",
-    "hips_and_torso": "Hips sway naturally as the spine undulates and flexes forward and backward",
-    "partnering": "None",
-    "levels_jumps_turns": "Dancer transitions from standing to kneeling on the floor and executes gentle turns",
-    "costume_and_props": "Dancer wears a white sleeveless top, a long white skirt, and a white headwrap; percussionist wears a light blue button-down shirt",
-    "cannot_infer": "Exact foot placements under the long skirt are partially occluded.",
-    "music_heard": {
-     "instruments": [
-      "drums"
-     ],
-     "vocals": "none",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 27,
-      "end_s": 40,
-      "what": "Dancer holds arms extended to the sides while undulating the spine and stepping in place."
-     },
-     {
-      "start_s": 56,
-      "end_s": 70,
-      "what": "Dancer raises arms upward and arches the upper back while turning."
-     },
-     {
-      "start_s": 125,
-      "end_s": 139,
-      "what": "Dancer kneels on the floor, waving arms and torso in a fluid, sweeping motion."
-     },
-     {
-      "start_s": 142,
-      "end_s": 155,
-      "what": "Dancer travels across the stage while spinning and undulating the torso."
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "Yanvalou originates from the Fon and Mahi peoples of present-day Benin, West Africa, and was brought to Haiti where it became a central component of Vodou Rada rituals.",
+   "how_it_is_danced": "The dance is characterized by a low center of gravity, bent knees, and hands placed on the knees. The primary movement is a fluid, serpentine spinal undulation that flows from the head to the pelvis.",
+   "music_and_instruments": "The rhythm is performed on a set of three drums—the maman, the seconde, and the boula—along with an ogan (iron bell).",
+   "costume_and_setting": "not described in sources",
+   "occasions_and_meaning": "Performed during Rada rituals to honor Damballah and Agwé; Yanvalou Gede is specifically used during the Fet Gede.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "Includes Yanvalou Fran (base), Yanvalou debout (standing), Yanvalou des bas (squatting), Yanvalou z'epaules (shoulders), Yanvalou Gede (slower, Banda-related), and Yanvalou Maskowan (advanced).",
+   "lineage": "Derived from the Fon and Mahi peoples of Benin."
+  },
+  "claims": [
+   {
+    "text": "Yanvalou is a rhythm and dance originating in Haitian Vodou.",
+    "source": "https://en.wikipedia.org/wiki/Yanvalou"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "The name means 'humble plea' in the Fon language.",
+    "source": "https://en.wikipedia.org/wiki/Yanvalou"
+   },
+   {
+    "text": "The dance is performed during Rada rituals to honor Damballah and Agwé.",
+    "source": "https://en.wikipedia.org/wiki/Yanvalou"
+   },
+   {
+    "text": "The dance originates from the Fon and Mahi peoples of Benin.",
+    "source": "https://en.wikipedia.org/wiki/Yanvalou"
+   },
+   {
+    "text": "The movement is characterized by hands on bent knees and spinal undulations.",
+    "source": "https://en.wikipedia.org/wiki/Yanvalou"
+   },
+   {
+    "text": "The rhythm is played on three drums and an iron bell.",
+    "source": "https://en.wikipedia.org/wiki/Yanvalou"
    }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific footwork patterns",
+   "Formation and spatial path",
+   "Costume details",
+   "Specific tempo (BPM)",
+   "Instructional methodology"
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "maman drum",
+    "seconde drum",
+    "boula drum",
+    "ogan"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "slow",
+    "hypnotic",
+    "fluid"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A slow, hypnotic percussion-driven sound featuring three drums and an iron bell, designed to evoke the movement of ocean waves."
+  },
+  "episode_brief": {
+   "title_hook": "",
+   "logline": "",
+   "beats": [],
+   "visual_motifs": [
+    "ocean waves",
+    "serpentine movement"
+   ],
+   "music_cue": ""
+  },
+  "connections": [
+   {
+    "name": "Banda",
+    "relation": "shares_music",
+    "note": "Yanvalou Gede is a slower version of the Banda rhythm."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-23T17:48:13Z",
+  "qc_score": 9.55
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
+  "via": {
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance"
   }
- ],
- "fingerprint": "e59733408b58d42c",
- "updated": "2026-12-06"
+ },
+ "teaching_withheld": "Yanvalou is a sacred dance performed during Rada rituals in Haitian Vodou.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 7,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/yanvalou.json"
+ },
+ "fingerprint": "de5e515977ff1a84",
+ "updated": "2026-12-23"
 }

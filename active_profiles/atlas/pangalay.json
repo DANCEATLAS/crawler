@@ -1,67 +1,62 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
     "movement_profile": {
-      "arms_and_hands": "Emphasis on slow, controlled movements of shoulders, elbows, wrists, and fingers; use of brass fingernail extensions (janggay) to accentuate finger gestures",
-      "difficulty": "Intermediate due to required dexterity and flexibility",
-      "footwork": "Not described in sources",
-      "formation_and_space": "Performed solo, in pairs (Pangiluk), or groups; spatial patterns not described",
-      "hips_and_torso": "Minimal hip movement except in Pakiring variant which emphasizes sideways swaying (kiring-kiring)",
-      "levels_and_jumps": "Not described in sources",
-      "partnering": "Male and female dancers may perform together in Pangiluk; male Pangasik features martial movements",
-      "posture": "Upright with relaxed shoulders; arms extended with fluid articulation",
+      "arms_and_hands": "Fluid, undulating movements of the shoulders, elbows, and wrists; use of brass fingernail extensions (janggay).",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "Sideways swaying of the hips in the Pakiring variant.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Pangiluk features both male and female dancers.",
+      "posture": "not described in sources",
       "signature_moves": [
         {
-          "description": "Delicate finger fluttering enhanced by brass fingernail extensions",
-          "name": "Janggay flutter"
-        },
-        {
-          "description": "Smooth, rolling shoulder movements coordinating with arm gestures",
-          "name": "Shoulder wave"
+          "description": "Sideways swaying movement of the hips.",
+          "name": "Kiring-kiring"
         }
       ],
-      "tempo_feel": "Slow and fluid",
-      "what_to_avoid": "Outsiders should respect cultural context and avoid inappropriate use of sacred or ceremonial elements; no specific restrictions described"
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
     },
     "music_profile": {
       "instruments": [
-        "Bamboo castanets (sometimes used by Sama-Bajau)",
-        "Vocal singing in Sama language"
+        "bamboo castanets"
       ],
-      "meter": "Not described in sources",
+      "meter": "not described in sources",
       "mood_keywords": [
-        "graceful",
-        "fluid",
         "festive"
       ],
-      "musical_form": "Traditional folk song form",
+      "musical_form": "not described in sources",
       "reference_recordings": [
         {
-          "artist": "Gaya Band",
-          "source": "https://en.wikipedia.org/wiki/Pangalay",
+          "artist": "Hainun",
           "title": "Dayang Dayang"
-        },
-        {
-          "artist": "Nur-Ainun Pangilan (Hainun)",
-          "source": "https://en.wikipedia.org/wiki/Pangalay",
-          "title": "Kiriring Pakiriring"
         }
       ],
-      "rhythm_pattern": "Not described in sources",
-      "sound_description": "The music features gentle folk vocals in the Sama language, often accompanied by bamboo castanets producing a light percussive texture, creating a rhythmic yet delicate atmosphere that complements the dance's fluid arm and hand movements.",
-      "tempo_bpm": "Not described in sources",
-      "vocal_style": "Folk singing in Sama language"
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Sama language folk singing"
     },
     "teaching": {
       "basic_steps": [],
-      "formation": "Performed solo or in groups; male and female dancers may perform separately or together (Pangiluk)",
-      "level_notes": "Requires dexterity and flexibility in shoulders, elbows, wrists; beginners should focus on slow, controlled arm and hand movements",
-      "rhythm": "Not described in sources"
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "fb6b792a5cd523dd5afa79fbbf5f31ce2843da330cb83037559b2a8ec20d1ff2",
+  "fingerprint": "521980c235cf20fd775df52293692511661d9659d165e5f38afb4b03303e4126",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -69,9 +64,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, formation_and_space",
-      "music_structure: meter, rhythm_pattern",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "music_structure: meter, rhythm_pattern, sound_description",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic counts or meter used in traditional Pangalay accompaniment? Evidence needed: Ethnomusicological field recordings or instructional manuals from the Tawi-Tawi region."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -95,7 +91,17 @@
   ],
   "music_options": [],
   "name": "Pangalay",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "dee1bcd47d5019b5",
+      "next_evidence": "Ethnomusicological field recordings or instructional manuals from the Tawi-Tawi region.",
+      "question": "What are the specific rhythmic counts or meter used in traditional Pangalay accompaniment?",
+      "source": "https://en.wikipedia.org/wiki/Pangalay",
+      "status": "candidate_unreviewed",
+      "why_needed": "To enable the creation of the missing lesson_ladder and rhythm fields."
+    }
+  ],
   "research_file": "research_results/pangalay.json",
   "runtime_active": false,
   "scope": {

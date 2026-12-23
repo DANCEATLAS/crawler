@@ -4,8 +4,36 @@
  "tags": [
   "names_the_feeling"
  ],
- "written_at": "2026-12-16T06:09:51Z",
+ "written_at": "2026-12-23T18:11:05Z",
+ "question": 2,
  "sources": [
+  {
+   "url": "https://arxiv.org/abs/2003.07996",
+   "kind": "preprint",
+   "title": "Cross Lingual Cross Corpus Speech Emotion Recognition",
+   "authors": "Shivali Goel, Homayoon Beigi",
+   "year": "2020",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/1801.06353",
+   "kind": "preprint",
+   "title": "Transfer Learning for Improving Speech Emotion Classification Accuracy",
+   "authors": "Siddique Latif, Rajib Rana, Shahzad Younis, Junaid Qadir, Julien Epps",
+   "year": "2018",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/1708.03920",
+   "kind": "preprint",
+   "title": "Towards Speech Emotion Recognition \"in the wild\" using Aggregated Corpora and Deep Multi-Task Learning",
+   "authors": "Jaebok Kim, Gwenn Englebienne, Khiet P. Truong, Vanessa Evers",
+   "year": "2017",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
   {
    "url": "https://europepmc.org/article/MED/37015129",
    "kind": "paper",
@@ -43,10 +71,34 @@
    "cited_by": 8
   }
  ],
- "quotes_offered": 0,
- "findings": [],
- "principle": "The sources discuss speech emotion recognition and machine learning techniques for audio processing, which are not about learning or teaching movement, music, or the wish to keep practising.",
- "for_the_teacher": [],
- "when_it_does_not_apply": "",
- "status": "thin"
+ "read_from": [
+  "arXiv",
+  "Europe PMC"
+ ],
+ "quotes_offered": 3,
+ "findings": [
+  {
+   "finding": "Models trained on one dataset often perform poorly when applied to different speakers or languages.",
+   "quote": "The performance of such systems has been shown to drop significantly in cross-corpus and cross-language scenarios.",
+   "source": "https://arxiv.org/abs/1801.06353"
+  },
+  {
+   "finding": "Transformer-based models show robustness but may still lack fairness toward individual speakers.",
+   "quote": "Our investigations reveal that transformer-based architectures are more robust compared to a CNN-based baseline and fair with respect to gender groups, but not towards individual speakers.",
+   "source": "https://europepmc.org/article/MED/37015129"
+  },
+  {
+   "finding": "Multi-task learning and adversarial methods are being developed to improve how models handle diverse, real-world data.",
+   "quote": "In order to improve the generalisation capabilities of the emotion models, we propose to use Multi-Task Learning (MTL) and use gender and naturalness as auxiliary tasks",
+   "source": "https://arxiv.org/abs/1708.03920"
+  }
+ ],
+ "principle": "Recognizing emotions from voice is difficult outside of controlled laboratory settings because models often struggle to generalize across different speakers, languages, and recording conditions.",
+ "for_the_teacher": [
+  "Do not rely solely on voice analysis to interpret the user's emotional state, as it may be inaccurate for individual speakers.",
+  "Ask the user how they are feeling if the AI is uncertain, rather than assuming based on vocal tone alone.",
+  "Be prepared for the AI to misinterpret the user's mood if they are speaking in a language or accent not well-represented in the training data."
+ ],
+ "when_it_does_not_apply": "The findings are based on research papers, several of which are preprints that have not yet undergone formal peer review.",
+ "status": "ok"
 }

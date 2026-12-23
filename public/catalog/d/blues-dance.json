@@ -2,9 +2,8 @@
  "contract": "da_dance_v1",
  "slug": "blues-dance",
  "name": "Blues dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
- "same_as": "blues-dancing",
  "countries": [
   "US"
  ],
@@ -321,20 +320,188 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
-   }
-  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "-kR1-n6RUe0",
+   "url": "https://www.youtube.com/watch?v=-kR1-n6RUe0",
+   "title": "Basic Blues dance lesson; Basic Step, Slow Drag, Solo Movements I. Las Vegas, Sept. 23, 2014.",
+   "channel": "Vegas Blues Dance",
+   "analysed_on": "2026-12-23",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces himself and his partner."
+    },
+    {
+     "t": "0:22",
+     "seconds": 22,
+     "segment": "breakdown",
+     "note": "Teacher explains and demonstrates the basic step."
+    },
+    {
+     "t": "0:48",
+     "seconds": 48,
+     "segment": "breakdown",
+     "note": "Teacher explains the partner connection."
+    },
+    {
+     "t": "1:30",
+     "seconds": 90,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates and explains the tuck turn."
+    },
+    {
+     "t": "1:41",
+     "seconds": 101,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates and explains the inside turn."
+    },
+    {
+     "t": "1:51",
+     "seconds": 111,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates and explains the rock and rotate."
+    },
+    {
+     "t": "2:18",
+     "seconds": 138,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates and explains the pop turn."
+    },
+    {
+     "t": "3:46",
+     "seconds": 226,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates and explains solo movements like the boogie drop and lunge."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Slow Drag",
+     "counts": "1-2-3-4",
+     "description": "A basic step involving a step and a pulse."
+    },
+    {
+     "name": "Tuck Turn",
+     "counts": "1-2-3-4",
+     "description": "A turn where the follower goes through with the right hand."
+    },
+    {
+     "name": "Inside Turn",
+     "counts": "1-2-3-4",
+     "description": "A turn where the leader looks at their watch."
+    },
+    {
+     "name": "Rock and Rotate",
+     "counts": "1-2-3-4",
+     "description": "A combination of rotational steps and a rock step."
+    },
+    {
+     "name": "Pop Turn",
+     "counts": "1-2-3-4",
+     "description": "A turn involving a step back and a rotation."
+    },
+    {
+     "name": "Boogie Drop",
+     "counts": "1-2-3-4",
+     "description": "A solo movement where weight is collected on one foot and dropped."
+    },
+    {
+     "name": "Lunge",
+     "counts": "1-2-3-4",
+     "description": "A solo movement involving a big lunge step."
+    }
+   ],
+   "cues": [
+    "step, pulse, step, pulse",
+    "collect our weight on one foot",
+    "make sure the elbow is pointing down"
+   ],
+   "images": [
+    "it feels like, oh yeah, this dance"
+   ],
+   "common_mistakes": [
+    "trying to step around our partner"
+   ],
+   "teacher_style": "The teacher uses a casual, friendly tone and provides clear, step-by-step instructions. He frequently demonstrates the moves with a partner to show how they work in a social setting.",
+   "distinctive_method": "The teacher emphasizes the feeling of the dance by contrasting it with other, non-blues movements.",
+   "what_works": [
+    "clear verbal explanations",
+    "demonstrating with a partner"
+   ],
+   "what_hinders": [
+    "lack of music"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Teacher introduces himself and his partner in a studio setting.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 22,
+     "end_s": 35,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the basic step with a pulse.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 48,
+     "end_s": 60,
+     "topic": "teaching",
+     "observation": "Teacher explains how to connect with a partner.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 130,
+     "end_s": 140,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the tuck turn.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 190,
+     "end_s": 205,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the rock and rotate.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 346,
+     "end_s": 360,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the boogie drop.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "_lvHtxvNi_c",
@@ -406,6 +573,6 @@
   "polished": false,
   "file": "episodes/blues-dance.json"
  },
- "fingerprint": "da87870719ebc765",
- "updated": "2026-12-22"
+ "fingerprint": "a9b35c8cd60bb96c",
+ "updated": "2026-12-23"
 }

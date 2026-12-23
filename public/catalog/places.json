@@ -25,35 +25,35 @@
    "closed": 19,
    "unknown": 16,
    "open_places_with_an_address_to_ask": 14,
-   "of_them_answered_the_night_when_last_asked": 7,
+   "of_them_answered_the_night_when_last_asked": 8,
    "written_from_general_knowledge_and_not_checked": 51
   },
   "the_taking": {
    "places_read": 19,
-   "what_they_say_is_taken": 10,
-   "only_checked_against_a_profile": 4,
+   "what_they_say_is_taken": 11,
+   "only_checked_against_a_profile": 3,
    "only_looked_at_or_measured": 5
   },
   "the_one_body": {
-   "published_dances": 1508,
-   "known_in_one_way_only_by_words": 677,
-   "subjects_two_kinds_of_source_speak_of": 3806,
-   "of_those_nothing_compares": 3544,
-   "statements_in_words": 10092,
-   "of_them_held_by_a_second_kind_of_source": 69
+   "published_dances": 1552,
+   "known_in_one_way_only_by_words": 700,
+   "subjects_two_kinds_of_source_speak_of": 3774,
+   "of_those_nothing_compares": 3457,
+   "statements_in_words": 10374,
+   "of_them_held_by_a_second_kind_of_source": 88
   },
   "to_the_agent": {
-   "dances_with_a_small_ready_file": 210,
-   "of_them_with_a_grade_on_what_they_state": 210,
-   "of_them_in_which_a_second_kind_of_source_holds_something": 88,
+   "dances_with_a_small_ready_file": 229,
+   "of_them_with_a_grade_on_what_they_state": 229,
+   "of_them_in_which_a_second_kind_of_source_holds_something": 95,
    "agents_ever_given_the_door": 0
   }
  },
  "the_road_in_words": [
   "The places: 86 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 24 are free to read and are not read; 8 wait for a step of the owner's; 19 are closed; 16 were never asked.",
-  "The taking: of the 19 places read, what the place says is taken from 10; 4 are read only for whether they state what a profile already states; 5 are only looked at or measured.",
-  "The one body: of 1508 published dances, 677 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 3806 times, and nothing compares them 3544 times. Of 10092 statements in words, 69 are held by a second kind of source.",
-  "To the agent: 210 dances have a small ready file for an agent; 210 of those files say, subject by subject, what stands behind what they state, and in 88 a second kind of source holds something; 0 agents were ever given the door."
+  "The taking: of the 19 places read, what the place says is taken from 11; 3 are read only for whether they state what a profile already states; 5 are only looked at or measured.",
+  "The one body: of 1552 published dances, 700 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 3774 times, and nothing compares them 3457 times. Of 10374 statements in words, 88 are held by a second kind of source.",
+  "To the agent: 229 dances have a small ready file for an agent; 229 of those files say, subject by subject, what stands behind what they state, and in 95 a second kind of source holds something; 0 agents were ever given the door."
  ],
  "kinds": [
   {
@@ -95,7 +95,7 @@
      "asked": {
       "answers": true,
       "how": "answered",
-      "on": "2026-12-22",
+      "on": "2026-12-23",
       "first_answered": "2026-12-19"
      }
     },
@@ -186,13 +186,15 @@
     {
      "id": "S3",
      "name": "The index of research on education (ERIC)",
-     "holds": "what was written on teaching, in English",
+     "holds": "what was written on teaching and on being taught, in English",
      "state": "read",
-     "takes": "checks",
+     "takes": "facts",
      "by": [
-      "witness"
+      "witness",
+      "teaching"
      ],
-     "checked": "the night's own record"
+     "checked": "the night's own record",
+     "note": "until 23 December 2026 read by one stage only, to check a dance's profile, while the mentor's reader of studies, whose subject it holds, never asked it (VULNERABILITIES.md, J55); from that day seven subjects of teaching are asked of it"
     },
     {
      "id": "S4",
@@ -238,7 +240,7 @@
      "asked": {
       "answers": true,
       "how": "answered",
-      "on": "2026-12-22",
+      "on": "2026-12-23",
       "first_answered": "2026-12-19"
      }
     },
@@ -253,7 +255,7 @@
      "asked": {
       "answers": false,
       "how": "HTTP 429",
-      "on": "2026-12-22",
+      "on": "2026-12-23",
       "first_answered": "2026-12-20"
      }
     },
@@ -302,7 +304,7 @@
      "asked": {
       "answers": true,
       "how": "answered",
-      "on": "2026-12-22",
+      "on": "2026-12-23",
       "first_answered": "2026-12-20"
      }
     }
@@ -334,9 +336,9 @@
      "takes": "nothing",
      "checked": "not checked: written from general knowledge on 19 December 2026",
      "asked": {
-      "answers": false,
-      "how": "TimeoutError",
-      "on": "2026-12-22",
+      "answers": true,
+      "how": "answered",
+      "on": "2026-12-23",
       "first_answered": "2026-12-19"
      }
     },
@@ -368,7 +370,7 @@
      "asked": {
       "answers": false,
       "how": "HTTP 403",
-      "on": "2026-12-22",
+      "on": "2026-12-23",
       "first_answered": null
      }
     },
@@ -382,7 +384,7 @@
      "asked": {
       "answers": false,
       "how": "HTTP 403",
-      "on": "2026-12-22",
+      "on": "2026-12-23",
       "first_answered": null
      }
     },
@@ -412,7 +414,7 @@
      "asked": {
       "answers": false,
       "how": "TimeoutError",
-      "on": "2026-12-22",
+      "on": "2026-12-23",
       "first_answered": null
      }
     },
@@ -472,7 +474,7 @@
      "asked": {
       "answers": false,
       "how": "HTTP 410",
-      "on": "2026-12-22",
+      "on": "2026-12-23",
       "first_answered": null
      }
     },
@@ -486,7 +488,7 @@
      "asked": {
       "answers": true,
       "how": "answered",
-      "on": "2026-12-22",
+      "on": "2026-12-23",
       "first_answered": "2026-12-19"
      }
     },
@@ -538,7 +540,7 @@
      "asked": {
       "answers": true,
       "how": "answered",
-      "on": "2026-12-22",
+      "on": "2026-12-23",
       "first_answered": "2026-12-20"
      }
     }
@@ -613,7 +615,7 @@
      "asked": {
       "answers": true,
       "how": "answered",
-      "on": "2026-12-22",
+      "on": "2026-12-23",
       "first_answered": "2026-12-20"
      }
     }
@@ -741,7 +743,7 @@
      "asked": {
       "answers": true,
       "how": "answered",
-      "on": "2026-12-22",
+      "on": "2026-12-23",
       "first_answered": "2026-12-20"
      }
     }
@@ -859,7 +861,7 @@
      "asked": {
       "answers": false,
       "how": "URLError",
-      "on": "2026-12-22",
+      "on": "2026-12-23",
       "first_answered": "2026-12-19"
      }
     },
@@ -1075,5 +1077,5 @@
   }
  ],
  "what_is_wrong_with_the_map": [],
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }
