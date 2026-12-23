@@ -3668,18 +3668,55 @@
    ],
    "not_understood": [
     "22 December (J50, J52): 'crowd wisdom' was built on learners' comments taken through the video service's interface: a lesson came in when learners praised it, teachers were put in order by praise, and a model wrote from the comments what learners find hard. The service's rules for developers (read again that morning: III.E.4.d, III.E.4.h, III.E.2) let data of the interface be kept thirty days, let nothing new be derived from it, and do not let what belongs to different owners be combined. No comment is asked for from this day, in any of the three places that asked. What was derived before still stands in the mentor's research: taking it out removes knowledge that cannot lawfully be gathered again, so it was put to the owner (Q11). What may take its place: what teachers say on film about what learners get wrong (read by the service's own model), published studies, and one day the product's own learners.",
-    "23 December: Q11 came back unanswerable for him and was decided here: nothing derived from comments is removed until its replacement stands (T1.1). Until then that body stays in the mentor's research, is not added to, and is older every day than the thirty days the service's rules allow: the replacement is the next piece of work for the mentor, before anything new."
+    "23 December: Q11 came back unanswerable for him and was decided here: nothing derived from comments is removed until its replacement stands (T1.1). Until then that body stays in the mentor's research, is not added to, and is older every day than the thirty days the service's rules allow: the replacement is the next piece of work for the mentor, before anything new.",
+    "23 December, measured before anything was changed: the default rules barely lean on the comments (38 of 39 stand without them); everything that answers a difficulty leaned on them wholly (0 of 14). The films held the witness the whole time: 437 difficulties named, 579 hard moments."
    ]
   },
   {
    "id": "T1.1",
    "parent": "T1",
-   "state": "paper",
+   "state": "partial",
    "text": "The learner's voice without the video service's comments: what teachers say on film, studies, our own learners",
    "not_understood": [
-    "22 December: the three sources are named and none is built as a replacement. The lesson reader already keeps 'common mistakes' as the teacher says them; the shelf of studies exists; the product has no learners yet. Until the owner answers Q11 the themes written from comments stand in the research, and nothing is added to them."
+    "22 December: the three sources are named and none is built as a replacement. The lesson reader already keeps 'common mistakes' as the teacher says them; the shelf of studies exists; the product has no learners yet. Until the owner answers Q11 the themes written from comments stand in the research, and nothing is added to them.",
+    "23 December: built for what is hard, from the films and (asked, not yet answered) from studies that asked learners. Nothing takes the place of 'what a lesson meant to learners', of 'what made a step fall into place', of the order of teachers, or of 7 answers known from comments alone. Whether a moment marked 'before a hard part' is one was read by eye on a handful. The product's own learners: none yet."
    ],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "shown_by": "pipeline/teaching.py (fuse: what the films show of a difficulty, FILM_MIN, HARD_MOMENTS; eric, ERIC, LEARNER_SCIENCE); pipeline/test_learners_side.py, 8 tests. Rehearsed on the library of 23 December (427 lessons studied for method): 18 of 25 answers to a difficulty stand on film, each met there by three teachers or more; with everything from comments taken away 18 remain where none did, and 38 of 39 default rules stand.",
+   "examined": "2026-12-23"
+  },
+  {
+   "id": "T1.2",
+   "parent": "T1",
+   "text": "When it is hard: the difficulty as teachers name it on film, what they do at the hard moment, what they offer; three teachers or more",
+   "state": "partial",
+   "shown_by": "pipeline/teaching.py (fuse, adjustments: teachers, teachers_name, at_the_hard_moment, stands_on); the door's brief (when_it_is_hard: teachers_on_film, teachers_name). Rehearsed 23 December on the real files; every answer read by name.",
+   "not_understood": [
+    "23 December: the published research carries it from the night of 23 December; that night is not read. A hard moment is what one cheap reader marked as one; no second reader looks at it."
+   ],
+   "with": [
+    "T8",
+    "T1.1",
+    "P4"
+   ],
+   "added": "2026-12-23",
+   "examined": "2026-12-23"
+  },
+  {
+   "id": "T1.3",
+   "parent": "T1",
+   "text": "What still stands on learners' comments alone is named and counted, so that its removal can be put to the owner exactly",
+   "state": "partial",
+   "shown_by": "counts of the mentor's research: answers_standing_on_comments_alone, default_rules_standing_without_comments; evidence_without_comments beside each practice (pipeline/teaching.py).",
+   "not_understood": [
+    "23 December: 7 answers, 15 things a lesson meant, the second line of what to remember about a learner, the third kind of evidence beside 28 practices, the order of 1,027 teachers. The removal is put to him after one night is read (rule 7: at the act, the exact thing in front of him)."
+   ],
+   "with": [
+    "O5.4",
+    "T1.1"
+   ],
+   "added": "2026-12-23",
+   "examined": "2026-12-23"
   },
   {
    "id": "T2",
@@ -5212,15 +5249,16 @@
    "not_understood": [
     "21 December (J44): the ruling is made by a list of words and two small models reading an encyclopedia's article restated. 14 dances are withheld under one entry and taught under a twin; 98 entries filed under 'ritual and sacred' are being built for teaching and 11 are ready, one with a children's game the writer made up. Not mended.",
     "22 December: 'withheld wins among the entries of one dance' is built: one Wikidata item or one name is enough to carry a withholding. The other half is not: no ruling rests on a community's own published words. 108 entries are held only because the catalogue files them under ritual and sacred, 65 because a twin is held, 18 because a keyword marked them and nobody read them. Kathak, Bhangra and Soleá are held this way, and each is taught in open classes in many countries: the rule errs on the careful side and says so in the dance's own file.",
-    "22 December, later: the rule as first made opened nothing by itself and held Capoeira, the Polonaise and Soleá, because the catalogue files them under ritual and sacred: one word the writer picked from eight. Corrected the same day: the filing is a mark to be read, and the two readers that read keyword-marked profiles end the hold when both find, each quoting the profile, that the dance is danced in public and nothing restricts it. 41 entries had been read as open already; 86 wait, forty a night. The dance's own mark is opened by no reading: Kathak stays held on its writer's word."
+    "22 December, later: the rule as first made opened nothing by itself and held Capoeira, the Polonaise and Soleá, because the catalogue files them under ritual and sacred: one word the writer picked from eight. Corrected the same day: the filing is a mark to be read, and the two readers that read keyword-marked profiles end the hold when both find, each quoting the profile, that the dance is danced in public and nothing restricts it. 41 entries had been read as open already; 86 wait, forty a night. The dance's own mark is opened by no reading: Kathak stays held on its writer's word.",
+    "23 December, the profiles read and the result read by name: 100 entries filed under ritual and sacred are read as open and taught, 9 stay held by the filing. For 16 of the 100 the reading rests on the profile's silence, and the two readers do not treat silence alike (J44). The reading knows only what the profile says."
    ],
    "with": [
     "X3.2",
     "O14.19"
    ],
    "added": "2026-12-21",
-   "examined": "2026-12-22",
-   "shown_by": "pipeline/restriction.py (holds, withheld), written on each entry by the build every night and read by the starting line, the older file of states, the episode packs and the door; pipeline/test_one_ruling.py. Run 148 of the nightly service, by hand on 22 December after pull request 121, read on the real library: 579 entries withheld at the door and the same 579 in the older file; no dance withheld under one entry and open under another; no withheld dance with steps, lessons, a small ready file or teaching chapters anywhere in the catalogue."
+   "examined": "2026-12-23",
+   "shown_by": "pipeline/restriction.py (holds, withheld), written on each entry by the build every night and read by the starting line, the older file of states, the episode packs and the door; pipeline/test_one_ruling.py. Run 148 of the nightly service, by hand on 22 December after pull request 121, read on the real library: 579 entries withheld at the door and the same 579 in the older file; no dance withheld under one entry and open under another; no withheld dance with steps, lessons, a small ready file or teaching chapters anywhere in the catalogue. 23 December, after the hand-run on pull request 123: 465 withheld at the door and the same 465 in the older file, entry by entry; no dance with two rulings."
   },
   {
    "id": "C7.2",
@@ -5231,6 +5269,22 @@
     "22 December: 191 entries are held for a reason that is not their own (family, twin, unread) and only a person's verdict opens them; nobody is asked (the owner, 2 December: automation only). Words a community published do exist for some: a nomination to the UNESCO lists is written with the community and says who may take part and what custom limits access; 46 entries carry such a reference. Nothing reads them for this. A lesson published by a teacher of the tradition is also a community's word that the dance is taught in the open, and the machine does not know who a teacher is."
    ],
    "added": "2026-12-22"
+  },
+  {
+   "id": "C7.3",
+   "parent": "C7",
+   "text": "No page calls sacred a dance it teaches: a dance filed under ritual and sacred and read as open shows no family in the open files",
+   "state": "partial",
+   "shown_by": "pipeline/door.py (shown_family; the count taught_and_shown_as_sacred fails the run); pipeline/test_one_ruling.py, two tests. Rehearsed 23 December on a copy of the published files: 100 files rewritten, the count zero.",
+   "not_understood": [
+    "23 December (J54): found by opening the Polonaise's page as a visitor. The filing itself is still wrong for such dances: eight families have no place for a martial game or a dance of war. 100 entries show no family; a second filing by the writer is not built."
+   ],
+   "with": [
+    "C7.1",
+    "X3.2"
+   ],
+   "added": "2026-12-23",
+   "examined": "2026-12-23"
   },
   {
    "id": "C8",
@@ -9886,10 +9940,11 @@
     "17 December: the open index of scholarship is asked for every dance that is read for a second witness (X1.6). Abstracts only; the works themselves, and theses in other languages, are read by nothing.",
     "17 December, 16:50, after his yes: four indexes of scholarship are asked one question a dance (pipeline/witness.py). Three ask for no key: the directory of open-access journals (tried by hand: five articles on one dance of Sumatra, with abstracts in Indonesian and English), the open archive of French research (not tried: the session's reader is declined there), the index of research on education (tried: one paper for a Cajun dance). The largest answers the night's machines only with a key; the window to make one was opened for him that day.",
     "Run 134, read by eye: not one sentence of the 45 works was offered for a statement of a profile. The ten works the directory of open journals holds on one dance are about what is done with the dance (a programme of it for older people and what it did to mood and balance, a sensor that detects its steps, the personalities of people who dance it, teacher training); none says where or when it began. The largest index, with the journals of dance history and ethnology, was not asked: it has no key yet.",
-    "19 December, read by eye in the titles of two nights: most of the 117 works from the archive of French research were French works that only contained the dance's name. The question had asked for 'dans', the French word for 'in' (J35; corrected that day). Of 342 works read in two nights, two sentences were kept: a second look at whether asking by a dance's name is the right question at all."
+    "19 December, read by eye in the titles of two nights: most of the 117 works from the archive of French research were French works that only contained the dance's name. The question had asked for 'dans', the French word for 'in' (J35; corrected that day). Of 342 works read in two nights, two sentences were kept: a second look at whether asking by a dance's name is the right question at all.",
+    "23 December (J55): the index of education research was read every night by the stage that checks a profile and was never asked about teaching by the mentor's reader of studies, whose subject it holds. The map marked it 'read' and that was true. A place read by one stage and not by the stage whose subject it holds is seen by nothing."
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-19",
+   "examined": "2026-12-23",
    "shown_by": "atlas_daily 134, 17 December: the three indexes that ask for no key answered the night's machines for each of the twelve dances asked; 45 works that name the dance and speak of dancing were read against (the directory of open journals 19, the French archive 18, the index of education 8). pipeline/test_witness.py"
   },
   {
@@ -10068,6 +10123,21 @@
    ],
    "added": "2026-12-22",
    "shown_by": "pipeline/research.py (EDITORIAL rule 13; keep_to_the_sources, called at the end of normalize and by the build on every stored record); pipeline/test_writer_keeps_to_sources.py, 9 tests. Rehearsed on a copy: 1,436 records changed once, none on a second build; the starting line unchanged at 199 before the reading rule."
+  },
+  {
+   "id": "A11.23",
+   "parent": "A11",
+   "text": "Every index the night reads is asked by every stage whose subject it holds; the map says what each stage takes from a place",
+   "state": "paper",
+   "not_understood": [
+    "23 December: done for the index of education and the mentor's reader. Not done for the directory of open journals and the French archive; and the map's own check still passes a place that one stage reads."
+   ],
+   "with": [
+    "T2.5",
+    "A11.7"
+   ],
+   "added": "2026-12-23",
+   "examined": "2026-12-23"
   },
   {
    "id": "N.stage.bootstrap",
@@ -16286,6 +16356,22 @@
    "examined": "2026-12-17"
   },
   {
+   "id": "T2.5",
+   "parent": "T2",
+   "text": "The reader of studies asks the index that holds its subject: teaching and the learner's side are asked of the index of education research",
+   "state": "partial",
+   "shown_by": "pipeline/teaching.py (eric, ERIC, science_sources, read_from, pick_science); pipeline/test_learners_side.py. Each of the seven searches tried by hand on 23 December: records with abstracts for every one.",
+   "not_understood": [
+    "23 December: its first night is not read. Whether a peer-reviewed abstract says what learners said, or only that they were asked, is not known. The directory of open journals and the French archive are still asked nothing about teaching (J55)."
+   ],
+   "with": [
+    "T1.1",
+    "A11.7"
+   ],
+   "added": "2026-12-23",
+   "examined": "2026-12-23"
+  },
+  {
    "id": "N.stage.witness",
    "parent": "N1",
    "bound": {
@@ -16830,12 +16916,15 @@
   {
    "id": "O5.4",
    "parent": "O5",
-   "state": "paper",
+   "state": "partial",
    "text": "A decision the owner cannot weigh is decided from his briefs and told to him; his yes is asked only where his rules ask it, at the act",
    "not_understood": [
-    "23 December (J53): written the morning after it was broken. Which decisions are his is now said in rule 7: a permanent deletion, money, an account, a message in his name. Everything else that asks for knowledge he does not have (a platform's rules, the law, how dancing is taught, what is missing) is decided from what he has said and told to him in two lines. Kept so far in one case, Q11."
+    "23 December (J53): written the morning after it was broken. Which decisions are his is now said in rule 7: a permanent deletion, money, an account, a message in his name. Everything else that asks for knowledge he does not have (a platform's rules, the law, how dancing is taught, what is missing) is decided from what he has said and told to him in two lines. Kept so far in one case, Q11.",
+    "23 December, the first day under the rule: three decisions he could not weigh were made from his briefs and told, not asked (what replaces the learner's voice; which index holds studies of teaching; what a page shows for a dance filed as sacred and taught). Whether the telling was short enough for him to take in is his to say."
    ],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "examined": "2026-12-23",
+   "shown_by": "LEDGER.md, rule 7 as amended on 23 December; Q11 decided from his briefs and told to him in the chat the same morning; nothing was asked of him on 23 December."
   },
   {
    "id": "X15.23",
@@ -17359,6 +17448,24 @@
    "added": "2026-12-23"
   },
   {
+   "id": "N.hole.J55",
+   "parent": "X1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J55"
+   },
+   "added": "2026-12-23"
+  },
+  {
+   "id": "N.hole.J54",
+   "parent": "X1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J54"
+   },
+   "added": "2026-12-23"
+  },
+  {
    "id": "X1.13",
    "parent": "X1",
    "text": "Every dance goes through one list of specific questions, each asked of every source by itself (the owner, 21 December)",
@@ -17531,6 +17638,33 @@
     "ref": "open 57"
    },
    "added": "2026-12-22"
+  },
+  {
+   "id": "T.topic.what_learners_find_hard_in_a_dance_class",
+   "parent": "T2",
+   "bound": {
+    "kind": "topic",
+    "ref": "what_learners_find_hard_in_a_dance_class"
+   },
+   "added": "2026-12-23"
+  },
+  {
+   "id": "T.topic.what_learners_say_helped_them_learn_to_dance",
+   "parent": "T2",
+   "bound": {
+    "kind": "topic",
+    "ref": "what_learners_say_helped_them_learn_to_dance"
+   },
+   "added": "2026-12-23"
+  },
+  {
+   "id": "T.topic.why_learners_stop_coming_to_dance_classes",
+   "parent": "T2",
+   "bound": {
+    "kind": "topic",
+    "ref": "why_learners_stop_coming_to_dance_classes"
+   },
+   "added": "2026-12-23"
   }
  ],
  "how_it_grows_by_itself": [
