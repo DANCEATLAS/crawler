@@ -5492,6 +5492,22 @@
    ]
   },
   {
+   "id": "N1.9",
+   "parent": "N1",
+   "text": "The night's first step reaches no network: a test that would is refused there and named, and the step fails on the name",
+   "state": "partial",
+   "shown_by": "pipeline/common.py (refuse_in_selftest, in http and get_bytes); pipeline/selftest.py (the check after the tests); pipeline/test_learners_side.py, two tests. 23 December: 642 tests in two time zones, no host named.",
+   "not_understood": [
+    "23 December (J56): built on the day two tests were found reaching an index. Its first night is not read. The old crawler's own connections are outside it. What else differs between this machine and the night's (the clock beyond two zones, keys in its surroundings) is guarded only where somebody thought of it."
+   ],
+   "with": [
+    "N1",
+    "X2"
+   ],
+   "added": "2026-12-23",
+   "examined": "2026-12-23"
+  },
+  {
    "id": "N1.1",
    "parent": "N1",
    "text": "The record of runs holds real runs and nothing else",
@@ -17453,6 +17469,15 @@
    "bound": {
     "kind": "hole",
     "ref": "J55"
+   },
+   "added": "2026-12-23"
+  },
+  {
+   "id": "N.hole.J56",
+   "parent": "X1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J56"
    },
    "added": "2026-12-23"
   },
