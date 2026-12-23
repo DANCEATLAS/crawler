@@ -7,6 +7,7 @@ import datetime as dt
 import unittest
 from unittest.mock import patch
 from . import common, teaching
+from .test_engine import Project
 from .test_teaching import LESSONS, LOOK, METHOD, NOTE, Model
 
 DAY = dt.date(2026, 12, 23)
@@ -188,6 +189,39 @@ class TheIndexOfEducation(unittest.TestCase):
         # every search of the learner's side is held to the index's own descriptor for dance
         for k in learner:
             self.assertIn('subject:', teaching.ERIC[k]); self.assertIn('Dance', teaching.ERIC[k])
+
+
+class ANoteThatStoodAndASearchThatWasChanged(Project):
+    def test_the_note_is_kept_says_so_and_is_not_asked_again_every_night(self):
+        """atlas_daily 153, 23 December 2026: 'what learners say helped' stood on its first search, was read again with the corrected one, did
+        not stand, and was kept without a word, so that it stayed first in the night's order for good."""
+        import os
+        from .common import jload, jsave
+        key = teaching.LEARNER_SCIENCE[1][0]
+        jsave("tutorial_results.json", LESSONS)
+        jsave("pedagogy/research_state.json", {"paper_first": len(teaching.FIRST_QUERIES), "paper_search": 5})
+        for i in teaching.SCIENCE:                               # every subject stands and is fresh, so that only the one whose search changed is due
+            jsave("pedagogy/science/%s.json" % i[0], {"key": i[0], "status": "ok", "written_at": common.now_iso(), "question": teaching.QUESTION, "tags": ["imagery"],
+                                                       "principle": "p", "findings": [], "for_the_teacher": [], "sources": [], "topic": i[0]})
+        stood = dict(jload("pedagogy/science/%s.json" % key), read_from=["ERIC"], principle="what the first search gave")
+        jsave("pedagogy/science/%s.json" % key, stood)
+        paper = {"url": "https://eric.ed.gov/?id=EJ9", "kind": "paper", "title": "t", "authors": "a", "year": "2016", "journal": "j", "cited_by": 0, "text": ABSTRACT}
+        model = Model(note=dict(NOTE, tags=[], findings=[], relevant=False))          # the reader finds the new records not about the subject
+        def night():
+            with patch.object(teaching, "LLM", return_value=model), patch.object(teaching, "ytdlp_search", return_value=[]), patch.object(teaching, "europe_pmc", return_value=[]), \
+                    patch.object(teaching, "arxiv", return_value=[]), patch.object(teaching, "eric", return_value=[paper, dict(paper, url="https://eric.ed.gov/?id=EJ10")]), \
+                    patch("pipeline.sources.wiki_page", return_value=None), patch.object(common, "log"), patch.object(common, "warn"), patch.object(teaching, "warn"):
+                return teaching.run(budget=0, science=3)
+        c = night()["counters"]
+        kept = jload("pedagogy/science/%s.json" % key)
+        self.assertEqual((c.get("science_kept"), c.get("science_kept_and_its_newer_search_did_not_stand"), kept["status"], kept["principle"], kept["eric_search"] == teaching.ERIC[key]),
+                         (1, 1, "ok", "what the first search gave", True))
+        self.assertEqual((kept["newer_search_did_not_stand"]["status"], kept["newer_search_did_not_stand"]["said_not_about_it"], kept["newer_search_did_not_stand"]["sources"]),
+                         ("thin", True, ["https://eric.ed.gov/?id=EJ9", "https://eric.ed.gov/?id=EJ10"]))
+        # the next night does not ask about it again
+        asked = len(model.asked)
+        c2 = night()["counters"]
+        self.assertEqual((len(model.asked) - asked, c2.get("science_kept")), (0, None))
 
 
 class TheSelfTestReachesNoNetwork(unittest.TestCase):
