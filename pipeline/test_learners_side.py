@@ -107,7 +107,7 @@ class WhatIsHardOnFilm(unittest.TestCase):
 
 class TheIndexOfEducation(unittest.TestCase):
     def test_a_record_is_read_as_a_paper_with_its_abstract(self):
-        with patch.object(teaching, "get_json", return_value=RAW) as asked:
+        with patch.dict("os.environ", {"DA_SELFTEST": ""}), patch.object(teaching, "get_json", return_value=RAW) as asked:
             got = teaching.eric('dance AND (beginners OR novice)')
         url = asked.call_args[0][0]
         self.assertTrue(url.startswith("https://api.ies.ed.gov/eric/?"))
@@ -163,6 +163,39 @@ class TheIndexOfEducation(unittest.TestCase):
         # the three subjects of the learner's own side were never read: they come before it
         fresh = {k: v for k, v in thin.items() if k not in {i[0] for i in teaching.LEARNER_SCIENCE}}
         self.assertEqual([i[0] for i in teaching.pick_science(fresh, len(teaching.SCIENCE), DAY)], [i[0] for i in teaching.LEARNER_SCIENCE] + ["mentoring"])
+
+
+class TheSelfTestReachesNoNetwork(unittest.TestCase):
+    def test_under_the_self_test_the_network_is_refused_and_the_host_is_named(self):
+        """A subject of study is asked of an index over the network. A test that forgets the stand-in passes on a machine with no network and
+        can fail on the night's machine, where the index answers, and a failing self-test stops the whole night. Found on 23 December 2026, the
+        day the index of education was added: two older tests reached for it."""
+        import os
+        from unittest.mock import MagicMock
+        kept, net = list(common.SELFTEST_REACHED), MagicMock(side_effect=AssertionError("the network"))
+        try:
+            # the opener is "the real one" here: the same object the module kept when it was loaded
+            with patch.dict(os.environ, {"DA_SELFTEST": "1"}), patch("urllib.request.urlopen", net), patch.object(common, "_URLOPEN", net):
+                with self.assertRaises(OSError):
+                    common.http("https://api.ies.ed.gov/eric/?search=dance")
+                # a reader of an index that is reached with no stand-in finds the index away, as on a night it does not answer
+                with patch.object(teaching, "warn"):
+                    left = teaching.science_note(next(i for i in teaching.SCIENCE if i[0] == teaching.LEARNER_SCIENCE[0][0]), Model())
+            net.assert_not_called()
+            self.assertEqual((common.SELFTEST_REACHED[len(kept):], left["status"], left["indexes_that_did_not_answer"]), (["api.ies.ed.gov", "api.ies.ed.gov"], "index_away", ["ERIC"]))
+        finally:
+            common.SELFTEST_REACHED[:] = kept
+
+    def test_a_test_that_gives_the_opener_a_stand_in_is_not_refused_and_neither_is_the_night(self):
+        import os
+        # under the self-test, with a stand-in for the opener: the request goes to the stand-in
+        with patch.dict(os.environ, {"DA_SELFTEST": "1"}), patch("urllib.request.urlopen", side_effect=TimeoutError("as if the service were slow")) as stand_in, patch.object(common.time, "sleep"):
+            with self.assertRaises(Exception) as caught:
+                common.http("https://api.ies.ed.gov/eric/?search=dance", retries=0)
+        self.assertEqual((stand_in.call_count, "stand-in" in str(caught.exception)), (1, False))
+        # outside the self-test nothing is refused, whatever the opener is
+        with patch.dict(os.environ, {"DA_SELFTEST": ""}):
+            self.assertIsNone(common.refuse_in_selftest("https://api.ies.ed.gov/eric/"))
 
 
 if __name__ == "__main__":

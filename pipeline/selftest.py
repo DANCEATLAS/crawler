@@ -203,5 +203,13 @@ def _run():
     from . import test_music                                          # 2 December 2026: a named recording is looked up, never invented
     suite = unittest.TestSuite(unittest.defaultTestLoader.loadTestsFromModule(module) for module in (test_learners_side, test_writer_keeps_to_sources, test_one_ruling, test_closed, test_ready_is_true, test_counted_once, test_foundation, test_progress_digest, test_activation, test_readiness_research, test_spending, test_engine, test_teaching, test_door,
                                                                                                       test_footage, test_pictures, test_crawler_lessons, test_steps, test_identity, test_restriction, test_tradition, test_music, test_bundle, test_free_music, test_experience, test_canon, test_moves, test_crossref, test_witness, test_dossier, test_pairs, test_sheet, test_limits, test_deepwatch, test_places, test_outside, test_teaching_music, test_music_orders, test_person, test_redteam, test_checklist, test_checklist_work, test_watch, test_screen, test_returns, test_shield, test_craft, test_fit, test_for_whom, test_purpose, test_choices))
-    result = unittest.TextTestRunner(verbosity=1).run(suite)
+    import os
+    from . import common as _common
+    os.environ["DA_SELFTEST"] = "1"                                   # 23 December 2026: a test that reaches the network with no stand-in is refused there and named (common.http)
+    del _common.SELFTEST_REACHED[:]
+    try:
+        result = unittest.TextTestRunner(verbosity=1).run(suite)
+    finally:
+        os.environ.pop("DA_SELFTEST", None)
+    check("no test reached the network without a stand-in", not _common.SELFTEST_REACHED, sorted(set(_common.SELFTEST_REACHED))[:6])
     return {"counters": {"failures": len(fails) + len(result.failures) + len(result.errors)}}

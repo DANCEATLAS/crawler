@@ -670,8 +670,8 @@ class TeachingResearchTests(Project):
         narrow = next(item for item in teaching.SCIENCE if item[0] == "peer_tutoring_of_movement")
         calls = []
         found = lambda q, n=4: calls.append(q) or ([] if q == narrow[2] else [dict(PAPER, url="https://europepmc.org/article/MED/%d" % i) for i in (7, 8)])
-        with patch.object(teaching, "europe_pmc", side_effect=found), patch("pipeline.sources.wiki_page", return_value=None):
-            got = teaching.science_sources(narrow)
+        with patch.object(teaching, "europe_pmc", side_effect=found), patch.object(teaching, "eric", return_value=[]), patch("pipeline.sources.wiki_page", return_value=None):
+            got = teaching.science_sources(narrow)          # (23 December 2026: this subject is asked of the index of education too, which here holds nothing)
             self.assertEqual((len(got), calls), (2, [narrow[2], teaching.WIDER[narrow[0]]]))
             calls.clear()
             plain = next(item for item in teaching.SCIENCE if item[0] not in teaching.WIDER)
@@ -1007,6 +1007,7 @@ class TeachingResearchTests(Project):
         def away(q, n=4):
             raise down
         with patch.object(teaching, "LLM", return_value=model), patch.object(teaching, "ytdlp_search", return_value=[]), patch.object(teaching, "europe_pmc", side_effect=away), \
+                patch.object(teaching, "eric", side_effect=away), \
                 patch.object(teaching, "arxiv", return_value=preprints), patch("pipeline.sources.wiki_page", return_value=None), patch.object(common, "log"), patch.object(common, "warn"), patch.object(teaching, "warn"):
             rec = teaching.run(budget=0, science=2)
         c = rec["counters"]
