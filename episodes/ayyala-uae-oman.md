@@ -1,6 +1,6 @@
 # Al-Ayyala — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
 
@@ -8,7 +8,7 @@
 **Instructor:** A master tradition-bearer carrying an inherited leadership mantle, commanding the lines with calm vocal authority and precise prop discipline.
 **Say it:** Al-Ayyala, Yowlah, al-yawlah, al-ʿayyalah, al-ʿiyyalah
 
-## Episode 1 · Meet Al-Ayyala · 8 min
+## Episode 1 · Meet Al-Ayyala · 9 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Lines of Bamboo, Cannons of Sound
@@ -78,10 +78,14 @@ NARRATION: Al-Ayyala is variant of Al-Wahabbiyya: A coastal and rural variant in
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. A respectful note (30 s) · `first_step`
-NARRATION: Al-Ayyala is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
-ON SCREEN: Calm wide shot, no demonstration
-MUSIC: underscore
+### 9. Try one step (60 s) · `first_step`
+NARRATION: Before we go, one step. Stand in a linear row facing an opposing row, placing hands around the waist of adjacent dancers where customary.
+NARRATION: Hold a thin bamboo stick upright in the hand to represent a spear or sword.
+NARRATION: Count it: .
+NARRATION: Chapter 1 takes it slowly from here.
+ON SCREEN: Instructor, front view, slow
+ON SCREEN: Count on screen
+MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Facing lines of dancers recreate ancient desert battles through rhythmic bamboo spearplay, soaring rifle tosses, and chanted Nabati verse.
@@ -89,7 +93,220 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapters — withheld: sacred or restricted dance — Episode 1 only
+## Chapter 1 · First steps — Master the synchronized row hop and cane nod. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 1 — First steps. Today: Master the synchronized row hop and cane nod..
+NARRATION: Level: Level 1: The Line Foundation. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: A master tradition-bearer carrying an inherited leadership mantle, commanding the lines with calm vocal authority and precise prop discipline.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright, disciplined martial posture in closely spaced parallel ranks.
+NARRATION: One hand holding a thin bamboo stick, dummy rifle, or sword; in Emirati formations, one arm wraps around the waist of the neighbor.
+NARRATION: Controlled torso swaying forward and backward simulating the movement of a camel's head in Omani variants; stable linked torsos in Emirati lines.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Irregular repeated pattern across seven tones, punctuated by large and small drums..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Stand in a linear row facing an opposing row, placing hands around the waist of adjacent dancers where customary.
+NARRATION: Step 2: Hold a thin bamboo stick upright in the hand to represent a spear or sword.
+NARRATION: Footwork from the sources: Rhythmic hopping from one foot to the other, advancing forward in Omani lines or maintaining grounded line cohesion.
+NARRATION: Drill: Practice transferring weight by hopping lightly from one foot to the other on counts 1 and 2.
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Hop lightly from one foot to the other in continuous synchronization with the drum pulse.
+NARRATION: Step 4: Incline the head and tilt the bamboo stick up and down synchronously with the percussion rhythm.
+NARRATION: Drill: Hold a bamboo cane vertically at shoulder level, matching cane tilt to the head nod.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Lock arms around a partner's waist and hop in bilateral synchronization.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Avoid breaking line synchrony with adjacent dancers and ensure safe clear zones when throwing weighted swords or rifles.
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Performers sit in facing rows, tapping feet alternatively while raising and lowering light bamboo canes in synchrony with the head nod. · For children: Two opposing lines play 'The Fortress Wall', mirroring each other's bamboo stick nods and stepping forward in step without breaking line cohesion.
+MUSIC: silence
+OPTIONS: Seated or supported option: Performers sit in facing rows, tapping feet alternatively while raising and lowering light bamboo canes in synchrony with the head nod. · For children: Two opposing lines play 'The Fortress Wall', mirroring each other's bamboo stick nods and stepping forward in step without breaking line cohesion. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Master the synchronized row hop and cane nod..
+NARRATION: Traditionally danced to summon tribal unity before battle or celebrate military and maritime success, Al-Ayyala is performed today at weddings, official state visits, national celebrations, and sports events.
+NARRATION: Next: Chapter 2.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 2 · Building the dance — Execute regional stylistic nuances and hair-tossing technique. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 2 — Building the dance. Today: Execute regional stylistic nuances and hair-tossing technique..
+NARRATION: Level: Level 2: The Naash & Camel Sway. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: A master tradition-bearer carrying an inherited leadership mantle, commanding the lines with calm vocal authority and precise prop discipline.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright, disciplined martial posture in closely spaced parallel ranks.
+NARRATION: One hand holding a thin bamboo stick, dummy rifle, or sword; in Emirati formations, one arm wraps around the waist of the neighbor.
+NARRATION: Controlled torso swaying forward and backward simulating the movement of a camel's head in Omani variants; stable linked torsos in Emirati lines.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Irregular repeated pattern across seven tones, punctuated by large and small drums..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Chant poetic verses in call-and-response patterns matching the seven-tone melodic cycle.
+NARRATION: Drill: Isolate lateral neck and head mobility to swing hair cleanly side to side across shoulders.
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Stick and Head Nod: Synchronous dipping and raising of the thin bamboo stick accompanied by an identical nodding motion of the head to the drum beat.
+NARRATION: Naash: Girls standing at the front tossing their long hair rhythmically from side to side in appreciation of male protection.
+NARRATION: Drill: Perform forward stepping steps with torso undulating in the Omani camel-stride rhythm.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Coordinate antiphonal call-and-response vocal chants over continuous hopping.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Avoid breaking line synchrony with adjacent dancers and ensure safe clear zones when throwing weighted swords or rifles.
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Performers sit in facing rows, tapping feet alternatively while raising and lowering light bamboo canes in synchrony with the head nod. · For children: Two opposing lines play 'The Fortress Wall', mirroring each other's bamboo stick nods and stepping forward in step without breaking line cohesion.
+MUSIC: silence
+OPTIONS: Seated or supported option: Performers sit in facing rows, tapping feet alternatively while raising and lowering light bamboo canes in synchrony with the head nod. · For children: Two opposing lines play 'The Fortress Wall', mirroring each other's bamboo stick nods and stepping forward in step without breaking line cohesion. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Two parallel rows of roughly twenty performers facing each other across a central corridor where instrumentalists and soloists operate.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Execute regional stylistic nuances and hair-tossing technique..
+NARRATION: The lead performer occupies an inherited role tasked with training younger dancers.
+NARRATION: Next: Chapter 3.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 3 · Dancing it fully — Handle props safely with rotation and catch mechanics. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 3 — Dancing it fully. Today: Handle props safely with rotation and catch mechanics..
+NARRATION: Level: Level 3: Central Weapon Tricks. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: A master tradition-bearer carrying an inherited leadership mantle, commanding the lines with calm vocal authority and precise prop discipline.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright, disciplined martial posture in closely spaced parallel ranks.
+NARRATION: One hand holding a thin bamboo stick, dummy rifle, or sword; in Emirati formations, one arm wraps around the waist of the neighbor.
+NARRATION: Controlled torso swaying forward and backward simulating the movement of a camel's head in Omani variants; stable linked torsos in Emirati lines.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Irregular repeated pattern across seven tones, punctuated by large and small drums..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Incline the head and tilt the bamboo stick up and down synchronously with the percussion rhythm.
+NARRATION: Step 2: Chant poetic verses in call-and-response patterns matching the seven-tone melodic cycle.
+NARRATION: Drill: Execute continuous two-handed horizontal rifle or stick twirling.
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Weapon Spin and Toss: Soloists in the center corridor twirling rifles or swords rapidly and hurling them into the air before catching them.
+NARRATION: Camel Head Sway: Omani dancers moving lines forward while rocking torsos and heads forward and backward to emulate a walking camel.
+NARRATION: Drill: Transition to single-handed vertical spins without breaking foot placement.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Drill low vertical throws, tracking rotation and hand placement on the catch.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Avoid breaking line synchrony with adjacent dancers and ensure safe clear zones when throwing weighted swords or rifles.
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Performers sit in facing rows, tapping feet alternatively while raising and lowering light bamboo canes in synchrony with the head nod. · For children: Two opposing lines play 'The Fortress Wall', mirroring each other's bamboo stick nods and stepping forward in step without breaking line cohesion.
+MUSIC: silence
+OPTIONS: Seated or supported option: Performers sit in facing rows, tapping feet alternatively while raising and lowering light bamboo canes in synchrony with the head nod. · For children: Two opposing lines play 'The Fortress Wall', mirroring each other's bamboo stick nods and stepping forward in step without breaking line cohesion. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Two parallel rows of roughly twenty performers facing each other across a central corridor where instrumentalists and soloists operate.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Handle props safely with rotation and catch mechanics..
+NARRATION: Al-Ayyala descends from Arabian Peninsula Bedouin martial traditions and shares historical relationships with the ardah and razha weapon dances.
+NARRATION: You know the dance. Go and dance it with people.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 

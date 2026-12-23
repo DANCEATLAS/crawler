@@ -1,8 +1,8 @@
 # Janger — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the music & instruments section; the costume & setting section
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the music & instruments section; the costume & setting section; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An exacting village dance teacher focusing on spatial discipline, sharp formation transitions, and expressive, fluid arm execution.
@@ -73,13 +73,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Tableau vivant opening posture
-NARRATION: Elaborate male kecak movement sequence
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: In North Bali, horse drivers' songs transformed into a flirtatious youth dance drama framed by two facing rows of twelve dancers.
@@ -87,11 +84,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the spatial layout and opening tableau · 13 min
+## Chapter 1 · First steps — the first steps of Janger · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the spatial layout and opening tableau.
-NARRATION: Level: Level 1: Formation and Stillness. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Janger.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An exacting village dance teacher focusing on spatial discipline, sharp formation transitions, and expressive, fluid arm execution.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -111,27 +108,22 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Tableau vivant opening posture
-NARRATION: Step 2: Elaborate male kecak movement sequence
-NARRATION: Drill: Hold the static opening tableau vivant position for 30 seconds
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Two-row seated formation for male dancers
-NARRATION: Step 4: Slow female janger entrance with singing
-NARRATION: Drill: Transition into two facing lines of six dancers
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain seated boundary posture while tracking center space
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -149,18 +141,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the spatial layout and opening tableau.
+NARRATION: You can now: the first steps of Janger.
 NARRATION: Janger is a social dance drama performed by youth.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Develop continuous fluid arm movements · 13 min
+## Chapter 2 · Building the dance — the building the dance of Janger · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Develop continuous fluid arm movements.
-NARRATION: Level: Level 2: Undulating Arms. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Janger.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An exacting village dance teacher focusing on spatial discipline, sharp formation transitions, and expressive, fluid arm execution.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -180,18 +172,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Fluid, undulating arm movements
-NARRATION: Step 2: Perimeter seating forming theatrical playing boundary
-NARRATION: Drill: Isolate wrist and elbow articulation in slow tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Fluid undulating arm movement: Continuous flowing wave-like motions of the arms performed by female janger dancers while singing
 NARRATION: Tableau vivant: A static ensemble pose held at the opening of the performance during the welcoming song
-NARRATION: Drill: Coordinate continuous arm waves across horizontal planes
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -201,7 +190,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute fluid arm undulations while maintaining vocal breath support
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,18 +207,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Develop continuous fluid arm movements.
+NARRATION: You can now: the building the dance of Janger.
 NARRATION: I Madé Kredek is documented as a notable figure who recorded the historical background of the dance, tracing its origin to the village of Menyali and the North Balinese horse drivers.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine vocal delivery with coordinated group entrance · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Janger · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine vocal delivery with coordinated group entrance.
-NARRATION: Level: Level 3: Song and Entrance Integration. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Janger.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An exacting village dance teacher focusing on spatial discipline, sharp formation transitions, and expressive, fluid arm execution.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -250,18 +238,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Fluid, undulating arm movements
-NARRATION: Step 2: Perimeter seating forming theatrical playing boundary
-NARRATION: Drill: Sing the welcoming song while holding group alignment
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Fluid undulating arm movement: Continuous flowing wave-like motions of the arms performed by female janger dancers while singing
 NARRATION: Tableau vivant: A static ensemble pose held at the opening of the performance during the welcoming song
-NARRATION: Drill: Paced walking entrance into the interior lane
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -271,7 +256,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronize the complete sequence from tableau to seated perimeter framing
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -289,7 +273,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine vocal delivery with coordinated group entrance.
+NARRATION: You can now: the dancing it fully of Janger.
 NARRATION: Janger arose in the 1920s from the vocal culture of horse drivers in North Bali, sharing ensemble roles with the kecak tradition and standing alongside other regional forms like Gandrung.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

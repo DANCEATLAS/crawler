@@ -2,7 +2,7 @@
  "slug": "khon-thailand",
  "name": "Khon",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-17T16:28:25Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -190,17 +190,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Assume the foundational grounded stance with flexed knees and aligned spine",
-     "Perform codified head gestures, such as shaking the head sideways to signify refusal",
-     "Count it: 1-2-3-4.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -222,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the primary physical vocabulary of Khon language",
-   "level": "Novice",
+   "goal": "the first steps of Khon",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the primary physical vocabulary of Khon language.",
-      "Level: Novice. Difficulty of the dance overall: advanced.",
+      "Chapter 1 — First steps. Today: the first steps of Khon.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: A veteran master dancer from the Thammasat University tradition who balances strict preservation of court gesture with martial agility"
      ],
      "on_screen": [
@@ -275,34 +273,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Assume the foundational grounded stance with flexed knees and aligned spine",
-      "Step 2: Perform codified head gestures, such as shaking the head sideways to signify refusal",
-      "Drill: Practice the torso and shoulder posture of court drama"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Execute character-specific physical vocabulary using synchronized movements of the neck, shoulders, and arms",
-      "Step 4: Practice Vanara acrobatic drills including back flips and agile postures for monkey roles",
-      "Drill: Isolate head and neck rotations to signal refusal and agreement"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -311,8 +307,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Execute basic arm and hand coordinates used by hero characters"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -354,7 +349,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the primary physical vocabulary of Khon language.",
+      "You can now: the first steps of Khon.",
       "Khon was traditionally presented exclusively at the royal court as a ritualized theatrical performance depicting the eternal struggle between good and evil through episodes of the Ramakien.",
       "Next: Chapter 2."
      ],
@@ -369,16 +364,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Coordinate character postures with piphat rhythms",
-   "level": "Intermediate",
+   "goal": "the building the dance of Khon",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Coordinate character postures with piphat rhythms.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Khon.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
       "Your instructor: A veteran master dancer from the Thammasat University tradition who balances strict preservation of court gesture with martial agility"
      ],
      "on_screen": [
@@ -422,29 +417,25 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Assume the foundational grounded stance with flexed knees and aligned spine",
-      "Step 2: Perform codified head gestures, such as shaking the head sideways to signify refusal",
-      "Drill: Rehearse the deep-knee martial stance of the demon warrior"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Execute character-specific physical vocabulary using synchronized movements of the neck, shoulders, and arms",
-      "Step 4: Practice Vanara acrobatic drills including back flips and agile postures for monkey roles",
       "Head Shake of Refusal: Shaking the head distinctly to signify denial or refusal in the codified Khon movement language.",
-      "Vanara Back Flip: Acrobatic backward flip executed by dancers portraying monkey warriors to display supernatural agility.",
-      "Drill: Drill the light-footed, crouched movement of the monkey role"
+      "Vanara Back Flip: Acrobatic backward flip executed by dancers portraying monkey warriors to display supernatural agility."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -461,8 +452,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Match steps to the rhythmic strikes of the klong khon drum"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -504,7 +494,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Coordinate character postures with piphat rhythms.",
+      "You can now: the building the dance of Khon.",
       "Key historical and contemporary figures include King Narai of the Ayutthaya Kingdom; French diplomat Simon de la Loubère who documented the dance in 1687; choreographer Paew Snidvongseni who choreographed the 1958 film The Diamond Finger; former Prime Minister Kukrit Pramoj, a former Khon dancer who founded the Thammasat University Khon troupe; Queen Sirikit, who revived the annual performances by royal decree in 2007; and contemporary dancer Pichet Klunchun.",
       "Next: Chapter 3."
      ],
@@ -519,16 +509,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Perform combat partnering sequences and acrobatics",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Khon",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Perform combat partnering sequences and acrobatics.",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Khon.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
       "Your instructor: A veteran master dancer from the Thammasat University tradition who balances strict preservation of court gesture with martial agility"
      ],
      "on_screen": [
@@ -572,18 +562,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Execute character-specific physical vocabulary using synchronized movements of the neck, shoulders, and arms",
-      "Step 2: Practice Vanara acrobatic drills including back flips and agile postures for monkey roles",
-      "Drill: Execute the Vanara back flip and landing"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -591,8 +580,7 @@
      "duration_s": 150,
      "narration": [
       "Head Shake of Refusal: Shaking the head distinctly to signify denial or refusal in the codified Khon movement language.",
-      "Vanara Back Flip: Acrobatic backward flip executed by dancers portraying monkey warriors to display supernatural agility.",
-      "Drill: Perform a stylized stage duel between a monkey warrior and a masked demon"
+      "Vanara Back Flip: Acrobatic backward flip executed by dancers portraying monkey warriors to display supernatural agility."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -609,8 +597,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Combine continuous narrative pantomime with side-chorus recitation"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -652,7 +639,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform combat partnering sequences and acrobatics.",
+      "You can now: the dancing it fully of Khon.",
       "Khon evolved from Ayutthaya court dramatic forms based on the Ramayana, incorporating staging conventions from lakhon nai.",
       "You know the dance. Go and dance it with people."
      ],
@@ -936,7 +923,8 @@
  "gaps": [
   "tempo (bpm)",
   "meter",
-  "a verified recording to listen to"
+  "a verified recording to listen to",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Khon",
@@ -949,6 +937,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "aeef4777c506ef3b0c90e017b5df48e7c31c15601f048bf6f4fb9835ed0127f2",
+ "input_fingerprint": "8579f2bdf3354d313578d8590bfede5d89795c9284d5a7a5df110288c8efdbbd",
  "hero_checked": "pass"
 }

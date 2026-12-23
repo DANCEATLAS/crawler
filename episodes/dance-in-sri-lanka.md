@@ -1,11 +1,11 @@
 # Dance in Sri Lanka — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 9.7 · 9/9 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-23 · judge 9.7 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A senior traditional master (guru) from an established heritage lineage who commands both percussive drumming and ritual history with quiet authority.
+**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 **Say it:** Dance in Sri Lanka, Sri Lankan dance, Uda Rata Natum, Pahatha Rata Natum, Sabaragamuwa Natum
 
 ## Episode 1 · Meet Dance in Sri Lanka · 8 min

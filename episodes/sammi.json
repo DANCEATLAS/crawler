@@ -2,7 +2,7 @@
  "slug": "sammi",
  "name": "Sammi",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-22T18:19:45Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -184,17 +184,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Stand in a ring formation",
-     "Swing hands up from the sides to the front",
-     "Count it: 1-2-3-4.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -216,15 +214,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn the circle formation and hand swing",
-   "level": "beginner",
+   "goal": "the first steps of Sammi",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn the circle formation and hand swing.",
+      "Chapter 1 — First steps. Today: the first steps of Sammi.",
       "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A traditional Punjabi dance guide"
      ],
@@ -267,26 +265,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stand in a ring formation",
-      "Step 2: Swing hands up from the sides to the front",
-      "Drill: Stand in a ring formation"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Swing hands up from the sides to the front"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -346,7 +341,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn the circle formation and hand swing.",
+      "You can now: the first steps of Sammi.",
       "The dance is historically linked to the legend of a young heroine named Sammi who danced for the sake of her love.",
       "Next: Chapter 2."
      ],
@@ -412,17 +407,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stand in a ring formation",
-      "Step 2: Swing hands up from the sides to the front"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -553,17 +548,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stand in a ring formation",
-      "Step 2: Swing hands up from the sides to the front"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -810,6 +805,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "38fead699b8b6d0ead06188c09211c7f7e517499b460e92f288168132ffc7676",
+ "input_fingerprint": "12a209821998448515dbc0dd6314033f4ca0569e9129f9065346a350ad1ba9ae",
  "hero_checked": "pass"
 }

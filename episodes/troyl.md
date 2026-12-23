@@ -1,6 +1,6 @@
 # Troyl — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the music & instruments section; teaching steps written out; what to avoid / common mistakes
 
@@ -89,11 +89,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Join the caller in a communal circle · 13 min
+## Chapter 1 · First steps — the first steps of Troyl · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Join the caller in a communal circle.
-NARRATION: Level: Introduction. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Troyl.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: An engaging Cornish dance caller and community historian who explains set figures with clarity and warmth.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -112,14 +112,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Walk the circle in time with the caller's instructions
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Practice moving inwards to the centre and retreating to form an open ronde
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -145,18 +143,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Join the caller in a communal circle.
+NARRATION: You can now: the first steps of Troyl.
 NARRATION: Traditionally, troyls marked the successful completion of a pilchard catch and the end of the pilchard season, providing an annual feast and celebration for workers tied to each cellar.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute four-couple set figures · 13 min
+## Chapter 2 · Building the dance — the building the dance of Troyl · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute four-couple set figures.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Troyl.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: An engaging Cornish dance caller and community historian who explains set figures with clarity and warmth.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -175,7 +173,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Orient to partner and corner in square formation
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -184,7 +181,6 @@ NEEDS: teaching steps
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Lattapuch: A historic solo Cornish step dance documented in late 19th-century Newquay fish cellars.
 NARRATION: Lancers: A traditional multi-couple quadrille set dance executed in social dance gatherings.
-NARRATION: Drill: Traverse the set following caller prompts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,18 +206,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute four-couple set figures.
+NARRATION: You can now: the building the dance of Troyl.
 NARRATION: Key historical figures include linguist Edward Lluyd, dialect collector Robert Morton Nance, and Newquay chroniclers Edward Veale, Sarah Teague Husband, and Edgar Rees.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Cornish exhibition step dancing · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Troyl · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Cornish exhibition step dancing.
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Troyl.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: An engaging Cornish dance caller and community historian who explains set figures with clarity and warmth.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -240,7 +236,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Demonstrate rhythmic foot stepping inspired by historic cellar step dances
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +269,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Cornish exhibition step dancing.
+NARRATION: You can now: the dancing it fully of Troyl.
 NARRATION: Derived from Cornish social and step-dance customs, with historical roots in medieval karoles and processional furrys, preserved through 19th-century fishing community celebrations and revived via 20th-century folk documentation.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

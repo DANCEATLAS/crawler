@@ -1,8 +1,8 @@
 # Chari Dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; notable figures; lineage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; notable figures; lineage; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable cultural historian or a member of the Gurjar community.
@@ -67,13 +67,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Balancing the chari pot on the head
-NARRATION: Graceful limb movements
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover the Chari dance, where women of the Gurjar community turn the daily ritual of water collection into a mesmerizing display of fire and grace.
@@ -81,11 +78,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Mastering posture and balance · 13 min
+## Chapter 1 · First steps — the first steps of Chari Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Mastering posture and balance.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Chari Dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: A knowledgeable cultural historian or a member of the Gurjar community.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -106,24 +103,20 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Balancing the chari pot on the head
-NARRATION: Step 2: Graceful limb movements
-NARRATION: Drill: Walking with a balanced object on the head
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Deep knee swirls
-NARRATION: Drill: Maintaining upright posture
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Graceful arm extensions
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -131,9 +124,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Touching the flaming pot while dancing.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and upper body swirls while seated securely. · For children: A balancing game using a safe, non-flammable prop to mimic the Chari.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and upper body swirls while seated securely. · For children: A balancing game using a safe, non-flammable prop to mimic the Chari. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -143,7 +134,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Mastering posture and balance.
+NARRATION: You can now: the first steps of Chari Dance.
 NARRATION: The dance is performed at marriage celebrations, the birth of a male child, and at festivals of goodness.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -175,14 +166,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Balancing the chari pot on the head
-NARRATION: Step 2: Graceful limb movements
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Deep knee swirls
 NARRATION: Chari Balancing: Balancing a lit earthenware or brass pot on the head without using hands.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
@@ -199,9 +188,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Touching the flaming pot while dancing.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and upper body swirls while seated securely. · For children: A balancing game using a safe, non-flammable prop to mimic the Chari.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and upper body swirls while seated securely. · For children: A balancing game using a safe, non-flammable prop to mimic the Chari. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -242,11 +229,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Graceful limb movements
-NARRATION: Step 2: Deep knee swirls
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Chari Balancing: Balancing a lit earthenware or brass pot on the head without using hands.
@@ -265,9 +251,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Touching the flaming pot while dancing.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and upper body swirls while seated securely. · For children: A balancing game using a safe, non-flammable prop to mimic the Chari.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and upper body swirls while seated securely. · For children: A balancing game using a safe, non-flammable prop to mimic the Chari. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .

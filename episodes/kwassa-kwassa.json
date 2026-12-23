@@ -2,7 +2,7 @@
  "slug": "kwassa-kwassa",
  "name": "Kwassa kwassa",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-10T01:03:09Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -189,17 +189,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Establish a rhythmic back-and-forth sway in the hips",
-     "Bring hands up to waist level",
-     "Count it: 1-2-3-4.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -221,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Isolate the hips",
-   "level": "1",
+   "goal": "the first steps of Kwassa kwassa",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Isolate the hips.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Kwassa kwassa.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A charismatic Kinshasa 'vedette' (star) who emphasizes the mechanical precision and rhythmic joy of the movement."
      ],
      "on_screen": [
@@ -274,34 +272,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Establish a rhythmic back-and-forth sway in the hips",
-      "Step 2: Bring hands up to waist level",
-      "Drill: Practice a rhythmic back-and-forth pelvic tilt"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Move hands in synchronization with the hip sway, following the pelvic motion",
-      "Step 4: Increase tempo to match the soukous 'seben' (fast section)",
-      "Drill: Maintain a steady 4/4 pulse"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -324,14 +320,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the rhythmic back-and-forth hip tilt while seated, using the hands to follow the movement at waist level. · For children: The 'Driving Game': children pretend to drive a car, using the Kwassa kwassa hip and hand motion to 'change gears' whenever the music speeds up."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic back-and-forth hip tilt while seated, using the hands to follow the movement at waist level.",
-      "For children: The 'Driving Game': children pretend to drive a car, using the Kwassa kwassa hip and hand motion to 'change gears' whenever the music speeds up."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -356,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Isolate the hips.",
+      "You can now: the first steps of Kwassa kwassa.",
       "The name comes from the Kikongo language meaning 'I'm working.' While it began as a social dance, it became a symbol of Congolese cultural export, breaking the tradition of bands having 'exclusive' dances as all groups adopted it.",
       "Next: Chapter 2."
      ],
@@ -371,16 +363,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Add the hands",
-   "level": "2",
+   "goal": "the building the dance of Kwassa kwassa",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Add the hands.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Kwassa kwassa.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A charismatic Kinshasa 'vedette' (star) who emphasizes the mechanical precision and rhythmic joy of the movement."
      ],
      "on_screen": [
@@ -424,28 +416,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Establish a rhythmic back-and-forth sway in the hips",
-      "Step 2: Bring hands up to waist level",
-      "Drill: Place hands near the hips"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Move hands in synchronization with the hip sway, following the pelvic motion",
-      "Step 4: Increase tempo to match the soukous 'seben' (fast section)",
-      "The Gearshift: A mechanical hip and hand coordination mimicking the use of a vehicle's gear lever",
-      "Drill: Coordinate hand movement to track the hip sway exactly"
+      "The Gearshift: A mechanical hip and hand coordination mimicking the use of a vehicle's gear lever"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -476,14 +464,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the rhythmic back-and-forth hip tilt while seated, using the hands to follow the movement at waist level. · For children: The 'Driving Game': children pretend to drive a car, using the Kwassa kwassa hip and hand motion to 'change gears' whenever the music speeds up."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic back-and-forth hip tilt while seated, using the hands to follow the movement at waist level.",
-      "For children: The 'Driving Game': children pretend to drive a car, using the Kwassa kwassa hip and hand motion to 'change gears' whenever the music speeds up."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -508,7 +492,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Add the hands.",
+      "You can now: the building the dance of Kwassa kwassa.",
       "Jeanora is the credited creator and a mechanic from Kinshasa.",
       "Next: Chapter 3."
      ],
@@ -523,16 +507,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "The Gearshift Feel",
-   "level": "3",
+   "goal": "the dancing it fully of Kwassa kwassa",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: The Gearshift Feel.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Kwassa kwassa.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: A charismatic Kinshasa 'vedette' (star) who emphasizes the mechanical precision and rhythmic joy of the movement."
      ],
      "on_screen": [
@@ -576,26 +560,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Move hands in synchronization with the hip sway, following the pelvic motion",
-      "Step 2: Increase tempo to match the soukous 'seben' (fast section)",
-      "Drill: Increase tempo to 'saccadée' (jerky) speed"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "The Gearshift: A mechanical hip and hand coordination mimicking the use of a vehicle's gear lever",
-      "Drill: Apply the movement to a fast soukous seben track"
+      "The Gearshift: A mechanical hip and hand coordination mimicking the use of a vehicle's gear lever"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -626,14 +608,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the rhythmic back-and-forth hip tilt while seated, using the hands to follow the movement at waist level. · For children: The 'Driving Game': children pretend to drive a car, using the Kwassa kwassa hip and hand motion to 'change gears' whenever the music speeds up."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic back-and-forth hip tilt while seated, using the hands to follow the movement at waist level.",
-      "For children: The 'Driving Game': children pretend to drive a car, using the Kwassa kwassa hip and hand motion to 'change gears' whenever the music speeds up."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -658,7 +636,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Gearshift Feel.",
+      "You can now: the dancing it fully of Kwassa kwassa.",
       "Kwassa kwassa is a descendant of Congolese rumba and a precursor to the more aggressive Ndombolo style that emerged in the 1990s.",
       "You know the dance. Go and dance it with people."
      ],
@@ -811,6 +789,7 @@
   "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -821,6 +800,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "5715d636e1cd1d035a7ecb46dfd09209565620dd17b6ac620e72393278c12a65",
+ "input_fingerprint": "0a49210d148379e6b5b71fa5863355fe21163f1800cad3830388d54433b9ed5a",
  "hero_checked": null
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tibetan-opera-lhamo-china",
  "name": "Tibetan Opera (Ache Lhamo)",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CN"
@@ -106,9 +106,7 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -128,6 +126,12 @@
    "notable_figures": "Thang Tong Gyalpo (1361–1485) is revered as the founding visionary of the tradition. In modern times, vocalist and performer Namgyal Lhamo is recognized as a key practitioner of the art form, while institutional preservation is led by entities such as the Tibetan Institute of Performing Arts in Dharamshala.",
    "regional_variants": "The tradition encompasses several distinct regional schools and performance styles, including Kyimulunga (or Kyormulung), Gyangara (or Gyalkhara), Chungba (or Chungpa), Tashi Sholpa, Chongye Phundun, and Shangpa. Similar theatrical forms are also preserved in Bhutan and surrounding regions influenced by Tibetan Buddhism.",
    "lineage": "Ache Lhamo has maintained its procedural structure, costume styles, and opening ritual customs since its inception in the 14th and 15th centuries. In 2009, UNESCO inscribed Tibetan Opera on the Representative List of the Intangible Cultural Heritage of Humanity."
+  },
+  "teaching": {
+   "rhythm": "Percussive drum and cymbal rhythms driving dramatic dialogue and song",
+   "formation": "Open stage surrounding a central statue or altar of Thang Tong Gyalpo",
+   "level_notes": "technique not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -254,6 +258,19 @@
    "reference_recordings": [],
    "sound_description": "Resonant drum beats and crashing cymbals punctuate high vocal arias sung in the Tibetan language."
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Performers dance around a center stage anchored by a statue of Thang Tong Gyalpo",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "advanced",
+   "what_to_avoid": "Omitting the opening ritual reverence to the founder statue prior to performance."
+  },
   "episode_brief": {
    "title_hook": "Bridges of Iron and Song",
    "logline": "How a 14th-century Tibetan mystic built scores of bridges by creating an enduring tradition of masked dance-drama.",
@@ -270,29 +287,64 @@
     "Central statue of Thang Tong Gyalpo on stage",
     "Percussionists playing large drums and cymbals"
    ],
+   "instructor_persona": "A knowledgeable cultural historian and Tibetan theater performer.",
    "music_cue": "Rhythmic drum beats accelerating into a sharp cymbal crash followed by a solo namthar aria."
   },
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "researched_at": "2026-12-20T16:00:18Z",
   "qc_score": 9.3
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6
+  "have": 8,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 7,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/tibetan-opera-lhamo-china.json"
  },
- "fingerprint": "afb33a0098c2bf64",
- "updated": "2026-12-22"
+ "fingerprint": "ed929d3bf8222967",
+ "updated": "2026-12-23"
 }

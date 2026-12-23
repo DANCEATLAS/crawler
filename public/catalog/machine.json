@@ -1,14 +1,14 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-22T19:54:44Z",
+ "generated_at": "2026-12-23T03:53:33Z",
  "last_night": {
   "date": "2026-12-22",
   "started": "2026-12-22T16:56:46Z",
-  "finished": "2026-12-22T19:54:41Z",
-  "minutes": 178,
-  "questions": 504,
-  "unanswered": 5,
-  "stages": 20,
+  "finished": "2026-12-22T20:17:31Z",
+  "minutes": 201,
+  "questions": 642,
+  "unanswered": 7,
+  "stages": 44,
   "errors": [],
   "trouble": [
    "crawl: tut stop: five searches in a row broke or gave nothing; the rest wait for tomorrow",
@@ -24,13 +24,6 @@
   ]
  },
  "nights": [
-  {
-   "date": "2026-12-16",
-   "minutes": 177,
-   "questions": 512,
-   "unanswered": 4,
-   "errors": 0
-  },
   {
    "date": "2026-12-16",
    "minutes": 187,
@@ -75,21 +68,21 @@
   },
   {
    "date": "2026-12-22",
-   "minutes": 178,
-   "questions": 504,
-   "unanswered": 5,
+   "minutes": 201,
+   "questions": 642,
+   "unanswered": 7,
    "errors": 0
   }
  ],
  "counts": {
-  "listed": 1875,
-  "researched": 1697,
-  "published": 1508,
-  "active_ready": 210,
-  "one_short": 165,
-  "two_short": 145,
-  "three_to_five_short": 290,
-  "story_ready_teaching_withheld": 345,
+  "listed": 1880,
+  "researched": 1702,
+  "published": 1513,
+  "active_ready": 223,
+  "one_short": 187,
+  "two_short": 162,
+  "three_to_five_short": 355,
+  "story_ready_teaching_withheld": 248,
   "lessons_studied": 1169,
   "performances_observed": 1060
  },
@@ -399,81 +392,90 @@
    "active_ready": 210,
    "lessons_studied": 1169,
    "performances_observed": 1060
+  },
+  {
+   "date": "2026-12-23",
+   "listed": 1880,
+   "researched": 1702,
+   "published": 1513,
+   "active_ready": 223,
+   "lessons_studied": 1169,
+   "performances_observed": 1060
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 20.8,
-   "published": 34.7,
-   "active_ready": 4.6
+   "listed": 22.2,
+   "published": 36.4,
+   "active_ready": 5.8
   }
  },
  "blockers": [
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 567
+   "profiles": 668
   },
   {
    "key": "study_video",
    "label": "a lesson the machine studied, with timestamps",
-   "profiles": 498
+   "profiles": 581
   },
   {
    "key": "mistakes",
    "label": "what to avoid: common mistakes or safety",
-   "profiles": 309
-  },
-  {
-   "key": "picture",
-   "label": "a licensed picture or licensed footage",
-   "profiles": 273
+   "profiles": 376
   },
   {
    "key": "lesson_plan",
    "label": "ordered basic steps or a lesson ladder",
-   "profiles": 250
+   "profiles": 291
+  },
+  {
+   "key": "picture",
+   "label": "a licensed picture or licensed footage",
+   "profiles": 282
   },
   {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 200
+   "profiles": 219
   },
   {
    "key": "signature_moves",
    "label": "two or more signature moves",
-   "profiles": 163
+   "profiles": 185
   },
   {
    "key": "posture",
    "label": "posture",
-   "profiles": 130
+   "profiles": 144
   },
   {
    "key": "arms",
    "label": "arms and hands",
-   "profiles": 119
-  },
-  {
-   "key": "story",
-   "label": "origins, meaning and occasions, dress and setting — written from sources",
-   "profiles": 111
+   "profiles": 133
   },
   {
    "key": "rhythm",
    "label": "tempo, meter or the teacher's count",
-   "profiles": 105
+   "profiles": 129
+  },
+  {
+   "key": "story",
+   "label": "origins, meaning and occasions, dress and setting — written from sources",
+   "profiles": 118
   },
   {
    "key": "sound",
    "label": "the instruments and what the music sounds like",
-   "profiles": 88
+   "profiles": 98
   },
   {
    "key": "formation",
    "label": "formation and use of space",
-   "profiles": 56
+   "profiles": 61
   },
   {
    "key": "status",
@@ -763,6 +765,16 @@
    ]
   },
   {
+   "slug": "carimbo",
+   "name": "Carimbó",
+   "needs": [
+    "what to avoid: common mistakes or safety"
+   ],
+   "need_keys": [
+    "mistakes"
+   ]
+  },
+  {
    "slug": "carinosa",
    "name": "Cariñosa",
    "needs": [
@@ -870,16 +882,6 @@
    ],
    "need_keys": [
     "footwork_counts"
-   ]
-  },
-  {
-   "slug": "cotillion-france",
-   "name": "Cotillion",
-   "needs": [
-    "what to avoid: common mistakes or safety"
-   ],
-   "need_keys": [
-    "mistakes"
    ]
   }
  ],

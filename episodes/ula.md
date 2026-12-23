@@ -1,8 +1,8 @@
 # Ula — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; notable figures
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; notable figures; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -71,13 +71,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Enter from stage left or right in groups
-NARRATION: Converge into lines at the center
-NARRATION: Count it: 5-6-7-8.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: A look at the Ula, a traditional Tongan dance that evolved from a high-energy movement to a refined, hand-focused art form.
@@ -109,19 +106,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Enter from stage left or right in groups
-NARRATION: Step 2: Converge into lines at the center
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Perform hand and head gestures
-NARRATION: Step 4: Occasional step or kneeling
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -135,9 +130,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: standing up too tall during the movements
 NARRATION: Teachers of this dance warn against: not keeping the arms in the correct space
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on hand and head gestures while seated · For children: Practice the split formation as a group game
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on hand and head gestures while seated · For children: Practice the split formation as a group game (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -178,16 +171,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Enter from stage left or right in groups
-NARRATION: Step 2: Converge into lines at the center
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Perform hand and head gestures
-NARRATION: Step 4: Occasional step or kneeling
 NARRATION: Hand and head gestures: Primary focus of the dance involving supple movements
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
@@ -206,9 +196,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: standing up too tall during the movements
 NARRATION: Teachers of this dance warn against: not keeping the arms in the correct space
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on hand and head gestures while seated · For children: Practice the split formation as a group game
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on hand and head gestures while seated · For children: Practice the split formation as a group game (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -248,12 +236,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Perform hand and head gestures
-NARRATION: Step 2: Occasional step or kneeling
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hand and head gestures: Primary focus of the dance involving supple movements
@@ -274,9 +261,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: standing up too tall during the movements
 NARRATION: Teachers of this dance warn against: not keeping the arms in the correct space
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on hand and head gestures while seated · For children: Practice the split formation as a group game
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on hand and head gestures while seated · For children: Practice the split formation as a group game (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.

@@ -2,7 +2,7 @@
  "slug": "sammi-dance",
  "name": "Sammi (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-11T02:59:30Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -181,17 +181,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Stand in a circular formation facing inward toward the group.",
-     "Swing arms downward and out to the sides.",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -213,16 +211,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the circle formation and arm swing",
-   "level": "Level 1",
+   "goal": "the first steps of Sammi (dance)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the circle formation and arm swing.",
-      "Level: Level 1. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Sammi (dance).",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A grounded cultural bearer from Punjab demonstrating the rhythmic swing and traditional song refrain."
      ],
      "on_screen": [
@@ -265,34 +263,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stand in a circular formation facing inward toward the group.",
-      "Step 2: Swing arms downward and out to the sides.",
-      "Drill: Establish circular spacing standing shoulder-to-shoulder."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Bring hands upward and inward so they finish directly in front of the body.",
-      "Step 4: Vocalize the refrain 'Sammi Meri waar..' in coordination with the arm swing.",
-      "Drill: Swing arms from the sides to a unified position in front."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -343,7 +339,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the circle formation and arm swing.",
+      "You can now: the first steps of Sammi (dance).",
       "The dance commemorates the devotion of the legendary heroine Sammi.",
       "Next: Chapter 2."
      ],
@@ -358,16 +354,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Integrate vocal refrain with the hand swing",
-   "level": "Level 2",
+   "goal": "the building the dance of Sammi (dance)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Integrate vocal refrain with the hand swing.",
-      "Level: Level 2. Difficulty of the dance overall: beginner.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Sammi (dance).",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
       "Your instructor: A grounded cultural bearer from Punjab demonstrating the rhythmic swing and traditional song refrain."
      ],
      "on_screen": [
@@ -410,165 +406,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stand in a circular formation facing inward toward the group.",
-      "Step 2: Swing arms downward and out to the sides.",
-      "Drill: Chant 'Sammi Meri waar..' in rhythm with the arm ascent."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Bring hands upward and inward so they finish directly in front of the body.",
-      "Step 4: Vocalize the refrain 'Sammi Meri waar..' in coordination with the arm swing.",
-      "Side-to-front hand swing: Swinging hands up from the sides until they meet directly in front.",
-      "Drill: Coordinate the downward release with the vocal pause."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available"
-     ],
-     "music": "silence",
-     "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Integrate vocal refrain with the hand swing.",
-      "The folklore identifies Sammi, a legendary young heroine, as the namesake and inspiration of the tradition.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "Continuous communal execution",
-   "level": "Level 3",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: Continuous communal execution.",
-      "Level: Level 3. Difficulty of the dance overall: beginner.",
-      "Your instructor: A grounded cultural bearer from Punjab demonstrating the rhythmic swing and traditional song refrain."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Upright standing in a ring",
-      "Swinging hands upward from the sides to right in front of the torso"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Bring hands upward and inward so they finish directly in front of the body.",
-      "Step 2: Vocalize the refrain 'Sammi Meri waar..' in coordination with the arm swing.",
-      "Drill: Maintain the hand swing and vocal refrain continuously as a collective ring."
-     ],
-     "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -634,7 +482,150 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Continuous communal execution.",
+      "You can now: the building the dance of Sammi (dance).",
+      "The folklore identifies Sammi, a legendary young heroine, as the namesake and inspiration of the tradition.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Sammi (dance)",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Sammi (dance).",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: A grounded cultural bearer from Punjab demonstrating the rhythmic swing and traditional song refrain."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright standing in a ring",
+      "Swinging hands upward from the sides to right in front of the torso"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Side-to-front hand swing: Swinging hands up from the sides until they meet directly in front."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Sammi (dance).",
       "Sammi shares structural features with Giddha as a circular Punjabi folk dance, while academic studies by Gibb Schreffler note its reinvention within modern Punjabi women's dance.",
       "You know the dance. Go and dance it with people."
      ],
@@ -792,6 +783,7 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "the music & instruments section",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -801,6 +793,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "988cddf45e7c5955aa232f979b688a3d1c7c3f7513df347331f791956050ee85",
+ "input_fingerprint": "e74362444d5da925bcfc7dbb68c509cfa05263c006844b3c3ed727c69683cbdd",
  "hero_checked": "fail"
 }

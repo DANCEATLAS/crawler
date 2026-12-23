@@ -2,7 +2,7 @@
  "slug": "argentine-tango",
  "name": "Argentine Tango",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:31Z",
+ "built_at": "2026-12-23T03:53:27Z",
  "researched_at": "2026-12-02T04:00:38Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -181,17 +181,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Improvised walking step in embrace",
-     "Cortes y quebradas pauses and poses",
-     "Count it: 1-2-3-4-5-6-7-8.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -213,15 +211,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Understand the basic embrace and rhythm",
-   "level": "beginner",
+   "goal": "the first steps of Argentine Tango",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Understand the basic embrace and rhythm.",
+      "Chapter 1 — First steps. Today: the first steps of Argentine Tango.",
       "Level: beginner. ",
       "Your instructor: A knowledgeable milonguero rooted in traditional Buenos Aires culture"
      ],
@@ -265,26 +263,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Improvised walking step in embrace",
-      "Step 2: Cortes y quebradas pauses and poses",
-      "Drill: Listen to the 2/4 dos por cuatro pulse"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Practice the basic walking step in embrace"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -343,7 +338,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Understand the basic embrace and rhythm.",
+      "You can now: the first steps of Argentine Tango.",
       "Expresses nostalgia, sadness, and the socio-economic realities of immigrants and the working class in the Río de la Plata region, celebrated as cultural heritage.",
       "Next: Chapter 2."
      ],
@@ -410,17 +405,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Improvised walking step in embrace",
-      "Step 2: Cortes y quebradas pauses and poses"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -552,17 +547,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Improvised walking step in embrace",
-      "Step 2: Cortes y quebradas pauses and poses"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -895,6 +890,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "537a5e0af93e3f909a6a69af297b79c3e295644d4e654173f3033deda9964c27",
+ "input_fingerprint": "09b72b6688191aead2e7a2382f17be6e0a08eb2515d92b480eaa39839179d280",
  "hero_checked": "pass"
 }

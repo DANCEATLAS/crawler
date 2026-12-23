@@ -2,7 +2,7 @@
  "slug": "gombhira",
  "name": "Gombhira",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-22T17:57:09Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -186,17 +186,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Rhythmic walking to establish the character of the grandfather or grandson",
-     "Gesturing towards the partner during satirical dialogue",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -218,15 +216,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Understand the character roles",
-   "level": "beginner",
+   "goal": "the first steps of Gombhira",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Understand the character roles.",
+      "Chapter 1 — First steps. Today: the first steps of Gombhira.",
       "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A seasoned performer from the Malda Sutradhar community who emphasizes the social weight of the satire."
      ],
@@ -271,34 +269,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Rhythmic walking to establish the character of the grandfather or grandson",
-      "Step 2: Gesturing towards the partner during satirical dialogue",
-      "Drill: Practice the stooped walk of the Nana character"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Stamping in time with the distinctive Gombhira rhythm",
-      "Step 4: Coordinated turns during the chorus sections",
-      "Drill: Practice the energetic, inquisitive gestures of the Nati"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -323,14 +319,10 @@
       "Avoid overly stylized classical movements; the form is grounded and folk-oriented."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the satirical dialogue and hand gestures while seated, focusing on the character storytelling. · For children: A 'Nana and Nati' role-playing game where children take turns reporting 'news' from their day."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the satirical dialogue and hand gestures while seated, focusing on the character storytelling.",
-      "For children: A 'Nana and Nati' role-playing game where children take turns reporting 'news' from their day."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -352,7 +344,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Understand the character roles.",
+      "You can now: the first steps of Gombhira.",
       "Gombhira is performed during the Chaitra Sankranti or Gajan celebrations.",
       "Next: Chapter 2."
      ],
@@ -367,15 +359,15 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Master the rhythmic dialogue",
-   "level": "intermediate",
+   "goal": "the building the dance of Gombhira",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Master the rhythmic dialogue.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Gombhira.",
       "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A seasoned performer from the Malda Sutradhar community who emphasizes the social weight of the satire."
      ],
@@ -420,28 +412,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Rhythmic walking to establish the character of the grandfather or grandson",
-      "Step 2: Gesturing towards the partner during satirical dialogue",
-      "Drill: Coordinate simple foot stamps with spoken satirical lines"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Stamping in time with the distinctive Gombhira rhythm",
-      "Step 4: Coordinated turns during the chorus sections",
-      "Nana-Nati Dialogue: The rhythmic back-and-forth movement and speech between the grandfather and grandson characters",
-      "Drill: Practice the call-and-response timing with a partner"
+      "Nana-Nati Dialogue: The rhythmic back-and-forth movement and speech between the grandfather and grandson characters"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -474,14 +462,10 @@
       "Avoid overly stylized classical movements; the form is grounded and folk-oriented."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the satirical dialogue and hand gestures while seated, focusing on the character storytelling. · For children: A 'Nana and Nati' role-playing game where children take turns reporting 'news' from their day."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the satirical dialogue and hand gestures while seated, focusing on the character storytelling.",
-      "For children: A 'Nana and Nati' role-playing game where children take turns reporting 'news' from their day."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -503,7 +487,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the rhythmic dialogue.",
+      "You can now: the building the dance of Gombhira.",
       "The performance is defined by two archetypal roles: the 'nana' (maternal grandfather) and the 'nati' (grandson).",
       "Next: Chapter 3."
      ],
@@ -571,17 +555,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stamping in time with the distinctive Gombhira rhythm",
-      "Step 2: Coordinated turns during the chorus sections"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -621,14 +605,10 @@
       "Avoid overly stylized classical movements; the form is grounded and folk-oriented."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the satirical dialogue and hand gestures while seated, focusing on the character storytelling. · For children: A 'Nana and Nati' role-playing game where children take turns reporting 'news' from their day."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the satirical dialogue and hand gestures while seated, focusing on the character storytelling.",
-      "For children: A 'Nana and Nati' role-playing game where children take turns reporting 'news' from their day."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -849,7 +829,8 @@
   "tempo (bpm)",
   "meter",
   "instruments",
-  "a verified recording to listen to"
+  "a verified recording to listen to",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Gombhira",
@@ -858,6 +839,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "86da111c2570f98dbc3bb5df40d78fe215b80c2982e55728a4df19e2db0c6ae8",
+ "input_fingerprint": "80eec48a55af2e2bc3d7f6be88312123ce2fb48a0a43cdb17cf477c61ebe567b",
  "hero_checked": "pass"
 }

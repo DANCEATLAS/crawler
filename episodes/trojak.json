@@ -2,7 +2,7 @@
  "slug": "trojak",
  "name": "Trojak",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-23T03:53:30Z",
  "researched_at": "2026-11-14T17:20:54Z",
  "qc_score": 8.7,
  "status": "draft",
@@ -183,17 +183,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Form a trio with one male and two female dancers.",
-     "Begin moving in sync from the same foot.",
-     "Count it: 1-and-2-and-3-and.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -215,16 +213,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn basic trio formation and synchronized steps",
-   "level": "Beginner",
+   "goal": "the first steps of Trojak",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn basic trio formation and synchronized steps.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Trojak.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A knowledgeable Silesian folk dance teacher with experience in trio dances"
      ],
      "on_screen": [
@@ -265,34 +263,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a trio with one male and two female dancers.",
-      "Step 2: Begin moving in sync from the same foot.",
-      "Drill: Form a circle with two partners"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-and-2-and-3-and",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Male dancer partners with one female while the other dances alone.",
-      "Step 4: Switch female partners with the male dancer.",
-      "Drill: Step in sync from the same foot"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-and-2-and-3-and",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -301,8 +297,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Practice partner switching without music"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -344,7 +339,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn basic trio formation and synchronized steps.",
+      "You can now: the first steps of Trojak.",
       "Trojak is a social folk dance performed during cultural events and celebrations in Silesia.",
       "Next: Chapter 2."
      ],
@@ -359,16 +354,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Incorporate rolling arm movements and music tempo changes",
-   "level": "Intermediate",
+   "goal": "the building the dance of Trojak",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Incorporate rolling arm movements and music tempo changes.",
-      "Level: Intermediate. Difficulty of the dance overall: beginner.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Trojak.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
       "Your instructor: A knowledgeable Silesian folk dance teacher with experience in trio dances"
      ],
      "on_screen": [
@@ -409,28 +404,25 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Perform rolling movements on and off the male's arms.",
-      "Step 2: Form a circle and move together.",
-      "Drill: Practice rolling on and off partner's arms"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-and-2-and-3-and",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Separate and move in opposite directions, then rejoin.",
       "Partner switch: Male dancer switches between the two female partners",
-      "Rolling arms: Female dancers roll on and off the male dancer's arms",
-      "Drill: Dance to two-part music with tempo shifts"
+      "Rolling arms: Female dancers roll on and off the male dancer's arms"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -447,8 +439,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinate separation and rejoining movements"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -490,7 +481,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Incorporate rolling arm movements and music tempo changes.",
+      "You can now: the building the dance of Trojak.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -504,16 +495,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Perform full Trojak sequence with fluid partner exchanges",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Trojak",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Perform full Trojak sequence with fluid partner exchanges.",
-      "Level: Advanced. Difficulty of the dance overall: beginner.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Trojak.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
       "Your instructor: A knowledgeable Silesian folk dance teacher with experience in trio dances"
      ],
      "on_screen": [
@@ -554,18 +545,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a circle and move together.",
-      "Step 2: Separate and move in opposite directions, then rejoin.",
-      "Drill: Combine all figures smoothly"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-and-2-and-3-and",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -573,8 +563,7 @@
      "duration_s": 150,
      "narration": [
       "Partner switch: Male dancer switches between the two female partners",
-      "Rolling arms: Female dancers roll on and off the male dancer's arms",
-      "Drill: Maintain circle formation during partner switches"
+      "Rolling arms: Female dancers roll on and off the male dancer's arms"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -591,8 +580,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Express musical changes through movement dynamics"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -634,7 +622,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform full Trojak sequence with fluid partner exchanges.",
+      "You can now: the dancing it fully of Trojak.",
       "Trojak is classified as a Silesian folk dance within the broader category of Polish folk dances.",
       "You know the dance. Go and dance it with people."
      ],
@@ -836,6 +824,7 @@
   "the how-it-is-danced section",
   "the costume & setting section",
   "notable figures",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -845,6 +834,6 @@
  "claims_verified": 8,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "476891406a67dce815bb2d22623e8fa4aaf4c78db35aa57fbdcd1fed8a10485d",
+ "input_fingerprint": "9edc7124171eb739f38974cc5718a645fe5c6abe40a3682da3e511cf98cee31f",
  "hero_checked": "pass"
 }

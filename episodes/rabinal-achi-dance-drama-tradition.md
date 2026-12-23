@@ -1,11 +1,11 @@
 # Rabinal Achí dance drama tradition — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-23 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An elder cofrade from Rabinal who explains the sacred weight of ancestral memory, community discipline, and the spiritual duty of carrying forward the rajawales.
+**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 **Say it:** Rabinal Achí dance drama tradition, Xajoj Tun, Xajooj Tun, Danza del Tun, Der Achí-Krieger
 
 ## Episode 1 · Meet Rabinal Achí dance drama tradition · 8 min

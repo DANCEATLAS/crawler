@@ -1,8 +1,8 @@
 # Sasa — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An authoritative but encouraging village elder or cultural leader
@@ -77,13 +77,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Tulolo: Bow the head forward in response to the leader's call
-NARRATION: Nofo: Sit up straight to begin the rhythmic sequence
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how a whole Samoan community transforms into a single rhythmic machine through the art of the sasa.
@@ -91,11 +88,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the start and stop cues · 13 min
+## Chapter 1 · First steps — the first steps of Sasa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the start and stop cues.
-NARRATION: Level: The Command. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Sasa.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An authoritative but encouraging village elder or cultural leader
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -117,25 +114,20 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Tulolo: Bow the head forward in response to the leader's call
-NARRATION: Step 2: Nofo: Sit up straight to begin the rhythmic sequence
-NARRATION: Drill: Practice the 'tulolo' bow on command
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Rhythmic Clapping: Execute precise strikes of the palms in time with the group
-NARRATION: Step 4: Mimetic Gestures: Perform hand movements representing tasks like cooking or paddling
-NARRATION: Drill: Practice the 'nofo' upright transition
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sync the 'Talofa' greeting with the first movement
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +135,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Individual improvisation; movements must be perfectly synchronized with the group
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader style where children mimic the fa'aluma's daily task gestures.
 MUSIC: silence
-OPTIONS: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader style where children mimic the fa'aluma's daily task gestures. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -155,18 +145,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the start and stop cues.
+NARRATION: You can now: the first steps of Sasa.
 NARRATION: The sasa is a communal dance used to depict Samoan history and daily life.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Develop rhythmic hand precision · 13 min
+## Chapter 2 · Building the dance — the building the dance of Sasa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Develop rhythmic hand precision.
-NARRATION: Level: The Strike. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Sasa.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An authoritative but encouraging village elder or cultural leader
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -188,16 +178,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Tofa: Conclude the dance with a farewell gesture or chant
-NARRATION: Drill: Basic 4-count synchronized clapping
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tulolo: A collective bowing of the heads to signal the start
 NARRATION: Canoe Mimicry: Arms on the outside of the group move in a paddling motion
-NARRATION: Drill: Alternating palm and thigh strikes
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,7 +194,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Increasing tempo while maintaining group unison
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -214,9 +201,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Individual improvisation; movements must be perfectly synchronized with the group
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader style where children mimic the fa'aluma's daily task gestures.
 MUSIC: silence
-OPTIONS: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader style where children mimic the fa'aluma's daily task gestures. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -226,18 +211,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Develop rhythmic hand precision.
+NARRATION: You can now: the building the dance of Sasa.
 NARRATION: The fa'aluma is the central figure of any sasa, acting as the conductor and caller who directs the group's movements and sets the rhythm.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute mimetic gestures · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Sasa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute mimetic gestures.
-NARRATION: Level: The Story. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Sasa.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An authoritative but encouraging village elder or cultural leader
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -259,16 +244,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Mimetic Gestures: Perform hand movements representing tasks like cooking or paddling
-NARRATION: Step 2: Tofa: Conclude the dance with a farewell gesture or chant
-NARRATION: Drill: The 'paddling' arm motion
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: 'Ava Ceremony Mimicry: Hand gestures depicting the preparation of the 'ava drink
-NARRATION: Drill: The 'cooking' hand rotation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -277,7 +259,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The 'ava' ceremony hand sequence
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -285,9 +266,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Individual improvisation; movements must be perfectly synchronized with the group
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader style where children mimic the fa'aluma's daily task gestures.
 MUSIC: silence
-OPTIONS: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader style where children mimic the fa'aluma's daily task gestures. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -297,7 +276,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute mimetic gestures.
+NARRATION: You can now: the dancing it fully of Sasa.
 NARRATION: The sasa is a subclass of Samoan dance and is linguistically linked to the broader family of Polynesian dances including the haka and ha'a.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

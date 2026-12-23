@@ -1,8 +1,8 @@
 # Pangalay — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.35 · 16/16 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.35 · 16/16 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the costume & setting section
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the costume & setting section; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A skilled Tausūg dancer and cultural bearer from the Sulu Archipelago, patient and precise, emphasizing respect for tradition
@@ -73,13 +73,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Attach brass fingernail extensions (janggay) to fingers
-NARRATION: Stand with relaxed shoulders and arms at sides
-NARRATION: Count it: 1-2-3-4 / 1 and 2.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore the fluid, intricate finger and arm movements of Pangalay, the Tausūg dance that channels ancient celestial spirits through brass fingernails.
@@ -87,11 +84,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic arm and hand movements with janggay · 13 min
+## Chapter 1 · First steps — the first steps of Pangalay · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic arm and hand movements with janggay.
-NARRATION: Level: Beginner. Difficulty of the dance overall: Intermediate due to required dexterity and flexibility.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Pangalay.
+NARRATION: Level: beginner. Difficulty of the dance overall: Intermediate due to required dexterity and flexibility.
 NARRATION: Your instructor: A skilled Tausūg dancer and cultural bearer from the Sulu Archipelago, patient and precise, emphasizing respect for tradition
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -112,27 +109,22 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Attach brass fingernail extensions (janggay) to fingers
-NARRATION: Step 2: Stand with relaxed shoulders and arms at sides
-NARRATION: Drill: Practice slow wrist rotations
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 1 and 2 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Begin slow, fluid shoulder and elbow movements
-NARRATION: Step 4: Articulate wrists and fingers with fluttering motions
-NARRATION: Drill: Flutter fingers with brass extensions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 1 and 2 · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate shoulder rolls with elbow bends
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -150,18 +142,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic arm and hand movements with janggay.
+NARRATION: You can now: the first steps of Pangalay.
 NARRATION: Pangalay is performed mainly at weddings and other festive occasions, symbolizing grace and cultural identity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate fluid transitions and hip swaying (Pakiring) · 13 min
+## Chapter 2 · Building the dance — the building the dance of Pangalay · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate fluid transitions and hip swaying (Pakiring).
-NARRATION: Level: Intermediate. Difficulty of the dance overall: Intermediate due to required dexterity and flexibility.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Pangalay.
+NARRATION: Level: intermediate. Difficulty of the dance overall: Intermediate due to required dexterity and flexibility.
 NARRATION: Your instructor: A skilled Tausūg dancer and cultural bearer from the Sulu Archipelago, patient and precise, emphasizing respect for tradition
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -182,17 +174,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Incorporate sideways hip swaying for Pakiring variant
-NARRATION: Drill: Combine shoulder waves with finger fluttering
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 1 and 2 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Janggay flutter: Delicate finger fluttering enhanced by brass fingernail extensions
 NARRATION: Shoulder wave: Smooth, rolling shoulder movements coordinating with arm gestures
-NARRATION: Drill: Add sideways hip sway (kiring-kiring)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -202,7 +192,6 @@ COUNTS: 1-2-3-4 / 1 and 2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice sequences with slow tempo changes
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,18 +209,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate fluid transitions and hip swaying (Pakiring).
+NARRATION: You can now: the building the dance of Pangalay.
 NARRATION: Nur-Ainun Pangilan (stage name Hainun), a Sama Dilaut singer from Sitangkai, Tawi-Tawi, recorded the original Kiriring Pakiriring song in 1996, which inspired the popular Dayang Dayang track.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform Pangiluk with partner and incorporate martial-inspired movements · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Pangalay · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform Pangiluk with partner and incorporate martial-inspired movements.
-NARRATION: Level: Advanced. Difficulty of the dance overall: Intermediate due to required dexterity and flexibility.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Pangalay.
+NARRATION: Level: advanced. Difficulty of the dance overall: Intermediate due to required dexterity and flexibility.
 NARRATION: Your instructor: A skilled Tausūg dancer and cultural bearer from the Sulu Archipelago, patient and precise, emphasizing respect for tradition
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -252,18 +241,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Articulate wrists and fingers with fluttering motions
-NARRATION: Step 2: Incorporate sideways hip swaying for Pakiring variant
-NARRATION: Drill: Synchronize movements with partner
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 1 and 2 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Janggay flutter: Delicate finger fluttering enhanced by brass fingernail extensions
 NARRATION: Shoulder wave: Smooth, rolling shoulder movements coordinating with arm gestures
-NARRATION: Drill: Add Pangasik martial arm gestures
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -273,7 +259,6 @@ COUNTS: 1-2-3-4 / 1 and 2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain fluidity under faster tempos
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,7 +276,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform Pangiluk with partner and incorporate martial-inspired movements.
+NARRATION: You can now: the dancing it fully of Pangalay.
 NARRATION: Pangalay is part of the Philippine folk dance tradition, related to the Sama-Bajau dances Umaral/Igal and influenced by pre-Islamic and Buddhist cultural concepts.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -1,6 +1,6 @@
 {
  "slug": "bele-martinique",
- "qc_at": "2026-12-21T21:02:46Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['ritual'] read=None"
+   "detail": "sacred=False cues=['ritual'] read=open"
   }
  ],
  "judge": {
@@ -103,10 +103,10 @@
   "verdict": "publish",
   "notes": "Solidly researched and structured profile on Martinican bèlè. High fidelity to evidence, accurate musical and cultural descriptions, and respectful handling of living traditions."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
- "restriction": null,
+ "restriction": "open",
  "reasons": [
   "insight_concrete",
   "banned_phrasing",

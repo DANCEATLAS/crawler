@@ -1,8 +1,8 @@
 # Chang dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 8.95 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 8.95 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned village elder from Sikar who emphasizes the 'discipline' and 'systematic' nature of the Shekhawati style.
@@ -78,13 +78,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Gather in the village Chauk with the chang instrument
-NARRATION: Strike the sheepskin drum in a steady rhythm
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: In the heart of Rajasthan, men wield massive sheepskin drums to drive away evil and welcome spring in a month-long riot of song and dance.
@@ -92,11 +89,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Chang strike · 13 min
+## Chapter 1 · First steps — the first steps of Chang dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Chang strike.
-NARRATION: Level: 1. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Chang dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A seasoned village elder from Sikar who emphasizes the 'discipline' and 'systematic' nature of the Shekhawati style.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -116,34 +113,27 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Gather in the village Chauk with the chang instrument
-NARRATION: Step 2: Strike the sheepskin drum in a steady rhythm
-NARRATION: Drill: Hold a 2-foot disc steady against the body
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Sing Dhamaal folk songs in unison
-NARRATION: Step 4: Move in a group formation, carousing to the beat
-NARRATION: Drill: Strike the center of the sheepskin for a deep tone
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Strike the edge for a sharper 'clack'
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Performers can sit in a circle holding smaller hand drums or tambourines, focusing on the rhythmic striking and singing of Dhamaal songs. · For children: A 'follow the leader' style where children mimic the 'Sang' theatrical poses and drum rhythms.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers can sit in a circle holding smaller hand drums or tambourines, focusing on the rhythmic striking and singing of Dhamaal songs. · For children: A 'follow the leader' style where children mimic the 'Sang' theatrical poses and drum rhythms. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -154,18 +144,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Chang strike.
+NARRATION: You can now: the first steps of Chang dance.
 NARRATION: The Chang dance is performed to celebrate the festival of Holi and the symbolic defeat of evil.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Rhythmic walking · 13 min
+## Chapter 2 · Building the dance — the building the dance of Chang dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Rhythmic walking.
-NARRATION: Level: 2. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Chang dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A seasoned village elder from Sikar who emphasizes the 'discipline' and 'systematic' nature of the Shekhawati style.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -185,15 +175,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Incorporate Sang (theatrical play) movements if assigned a role
-NARRATION: Drill: Walk in a circle while maintaining a 4-beat drum pattern
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Sang: Theatrical representations or plays performed during the dance
-NARRATION: Drill: Coordinate the jingle of Ghungroo with the drum strike
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -202,16 +190,13 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Incorporate the Dhamaal vocal call-and-response
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Performers can sit in a circle holding smaller hand drums or tambourines, focusing on the rhythmic striking and singing of Dhamaal songs. · For children: A 'follow the leader' style where children mimic the 'Sang' theatrical poses and drum rhythms.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers can sit in a circle holding smaller hand drums or tambourines, focusing on the rhythmic striking and singing of Dhamaal songs. · For children: A 'follow the leader' style where children mimic the 'Sang' theatrical poses and drum rhythms. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -222,18 +207,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Rhythmic walking.
+NARRATION: You can now: the building the dance of Chang dance.
 NARRATION: The sources do not name specific individual dancers or historical figures, as the dance is a communal folk tradition practiced by the men of the Shekhawati region.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Theatrical Integration · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Chang dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Theatrical Integration.
-NARRATION: Level: 3. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Chang dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A seasoned village elder from Sikar who emphasizes the 'discipline' and 'systematic' nature of the Shekhawati style.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -253,16 +238,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Move in a group formation, carousing to the beat
-NARRATION: Step 2: Incorporate Sang (theatrical play) movements if assigned a role
-NARRATION: Drill: Transition from rhythmic dancing to a Sang character pose
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Sang: Theatrical representations or plays performed during the dance
-NARRATION: Drill: Maintain the drum beat while performing a short theatrical gesture
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -271,16 +253,13 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Lead a group carouse across the Chauk
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Performers can sit in a circle holding smaller hand drums or tambourines, focusing on the rhythmic striking and singing of Dhamaal songs. · For children: A 'follow the leader' style where children mimic the 'Sang' theatrical poses and drum rhythms.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers can sit in a circle holding smaller hand drums or tambourines, focusing on the rhythmic striking and singing of Dhamaal songs. · For children: A 'follow the leader' style where children mimic the 'Sang' theatrical poses and drum rhythms. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -291,7 +270,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Theatrical Integration.
+NARRATION: You can now: the dancing it fully of Chang dance.
 NARRATION: The dance is a subclass of Indian folk dance and is specifically categorized as a Rajasthani folk tradition.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
  "slug": "improv-tribal-style-belly-dance",
  "name": "Improv Tribal Style Belly Dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-24T21:02:15Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -189,17 +189,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Establish 'Ground Zero' starting position",
-     "Execute a Stall Movement (repetitive movement with minimum counts)",
-     "Count it: the teacher does not use a formal counting scheme, instead u.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -221,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the stall movement",
-   "level": "The Baseline",
+   "goal": "the first steps of Improv Tribal Style Belly Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the stall movement.",
-      "Level: The Baseline. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Improv Tribal Style Belly Dance.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A focused, rhythmic leader who emphasizes sharp execution and group awareness."
      ],
      "on_screen": [
@@ -272,34 +270,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Establish 'Ground Zero' starting position",
-      "Step 2: Execute a Stall Movement (repetitive movement with minimum counts)",
-      "Drill: Maintain a 4-count hip sway in 'ground zero'"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "the teacher does not use a formal counting scheme, instead u",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Observe the Leader for a Cue (distinct signal movement)",
-      "Step 4: Perform the corresponding Combination (choreographed sequence)",
-      "Drill: Practice traveling forward while maintaining the sway"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "the teacher does not use a formal counting scheme, instead u",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -308,8 +304,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Mirroring the leader's tempo changes"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -328,14 +323,10 @@
       "Teachers of this dance warn against: having the arm too low down"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform stall movements and arm-based cues while seated, focusing on torso isolations. · For children: A 'Follow the Leader' game where children take turns being the one to give the 'cue'."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform stall movements and arm-based cues while seated, focusing on torso isolations.",
-      "For children: A 'Follow the Leader' game where children take turns being the one to give the 'cue'."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -357,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the stall movement.",
+      "You can now: the first steps of Improv Tribal Style Belly Dance.",
       "ITS is a performance-oriented dance style used in festivals, stage shows, and community gatherings.",
       "Next: Chapter 2."
      ],
@@ -372,16 +363,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Recognize and respond to cues",
-   "level": "The Signal",
+   "goal": "the building the dance of Improv Tribal Style Belly Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Recognize and respond to cues.",
-      "Level: The Signal. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Improv Tribal Style Belly Dance.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A focused, rhythmic leader who emphasizes sharp execution and group awareness."
      ],
      "on_screen": [
@@ -423,17 +414,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Return to a Stall Movement or transition via a Concept (formation change)",
-      "Drill: Identify three distinct arm cues"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "the teacher does not use a formal counting scheme, instead u",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -441,8 +432,7 @@
      "duration_s": 150,
      "narration": [
       "Stall Movement: A repetitive movement with a minimum number of counts that can be sustained indefinitely without a cue.",
-      "Cue: A unique movement initiated by the leader to signal the start of a specific combination.",
-      "Drill: Snap into a 4-count combo immediately following a cue"
+      "Cue: A unique movement initiated by the leader to signal the start of a specific combination."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -459,8 +449,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Return to stall movement immediately after the combo ends"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -479,14 +468,10 @@
       "Teachers of this dance warn against: having the arm too low down"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform stall movements and arm-based cues while seated, focusing on torso isolations. · For children: A 'Follow the Leader' game where children take turns being the one to give the 'cue'."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform stall movements and arm-based cues while seated, focusing on torso isolations.",
-      "For children: A 'Follow the Leader' game where children take turns being the one to give the 'cue'."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -508,7 +493,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Recognize and respond to cues.",
+      "You can now: the building the dance of Improv Tribal Style Belly Dance.",
       "Key figures include Amy Sigil, who coined the term and developed the vocabulary; Carolena Nericcio-Bohlman, who founded the American Tribal Style format that served as the foundation; and Julia Carrol (Antara Nepa), who was an early teacher of Sigil.",
       "Next: Chapter 3."
      ],
@@ -523,16 +508,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute a full improvised set",
-   "level": "The Flow",
+   "goal": "the dancing it fully of Improv Tribal Style Belly Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute a full improvised set.",
-      "Level: The Flow. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Improv Tribal Style Belly Dance.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: A focused, rhythmic leader who emphasizes sharp execution and group awareness."
      ],
      "on_screen": [
@@ -574,26 +559,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Perform the corresponding Combination (choreographed sequence)",
-      "Step 2: Return to a Stall Movement or transition via a Concept (formation change)",
-      "Drill: Leader practices selecting combos based on drum accents"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "the teacher does not use a formal counting scheme, instead u",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Combination: A short choreographed sequence of movements with a defined beginning and end.",
-      "Drill: Followers practice 'fadebacks' to change positions"
+      "Combination: A short choreographed sequence of movements with a defined beginning and end."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -610,8 +593,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Group rotation: changing the leader mid-set"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -630,14 +612,10 @@
       "Teachers of this dance warn against: having the arm too low down"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform stall movements and arm-based cues while seated, focusing on torso isolations. · For children: A 'Follow the Leader' game where children take turns being the one to give the 'cue'."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform stall movements and arm-based cues while seated, focusing on torso isolations.",
-      "For children: A 'Follow the Leader' game where children take turns being the one to give the 'cue'."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -659,7 +637,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute a full improvised set.",
+      "You can now: the dancing it fully of Improv Tribal Style Belly Dance.",
       "ITS is a subclass of American Tribal Style Belly Dance.",
       "You know the dance. Go and dance it with people."
      ],
@@ -840,7 +818,8 @@
   "instruments",
   "a verified recording to listen to",
   "licensed images (3 needed)",
-  "licensed reference footage"
+  "licensed reference footage",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Improvisational_Team_Synchronization",
@@ -849,6 +828,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "2380b9f95c599bcfd734fb869f85ef672f0109b6520989881d4be84d31546a54",
+ "input_fingerprint": "a061d7d75ae3a207c239ab3c625de132877ea564abc3aeaea31af01d3f58edf1",
  "hero_checked": "pass"
 }

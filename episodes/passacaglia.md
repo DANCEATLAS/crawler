@@ -1,6 +1,6 @@
 # passacaglia — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; signature moves; two or more connections; teaching steps written out
 
@@ -84,10 +84,10 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the concept of walking street-to-street in a human chain · 13 min
+## Chapter 1 · First steps — the first steps of passacaglia · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the concept of walking street-to-street in a human chain.
+NARRATION: Chapter 1 — First steps. Today: the first steps of passacaglia.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A musicologist and dance ethnographer specializing in Baroque and Hispano-American traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -106,7 +106,6 @@ ON SCREEN: Metronome at 74 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Forming a line and walking in rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -114,7 +113,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Stepping in time to a 2/4 or 3/4 pulse
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -141,7 +139,7 @@ ON SCREEN: Track: lesson_full at 106 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the concept of walking street-to-street in a human chain.
+NARRATION: You can now: the first steps of passacaglia.
 NARRATION: Historically used for street processions, theatrical interludes, and courtly entertainment.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

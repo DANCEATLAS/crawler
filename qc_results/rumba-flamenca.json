@@ -1,9 +1,9 @@
 {
  "slug": "rumba-flamenca",
- "qc_at": "2026-11-11T18:40:02Z",
+ "qc_at": "2026-12-23T03:52:03Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 8.7,
  "gates": [
   {
@@ -78,13 +78,13 @@
   },
   {
    "gate": "not_duplicate",
-   "ok": false,
-   "detail": "{\"slug\": \"catalan-rumba\", \"score\": 1.0, \"via_alias\": \"rumba\"}"
+   "ok": true,
+   "detail": ""
   },
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=[]"
+   "detail": "sacred=False cues=[] read=open"
   }
  ],
  "judge": {
@@ -103,15 +103,11 @@
   "verdict": "publish",
   "notes": "The profile is well-researched and accurate. It correctly distinguishes rumba flamenca from its Cuban roots while acknowledging the 'ida y vuelta' history. The distinction between rumba flamenca and rumba catalana is handled with appropriate nuance. Teaching value is limited by the lack of formal technical descriptions, which is expected for an improvised style."
  },
- "judge_reused": false,
- "duplicate_of": {
-  "slug": "catalan-rumba",
-  "score": 1.0,
-  "via_alias": "rumba"
- },
+ "judge_reused": true,
+ "duplicate_of": null,
  "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "not_duplicate",
   "judge_score=8.7"
  ],
  "citation": {

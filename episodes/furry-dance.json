@@ -2,7 +2,7 @@
  "slug": "furry-dance",
  "name": "Furry Dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-05T18:56:52Z",
  "qc_score": 8.5,
  "status": "draft",
@@ -186,17 +186,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Processional walking",
-     "Moving through public and private spaces",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -270,17 +268,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Processional walking",
-      "Step 2: Moving through public and private spaces"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -413,17 +411,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Processional walking",
-      "Step 2: Moving through public and private spaces"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -556,17 +554,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Processional walking",
-      "Step 2: Moving through public and private spaces"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -822,6 +820,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "2e6bf9f630f81f1a49eeb447f5a6d34ffd79bb539500bcb8c8e5594e60be2c51",
+ "input_fingerprint": "2751060a0521c85e3b9bd94a309bb0c5d90410b4b6cff53dc28b7f23504bc9c5",
  "hero_checked": "pass"
 }

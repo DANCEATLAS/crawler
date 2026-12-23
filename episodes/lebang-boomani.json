@@ -2,7 +2,7 @@
  "slug": "lebang-boomani",
  "name": "Lebang Boomani",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-15T04:22:03Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -189,17 +189,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Men handle bamboo tokkas (clappers) in rhythmic cadence to set the tempo.",
-     "Women hold colorful scarves in hand and wave them rhythmically across body levels.",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -221,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic steady strike of the bamboo tokka clapper pattern.",
-   "level": "Level 1: Rhythm and Clappers",
+   "goal": "the first steps of Lebang Boomani",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic steady strike of the bamboo tokka clapper pattern..",
-      "Level: Level 1: Rhythm and Clappers. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Lebang Boomani.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: An encouraging cultural practitioner focused on Tripuri heritage and rhythmic narrative expression."
      ],
      "on_screen": [
@@ -273,33 +271,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Men handle bamboo tokkas (clappers) in rhythmic cadence to set the tempo.",
-      "Step 2: Women hold colorful scarves in hand and wave them rhythmically across body levels.",
-      "Drill: Practice single-strike timing on the tokka."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Women move across the space mimicking the gathering and catching of lebang insects.",
-      "Drill: Maintain a steady rhythmic tempo in unison with group members."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -350,7 +347,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic steady strike of the bamboo tokka clapper pattern..",
+      "You can now: the first steps of Lebang Boomani.",
       "Lebang Boomani is performed at harvest time, specifically during the lull in agricultural work after the Garia sowing festival when swarms of lebang insects visit hill slopes to eat freshly sown seeds.",
       "Next: Chapter 2."
      ],
@@ -365,16 +362,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Learn the sweeping hand and arm movements using colorful scarves.",
-   "level": "Level 2: Scarf Trajectory",
+   "goal": "the building the dance of Lebang Boomani",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Learn the sweeping hand and arm movements using colorful scarves..",
-      "Level: Level 2: Scarf Trajectory. Difficulty of the dance overall: beginner.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Lebang Boomani.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
       "Your instructor: An encouraging cultural practitioner focused on Tripuri heritage and rhythmic narrative expression."
      ],
      "on_screen": [
@@ -417,28 +414,25 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Men handle bamboo tokkas (clappers) in rhythmic cadence to set the tempo.",
-      "Step 2: Women hold colorful scarves in hand and wave them rhythmically across body levels.",
-      "Drill: Practice wide figure-eight scarf sweeps across the chest."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Women move across the space mimicking the gathering and catching of lebang insects.",
       "Tokka clapping: Men manipulate bamboo clappers to generate rhythmic sounds attracting insects.",
-      "Scarf wave capture: Women manipulate colorful scarves in sweeping motions to represent capturing lebang insects.",
-      "Drill: Coordinate spatial movement with the strike of the tokka."
+      "Scarf wave capture: Women manipulate colorful scarves in sweeping motions to represent capturing lebang insects."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -497,7 +491,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn the sweeping hand and arm movements using colorful scarves..",
+      "You can now: the building the dance of Lebang Boomani.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -563,17 +557,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Women hold colorful scarves in hand and wave them rhythmically across body levels.",
-      "Step 2: Women move across the space mimicking the gathering and catching of lebang insects."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -804,6 +798,7 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "notable figures",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -813,6 +808,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "dad401f19e97c6a8bdf7da57897361728d4c41572102bf3854afc4ea8c0d31f8",
+ "input_fingerprint": "9db91862cb5cffae4c1bc4254ce227defb9f5cb9f3584c6cfc40d8b1a09b959f",
  "hero_checked": "pass"
 }

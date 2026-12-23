@@ -1,8 +1,8 @@
 # Zbojnicki — episode pack
 
-*Status: draft · built 2026-12-22 · judge 8.55 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 8.55 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; posture, arms and hands; the costume & setting section; notable figures; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; posture, arms and hands; the costume & setting section; notable figures; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -70,13 +70,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. ozwodnom
-NARRATION: zwyrtanom
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore the technical mastery and high-energy tradition of the Zbojnicki dance from the Polish highlands.
@@ -84,10 +81,10 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — understand the rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Zbojnicki · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: understand the rhythm.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Zbojnicki.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -107,19 +104,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: ozwodnom
-NARRATION: Step 2: zwyrtanom
-NARRATION: Drill: listening to Goral music
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: obijanom
-NARRATION: Step 4: grzybowom
-NARRATION: Drill: clapping the distinct rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,7 +135,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: understand the rhythm.
+NARRATION: You can now: the first steps of Zbojnicki.
 NARRATION: Zbojnicki is performed during major events, holidays, or in tourist-oriented public spaces as part of the living tradition of the Podhale region.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -172,11 +165,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: po razie
-NARRATION: Step 2: po śtyry
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: ozwodnom: technical figure
@@ -235,11 +227,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: po razie
-NARRATION: Step 2: po śtyry
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: zwyrtanom: technical figure

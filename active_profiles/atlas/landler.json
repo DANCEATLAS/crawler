@@ -1,0 +1,166 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex arm entanglements",
+          "heavy boots"
+        ],
+        "counts": "1-2-3 per measure",
+        "duration_minutes": "5",
+        "game_version": "Circle hopping game to 3/4 music"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "jumps",
+          "stamps",
+          "fast turns"
+        ],
+        "counts": "3/4 slow counts",
+        "seated_version": "Seated upper-body arm figure practice without hops",
+        "standing_version": "Supported standing 3/4 weight shifts",
+        "tempo_and_range": "Reduced tempo to 60 BPM with minimal range"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Monitor timing against 3/4 meter; expressive variations in arm holds permitted",
+          "source": "https://de.wikipedia.org/wiki/L%C3%A4ndler"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Basic 3/4 hopping and stepping coordination",
+          "source": "https://en.wikipedia.org/wiki/L%C3%A4ndler"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Basic balance for 3/4 weight shifts",
+          "source": "https://de.wikipedia.org/wiki/L%C3%A4ndler"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Paired partner dance and group circle",
+          "source": "https://en.wikipedia.org/wiki/L%C3%A4ndler"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "intricate arm-and-hand holds",
+      "difficulty": "intermediate",
+      "footwork": "hopping and stamping",
+      "formation_and_space": "partner dance traditionally danced in a circle",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "incorporates hopping and stamping levels",
+      "partnering": "individual pair dynamics where the man displays skill to his partner",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Intricate arm turns and dexterity exercises performed by partners.",
+          "name": "Armfiguren"
+        }
+      ],
+      "tempo_feel": "moderately fast and cheerful movement",
+      "what_to_avoid": "hobnail boots in modern dance halls"
+    },
+    "music_profile": {
+      "instruments": [
+        "zither"
+      ],
+      "meter": "3/4 time",
+      "mood_keywords": [
+        "cheerful",
+        "rustic",
+        "lively"
+      ],
+      "musical_form": "8-bar or 16-bar melodies",
+      "reference_recordings": [
+        {
+          "artist": "Josef Lanner",
+          "title": "Dornbacher Ländler"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A moderate 3/4 time Alpine melody featuring rustic zither accompaniment, yodeling, and cheerful Gstanzl-singing.",
+      "tempo_bpm": "60 to 180 beats per minute",
+      "vocal_style": "yodeling and Gstanzl-singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Hopping step on 3/4 meter",
+        "Stamping movement",
+        "Intricate arm-hold execution"
+      ],
+      "formation": "Partner dance and group circle",
+      "level_notes": "Tempo ranges from 60 to 180 BPM depending on regional style; steps are frequently improvised.",
+      "rhythm": "3/4 time"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "652e14f80b3a28f5def4a06b89a25eda6773c2242bf126b9e4ed39a0865ad80c",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture",
+      "music_structure: rhythm_pattern"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:landler",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Landler",
+  "open_questions": [],
+  "research_file": "research_results/landler.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "landler",
+  "sources": [
+    "https://en.wikipedia.org/wiki/L%C3%A4ndler",
+    "https://www.wikidata.org/wiki/Q166705",
+    "https://de.wikipedia.org/wiki/Ländler",
+    "https://es.wikipedia.org/wiki/Landler",
+    "https://fr.wikipedia.org/wiki/Ländler"
+  ],
+  "state": "researching",
+  "video_evidence": [
+    {
+      "file": "pedagogy/videos/YnRqNmuaa_s.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=YnRqNmuaa_s"
+    }
+  ]
+}

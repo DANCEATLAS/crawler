@@ -2,7 +2,7 @@
  "slug": "sadi-moma",
  "name": "Sadi Moma",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-11-27T19:52:14Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -180,17 +180,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Form an open circle facing inward or along the line of direction.",
-     "Join hands with neighboring dancers and raise arms into a W-position at shoulder height.",
-     "Count it: count the 7/8 bar out loud, then in pairs of bars.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -212,16 +210,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the W-position hand hold and internalize the 7/8 meter",
-   "level": "Beginner",
+   "goal": "the first steps of Sadi Moma",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the W-position hand hold and internalize the 7/8 meter.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Sadi Moma.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: Warm and precise folk dance pedagogue focusing on Balkan metric structures and group connection"
      ],
      "on_screen": [
@@ -264,33 +262,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form an open circle facing inward or along the line of direction.",
-      "Step 2: Join hands with neighboring dancers and raise arms into a W-position at shoulder height.",
-      "Drill: Clap the slow-quick-quick (SQQ) 7/8 rhythm along with the vocal melody."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the 7/8 bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Step according to the 7/8 meter following the slow-quick-quick (SQQ) rhythmic pulse.",
-      "Drill: Practice holding the W-position with partners while stepping on the spot to the SQQ count."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "count the 7/8 bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -340,7 +337,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the W-position hand hold and internalize the 7/8 meter.",
+      "You can now: the first steps of Sadi Moma.",
       "The song's narrative reflects village life, agriculture, and folk humor, detailing the regret and reward of agricultural work (planting vines) followed by a cautionary tale of a soldier's binge drinking.",
       "Next: Chapter 2."
      ],
@@ -407,31 +404,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form an open circle facing inward or along the line of direction.",
-      "Step 2: Join hands with neighboring dancers and raise arms into a W-position at shoulder height."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the 7/8 bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Step according to the 7/8 meter following the slow-quick-quick (SQQ) rhythmic pulse."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "count the 7/8 bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
     },
     {
      "code": "combine",
@@ -548,17 +546,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Join hands with neighboring dancers and raise arms into a W-position at shoulder height.",
-      "Step 2: Step according to the 7/8 meter following the slow-quick-quick (SQQ) rhythmic pulse."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the 7/8 bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -771,7 +769,8 @@
   "signature moves",
   "the music & instruments section",
   "the costume & setting section",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Sadi_Moma",
@@ -780,6 +779,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "fac7aacf9dc17789ed486b2497b70933cb4f95b5d6590d828dc5aa90a7a184b9",
+ "input_fingerprint": "e731ec678118929fe9a2d9407ea2c162ce3044770734fe18329a8e22437cfa3b",
  "hero_checked": "pass"
 }

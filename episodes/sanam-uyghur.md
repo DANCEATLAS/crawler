@@ -1,6 +1,6 @@
 # Sanam — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; notable figures; lineage; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -84,11 +84,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the four-beat rhythm. · 13 min
+## Chapter 1 · First steps — the first steps of Sanam · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the four-beat rhythm..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Sanam.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A cultural practitioner from a Xinjiang oasis town.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -108,7 +108,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Clapping to a moderate four-beat rhythm.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -116,7 +115,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Practicing basic neck slides.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -126,7 +124,6 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Moving fingers and elbows in time with the beat.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,7 +141,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the four-beat rhythm..
+NARRATION: You can now: the first steps of Sanam.
 NARRATION: The dance serves as a social and festive activity for the Uyghur community, integrated into celebrations and gatherings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

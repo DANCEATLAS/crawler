@@ -1,6 +1,6 @@
 {
  "slug": "hoko",
- "qc_at": "2026-12-16T05:52:52Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['ritual'] read=None"
+   "detail": "sacred=False cues=['ritual'] read=open"
   }
  ],
  "judge": {
@@ -105,10 +105,10 @@
   "verdict": "review",
   "notes": "The profile is respectful and accurate to the provided evidence, but lacks technical depth. The 'teaching' and 'movement' sections are empty, providing no value for a beginner. The claim regarding specific sports teams (CF Rapa Nui) needs better verification to ensure it is not an overgeneralization."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
- "restriction": null,
+ "restriction": "open",
  "reasons": [
   "sections_filled",
   "judge_score=6.85",

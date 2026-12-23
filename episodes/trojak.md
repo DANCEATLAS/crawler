@@ -1,8 +1,8 @@
 # Trojak — episode pack
 
-*Status: draft · built 2026-12-22 · judge 8.7 · 8/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 8.7 · 8/9 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed reference footage; the how-it-is-danced section; the costume & setting section; notable figures; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed reference footage; the how-it-is-danced section; the costume & setting section; notable figures; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable Silesian folk dance teacher with experience in trio dances
@@ -71,13 +71,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Form a trio with one male and two female dancers.
-NARRATION: Begin moving in sync from the same foot.
-NARRATION: Count it: 1-and-2-and-3-and.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore Trojak, a lively Silesian folk dance performed by one man and two women with shifting partners and rhythmic music.
@@ -85,11 +82,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic trio formation and synchronized steps · 13 min
+## Chapter 1 · First steps — the first steps of Trojak · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic trio formation and synchronized steps.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Trojak.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A knowledgeable Silesian folk dance teacher with experience in trio dances
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -108,27 +105,22 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form a trio with one male and two female dancers.
-NARRATION: Step 2: Begin moving in sync from the same foot.
-NARRATION: Drill: Form a circle with two partners
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-and-2-and-3-and · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Male dancer partners with one female while the other dances alone.
-NARRATION: Step 4: Switch female partners with the male dancer.
-NARRATION: Drill: Step in sync from the same foot
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-and-2-and-3-and · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice partner switching without music
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,18 +138,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic trio formation and synchronized steps.
+NARRATION: You can now: the first steps of Trojak.
 NARRATION: Trojak is a social folk dance performed during cultural events and celebrations in Silesia.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate rolling arm movements and music tempo changes · 13 min
+## Chapter 2 · Building the dance — the building the dance of Trojak · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate rolling arm movements and music tempo changes.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Trojak.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A knowledgeable Silesian folk dance teacher with experience in trio dances
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -176,19 +168,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Perform rolling movements on and off the male's arms.
-NARRATION: Step 2: Form a circle and move together.
-NARRATION: Drill: Practice rolling on and off partner's arms
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-and-2-and-3-and · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Separate and move in opposite directions, then rejoin.
 NARRATION: Partner switch: Male dancer switches between the two female partners
 NARRATION: Rolling arms: Female dancers roll on and off the male dancer's arms
-NARRATION: Drill: Dance to two-part music with tempo shifts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -198,7 +186,6 @@ COUNTS: 1-and-2-and-3-and · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate separation and rejoining movements
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -216,17 +203,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate rolling arm movements and music tempo changes.
+NARRATION: You can now: the building the dance of Trojak.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform full Trojak sequence with fluid partner exchanges · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Trojak · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform full Trojak sequence with fluid partner exchanges.
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Trojak.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A knowledgeable Silesian folk dance teacher with experience in trio dances
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -245,18 +232,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form a circle and move together.
-NARRATION: Step 2: Separate and move in opposite directions, then rejoin.
-NARRATION: Drill: Combine all figures smoothly
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-and-2-and-3-and · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Partner switch: Male dancer switches between the two female partners
 NARRATION: Rolling arms: Female dancers roll on and off the male dancer's arms
-NARRATION: Drill: Maintain circle formation during partner switches
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -266,7 +250,6 @@ COUNTS: 1-and-2-and-3-and · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Express musical changes through movement dynamics
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -284,7 +267,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform full Trojak sequence with fluid partner exchanges.
+NARRATION: You can now: the dancing it fully of Trojak.
 NARRATION: Trojak is classified as a Silesian folk dance within the broader category of Polish folk dances.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

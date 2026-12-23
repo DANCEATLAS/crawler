@@ -1,8 +1,8 @@
 # Gainjeonmokdan — episode pack
 
-*Status: draft · built 2026-12-22 · judge 8.8 · 4/4 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 8.8 · 4/4 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A precise court dance researcher with a focus on historical jeongjae records like the Mujajinjak uiqwe.
@@ -67,13 +67,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Move in two groups around the central vase of peonies
-NARRATION: Pick a peony from the vase one by one
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Crown Prince Hyomyeong's 1829 court dance unfolds around a central vase of peonies.
@@ -81,11 +78,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Walk in two groups around a central marker · 13 min
+## Chapter 1 · First steps — the first steps of Gainjeonmokdan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Walk in two groups around a central marker.
-NARRATION: Level: Level 1. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Gainjeonmokdan.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A precise court dance researcher with a focus on historical jeongjae records like the Mujajinjak uiqwe.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -104,18 +101,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Move in two groups around the central vase of peonies
-NARRATION: Step 2: Pick a peony from the vase one by one
-NARRATION: Drill: Form two groups
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute calm movements
-NARRATION: Drill: Circle a central point calmly
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -138,18 +132,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Walk in two groups around a central marker.
+NARRATION: You can now: the first steps of Gainjeonmokdan.
 NARRATION: Created by Crown Prince Hyomyeong in 1829 as a court performance to please King Sunjo, the name translates to 'beautiful people plucking peonies.'
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Practice the gesture of picking a flower · 13 min
+## Chapter 2 · Building the dance — the building the dance of Gainjeonmokdan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Practice the gesture of picking a flower.
-NARRATION: Level: Level 2. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Gainjeonmokdan.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A precise court dance researcher with a focus on historical jeongjae records like the Mujajinjak uiqwe.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -168,17 +162,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Move in two groups around the central vase of peonies
-NARRATION: Step 2: Pick a peony from the vase one by one
-NARRATION: Drill: Reach and gently grasp a prop flower
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute calm movements
 NARRATION: Peony Plucking: Dancers move around a central vase and pick a peony one by one.
-NARRATION: Drill: Transition into a calm movement sequence
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -204,18 +194,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Practice the gesture of picking a flower.
+NARRATION: You can now: the building the dance of Gainjeonmokdan.
 NARRATION: Hyomyeong Seja (Crown Prince Hyomyeong) and King Sunjo.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate group movement with song accompaniment · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Gainjeonmokdan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate group movement with song accompaniment.
-NARRATION: Level: Level 3. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Gainjeonmokdan.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A precise court dance researcher with a focus on historical jeongjae records like the Mujajinjak uiqwe.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -234,16 +224,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Pick a peony from the vase one by one
-NARRATION: Step 2: Execute calm movements
-NARRATION: Drill: Move in sync with Changsa vocal verses
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Peony Plucking: Dancers move around a central vase and pick a peony one by one.
-NARRATION: Drill: Maintain calm courtly posture
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -269,7 +256,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate group movement with song accompaniment.
+NARRATION: You can now: the dancing it fully of Gainjeonmokdan.
 NARRATION: Subclass of Korean dance and a type of jeongjae court dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

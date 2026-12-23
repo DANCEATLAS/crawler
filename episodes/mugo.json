@@ -2,7 +2,7 @@
  "slug": "mugo",
  "name": "Mugo",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-11-25T20:00:23Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -185,17 +185,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Approach the central drum in a circular path",
-     "Wonmu: Raise drumsticks in both hands to strike the drum head",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -217,16 +215,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Establish the formation",
-   "level": "1",
+   "goal": "the first steps of Mugo",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Establish the formation.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Mugo.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A traditional Korean dance master focused on precision and historical accuracy"
      ],
      "on_screen": [
@@ -269,34 +267,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Approach the central drum in a circular path",
-      "Step 2: Wonmu: Raise drumsticks in both hands to strike the drum head",
-      "Drill: Identify the four cardinal directions on the floor"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Hyeopmu: Circle the wonmu while holding flower-shaped sticks",
-      "Step 4: Rotate positions according to the cardinal directions (North, South, East, West)",
-      "Drill: Walk the circular path around a central point"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -321,14 +317,10 @@
       "Breaking the directional symmetry or the circular formation"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Dancers sit in a circle around a central table-top drum, using light sticks to tap the rhythm. · For children: A 'musical directions' game where children move to the color/direction called out by the leader."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Dancers sit in a circle around a central table-top drum, using light sticks to tap the rhythm.",
-      "For children: A 'musical directions' game where children move to the color/direction called out by the leader."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -350,7 +342,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Establish the formation.",
+      "You can now: the first steps of Mugo.",
       "Originally a court dance (jeongjae) for palace banquets and local government ceremonies, it is also practiced as part of the Seungjeonmu ritual dance.",
       "Next: Chapter 2."
      ],
@@ -365,16 +357,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Master the props",
-   "level": "2",
+   "goal": "the building the dance of Mugo",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Master the props.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Mugo.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A traditional Korean dance master focused on precision and historical accuracy"
      ],
      "on_screen": [
@@ -417,29 +409,25 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Approach the central drum in a circular path",
-      "Step 2: Wonmu: Raise drumsticks in both hands to strike the drum head",
-      "Drill: Wonmu: Practice rhythmic striking with two sticks"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Hyeopmu: Circle the wonmu while holding flower-shaped sticks",
-      "Step 4: Rotate positions according to the cardinal directions (North, South, East, West)",
       "Wonmu drum strike: Main dancers strike the central drum with sticks held in both hands",
-      "Hyeopmu circling: Assisting dancers form an outer circle holding flower-shaped sticks",
-      "Drill: Hyeopmu: Practice holding and moving with the flower-shaped sticks"
+      "Hyeopmu circling: Assisting dancers form an outer circle holding flower-shaped sticks"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -472,14 +460,10 @@
       "Breaking the directional symmetry or the circular formation"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Dancers sit in a circle around a central table-top drum, using light sticks to tap the rhythm. · For children: A 'musical directions' game where children move to the color/direction called out by the leader."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Dancers sit in a circle around a central table-top drum, using light sticks to tap the rhythm.",
-      "For children: A 'musical directions' game where children move to the color/direction called out by the leader."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -501,7 +485,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the props.",
+      "You can now: the building the dance of Mugo.",
       "Lee Hon (이혼) is credited as the creator of the dance during his exile in the 13th century.",
       "Next: Chapter 3."
      ],
@@ -516,16 +500,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Ensemble synchronization",
-   "level": "3",
+   "goal": "the dancing it fully of Mugo",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Ensemble synchronization.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Mugo.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: A traditional Korean dance master focused on precision and historical accuracy"
      ],
      "on_screen": [
@@ -568,18 +552,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Hyeopmu: Circle the wonmu while holding flower-shaped sticks",
-      "Step 2: Rotate positions according to the cardinal directions (North, South, East, West)",
-      "Drill: Coordinate the inner and outer circles moving in opposite directions"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -587,8 +570,7 @@
      "duration_s": 150,
      "narration": [
       "Wonmu drum strike: Main dancers strike the central drum with sticks held in both hands",
-      "Hyeopmu circling: Assisting dancers form an outer circle holding flower-shaped sticks",
-      "Drill: Timing the drum strikes with the court music cues"
+      "Hyeopmu circling: Assisting dancers form an outer circle holding flower-shaped sticks"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -621,14 +603,10 @@
       "Breaking the directional symmetry or the circular formation"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Dancers sit in a circle around a central table-top drum, using light sticks to tap the rhythm. · For children: A 'musical directions' game where children move to the color/direction called out by the leader."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Dancers sit in a circle around a central table-top drum, using light sticks to tap the rhythm.",
-      "For children: A 'musical directions' game where children move to the color/direction called out by the leader."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -650,7 +628,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Ensemble synchronization.",
+      "You can now: the dancing it fully of Mugo.",
       "Mugo is a subclass of Korean court dance (jeongjae) and is closely related to Seungjeonmu.",
       "You know the dance. Go and dance it with people."
      ],
@@ -809,7 +787,8 @@
   "a verified recording to listen to",
   "the hero video's vision check",
   "licensed images (3 needed)",
-  "licensed reference footage"
+  "licensed reference footage",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Mugo",
@@ -819,6 +798,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "6a0623d58cfab12ca09c04eb483407c7868c8764409e5b1f79cdd749e2a6e981",
+ "input_fingerprint": "163d3d1f69740328f9048fa41347768ce079b86c3afced8e30dc871dcaab9a86",
  "hero_checked": "fail"
 }

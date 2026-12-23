@@ -1,8 +1,8 @@
 # Kerala Natanam — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable practitioner who emphasizes the balance between classical rigor and creative freedom.
@@ -76,13 +76,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Assume the modified tribhanga stance, departing from the wide Kathakali square pose.
-NARRATION: Practice angika abhinaya using gestures to represent specific characters or objects.
-NARRATION: Count it: tha-ka-di-ki-ta / tha-the-hi-tha.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how a master of the ancient Kathakali tradition broke the rules to create a realistic, accessible classical dance for the modern world.
@@ -90,10 +87,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic stance · 13 min
+## Chapter 1 · First steps — the first steps of Kerala Natanam · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic stance.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kerala Natanam.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A knowledgeable practitioner who emphasizes the balance between classical rigor and creative freedom.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -115,36 +112,29 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Assume the modified tribhanga stance, departing from the wide Kathakali square pose.
-NARRATION: Step 2: Practice angika abhinaya using gestures to represent specific characters or objects.
-NARRATION: Drill: Transitioning from a neutral standing position to the tribhanga pose.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: tha-ka-di-ki-ta / tha-the-hi-tha · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute satvika abhinaya to convey facial expressions and internal emotions.
-NARRATION: Step 4: Coordinate hand mudras with rhythmic footwork adapted from Kathakali patterns.
-NARRATION: Drill: Basic hand mudras for common objects (e.g., flower, bird).
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: tha-ka-di-ki-ta / tha-the-hi-tha · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Simple facial expression exercises (satvika abhinaya).
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on angika abhinaya (hand gestures) and satvika abhinaya (facial expressions) while seated. · For children: A 'character transformation' game where children use mudras to become different animals or workers.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on angika abhinaya (hand gestures) and satvika abhinaya (facial expressions) while seated. · For children: A 'character transformation' game where children use mudras to become different animals or workers. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -155,7 +145,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic stance.
+NARRATION: You can now: the first steps of Kerala Natanam.
 NARRATION: Kerala Natanam is used to present a wide variety of themes, ranging from traditional Hindu mythology (like Srikrishna) to social themes and stories from other religions.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -187,16 +177,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Assume the modified tribhanga stance, departing from the wide Kathakali square pose.
-NARRATION: Step 2: Practice angika abhinaya using gestures to represent specific characters or objects.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: tha-ka-di-ki-ta / tha-the-hi-tha · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute satvika abhinaya to convey facial expressions and internal emotions.
-NARRATION: Step 4: Coordinate hand mudras with rhythmic footwork adapted from Kathakali patterns.
 NARRATION: Tribhanga Stance: A three-bend body posture replacing the traditional square Kathakali stance.
 NARRATION: Angika Abhinaya: The use of body movements and gestures to convey meaning.
 ON SCREEN: Instructor front and back view; slow, then half tempo
@@ -214,9 +201,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on angika abhinaya (hand gestures) and satvika abhinaya (facial expressions) while seated. · For children: A 'character transformation' game where children use mudras to become different animals or workers.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on angika abhinaya (hand gestures) and satvika abhinaya (facial expressions) while seated. · For children: A 'character transformation' game where children use mudras to become different animals or workers. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -259,12 +244,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Execute satvika abhinaya to convey facial expressions and internal emotions.
-NARRATION: Step 2: Coordinate hand mudras with rhythmic footwork adapted from Kathakali patterns.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: tha-ka-di-ki-ta / tha-the-hi-tha · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Satvika Abhinaya: The use of facial expressions to convey deep emotional states.
@@ -283,9 +267,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on angika abhinaya (hand gestures) and satvika abhinaya (facial expressions) while seated. · For children: A 'character transformation' game where children use mudras to become different animals or workers.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on angika abhinaya (hand gestures) and satvika abhinaya (facial expressions) while seated. · For children: A 'character transformation' game where children use mudras to become different animals or workers. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "eunyul-talchum",
  "name": "Eunyul talchum",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "KP"
@@ -128,9 +128,7 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -153,6 +151,12 @@
    "notable_figures": "not described in sources",
    "regional_variants": "It is a type of talchum and is categorized as one of the sandaenori mask dances.",
    "lineage": "It belongs to the talchum family and is specifically a form of sandaenori."
+  },
+  "teaching": {
+   "rhythm": "not described in sources",
+   "formation": "not described in sources",
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -267,6 +271,19 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "not described in sources",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Masks of Eunyul",
    "logline": "Explore the six acts of Eunyul talchum, a traditional mask drama from Hwanghae Province.",
@@ -282,6 +299,7 @@
     "Traditional Korean masks",
     "Hwanghae Province landscapes"
    ],
+   "instructor_persona": "Cultural historian",
    "music_cue": "not described in sources"
   },
   "connections": [
@@ -299,13 +317,35 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "researched_at": "2026-11-13T17:34:51Z",
   "qc_score": 7.6
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
   "via": {
    "posture": "performance",
    "arms": "performance",
@@ -315,16 +355,66 @@
    "sound": "performance"
   }
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "performances": [
+  {
+   "youtube_id": "-WdWxl_nSjY",
+   "url": "https://www.youtube.com/watch?v=-WdWxl_nSjY",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "outdoor courtyard and indoor dance studio during a cultural broadcast report",
+    "dancers": "mixed group of adults, teenagers, and children; solo and group dancers in performances and class settings",
+    "formation_and_space": "scattered formation across outdoor courtyard stage and indoor wooden studio floor",
+    "posture": "upright torso with soft, slightly bent knees and grounded weight shifts",
+    "footwork": "sap-sap nab-i (fluttering butterfly) steps and brisk heel kicks on the beat; exact foot placement details partly occluded in wide shots",
+    "arms_and_hands": "arms lifted and extended outward, waving long white sleeve extensions (hansam)",
+    "hips_and_torso": "lively torso bounces and energetic posture shifts matching the rhythm",
+    "partnering": "none",
+    "levels_jumps_turns": "frequent bouncing, low knee lifts, and dynamic jumps from the floor",
+    "costume_and_props": "traditional white lion costume with large mask, colorful jeogori jackets, white masks, headbands, and long white sleeve extensions",
+    "cannot_infer": "exact footwork details in distant group shots due to wide camera angles and quick movements",
+    "music_heard": {
+     "instruments": [
+      "traditional drums",
+      "wind instruments"
+     ],
+     "vocals": "chorus and call and response",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 59,
+      "end_s": 70,
+      "what": "A person in a white lion costume performs lively steps with a large mask on an outdoor courtyard stage."
+     },
+     {
+      "start_s": 134,
+      "end_s": 145,
+      "what": "Dancers in colorful costumes and red masks move rhythmically, waving long white sleeve extensions."
+     },
+     {
+      "start_s": 201,
+      "end_s": 213,
+      "what": "A solo dancer wearing a white mask and traditional robes waves long white cloths in the courtyard."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 10,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 13,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/eunyul-talchum.json"
  },
- "fingerprint": "cd01fc68dea925e7",
- "updated": "2026-12-22"
+ "fingerprint": "cdd82b90c5377276",
+ "updated": "2026-12-23"
 }

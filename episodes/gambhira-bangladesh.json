@@ -2,7 +2,7 @@
  "slug": "gambhira-bangladesh",
  "name": "Gambhira",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-16T04:57:09Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -181,17 +181,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Face performance partner in grandfather-grandson character stance",
-     "Step in cadence with distinctive dialogue rhythm",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -213,16 +211,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Establish grandfather and grandson character spacing and conversational rhythm",
-   "level": "Level 1: The Duo Dynamic",
+   "goal": "the first steps of Gambhira",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Establish grandfather and grandson character spacing and conversational rhythm.",
-      "Level: Level 1: The Duo Dynamic. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Gambhira.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: An experienced Chapai Nawabganj folk performer adept in satirical delivery and village stagecraft."
      ],
      "on_screen": [
@@ -266,33 +264,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Face performance partner in grandfather-grandson character stance",
-      "Step 2: Step in cadence with distinctive dialogue rhythm",
-      "Drill: Maintain facing orientation across two performers"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Gesture emphatically toward audience and partner during satirical delivery",
-      "Drill: Practice spoken comedic pacing to a rhythmic pulse"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -342,7 +339,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Establish grandfather and grandson character spacing and conversational rhythm.",
+      "You can now: the first steps of Gambhira.",
       "Performances occur widely during the festival of Chaitra Sankranti in Malda District.",
       "Next: Chapter 2."
      ],
@@ -410,24 +407,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Face performance partner in grandfather-grandson character stance",
-      "Step 2: Step in cadence with distinctive dialogue rhythm"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Gesture emphatically toward audience and partner during satirical delivery",
       "Intergenerational Dialogue Duet: Two performers actively converse and dance in tandem to debate social issues."
      ],
      "on_screen": [
@@ -554,17 +550,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Step in cadence with distinctive dialogue rhythm",
-      "Step 2: Gesture emphatically toward audience and partner during satirical delivery"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -828,7 +824,8 @@
   "a verified recording to listen to",
   "posture, arms and hands",
   "the music & instruments section",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Gombhira",
@@ -837,6 +834,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "0ff40441d1c3de926ad5fcfb45977d330b5f31a6d36dffc8522740aa7de43b07",
+ "input_fingerprint": "f7916c7a92ab513254e8e8094dd3878bc47fae8e23490c3d49817758f8e15ef6",
  "hero_checked": "pass"
 }

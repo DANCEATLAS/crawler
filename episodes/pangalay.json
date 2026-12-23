@@ -2,7 +2,7 @@
  "slug": "pangalay",
  "name": "Pangalay",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-10-31T16:22:20Z",
  "qc_score": 9.35,
  "status": "draft",
@@ -186,17 +186,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Attach brass fingernail extensions (janggay) to fingers",
-     "Stand with relaxed shoulders and arms at sides",
-     "Count it: 1-2-3-4 / 1 and 2.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -218,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master basic arm and hand movements with janggay",
-   "level": "Beginner",
+   "goal": "the first steps of Pangalay",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master basic arm and hand movements with janggay.",
-      "Level: Beginner. Difficulty of the dance overall: Intermediate due to required dexterity and flexibility.",
+      "Chapter 1 — First steps. Today: the first steps of Pangalay.",
+      "Level: beginner. Difficulty of the dance overall: Intermediate due to required dexterity and flexibility.",
       "Your instructor: A skilled Tausūg dancer and cultural bearer from the Sulu Archipelago, patient and precise, emphasizing respect for tradition"
      ],
      "on_screen": [
@@ -271,34 +269,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Attach brass fingernail extensions (janggay) to fingers",
-      "Step 2: Stand with relaxed shoulders and arms at sides",
-      "Drill: Practice slow wrist rotations"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4 / 1 and 2",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Begin slow, fluid shoulder and elbow movements",
-      "Step 4: Articulate wrists and fingers with fluttering motions",
-      "Drill: Flutter fingers with brass extensions"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4 / 1 and 2",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -307,8 +303,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinate shoulder rolls with elbow bends"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -349,7 +344,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master basic arm and hand movements with janggay.",
+      "You can now: the first steps of Pangalay.",
       "Pangalay is performed mainly at weddings and other festive occasions, symbolizing grace and cultural identity.",
       "Next: Chapter 2."
      ],
@@ -364,16 +359,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Integrate fluid transitions and hip swaying (Pakiring)",
-   "level": "Intermediate",
+   "goal": "the building the dance of Pangalay",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Integrate fluid transitions and hip swaying (Pakiring).",
-      "Level: Intermediate. Difficulty of the dance overall: Intermediate due to required dexterity and flexibility.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Pangalay.",
+      "Level: intermediate. Difficulty of the dance overall: Intermediate due to required dexterity and flexibility.",
       "Your instructor: A skilled Tausūg dancer and cultural bearer from the Sulu Archipelago, patient and precise, emphasizing respect for tradition"
      ],
      "on_screen": [
@@ -417,17 +412,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Incorporate sideways hip swaying for Pakiring variant",
-      "Drill: Combine shoulder waves with finger fluttering"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4 / 1 and 2",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -435,8 +430,7 @@
      "duration_s": 150,
      "narration": [
       "Janggay flutter: Delicate finger fluttering enhanced by brass fingernail extensions",
-      "Shoulder wave: Smooth, rolling shoulder movements coordinating with arm gestures",
-      "Drill: Add sideways hip sway (kiring-kiring)"
+      "Shoulder wave: Smooth, rolling shoulder movements coordinating with arm gestures"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -453,8 +447,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Practice sequences with slow tempo changes"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -495,7 +488,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Integrate fluid transitions and hip swaying (Pakiring).",
+      "You can now: the building the dance of Pangalay.",
       "Nur-Ainun Pangilan (stage name Hainun), a Sama Dilaut singer from Sitangkai, Tawi-Tawi, recorded the original Kiriring Pakiriring song in 1996, which inspired the popular Dayang Dayang track.",
       "Next: Chapter 3."
      ],
@@ -510,16 +503,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Perform Pangiluk with partner and incorporate martial-inspired movements",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Pangalay",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Perform Pangiluk with partner and incorporate martial-inspired movements.",
-      "Level: Advanced. Difficulty of the dance overall: Intermediate due to required dexterity and flexibility.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Pangalay.",
+      "Level: advanced. Difficulty of the dance overall: Intermediate due to required dexterity and flexibility.",
       "Your instructor: A skilled Tausūg dancer and cultural bearer from the Sulu Archipelago, patient and precise, emphasizing respect for tradition"
      ],
      "on_screen": [
@@ -563,18 +556,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Articulate wrists and fingers with fluttering motions",
-      "Step 2: Incorporate sideways hip swaying for Pakiring variant",
-      "Drill: Synchronize movements with partner"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4 / 1 and 2",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -582,8 +574,7 @@
      "duration_s": 150,
      "narration": [
       "Janggay flutter: Delicate finger fluttering enhanced by brass fingernail extensions",
-      "Shoulder wave: Smooth, rolling shoulder movements coordinating with arm gestures",
-      "Drill: Add Pangasik martial arm gestures"
+      "Shoulder wave: Smooth, rolling shoulder movements coordinating with arm gestures"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -600,8 +591,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintain fluidity under faster tempos"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -642,7 +632,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform Pangiluk with partner and incorporate martial-inspired movements.",
+      "You can now: the dancing it fully of Pangalay.",
       "Pangalay is part of the Philippine folk dance tradition, related to the Sama-Bajau dances Umaral/Igal and influenced by pre-Islamic and Buddhist cultural concepts.",
       "You know the dance. Go and dance it with people."
      ],
@@ -854,7 +844,8 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "the how-it-is-danced section",
-  "the costume & setting section"
+  "the costume & setting section",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Pangalay",
@@ -864,6 +855,6 @@
  "claims_verified": 16,
  "claims": 16,
  "polished": false,
- "input_fingerprint": "328368dacb3e9b2a65baef49968f9c12a24cff90fecd669e0bad115d65bcf455",
+ "input_fingerprint": "864daf529edd5fdeb10b62c4b8f3c572c52d4db1ddb950641becd691a8bc312b",
  "hero_checked": "pass"
 }

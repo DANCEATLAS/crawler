@@ -2,7 +2,7 @@
  "slug": "butoh-japan",
  "name": "Butoh",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-04T19:15:13Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -182,17 +182,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Visualization of internal or external forces to trigger movement.",
-     "Slow-motion control of limbs and facial expressions.",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -214,16 +212,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Introduction to slow-motion awareness.",
-   "level": "Beginner",
+   "goal": "the first steps of Butoh",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Introduction to slow-motion awareness..",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Chapter 1 — First steps. Today: the first steps of Butoh.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: A practitioner with experience in both Japanese and international butoh lineages."
      ],
      "on_screen": [
@@ -266,26 +264,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Visualization of internal or external forces to trigger movement.",
-      "Step 2: Slow-motion control of limbs and facial expressions.",
-      "Drill: Slow-motion walking"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Focusing on breath"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -303,8 +298,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Stillness exercises"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,14 +315,10 @@
       "Teachers of this dance warn against: going from side to side too much"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on upper body and facial expression cues. · For children: Animal transformation game using butoh-fu imagery."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on upper body and facial expression cues.",
-      "For children: Animal transformation game using butoh-fu imagery."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -350,7 +340,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Introduction to slow-motion awareness..",
+      "You can now: the first steps of Butoh.",
       "Butoh is a 'dance of darkness' that explores the human condition, taboo topics, and the transmutation of the body.",
       "Next: Chapter 2."
      ],
@@ -417,17 +407,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Visualization of internal or external forces to trigger movement.",
-      "Step 2: Slow-motion control of limbs and facial expressions."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -468,14 +458,10 @@
       "Teachers of this dance warn against: going from side to side too much"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on upper body and facial expression cues. · For children: Animal transformation game using butoh-fu imagery."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on upper body and facial expression cues.",
-      "For children: Animal transformation game using butoh-fu imagery."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -564,17 +550,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Visualization of internal or external forces to trigger movement.",
-      "Step 2: Slow-motion control of limbs and facial expressions."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -615,14 +601,10 @@
       "Teachers of this dance warn against: going from side to side too much"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on upper body and facial expression cues. · For children: Animal transformation game using butoh-fu imagery."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on upper body and facial expression cues.",
-      "For children: Animal transformation game using butoh-fu imagery."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -887,6 +869,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "18a8f04c1dec27ff6880671fa1b98d0636258bb45328137619156ace05f8bf3c",
+ "input_fingerprint": "cd22f3aac4d46e31be411ee3eaf5477f901321fc5abc60a88f1b2117d473d14c",
  "hero_checked": "pass"
 }

@@ -1,8 +1,8 @@
 # Tinya palla — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An Ancash cultural heritage bearer from Pomabamba who explains the mythic narrative and teaches character roles.
@@ -74,13 +74,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Pasacalle processional step
-NARRATION: Escaramuza figure movements
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: In the high Andes of Pomabamba, women don traditional regalia to reenact an ancient myth of devotion, betrayal, and divine punishment.
@@ -88,10 +85,10 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master processional posture and hand prop carrying · 13 min
+## Chapter 1 · First steps — the first steps of Tinya palla · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master processional posture and hand prop carrying.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Tinya palla.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An Ancash cultural heritage bearer from Pomabamba who explains the mythic narrative and teaches character roles.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -112,19 +109,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Pasacalle processional step
-NARRATION: Step 2: Escaramuza figure movements
-NARRATION: Drill: Practice holding the kiyaya staff vertically while walking in rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Mudanzas variation steps
-NARRATION: Step 4: Chimaychi final energetic steps
-NARRATION: Drill: Basic processional step matching simple caja beats
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -147,17 +140,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master processional posture and hand prop carrying.
+NARRATION: You can now: the first steps of Tinya palla.
 NARRATION: Tinya palla is performed during cultural festivals and community events in Pomabamba.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Learn spatial transitions through the four dance stages · 13 min
+## Chapter 2 · Building the dance — the building the dance of Tinya palla · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Learn spatial transitions through the four dance stages.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Tinya palla.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An Ancash cultural heritage bearer from Pomabamba who explains the mythic narrative and teaches character roles.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -178,19 +171,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Pasacalle processional step
-NARRATION: Step 2: Escaramuza figure movements
-NARRATION: Drill: Transitioning from pasacalle march to escaramuza pattern
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Mudanzas variation steps
-NARRATION: Step 4: Chimaychi final energetic steps
 NARRATION: Kiyaya staff holding: Female dancers hold decorated staves (kiyaya/chuncho) while performing choreography.
 NARRATION: Culebrilla manipulation: The yunca character handles a whip/rein prop while navigating around the female dancers.
-NARRATION: Drill: Executing mudanzas spatial shifts in group formation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -216,17 +204,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn spatial transitions through the four dance stages.
+NARRATION: You can now: the building the dance of Tinya palla.
 NARRATION: The characters within the dance representation include the gurikuq, the capitana, the six pallas (Inca princesses), and the yunca.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Express character-specific dramatic role in the chimaychi phase · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Tinya palla · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Express character-specific dramatic role in the chimaychi phase.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Tinya palla.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An Ancash cultural heritage bearer from Pomabamba who explains the mythic narrative and teaches character roles.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -247,17 +235,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Mudanzas variation steps
-NARRATION: Step 2: Chimaychi final energetic steps
-NARRATION: Drill: Yunca character whip/rein movement interaction
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Kiyaya staff holding: Female dancers hold decorated staves (kiyaya/chuncho) while performing choreography.
 NARRATION: Culebrilla manipulation: The yunca character handles a whip/rein prop while navigating around the female dancers.
-NARRATION: Drill: Capitana leading high-energy chimaychi group finale
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +268,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Express character-specific dramatic role in the chimaychi phase.
+NARRATION: You can now: the dancing it fully of Tinya palla.
 NARRATION: Rooted in pre-Columbian Inca traditions and regional mythology of the Conchucos zone, Tinya palla persists as an active heritage tradition in Ancash, Peru.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
  "slug": "chumak",
  "name": "Chumak",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-16T20:16:46Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -188,17 +188,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Mimic the heavy striking and lifting motions of mining salt from a cave",
-     "Perform rhythmic movements representing the desalination of salt",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -220,16 +218,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the labor mime",
-   "level": "1",
+   "goal": "the first steps of Chumak",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the labor mime.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Chumak.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A seasoned ensemble leader who emphasizes the historical weight of the chumak trade."
      ],
      "on_screen": [
@@ -272,34 +270,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Mimic the heavy striking and lifting motions of mining salt from a cave",
-      "Step 2: Perform rhythmic movements representing the desalination of salt",
-      "Drill: Practice the heavy 'mining' strike with the arms"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Execute a symbolic gesture of sprinkling salt onto food",
-      "Step 4: Transition into a traveling step representing the walk home",
-      "Drill: Coordinate the 'lifting' motion with a grounded stance"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -324,14 +320,10 @@
       "When performing the fall, ensure proper impact distribution to avoid actual injury."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the mining and salt-sprinkling gestures with the arms while seated, focusing on rhythmic upper-body movement. · For children: A 'follow the leader' journey where children must mine salt and then 'carry' it home without dropping it."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the mining and salt-sprinkling gestures with the arms while seated, focusing on rhythmic upper-body movement.",
-      "For children: A 'follow the leader' journey where children must mine salt and then 'carry' it home without dropping it."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -353,7 +345,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the labor mime.",
+      "You can now: the first steps of Chumak.",
       "Chumak is performed to celebrate Ukrainian heritage and the history of the salt trade.",
       "Next: Chapter 2."
      ],
@@ -368,16 +360,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "The Salt Merchant's Walk",
-   "level": "2",
+   "goal": "the building the dance of Chumak",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: The Salt Merchant's Walk.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Chumak.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A seasoned ensemble leader who emphasizes the historical weight of the chumak trade."
      ],
      "on_screen": [
@@ -420,17 +412,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: For the solo version: perform a controlled fall to the ground, pause, and rise quickly",
-      "Drill: Practice the traveling step while maintaining an upright posture"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -438,8 +430,7 @@
      "duration_s": 150,
      "narration": [
       "The Salt Mine Mime: Dancers interpret the physical act of extracting salt from a cave.",
-      "The Dramatic Fall: A solo dancer falls to the ground as if injured before rising to continue.",
-      "Drill: Incorporate the 'sprinkling' hand gesture into the walk"
+      "The Dramatic Fall: A solo dancer falls to the ground as if injured before rising to continue."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -472,14 +463,10 @@
       "When performing the fall, ensure proper impact distribution to avoid actual injury."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the mining and salt-sprinkling gestures with the arms while seated, focusing on rhythmic upper-body movement. · For children: A 'follow the leader' journey where children must mine salt and then 'carry' it home without dropping it."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the mining and salt-sprinkling gestures with the arms while seated, focusing on rhythmic upper-body movement.",
-      "For children: A 'follow the leader' journey where children must mine salt and then 'carry' it home without dropping it."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -501,7 +488,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Salt Merchant's Walk.",
+      "You can now: the building the dance of Chumak.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -515,16 +502,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "The Recovery",
-   "level": "3",
+   "goal": "the dancing it fully of Chumak",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: The Recovery.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Chumak.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: A seasoned ensemble leader who emphasizes the historical weight of the chumak trade."
      ],
      "on_screen": [
@@ -567,18 +554,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Transition into a traveling step representing the walk home",
-      "Step 2: For the solo version: perform a controlled fall to the ground, pause, and rise quickly",
-      "Drill: Learn the safe mechanics of the choreographed fall"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -586,8 +572,7 @@
      "duration_s": 150,
      "narration": [
       "The Salt Mine Mime: Dancers interpret the physical act of extracting salt from a cave.",
-      "The Dramatic Fall: A solo dancer falls to the ground as if injured before rising to continue.",
-      "Drill: Practice the 'shrug-off' transition back into high-energy steps"
+      "The Dramatic Fall: A solo dancer falls to the ground as if injured before rising to continue."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -620,14 +605,10 @@
       "When performing the fall, ensure proper impact distribution to avoid actual injury."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the mining and salt-sprinkling gestures with the arms while seated, focusing on rhythmic upper-body movement. · For children: A 'follow the leader' journey where children must mine salt and then 'carry' it home without dropping it."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the mining and salt-sprinkling gestures with the arms while seated, focusing on rhythmic upper-body movement.",
-      "For children: A 'follow the leader' journey where children must mine salt and then 'carry' it home without dropping it."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -649,7 +630,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Recovery.",
+      "You can now: the dancing it fully of Chumak.",
       "Chumak is a subclass of Ukrainian folk dance, sharing the athletic and narrative characteristics of the broader regional tradition.",
       "You know the dance. Go and dance it with people."
      ],
@@ -798,7 +779,8 @@
   "licensed reference footage",
   "the music & instruments section",
   "notable figures",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Chumak_(dance)",
@@ -807,6 +789,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "d71cdf38c13ff6cb6999a816c4d43964c8b580f28b934deace091b51cb07e14f",
+ "input_fingerprint": "04eb1c4ef3ac0153826d0cf5370e158a6c9d475f8d0d88e58fca04ee3104d962",
  "hero_checked": "pass"
 }

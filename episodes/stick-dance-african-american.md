@@ -1,8 +1,8 @@
 # stick dance (African-American) — episode pack
 
-*Status: draft · built 2026-12-22 · judge 8.1 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 8.1 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A historian-martial artist who emphasizes the gravity of the dance as a tool for survival.
@@ -78,13 +78,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Enter with a slow, shuffling gait using the stick as a walking cane
-NARRATION: Establish a rhythmic pulse through call-and-response singing with the audience
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how enslaved people turned a simple walking stick into a tool for secret military training through the power of rhythm.
@@ -92,11 +89,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the call-and-response rhythm · 13 min
+## Chapter 1 · First steps — the first steps of stick dance (African-American) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the call-and-response rhythm.
-NARRATION: Level: The Pulse. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of stick dance (African-American).
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: A historian-martial artist who emphasizes the gravity of the dance as a tool for survival.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -118,19 +115,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Enter with a slow, shuffling gait using the stick as a walking cane
-NARRATION: Step 2: Establish a rhythmic pulse through call-and-response singing with the audience
-NARRATION: Drill: Clap on the off-beat while walking in a circle
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Transition from the shuffle into a wide, athletic stance
-NARRATION: Step 4: Execute acrobatic maneuvers using the stick for balance or as a focal point
-NARRATION: Drill: Respond to a lead caller's vocal cues while maintaining the step
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,9 +136,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid treating the stick as a mere prop; it must be handled with the tension of a weapon.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic stick tapping and call-and-response while seated, using the stick to tap patterns on the floor. · For children: A 'statue' game where children shuffle until the music changes, then strike a 'hero' pose with their stick.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic stick tapping and call-and-response while seated, using the stick to tap patterns on the floor. · For children: A 'statue' game where children shuffle until the music changes, then strike a 'hero' pose with their stick. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -155,18 +146,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the call-and-response rhythm.
+NARRATION: You can now: the first steps of stick dance (African-American).
 NARRATION: Originally, the dance was a clandestine method for practicing combat and military drills.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate the stick into basic movement · 13 min
+## Chapter 2 · Building the dance — the building the dance of stick dance (African-American) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate the stick into basic movement.
-NARRATION: Level: The Cane. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of stick dance (African-American).
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: A historian-martial artist who emphasizes the gravity of the dance as a tool for survival.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -188,15 +179,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Perform competitive striking or defensive motions with the stick
-NARRATION: Drill: Practice the 'elderly shuffle' with the stick as a third leg
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Cane Transformation: A sudden shift from shuffling like an elderly man to performing high-energy acrobatics.
-NARRATION: Drill: Rapidly transition from a hunch to a wide defensive stance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,9 +201,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid treating the stick as a mere prop; it must be handled with the tension of a weapon.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic stick tapping and call-and-response while seated, using the stick to tap patterns on the floor. · For children: A 'statue' game where children shuffle until the music changes, then strike a 'hero' pose with their stick.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic stick tapping and call-and-response while seated, using the stick to tap patterns on the floor. · For children: A 'statue' game where children shuffle until the music changes, then strike a 'hero' pose with their stick. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -224,18 +211,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate the stick into basic movement.
+NARRATION: You can now: the building the dance of stick dance (African-American).
 NARRATION: The sources do not name specific individual dancers, but identify the anonymous subjects of 'The Old Plantation' watercolor as the earliest documented practitioners.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute basic martial maneuvers · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of stick dance (African-American) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute basic martial maneuvers.
-NARRATION: Level: The Strike. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of stick dance (African-American).
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: A historian-martial artist who emphasizes the gravity of the dance as a tool for survival.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -257,16 +244,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Execute acrobatic maneuvers using the stick for balance or as a focal point
-NARRATION: Step 2: Perform competitive striking or defensive motions with the stick
-NARRATION: Drill: Rhythmic stick striking against a partner's stick
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Cane Transformation: A sudden shift from shuffling like an elderly man to performing high-energy acrobatics.
-NARRATION: Drill: Low-level sweeps using the stick for balance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,9 +266,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid treating the stick as a mere prop; it must be handled with the tension of a weapon.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic stick tapping and call-and-response while seated, using the stick to tap patterns on the floor. · For children: A 'statue' game where children shuffle until the music changes, then strike a 'hero' pose with their stick.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic stick tapping and call-and-response while seated, using the stick to tap patterns on the floor. · For children: A 'statue' game where children shuffle until the music changes, then strike a 'hero' pose with their stick. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -294,7 +276,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute basic martial maneuvers.
+NARRATION: You can now: the dancing it fully of stick dance (African-American).
 NARRATION: The dance is a subclass of weapon dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

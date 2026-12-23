@@ -2,7 +2,7 @@
  "slug": "bankhead-bounce",
  "name": "Bankhead Bounce",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:27Z",
  "researched_at": "2026-11-15T17:27:45Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -181,17 +181,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Bend arms toward the chest.",
-     "Move shoulders rhythmically up and down.",
-     "Count it: 5-6-7-8 / 1-2-3.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -213,16 +211,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the shoulder bounce",
-   "level": "Beginner",
+   "goal": "the first steps of Bankhead Bounce",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the shoulder bounce.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Bankhead Bounce.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: An Atlanta-based hip-hop dance historian."
      ],
      "on_screen": [
@@ -264,26 +262,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Bend arms toward the chest.",
-      "Step 2: Move shoulders rhythmically up and down.",
-      "Drill: Isolate shoulder movement"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8 / 1-2-3",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Bend arms to chest"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -301,8 +296,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Sync shoulders to a 4/4 beat"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -316,14 +310,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the shoulder bounce while seated with arms bent at chest level. · For children: Follow the leader: children mimic the shoulder bounce of the instructor."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the shoulder bounce while seated with arms bent at chest level.",
-      "For children: Follow the leader: children mimic the shoulder bounce of the instructor."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -348,7 +338,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the shoulder bounce.",
+      "You can now: the first steps of Bankhead Bounce.",
       "Originally a social dance in Atlanta nightlife, it has become a staple in dance fitness routines.",
       "Next: Chapter 2."
      ],
@@ -414,17 +404,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Bend arms toward the chest.",
-      "Step 2: Move shoulders rhythmically up and down."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8 / 1-2-3",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -462,14 +452,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the shoulder bounce while seated with arms bent at chest level. · For children: Follow the leader: children mimic the shoulder bounce of the instructor."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the shoulder bounce while seated with arms bent at chest level.",
-      "For children: Follow the leader: children mimic the shoulder bounce of the instructor."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -560,17 +546,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Bend arms toward the chest.",
-      "Step 2: Move shoulders rhythmically up and down."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8 / 1-2-3",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -608,14 +594,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the shoulder bounce while seated with arms bent at chest level. · For children: Follow the leader: children mimic the shoulder bounce of the instructor."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the shoulder bounce while seated with arms bent at chest level.",
-      "For children: Follow the leader: children mimic the shoulder bounce of the instructor."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -817,6 +799,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "bf6448552c46aea6b6bcbe619a4b7b6576b20ab2a63d77dd234f758d121e5e54",
+ "input_fingerprint": "446473f84c982bc6a7e262af786efb2e06c0f265f0b427eb8de5888a5feff68a",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "adowa-ghana",
  "name": "Adowa",
- "state": "teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "adowa",
  "countries": [
@@ -88,10 +88,6 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "same_dance",
-   "with": "adowa"
-  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -99,7 +95,16 @@
    "soft_fail": [
     "named"
    ]
-  }
+  },
+  "tutorials": [
+   {
+    "youtube_id": "0dLPVQlZ-qE",
+    "title": "Part 3: African Traditional Dance | Learning To Dance Adowa in Kumasi - Ghana",
+    "channel": "AshantiQueen",
+    "level": "general",
+    "lesson_status": "in_review"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -111,6 +116,15 @@
    "notable_figures": "Notable public performances of adowa include those by SP Kofi Sarpong in 2017, Alban Bagbin in 2018, Nana Ama McBrown in 2022, Memphis Depay in 2023, Grand P in 2023, Yaw Osafo-Marfo in 2024, Richard Ofori in 2024, boxer Freezy Macbones in 2025, and the Dzenbii cultural group.",
    "regional_variants": "Adowa is widespread across the Akan people of Ghana, with strong associations to the Ashanti region. It is distinguished from adzewa, another Akan musical and dance form from the coast that shares certain instruments but has different songs and rhythmic models.",
    "lineage": "Rooted in traditional Akan culture and oral history regarding antelope movements, it maintains distinct boundaries from coastal Akan forms like adzewa."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Apply pressure and move the right foot forward",
+    "Perform symbolic hand movements while holding a white cloth"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "not described in sources",
+   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -218,6 +232,19 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "apply pressure and move the right foot forward",
+   "arms_and_hands": "symbolic hand movements and gestures told through hands and arms, accentuated by holding a white cloth",
+   "hips_and_torso": "movements of the torso, hands, arms, and feet",
+   "formation_and_space": "not described in sources",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Antelope Language of Ghana",
    "logline": "Explore the expressive hand gestures and percussion of Adowa, the widespread Akan dance of Ghana.",
@@ -228,11 +255,22 @@
     "Hand gestures and the white cloth for emotional expression",
     "Contemporary appearances from local ceremonies to international sports"
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Learn basic footwork and white cloth handling",
+     "drills": [
+      "Apply pressure and move right foot forward",
+      "Hold and move white cloth with hand gestures"
+     ]
+    }
+   ],
    "visual_motifs": [
     "White cloth held in hand",
     "Middle-aged women singing and clapping",
     "Traditional drums like atumpan and apentemma"
    ],
+   "instructor_persona": "Akan cultural dance instructor",
    "music_cue": "Dawure bell pattern combined with singing chorus"
   },
   "connections": [
@@ -245,34 +283,209 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "0",
+    "counts": "",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "footage": [
+   {
+    "title": "File:Boy Dancing Adwoa dance.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Boy_Dancing_Adwoa_dance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Quami43 / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "A boy dancing the Adowa dance at the 2020 Independence Day Celebration in Kumasi",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABoy_Dancing_Adwoa_dance.webm",
+    "source": "commons"
+   },
+   {
+    "title": "File:Boy Dancing Adowa dance.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Boy_Dancing_Adowa_dance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Quami43 / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "Two boys dancing the Adowa dance at the 2020 Ghana's Independence Day celebration in Kumasi",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABoy_Dancing_Adowa_dance.webm",
+    "source": "commons"
+   },
+   {
+    "title": "File:Adowa Dance 01.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Adowa_Dance_01.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Quami43 / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "A boy performing the Adwoa dance at the 2020 Ghana's Independence Day celebration in Kumasi",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAdowa_Dance_01.webm",
+    "source": "commons"
+   },
+   {
+    "title": "File:Adowa Dance Group performing.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Adowa_Dance_Group_performing.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Nana yaa series / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "Adowa Dance Group performing at the one week funeral rite celebration of the dead",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAdowa_Dance_Group_performing.webm",
+    "source": "commons"
+   },
+   {
+    "title": "File:Adowa Dance Group performing 01.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Adowa_Dance_Group_performing_01.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Nana yaa series / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "Adowa Dance Group performing at the one week funeral rite celebration of the dead",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAdowa_Dance_Group_performing_01.webm",
+    "source": "commons"
+   }
+  ],
   "researched_at": "2026-12-22T18:17:32Z",
   "qc_score": 9.7
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
-  "of": 6,
+  "have": 8,
+  "of": 15,
   "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "formation",
+    "label": "formation and use of space"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
    "rhythm": "lesson",
    "study_video": "lesson"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Adowa): the story is told, the dance is not taught under any of its entries.",
+ "lessons": [
+  {
+   "youtube_id": "0dLPVQlZ-qE",
+   "url": "https://www.youtube.com/watch?v=0dLPVQlZ-qE",
+   "title": "Part 3: African Traditional Dance | Learning To Dance Adowa in Kumasi - Ghana",
+   "channel": "AshantiQueen",
+   "analysed_on": "2026-11-27",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "full_demo",
+     "note": "Three women demonstrate the traditional Adowa dance with drumming."
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "breakdown",
+     "note": "Teacher breaks down footwork and hand movements facing the camera."
+    },
+    {
+     "t": "2:39",
+     "seconds": 159,
+     "segment": "slow_practice",
+     "note": "Slow practice of footwork counting out loud."
+    },
+    {
+     "t": "4:24",
+     "seconds": 264,
+     "segment": "full_demo",
+     "note": "Demonstration by the professional dancer."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Adowa Basic Footwork",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Bending knees and shifting weight with foot taps to the drum beat."
+    }
+   ],
+   "cues": [
+    "Bend down",
+    "Open close"
+   ],
+   "teacher_style": "The teacher demonstrates traditional Adowa dance movements step by step alongside students. She provides verbal counts and rhythms while encouraging practice.",
+   "distinctive_method": "Integrating live traditional drumming directly into the instructional breakdown.",
+   "what_works": [
+    "Demonstrating close up on footwork",
+    "Counting out loud consistently"
+   ],
+   "what_hinders": [
+    "Camera angles sometimes shift away from foot placement"
+   ],
+   "evidence": [
+    {
+     "start_s": 30,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "Teacher demonstrates foot tapping and arm gestures while standing next to a student.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution between feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 240,
+     "end_s": 260,
+     "topic": "movement",
+     "observation": "Close-up shot on foot positioning and rhythmic stepping.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "upper body posture details during close-up",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 5,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/adowa-ghana.json"
  },
- "fingerprint": "65d45abc919865f0",
- "updated": "2026-12-22"
+ "fingerprint": "6af1bf76df9cf3d6",
+ "updated": "2026-12-23"
 }

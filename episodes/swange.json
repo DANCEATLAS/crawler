@@ -2,7 +2,7 @@
  "slug": "swange",
  "name": "Swange",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-02T03:45:31Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -186,17 +186,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Form a circle with both men and women",
-     "Initiate undulating, flowing movements through the torso",
-     "Count it: 1-2.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -218,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the Flow",
-   "level": "1",
+   "goal": "the first steps of Swange",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the Flow.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Swange.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A seasoned member of the Benue State Council for Arts and Culture, emphasizing both the satirical wit and the physical fluidity of the dance."
      ],
      "on_screen": [
@@ -270,34 +268,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a circle with both men and women",
-      "Step 2: Initiate undulating, flowing movements through the torso",
-      "Drill: Isolate the torso for side-to-side undulations"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Alternate body rhythm between slow and fast tempos",
-      "Step 4: Step in time with the gbande drum pulse",
-      "Drill: Practice the basic circle walk to a highlife beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -306,8 +302,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinate arm movements with the flowing torso"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -324,14 +319,10 @@
       "Teachers of this dance warn against: some people say it's a snake dance"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms. · For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms.",
-      "For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -353,7 +344,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the Flow.",
+      "You can now: the first steps of Swange.",
       "Swange is used for social commentary, funerals, marriages, and political rallies.",
       "Next: Chapter 2."
      ],
@@ -368,16 +359,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Tempo Shifting",
-   "level": "2",
+   "goal": "the building the dance of Swange",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Tempo Shifting.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Swange.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A seasoned member of the Benue State Council for Arts and Culture, emphasizing both the satirical wit and the physical fluidity of the dance."
      ],
      "on_screen": [
@@ -420,25 +411,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Perform solo improvisation in dialogue with the lead drummer",
-      "Drill: Transition from slow-motion undulation to rapid-fire steps"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Rhythmic Dialogue: A solo dancer improvises movements in direct response to the lead drummer's patterns.",
-      "Drill: Maintain the circle formation while changing speed"
+      "Rhythmic Dialogue: A solo dancer improvises movements in direct response to the lead drummer's patterns."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -455,8 +445,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Incorporate the kwen gong pulse into footwork"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -473,14 +462,10 @@
       "Teachers of this dance warn against: some people say it's a snake dance"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms. · For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms.",
-      "For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -502,7 +487,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Tempo Shifting.",
+      "You can now: the building the dance of Swange.",
       "Key figures include Tyô Ulaga, who popularized Mtswen Gbande in 1934, and Yamuel Yashi, who developed the Gbanyi style in the 1940s.",
       "Next: Chapter 3."
      ],
@@ -517,16 +502,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "The Drummer's Dialogue",
-   "level": "3",
+   "goal": "the dancing it fully of Swange",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: The Drummer's Dialogue.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Swange.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: A seasoned member of the Benue State Council for Arts and Culture, emphasizing both the satirical wit and the physical fluidity of the dance."
      ],
      "on_screen": [
@@ -569,26 +554,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Step in time with the gbande drum pulse",
-      "Step 2: Perform solo improvisation in dialogue with the lead drummer",
-      "Drill: Listen for specific drum cues to trigger a solo"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Rhythmic Dialogue: A solo dancer improvises movements in direct response to the lead drummer's patterns.",
-      "Drill: Improvise a 4-bar movement phrase in response to a rhythm"
+      "Rhythmic Dialogue: A solo dancer improvises movements in direct response to the lead drummer's patterns."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -605,8 +588,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Execute a 'call and response' with a partner"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -623,14 +605,10 @@
       "Teachers of this dance warn against: some people say it's a snake dance"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms. · For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms.",
-      "For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -652,7 +630,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Drummer's Dialogue.",
+      "You can now: the dancing it fully of Swange.",
       "Swange is a hybrid form descending from Ange (satirical song/dance) and Mtswen Gbande (solo drumming), influenced by the 'basin launching' gatherings of Tiv women.",
       "You know the dance. Go and dance it with people."
      ],
@@ -819,7 +797,8 @@
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
-  "the costume & setting section"
+  "the costume & setting section",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Swange",
@@ -828,6 +807,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ca120101422550c2d54c9da48d55f4ca1891b66613e6127c02d5f1d3ca45ff73",
+ "input_fingerprint": "f282e5c1ee5ec99c64b15028c823b83e5225fd5be11c80fee33dc074c4a00dd7",
  "hero_checked": "pass"
 }

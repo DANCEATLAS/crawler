@@ -2,7 +2,7 @@
  "slug": "likok-pulo",
  "name": "Likok Pulo",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-06T19:24:46Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -182,17 +182,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Sitting cross-legged in a line shoulder to shoulder",
-     "Functioning hands together forwards, to the left or right side, up",
-     "Count it: 1-2-3-4-5-6-7-8.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -214,15 +212,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn the seated cross-legged formation and basic hand movements",
-   "level": "beginner",
+   "goal": "the first steps of Likok Pulo",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn the seated cross-legged formation and basic hand movements.",
+      "Chapter 1 — First steps. Today: the first steps of Likok Pulo.",
       "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: An Acehnese cultural tradition guide"
      ],
@@ -267,33 +265,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Sitting cross-legged in a line shoulder to shoulder",
-      "Step 2: Functioning hands together forwards, to the left or right side, up",
-      "Drill: Sitting cross-legged in a straight line shoulder to shoulder"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Performing circular hand movements from front to back",
-      "Drill: Practicing forward and backward hand extensions"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -302,8 +299,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Executing circular hand motions from front to back"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -345,7 +341,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn the seated cross-legged formation and basic hand movements.",
+      "You can now: the first steps of Likok Pulo.",
       "This dance is held after planting rice or after harvesting rice, usually the show is held at night even if the dance is contested can run all night until morning.",
       "Next: Chapter 2."
      ],
@@ -413,24 +409,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Sitting cross-legged in a line shoulder to shoulder",
-      "Step 2: Functioning hands together forwards, to the left or right side, up"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Performing circular hand movements from front to back",
       "Uniform Upper Body and Hand Movements: Moving hands together forwards, left or right side, up, and in a circular motion from front to back while sitting"
      ],
      "on_screen": [
@@ -558,17 +553,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Functioning hands together forwards, to the left or right side, up",
-      "Step 2: Performing circular hand movements from front to back"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -873,6 +868,7 @@
   "licensed reference footage",
   "the costume & setting section",
   "two or more connections",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -882,6 +878,6 @@
  "claims_verified": 9,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "3fb78d753856dbed57770b871008961d6660d2fa9de5dc64a3060e982c15ebb1",
+ "input_fingerprint": "52bd1d9f83bd5a4e2bd2df18b90ff44c9255e26d0a18057692f5297241cd52e4",
  "hero_checked": "pass"
 }

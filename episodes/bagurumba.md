@@ -1,14 +1,14 @@
 # Bagurumba — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 9.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); the origins & history section; the how-it-is-danced section; signature moves; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); posture, arms and hands; the origins & history section; the how-it-is-danced section; signature moves; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A Boro community cultural practitioner
 **Say it:** Bagurumba, Bagrumba, Butterfly Dance, Bodo Butterfly Dance
 
-## Episode 1 · Meet Bagurumba · 8 min
+## Episode 1 · Meet Bagurumba · 9 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Butterfly Dance of the Boro
@@ -67,10 +67,11 @@ ON SCREEN: Connections — MISSING
 MUSIC: underscore
 NEEDS: connections
 
-### 9. A respectful note (30 s) · `first_step`
-NARRATION: Bagurumba is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
-ON SCREEN: Calm wide shot, no demonstration
-MUSIC: underscore
+### 9. Try one step (60 s) · `first_step`
+ON SCREEN: Instructor, front view, slow
+ON SCREEN: Count on screen
+MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore Bagurumba, an ancient thousand-year-old folk dance of Assam celebrating nature and community harmony.
@@ -78,7 +79,190 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapters — withheld: sacred or restricted dance — Episode 1 only
+## Chapter 1 · First steps — the first steps of Bagurumba · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bagurumba.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: A Boro community cultural practitioner
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+ON SCREEN: Demonstration withheld until posture is sourced
+MUSIC: silence
+NEEDS: posture
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: kham drum beats and rhythm.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+NEEDS: teaching steps
+
+### 5. Step B — the next layer (150 s) · `step_b`
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+NEEDS: teaching steps
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+MUSIC: silence
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: the first steps of Bagurumba.
+NARRATION: There are no certain days and times to perform this dance, as it is performed on many occasions such as festivals and cultural programmes.
+NARRATION: Next: Chapter 2.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 2 · Building the dance — the building the dance of Bagurumba · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bagurumba.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: A Boro community cultural practitioner
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+ON SCREEN: Demonstration withheld until posture is sourced
+MUSIC: silence
+NEEDS: posture
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: kham drum beats and rhythm.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+NEEDS: teaching steps
+
+### 5. Step B — the next layer (150 s) · `step_b`
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+NEEDS: signature moves
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+MUSIC: silence
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: the building the dance of Bagurumba.
+NARRATION: Next: Chapter 3.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 3 · Dancing it fully — the dancing it fully of Bagurumba · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bagurumba.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: A Boro community cultural practitioner
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+ON SCREEN: Demonstration withheld until posture is sourced
+MUSIC: silence
+NEEDS: posture
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: kham drum beats and rhythm.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+NEEDS: teaching steps
+
+### 5. Step B — the next layer (150 s) · `step_b`
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+NEEDS: signature moves
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+MUSIC: silence
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: the dancing it fully of Bagurumba.
+NARRATION: It is a subclass of Indian folk dance practiced by the indigenous Boro people of Assam and North East India.
+NARRATION: You know the dance. Go and dance it with people.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
@@ -90,7 +274,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
+Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Dancers wear colourful traditional attire including the dokhna, jwmgra (fasra), and aronai. Performances are set against the backdrop of community festivities, cultural programmes, and gatherings along the foothills of the Himalayas where Boro people live and farm.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'XQF2Hf6AfDU', 'checked_by_vision_model': False, 'title': 'Bagurumba Bodo Folk Dance | Assam |'}

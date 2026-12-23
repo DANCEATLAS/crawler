@@ -1,6 +1,6 @@
 {
  "slug": "sega",
- "qc_at": "2026-11-18T21:21:32Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['exorcis']"
+   "detail": "sacred=False cues=['exorcis'] read=open"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "The profile is exceptionally well-researched and adheres to cultural sensitivity guidelines. It correctly distinguishes between regional variants and provides clear, actionable teaching instructions. The inclusion of the 1964 Le Morne event provides a strong, specific historical anchor."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "judge_score=9.5"
  ],

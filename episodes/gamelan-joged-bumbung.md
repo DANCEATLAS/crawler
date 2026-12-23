@@ -1,6 +1,6 @@
 # gamelan joged bumbung — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.15 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.15 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; notable figures; teaching steps written out; what to avoid / common mistakes
 
@@ -81,11 +81,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand basic bamboo instrument sounds and simple rhythmic patterns · 13 min
+## Chapter 1 · First steps — the first steps of gamelan joged bumbung · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand basic bamboo instrument sounds and simple rhythmic patterns.
-NARRATION: Level: Beginner. 
+NARRATION: Chapter 1 — First steps. Today: the first steps of gamelan joged bumbung.
+NARRATION: Level: beginner. 
 NARRATION: Your instructor: Experienced Balinese musician and dance teacher with deep knowledge of joged bumbung tradition
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -105,7 +105,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Listening to grantang tones
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -113,7 +112,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Clapping basic rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -123,7 +121,6 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Simple hand mallet strikes on bamboo keys
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -141,18 +138,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand basic bamboo instrument sounds and simple rhythmic patterns.
+NARRATION: You can now: the first steps of gamelan joged bumbung.
 NARRATION: Joged bumbung music and dance are secular and social, performed at festivals, parties, and increasingly in tourist settings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Play basic melody and simple kotekan patterns on grantang · 13 min
+## Chapter 2 · Building the dance — the building the dance of gamelan joged bumbung · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Play basic melody and simple kotekan patterns on grantang.
-NARRATION: Level: Intermediate. 
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of gamelan joged bumbung.
+NARRATION: Level: intermediate. 
 NARRATION: Your instructor: Experienced Balinese musician and dance teacher with deep knowledge of joged bumbung tradition
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -172,7 +169,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Left hand melody practice
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -180,7 +176,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Right hand elaboration practice
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -190,7 +185,6 @@ NEEDS: signature moves
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinated interlocking exercises
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -208,17 +202,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Play basic melody and simple kotekan patterns on grantang.
+NARRATION: You can now: the building the dance of gamelan joged bumbung.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform full ensemble parts with accompanying instruments · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of gamelan joged bumbung · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform full ensemble parts with accompanying instruments.
-NARRATION: Level: Advanced. 
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of gamelan joged bumbung.
+NARRATION: Level: advanced. 
 NARRATION: Your instructor: Experienced Balinese musician and dance teacher with deep knowledge of joged bumbung tradition
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -238,7 +232,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Integrating suling and kendang rhythms
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -246,7 +239,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Dynamic control of tempo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -256,7 +248,6 @@ NEEDS: signature moves
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Ensemble synchronization
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -274,7 +265,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform full ensemble parts with accompanying instruments.
+NARRATION: You can now: the dancing it fully of gamelan joged bumbung.
 NARRATION: Joged bumbung is a style of Balinese gamelan music and dance, related to other gamelan forms such as jegog and gamelan gong kebyar.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

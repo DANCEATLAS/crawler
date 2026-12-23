@@ -1,8 +1,8 @@
 # Mugo — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A traditional Korean dance master focused on precision and historical accuracy
@@ -76,13 +76,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Approach the central drum in a circular path
-NARRATION: Wonmu: Raise drumsticks in both hands to strike the drum head
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: From a log raft in exile to the royal palace, discover how one man's drum became the heartbeat of the Korean court.
@@ -90,11 +87,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish the formation · 13 min
+## Chapter 1 · First steps — the first steps of Mugo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish the formation.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Mugo.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A traditional Korean dance master focused on precision and historical accuracy
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -114,19 +111,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Approach the central drum in a circular path
-NARRATION: Step 2: Wonmu: Raise drumsticks in both hands to strike the drum head
-NARRATION: Drill: Identify the four cardinal directions on the floor
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Hyeopmu: Circle the wonmu while holding flower-shaped sticks
-NARRATION: Step 4: Rotate positions according to the cardinal directions (North, South, East, West)
-NARRATION: Drill: Walk the circular path around a central point
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -139,9 +132,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the directional symmetry or the circular formation
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Dancers sit in a circle around a central table-top drum, using light sticks to tap the rhythm. · For children: A 'musical directions' game where children move to the color/direction called out by the leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Dancers sit in a circle around a central table-top drum, using light sticks to tap the rhythm. · For children: A 'musical directions' game where children move to the color/direction called out by the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -151,18 +142,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish the formation.
+NARRATION: You can now: the first steps of Mugo.
 NARRATION: Originally a court dance (jeongjae) for palace banquets and local government ceremonies, it is also practiced as part of the Seungjeonmu ritual dance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Master the props · 13 min
+## Chapter 2 · Building the dance — the building the dance of Mugo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Master the props.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Mugo.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A traditional Korean dance master focused on precision and historical accuracy
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -182,19 +173,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Approach the central drum in a circular path
-NARRATION: Step 2: Wonmu: Raise drumsticks in both hands to strike the drum head
-NARRATION: Drill: Wonmu: Practice rhythmic striking with two sticks
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Hyeopmu: Circle the wonmu while holding flower-shaped sticks
-NARRATION: Step 4: Rotate positions according to the cardinal directions (North, South, East, West)
 NARRATION: Wonmu drum strike: Main dancers strike the central drum with sticks held in both hands
 NARRATION: Hyeopmu circling: Assisting dancers form an outer circle holding flower-shaped sticks
-NARRATION: Drill: Hyeopmu: Practice holding and moving with the flower-shaped sticks
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,9 +196,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the directional symmetry or the circular formation
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Dancers sit in a circle around a central table-top drum, using light sticks to tap the rhythm. · For children: A 'musical directions' game where children move to the color/direction called out by the leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Dancers sit in a circle around a central table-top drum, using light sticks to tap the rhythm. · For children: A 'musical directions' game where children move to the color/direction called out by the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -222,18 +206,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the props.
+NARRATION: You can now: the building the dance of Mugo.
 NARRATION: Lee Hon (이혼) is credited as the creator of the dance during his exile in the 13th century.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Ensemble synchronization · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Mugo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Ensemble synchronization.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Mugo.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A traditional Korean dance master focused on precision and historical accuracy
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -253,17 +237,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Hyeopmu: Circle the wonmu while holding flower-shaped sticks
-NARRATION: Step 2: Rotate positions according to the cardinal directions (North, South, East, West)
-NARRATION: Drill: Coordinate the inner and outer circles moving in opposite directions
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Wonmu drum strike: Main dancers strike the central drum with sticks held in both hands
 NARRATION: Hyeopmu circling: Assisting dancers form an outer circle holding flower-shaped sticks
-NARRATION: Drill: Timing the drum strikes with the court music cues
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,9 +260,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the directional symmetry or the circular formation
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Dancers sit in a circle around a central table-top drum, using light sticks to tap the rhythm. · For children: A 'musical directions' game where children move to the color/direction called out by the leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Dancers sit in a circle around a central table-top drum, using light sticks to tap the rhythm. · For children: A 'musical directions' game where children move to the color/direction called out by the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -291,7 +270,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Ensemble synchronization.
+NARRATION: You can now: the dancing it fully of Mugo.
 NARRATION: Mugo is a subclass of Korean court dance (jeongjae) and is closely related to Seungjeonmu.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

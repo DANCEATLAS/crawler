@@ -1,6 +1,6 @@
 {
  "slug": "zortziko",
- "qc_at": "2026-11-11T18:40:23Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=[]"
+   "detail": "sacred=False cues=[] read=open"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "The profile is well-supported by evidence, respectful, and specific. Teaching value is good but limited by lack of detailed choreography. Insight about the etymology is concrete and interesting. No harm or factual issues detected."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "insight_concrete",
   "banned_phrasing",

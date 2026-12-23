@@ -2,7 +2,7 @@
  "slug": "kummi-tamil-nadu",
  "name": "Kummi",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-18T17:21:24Z",
  "qc_score": 9.2,
  "status": "draft",
@@ -185,17 +185,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Form a circle with other participants.",
-     "Clap hands in a rhythmic pattern to maintain time.",
-     "Count it: the rhythm is maintained by the singing and clapping, not by.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -217,16 +215,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic clap and circle formation.",
-   "level": "Beginner",
+   "goal": "the first steps of Kummi",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic clap and circle formation..",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Kummi.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A community elder or traditional folk dance practitioner."
      ],
      "on_screen": [
@@ -269,33 +267,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a circle with other participants.",
-      "Step 2: Clap hands in a rhythmic pattern to maintain time.",
-      "Drill: Maintain a steady beat with hands."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "the rhythm is maintained by the singing and clapping, not by",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Follow the lead singer's song with collective singing.",
-      "Drill: Move in a circle while clapping."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "the rhythm is maintained by the singing and clapping, not by",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -304,8 +301,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Practice call-and-response with a partner."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -346,7 +342,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic clap and circle formation..",
+      "You can now: the first steps of Kummi.",
       "Kummi is performed during festivals and is also a popular addition to kuthiyottam festivities in modern times.",
       "Next: Chapter 2."
      ],
@@ -413,24 +409,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a circle with other participants.",
-      "Step 2: Clap hands in a rhythmic pattern to maintain time."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "the rhythm is maintained by the singing and clapping, not by",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Follow the lead singer's song with collective singing.",
       "Harvesting imitation: Dancers imitate various harvesting activities."
      ],
      "on_screen": [
@@ -555,17 +550,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Clap hands in a rhythmic pattern to maintain time.",
-      "Step 2: Follow the lead singer's song with collective singing."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "the rhythm is maintained by the singing and clapping, not by",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -820,7 +815,8 @@
   "licensed reference footage",
   "the costume & setting section",
   "notable figures",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Kummi",
@@ -829,6 +825,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "40aa143bb5d8a7a7fd0fa28b4f6cb4fb72b5ce0c80007a29aa38b507205092ee",
+ "input_fingerprint": "b16ea7cd999ae2557cd6c6e19022d3ebf8ad0ed6834556a1878310a1fc11931f",
  "hero_checked": "pass"
 }

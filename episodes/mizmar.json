@@ -2,7 +2,7 @@
  "slug": "mizmar",
  "name": "Mizmar",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-11-12T17:48:00Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -190,17 +190,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Stand in one of two facing rows.",
-     "Twirl the bamboo cane in coordination with the rhythm.",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -273,32 +271,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stand in one of two facing rows.",
-      "Step 2: Twirl the bamboo cane in coordination with the rhythm."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Clap hands to the beat of the drums.",
-      "Step 4: Respond to the chants led by the row leaders."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -415,25 +413,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stand in one of two facing rows.",
-      "Step 2: Twirl the bamboo cane in coordination with the rhythm."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Clap hands to the beat of the drums.",
-      "Step 4: Respond to the chants led by the row leaders.",
       "Cane twirling: The manipulation of long bamboo sticks while dancing."
      ],
      "on_screen": [
@@ -558,17 +554,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Clap hands to the beat of the drums.",
-      "Step 2: Respond to the chants led by the row leaders."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -771,6 +767,7 @@
   "notable figures",
   "lineage",
   "two or more connections",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -781,6 +778,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "447bf0dde42b769e7cc99e6e8b436b680cc1cc3297e5e8806115cc91b3c9afe0",
+ "input_fingerprint": "f7a4806684168d6f914964ebd91eed8a5e07e922c974226da6e44ecccbf30b06",
  "hero_checked": "pass"
 }

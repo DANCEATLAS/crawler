@@ -2,7 +2,7 @@
  "slug": "maach",
  "name": "Maach",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-11-10T18:11:29Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -187,17 +187,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Begin seated or standing on the raised stage (manch)",
-     "Perform opening bhishti rag vocalization",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -219,16 +217,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn the opening bhishti rag and basic dance overture",
-   "level": "Beginner",
+   "goal": "the first steps of Maach",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn the opening bhishti rag and basic dance overture.",
-      "Level: Beginner. ",
+      "Chapter 1 — First steps. Today: the first steps of Maach.",
+      "Level: beginner. ",
       "Your instructor: A seasoned Maach performer skilled in singing, acting, and traditional storytelling"
      ],
      "on_screen": [
@@ -271,34 +269,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Begin seated or standing on the raised stage (manch)",
-      "Step 2: Perform opening bhishti rag vocalization",
-      "Drill: Vocal exercises for bhishti rag"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Execute preliminary dances as an overture",
-      "Step 4: Engage in sung dialogue with minimal spoken lines",
-      "Drill: Simple hand and foot movements on stage"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -307,8 +303,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Understanding the role of singing in Maach"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -322,14 +317,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Seated singing and hand gestures to reduce physical strain · For children: Shortened storytelling with simple call-and-response songs"
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated singing and hand gestures to reduce physical strain",
-      "For children: Shortened storytelling with simple call-and-response songs"
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -354,7 +345,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn the opening bhishti rag and basic dance overture.",
+      "You can now: the first steps of Maach.",
       "Originally associated with the Holi festival, Maach is now performed on various occasions in the Malwa region.",
       "Next: Chapter 2."
      ],
@@ -369,16 +360,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Perform character dances and sing narrative songs",
-   "level": "Intermediate",
+   "goal": "the building the dance of Maach",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Perform character dances and sing narrative songs.",
-      "Level: Intermediate. ",
+      "Chapter 2 — Building the dance. Today: the building the dance of Maach.",
+      "Level: intermediate. ",
       "Your instructor: A seasoned Maach performer skilled in singing, acting, and traditional storytelling"
      ],
      "on_screen": [
@@ -421,25 +412,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Perform character dances culminating in colorful powder finale",
-      "Drill: Role-playing male and female characters"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Singing seasonal ragas with emotion"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -457,8 +446,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Group coordination on the manch"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -472,14 +460,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Seated singing and hand gestures to reduce physical strain · For children: Shortened storytelling with simple call-and-response songs"
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated singing and hand gestures to reduce physical strain",
-      "For children: Shortened storytelling with simple call-and-response songs"
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -504,7 +488,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform character dances and sing narrative songs.",
+      "You can now: the building the dance of Maach.",
       "Gopalji Guru is noted as an important figure who introduced Maach to Madhya Pradesh and authored several Maach plays.",
       "Next: Chapter 3."
      ],
@@ -519,16 +503,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Master humor roles and the colorful climax dance",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Maach",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Master humor roles and the colorful climax dance.",
-      "Level: Advanced. ",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Maach.",
+      "Level: advanced. ",
       "Your instructor: A seasoned Maach performer skilled in singing, acting, and traditional storytelling"
      ],
      "on_screen": [
@@ -571,26 +555,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Engage in sung dialogue with minimal spoken lines",
-      "Step 2: Perform character dances culminating in colorful powder finale",
-      "Drill: Impersonating shemarkhan and clown roles"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Timing dance with colored powder effects"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -608,8 +589,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Sustaining performance through night"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -623,14 +603,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Seated singing and hand gestures to reduce physical strain · For children: Shortened storytelling with simple call-and-response songs"
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated singing and hand gestures to reduce physical strain",
-      "For children: Shortened storytelling with simple call-and-response songs"
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -655,7 +631,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master humor roles and the colorful climax dance.",
+      "You can now: the dancing it fully of Maach.",
       "Maach descends from the Khyal theatre form of Rajasthan and possibly from Turra Kalagi troupes linked to Maratha military movements.",
       "You know the dance. Go and dance it with people."
      ],
@@ -824,6 +800,7 @@
   "posture, arms and hands",
   "the how-it-is-danced section",
   "signature moves",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -833,6 +810,6 @@
  "claims_verified": 17,
  "claims": 17,
  "polished": false,
- "input_fingerprint": "5d1ba287f8cee97337ca841f0735a262dcae9606cdf70b35dad9b2764a702ef7",
+ "input_fingerprint": "8dd0d9c3a865ba4361123bea7f5bd927a2f2c34067f067ce5ebbee1366fa1544",
  "hero_checked": "fail"
 }

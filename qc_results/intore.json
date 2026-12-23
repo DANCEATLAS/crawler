@@ -1,6 +1,6 @@
 {
  "slug": "intore",
- "qc_at": "2026-12-15T07:27:28Z",
+ "qc_at": "2026-12-23T03:52:03Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=[] read=None"
+   "detail": "sacred=False cues=[] read=open"
   }
  ],
  "judge": {
@@ -105,10 +105,10 @@
   "verdict": "publish",
   "notes": "The profile is well-researched and culturally respectful. The only significant issue is the UNESCO 2024 claim, which lacks verification in the provided evidence. Otherwise, it provides a clear, concrete, and highly informative overview of the Intore tradition."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
- "restriction": null,
+ "restriction": "open",
  "reasons": [
   "judge_score=9.35",
   "doubts=1"

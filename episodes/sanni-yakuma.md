@@ -1,11 +1,11 @@
 # Sanni Yakuma — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-23 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An elder yakadura from the southern coast sharing the theatrical and symbolic meaning of the tovil.
+**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 **Say it:** Sanni Yakuma, Daha ata sanniyas, Daha Ata Sanniya, Sanni Netuma
 
 ## Episode 1 · Meet Sanni Yakuma · 8 min

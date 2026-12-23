@@ -2,7 +2,7 @@
  "slug": "french-cancan",
  "name": "French Cancan",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-21T19:17:55Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -186,17 +186,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Skirt grip: grasp the ruffled outer skirt and layered petticoats at hip height, lifting to reveal undergarments and swishing rhythmically in 2/4 time.",
-     "Knee lift and lower leg pump: raise one knee high to hip level while hopping on the supporting foot.",
-     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -218,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master skirt manipulation, posture, and galop skips in 2/4 time.",
-   "level": "Cabaret Foundation",
+   "goal": "the first steps of French Cancan",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master skirt manipulation, posture, and galop skips in 2/4 time..",
-      "Level: Cabaret Foundation. Difficulty of the dance overall: advanced.",
+      "Chapter 1 — First steps. Today: the first steps of French Cancan.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: An exacting Parisian cabaret ballet mistress who balances technical acrobatic discipline with playful theatrical showmanship."
      ],
      "on_screen": [
@@ -268,34 +266,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Skirt grip: grasp the ruffled outer skirt and layered petticoats at hip height, lifting to reveal undergarments and swishing rhythmically in 2/4 time.",
-      "Step 2: Knee lift and lower leg pump: raise one knee high to hip level while hopping on the supporting foot.",
-      "Drill: Skirt hold and side-to-side ruffle swish drill."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Rond de jambe: keep the raised knee stable while rapidly rotating the lower leg from the knee joint.",
-      "Step 4: Battement: kick the working leg vigorously upward toward eye or head level while maintaining upright or slightly arched posture.",
-      "Drill: Galop skip across the floor keeping chest lifted."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -304,8 +300,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Rhythmic vocal shout cues on downbeats."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -348,7 +343,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master skirt manipulation, posture, and galop skips in 2/4 time..",
+      "You can now: the first steps of French Cancan.",
       "Originally a rebellious social dance favored by washerwomen, shop clerks, and Parisian students in the 1830s, the cancan symbolized anti-authoritarian youth culture and early female sexual emancipation.",
       "Next: Chapter 2."
      ],
@@ -363,16 +358,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Build dynamic flexibility and balance for battements and leg rotations.",
-   "level": "Kicks and Turns",
+   "goal": "the building the dance of French Cancan",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Build dynamic flexibility and balance for battements and leg rotations..",
-      "Level: Kicks and Turns. Difficulty of the dance overall: advanced.",
+      "Chapter 2 — Building the dance. Today: the building the dance of French Cancan.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
       "Your instructor: An exacting Parisian cabaret ballet mistress who balances technical acrobatic discipline with playful theatrical showmanship."
      ],
      "on_screen": [
@@ -413,18 +408,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Port d'armes: balance and pivot on one leg while grabbing the ankle of the opposite leg and holding it vertically.",
-      "Step 2: Grand écart: spring into the air and land in a full sliding split on the floor, recovering quickly back to standing.",
-      "Drill: Supported barre high battements with upright torso."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -432,8 +426,7 @@
      "duration_s": 150,
      "narration": [
       "Battement: Explosive straight-leg high kick thrown directly upward toward the face or shoulder.",
-      "Rond de jambe: Rapid rotary whipping motion of the lower leg while the knee is held high and skirt is lifted.",
-      "Drill: Center rond de jambe rotation with knee lifted at 90 degrees."
+      "Rond de jambe: Rapid rotary whipping motion of the lower leg while the knee is held high and skirt is lifted."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -450,8 +443,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Single-leg balance and ankle-grab preparation for port d'armes."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -494,7 +486,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Build dynamic flexibility and balance for battements and leg rotations..",
+      "You can now: the building the dance of French Cancan.",
       "Early acrobatic dancer Charles-François Mazurier inspired many of the dance's signature jumps.",
       "Next: Chapter 3."
      ],
@@ -509,16 +501,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Integrate chorus unison with acrobatic specialty figures.",
-   "level": "The Chorus Climax",
+   "goal": "the dancing it fully of French Cancan",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Integrate chorus unison with acrobatic specialty figures..",
-      "Level: The Chorus Climax. Difficulty of the dance overall: advanced.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of French Cancan.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
       "Your instructor: An exacting Parisian cabaret ballet mistress who balances technical acrobatic discipline with playful theatrical showmanship."
      ],
      "on_screen": [
@@ -559,18 +551,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Port d'armes: balance and pivot on one leg while grabbing the ankle of the opposite leg and holding it vertically.",
-      "Step 2: Grand écart: spring into the air and land in a full sliding split on the floor, recovering quickly back to standing.",
-      "Drill: Synchronized line kicking to Offenbach's Galop infernal."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -579,8 +570,7 @@
      "narration": [
       "Port d'armes: Pivoting on one supporting foot while grasping the opposite ankle and extending the leg vertically.",
       "Grand écart: Flying leap dropping directly down into a full flat split on the stage floor.",
-      "Mitraillette: Rapid machine-gun series of rapid repetitive kicks executed in place.",
-      "Drill: Cartwheel into standing chorus line transition."
+      "Mitraillette: Rapid machine-gun series of rapid repetitive kicks executed in place."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -597,8 +587,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Controlled grand écart split drop and immediate recovery."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -641,7 +630,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Integrate chorus unison with acrobatic specialty figures..",
+      "You can now: the dancing it fully of French Cancan.",
       "The cancan developed directly as an offshoot of the French quadrille and the rapid galop.",
       "You know the dance. Go and dance it with people."
      ],
@@ -931,7 +920,8 @@
   ]
  },
  "gaps": [
-  "a verified recording to listen to"
+  "a verified recording to listen to",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Can-can",
@@ -944,6 +934,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "11d84213abc89fbc79c65bdf8bea99db1f8c45e05e3081ddfabf1dc00b4f2a6f",
+ "input_fingerprint": "e991bca532648a5a7d85cfc9171ebcf1a4642b49634a69984f9a316f700af940",
  "hero_checked": "pass"
 }

@@ -1,6 +1,6 @@
 # Kabuki — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -75,13 +75,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Mie: A dramatic, frozen pose used to emphasize a character's emotional state.
-NARRATION: Hanamichi walk: A measured, stylized walk along the runway extending into the audience.
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover the 400-year evolution of Japan's most iconic theatrical tradition.
@@ -89,11 +86,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the mie pose · 13 min
+## Chapter 1 · First steps — the first steps of Kabuki · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the mie pose.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kabuki.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: A senior Kabuki practitioner or theatre historian.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -115,15 +112,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Mie: A dramatic, frozen pose used to emphasize a character's emotional state.
-NARRATION: Step 2: Hanamichi walk: A measured, stylized walk along the runway extending into the audience.
-NARRATION: Drill: Practice holding a static, dramatic pose.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Focus on facial expression and eye movement (mie).
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -138,9 +132,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on hand gestures and facial expressions (mie) while seated. · For children: A 'freeze-frame' game based on the mie pose.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on hand gestures and facial expressions (mie) while seated. · For children: A 'freeze-frame' game based on the mie pose. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -151,7 +143,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the mie pose.
+NARRATION: You can now: the first steps of Kabuki.
 NARRATION: Plays typically focus on historical events, moral conflicts, and romantic struggles.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -184,11 +176,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Mie: A dramatic, frozen pose used to emphasize a character's emotional state.
-NARRATION: Step 2: Hanamichi walk: A measured, stylized walk along the runway extending into the audience.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Mie: A characteristic, frozen pose held by the actor to establish character and heighten dramatic tension.
@@ -206,9 +197,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on hand gestures and facial expressions (mie) while seated. · For children: A 'freeze-frame' game based on the mie pose.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on hand gestures and facial expressions (mie) while seated. · For children: A 'freeze-frame' game based on the mie pose. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -252,11 +241,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Mie: A dramatic, frozen pose used to emphasize a character's emotional state.
-NARRATION: Step 2: Hanamichi walk: A measured, stylized walk along the runway extending into the audience.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Mie: A characteristic, frozen pose held by the actor to establish character and heighten dramatic tension.
@@ -274,9 +262,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on hand gestures and facial expressions (mie) while seated. · For children: A 'freeze-frame' game based on the mie pose.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on hand gestures and facial expressions (mie) while seated. · For children: A 'freeze-frame' game based on the mie pose. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

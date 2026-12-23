@@ -1,11 +1,11 @@
 # Koodiyattam — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-23 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A venerable Guru from a traditional Kerala family, speaking with quiet authority and demonstrating with surgical precision.
+**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 **Say it:** Koodiyattam, Kutiyattam, Kuttiyattam, Koodiyattom
 
 ## Episode 1 · Meet Koodiyattam · 8 min

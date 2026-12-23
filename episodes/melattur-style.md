@@ -1,11 +1,11 @@
 # Melattur style — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-23 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A disciplined practitioner who emphasizes the spiritual weight of every gesture and the precision of the feet.
+**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 **Say it:** Melattur style
 
 ## Episode 1 · Meet Melattur style · 8 min

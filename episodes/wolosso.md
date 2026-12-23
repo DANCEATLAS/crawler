@@ -1,8 +1,8 @@
 # Wolosso — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
+**Gaps** (handed to the research queue): instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; notable figures; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic West African street dancer focusing on grounded rhythmic timing and anatomical safety during pelvic isolations.
@@ -73,13 +73,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Stand with knees softly bent to prepare for pelvic isolation
-NARRATION: Engage an offbeat rhythm in 4/4 meter
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Born in 2006 Abidjan, Wolosso turned traditional hip isolations into a regional dance explosion and a lightning rod for cultural debate.
@@ -87,11 +84,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish the 4/4 offbeat weight shift and knee flexion · 13 min
+## Chapter 1 · First steps — the first steps of Wolosso · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish the 4/4 offbeat weight shift and knee flexion.
-NARRATION: Level: Level 1: Pulse and Alignment. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Wolosso.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An energetic West African street dancer focusing on grounded rhythmic timing and anatomical safety during pelvic isolations.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -111,27 +108,22 @@ ON SCREEN: Metronome at 38 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stand with knees softly bent to prepare for pelvic isolation
-NARRATION: Step 2: Engage an offbeat rhythm in 4/4 meter
-NARRATION: Drill: Count the 4/4 pulse highlighting the offbeats at 55 bpm
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute continuous, isolated circular movements of the hips
-NARRATION: Step 4: Lower the torso forward while maintaining the rolling hip circles to emphasize the buttocks
-NARRATION: Drill: Knee softening and weight transfer drill without pelvic rotation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Standing stationary hip isolations left and right
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -149,18 +141,18 @@ ON SCREEN: Track: lesson_full at 55 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish the 4/4 offbeat weight shift and knee flexion.
+NARRATION: You can now: the first steps of Wolosso.
 NARRATION: The dance functions as a contemporary social dance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute continuous circular hip rotation in time · 13 min
+## Chapter 2 · Building the dance — the building the dance of Wolosso · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute continuous circular hip rotation in time.
-NARRATION: Level: Level 2: The Pelvic Roll. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Wolosso.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An energetic West African street dancer focusing on grounded rhythmic timing and anatomical safety during pelvic isolations.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -180,17 +172,15 @@ ON SCREEN: Metronome at 38 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Return the torso upright while keeping the circular pelvic rhythm uninterrupted
-NARRATION: Drill: Four-point pelvic compass isolation (front, right, back, left)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Isolated hip roll: Continuous, isolated circular rotations of the pelvis
 NARRATION: Torso drop accent: Lowering the upper body forward while keeping the hip rotations active to accentuate the rear
-NARRATION: Drill: Smoothing the four points into a continuous rolling circle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -200,7 +190,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sustaining the roll across eight consecutive 4/4 bars
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,17 +207,17 @@ ON SCREEN: Track: lesson_full at 55 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute continuous circular hip rotation in time.
+NARRATION: You can now: the building the dance of Wolosso.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Lower the upper body forward while sustaining the hip rotation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Wolosso · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Lower the upper body forward while sustaining the hip rotation.
-NARRATION: Level: Level 3: The Torso Drop. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Wolosso.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An energetic West African street dancer focusing on grounded rhythmic timing and anatomical safety during pelvic isolations.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -248,18 +237,15 @@ ON SCREEN: Metronome at 38 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Lower the torso forward while maintaining the rolling hip circles to emphasize the buttocks
-NARRATION: Step 2: Return the torso upright while keeping the circular pelvic rhythm uninterrupted
-NARRATION: Drill: Hinging the upper body forward 45 degrees with a neutral spine
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Isolated hip roll: Continuous, isolated circular rotations of the pelvis
 NARRATION: Torso drop accent: Lowering the upper body forward while keeping the hip rotations active to accentuate the rear
-NARRATION: Drill: Initiating the hip roll from the hinged torso position
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -269,7 +255,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transitioning dynamically between upright and lowered torso during continuous rolls
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -287,7 +272,7 @@ ON SCREEN: Track: lesson_full at 55 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Lower the upper body forward while sustaining the hip rotation.
+NARRATION: You can now: the dancing it fully of Wolosso.
 NARRATION: Wolosso descends from a fusion of historical African folk dances and modern Western popular dance trends.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

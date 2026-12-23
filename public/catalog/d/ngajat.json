@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "ngajat",
  "name": "Ngajat",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MY"
@@ -81,15 +81,36 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-04T19:15:28Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "2-Om521JK0c",
+    "title": "Belajar tarian ngajat",
+    "channel": "Yeremia Ului",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "MGbAwIX387s",
+    "title": "Ngajat Tampi - Dance Tutorial",
+    "channel": "Eunni Q",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "ToqeQiUy1z8",
+    "title": "Ngajat tutorial by my little sister",
+    "channel": "Bites, Trips & Family Channel",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "khon",
    "tinikling",
@@ -107,6 +128,12 @@
    "notable_figures": "During the 2024 World Performing Arts Championships in Long Beach, California of the United States, Dion Das Louis, an eight-year-old dancer from Sarawak, won two gold medals by bringing through the dance performances.",
    "regional_variants": "The Ngajat is a traditional dance performed by the Iban community of Sarawak in Malaysia, as well as Dayak Iban and Bidayuh communities in both neighbouring Brunei and West Kalimantan of Indonesia, where it consists of several further Ngajat dance classifications.",
    "lineage": "Despite it being unknown when the dance was first introduced, it is strongly believed to be associated with the Iban ethnic group since the 16th century."
+  },
+  "teaching": {
+   "rhythm": "not described in sources",
+   "formation": "Standing on the circle or processing towards the tanju",
+   "level_notes": "beginner and stage versions like Ngajat Serakup exist, but specific technical progression is not described in sources.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -211,6 +238,24 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "wing-spreading behavior is mirrored in the dancers' hand gestures",
+   "hips_and_torso": "body swinging to the left and to the right",
+   "formation_and_space": "dancers stand on the circle",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Bungai Ajat",
+     "description": "Hand gestures mirroring the wing-spreading behavior of the great argus bird."
+    }
+   ],
+   "levels_and_jumps": "dancers stand on the circle and jump accompanied by the music",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Bird and the Warrior",
    "logline": "Explore the Iban traditional dance of Sarawak, mirroring the movements of warriors and birds.",
@@ -228,6 +273,7 @@
     "Gong ensembles",
     "Longhouse settings"
    ],
+   "instructor_persona": "A knowledgeable cultural practitioner from Sarawak.",
    "music_cue": "Traditional gong and drum ensemble."
   },
   "connections": [
@@ -240,31 +286,280 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "researched_at": "2026-11-25T20:15:22Z",
   "qc_score": 9.7
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
   "via": {
    "posture": "performance",
    "signature_moves": "performance",
    "rhythm": "lesson",
    "sound": "performance",
    "study_video": "lesson"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "2-Om521JK0c",
+   "url": "https://www.youtube.com/watch?v=2-Om521JK0c",
+   "title": "Belajar tarian ngajat",
+   "channel": "Yeremia Ului",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "Malay",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Students enter the room holding fans in formation."
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "music_practice",
+     "note": "The group practices the dance movements to music while counting."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Ngajat basic steps",
+     "counts": "1-8",
+     "description": "Basic footwork and fan movements forming part of the traditional dance sequence."
+    }
+   ],
+   "cues": [
+    "Satu dua tiga empat"
+   ],
+   "teacher_style": "The instructor leads the group in a spacious room while counting aloud and performing the steps alongside the students. They guide the class through practice routines with traditional fans.",
+   "distinctive_method": "Group practice accompanied by rhythmic counting and music without verbal breakdown of steps.",
+   "what_works": [
+    "Clear counting by the instructor helps keep the group synchronized."
+   ],
+   "what_hinders": [
+    "There is no close-up breakdown of footwork."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "movement",
+     "observation": "Students enter the room walking in line carrying decorative fans.",
+     "viewpoint": "front",
+     "cannot_infer": "exact footwork details due to distance",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 56,
+     "end_s": 75,
+     "topic": "teaching",
+     "observation": "The group performs synchronized movements facing forward while the instructor counts aloud.",
+     "viewpoint": "front",
+     "cannot_infer": "individual corrections",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "MGbAwIX387s",
+   "url": "https://www.youtube.com/watch?v=MGbAwIX387s",
+   "title": "Ngajat Tampi - Dance Tutorial",
+   "channel": "Eunni Q",
+   "analysed_on": "2026-12-04",
+   "level": "beginner",
+   "language": "Malay",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "follow_along",
+     "note": "The teacher and two students perform the dance routine together from start to finish."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Ngajat Tampi",
+     "description": "A traditional Iban dance involving rhythmic arm movements and steps."
+    }
+   ],
+   "teacher_style": "The teacher leads a group of students through a continuous, follow-along dance routine. She does not provide verbal explanations or breakdowns, relying entirely on visual demonstration.",
+   "distinctive_method": "The teacher uses a purely observational, follow-along approach without any verbal explanation or breakdown of the steps.",
+   "what_works": [
+    "The teacher performs the dance in a clear, repetitive manner, making it easy to follow along."
+   ],
+   "what_hinders": [
+    "The lack of verbal instruction or breakdown makes it difficult to understand the specific steps or technique."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher and students perform a synchronized, repetitive arm and step movement.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "ToqeQiUy1z8",
+   "url": "https://www.youtube.com/watch?v=ToqeQiUy1z8",
+   "title": "Ngajat tutorial by my little sister",
+   "channel": "Bites, Trips & Family Channel",
+   "analysed_on": "2026-12-06",
+   "level": "beginner",
+   "language": "none",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Dancer approaches the performing area"
+    },
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "follow_along",
+     "note": "Dancer performs the Ngajat routine to music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Ngajat basic posture and arm movements",
+     "description": "Traditional Iban posture with gentle arm and hand swaying movements"
+    }
+   ],
+   "teacher_style": "The instructor demonstrates the traditional Ngajat dance in a continuous performance set to recorded music. There is no spoken instruction or verbal breakdown provided in the video.",
+   "distinctive_method": "Silent demonstration video without any verbal instruction or breakdown",
+   "what_works": [
+    "Clear full-body visibility of the dancer"
+   ],
+   "what_hinders": [
+    "No verbal explanation or breakdown of steps",
+    "No counts or slower tempo practice"
+   ],
+   "evidence": [
+    {
+     "start_s": 6,
+     "end_s": 307,
+     "topic": "movement",
+     "observation": "Dancer performs traditional Ngajat movements with arms and footwork to music",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact foot weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "luVI7fwzuiI",
+   "url": "https://www.youtube.com/watch?v=luVI7fwzuiI",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "indoor hall with tile flooring and white walls, practice or instructional setting",
+    "dancers": "six dancers, mixed group of young men and women",
+    "formation_and_space": "two staggered rows facing forward, performing synchronous movements",
+    "posture": "upright torso with knees slightly bent in a lowered stance, maintaining weight on the balls of the feet",
+    "footwork": "stepping side to side, crossing feet, and lifting heels in rhythm with the music; specific weight distribution and rapid foot details obscured by angle and resolution",
+    "arms_and_hands": "arms extended to the sides with elbows soft and wrists flexing, hands held open with fingers extended and palms facing outward or downward",
+    "hips_and_torso": "torso remains relatively upright with slight dipping and bending in conjunction with knee bends",
+    "partnering": "none",
+    "levels_jumps_turns": "maintaining a low stance with knee bends, no jumps, rotational turns executed while stepping and crossing feet",
+    "costume_and_props": "matching black short-sleeved shirts and dark trousers or pants, barefoot",
+    "cannot_infer": "exact foot placement and rapid weight shifts are partially obscured by video resolution and camera angle",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "gong"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 20,
+      "end_s": 26,
+      "what": "Silang Kaki: stepping side to side with feet crossing over each other while arms sway softly"
+     },
+     {
+      "start_s": 38,
+      "end_s": 55,
+      "what": "Bungai Ajat: squatting lower with arms extended wide, flexing wrists and hands up and down"
+     },
+     {
+      "start_s": 105,
+      "end_s": 113,
+      "what": "Titi Papan: stepping and shifting weight across a line with arms held out to the sides and undulating hand movements"
+     },
+     {
+      "start_s": 133,
+      "end_s": 150,
+      "what": "Pusing Balas: turning in place while maintaining a low stance and continuous arm gestures"
+     },
+     {
+      "start_s": 228,
+      "end_s": 245,
+      "what": "Burung Terbai: mimicking bird flight movements with extended arms moving fluidly up and down while stepping"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 7,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/ngajat.json"
  },
- "fingerprint": "6f6265393d799a96",
- "updated": "2026-12-22"
+ "fingerprint": "36d16a19142bafbf",
+ "updated": "2026-12-23"
 }

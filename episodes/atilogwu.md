@@ -1,14 +1,14 @@
 # Atilogwu — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced Igbo dance practitioner with a focus on cultural history and physical safety.
 **Say it:** Atilogwu, Ile-Wonder Atilogwu
 
-## Episode 1 · Meet Atilogwu · 8 min
+## Episode 1 · Meet Atilogwu · 9 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Atilogwu: The Magic of Igbo Acrobatics
@@ -75,10 +75,14 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
-### 9. A respectful note (30 s) · `first_step`
-NARRATION: Atilogwu is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
-ON SCREEN: Calm wide shot, no demonstration
-MUSIC: underscore
+### 9. Try one step (60 s) · `first_step`
+NARRATION: Before we go, one step. Measured foot taps in rhythm with the ogene
+NARRATION: Waist shaking and arm swinging while moving in a row
+NARRATION: Count it: .
+NARRATION: Chapter 1 takes it slowly from here.
+ON SCREEN: Instructor, front view, slow
+ON SCREEN: Count on screen
+MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover the high-energy world of Atilogwu, where village youth defy gravity through rhythm and human towers.
@@ -86,7 +90,212 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapters — withheld: sacred or restricted dance — Episode 1 only
+## Chapter 1 · First steps — Master the basic rhythmic foot stomp. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 1 — First steps. Today: Master the basic rhythmic foot stomp..
+NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Your instructor: An experienced Igbo dance practitioner with a focus on cultural history and physical safety.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright and energetic, requiring high physical fitness.
+NARRATION: Swinging arms and use of hand fans or horsewhisks by leaders.
+NARRATION: Waist shaking and torso movement integrated into the dance sequence.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Rhythm is dictated by the percussion ensemble and the oja flute, with leg rattles providing a constant percussive accent..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Measured foot taps in rhythm with the ogene
+NARRATION: Step 2: Waist shaking and arm swinging while moving in a row
+NARRATION: Footwork from the sources: Rhythmic foot stomps and measured taps accented by leg rattles.
+NARRATION: Drill: Stomp to the beat of the ogene
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Forward movement signaled by 'Iru nuo' chant
+NARRATION: Step 4: Backward movement signaled by 'Azu nuo' chant
+NARRATION: Drill: Coordinate arm swings with foot taps
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+MUSIC: silence
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Master the basic rhythmic foot stomp..
+NARRATION: Performed at festivals, coronations, marriage ceremonies, and harvest thanksgiving.
+NARRATION: Next: Chapter 2.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 2 · Building the dance — Learn the directional cues. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 2 — Building the dance. Today: Learn the directional cues..
+NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Your instructor: An experienced Igbo dance practitioner with a focus on cultural history and physical safety.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright and energetic, requiring high physical fitness.
+NARRATION: Swinging arms and use of hand fans or horsewhisks by leaders.
+NARRATION: Waist shaking and torso movement integrated into the dance sequence.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Rhythm is dictated by the percussion ensemble and the oja flute, with leg rattles providing a constant percussive accent..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Measured foot taps in rhythm with the ogene
+NARRATION: Step 2: Waist shaking and arm swinging while moving in a row
+NARRATION: Drill: Practice 'Iru nuo' forward movement
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Forward movement signaled by 'Iru nuo' chant
+NARRATION: Step 4: Backward movement signaled by 'Azu nuo' chant
+NARRATION: Human Tower: A formation where five or six dancers climb and balance on each other.
+NARRATION: Drill: Practice 'Azu nuo' backward movement
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+MUSIC: silence
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Row formation led by the 'Otu Ugo', transitioning into human towers.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Learn the directional cues..
+NARRATION: Augustine Ene, a dancer who popularized the form in the 1950s, and the Nkpokiti dance group, which gained fame in 1970.
+NARRATION: Next: Chapter 3.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 3 · Dancing it fully — Understand formation transitions. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 3 — Dancing it fully. Today: Understand formation transitions..
+NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Your instructor: An experienced Igbo dance practitioner with a focus on cultural history and physical safety.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright and energetic, requiring high physical fitness.
+NARRATION: Swinging arms and use of hand fans or horsewhisks by leaders.
+NARRATION: Waist shaking and torso movement integrated into the dance sequence.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Rhythm is dictated by the percussion ensemble and the oja flute, with leg rattles providing a constant percussive accent..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Forward movement signaled by 'Iru nuo' chant
+NARRATION: Step 2: Backward movement signaled by 'Azu nuo' chant
+NARRATION: Drill: Group synchronization in a row
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Human Tower: A formation where five or six dancers climb and balance on each other.
+NARRATION: Drill: Safe transition into basic human formations
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+MUSIC: silence
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Row formation led by the 'Otu Ugo', transitioning into human towers.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Understand formation transitions..
+NARRATION: Part of the broader Igbo dance tradition; some researchers have hypothesized links to other acrobatic traditions, though these remain unverified.
+NARRATION: You know the dance. Go and dance it with people.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "saman-aceh-indonesia",
  "name": "Saman Dance",
- "state": "story_ready_teaching_withheld",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -144,9 +144,7 @@
   "ich_ref": "509",
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -155,6 +153,22 @@
     "named"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "3TzcjV8rGjY",
+    "title": "[N'-124] Learning Tari Saman🕺",
+    "channel": "채널 NCT DAILY",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "zT9vO5syTpM",
+    "title": "Tutorial Tari Saman Gerakan Dasar #ayomenariindonesia",
+    "channel": "puji wati",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "likok-pulo"
   ]
@@ -169,6 +183,18 @@
    "notable_figures": "The historical origin of the dance is tied to Sheikh Saman (Syekh Saman), the Gayo Islamic cleric who structured the dance for religious outreach. In modern community settings, the central role is held by the group leader (the singer or Sheikh position), who sits in the center of the row to control the accelerating tempo and deliver the vocal verses.",
    "regional_variants": "While the original form hails from Gayo Lues and the Gayo highlands without instrumental backing, related Aceh performance traditions exist across the region, including the Alas cultural variants, Ratoh Duek, and Likok Pulo, which incorporate distinct hand-prop or percussion elements.",
    "lineage": "Rooted in traditional Gayo village customs and historical Islamic instruction, the dance has evolved from an exclusively male ritual performance into a widely practiced Indonesian cultural icon taught in educational institutions and showcased international cultural venues."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Sit in a tight single row kneeling on heels in seiza position",
+    "Clap hands together in front of torso to establish rhythm",
+    "Alternately slap chest and thighs with open palms",
+    "Strike the floor in front of knees with palms",
+    "Snap fingers while swaying torso and head in sync with neighboring dancers"
+   ],
+   "rhythm": "Accelerating meter driven by body percussion and leader chant",
+   "formation": "Single tight line seated shoulder-to-shoulder",
+   "level_notes": "Requires intense precise synchronization, upper body coordination, and stamina in kneeling seating"
   },
   "claims": [
    {
@@ -332,6 +358,28 @@
    "reference_recordings": [],
    "sound_description": "The soundscape relies on vocal chanting in Gayo led by a central singer, rhythmically accentuated by loud unison and alternating body percussion—clapping hands, slapping chests, slapping thighs, snapping fingers, and striking the ground without melodic instrument accompaniment."
   },
+  "movement_profile": {
+   "posture": "Kneeling on heels (seiza position) in a tight shoulder-to-shoulder line",
+   "footwork": "Static seated posture on heels or knees; foot movement is stationary",
+   "arms_and_hands": "Hand claps, chest slaps, thigh slaps, finger clicks, and floor taps performed in unison or alternating waves",
+   "hips_and_torso": "Dynamic upper body swaying, forward bending, and head twisting in strict synchronization",
+   "formation_and_space": "Single continuous horizontal line on stage",
+   "partnering": "Group cohesion; precise timing relative to adjacent seated dancers",
+   "tempo_feel": "Starts moderate and steadily builds to a fast, driving speed",
+   "signature_moves": [
+    {
+     "name": "Body Percussion Wave",
+     "description": "Alternating chest slaps, hand claps, and thigh slaps executed across the line"
+    },
+    {
+     "name": "Torso Sway",
+     "description": "Synchronized side-to-side and forward tilting of the upper body while seated"
+    }
+   ],
+   "levels_and_jumps": "Seated low-level execution without jumps",
+   "difficulty": "advanced",
+   "what_to_avoid": "Out-of-sync hand placement, breaking the continuous line formation, or failing to match acceleration"
+  },
   "episode_brief": {
    "title_hook": "The Seated Thunder of Sumatra",
    "logline": "Discover how a Gayo village tradition uses pure human body percussion and high-speed unison to turn a line of seated dancers into a living engine.",
@@ -343,11 +391,41 @@
     "The tempo accelerates rapidly into a blur of synchronized slaps and head movements.",
     "The performance abruptly freezes into silence at peak speed."
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master basic seated body percussion",
+     "drills": [
+      "Practice kneeling seiza posture comfortably",
+      "Learn basic clap-chest-thigh slap pattern at slow tempo",
+      "Practice snapping fingers in rhythm while maintaining posture"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Coordinate torso swaying with body beats",
+     "drills": [
+      "Combine torso swaying left-to-right with chest slaps",
+      "Practice alternating percussive strikes with a partner",
+      "Follow accelerating tempo cues from a lead caller"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Execute full-speed line unison",
+     "drills": [
+      "Perform fast alternating wave patterns in a tight line",
+      "Sing along to lead verses while maintaining full percussive speed",
+      "Execute abrupt structural stops precisely together"
+     ]
+    }
+   ],
    "visual_motifs": [
     "Black Gayo costumes embroidered with vibrant natural patterns",
     "Tight linear row of dancers viewed from the front",
     "Blurred motion of fast clapping hands against chests"
    ],
+   "instructor_persona": "An authoritative yet engaging master practitioner highlighting group harmony and precise percussive rhythm.",
    "music_cue": "Unaccompanied vocal chant opening in Gayo language, followed by crisp human body slaps accelerating in tempo."
   },
   "connections": [
@@ -365,28 +443,455 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform hand claps, chest slaps, and upper body sways while seated upright in a standard chair.",
+    "standing_version": "not described in sources",
+    "tempo_and_range": "Maintain a steady moderate tempo without accelerating; limit deep forward torso bends.",
+    "counts": "Simple 4-count or 8-count repeating clap and chest-slap patterns.",
+    "avoid": [
+     "Kneeling on floor/heels",
+     "Rapid acceleration",
+     "Extreme neck twisting"
+    ]
+   },
+   "children": {
+    "game_version": "Follow-the-leader seated rhythm game where children copy chest slaps and claps in unison.",
+    "duration_minutes": "5",
+    "counts": "Basic 4-count rhythm (clap, chest, thigh, snap).",
+    "avoid": [
+     "Prolonged kneeling without breaks",
+     "Excessive force when slapping chest"
+    ]
+   },
+   "derived": true
+  },
   "researched_at": "2026-12-18T16:09:39Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 15,
+  "of": 15,
   "via": {
    "footwork_counts": "lesson",
    "study_video": "lesson"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "3TzcjV8rGjY",
+   "url": "https://www.youtube.com/watch?v=3TzcjV8rGjY",
+   "title": "[N'-124] Learning Tari Saman🕺",
+   "channel": "채널 NCT DAILY",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "Korean / English",
+   "counting_scheme": "5-6-7-8 / 1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction of the teacher and the lesson topic"
+    },
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "context",
+     "note": "Explanation of the Saman dance background"
+    },
+    {
+     "t": "1:10",
+     "seconds": 70,
+     "segment": "warmup",
+     "note": "Warm-up and posture preparation"
+    },
+    {
+     "t": "2:09",
+     "seconds": 129,
+     "segment": "breakdown",
+     "note": "Step 1: singing and upper body posture"
+    },
+    {
+     "t": "2:25",
+     "seconds": 145,
+     "segment": "breakdown",
+     "note": "Step 2: crossed arms placement"
+    },
+    {
+     "t": "3:06",
+     "seconds": 186,
+     "segment": "breakdown",
+     "note": "Step 3: singing while entering / moving"
+    },
+    {
+     "t": "3:34",
+     "seconds": 214,
+     "segment": "breakdown",
+     "note": "Step 4: kneeling down posture"
+    },
+    {
+     "t": "3:41",
+     "seconds": 221,
+     "segment": "breakdown",
+     "note": "Step 5: left and right chest/floor percussions"
+    },
+    {
+     "t": "4:03",
+     "seconds": 243,
+     "segment": "breakdown",
+     "note": "Step 6: upper body bounce rhythm"
+    },
+    {
+     "t": "5:30",
+     "seconds": 330,
+     "segment": "slow_practice",
+     "note": "Step 7: practicing rhythm at an increased speed"
+    },
+    {
+     "t": "5:54",
+     "seconds": 354,
+     "segment": "breakdown",
+     "note": "Step 8: final movement and group practice"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Singing and upper body posture",
+     "counts": "1-2-3",
+     "description": "Standing and practicing vocal cues with shoulder posture."
+    },
+    {
+     "name": "Crossed arms placement",
+     "counts": "1-2-3-4",
+     "description": "Placing right arm on left shoulder with body swaying."
+    },
+    {
+     "name": "Kneeling position",
+     "counts": "1-2",
+     "description": "Transitioning from standing to kneeling posture."
+    },
+    {
+     "name": "Chest and floor percussions",
+     "counts": "left-right",
+     "description": "Alternating percussive slaps on the chest and floor while kneeling."
+    },
+    {
+     "name": "Bounce movement",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Bouncing upper body up and down with arm gestures."
+    }
+   ],
+   "cues": [
+    "left right left right",
+    "bounce bounce",
+    "up down"
+   ],
+   "common_mistakes": [
+    "crossing arms incorrectly",
+    "mirroring the wrong arm position"
+   ],
+   "safety": [
+    "remove shoes before dancing"
+   ],
+   "teacher_style": "The teacher guides a group of students step-by-step through traditional Indonesian dance sequences, combining verbal instruction with physical demonstration. She breaks down the choreography into numbered steps and uses group practice to reinforce the rhythm.",
+   "distinctive_method": "Dividing the students into competing groups to perform the traditional percussive sequence and check progress.",
+   "what_works": [
+    "breaking choreography into numbered steps",
+    "practicing in small groups"
+   ],
+   "what_hinders": [
+    "fast pacing in certain breakdown segments"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Teacher greeting the students and introducing the lesson structure",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 225,
+     "end_s": 235,
+     "topic": "movement",
+     "observation": "Demonstrating arm placement across the shoulders while swaying",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "exact muscle tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 334,
+     "end_s": 343,
+     "topic": "movement",
+     "observation": "Transitioning from standing to kneeling posture",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "weight distribution on knees",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 403,
+     "end_s": 412,
+     "topic": "teaching",
+     "observation": "Demonstrating floor percussions and body bounces from a kneeling position",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "impact force on hands",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "zT9vO5syTpM",
+   "url": "https://www.youtube.com/watch?v=zT9vO5syTpM",
+   "title": "Tutorial Tari Saman Gerakan Dasar #ayomenariindonesia",
+   "channel": "puji wati",
+   "analysed_on": "2026-12-21",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces himself and the topic of the video."
+    },
+    {
+     "t": "0:33",
+     "seconds": 33,
+     "segment": "context",
+     "note": "The teacher explains the importance of learning the basic movements of the Saman dance."
+    },
+    {
+     "t": "1:04",
+     "seconds": 64,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates and explains the first basic movement."
+    },
+    {
+     "t": "1:55",
+     "seconds": 115,
+     "segment": "music_practice",
+     "note": "The teacher practices the first movement with a count of 10."
+    },
+    {
+     "t": "2:11",
+     "seconds": 131,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates and explains the second basic movement."
+    },
+    {
+     "t": "2:45",
+     "seconds": 165,
+     "segment": "music_practice",
+     "note": "The teacher practices the second movement with a count of 8."
+    },
+    {
+     "t": "3:12",
+     "seconds": 192,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates and explains the third basic movement."
+    },
+    {
+     "t": "3:34",
+     "seconds": 214,
+     "segment": "music_practice",
+     "note": "The teacher practices the third movement with a count of 8."
+    },
+    {
+     "t": "4:30",
+     "seconds": 270,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates and explains the fourth basic movement."
+    },
+    {
+     "t": "4:52",
+     "seconds": 292,
+     "segment": "music_practice",
+     "note": "The teacher practices the fourth movement with a count of 8."
+    },
+    {
+     "t": "5:19",
+     "seconds": 319,
+     "segment": "recap",
+     "note": "The teacher reviews all the basic movements taught in the video."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Duduk Bersimpuh",
+     "counts": "1-10",
+     "description": "Sitting on heels with a straight back and hands on thighs."
+    },
+    {
+     "name": "Pukul Paha",
+     "counts": "1-10",
+     "description": "Clapping hands on thighs while swaying the torso."
+    },
+    {
+     "name": "Tangan Kanan Tepok Bahu Kiri",
+     "counts": "1-8",
+     "description": "Right hand hits left shoulder, left hand hits right thigh."
+    },
+    {
+     "name": "Tangan Kiri Tepok Bahu Kanan",
+     "counts": "1-8",
+     "description": "Left hand hits right shoulder, right hand hits left thigh."
+    },
+    {
+     "name": "Punggung Tangan Tepok Paha",
+     "counts": "1-8",
+     "description": "Using the back of the hands to hit the thighs."
+    }
+   ],
+   "cues": [
+    "Pukul paha sambil genjot",
+    "Tangan kanan tepo bahu kiri",
+    "Tangan kiri tepok paha kanan",
+    "Punggung tangan tepok paha"
+   ],
+   "common_mistakes": [
+    "Using fingers instead of the palm to clap, which causes pain."
+   ],
+   "safety": [
+    "Advise to use the palm of the hand to avoid pain."
+   ],
+   "teacher_style": "The teacher is enthusiastic and encouraging, using a friendly, informal tone to make the dance accessible. He breaks down complex movements into simple, manageable steps, emphasizing the importance of mastering the basics.",
+   "distinctive_method": "The teacher uses a very informal and encouraging tone, and he emphasizes the importance of learning the basics to avoid mistakes.",
+   "what_works": [
+    "The teacher breaks down the movements into simple, manageable steps.",
+    "The teacher provides clear verbal cues and demonstrations.",
+    "The teacher practices each movement with a count."
+   ],
+   "what_hinders": [
+    "The video is only in Indonesian, which may be a barrier for non-Indonesian speakers."
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher is sitting on the floor, facing the camera, and explaining the lesson.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 105,
+     "end_s": 115,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'Duduk Bersimpuh' position.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 142,
+     "end_s": 150,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'Pukul Paha' movement.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 215,
+     "end_s": 225,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'Tangan Kanan Tepok Bahu Kiri' movement.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 315,
+     "end_s": 325,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'Tangan Kiri Tepok Bahu Kanan' movement.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 435,
+     "end_s": 445,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'Punggung Tangan Tepok Paha' movement.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "vzit4ewJdb8",
+   "url": "https://www.youtube.com/watch?v=vzit4ewJdb8",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "A stage in an auditorium, likely a school or community event, with a large screen behind the dancers.",
+    "dancers": "A group of about 20 young women, all dressed in matching traditional costumes.",
+    "formation_and_space": "The dancers are arranged in a single, long, straight line across the stage, facing the audience.",
+    "posture": "The dancers are kneeling on the floor throughout the performance, with their torsos upright and straight.",
+    "footwork": "None, as the dancers remain kneeling throughout the performance.",
+    "arms_and_hands": "The dancers perform intricate, synchronized hand and arm movements, including clapping, waving, and touching their shoulders, chests, and heads, often in a rapid, rhythmic fashion.",
+    "hips_and_torso": "The dancers perform rhythmic torso swaying and bending, moving in unison with the arm movements.",
+    "partnering": "None; the dancers perform as a synchronized group.",
+    "levels_jumps_turns": "The dancers remain at a single level, kneeling on the floor, with no jumps or turns.",
+    "costume_and_props": "The dancers wear matching long-sleeved, brightly colored tops with gold embroidery, long skirts, and traditional headpieces.",
+    "cannot_infer": "The video quality is low, making it difficult to see the precise hand movements or the exact timing of the dancers' actions.",
+    "music_heard": {
+     "instruments": [
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "varied",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 2,
+      "end_s": 5,
+      "what": "The dancers perform a synchronized sequence of hand movements, touching their shoulders and chests in a rhythmic pattern."
+     },
+     {
+      "start_s": 214,
+      "end_s": 216,
+      "what": "The dancers perform a synchronized, sharp, and rhythmic clap, followed by a series of rapid hand movements."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
   "gaps": 3,
-  "runtime_min": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/saman-aceh-indonesia.json"
  },
- "fingerprint": "811c27d04c9964b8",
- "updated": "2026-12-22"
+ "fingerprint": "b5bee7a0310c6d39",
+ "updated": "2026-12-23"
 }

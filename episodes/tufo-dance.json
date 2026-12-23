@@ -2,13 +2,13 @@
  "slug": "tufo-dance",
  "name": "Tufo",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:44Z",
+ "built_at": "2026-12-23T03:53:30Z",
  "researched_at": "2026-12-02T03:45:53Z",
  "qc_score": 10.0,
- "status": "withheld-chapters",
+ "status": "draft",
  "release_status": "not_validated",
- "sacred": true,
- "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "sacred": false,
+ "chapters_note": null,
  "formula": {
   "episode_1": [
    "hook",
@@ -187,15 +187,19 @@
    },
    {
     "code": "first_step",
-    "title": "A respectful note",
-    "duration_s": 30,
+    "title": "Try one step",
+    "duration_s": 60,
     "narration": [
-     "While it has Islamic religious origins and is performed at religious festivals, it is also performed in secular social and political contexts."
+     "Before we go, one step. Kneel on the ground with a straight back",
+     "Sway the upper torso rhythmically from side to side",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
-     "Calm wide shot, no demonstration"
+     "Instructor, front view, slow",
+     "Count on screen"
     ],
-    "music": "underscore"
+    "music": "lesson_slow"
    },
    {
     "code": "close",
@@ -211,9 +215,460 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 525
+  "runtime_s": 555
  },
- "chapters": [],
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the kneeling posture",
+   "level": "The Foundation",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the kneeling posture.",
+      "Level: The Foundation. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A senior woman from a Nampula Tufo group, emphasizing precision in torso movement and the cultural pride of the capulana."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Traditionally kneeling; modern versions involve standing with an upright but fluid upper body",
+      "Rhythmic movement of the top halves of the body; torso undulation"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Rhythmic accompaniment by four flat tambourine-like drums.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Kneel on the ground with a straight back",
+      "Step 2: Sway the upper torso rhythmically from side to side",
+      "Footwork from the sources: Traditionally none (kneeling); modern versions involve moving the whole body",
+      "Drill: Maintain a stable kneeling position for 3 minutes"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Incorporate head tilts synchronized with the torso movement",
+      "Step 4: Sing in call-and-response while maintaining the torso rhythm",
+      "Drill: Isolate the ribcage for side-to-side movement"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Synchronize head tilts with torso sways"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Moving the lower body during the traditional kneeling sections"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: The dance is naturally suited for seniors as it was traditionally performed while kneeling; it can be easily adapted to a chair while focusing on the torso sways. · For children: A 'statue' game where children must move only their top half when the drums play and freeze when they stop."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: The dance is naturally suited for seniors as it was traditionally performed while kneeling; it can be easily adapted to a chair while focusing on the torso sways.",
+      "For children: A 'statue' game where children must move only their top half when the drums play and freeze when they stop."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the kneeling posture.",
+      "Originally performed for Islamic holidays and festivals, Tufo has expanded to include social and political themes.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Coordinate singing and movement",
+   "level": "The Pulse",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Coordinate singing and movement.",
+      "Level: The Pulse. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A senior woman from a Nampula Tufo group, emphasizing precision in torso movement and the cultural pride of the capulana."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Traditionally kneeling; modern versions involve standing with an upright but fluid upper body",
+      "Rhythmic movement of the top halves of the body; torso undulation"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Rhythmic accompaniment by four flat tambourine-like drums.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Transition to standing (modern variant) while maintaining upper body undulation",
+      "Drill: Clap the basic tambourine rhythm while kneeling"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Kneeling Torso Sway: The traditional method of dancing while kneeling, moving only the upper half of the body.",
+      "Drill: Practice call-and-response vocalizing while swaying"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintain torso rhythm while changing vocal volume"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Moving the lower body during the traditional kneeling sections"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: The dance is naturally suited for seniors as it was traditionally performed while kneeling; it can be easily adapted to a chair while focusing on the torso sways. · For children: A 'statue' game where children must move only their top half when the drums play and freeze when they stop."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: The dance is naturally suited for seniors as it was traditionally performed while kneeling; it can be easily adapted to a chair while focusing on the torso sways.",
+      "For children: A 'statue' game where children must move only their top half when the drums play and freeze when they stop."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Groups of 15-20 women in a collective formation"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Coordinate singing and movement.",
+      "Yussuf, a trader from Kilwa, is credited with bringing the dance to Mozambique in the 1930s.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Transition to standing movement",
+   "level": "The Evolution",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Transition to standing movement.",
+      "Level: The Evolution. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A senior woman from a Nampula Tufo group, emphasizing precision in torso movement and the cultural pride of the capulana."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Traditionally kneeling; modern versions involve standing with an upright but fluid upper body",
+      "Rhythmic movement of the top halves of the body; torso undulation"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Rhythmic accompaniment by four flat tambourine-like drums.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Sing in call-and-response while maintaining the torso rhythm",
+      "Step 2: Transition to standing (modern variant) while maintaining upper body undulation",
+      "Drill: Rise from kneeling to standing without breaking the torso rhythm"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Kneeling Torso Sway: The traditional method of dancing while kneeling, moving only the upper half of the body.",
+      "Drill: Incorporate subtle weight shifts in the feet while standing"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Execute a group formation change while maintaining the upper body undulation"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Moving the lower body during the traditional kneeling sections"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: The dance is naturally suited for seniors as it was traditionally performed while kneeling; it can be easily adapted to a chair while focusing on the torso sways. · For children: A 'statue' game where children must move only their top half when the drums play and freeze when they stop."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: The dance is naturally suited for seniors as it was traditionally performed while kneeling; it can be easily adapted to a chair while focusing on the torso sways.",
+      "For children: A 'statue' game where children must move only their top half when the drums play and freeze when they stop."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Groups of 15-20 women in a collective formation"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Transition to standing movement.",
+      "Tufo is a product of Arab-Islamic influence merged with the matrilineal Makhuwa culture of Northern Mozambique.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -273,9 +728,9 @@
    "title": "Tufo Da Machaka"
   },
   "wardrobe": {
-   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
-   "dress_the_narrator": false,
-   "restricted_attire": true,
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
    "from_sources": "Performers wear matching scarves and capulanas (printed cloth sarongs). A key cultural requirement is that a new capulana must be used for each dance. The setting ranges from religious festival grounds to political and social gatherings.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3ATofo_Danse_-_2.jpg"
@@ -370,6 +825,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "0f4d83df113c8e07ff3d1a8e46de0ccf7ff2fc132123241251bdedf4193cc437",
+ "input_fingerprint": "402b669d83efbebc8183fd6e1dab66713273c96ec5ad5632be10305225e5e0b7",
  "hero_checked": "pass"
 }

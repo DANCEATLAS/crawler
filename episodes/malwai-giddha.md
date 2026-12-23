@@ -1,8 +1,8 @@
 # Malwai Giddha — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respected village elder with a sharp wit and a deep, resonant voice.
@@ -77,13 +77,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Hold the instrument (Chimta or Kato) in the prescribed traditional manner
-NARRATION: Recite the opening line of a Boli (couplet) while standing in the circle
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover the witty, percussive world of Malwa's men as they turn folk poetry into a rhythmic battle of wits.
@@ -91,11 +88,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Mastering the Kato · 13 min
+## Chapter 1 · First steps — the first steps of Malwai Giddha · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Mastering the Kato.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Malwai Giddha.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A respected village elder with a sharp wit and a deep, resonant voice.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -116,25 +113,20 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Hold the instrument (Chimta or Kato) in the prescribed traditional manner
-NARRATION: Step 2: Recite the opening line of a Boli (couplet) while standing in the circle
-NARRATION: Drill: Holding the Kato stick vertically with a stable grip
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Step forward and strike the instrument in rhythm with the vocal delivery
-NARRATION: Step 4: Execute a rhythmic clap or instrument strike as the group joins the chorus
-NARRATION: Drill: Rhythmic pulling of the string to snap the squirrel head
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Walking in a circle while maintaining a steady snap
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +134,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid playing the instruments out of sync with the Boliaan; do not neglect the traditional 'way to carry' the instrument.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers can remain seated in a circle, focusing entirely on the Boliaan recitation and the handheld instruments like the Tumbi or Kartara. · For children: A 'call and response' game where children take turns inventing funny rhymes (Boliaan) and the group responds with a clap.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers can remain seated in a circle, focusing entirely on the Boliaan recitation and the handheld instruments like the Tumbi or Kartara. · For children: A 'call and response' game where children take turns inventing funny rhymes (Boliaan) and the group responds with a clap. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -154,18 +144,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Mastering the Kato.
+NARRATION: You can now: the first steps of Malwai Giddha.
 NARRATION: Malwai Giddha is a social dance used for celebration and the expression of folk wit.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Boliaan Delivery · 13 min
+## Chapter 2 · Building the dance — the building the dance of Malwai Giddha · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Boliaan Delivery.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Malwai Giddha.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A respected village elder with a sharp wit and a deep, resonant voice.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -186,15 +176,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Return to the circle formation while maintaining the beat
-NARRATION: Drill: Chanting a simple two-line folk verse
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Kato manipulation: Pulling the strings of the wooden Kato to make the squirrel figure 'dance' on the stick in time with the beat
-NARRATION: Drill: Coordinating the final syllable of the verse with a loud instrument strike
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -203,7 +191,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Projecting the voice while moving toward the center of the circle
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -211,9 +198,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid playing the instruments out of sync with the Boliaan; do not neglect the traditional 'way to carry' the instrument.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers can remain seated in a circle, focusing entirely on the Boliaan recitation and the handheld instruments like the Tumbi or Kartara. · For children: A 'call and response' game where children take turns inventing funny rhymes (Boliaan) and the group responds with a clap.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers can remain seated in a circle, focusing entirely on the Boliaan recitation and the handheld instruments like the Tumbi or Kartara. · For children: A 'call and response' game where children take turns inventing funny rhymes (Boliaan) and the group responds with a clap. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -223,18 +208,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Boliaan Delivery.
+NARRATION: You can now: the building the dance of Malwai Giddha.
 NARRATION: The sources do not name specific individual historical figures, referring instead to the 'Babey' (old men) as the collective originators of the style.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Ensemble Playing · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Malwai Giddha · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Ensemble Playing.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Malwai Giddha.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A respected village elder with a sharp wit and a deep, resonant voice.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -255,16 +240,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Execute a rhythmic clap or instrument strike as the group joins the chorus
-NARRATION: Step 2: Return to the circle formation while maintaining the beat
-NARRATION: Drill: Switching between the Tumbi and Chimta rhythms
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Kato manipulation: Pulling the strings of the wooden Kato to make the squirrel figure 'dance' on the stick in time with the beat
-NARRATION: Drill: Responding to a lead dancer's Boli with the collective 'clack' of the Sapp
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -273,7 +255,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining the circle formation during high-tempo sections
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -281,9 +262,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid playing the instruments out of sync with the Boliaan; do not neglect the traditional 'way to carry' the instrument.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers can remain seated in a circle, focusing entirely on the Boliaan recitation and the handheld instruments like the Tumbi or Kartara. · For children: A 'call and response' game where children take turns inventing funny rhymes (Boliaan) and the group responds with a clap.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers can remain seated in a circle, focusing entirely on the Boliaan recitation and the handheld instruments like the Tumbi or Kartara. · For children: A 'call and response' game where children take turns inventing funny rhymes (Boliaan) and the group responds with a clap. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -293,7 +272,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Ensemble Playing.
+NARRATION: You can now: the dancing it fully of Malwai Giddha.
 NARRATION: Malwai Giddha is a male counterpart to the female Giddha, though it possesses a distinct instrumental and poetic character.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

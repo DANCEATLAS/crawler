@@ -1,8 +1,8 @@
 # Kwassa kwassa — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); licensed reference footage; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A charismatic Kinshasa 'vedette' (star) who emphasizes the mechanical precision and rhythmic joy of the movement.
@@ -78,13 +78,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Establish a rhythmic back-and-forth sway in the hips
-NARRATION: Bring hands up to waist level
-NARRATION: Count it: 1-2-3-4.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: How a Kinshasa mechanic's gearshift imitation became the dance that united Congolese music and defined a decade of African pop.
@@ -92,11 +89,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Isolate the hips · 13 min
+## Chapter 1 · First steps — the first steps of Kwassa kwassa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Isolate the hips.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kwassa kwassa.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A charismatic Kinshasa 'vedette' (star) who emphasizes the mechanical precision and rhythmic joy of the movement.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -118,21 +115,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Establish a rhythmic back-and-forth sway in the hips
-NARRATION: Step 2: Bring hands up to waist level
-NARRATION: Drill: Practice a rhythmic back-and-forth pelvic tilt
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Move hands in synchronization with the hip sway, following the pelvic motion
-NARRATION: Step 4: Increase tempo to match the soukous 'seben' (fast section)
-NARRATION: Drill: Maintain a steady 4/4 pulse
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -144,9 +137,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic back-and-forth hip tilt while seated, using the hands to follow the movement at waist level. · For children: The 'Driving Game': children pretend to drive a car, using the Kwassa kwassa hip and hand motion to 'change gears' whenever the music speeds up.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic back-and-forth hip tilt while seated, using the hands to follow the movement at waist level. · For children: The 'Driving Game': children pretend to drive a car, using the Kwassa kwassa hip and hand motion to 'change gears' whenever the music speeds up. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -157,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Isolate the hips.
+NARRATION: You can now: the first steps of Kwassa kwassa.
 NARRATION: The name comes from the Kikongo language meaning 'I'm working.' While it began as a social dance, it became a symbol of Congolese cultural export, breaking the tradition of bands having 'exclusive' dances as all groups adopted it.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Add the hands · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kwassa kwassa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Add the hands.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kwassa kwassa.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A charismatic Kinshasa 'vedette' (star) who emphasizes the mechanical precision and rhythmic joy of the movement.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -190,19 +181,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Establish a rhythmic back-and-forth sway in the hips
-NARRATION: Step 2: Bring hands up to waist level
-NARRATION: Drill: Place hands near the hips
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Move hands in synchronization with the hip sway, following the pelvic motion
-NARRATION: Step 4: Increase tempo to match the soukous 'seben' (fast section)
 NARRATION: The Gearshift: A mechanical hip and hand coordination mimicking the use of a vehicle's gear lever
-NARRATION: Drill: Coordinate hand movement to track the hip sway exactly
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -218,9 +204,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic back-and-forth hip tilt while seated, using the hands to follow the movement at waist level. · For children: The 'Driving Game': children pretend to drive a car, using the Kwassa kwassa hip and hand motion to 'change gears' whenever the music speeds up.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic back-and-forth hip tilt while seated, using the hands to follow the movement at waist level. · For children: The 'Driving Game': children pretend to drive a car, using the Kwassa kwassa hip and hand motion to 'change gears' whenever the music speeds up. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -231,18 +215,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Add the hands.
+NARRATION: You can now: the building the dance of Kwassa kwassa.
 NARRATION: Jeanora is the credited creator and a mechanic from Kinshasa.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Gearshift Feel · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kwassa kwassa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Gearshift Feel.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kwassa kwassa.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A charismatic Kinshasa 'vedette' (star) who emphasizes the mechanical precision and rhythmic joy of the movement.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -264,17 +248,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Move hands in synchronization with the hip sway, following the pelvic motion
-NARRATION: Step 2: Increase tempo to match the soukous 'seben' (fast section)
-NARRATION: Drill: Increase tempo to 'saccadée' (jerky) speed
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Gearshift: A mechanical hip and hand coordination mimicking the use of a vehicle's gear lever
-NARRATION: Drill: Apply the movement to a fast soukous seben track
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -290,9 +271,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic back-and-forth hip tilt while seated, using the hands to follow the movement at waist level. · For children: The 'Driving Game': children pretend to drive a car, using the Kwassa kwassa hip and hand motion to 'change gears' whenever the music speeds up.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic back-and-forth hip tilt while seated, using the hands to follow the movement at waist level. · For children: The 'Driving Game': children pretend to drive a car, using the Kwassa kwassa hip and hand motion to 'change gears' whenever the music speeds up. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -303,7 +282,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Gearshift Feel.
+NARRATION: You can now: the dancing it fully of Kwassa kwassa.
 NARRATION: Kwassa kwassa is a descendant of Congolese rumba and a precursor to the more aggressive Ndombolo style that emerged in the 1990s.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

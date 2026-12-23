@@ -2,7 +2,7 @@
  "slug": "ram-wong",
  "name": "Wayang wong",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-19T16:42:54Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -184,17 +184,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Alus refined movement",
-     "Gagah powerful masculine movement",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -216,15 +214,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Understand character classification and basic posture aesthetics.",
-   "level": "beginner",
+   "goal": "the first steps of Wayang wong",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Understand character classification and basic posture aesthetics..",
+      "Chapter 1 — First steps. Today: the first steps of Wayang wong.",
       "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: A classical Javanese dance scholar or senior practitioner from a court cultural center."
      ],
@@ -267,33 +265,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Alus refined movement",
-      "Step 2: Gagah powerful masculine movement",
-      "Drill: Study the distinction between refined alus and powerful gagah postures."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Nggruda female classical posture",
-      "Drill: Examine facial and bodily representations of the 45 character types."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -344,7 +341,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Understand character classification and basic posture aesthetics..",
+      "You can now: the first steps of Wayang wong.",
       "Wayang wong represents total theatre involving dance, drama, music, visual arts, language, and literature, permeated by a cultured sense of formality.",
       "Next: Chapter 2."
      ],
@@ -359,15 +356,15 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute basic smooth and powerful movement transitions.",
-   "level": "intermediate",
+   "goal": "the building the dance of Wayang wong",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute basic smooth and powerful movement transitions..",
+      "Chapter 2 — Building the dance. Today: the building the dance of Wayang wong.",
       "Level: intermediate. Difficulty of the dance overall: advanced.",
       "Your instructor: A classical Javanese dance scholar or senior practitioner from a court cultural center."
      ],
@@ -410,28 +407,25 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Alus refined movement",
-      "Step 2: Gagah powerful masculine movement",
-      "Drill: Practice slow, controlled arm and torso alignment."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Nggruda female classical posture",
       "Alus: very slow, elegant and smooth movement for refined kshatriyas like Arjuna",
-      "Gagah: more masculine and powerful dance movement for soldiers and generals",
-      "Drill: Coordinate movements with gamelan musical cues."
+      "Gagah: more masculine and powerful dance movement for soldiers and generals"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -490,7 +484,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute basic smooth and powerful movement transitions..",
+      "You can now: the building the dance of Wayang wong.",
       "Notable literary figures include Mpu Kanwa, who composed the 11th-century Arjunawiwaha.",
       "Next: Chapter 3."
      ],
@@ -505,15 +499,15 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Incorporate stylized combat and character-specific gestures.",
-   "level": "advanced",
+   "goal": "the dancing it fully of Wayang wong",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Incorporate stylized combat and character-specific gestures..",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Wayang wong.",
       "Level: advanced. Difficulty of the dance overall: advanced.",
       "Your instructor: A classical Javanese dance scholar or senior practitioner from a court cultural center."
      ],
@@ -556,18 +550,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Gagah powerful masculine movement",
-      "Step 2: Nggruda female classical posture",
-      "Drill: Reenact stylized fighting sequences."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -575,8 +568,7 @@
      "duration_s": 150,
      "narration": [
       "Alus: very slow, elegant and smooth movement for refined kshatriyas like Arjuna",
-      "Gagah: more masculine and powerful dance movement for soldiers and generals",
-      "Drill: Portray distinct mythological archetypes with accurate theatrical demeanor."
+      "Gagah: more masculine and powerful dance movement for soldiers and generals"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -635,7 +627,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Incorporate stylized combat and character-specific gestures..",
+      "You can now: the dancing it fully of Wayang wong.",
       "Wayang wong developed in the style of wayang kulit, the shadow theatre of Central Java, with actors taking the roles of puppets.",
       "You know the dance. Go and dance it with people."
      ],
@@ -850,6 +842,7 @@
   "meter",
   "a verified recording to listen to",
   "licensed reference footage",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -859,6 +852,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a1d1bace35269bc1779c2bf7d9d66d5adb6c9af1d19a7ac00631ef26d541407f",
+ "input_fingerprint": "022a9daecb1f70ecbe379b546dfaf825d6916720fcead54c0f9a4c0800114cb9",
  "hero_checked": "pass"
 }

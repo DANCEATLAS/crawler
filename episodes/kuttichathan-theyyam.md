@@ -1,11 +1,11 @@
 # Kuttichathan Theyyam — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-23 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; the how-it-is-danced section; signature moves; the music & instruments section; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A knowledgeable Theyyam practitioner from North Malabar, deeply familiar with Kuttichathan's myths and ritual significance.
+**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 **Say it:** Kuttichathan Theyyam, Sasthappan Theyyam, Kalakattu Kuttichathan, Kuttichathan
 
 ## Episode 1 · Meet Kuttichathan Theyyam · 8 min

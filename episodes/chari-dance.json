@@ -2,7 +2,7 @@
  "slug": "chari-dance",
  "name": "Chari Dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-10T17:36:14Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -178,17 +178,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Balancing the chari pot on the head",
-     "Graceful limb movements",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -210,16 +208,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Mastering posture and balance",
-   "level": "Beginner",
+   "goal": "the first steps of Chari Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Mastering posture and balance.",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Chapter 1 — First steps. Today: the first steps of Chari Dance.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: A knowledgeable cultural historian or a member of the Gurjar community."
      ],
      "on_screen": [
@@ -263,33 +261,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Balancing the chari pot on the head",
-      "Step 2: Graceful limb movements",
-      "Drill: Walking with a balanced object on the head"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Deep knee swirls",
-      "Drill: Maintaining upright posture"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -298,8 +295,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Graceful arm extensions"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -315,14 +311,10 @@
       "Touching the flaming pot while dancing."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm movements and upper body swirls while seated securely. · For children: A balancing game using a safe, non-flammable prop to mimic the Chari."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm movements and upper body swirls while seated securely.",
-      "For children: A balancing game using a safe, non-flammable prop to mimic the Chari."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -344,7 +336,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Mastering posture and balance.",
+      "You can now: the first steps of Chari Dance.",
       "The dance is performed at marriage celebrations, the birth of a male child, and at festivals of goodness.",
       "Next: Chapter 2."
      ],
@@ -412,24 +404,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Balancing the chari pot on the head",
-      "Step 2: Graceful limb movements"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Deep knee swirls",
       "Chari Balancing: Balancing a lit earthenware or brass pot on the head without using hands."
      ],
      "on_screen": [
@@ -463,14 +454,10 @@
       "Touching the flaming pot while dancing."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm movements and upper body swirls while seated securely. · For children: A balancing game using a safe, non-flammable prop to mimic the Chari."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm movements and upper body swirls while seated securely.",
-      "For children: A balancing game using a safe, non-flammable prop to mimic the Chari."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -559,17 +546,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Graceful limb movements",
-      "Step 2: Deep knee swirls"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -609,14 +596,10 @@
       "Touching the flaming pot while dancing."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm movements and upper body swirls while seated securely. · For children: A balancing game using a safe, non-flammable prop to mimic the Chari."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm movements and upper body swirls while seated securely.",
-      "For children: A balancing game using a safe, non-flammable prop to mimic the Chari."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -814,7 +797,8 @@
   "a verified recording to listen to",
   "notable figures",
   "lineage",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Chari_Dance",
@@ -823,6 +807,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "cad766807d37f1486c48658c1e60b21082dc6ad02ba2b634e28dc595a532e134",
+ "input_fingerprint": "485369d20804b9a7fcf0c947e42c549ceb3ef39cde6566aad72f19a8de78bedc",
  "hero_checked": "pass"
 }

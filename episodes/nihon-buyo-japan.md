@@ -1,8 +1,8 @@
 # Nihon Buyo — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 6/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A practitioner from one of the five major schools
@@ -72,13 +72,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Mai: static, ritualistic circling movements
-NARRATION: Odori: dynamic, rhythmic footwork
-NARRATION: Count it: none used.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how Nihon buyo transforms a simple folding fan into a universe of expression.
@@ -86,11 +83,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Basic fan handling · 13 min
+## Chapter 1 · First steps — the first steps of Nihon Buyo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Basic fan handling.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Nihon Buyo.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A practitioner from one of the five major schools
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -110,26 +107,22 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Mai: static, ritualistic circling movements
-NARRATION: Step 2: Odori: dynamic, rhythmic footwork
-NARRATION: Drill: Opening and closing the fan
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: none used · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Furi: figurative gestures representing daily actions
-NARRATION: Drill: Using the fan to gesture
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: none used · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Simple walking with a fan
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -139,9 +132,7 @@ NARRATION: Teachers of this dance warn against: 足がばらつく (feet are sca
 NARRATION: Teachers of this dance warn against: 内股になる (becoming pigeon-toed)
 NARRATION: Teachers of this dance warn against: ハイヒールになる (becoming like a high heel)
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: none used.
@@ -151,7 +142,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Basic fan handling.
+NARRATION: You can now: the first steps of Nihon Buyo.
 NARRATION: Plays cover legends, historical events, and Edo-period customs.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -182,15 +173,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Mai: static, ritualistic circling movements
-NARRATION: Step 2: Odori: dynamic, rhythmic footwork
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: none used · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Furi: figurative gestures representing daily actions
 NARRATION: Ningyō-buri: A style of acting imitating the movements of puppets
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
@@ -210,9 +199,7 @@ NARRATION: Teachers of this dance warn against: 足がばらつく (feet are sca
 NARRATION: Teachers of this dance warn against: 内股になる (becoming pigeon-toed)
 NARRATION: Teachers of this dance warn against: ハイヒールになる (becoming like a high heel)
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: none used.
@@ -253,12 +240,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Odori: dynamic, rhythmic footwork
-NARRATION: Step 2: Furi: figurative gestures representing daily actions
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: none used · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ningyō-buri: A style of acting imitating the movements of puppets
@@ -280,9 +266,7 @@ NARRATION: Teachers of this dance warn against: 足がばらつく (feet are sca
 NARRATION: Teachers of this dance warn against: 内股になる (becoming pigeon-toed)
 NARRATION: Teachers of this dance warn against: ハイヒールになる (becoming like a high heel)
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: none used.

@@ -1,6 +1,6 @@
 {
  "slug": "ta-me",
- "qc_at": "2026-11-24T22:07:16Z",
+ "qc_at": "2026-12-23T03:52:03Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=[]"
+   "detail": "sacred=False cues=[] read=open"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "The profile is well-supported by the provided evidence. It accurately describes the cultural context and performance structure of Tā Mē. The distinction between traditional instrumentation and modern additions is handled clearly."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "banned_phrasing",
   "judge_score=9.45"

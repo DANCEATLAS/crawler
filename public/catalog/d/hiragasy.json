@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "hiragasy",
  "name": "Hiragasy",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MG"
@@ -75,9 +75,7 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -97,6 +95,12 @@
    "notable_figures": "Ramilison Fenoarivo (also known as Ramilison Besigara) and Dada Gaby are noted troupes. Artists inspired by the form include Rakoto Frah, Mahaleo, and Rossy.",
    "regional_variants": "While performances are concentrated in the Merina highlands around Antananarivo, the form has gained popularity along the coasts since 1960.",
    "lineage": "The tradition synthesizes long-standing Merina artistic practices including music, dance, and oral literature (kabary, hainteny, ohabolana)."
+  },
+  "teaching": {
+   "rhythm": "12/8 ternary pulse (ba gasy)",
+   "formation": "Circle or center-stage performance",
+   "level_notes": "Requires coordination of vocal harmony and specific stylized movement",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -177,6 +181,28 @@
    ],
    "sound_description": "A militaristic, rhythmic sound driven by snare and bass drums, layered with brass and string melodies, punctuated by poetic oratory."
   },
+  "movement_profile": {
+   "posture": "upright, expressive",
+   "footwork": "not described in sources",
+   "arms_and_hands": "latsi-tanana (hand movements)",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Performers occupy the center of the crowd; dancers perform in the center of the stage area",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Diamanga",
+     "description": "Martial arts-inspired leg movements performed by men"
+    },
+    {
+     "name": "Latsi-tanana",
+     "description": "Stylized hand movements performed by women"
+    }
+   ],
+   "levels_and_jumps": "acrobatic",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Royal Megaphone",
    "logline": "Discover how a 18th-century political tool became Madagascar's most vibrant theatrical competition.",
@@ -194,6 +220,7 @@
     "Victorian-style dresses",
     "Brass instruments"
    ],
+   "instructor_persona": "A member of a traditional Hiragasy troupe",
    "music_cue": "Militaristic drum beat transitioning into polyphonic song"
   },
   "connections": [
@@ -206,27 +233,105 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "researched_at": "2026-12-21T20:34:42Z",
   "qc_score": 9.85
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
   "via": {
    "posture": "performance"
   }
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "performances": [
+  {
+   "youtube_id": "oMULbm_aba0",
+   "url": "https://www.youtube.com/watch?v=oMULbm_aba0",
+   "analysed_on": "2026-11-27",
+   "observation": {
+    "setting": "outdoor courtyard or garden with brick walls, paved walkway and grassy area, daytime",
+    "dancers": "mixed group of men and women, appearing to be adults",
+    "formation_and_space": "group dances in a loose line or facing pairs, moving back and forth on the walkway and grass",
+    "posture": "upright torso with soft knees, weight shifting between feet",
+    "footwork": "bouncing steps on the beat, stamping and stepping side to side",
+    "arms_and_hands": "arms extend to the sides or wave with hands open, sometimes clapping or holding small white cloths",
+    "hips_and_torso": "minimal torso twists and slight hip sways coordinated with steps",
+    "partnering": "independent dancing in a group formation, occasional paired facing moments without close contact",
+    "levels_jumps_turns": "low level with occasional small jumps and pivots, no floor work",
+    "costume_and_props": "men wear red long coats over blue shirts, sashes, trousers, and straw hats; women wear long pink and purple dresses with white sashes and straw hats",
+    "cannot_infer": "exact foot weight distribution and micro-rhythms due to low video resolution and camera cuts",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "drum",
+      "trumpet"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 14,
+      "end_s": 22,
+      "what": "dancers line up and extend arms outward while stepping in place with a bounce"
+     },
+     {
+      "start_s": 30,
+      "end_s": 42,
+      "what": "women wave small white cloths overhead while stepping and turning slightly"
+     },
+     {
+      "start_s": 50,
+      "end_s": 54,
+      "what": "dancers drop briefly to one knee on the grass"
+     },
+     {
+      "start_s": 194,
+      "end_s": 200,
+      "what": "dancers bow slightly while sweeping arms down and out"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 5,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/hiragasy.json"
  },
- "fingerprint": "daaa990154fdff9a",
- "updated": "2026-12-22"
+ "fingerprint": "5427c8c5da5b3857",
+ "updated": "2026-12-23"
 }

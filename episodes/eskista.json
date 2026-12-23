@@ -2,13 +2,13 @@
  "slug": "eskista",
  "name": "Eskista",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-02T07:53:06Z",
  "qc_score": 9.55,
- "status": "withheld-chapters",
+ "status": "draft",
  "release_status": "not_validated",
- "sacred": true,
- "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "sacred": false,
+ "chapters_note": null,
  "formula": {
   "episode_1": [
    "hook",
@@ -182,15 +182,19 @@
    },
    {
     "code": "first_step",
-    "title": "A respectful note",
-    "duration_s": 30,
+    "title": "Try one step",
+    "duration_s": 60,
     "narration": [
-     "Eskista is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
+     "Before we go, one step. Simple foot steps",
+     "Vertical wave movements of the upper body",
+     "Count it: on the beat.",
+     "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
-     "Calm wide shot, no demonstration"
+     "Instructor, front view, slow",
+     "Count on screen"
     ],
-    "music": "underscore"
+    "music": "lesson_slow"
    },
    {
     "code": "close",
@@ -206,9 +210,449 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 525
+  "runtime_s": 555
  },
- "chapters": [],
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "learn simple steps and upper body posture",
+   "level": "beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: learn simple steps and upper body posture.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A traditional Ethiopian dance performer"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "vertical wave movements of the upper body",
+      "rapid, rhythmic movements of the upper body, particularly the shoulders, but also the chest, head, and neck"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: on the beat.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Simple foot steps",
+      "Step 2: Vertical wave movements of the upper body",
+      "Footwork from the sources: foot movements are relatively small and often reduced to simple steps",
+      "Drill: simple foot steps"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "on the beat",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Rapid shoulder rolling and bouncing",
+      "Step 4: Chest, head, and neck isolations",
+      "Drill: basic upper body vertical waves"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "on the beat",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: shoulders not moving to the correct beat",
+      "Teachers of this dance warn against: knees bent too much or posture issues",
+      "Teachers of this dance warn against: stiff shoulders"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: on the beat.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: learn simple steps and upper body posture.",
+      "Serves as a vibrant expression of joy, communal bonding, and social connection during weddings and celebrations.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Eskista",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Eskista.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A traditional Ethiopian dance performer"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "vertical wave movements of the upper body",
+      "rapid, rhythmic movements of the upper body, particularly the shoulders, but also the chest, head, and neck"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: on the beat.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Simple foot steps",
+      "Step 2: Vertical wave movements of the upper body"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "on the beat",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Rapid shoulder rolling and bouncing",
+      "Step 4: Chest, head, and neck isolations",
+      "shoulder roll and bounce: rapid, rhythmic rolling and bouncing of the shoulders",
+      "vertical upper body wave: vertical wave movements of the upper body"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "on the beat",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: shoulders not moving to the correct beat",
+      "Teachers of this dance warn against: knees bent too much or posture issues",
+      "Teachers of this dance warn against: stiff shoulders"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: on the beat.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Eskista.",
+      "Integrated into performances by modern groups such as Ethiopiawinet and Ethiocolor, and featured by rapper Kassmasse.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Eskista",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Eskista.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A traditional Ethiopian dance performer"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "vertical wave movements of the upper body",
+      "rapid, rhythmic movements of the upper body, particularly the shoulders, but also the chest, head, and neck"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: on the beat.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Rapid shoulder rolling and bouncing",
+      "Step 2: Chest, head, and neck isolations"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "on the beat",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "shoulder roll and bounce: rapid, rhythmic rolling and bouncing of the shoulders",
+      "vertical upper body wave: vertical wave movements of the upper body"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "on the beat",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: shoulders not moving to the correct beat",
+      "Teachers of this dance warn against: knees bent too much or posture issues",
+      "Teachers of this dance warn against: stiff shoulders"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: on the beat.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Eskista.",
+      "Traces roots to Amhara farming life and potential ancient Semitic migration influences.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -267,9 +711,9 @@
    "title": "Gonder Eskista: Unbelievable Talent on Stage! | Ethiopian Dance Showca"
   },
   "wardrobe": {
-   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
-   "dress_the_narrator": false,
-   "restricted_attire": true,
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
    "from_sources": "Performed at weddings, celebrations, and gatherings. Features the shilimat tradition where spectators stick money onto the dancer's forehead as a sign of admiration.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3A%D7%94%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98_%D7%A9%D7%9C_%D7%99%D7%95%D7%94%D7%A0%D7%A1_%D7%91%D7%9E%D7%95%D7%A4%D7%A2_%D7%91%D7%97%D7%92_%D7%94%D7%A1%D7%99%D7%92%D7%93_%D7%91%D7%A0%D7%A9%D7%A8_20_%28cropped%29.jpg"
@@ -385,6 +829,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "8dee4a186ed46a2191f69ceab34eb3451449f663bf05ffa5ab761466c2cbdb33",
+ "input_fingerprint": "9208cf58994e0e8c4084d0fffb70b730f8e5bb53372223e70add24c8ce007658",
  "hero_checked": null
 }

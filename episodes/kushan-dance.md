@@ -1,6 +1,6 @@
 # Kushan dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 8.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 8.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; posture, arms and hands; signature moves; the costume & setting section; notable figures; lineage; two or more connections; teaching steps written out; what to avoid / common mistakes
 

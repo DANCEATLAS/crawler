@@ -2,7 +2,7 @@
  "slug": "khorumi",
  "name": "Khorumi",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-14T01:35:33Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -189,17 +189,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Scout prelude: dynamic low-profile movement searching the area for enemy camps",
-     "Signal sequence: gesture calling the main army onto the field",
-     "Count it: the dance follows a rhythmic structure, but no verbal counti.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -221,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the 5-beat (3+2) rhythm pattern",
-   "level": "Beginner",
+   "goal": "the first steps of Khorumi",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the 5-beat (3+2) rhythm pattern.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Khorumi.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: An authoritative, focused Georgian master dancer demonstrating sharp spatial alignment and intense martial presence."
      ],
      "on_screen": [
@@ -272,34 +270,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Scout prelude: dynamic low-profile movement searching the area for enemy camps",
-      "Step 2: Signal sequence: gesture calling the main army onto the field",
-      "Drill: Count 1-2-3, 1-2 in step with doli drumming"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "the dance follows a rhythmic structure, but no verbal counti",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Ensemble entry: precise march onto the battlefield in straight lines",
-      "Step 4: Victory celebration: collective powerful staging following battle sequence",
-      "Drill: Practice silent linear walking maintaining distance without clapping"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "the dance follows a rhythmic structure, but no verbal counti",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -349,7 +345,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the 5-beat (3+2) rhythm pattern.",
+      "You can now: the first steps of Khorumi.",
       "The dance evokes the historic Georgian army, embodying themes of search, war, courage, glory, and victory.",
       "Next: Chapter 2."
      ],
@@ -364,16 +360,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute spatial scouting tactics and line formation transitions",
-   "level": "Intermediate",
+   "goal": "the building the dance of Khorumi",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute spatial scouting tactics and line formation transitions.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Khorumi.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: An authoritative, focused Georgian master dancer demonstrating sharp spatial alignment and intense martial presence."
      ],
      "on_screen": [
@@ -415,29 +411,25 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Scout prelude: dynamic low-profile movement searching the area for enemy camps",
-      "Step 2: Signal sequence: gesture calling the main army onto the field",
-      "Drill: Practice low scout scanning motions in small groups"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "the dance follows a rhythmic structure, but no verbal counti",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Ensemble entry: precise march onto the battlefield in straight lines",
-      "Step 4: Victory celebration: collective powerful staging following battle sequence",
       "Prelude Scout: Initial low-profile search movement by a small group scanning for campsite and enemy positions.",
-      "Army Entry: Dramatic entry of 30 to 40 dancers taking the field in disciplined linear formations.",
-      "Drill: Execute dynamic line entry maneuvers upon signal"
+      "Army Entry: Dramatic entry of 30 to 40 dancers taking the field in disciplined linear formations."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -495,7 +487,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute spatial scouting tactics and line formation transitions.",
+      "You can now: the building the dance of Khorumi.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -509,16 +501,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Synchronize large ensemble precision marching",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Khorumi",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Synchronize large ensemble precision marching.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Khorumi.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: An authoritative, focused Georgian master dancer demonstrating sharp spatial alignment and intense martial presence."
      ],
      "on_screen": [
@@ -560,18 +552,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Ensemble entry: precise march onto the battlefield in straight lines",
-      "Step 2: Victory celebration: collective powerful staging following battle sequence",
-      "Drill: Full 30+ person synchronized formation shifts in 5/8 time"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "the dance follows a rhythmic structure, but no verbal counti",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -579,8 +570,7 @@
      "duration_s": 150,
      "narration": [
       "Prelude Scout: Initial low-profile search movement by a small group scanning for campsite and enemy positions.",
-      "Army Entry: Dramatic entry of 30 to 40 dancers taking the field in disciplined linear formations.",
-      "Drill: High-intensity victory celebration final choreography"
+      "Army Entry: Dramatic entry of 30 to 40 dancers taking the field in disciplined linear formations."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -638,7 +628,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Synchronize large ensemble precision marching.",
+      "You can now: the dancing it fully of Khorumi.",
       "Khorumi belongs to the traditional war dance lineage of southwestern Georgia (Adjara and Guria), formally preserved via its 2013 inscription on the Intangible Cultural Heritage list of Georgia.",
       "You know the dance. Go and dance it with people."
      ],
@@ -794,7 +784,8 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "the costume & setting section",
-  "notable figures"
+  "notable figures",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Khorumi",
@@ -804,6 +795,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "c3a563cafa31054d8cf483a96cbd45d411c17682a3ac0b60f5746a5d4ca54db1",
+ "input_fingerprint": "5e89be7d93df74b19319fa7e2f77e73459d91c785031aee162b9a912e7860d3c",
  "hero_checked": "pass"
 }

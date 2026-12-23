@@ -1,8 +1,8 @@
 # Traditional Square Dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); what to avoid / common mistakes
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned regional caller who teaches by walking dancers through steps rather than formal lessons.
@@ -74,13 +74,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Join hands in a square or circle formation with other couples
-NARRATION: Execute basic movements such as 'ladies chain' or 'right and left' upon hearing the call
-NARRATION: Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore the pre-1950 regional traditional square dances preserved through community networks, live fiddle tunes, and calls learned by assimilation.
@@ -88,10 +85,10 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Join a square set and walk through basic regional calls · 13 min
+## Chapter 1 · First steps — the first steps of Traditional Square Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Join a square set and walk through basic regional calls.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Traditional Square Dance.
 NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A seasoned regional caller who teaches by walking dancers through steps rather than formal lessons.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -111,35 +108,29 @@ ON SCREEN: Metronome at 91 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Join hands in a square or circle formation with other couples
-NARRATION: Step 2: Execute basic movements such as 'ladies chain' or 'right and left' upon hearing the call
-NARRATION: Drill: Form a four-couple square formation on the floor
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Walk through dance figures step-by-step prior to dancing to live music
-NARRATION: Drill: Walk through basic Northeastern figures without music
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice listening to the caller's pre-determined sequence
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform hand gestures, arm swings, and upper body turns while seated in a circle formation. · For children: A simplified circle game where children follow a caller's spoken directions to change partners.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand gestures, arm swings, and upper body turns while seated in a circle formation. · For children: A simplified circle game where children follow a caller's spoken directions to change partners. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -150,7 +141,7 @@ ON SCREEN: Track: lesson_full at 130 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Join a square set and walk through basic regional calls.
+NARRATION: You can now: the first steps of Traditional Square Dance.
 NARRATION: Functioning as community gatherings, survival dances are sponsored by local churches, fire departments, or Granges where attendees mostly know one another.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -180,15 +171,13 @@ ON SCREEN: Metronome at 91 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Join hands in a square or circle formation with other couples
-NARRATION: Step 2: Execute basic movements such as 'ladies chain' or 'right and left' upon hearing the call
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Walk through dance figures step-by-step prior to dancing to live music
 NARRATION: ladies chain: A basic movement common across the Northeastern repertoire where women chain across the square.
 NARRATION: right and left: A foundational movement shared across Northeastern figure sets.
 ON SCREEN: Instructor front and back view; slow, then half tempo
@@ -206,9 +195,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform hand gestures, arm swings, and upper body turns while seated in a circle formation. · For children: A simplified circle game where children follow a caller's spoken directions to change partners.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand gestures, arm swings, and upper body turns while seated in a circle formation. · For children: A simplified circle game where children follow a caller's spoken directions to change partners. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -249,12 +236,11 @@ ON SCREEN: Metronome at 91 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Execute basic movements such as 'ladies chain' or 'right and left' upon hearing the call
-NARRATION: Step 2: Walk through dance figures step-by-step prior to dancing to live music
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Bird in the Cage: A unique Southeastern figure composed of movements that appear in no other dance.
@@ -273,9 +259,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform hand gestures, arm swings, and upper body turns while seated in a circle formation. · For children: A simplified circle game where children follow a caller's spoken directions to change partners.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand gestures, arm swings, and upper body turns while seated in a circle formation. · For children: A simplified circle game where children follow a caller's spoken directions to change partners. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

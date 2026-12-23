@@ -1,8 +1,8 @@
 # Maruni — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A Magar elder or a preservationist like the late Subi Shah, emphasizing history and rhythmic precision
@@ -78,13 +78,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Follow the madal rhythm (tal)
-NARRATION: Execute the Jhyaure sequence
-NARRATION: Count it: 5-6-7-8 and 1 through 16.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover the 600-year-old Magar tradition that transformed a royal military ritual into a vibrant Himalayan festival dance.
@@ -92,11 +89,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Mastering the Madal Pulse · 13 min
+## Chapter 1 · First steps — the first steps of Maruni · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Mastering the Madal Pulse.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Maruni.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A Magar elder or a preservationist like the late Subi Shah, emphasizing history and rhythmic precision
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -116,27 +113,22 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Follow the madal rhythm (tal)
-NARRATION: Step 2: Execute the Jhyaure sequence
-NARRATION: Drill: Clapping to the basic tal
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 16
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 and 1 through 16 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute the Khyali sequence
-NARRATION: Step 4: Perform the concluding welfare sequence
-NARRATION: Drill: Walking in time with the madal beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 and 1 through 16 · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Identifying the change in rhythm between sections
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +138,7 @@ NARRATION: Lack of synchronization with the madal tal; disrespecting the traditi
 NARRATION: Teachers of this dance warn against: moving both knees too much without focusing on the front knee
 NARRATION: Teachers of this dance warn against: confusion when combining hands and legs
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on hand gestures and upper body swaying to the madal rhythm while seated. · For children: The 'Dhatu Waray' game: one child plays the liar-clown and others must maintain the dance rhythm without laughing.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on hand gestures and upper body swaying to the madal rhythm while seated. · For children: The 'Dhatu Waray' game: one child plays the liar-clown and others must maintain the dance rhythm without laughing. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 and 1 through 16.
@@ -158,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Mastering the Madal Pulse.
+NARRATION: You can now: the first steps of Maruni.
 NARRATION: Originally a festival dance for Dashain and Tihar, it commemorates the victory of good over evil.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Jhyaure Step · 13 min
+## Chapter 2 · Building the dance — the building the dance of Maruni · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Jhyaure Step.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Maruni.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A Magar elder or a preservationist like the late Subi Shah, emphasizing history and rhythmic precision
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -189,19 +179,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Follow the madal rhythm (tal)
-NARRATION: Step 2: Execute the Jhyaure sequence
-NARRATION: Drill: Basic folk step synchronization
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 16
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 and 1 through 16 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute the Khyali sequence
-NARRATION: Step 4: Perform the concluding welfare sequence
 NARRATION: Dhatu Waray antics: Comedic, improvisational movements by the clown figure to provide relief
-NARRATION: Drill: Arm movements corresponding to the song-dance lyrics
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +196,6 @@ COUNTS: 5-6-7-8 and 1 through 16 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining group formation
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -221,9 +205,7 @@ NARRATION: Lack of synchronization with the madal tal; disrespecting the traditi
 NARRATION: Teachers of this dance warn against: moving both knees too much without focusing on the front knee
 NARRATION: Teachers of this dance warn against: confusion when combining hands and legs
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on hand gestures and upper body swaying to the madal rhythm while seated. · For children: The 'Dhatu Waray' game: one child plays the liar-clown and others must maintain the dance rhythm without laughing.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on hand gestures and upper body swaying to the madal rhythm while seated. · For children: The 'Dhatu Waray' game: one child plays the liar-clown and others must maintain the dance rhythm without laughing. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 and 1 through 16.
@@ -233,18 +215,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Jhyaure Step.
+NARRATION: You can now: the building the dance of Maruni.
 NARRATION: King Balihang Rana Magar is the central historical figure associated with the dance's creation.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Character and Sequence · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Maruni · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Character and Sequence.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Maruni.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A Magar elder or a preservationist like the late Subi Shah, emphasizing history and rhythmic precision
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -264,17 +246,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Execute the Khyali sequence
-NARRATION: Step 2: Perform the concluding welfare sequence
-NARRATION: Drill: Performing the Saran Maruni opening
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 16
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 and 1 through 16 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Dhatu Waray antics: Comedic, improvisational movements by the clown figure to provide relief
-NARRATION: Drill: Interacting with the Dhatu Waray figure
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +263,6 @@ COUNTS: 5-6-7-8 and 1 through 16 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Executing the concluding welfare sequence
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -294,9 +272,7 @@ NARRATION: Lack of synchronization with the madal tal; disrespecting the traditi
 NARRATION: Teachers of this dance warn against: moving both knees too much without focusing on the front knee
 NARRATION: Teachers of this dance warn against: confusion when combining hands and legs
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on hand gestures and upper body swaying to the madal rhythm while seated. · For children: The 'Dhatu Waray' game: one child plays the liar-clown and others must maintain the dance rhythm without laughing.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on hand gestures and upper body swaying to the madal rhythm while seated. · For children: The 'Dhatu Waray' game: one child plays the liar-clown and others must maintain the dance rhythm without laughing. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 and 1 through 16.
@@ -306,7 +282,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Character and Sequence.
+NARRATION: You can now: the dancing it fully of Maruni.
 NARRATION: The dance is a subclass of Nepalese folk dance, specifically belonging to the Magar community's heritage, with later influences from and on Gurung and Kirat traditions.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

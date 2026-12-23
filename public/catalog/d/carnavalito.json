@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "carnavalito",
  "name": "carnavalito",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BO",
@@ -90,9 +90,7 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -114,6 +112,17 @@
    "notable_figures": "Raúl Otero Reiche and Jorge Luna (composers of 'Palomita de Arrozal'). Ariel Ramírez (composer of the 'Gloria' in Misa Criolla).",
    "regional_variants": "Andean (Jujuy, Salta, Altiplano) vs. Eastern Bolivian (Santa Cruz, Beni, Pando). The latter is more akin to a light waltz or taquirari.",
    "lineage": "Derived from indigenous Andean dance; shares roots with the huayno and is related to the taquirari."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Light trot in a line",
+    "Forming a circle or wheel",
+    "Passing through a 'street' formed by other dancers",
+    "Linking arms with a partner"
+   ],
+   "rhythm": "Simple, lively, often 3/4 in eastern variants or pentatonic-based in Andean versions.",
+   "formation": "Rows, wheels, or long lines.",
+   "level_notes": "Focus on the communal, playful interaction rather than rigid technique."
   },
   "claims": [
    {
@@ -204,6 +213,28 @@
    ],
    "sound_description": "A blend of high-pitched Andean flutes (quena, siku) and the percussive, rhythmic strumming of the charango, creating a bright and communal atmosphere."
   },
+  "movement_profile": {
+   "posture": "Upright and active",
+   "footwork": "Light trot and small jumps",
+   "arms_and_hands": "Arms used to form bridges and wings; handkerchief held by the leader",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Rows, wheels, and serpentine lines",
+   "partnering": "Couples linked by arms or moving in a line",
+   "tempo_feel": "Lively and fast",
+   "signature_moves": [
+    {
+     "name": "El puente",
+     "description": "Dancers form an arch with their arms for others to pass under."
+    },
+    {
+     "name": "Las calles",
+     "description": "Two lines of dancers create a corridor for other pairs to traverse."
+    }
+   ],
+   "levels_and_jumps": "Small jumps are common",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Carnavalito: A Human Bridge",
    "logline": "Discover the Andean dance that turns a community into a living, moving sculpture.",
@@ -215,11 +246,22 @@
     "The communal spirit of the dance",
     "A modern performance in a local festival"
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic trot",
+     "drills": [
+      "Rhythmic walking in a line",
+      "Holding a handkerchief while moving"
+     ]
+    }
+   ],
    "visual_motifs": [
     "Ribbon-adorned pennants",
     "Andean mountain landscapes",
     "Colorful tipoy dresses"
    ],
+   "instructor_persona": "A local community leader or traditional dancer from Jujuy or Santa Cruz.",
    "music_cue": "A lively quena and charango-led melody."
   },
   "connections": [
@@ -232,27 +274,106 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
   "researched_at": "2026-11-03T17:59:10Z",
   "qc_score": 9.25
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
   "via": {
    "posture": "performance"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "performances": [
+  {
+   "youtube_id": "48XoxiM-c-g",
+   "url": "https://www.youtube.com/watch?v=48XoxiM-c-g",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "indoor stage with dark curtains and blue/red stage lighting, accompanied by a live band on a raised platform at the back",
+    "dancers": "mixed group of around 16 dancers, men and women",
+    "formation_and_space": "dancers enter from the sides, form a large circle holding hands, travel in a wheel formation, break into pairs and groups, and cluster tightly together",
+    "posture": "upright torso with a slight forward inclination during rapid trotting steps, knees bent dynamically with continuous weight shifts",
+    "footwork": "lively trotting and skipping steps with alternate foot placement on the beat; rapid foot movement is visible but exact weight transfer details are obscured by motion and camera angle",
+    "arms_and_hands": "arms held up and out or holding hands in a circle; waving and shaking handkerchiefs overhead; arms swinging naturally during travel",
+    "hips_and_torso": "minimal hip isolation; torsos lean forward slightly while running and straighten when pausing or turning",
+    "partnering": "group circle hold and occasional partner holding or linking arms in pairs",
+    "levels_jumps_turns": "upright level throughout with bouncy steps; spinning turns while traveling in circles; brief group gathering into a low crouch/huddle",
+    "costume_and_props": "traditional folk attire including hats, ponchos, shawls, and layered skirts; some dancers wave handkerchiefs",
+    "cannot_infer": "exact footwork details and weight transfer are difficult to determine due to rapid movement and distance from the camera",
+    "music_heard": {
+     "instruments": [
+      "guitar",
+      "bass guitar",
+      "charango",
+      "flute",
+      "drum"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 117,
+      "end_s": 125,
+      "what": "dancers form a large circle holding hands and trot rapidly around the stage"
+     },
+     {
+      "start_s": 222,
+      "end_s": 231,
+      "what": "dancers cluster tightly together into a huddled group bowing forward"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 4,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/carnavalito.json"
  },
- "fingerprint": "a75e5098c6957d48",
- "updated": "2026-12-22"
+ "fingerprint": "4b13f0978d83febf",
+ "updated": "2026-12-23"
 }

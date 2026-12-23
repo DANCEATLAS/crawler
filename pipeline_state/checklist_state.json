@@ -119,6 +119,18 @@
    "do_not_fit": 38,
    "the_owner_said": 178,
    "day": "2026-12-22"
+  },
+  {
+   "lines": 1323,
+   "by_hand": 597,
+   "by_the_machine": 11,
+   "questions": 792,
+   "questions_by_the_machine": 83,
+   "ties": 1124,
+   "hold": 12,
+   "do_not_fit": 38,
+   "the_owner_said": 179,
+   "day": "2026-12-23"
   }
  ],
  "states": {
@@ -267,7 +279,7 @@
   "D4": "partial",
   "D5": "partial",
   "D5.1": "nothing",
-  "D5.2": "partial",
+  "D5.2": "nightly",
   "D6": "nothing",
   "D7": "nothing",
   "D9": "nothing",
@@ -307,7 +319,7 @@
   "X10.4.4": "kept",
   "O.board.list_works_on_itself": "partial",
   "N.hole.J10": "gap",
-  "X11": "partial",
+  "X11": "nightly",
   "C1": "nothing",
   "C2": "nothing",
   "C3": "nothing",
@@ -316,7 +328,7 @@
   "C5": "nothing",
   "C6": "partial",
   "C7": "partial",
-  "C7.1": "partial",
+  "C7.1": "nightly",
   "C7.2": "nothing",
   "C8": "nothing",
   "C9": "paper",
@@ -384,7 +396,7 @@
   "F.watch.machines_that_befriend": "partial",
   "F.watch.what_dancing_does": "partial",
   "A5": "partial",
-  "A5.1": "partial",
+  "A5.1": "nightly",
   "A13": "partial",
   "A14": "partial",
   "F5.1": "paper",
@@ -771,6 +783,7 @@
   "A11.20": "partial",
   "A11.18": "unknown",
   "A11.21": "nothing",
+  "A11.22": "partial",
   "N.stage.bootstrap": "unknown",
   "N.stage.health": "nightly",
   "N.stage.audit": "nightly",
@@ -1204,7 +1217,7 @@
   "A18": "nothing",
   "A16.9": "nothing",
   "O14.23": "paper",
-  "O14.24": "partial",
+  "O14.24": "nightly",
   "T21": "unknown",
   "T22": "nothing",
   "T23": "partial",
@@ -1378,6 +1391,7 @@
   "N.hole.J37": "gap",
   "O5.2": "paper",
   "O5.3": "partial",
+  "O5.4": "paper",
   "X15.23": "paper",
   "N.hole.J38": "gap",
   "X1.5.1": "nothing",
@@ -1417,6 +1431,7 @@
   "N.hole.J50": "gap",
   "N.hole.J51": "gap",
   "N.hole.J52": "gap",
+  "N.hole.J53": "gap",
   "X1.13": "paper",
   "X1.13.1": "paper",
   "X1.13.2": "nothing",
@@ -5202,6 +5217,62 @@
    "how": "new",
    "to": "unknown",
    "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "D5.2",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "X11",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "C7.1",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "A5.1",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "A11.22",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "O14.24",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "O5.4",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "N.hole.J53",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
   }
  ]
 }

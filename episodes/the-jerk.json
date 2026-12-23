@@ -2,7 +2,7 @@
  "slug": "the-jerk",
  "name": "The Jerk",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-23T03:53:30Z",
  "researched_at": "2026-11-10T17:19:51Z",
  "qc_score": 9.6,
  "status": "draft",
@@ -183,17 +183,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Cross wrists in front of the chest.",
-     "Sweep arms outward on count 1.",
-     "Count it: and-1-and-2.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -215,16 +213,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic arm sweep",
-   "level": "Beginner",
+   "goal": "the first steps of The Jerk",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic arm sweep.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of The Jerk.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: Energetic, knowledgeable dance historian."
      ],
      "on_screen": [
@@ -267,34 +265,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Cross wrists in front of the chest.",
-      "Step 2: Sweep arms outward on count 1.",
-      "Drill: Practice crossing wrists at chest level."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "and-1-and-2",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Snap fingers on the first and third counts of the hand motion.",
-      "Step 4: Move hips and legs in rhythm with the arm sweeps.",
-      "Drill: Time the outward push to the beat."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "and-1-and-2",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -303,8 +299,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Add finger snaps on counts 1 and 3."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -320,14 +315,10 @@
       "Teachers of this dance warn against: literally drop on your knees"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm sweeps and finger snaps while seated. · For children: A 'follow the leader' game mimicking the conductor arm movements."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm sweeps and finger snaps while seated.",
-      "For children: A 'follow the leader' game mimicking the conductor arm movements."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -349,7 +340,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic arm sweep.",
+      "You can now: the first steps of The Jerk.",
       "The Jerk was a popular social fad dance, performed in clubs and social settings during the 1960s.",
       "Next: Chapter 2."
      ],
@@ -416,25 +407,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Cross wrists in front of the chest.",
-      "Step 2: Sweep arms outward on count 1."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "and-1-and-2",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Snap fingers on the first and third counts of the hand motion.",
-      "Step 4: Move hips and legs in rhythm with the arm sweeps.",
       "The Jerk Sweep: Crossing wrists at the chest and pushing them outward on the first count."
      ],
      "on_screen": [
@@ -468,14 +457,10 @@
       "Teachers of this dance warn against: literally drop on your knees"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm sweeps and finger snaps while seated. · For children: A 'follow the leader' game mimicking the conductor arm movements."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm sweeps and finger snaps while seated.",
-      "For children: A 'follow the leader' game mimicking the conductor arm movements."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -564,17 +549,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Snap fingers on the first and third counts of the hand motion.",
-      "Step 2: Move hips and legs in rhythm with the arm sweeps."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "and-1-and-2",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -614,14 +599,10 @@
       "Teachers of this dance warn against: literally drop on your knees"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm sweeps and finger snaps while seated. · For children: A 'follow the leader' game mimicking the conductor arm movements."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm sweeps and finger snaps while seated.",
-      "For children: A 'follow the leader' game mimicking the conductor arm movements."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -802,7 +783,8 @@
   "tempo (bpm)",
   "instruments",
   "licensed images (3 needed)",
-  "the costume & setting section"
+  "the costume & setting section",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Jerk_(dance)",
@@ -812,6 +794,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "c6f6e93d7786fd77c5bfcf780c5e6924b71c258ae1f785536d048e8477c0953a",
+ "input_fingerprint": "03e94285bf50fb5b271eae01e23b9b5f221c672cc69fa6d94028d5e9fff2e000",
  "hero_checked": "pass"
 }

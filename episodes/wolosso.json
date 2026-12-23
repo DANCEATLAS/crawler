@@ -2,7 +2,7 @@
  "slug": "wolosso",
  "name": "Wolosso",
  "pack_version": "e2",
- "built_at": "2026-12-21T22:13:56Z",
+ "built_at": "2026-12-23T03:53:30Z",
  "researched_at": "2026-11-07T15:46:49Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -183,17 +183,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Stand with knees softly bent to prepare for pelvic isolation",
-     "Engage an offbeat rhythm in 4/4 meter",
-     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -215,16 +213,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Establish the 4/4 offbeat weight shift and knee flexion",
-   "level": "Level 1: Pulse and Alignment",
+   "goal": "the first steps of Wolosso",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Establish the 4/4 offbeat weight shift and knee flexion.",
-      "Level: Level 1: Pulse and Alignment. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Wolosso.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: An energetic West African street dancer focusing on grounded rhythmic timing and anatomical safety during pelvic isolations."
      ],
      "on_screen": [
@@ -264,34 +262,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stand with knees softly bent to prepare for pelvic isolation",
-      "Step 2: Engage an offbeat rhythm in 4/4 meter",
-      "Drill: Count the 4/4 pulse highlighting the offbeats at 55 bpm"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Execute continuous, isolated circular movements of the hips",
-      "Step 4: Lower the torso forward while maintaining the rolling hip circles to emphasize the buttocks",
-      "Drill: Knee softening and weight transfer drill without pelvic rotation"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -300,8 +296,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Standing stationary hip isolations left and right"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -342,7 +337,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Establish the 4/4 offbeat weight shift and knee flexion.",
+      "You can now: the first steps of Wolosso.",
       "The dance functions as a contemporary social dance.",
       "Next: Chapter 2."
      ],
@@ -357,16 +352,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute continuous circular hip rotation in time",
-   "level": "Level 2: The Pelvic Roll",
+   "goal": "the building the dance of Wolosso",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute continuous circular hip rotation in time.",
-      "Level: Level 2: The Pelvic Roll. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Wolosso.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: An energetic West African street dancer focusing on grounded rhythmic timing and anatomical safety during pelvic isolations."
      ],
      "on_screen": [
@@ -406,17 +401,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Return the torso upright while keeping the circular pelvic rhythm uninterrupted",
-      "Drill: Four-point pelvic compass isolation (front, right, back, left)"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -424,8 +419,7 @@
      "duration_s": 150,
      "narration": [
       "Isolated hip roll: Continuous, isolated circular rotations of the pelvis",
-      "Torso drop accent: Lowering the upper body forward while keeping the hip rotations active to accentuate the rear",
-      "Drill: Smoothing the four points into a continuous rolling circle"
+      "Torso drop accent: Lowering the upper body forward while keeping the hip rotations active to accentuate the rear"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -442,8 +436,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Sustaining the roll across eight consecutive 4/4 bars"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -484,7 +477,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute continuous circular hip rotation in time.",
+      "You can now: the building the dance of Wolosso.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -498,16 +491,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Lower the upper body forward while sustaining the hip rotation",
-   "level": "Level 3: The Torso Drop",
+   "goal": "the dancing it fully of Wolosso",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Lower the upper body forward while sustaining the hip rotation.",
-      "Level: Level 3: The Torso Drop. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Wolosso.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: An energetic West African street dancer focusing on grounded rhythmic timing and anatomical safety during pelvic isolations."
      ],
      "on_screen": [
@@ -547,18 +540,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Lower the torso forward while maintaining the rolling hip circles to emphasize the buttocks",
-      "Step 2: Return the torso upright while keeping the circular pelvic rhythm uninterrupted",
-      "Drill: Hinging the upper body forward 45 degrees with a neutral spine"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -566,8 +558,7 @@
      "duration_s": 150,
      "narration": [
       "Isolated hip roll: Continuous, isolated circular rotations of the pelvis",
-      "Torso drop accent: Lowering the upper body forward while keeping the hip rotations active to accentuate the rear",
-      "Drill: Initiating the hip roll from the hinged torso position"
+      "Torso drop accent: Lowering the upper body forward while keeping the hip rotations active to accentuate the rear"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -584,8 +575,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Transitioning dynamically between upright and lowered torso during continuous rolls"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -626,7 +616,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Lower the upper body forward while sustaining the hip rotation.",
+      "You can now: the dancing it fully of Wolosso.",
       "Wolosso descends from a fusion of historical African folk dances and modern Western popular dance trends.",
       "You know the dance. Go and dance it with people."
      ],
@@ -772,7 +762,8 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "notable figures",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://www.wikidata.org/wiki/Q2592787",
@@ -781,6 +772,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "1ec519a28c3ea3cc1359a3663e02077373da3681749d08c132ed9bd76eb153a2",
+ "input_fingerprint": "aa9a60db285ee68a07c00a378d7e224c85d45f87a79e94cf56197f8c33890b57",
  "hero_checked": "fail"
 }

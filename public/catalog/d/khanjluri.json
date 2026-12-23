@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "khanjluri",
  "name": "Khanjluri",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "kazbeguri",
  "countries": [
@@ -145,9 +145,7 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -171,6 +169,12 @@
    "notable_figures": "not described in sources",
    "regional_variants": "not described in sources",
    "lineage": "Khanjluri belongs to the broader family of Georgian mountain dances, sharing themes of competition and martial skill with dances like Khevsuruli and Mtiuluri."
+  },
+  "teaching": {
+   "rhythm": "not described in sources",
+   "formation": "not described in sources",
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -330,6 +334,24 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "not described in sources",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Dagger manipulation",
+     "description": "Handling and spinning of khanjali daggers during complex movements."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "advanced",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Dagger Dance of the Shepherds",
    "logline": "Explore the high-stakes world of Khanjluri, where Georgian shepherds turn martial skill into a test of nerves.",
@@ -345,6 +367,7 @@
     "Khanjali daggers",
     "Mountain landscape"
    ],
+   "instructor_persona": "not described in sources",
    "music_cue": "not described in sources"
   },
   "connections": [
@@ -362,13 +385,35 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "researched_at": "2026-11-24T21:35:24Z",
   "qc_score": 8.25
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
   "via": {
    "posture": "performance",
    "arms": "performance",
@@ -378,16 +423,63 @@
    "sound": "performance"
   }
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "performances": [
+  {
+   "youtube_id": "xZOnUxcACkA",
+   "url": "https://www.youtube.com/watch?v=xZOnUxcACkA",
+   "analysed_on": "2026-11-24",
+   "observation": {
+    "setting": "Stage of an indoor hall with columns, blue and red stage lighting, and musicians seated in the background.",
+    "dancers": "10 male dancers in traditional costume performing in a group.",
+    "formation_and_space": "Group formations ranging from staggered lines, diagonal rows, holding hands in a line, and solo turns in the center.",
+    "posture": "Upright and proud torso with chest open; knees flexible and bent during fast footwork and jumps; weight shifts dynamically.",
+    "footwork": "Rapid stepping, high knee lifts, kicks, and toe-heel stamps aligned with the fast tempo of the music.",
+    "arms_and_hands": "Arms held wide, crossed at the chest, akimbo on hips, or outstretched to balance during turns and jumps.",
+    "hips_and_torso": "Torso remains upright and controlled while executing spins, deep kneeling positions, and leaps.",
+    "partnering": "None; ensemble folk dance with synchronized movements and group holds.",
+    "levels_jumps_turns": "Frequent high leaps, spinning jumps, deep kneeling drops to the floor, and rapid pirouette turns.",
+    "costume_and_props": "Red long-sleeved tunics with dark trousers, tall white fluffy papakha hats, and furry boot covers.",
+    "cannot_infer": "Precise footwork details such as exact toe-heel weights are partially obscured by distance and low resolution.",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "drums",
+      "wind instrument",
+      "string instrument"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 103,
+      "end_s": 113,
+      "what": "A solo dancer performs energetic high leaps and spins while other dancers kneel in lines."
+     },
+     {
+      "start_s": 140,
+      "end_s": 146,
+      "what": "Dancers hold hands in a straight line and step synchronously to the side."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 6,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/khanjluri.json"
  },
- "fingerprint": "f9312bab2bc02462",
- "updated": "2026-12-22"
+ "fingerprint": "34fe7427a0339423",
+ "updated": "2026-12-23"
 }

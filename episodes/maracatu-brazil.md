@@ -1,11 +1,11 @@
 # Maracatu — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-23 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A seasoned Pernambucan cortege leader who blends courtly solemnity with deep respect for ancestral drumming traditions.
+**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 **Say it:** Maracatu, Maracatu Nação, Maracatu de Baque Virado, Maracatu Rural, Maracatu de Baque Solto
 
 ## Episode 1 · Meet Maracatu · 8 min

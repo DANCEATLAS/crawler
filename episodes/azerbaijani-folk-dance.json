@@ -2,13 +2,13 @@
  "slug": "azerbaijani-folk-dance",
  "name": "Azerbaijani folk dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:31Z",
+ "built_at": "2026-12-23T03:53:27Z",
  "researched_at": "2026-11-16T20:50:39Z",
  "qc_score": 9.5,
- "status": "withheld-chapters",
+ "status": "draft",
  "release_status": "not_validated",
- "sacred": true,
- "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "sacred": false,
+ "chapters_note": null,
  "formula": {
   "episode_1": [
    "hook",
@@ -182,15 +182,19 @@
    },
    {
     "code": "first_step",
-    "title": "A respectful note",
-    "duration_s": 30,
+    "title": "Try one step",
+    "duration_s": 60,
     "narration": [
-     "Azerbaijani folk dance is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
+     "Before we go, one step. Synchronous step-touch and walking steps in circle formations",
+     "Upright stepping with arm extensions",
+     "Count it: 1-2-3-4.",
+     "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
-     "Calm wide shot, no demonstration"
+     "Instructor, front view, slow",
+     "Count on screen"
     ],
-    "music": "underscore"
+    "music": "lesson_slow"
    },
    {
     "code": "close",
@@ -206,9 +210,462 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 525
+  "runtime_s": 555
  },
- "chapters": [],
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic Yally circle formation step and grip",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic Yally circle formation step and grip.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Azerbaijani folk dance exponent who emphasizes cultural history, posture, and communal joy."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright posture with proud head carriage for men; graceful, fluid upper body posture for women",
+      "Women's arms and hands use complex, graceful movements, wrist rotations, and handkerchief holds; group dancers hold hands or shoulders",
+      "Controlled torso with expressive upper body movement and facial expressions"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4. The meter is 6/8 and 3/4.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Synchronous step-touch and walking steps in circle formations",
+      "Step 2: Upright stepping with arm extensions",
+      "Footwork from the sources: Men's footwork features rising onto the toes and dropping to the knees; group circle steps involve synchronized walking and running",
+      "Drill: Hand-in-hand posture and alignment check"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Toe-raises and knee-drops for male physical displays",
+      "Step 4: Hand articulation and wrist rotations for female upper body expression",
+      "Drill: Basic side-step in 6/8 meter"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Synchronized arm raise and lower drill"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: make sure your right hand is resting against your face, as if you are sulking"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform hand and arm articulation exercises, wrist rotations, and upper body framing while seated. · For children: A community circle game mimicking animal movements like gazelles or growing violet flowers in rhythm with music."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform hand and arm articulation exercises, wrist rotations, and upper body framing while seated.",
+      "For children: A community circle game mimicking animal movements like gazelles or growing violet flowers in rhythm with music."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic Yally circle formation step and grip.",
+      "Dances mark life events, particularly weddings (such as bride processions and celebrations) and Nowruz spring festivals celebrating fertility and renewal.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute female wrist articulation and male upright posture",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute female wrist articulation and male upright posture.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Azerbaijani folk dance exponent who emphasizes cultural history, posture, and communal joy."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright posture with proud head carriage for men; graceful, fluid upper body posture for women",
+      "Women's arms and hands use complex, graceful movements, wrist rotations, and handkerchief holds; group dancers hold hands or shoulders",
+      "Controlled torso with expressive upper body movement and facial expressions"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4. The meter is 6/8 and 3/4.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Synchronous step-touch and walking steps in circle formations",
+      "Step 2: Upright stepping with arm extensions",
+      "Drill: Wrist rotation and finger articulation exercises"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Toe-raises and knee-drops for male physical displays",
+      "Step 4: Hand articulation and wrist rotations for female upper body expression",
+      "Yally circle hold: Participants hold hands or shoulders in a large ring, synchronously raising and lowering arms while stepping.",
+      "Toe and knee drop: Male dancers rise onto their toes with agility and swiftly drop down to their knees.",
+      "Drill: Controlled posture walking with head held high"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Gradual tempo acceleration drill"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: make sure your right hand is resting against your face, as if you are sulking"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform hand and arm articulation exercises, wrist rotations, and upper body framing while seated. · For children: A community circle game mimicking animal movements like gazelles or growing violet flowers in rhythm with music."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform hand and arm articulation exercises, wrist rotations, and upper body framing while seated.",
+      "For children: A community circle game mimicking animal movements like gazelles or growing violet flowers in rhythm with music."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4.",
+      "Full tempo, the whole sequence, twice. Formation: Concentric circles, lines, triangles, and solo/couple staging"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute female wrist articulation and male upright posture.",
+      "Key figures include choreographers and dancers Alibaba Abdullayev, Amina Dilbazi, Rosa Jalilova, Afaq Melikova, and composer Uzeyir Hajibeyov, who systematically processed traditional dance melodies.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Combine spatial geometric patterns with rapid footwork",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Combine spatial geometric patterns with rapid footwork.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Azerbaijani folk dance exponent who emphasizes cultural history, posture, and communal joy."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright posture with proud head carriage for men; graceful, fluid upper body posture for women",
+      "Women's arms and hands use complex, graceful movements, wrist rotations, and handkerchief holds; group dancers hold hands or shoulders",
+      "Controlled torso with expressive upper body movement and facial expressions"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4. The meter is 6/8 and 3/4.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Toe-raises and knee-drops for male physical displays",
+      "Step 2: Hand articulation and wrist rotations for female upper body expression",
+      "Drill: Triangle and circle transition footwork"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Yally circle hold: Participants hold hands or shoulders in a large ring, synchronously raising and lowering arms while stepping.",
+      "Toe and knee drop: Male dancers rise onto their toes with agility and swiftly drop down to their knees.",
+      "Drill: Stamina building for accelerating Lezginka rhythms"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Expressive facial framing during partnered interaction"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: make sure your right hand is resting against your face, as if you are sulking"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform hand and arm articulation exercises, wrist rotations, and upper body framing while seated. · For children: A community circle game mimicking animal movements like gazelles or growing violet flowers in rhythm with music."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform hand and arm articulation exercises, wrist rotations, and upper body framing while seated.",
+      "For children: A community circle game mimicking animal movements like gazelles or growing violet flowers in rhythm with music."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4.",
+      "Full tempo, the whole sequence, twice. Formation: Concentric circles, lines, triangles, and solo/couple staging"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Combine spatial geometric patterns with rapid footwork.",
+      "Rooted in ancient Caucasian folk traditions and ritual celebrations, developing through court ensembles into contemporary stage and community practices.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -269,9 +726,9 @@
    "title": "2019 | Azerbaijani Folk Dance | BUTA Dance Ensemble | \"Nelbeki Dance\""
   },
   "wardrobe": {
-   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
-   "dress_the_narrator": false,
-   "restricted_attire": true,
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
    "from_sources": "Traditional costumes are exceptionally well preserved, featuring colourful, ornate garments for women and pastoral or heroic attire for men. Performances take place at weddings, Nowruz spring festivals, rural gatherings, and theatrical stages.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3AKhanchobany_dance.jpg",
@@ -408,6 +865,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "1b8d1414ae1a67186638187fb3275a75aaccbde97531ee360b8205dbd1a4923d",
+ "input_fingerprint": "802af027bfa2388ba7ceaa28f0d36e97ab18169ad2f99c178708d83f9853739e",
  "hero_checked": "pass"
 }

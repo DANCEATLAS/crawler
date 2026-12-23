@@ -2,7 +2,7 @@
  "slug": "akiu-no-taue-odori",
  "name": "Akiu no Taue Odori",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:27Z",
  "researched_at": "2026-12-15T06:55:54Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -189,17 +189,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Align in one or two straight rows facing the audience",
-     "Hold a fan or bell in the hand",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -221,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the row formation and posture",
-   "level": "1",
+   "goal": "the first steps of Akiu no Taue Odori",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the row formation and posture.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Akiu no Taue Odori.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A local elder from Akiu who emphasizes the connection between the physical labor of the ancestors and the grace of the dance."
      ],
      "on_screen": [
@@ -274,34 +272,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Align in one or two straight rows facing the audience",
-      "Step 2: Hold a fan or bell in the hand",
-      "Drill: Practice standing in a perfectly straight line with even spacing"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Perform rhythmic bending motions to simulate seedling transplantation",
-      "Step 4: Step in synchronization with the flute and drum beat",
-      "Drill: Maintain a slight forward lean consistent with agricultural labor"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -310,8 +306,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Hold the fan at a specific ritual angle"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -325,14 +320,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the arm and torso bending motions while seated in a chair, focusing on the fan and bell gestures. · For children: A 'follow the leader' game where children mimic the planting of imaginary seeds in a row."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm and torso bending motions while seated in a chair, focusing on the fan and bell gestures.",
-      "For children: A 'follow the leader' game where children mimic the planting of imaginary seeds in a row."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -357,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the row formation and posture.",
+      "You can now: the first steps of Akiu no Taue Odori.",
       "Originally performed at the Lunar New Year to pray for a good harvest, the dance now takes place during spring and autumn festivals.",
       "Next: Chapter 2."
      ],
@@ -372,16 +363,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Simulate the planting gesture",
-   "level": "2",
+   "goal": "the building the dance of Akiu no Taue Odori",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Simulate the planting gesture.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Akiu no Taue Odori.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A local elder from Akiu who emphasizes the connection between the physical labor of the ancestors and the grace of the dance."
      ],
      "on_screen": [
@@ -425,25 +416,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Execute hand gestures that mimic the rice-planting cycle",
-      "Drill: Practice the rhythmic bending motion from the waist"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Taue simulation: Movements designed to evoke the gestures of transplanting seedlings into a large rice field filled with water",
-      "Drill: Coordinate the hand reaching down with the beat of the drum"
+      "Taue simulation: Movements designed to evoke the gestures of transplanting seedlings into a large rice field filled with water"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -460,8 +450,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Synchronize the 'planting' movement with the person to the left and right"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -475,14 +464,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the arm and torso bending motions while seated in a chair, focusing on the fan and bell gestures. · For children: A 'follow the leader' game where children mimic the planting of imaginary seeds in a row."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm and torso bending motions while seated in a chair, focusing on the fan and bell gestures.",
-      "For children: A 'follow the leader' game where children mimic the planting of imaginary seeds in a row."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -507,7 +492,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Simulate the planting gesture.",
+      "You can now: the building the dance of Akiu no Taue Odori.",
       "The sources do not name individual historical figures, as the dance is maintained by the collective residents of the town of Akiu.",
       "Next: Chapter 3."
      ],
@@ -522,16 +507,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Integrate props and rhythm",
-   "level": "3",
+   "goal": "the dancing it fully of Akiu no Taue Odori",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Integrate props and rhythm.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Akiu no Taue Odori.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: A local elder from Akiu who emphasizes the connection between the physical labor of the ancestors and the grace of the dance."
      ],
      "on_screen": [
@@ -575,26 +560,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Step in synchronization with the flute and drum beat",
-      "Step 2: Execute hand gestures that mimic the rice-planting cycle",
-      "Drill: Incorporate bell ringing into the planting gestures"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Taue simulation: Movements designed to evoke the gestures of transplanting seedlings into a large rice field filled with water",
-      "Drill: Execute fan transitions between different segments of the repertoire"
+      "Taue simulation: Movements designed to evoke the gestures of transplanting seedlings into a large rice field filled with water"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -611,8 +594,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintain the formation while moving through the six to ten different dance sequences"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -626,14 +608,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the arm and torso bending motions while seated in a chair, focusing on the fan and bell gestures. · For children: A 'follow the leader' game where children mimic the planting of imaginary seeds in a row."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm and torso bending motions while seated in a chair, focusing on the fan and bell gestures.",
-      "For children: A 'follow the leader' game where children mimic the planting of imaginary seeds in a row."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -658,7 +636,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Integrate props and rhythm.",
+      "You can now: the dancing it fully of Akiu no Taue Odori.",
       "Akiu no Taue Odori is a specific subclass of 'taue odori' (rice-planting dances), a broader category of Japanese folk performance related to agricultural rituals.",
       "You know the dance. Go and dance it with people."
      ],
@@ -820,6 +798,7 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "two or more connections",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -831,6 +810,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "ff4efe7c31b0a10aa6730238a781fc2e712e09dd4b3e4b2b8eb9379d3fccb98c",
+ "input_fingerprint": "b791358e1f8337ecc9dc21494ee0ec6733135cca92732b92f2121a1669ad8a91",
  "hero_checked": "pass"
 }

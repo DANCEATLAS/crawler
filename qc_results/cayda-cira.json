@@ -1,6 +1,6 @@
 {
  "slug": "cayda-cira",
- "qc_at": "2026-11-02T14:49:11Z",
+ "qc_at": "2026-12-23T03:52:03Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=[]"
+   "detail": "sacred=False cues=[] read=open"
   }
  ],
  "judge": {
@@ -107,6 +107,7 @@
  "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "citations",
   "profile_long_len",

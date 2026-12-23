@@ -2,7 +2,7 @@
  "slug": "yapong-dance",
  "name": "Yapong dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-23T03:53:30Z",
  "researched_at": "2026-11-21T18:25:19Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -184,17 +184,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Dynamic walking steps to the rhythm of the rebana",
-     "Swaying movements reflecting the 'ya-ya-ya' vocalizations",
-     "Count it: 5-6-7-8.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -216,16 +214,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic rhythm",
-   "level": "1",
+   "goal": "the first steps of Yapong dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic rhythm.",
-      "Level: 1. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Yapong dance.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A vibrant cultural historian from Jakarta"
      ],
      "on_screen": [
@@ -269,34 +267,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Dynamic walking steps to the rhythm of the rebana",
-      "Step 2: Swaying movements reflecting the 'ya-ya-ya' vocalizations",
-      "Drill: Clapping the 'ya-ya-ya pong-pong-pong' pattern"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Hand gestures coordinated with the 'pong' percussion strikes",
-      "Step 4: Formation changes typical of mass performance",
-      "Drill: Walking in time with the rebana beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -321,14 +317,10 @@
       "Teachers of this dance warn against: lengan jatuh (arms dropping)"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the 'toka-toka' sash movements and hand gestures while seated. · For children: A 'follow the leader' game based on the 'ya-ya-ya' vocal cues."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the 'toka-toka' sash movements and hand gestures while seated.",
-      "For children: A 'follow the leader' game based on the 'ya-ya-ya' vocal cues."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -350,7 +342,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic rhythm.",
+      "You can now: the first steps of Yapong dance.",
       "Originally part of a ballet about Prince Jayakarta, it now depicts the association of young people.",
       "Next: Chapter 2."
      ],
@@ -418,25 +410,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Dynamic walking steps to the rhythm of the rebana",
-      "Step 2: Swaying movements reflecting the 'ya-ya-ya' vocalizations"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Hand gestures coordinated with the 'pong' percussion strikes",
-      "Step 4: Formation changes typical of mass performance",
       "Yapong Step: A movement synchronized with the 'ya-pong' rhythmic sound"
      ],
      "on_screen": [
@@ -470,14 +460,10 @@
       "Teachers of this dance warn against: lengan jatuh (arms dropping)"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the 'toka-toka' sash movements and hand gestures while seated. · For children: A 'follow the leader' game based on the 'ya-ya-ya' vocal cues."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the 'toka-toka' sash movements and hand gestures while seated.",
-      "For children: A 'follow the leader' game based on the 'ya-ya-ya' vocal cues."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -567,17 +553,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Hand gestures coordinated with the 'pong' percussion strikes",
-      "Step 2: Formation changes typical of mass performance"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -617,14 +603,10 @@
       "Teachers of this dance warn against: lengan jatuh (arms dropping)"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the 'toka-toka' sash movements and hand gestures while seated. · For children: A 'follow the leader' game based on the 'ya-ya-ya' vocal cues."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the 'toka-toka' sash movements and hand gestures while seated.",
-      "For children: A 'follow the leader' game based on the 'ya-ya-ya' vocal cues."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -898,7 +880,8 @@
   "a verified recording to listen to",
   "licensed reference footage",
   "posture, arms and hands",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Yapong_dance",
@@ -907,6 +890,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "68e456a2e37ddd91d145705bf4dbd6ed624452da3e3e322d47a0dc45d1f6df3c",
+ "input_fingerprint": "6b8d20129bb9dabdf9e77107dfaef4cdcccdb0dbf2629854d867b19b2a2af441",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "country-dance",
  "name": "Country dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-18T20:49:49Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -186,17 +186,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Circle Left: A group of dancers join hands and move in a circle.",
-     "Progression: Dancers move to a new position in the set to meet a new partner.",
-     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -218,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Understand set formation",
-   "level": "Beginner",
+   "goal": "the first steps of Country dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Understand set formation.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Country dance.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A knowledgeable dance historian or experienced caller."
      ],
      "on_screen": [
@@ -268,33 +266,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Circle Left: A group of dancers join hands and move in a circle.",
-      "Step 2: Progression: Dancers move to a new position in the set to meet a new partner.",
-      "Drill: Forming a longways line"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Figure execution: Following the caller's instructions to trace a pattern on the floor.",
-      "Drill: Joining hands for a circle"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -303,8 +300,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Walking through a basic progression"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -346,7 +342,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Understand set formation.",
+      "You can now: the first steps of Country dance.",
       "Country dance is intended for general social participation.",
       "Next: Chapter 2."
      ],
@@ -411,24 +407,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Circle Left: A group of dancers join hands and move in a circle.",
-      "Step 2: Progression: Dancers move to a new position in the set to meet a new partner."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Figure execution: Following the caller's instructions to trace a pattern on the floor.",
       "Circle Left: Dancers join hands and move in a circular path.",
       "Strip the Willow: A complex figure that requires specific instruction."
      ],
@@ -554,17 +549,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Progression: Dancers move to a new position in the set to meet a new partner.",
-      "Step 2: Figure execution: Following the caller's instructions to trace a pattern on the floor."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -847,6 +842,7 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -858,6 +854,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "7a0ffac4cb53963f61075f85eda8f0c60397e18c2ec68aaeb0f620eb2829098e",
+ "input_fingerprint": "cf76e8d92cdcb12ba196fee2e2512e75023981e042ebee05fd9c6d9e05ef9aa5",
  "hero_checked": "pass"
 }

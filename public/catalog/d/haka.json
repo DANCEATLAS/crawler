@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "haka",
  "name": "Haka",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "NZ"
@@ -224,9 +224,7 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -251,6 +249,18 @@
    "notable_figures": "Te Rauparaha (1760s–1849), the Ngāti Toa chief who composed 'Ka Mate'; Tāne-rore, the mythological progenitor; Hana-Rawhiti Maipi-Clarke, who led a haka in Parliament in 2024.",
    "regional_variants": "Variants include the peruperu (war dance with weapons), tūtū ngārahu (with sideways jumping), whakatū waewae (no jumping), and manawa wera (ceremonial, associated with death). Regional tribes like Ngāi Tahu use the 'Tahu Pōtiki' haka.",
    "lineage": "Derived from Proto-Polynesian 'saka'. It shares linguistic and cultural roots with the Samoan saʻa, Hawaiian haʻa, and Rarotongan ʻaka."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Stand in a wide, stable stance with knees bent (parua).",
+    "Wiri: Tremble the hands rapidly to represent the shimmering summer air.",
+    "Pāpaki: Slap the hands against the thighs and chest in a sharp, rhythmic pulse.",
+    "Takahi: Stamp the right foot (or both) rhythmically against the ground.",
+    "Pūkana: Open the eyes wide, showing the whites to express intensity."
+   ],
+   "rhythm": "Aggressive, syncopated 4/4 pulse driven by foot stamps and vocal accents.",
+   "formation": "Kapa (rows or ranks) facing the audience or opponent.",
+   "level_notes": "Beginners focus on the 'wiri' (hand trembling) and 'takahi' (foot stamping) while maintaining a low center of gravity."
   },
   "claims": [
    {
@@ -406,6 +416,32 @@
    ],
    "sound_description": "A percussive wall of sound created by deep-chested vocal chants, sharp hand-to-thigh slaps, and the resonant thud of collective foot stamping."
   },
+  "movement_profile": {
+   "posture": "Low, wide stance with knees deeply bent; torso slightly forward but chest expanded.",
+   "footwork": "Vigorous rhythmic stamping (takahi). In the peruperu variant, high jumps with legs tucked under the body.",
+   "arms_and_hands": "Trembling hands (wiri); rhythmic slapping of the chest and thighs; arms often extended in defiance.",
+   "hips_and_torso": "Hips follow the rhythm of the leg movements; torso is used to project vocal power.",
+   "formation_and_space": "Performers stand in ranks (kapa), usually in a stationary block, though some variants involve sideways jumping.",
+   "partnering": "None; performed as a synchronized collective.",
+   "tempo_feel": "Powerful and driving, emphasizing the weight of the body against the earth.",
+   "signature_moves": [
+    {
+     "name": "Pūkana",
+     "description": "Facial expression involving widening the eyes to show the whites."
+    },
+    {
+     "name": "Whetero",
+     "description": "Protruding the tongue (men only) as a sign of defiance."
+    },
+    {
+     "name": "Wiri",
+     "description": "Rapid quivering of the hands representing the shimmering heat of Tāne-rore."
+    }
+   ],
+   "levels_and_jumps": "Mostly low level; peruperu involves high vertical jumps where both feet leave the ground simultaneously.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid 'parodying' gestures or performing the whetero (tongue protrusion) if female; avoid lack of facial intensity as the face is central to the message."
+  },
   "episode_brief": {
    "title_hook": "The Dance of the Sun's Son",
    "logline": "Discover how a shimmering heatwave on a summer day became the world's most fearsome and respected display of collective identity.",
@@ -417,12 +453,42 @@
     "The All Blacks in the tunnel: the psychological weight of the pre-match ritual.",
     "Haka as protest: the 2024 performance inside the New Zealand Parliament."
    ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "The Foundation of Mana",
+     "drills": [
+      "The Parua: Finding the wide, low-center-of-gravity stance.",
+      "The Wiri: Mastering the rapid trembling of the hands.",
+      "The Takahi: Rhythmic right-foot stamping in 4/4 time."
+     ]
+    },
+    {
+     "level": "2",
+     "goal": "The Body as Instrument",
+     "drills": [
+      "Chest and thigh slapping (pāpaki) in sync with the stamp.",
+      "Coordinating the 'Ka Mate' chant with physical accents.",
+      "Breath control: Projecting the voice from the diaphragm."
+     ]
+    },
+    {
+     "level": "3",
+     "goal": "The Spirit of the Face",
+     "drills": [
+      "Pūkana: Eye widening without losing focus.",
+      "Whetero (for men): Controlled tongue protrusion.",
+      "Full sequence: Combining chant, percussion, and facial intensity."
+     ]
+    }
+   ],
    "visual_motifs": [
     "Heat haze rising from the ground",
     "The whites of the eyes (pūkana) in close-up",
     "Dust rising from a collective foot stamp",
     "The piupiu flax skirt swaying"
    ],
+   "instructor_persona": "A respected Kaumātua (elder) or Kapa Haka champion who emphasizes that the power comes from the 'ihi' (essential force) within.",
    "music_cue": "A lone leader's high-pitched call followed by a thunderous collective 'Ka Mate!'"
   },
   "connections": [
@@ -445,6 +511,29 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the wiri (hand trembling) and pāpaki (thigh slapping) while seated in a firm chair.",
+    "standing_version": "Maintain a narrower stance; use a chair for balance during the takahi (stamping).",
+    "tempo_and_range": "Reduce the force of the stamps to protect joints; focus on vocal and hand expression.",
+    "counts": "Standard 4/4 counts.",
+    "avoid": [
+     "Jumping",
+     "Deep squats",
+     "Rapid neck movements"
+    ]
+   },
+   "children": {
+    "game_version": "The 'Tāne-rore' game: children must 'shimmer' their hands whenever the 'sun' (teacher) looks at them.",
+    "duration_minutes": "5",
+    "counts": "Simple 1-2-3-4 stamping patterns.",
+    "avoid": [
+     "Aggressive physical contact",
+     "Inappropriate use of the whetero"
+    ]
+   },
+   "derived": true
+  },
   "footage": [
    {
     "title": "File:New zealand maori haka at karara mine site in western australia.webm",
@@ -512,19 +601,77 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "performances": [
+  {
+   "youtube_id": "lt6GRghrmaU",
+   "url": "https://www.youtube.com/watch?v=lt6GRghrmaU",
+   "analysed_on": "2026-11-27",
+   "observation": {
+    "setting": "Large assembly hall or chapel with wooden benches, arched wooden ceiling, and elevated stage at the front, filled with people in school uniform.",
+    "dancers": "Large group of young men and boys in uniform, filling the hall.",
+    "formation_and_space": "Participants stand in rows between and in front of wooden benches, facing the front stage.",
+    "posture": "Upright torso with knees bent into a low, wide stance, weight lowered.",
+    "footwork": "Stamping feet on the floor in rhythm with the chanting and chest/thigh slaps.",
+    "arms_and_hands": "Arms swing, punch, slap thighs and chest, and make strong gestures with open palms or fists.",
+    "hips_and_torso": "Torso bounces with knee bends; occasional leans and sharp posture shifts.",
+    "partnering": "None",
+    "levels_jumps_turns": "Low level stance with bent knees; no jumps or turns visible.",
+    "costume_and_props": "Grey shirts, shorts, dark sweaters, blazers, and ties (school uniform).",
+    "cannot_infer": "Exact foot placement and individual weight shifts are obscured by the crowded benches and low camera angle.",
+    "music_heard": {
+     "instruments": [],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 15,
+      "end_s": 22,
+      "what": "Dancers chant loudly while rapidly slapping their thighs and chest with open hands in unison."
+     },
+     {
+      "start_s": 29,
+      "end_s": 38,
+      "what": "Dancers thrust their arms upward and outward with wide eyes and extended tongues while shouting."
+     },
+     {
+      "start_s": 46,
+      "end_s": 54,
+      "what": "Dancers punch forward with clenched fists while maintaining a deep knee bend and aggressive facial expressions."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
+  "status": "complete",
+  "chapters": 3,
+  "scenes": 37,
   "gaps": 0,
-  "runtime_min": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/haka.json"
  },
- "fingerprint": "80156646732e2998",
- "updated": "2026-12-22"
+ "fingerprint": "4c2910001e828dfd",
+ "updated": "2026-12-23"
 }

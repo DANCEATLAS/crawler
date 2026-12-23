@@ -2,13 +2,13 @@
  "slug": "hoodening",
  "name": "Hoodening",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-04T18:47:26Z",
  "qc_score": 9.85,
- "status": "withheld-chapters",
+ "status": "draft",
  "release_status": "not_validated",
- "sacred": true,
- "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "sacred": false,
+ "chapters_note": null,
  "formula": {
   "episode_1": [
    "hook",
@@ -180,15 +180,19 @@
    },
    {
     "code": "first_step",
-    "title": "A respectful note",
-    "duration_s": 30,
+    "title": "Try one step",
+    "duration_s": 60,
     "narration": [
-     "Hoodening is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
+     "Before we go, one step. Processional walking step in team formation",
+     "Prancing step by horse carrier while snapping jaw with string",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
-     "Calm wide shot, no demonstration"
+     "Instructor, front view, slow",
+     "Count on screen"
     ],
-    "music": "underscore"
+    "music": "lesson_slow"
    },
    {
     "code": "close",
@@ -204,9 +208,458 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 525
+  "runtime_s": 555
  },
- "chapters": [],
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Understand character roles and prop mechanics",
+   "level": "Orientation",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Understand character roles and prop mechanics.",
+      "Level: Orientation. Difficulty of the dance overall: beginner.",
+      "Your instructor: A traditional English folklore historian and mummer guiding viewers through regional masking customs."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Bent over for the horse bearer beneath a dark cloth; upright comic drama posture for character actors",
+      "Horse bearer operates four-foot pole and jaw string; Driver holds whip and bridle; Mollie holds broom",
+      "Dynamic bending and swaying under heavy cloth to give life to the wooden head"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Processional walking step in team formation",
+      "Step 2: Prancing step by horse carrier while snapping jaw with string",
+      "Footwork from the sources: prancing and stepping",
+      "Drill: Operating a hinged wooden jaw with cord control"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Mounting step by the Jockey attempting to climb the horse pole",
+      "Step 4: Sweeping and chasing step by the Mollie using a broom",
+      "Drill: Walking with a four-foot pole under draped cloth"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid modern theatrical exaggerations that obscure the specific character roles recorded in Kentish parish accounts."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Participants operate small hand-held jaw snapping props and ring hand-bells while seated. · For children: A door-visiting game where children take turns operating cardboard horse heads and sweeping floors."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Participants operate small hand-held jaw snapping props and ring hand-bells while seated.",
+      "For children: A door-visiting game where children take turns operating cardboard horse heads and sweeping floors."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Understand character roles and prop mechanics.",
+      "Traditionally performed at Midwinter and specifically on Christmas Eve, hoodening served as a seasonal door-visiting custom (wassailing or luck-visiting) carried out by horse-hands and agricultural labourers to solicit seasonal gifts, food, beer, or cash from wealthier neighbours and local tradesmen.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Hoodening",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Hoodening.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
+      "Your instructor: A traditional English folklore historian and mummer guiding viewers through regional masking customs."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Bent over for the horse bearer beneath a dark cloth; upright comic drama posture for character actors",
+      "Horse bearer operates four-foot pole and jaw string; Driver holds whip and bridle; Mollie holds broom",
+      "Dynamic bending and swaying under heavy cloth to give life to the wooden head"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Processional walking step in team formation",
+      "Step 2: Prancing step by horse carrier while snapping jaw with string"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Mounting step by the Jockey attempting to climb the horse pole",
+      "Step 4: Sweeping and chasing step by the Mollie using a broom",
+      "Jaw Snapping: Pulling an attached cord to slam the wooden hinged jaw shut with a loud clatter",
+      "Broom Sweeping: Mollie sweeping the floor while playfully chasing girls or onlookers"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid modern theatrical exaggerations that obscure the specific character roles recorded in Kentish parish accounts."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Participants operate small hand-held jaw snapping props and ring hand-bells while seated. · For children: A door-visiting game where children take turns operating cardboard horse heads and sweeping floors."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Participants operate small hand-held jaw snapping props and ring hand-bells while seated.",
+      "For children: A door-visiting game where children take turns operating cardboard horse heads and sweeping floors."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Door-to-door processional entry expanding into living rooms or pub interiors"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Hoodening.",
+      "Key historical figures in the documentation of the custom include Samuel Pegge, who made the earliest written record (1731–1751); Percy Maylam, who published the foundational study The Hooden Horse in 1909; and John Brazier of Lower Hardres, who led one of the last traditional nineteenth-century troupes until 1892.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Hoodening",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Hoodening.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: A traditional English folklore historian and mummer guiding viewers through regional masking customs."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Bent over for the horse bearer beneath a dark cloth; upright comic drama posture for character actors",
+      "Horse bearer operates four-foot pole and jaw string; Driver holds whip and bridle; Mollie holds broom",
+      "Dynamic bending and swaying under heavy cloth to give life to the wooden head"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Mounting step by the Jockey attempting to climb the horse pole",
+      "Step 2: Sweeping and chasing step by the Mollie using a broom"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Jaw Snapping: Pulling an attached cord to slam the wooden hinged jaw shut with a loud clatter",
+      "Broom Sweeping: Mollie sweeping the floor while playfully chasing girls or onlookers"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid modern theatrical exaggerations that obscure the specific character roles recorded in Kentish parish accounts."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Participants operate small hand-held jaw snapping props and ring hand-bells while seated. · For children: A door-visiting game where children take turns operating cardboard horse heads and sweeping floors."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Participants operate small hand-held jaw snapping props and ring hand-bells while seated.",
+      "For children: A door-visiting game where children take turns operating cardboard horse heads and sweeping floors."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Door-to-door processional entry expanding into living rooms or pub interiors"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Hoodening.",
+      "Part of the broader British hooded animal family of customs originating alongside sixteenth- and seventeenth-century hobby horse crazes; documented continuously in East Kent from the mid-eighteenth century; declared largely extinct after World War I; revived during the mid-twentieth century as part of modern English folk and Morris revivals.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -265,9 +718,9 @@
    "title": "hoodening 2008"
   },
   "wardrobe": {
-   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
-   "dress_the_narrator": false,
-   "restricted_attire": true,
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
    "from_sources": "The defining physical prop is the hooden horse, traditionally carved from wood with a hinged lower jaw connected to a cord, affixed to a pole approximately four feet in length. The carrier is draped beneath a dark cloth or sackcloth. Other team members wear grotesque or character costume: the Mollie wears female garments and carries a broom, while the Waggoner or Groom carries a whip and bridle. Historically performed door-to-door in East Kent towns and rural parishes at Christmas time, performances took place in village streets, private houses, and public houses.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3AHooden_Horses_at_the_Clock_Tower_%28geograph_5502334%29.jpg",
@@ -400,6 +853,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "2f1c47b35e2842f21abcc0ea31e3161350bac665802dcfc4fdf7acccf1a2d2b4",
+ "input_fingerprint": "3bbf26ea5d5547daee1df6b00a5f9be58dd6918892459143b0b4291405f72fa5",
  "hero_checked": "pass"
 }

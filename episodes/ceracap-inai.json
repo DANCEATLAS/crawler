@@ -2,7 +2,7 @@
  "slug": "ceracap-inai",
  "name": "Ceracap Inai",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-21T18:25:38Z",
  "qc_score": 9.35,
  "status": "draft",
@@ -186,17 +186,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Enter the performance space carrying lit candles and golden flowers",
-     "Perform the 'worship duli' gesture of homage toward the guests of honor",
-     "Count it: 1-2-3-4-5-6-7-8.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -218,15 +216,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Mastering the humble posture",
-   "level": "beginner",
+   "goal": "the first steps of Ceracap Inai",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Mastering the humble posture.",
+      "Chapter 1 — First steps. Today: the first steps of Ceracap Inai.",
       "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A graceful cultural guardian from Muar who emphasizes the spiritual weight of every gesture."
      ],
@@ -270,34 +268,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Enter the performance space carrying lit candles and golden flowers",
-      "Step 2: Perform the 'worship duli' gesture of homage toward the guests of honor",
-      "Drill: Practice the 'worship duli' hand gesture"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Execute slow, rhythmic steps while maintaining the balance of the candles",
-      "Step 4: Form a line or circle depending on the number of dancers (5-8)",
-      "Drill: Walking in a straight line with a level head"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -322,14 +318,10 @@
       "Avoid sudden movements that could extinguish the candles or drop the golden flowers."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'worship duli' gestures and arm movements with golden flowers while seated. · For children: A 'statue' game where children must freeze in a 'worship' pose without dropping a paper flower."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'worship duli' gestures and arm movements with golden flowers while seated.",
-      "For children: A 'statue' game where children must freeze in a 'worship' pose without dropping a paper flower."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -351,7 +343,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Mastering the humble posture.",
+      "You can now: the first steps of Ceracap Inai.",
       "Originally a dance of royal homage, it now symbolizes happiness and well-being.",
       "Next: Chapter 2."
      ],
@@ -366,15 +358,15 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Prop management",
-   "level": "intermediate",
+   "goal": "the building the dance of Ceracap Inai",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Prop management.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Ceracap Inai.",
       "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A graceful cultural guardian from Muar who emphasizes the spiritual weight of every gesture."
      ],
@@ -418,25 +410,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Conclude with a gesture of humility and retreat",
-      "Drill: Balancing unlit candles on palms while walking"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Worship Duli: A gesture of homage and forgiveness directed toward royalty or the wedding couple.",
-      "Drill: Coordinating arm movements with the 'Golden Flowers'"
+      "Worship Duli: A gesture of homage and forgiveness directed toward royalty or the wedding couple."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -469,14 +460,10 @@
       "Avoid sudden movements that could extinguish the candles or drop the golden flowers."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'worship duli' gestures and arm movements with golden flowers while seated. · For children: A 'statue' game where children must freeze in a 'worship' pose without dropping a paper flower."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'worship duli' gestures and arm movements with golden flowers while seated.",
-      "For children: A 'statue' game where children must freeze in a 'worship' pose without dropping a paper flower."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -498,7 +485,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Prop management.",
+      "You can now: the building the dance of Ceracap Inai.",
       "The community of Kampung Baru Lenga, Batu 28, in the Muar District of Johor is noted as the primary practitioners and keepers of this specific dance tradition.",
       "Next: Chapter 3."
      ],
@@ -513,15 +500,15 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Performance with fire",
-   "level": "advanced",
+   "goal": "the dancing it fully of Ceracap Inai",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Performance with fire.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Ceracap Inai.",
       "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: A graceful cultural guardian from Muar who emphasizes the spiritual weight of every gesture."
      ],
@@ -565,26 +552,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a line or circle depending on the number of dancers (5-8)",
-      "Step 2: Conclude with a gesture of humility and retreat",
-      "Drill: Full choreography with lit candles"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Worship Duli: A gesture of homage and forgiveness directed toward royalty or the wedding couple.",
-      "Drill: Maintaining formation in a group of 5-8"
+      "Worship Duli: A gesture of homage and forgiveness directed toward royalty or the wedding couple."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -617,14 +602,10 @@
       "Avoid sudden movements that could extinguish the candles or drop the golden flowers."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'worship duli' gestures and arm movements with golden flowers while seated. · For children: A 'statue' game where children must freeze in a 'worship' pose without dropping a paper flower."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'worship duli' gestures and arm movements with golden flowers while seated.",
-      "For children: A 'statue' game where children must freeze in a 'worship' pose without dropping a paper flower."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -646,7 +627,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Performance with fire.",
+      "You can now: the dancing it fully of Ceracap Inai.",
       "Traces back to the 16th-century Malacca Sultanate court and has been preserved as a folk dance in the Johor region.",
       "You know the dance. Go and dance it with people."
      ],
@@ -827,7 +808,8 @@
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Ceracap_Inai_(dance)",
@@ -836,6 +818,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "0ce61935296dfe355de3f1613493dc54cf1b91c9947322bb9ae70e9a4d84c16b",
+ "input_fingerprint": "3899f283e2a93ae4223d3c67cfa7d27bf910031748473336323b33bcac97accb",
  "hero_checked": "pass"
 }

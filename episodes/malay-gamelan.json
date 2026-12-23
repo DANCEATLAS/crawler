@@ -2,7 +2,7 @@
  "slug": "malay-gamelan",
  "name": "Malay gamelan",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-11-26T19:27:50Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -189,17 +189,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Controlled walking with slight knee flexion",
-     "Synchronized head movements following the gong strikes",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -221,15 +219,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic courtly posture",
-   "level": "beginner",
+   "goal": "the first steps of Malay gamelan",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic courtly posture.",
+      "Chapter 1 — First steps. Today: the first steps of Malay gamelan.",
       "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: A senior cultural guardian or 'Adiguru' who emphasizes the spiritual and courtly discipline of the dance."
      ],
@@ -275,33 +273,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Controlled walking with slight knee flexion",
-      "Step 2: Synchronized head movements following the gong strikes",
-      "Drill: Standing with slight knee bend and upright spine"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Prop manipulation (fans or scarves) for specific repertoire pieces",
-      "Drill: Slow, controlled walking to the beat of the gong"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -310,8 +307,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Basic hand placement at waist level"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -327,14 +323,10 @@
       "Avoid excessive or jerky movements; maintain the 'halus' (refined) court aesthetic"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the upper body and hand gestures while seated in a sturdy chair. · For children: A 'follow the leader' game where children mimic the 'bird' movements of the Timang Burung dance."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the upper body and hand gestures while seated in a sturdy chair.",
-      "For children: A 'follow the leader' game where children mimic the 'bird' movements of the Timang Burung dance."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -356,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic courtly posture.",
+      "You can now: the first steps of Malay gamelan.",
       "Historically, Malay gamelan was a private court entertainment performed for royal weddings, receptions, and installations.",
       "Next: Chapter 2."
      ],
@@ -425,24 +417,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Controlled walking with slight knee flexion",
-      "Step 2: Synchronized head movements following the gong strikes"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Prop manipulation (fans or scarves) for specific repertoire pieces",
       "Timang Burung: A central dance piece involving movements mimicking or themed around a bird",
       "Topeng: A masked dance piece within the repertoire"
      ],
@@ -477,14 +468,10 @@
       "Avoid excessive or jerky movements; maintain the 'halus' (refined) court aesthetic"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the upper body and hand gestures while seated in a sturdy chair. · For children: A 'follow the leader' game where children mimic the 'bird' movements of the Timang Burung dance."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the upper body and hand gestures while seated in a sturdy chair.",
-      "For children: A 'follow the leader' game where children mimic the 'bird' movements of the Timang Burung dance."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -575,17 +562,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Synchronized head movements following the gong strikes",
-      "Step 2: Prop manipulation (fans or scarves) for specific repertoire pieces"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -626,14 +613,10 @@
       "Avoid excessive or jerky movements; maintain the 'halus' (refined) court aesthetic"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the upper body and hand gestures while seated in a sturdy chair. · For children: A 'follow the leader' game where children mimic the 'bird' movements of the Timang Burung dance."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the upper body and hand gestures while seated in a sturdy chair.",
-      "For children: A 'follow the leader' game where children mimic the 'bird' movements of the Timang Burung dance."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -876,7 +859,8 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "licensed reference footage"
+  "licensed reference footage",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Malay_gamelan",
@@ -885,6 +869,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "ad4531eb9665166b7b1dd7e4ea574f2eb78f846c55b3e25515585cc098bae777",
+ "input_fingerprint": "116ff926cb5981902f23a0d351caed13245536fa9ddf3d94b079da21b8be52c7",
  "hero_checked": "pass"
 }

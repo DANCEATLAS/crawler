@@ -1,6 +1,6 @@
 # Taranto — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.55 · 7/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.55 · 7/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; teaching steps written out; what to avoid / common mistakes
 

@@ -2,7 +2,7 @@
  "slug": "er-ren-zhuan",
  "name": "Er ren zhuan",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-21T17:29:34Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -185,17 +185,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Walking while singing and maintaining duo spatial orientation.",
-     "Twirling square red handkerchiefs in continuous rotation.",
-     "Count it: 1-2-3-go.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -217,16 +215,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master basic prop manipulation.",
-   "level": "Beginner",
+   "goal": "the first steps of Er ren zhuan",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master basic prop manipulation..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Er ren zhuan.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: An energetic Northeastern Chinese folk performer skilled in prop twirling and quyi comedy timing."
      ],
      "on_screen": [
@@ -269,33 +267,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Walking while singing and maintaining duo spatial orientation.",
-      "Step 2: Twirling square red handkerchiefs in continuous rotation.",
-      "Drill: Handkerchief wrist-rotation practice."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-go",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Opening, snapping, and manipulating folding fans in synchronization with comedic dialogue.",
-      "Drill: Basic fan opening and closing dynamic."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-go",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -345,7 +342,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master basic prop manipulation..",
+      "You can now: the first steps of Er ren zhuan.",
       "Originally created as off-season entertainment by farmers, Er ren zhuan serves as a community storytelling and comedic performance art closely tied to daily rural life in Northeast China.",
       "Next: Chapter 2."
      ],
@@ -412,24 +409,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Walking while singing and maintaining duo spatial orientation.",
-      "Step 2: Twirling square red handkerchiefs in continuous rotation."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-go",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Opening, snapping, and manipulating folding fans in synchronization with comedic dialogue.",
       "Handkerchief twirling: Continuous rotation and manipulation of a square red handkerchief while singing or speaking.",
       "Fan twirling: Manipulating and spinning folding fans during character transitions."
      ],
@@ -556,17 +552,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Twirling square red handkerchiefs in continuous rotation.",
-      "Step 2: Opening, snapping, and manipulating folding fans in synchronization with comedic dialogue."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-go",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -806,7 +802,8 @@
   "meter",
   "a verified recording to listen to",
   "licensed reference footage",
-  "the how-it-is-danced section"
+  "the how-it-is-danced section",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Errenzhuan",
@@ -816,6 +813,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "f1ae5a7e17ac98c4ffbde3f80c3b3785672dc5f7af4b316a608e090db353d699",
+ "input_fingerprint": "27855cc04f57a811e9b7e88636964f6725b648b46b885f3f8bbc12e10e846398",
  "hero_checked": "pass"
 }

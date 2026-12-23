@@ -2,7 +2,7 @@
  "slug": "bon-odori-japan",
  "name": "Bon Odori",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-19T16:46:03Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -186,17 +186,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Line up in a circle or line facing the central yagura scaffolding",
-     "Step rhythmically in unison with the group moving around the perimeter",
-     "Count it: rhythm.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -218,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Join the circle and move in unison",
-   "level": "Beginner",
+   "goal": "the first steps of Bon Odori",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Join the circle and move in unison.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Bon Odori.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A welcoming community leader who emphasizes shared joy, inclusivity, and cultural remembrance."
      ],
      "on_screen": [
@@ -269,33 +267,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Line up in a circle or line facing the central yagura scaffolding",
-      "Step 2: Step rhythmically in unison with the group moving around the perimeter",
-      "Drill: Find your place in the circle around the imaginary yagura"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "rhythm",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Execute regional hand and arm gestures, such as mining or harvesting motions",
-      "Drill: Practice rhythmic stepping in time with the group"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "rhythm",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -304,8 +301,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Learn basic arm motions using a tenugui towel"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -347,7 +343,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Join the circle and move in unison.",
+      "You can now: the first steps of Bon Odori.",
       "Observed annually for three days during the summer, Obon serves as a family reunion holiday to welcome, honor, and eventually send off ancestral spirits using guiding fires and floating lanterns.",
       "Next: Chapter 2."
      ],
@@ -413,24 +409,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Line up in a circle or line facing the central yagura scaffolding",
-      "Step 2: Step rhythmically in unison with the group moving around the perimeter"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "rhythm",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Execute regional hand and arm gestures, such as mining or harvesting motions",
       "Tankō Bushi mining gestures: mimics the movements of coal miners such as digging, cart pushing, and lantern hanging"
      ],
      "on_screen": [
@@ -556,17 +551,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Step rhythmically in unison with the group moving around the perimeter",
-      "Step 2: Execute regional hand and arm gestures, such as mining or harvesting motions"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "rhythm",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -943,6 +938,7 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -954,6 +950,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "1dea601b42b840d2dfb44b41af2119524541800af809494db1532009b6c420b6",
+ "input_fingerprint": "8dde95ebb2350e0be2eb4e051c83c594c1048d18abab858ac3e807041b966344",
  "hero_checked": "pass"
 }

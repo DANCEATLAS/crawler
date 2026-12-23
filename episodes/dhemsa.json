@@ -2,7 +2,7 @@
  "slug": "dhemsa",
  "name": "Dhemsa",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-22T17:31:55Z",
  "qc_score": 8.95,
  "status": "draft",
@@ -184,17 +184,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Interlock arms by holding adjacent dancers by the shoulder and waist",
-     "Step in group synchronization following the lead beat of the dhol, tamak', changu, and mahuri",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -216,16 +214,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Establish group interlock position",
-   "level": "Level 1",
+   "goal": "the first steps of Dhemsa",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Establish group interlock position.",
-      "Level: Level 1. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Dhemsa.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A respectful, grounded documentary host focused on collective movement mechanics and indigenous instrumental music."
      ],
      "on_screen": [
@@ -269,26 +267,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Interlock arms by holding adjacent dancers by the shoulder and waist",
-      "Step 2: Step in group synchronization following the lead beat of the dhol, tamak', changu, and mahuri",
-      "Drill: Stand side-by-side in a line and place right hand on adjacent dancer's waist and left hand on shoulder"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Practice walking in sync while maintaining shoulder and waist contact without breaking grip"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -347,7 +342,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Establish group interlock position.",
+      "You can now: the first steps of Dhemsa.",
       "Dhemsa is generally performed late at night during annual community ceremonies including Chait Parab and Pus Puni (also referred to as Pus Parab).",
       "Next: Chapter 2."
      ],
@@ -362,16 +357,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Synchronize movement with percussion cues",
-   "level": "Level 2",
+   "goal": "the building the dance of Dhemsa",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Synchronize movement with percussion cues.",
-      "Level: Level 2. Difficulty of the dance overall: beginner.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Dhemsa.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
       "Your instructor: A respectful, grounded documentary host focused on collective movement mechanics and indigenous instrumental music."
      ],
      "on_screen": [
@@ -415,163 +410,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Interlock arms by holding adjacent dancers by the shoulder and waist",
-      "Step 2: Step in group synchronization following the lead beat of the dhol, tamak', changu, and mahuri",
-      "Drill: Step in group formation to the steady beat of the dhol and changu drums"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Shoulder-Waist Hold: Dancers interlock by holding adjacent participants firmly by the shoulder and waist while stepping to the drum rhythm.",
-      "Drill: Maintain uniform group spatial distance during line movement"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Breaking the continuous group grip at the shoulder and waist during movement"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction"
-     ],
-     "music": "silence",
-     "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice. Formation: Group lines or circular formations moving in connected contact"
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Synchronize movement with percussion cues.",
-      "The sources note musical roles such as the Mohuria (the mahuri player) and cultural performance groups including the Gondwana Jangom Dhemsa Rela Nrutya Dal and artists of the Gond Tribe.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "Full group performance simulation",
-   "level": "Level 3",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: Full group performance simulation.",
-      "Level: Level 3. Difficulty of the dance overall: beginner.",
-      "Your instructor: A respectful, grounded documentary host focused on collective movement mechanics and indigenous instrumental music."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Upright group posture with arms interlocked at the shoulder and waist of neighbouring dancers",
-      "Arms reaching across adjacent dancers to grip the shoulder and waist"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Rhythm pattern: Rhythmic drum patterns played on dhol, tamak', and changu following the mahuri lead line.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
+     "repetitions": 3,
      "needs": [
-      "tempo",
-      "meter"
+      "teaching steps"
      ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Interlock arms by holding adjacent dancers by the shoulder and waist",
-      "Step 2: Step in group synchronization following the lead beat of the dhol, tamak', changu, and mahuri",
-      "Drill: Execute full continuous group dance following live mahuri (Mohuria) melodic changes and drum accents"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
     },
     {
      "code": "step_b",
@@ -636,7 +485,150 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Full group performance simulation.",
+      "You can now: the building the dance of Dhemsa.",
+      "The sources note musical roles such as the Mohuria (the mahuri player) and cultural performance groups including the Gondwana Jangom Dhemsa Rela Nrutya Dal and artists of the Gond Tribe.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Dhemsa",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Dhemsa.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: A respectful, grounded documentary host focused on collective movement mechanics and indigenous instrumental music."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright group posture with arms interlocked at the shoulder and waist of neighbouring dancers",
+      "Arms reaching across adjacent dancers to grip the shoulder and waist"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Rhythmic drum patterns played on dhol, tamak', and changu following the mahuri lead line.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Shoulder-Waist Hold: Dancers interlock by holding adjacent participants firmly by the shoulder and waist while stepping to the drum rhythm."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Breaking the continuous group grip at the shoulder and waist during movement"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Group lines or circular formations moving in connected contact"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Dhemsa.",
       "Dhemsa is classified as an Indian tribal folk dance, often associated alongside related tribal forms such as the Rela dance.",
       "You know the dance. Go and dance it with people."
      ],
@@ -809,6 +801,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "17bb5019c46048808e00cb00748b046e07c3b422c1f66a70dd26e06c6329dca2",
+ "input_fingerprint": "df48677f3940d572e77fb62e727584c1978f4d8927bb933712c066ca2c025e13",
  "hero_checked": "pass"
 }

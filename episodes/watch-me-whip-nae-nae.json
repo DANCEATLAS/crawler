@@ -2,7 +2,7 @@
  "slug": "watch-me-whip-nae-nae",
  "name": "Watch Me (Whip/Nae Nae)",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-23T03:53:30Z",
  "researched_at": "2026-12-04T18:33:06Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -188,17 +188,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Crank That movement",
-     "Stanky Legg movement",
-     "Count it: 1-2-3-4-5-6-7-8.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -220,16 +218,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Recognize the named cues in the song",
-   "level": "Level 1: Call and Response",
+   "goal": "the first steps of Watch Me (Whip/Nae Nae)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Recognize the named cues in the song.",
-      "Level: Level 1: Call and Response. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Watch Me (Whip/Nae Nae).",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: An energetic urban dance instructor focused on rhythm, enthusiasm, and accessible group participation."
      ],
      "on_screen": [
@@ -272,26 +270,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Crank That movement",
-      "Step 2: Stanky Legg movement",
-      "Drill: Listen to the vocal cues identifying the Whip and the Nae Nae"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Identify transitions between the Crank That and Stanky Legg sections"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -351,7 +346,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Recognize the named cues in the song.",
+      "You can now: the first steps of Watch Me (Whip/Nae Nae).",
       "The routine functions as a social, participatory hip hop dance performed at informal gatherings, schools, and online video challenges.",
       "Next: Chapter 2."
      ],
@@ -366,16 +361,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute the primary titular steps",
-   "level": "Level 2: The Core Combination",
+   "goal": "the building the dance of Watch Me (Whip/Nae Nae)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute the primary titular steps.",
-      "Level: Level 2: The Core Combination. Difficulty of the dance overall: beginner.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Watch Me (Whip/Nae Nae).",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
       "Your instructor: An energetic urban dance instructor focused on rhythm, enthusiasm, and accessible group participation."
      ],
      "on_screen": [
@@ -418,18 +413,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Crank That movement",
-      "Step 2: Stanky Legg movement",
-      "Drill: Perform the Whip movement on cue"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -437,8 +431,7 @@
      "duration_s": 150,
      "narration": [
       "The Whip: Hip hop movement cited in the title; mechanical breakdown not described in sources",
-      "The Nae Nae: Hip hop movement cited in the title; mechanical breakdown not described in sources",
-      "Drill: Shift into the Nae Nae movement on cue"
+      "The Nae Nae: Hip hop movement cited in the title; mechanical breakdown not described in sources"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -497,7 +490,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute the primary titular steps.",
+      "You can now: the building the dance of Watch Me (Whip/Nae Nae).",
       "American rapper Silentó originated the track and served as the central performer.",
       "Next: Chapter 3."
      ],
@@ -512,16 +505,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Perform the complete sequence alongside the music video structure",
-   "level": "Level 3: The Full Routine",
+   "goal": "the dancing it fully of Watch Me (Whip/Nae Nae)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Perform the complete sequence alongside the music video structure.",
-      "Level: Level 3: The Full Routine. Difficulty of the dance overall: beginner.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Watch Me (Whip/Nae Nae).",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
       "Your instructor: An energetic urban dance instructor focused on rhythm, enthusiasm, and accessible group participation."
      ],
      "on_screen": [
@@ -564,18 +557,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Crank That movement",
-      "Step 2: Stanky Legg movement",
-      "Drill: Chain the Whip, Nae Nae, Stanky Legg, and Crank That in sequence"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -583,8 +575,7 @@
      "duration_s": 150,
      "narration": [
       "Stanky Legg: Hip hop dance move drawn from the earlier song of the same name",
-      "Crank That: Dance move referenced from Soulja Boy's 'Crank That'",
-      "Drill: Perform the full routine in a group ensemble setting"
+      "Crank That: Dance move referenced from Soulja Boy's 'Crank That'"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -643,7 +634,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform the complete sequence alongside the music video structure.",
+      "You can now: the dancing it fully of Watch Me (Whip/Nae Nae).",
       "Watch Me builds upon modern hip hop dance culture and earlier viral party dances, explicitly incorporating choreography associated with 'Crank That (Soulja Boy)' and 'Stanky Legg', alongside the Whip and the Nae Nae.",
       "You know the dance. Go and dance it with people."
      ],
@@ -870,6 +861,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "d23ff446066445287c9e478a86efa6e9051255cafd3b2e2e060b542cf8b3d8d9",
+ "input_fingerprint": "174353ca40aba41005793b21bd29c474b3203a60e5d0c6fae4aae5560bd98517",
  "hero_checked": "pass"
 }

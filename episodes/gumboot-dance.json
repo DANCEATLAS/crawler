@@ -2,7 +2,7 @@
  "slug": "gumboot-dance",
  "name": "Gumboot dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-12T18:07:27Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -190,17 +190,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Stamping the foot to create a percussive sound.",
-     "Slapping the hand against the side of the boot.",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -222,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn the basic stomp and slap rhythm.",
-   "level": "Beginner",
+   "goal": "the first steps of Gumboot dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn the basic stomp and slap rhythm..",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Gumboot dance.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A knowledgeable cultural historian or experienced Gumboot dancer."
      ],
      "on_screen": [
@@ -274,33 +272,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stamping the foot to create a percussive sound.",
-      "Step 2: Slapping the hand against the side of the boot.",
-      "Drill: Stomp on beat 1."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Coordinating rhythmic stomps with body articulation.",
-      "Drill: Slap the side of the boot on beat 2."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -309,8 +306,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Combine stomp and slap."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -352,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn the basic stomp and slap rhythm..",
+      "You can now: the first steps of Gumboot dance.",
       "Historically used for communication and as a morale booster, it is now a performance art.",
       "Next: Chapter 2."
      ],
@@ -419,24 +415,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stamping the foot to create a percussive sound.",
-      "Step 2: Slapping the hand against the side of the boot."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Coordinating rhythmic stomps with body articulation.",
       "Boot Slap: Slapping the hand against the boot to create a percussive sound.",
       "Stomp: Forceful contact with the ground to create a rhythmic beat."
      ],
@@ -564,17 +559,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Slapping the hand against the side of the boot.",
-      "Step 2: Coordinating rhythmic stomps with body articulation."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -807,6 +802,7 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "two or more connections",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -819,6 +815,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9b182e4457fc013d80d3395075dafad412c1caeebe566afc70700640efbbecb0",
+ "input_fingerprint": "74c4ab5f296f5c0f6bcedff6c7867889bb652e747410d324dfe80ba4897d0c91",
  "hero_checked": "pass"
 }

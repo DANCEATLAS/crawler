@@ -1,6 +1,6 @@
 {
  "slug": "zat-pwe-myanmar",
- "qc_at": "2026-12-16T05:52:05Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['temple'] read=None"
+   "detail": "sacred=False cues=['temple'] read=open"
   }
  ],
  "judge": {
@@ -103,10 +103,10 @@
   "verdict": "publish",
   "notes": "Extremely well-grounded profile based directly on the provided evidence. Teaching value is low due to lack of technical dance mechanics in sources, but formatting and safety are solid."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
- "restriction": null,
+ "restriction": "open",
  "reasons": [
   "judge_score=8.95"
  ],

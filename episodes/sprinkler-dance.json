@@ -2,7 +2,7 @@
  "slug": "sprinkler-dance",
  "name": "Sprinkler dance",
  "pack_version": "e2",
- "built_at": "2026-12-21T22:13:56Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-10-29T16:30:26Z",
  "qc_score": 9.6,
  "status": "draft",
@@ -178,17 +178,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Stand with legs slightly apart and knees slightly bent",
-     "Bend left elbow and place left hand behind head",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -261,32 +259,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stand with legs slightly apart and knees slightly bent",
-      "Step 2: Bend left elbow and place left hand behind head"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Outstretch right arm inline with right shoulder, hand flat in a vertical position",
-      "Step 4: Rotate around the waist in a 180 degree sweep, pulling back three times while moving arm to the left"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -404,16 +402,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Swing right arm back to the right in one motion"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -546,17 +545,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Rotate around the waist in a 180 degree sweep, pulling back three times while moving arm to the left",
-      "Step 2: Swing right arm back to the right in one motion"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -780,6 +779,7 @@
   "signature moves",
   "the music & instruments section",
   "two or more connections",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -790,6 +790,6 @@
  "claims_verified": 5,
  "claims": 5,
  "polished": false,
- "input_fingerprint": "91ba27dda1ca2fbf1262b8e2049a963f2171ce38cf493e7ae456ac9c84ddb99a",
+ "input_fingerprint": "39baac69331c9a06dc63d5406067c5e20cf7a2f6d3839e0d7969c2489c85740f",
  "hero_checked": null
 }

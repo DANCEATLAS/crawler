@@ -1,8 +1,8 @@
 # Ceracap Inai — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.35 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.35 · 6/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A graceful cultural guardian from Muar who emphasizes the spiritual weight of every gesture.
@@ -75,13 +75,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Enter the performance space carrying lit candles and golden flowers
-NARRATION: Perform the 'worship duli' gesture of homage toward the guests of honor
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how a 16th-century royal retreat in the Muar jungle transformed into Johor’s most elegant wedding tradition.
@@ -89,10 +86,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Mastering the humble posture · 13 min
+## Chapter 1 · First steps — the first steps of Ceracap Inai · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Mastering the humble posture.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Ceracap Inai.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A graceful cultural guardian from Muar who emphasizes the spiritual weight of every gesture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -113,21 +110,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Enter the performance space carrying lit candles and golden flowers
-NARRATION: Step 2: Perform the 'worship duli' gesture of homage toward the guests of honor
-NARRATION: Drill: Practice the 'worship duli' hand gesture
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute slow, rhythmic steps while maintaining the balance of the candles
-NARRATION: Step 4: Form a line or circle depending on the number of dancers (5-8)
-NARRATION: Drill: Walking in a straight line with a level head
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,9 +133,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sudden movements that could extinguish the candles or drop the golden flowers.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'worship duli' gestures and arm movements with golden flowers while seated. · For children: A 'statue' game where children must freeze in a 'worship' pose without dropping a paper flower.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'worship duli' gestures and arm movements with golden flowers while seated. · For children: A 'statue' game where children must freeze in a 'worship' pose without dropping a paper flower. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -152,17 +143,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Mastering the humble posture.
+NARRATION: You can now: the first steps of Ceracap Inai.
 NARRATION: Originally a dance of royal homage, it now symbolizes happiness and well-being.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Prop management · 13 min
+## Chapter 2 · Building the dance — the building the dance of Ceracap Inai · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Prop management.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Ceracap Inai.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A graceful cultural guardian from Muar who emphasizes the spiritual weight of every gesture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -183,16 +174,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Conclude with a gesture of humility and retreat
-NARRATION: Drill: Balancing unlit candles on palms while walking
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Worship Duli: A gesture of homage and forgiveness directed toward royalty or the wedding couple.
-NARRATION: Drill: Coordinating arm movements with the 'Golden Flowers'
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,9 +198,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sudden movements that could extinguish the candles or drop the golden flowers.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'worship duli' gestures and arm movements with golden flowers while seated. · For children: A 'statue' game where children must freeze in a 'worship' pose without dropping a paper flower.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'worship duli' gestures and arm movements with golden flowers while seated. · For children: A 'statue' game where children must freeze in a 'worship' pose without dropping a paper flower. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -221,17 +208,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Prop management.
+NARRATION: You can now: the building the dance of Ceracap Inai.
 NARRATION: The community of Kampung Baru Lenga, Batu 28, in the Muar District of Johor is noted as the primary practitioners and keepers of this specific dance tradition.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Performance with fire · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Ceracap Inai · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Performance with fire.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Ceracap Inai.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A graceful cultural guardian from Muar who emphasizes the spiritual weight of every gesture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -252,17 +239,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form a line or circle depending on the number of dancers (5-8)
-NARRATION: Step 2: Conclude with a gesture of humility and retreat
-NARRATION: Drill: Full choreography with lit candles
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Worship Duli: A gesture of homage and forgiveness directed toward royalty or the wedding couple.
-NARRATION: Drill: Maintaining formation in a group of 5-8
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,9 +263,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sudden movements that could extinguish the candles or drop the golden flowers.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'worship duli' gestures and arm movements with golden flowers while seated. · For children: A 'statue' game where children must freeze in a 'worship' pose without dropping a paper flower.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'worship duli' gestures and arm movements with golden flowers while seated. · For children: A 'statue' game where children must freeze in a 'worship' pose without dropping a paper flower. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -291,7 +273,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Performance with fire.
+NARRATION: You can now: the dancing it fully of Ceracap Inai.
 NARRATION: Traces back to the 16th-century Malacca Sultanate court and has been preserved as a folk dance in the Johor region.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

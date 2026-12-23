@@ -2,7 +2,7 @@
  "slug": "les-lanciers",
  "name": "Les Lanciers",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-20T16:50:13Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -186,17 +186,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Forward and back",
-     "Right and left hand turns",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -218,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn the square formation",
-   "level": "Beginner",
+   "goal": "the first steps of Les Lanciers",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn the square formation.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Les Lanciers.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A Danish dance educator"
      ],
      "on_screen": [
@@ -270,34 +268,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Forward and back",
-      "Step 2: Right and left hand turns",
-      "Drill: Positioning"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Grand chain",
-      "Step 4: Promenade",
-      "Drill: Basic forward and back"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -348,7 +344,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn the square formation.",
+      "You can now: the first steps of Les Lanciers.",
       "It serves as a social tradition at university and school events, functioning as a rite of passage at Danish high school proms.",
       "Next: Chapter 2."
      ],
@@ -415,16 +411,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Bows and courtesies"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -558,17 +555,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Promenade",
-      "Step 2: Bows and courtesies"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -801,6 +798,7 @@
   "licensed images (3 needed)",
   "posture, arms and hands",
   "two or more connections",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -814,6 +812,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9469b98e61fd26c449066b36df7e54232e7bbe49061b4f615fc5afd4682e1cad",
+ "input_fingerprint": "304232c7ce4548c81a4778927605f1c78676d2805b97af882450655281414721",
  "hero_checked": "pass"
 }

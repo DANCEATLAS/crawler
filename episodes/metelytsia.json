@@ -2,7 +2,7 @@
  "slug": "metelytsia",
  "name": "Metelytsia",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-19T16:07:16Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -193,17 +193,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Form a closed circle with the group",
-     "Begin choral singing or wait for the violin cue",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -225,16 +223,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the Circle",
-   "level": "1",
+   "goal": "the first steps of Metelytsia",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the Circle.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Metelytsia.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A traditionalist who emphasizes the connection between the weather and the body."
      ],
      "on_screen": [
@@ -277,34 +275,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a closed circle with the group",
-      "Step 2: Begin choral singing or wait for the violin cue",
-      "Drill: Walking the Khorovod circle in unison"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Execute rapid spinning movements while maintaining the circle",
-      "Step 4: Transition swiftly between choreographed figures to mimic wind patterns",
-      "Drill: Maintaining equal spacing while moving"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -327,14 +323,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the choral singing while using arm rotations to mimic the spinning figures. · For children: The 'Snowstorm' game: dancers must spin when the music speeds up and freeze when it stops."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the choral singing while using arm rotations to mimic the spinning figures.",
-      "For children: The 'Snowstorm' game: dancers must spin when the music speeds up and freeze when it stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -359,7 +351,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the Circle.",
+      "You can now: the first steps of Metelytsia.",
       "The dance is a symbolic representation of a snowstorm (metelitsa).",
       "Next: Chapter 2."
      ],
@@ -374,16 +366,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "The Spin",
-   "level": "2",
+   "goal": "the building the dance of Metelytsia",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: The Spin.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Metelytsia.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A traditionalist who emphasizes the connection between the weather and the body."
      ],
      "on_screen": [
@@ -426,28 +418,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a closed circle with the group",
-      "Step 2: Begin choral singing or wait for the violin cue",
-      "Drill: Individual spinning while moving along the circle's path"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Execute rapid spinning movements while maintaining the circle",
-      "Step 4: Transition swiftly between choreographed figures to mimic wind patterns",
-      "Spinning Figures: Swift, choreographed rotations that symbolize a snowstorm.",
-      "Drill: Coordinating the start and stop of a spin with a vocal cue"
+      "Spinning Figures: Swift, choreographed rotations that symbolize a snowstorm."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -478,14 +466,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the choral singing while using arm rotations to mimic the spinning figures. · For children: The 'Snowstorm' game: dancers must spin when the music speeds up and freeze when it stops."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the choral singing while using arm rotations to mimic the spinning figures.",
-      "For children: The 'Snowstorm' game: dancers must spin when the music speeds up and freeze when it stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -510,7 +494,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Spin.",
+      "You can now: the building the dance of Metelytsia.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -524,16 +508,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "The Blizzard",
-   "level": "3",
+   "goal": "the dancing it fully of Metelytsia",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: The Blizzard.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Metelytsia.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: A traditionalist who emphasizes the connection between the weather and the body."
      ],
      "on_screen": [
@@ -576,26 +560,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Execute rapid spinning movements while maintaining the circle",
-      "Step 2: Transition swiftly between choreographed figures to mimic wind patterns",
-      "Drill: Executing 'swift changes' of figures without breaking the formation"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Spinning Figures: Swift, choreographed rotations that symbolize a snowstorm.",
-      "Drill: Increasing tempo to match a violin accompaniment"
+      "Spinning Figures: Swift, choreographed rotations that symbolize a snowstorm."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -626,14 +608,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the choral singing while using arm rotations to mimic the spinning figures. · For children: The 'Snowstorm' game: dancers must spin when the music speeds up and freeze when it stops."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the choral singing while using arm rotations to mimic the spinning figures.",
-      "For children: The 'Snowstorm' game: dancers must spin when the music speeds up and freeze when it stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -658,7 +636,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Blizzard.",
+      "You can now: the dancing it fully of Metelytsia.",
       "Metelytsia is a subclass of East-Slavic folk dance and retains the character of the ancient Khorovod.",
       "You know the dance. Go and dance it with people."
      ],
@@ -822,6 +800,7 @@
   "posture, arms and hands",
   "notable figures",
   "two or more connections",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -831,6 +810,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "c13ea4be394093282008913817e78da9f9db9f9cc52b6a1fdcaf69f8a5494bcf",
+ "input_fingerprint": "68884146ee4d56390a16d25a466bd665a6c59cc55471343df2b5d44a0d6d6c3e",
  "hero_checked": "pass"
 }

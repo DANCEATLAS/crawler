@@ -1,8 +1,8 @@
 # Saya — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An Afro-Bolivian cultural bearer from the Yungas region
@@ -78,13 +78,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Stepping in time with the continuous drum rhythm
-NARRATION: Swaying hips and torso laterally
-NARRATION: Count it: the teacher does not use a formal counting scheme, instead r.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover Saya, the vibrant Afro-Bolivian Yungas dance that transformed from a colonial survival into a powerful symbol of political and cultural rights.
@@ -92,10 +89,10 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn the basic body rhythm and posture · 13 min
+## Chapter 1 · First steps — the first steps of Saya · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn the basic body rhythm and posture.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Saya.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An Afro-Bolivian cultural bearer from the Yungas region
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -118,26 +115,22 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stepping in time with the continuous drum rhythm
-NARRATION: Step 2: Swaying hips and torso laterally
-NARRATION: Drill: Practice the 4/4 and 12/8 drum rhythm feel
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Executing fluid arm and hand movements
-NARRATION: Drill: Gentle hip swaying to the percussion
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Fluid arm and hand placements
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not confuse with Caporales or use whips (which belong to the overseer character in Caporales)
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body rhythm practice with gentle arm and hand movements · For children: Call-and-response rhythm matching game in a circle
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body rhythm practice with gentle arm and hand movements · For children: Call-and-response rhythm matching game in a circle (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
@@ -157,17 +148,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the basic body rhythm and posture.
+NARRATION: You can now: the first steps of Saya.
 NARRATION: Saya is performed during community festivals, carnivals, agricultural celebrations, and political demonstrations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate troupe formations and guiding movements · 13 min
+## Chapter 2 · Building the dance — the building the dance of Saya · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate troupe formations and guiding movements.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Saya.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An Afro-Bolivian cultural bearer from the Yungas region
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -190,18 +181,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stepping in time with the continuous drum rhythm
-NARRATION: Step 2: Swaying hips and torso laterally
-NARRATION: Drill: Walking in a troupe formation behind the guide
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Executing fluid arm and hand movements
 NARRATION: Guía movement: Guides leading the troupe with rattles or bells while turning and singing coplas
-NARRATION: Drill: Practicing call-and-response vocal cues
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +198,6 @@ COUNTS: the teacher does not use a formal counting scheme, instead r · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Managing arm positioning with gloves or props
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not confuse with Caporales or use whips (which belong to the overseer character in Caporales)
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body rhythm practice with gentle arm and hand movements · For children: Call-and-response rhythm matching game in a circle
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body rhythm practice with gentle arm and hand movements · For children: Call-and-response rhythm matching game in a circle (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
@@ -231,17 +215,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate troupe formations and guiding movements.
+NARRATION: You can now: the building the dance of Saya.
 NARRATION: Key figures include tradition-bearers Manuel Barra and Angélica Pinedo, cultural activists and leaders Jorge Medina Barra, Marfa Inofuentes, Paola Yáñez, and Mónica Rey, who advanced the MOCUSABOL movement and academic research.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Express the cultural narrative and regional variants · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Saya · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Express the cultural narrative and regional variants.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Saya.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An Afro-Bolivian cultural bearer from the Yungas region
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -264,17 +248,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Swaying hips and torso laterally
-NARRATION: Step 2: Executing fluid arm and hand movements
-NARRATION: Drill: Executing regional style differences from Tocaña
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Guía movement: Guides leading the troupe with rattles or bells while turning and singing coplas
-NARRATION: Drill: Expressing identity through movement dynamics
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +265,6 @@ COUNTS: the teacher does not use a formal counting scheme, instead r · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining rhythm while singing coplas
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -292,9 +272,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not confuse with Caporales or use whips (which belong to the overseer character in Caporales)
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body rhythm practice with gentle arm and hand movements · For children: Call-and-response rhythm matching game in a circle
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body rhythm practice with gentle arm and hand movements · For children: Call-and-response rhythm matching game in a circle (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
@@ -304,7 +282,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Express the cultural narrative and regional variants.
+NARRATION: You can now: the dancing it fully of Saya.
 NARRATION: Rooted in historical African traditions adapted in the Bolivian Yungas, Saya served as the direct inspiration for the urban mestizo dance Caporales, created in 1969 by the Estrada brothers based on the hacienda overseer character.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

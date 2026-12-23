@@ -1,6 +1,6 @@
 {
  "slug": "nguni-stick-fighting",
- "qc_at": "2026-11-10T19:06:12Z",
+ "qc_at": "2026-12-23T03:52:03Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['ceremon']"
+   "detail": "sacred=False cues=['ceremon'] read=open"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "Profile is well-supported by evidence, respectful, and specific. Teaching details are sufficient for beginners. Adaptations are withheld appropriately. No factual or cultural issues detected."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "judge_score=9.45"
  ],

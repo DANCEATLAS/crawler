@@ -1,14 +1,14 @@
 # Seungmu — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 9.5 · 5/5 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.5 · 5/5 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A formal, respectful practitioner of Korean traditional dance.
 **Say it:** Seungmu, 승무, Monk's Dance
 
-## Episode 1 · Meet Seungmu · 8 min
+## Episode 1 · Meet Seungmu · 9 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Sleeves of the Universe
@@ -75,10 +75,11 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
-### 9. A respectful note (30 s) · `first_step`
-NARRATION: While it shares commonalities with Buddhist rituals, it is classified as folk art and is not a part of Buddhist traditions or institutions.
-ON SCREEN: Calm wide shot, no demonstration
-MUSIC: underscore
+### 9. Try one step (60 s) · `first_step`
+ON SCREEN: Instructor, front view, slow
+ON SCREEN: Count on screen
+MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how a dance once linked to monks became a masterpiece of Korean folk art.
@@ -86,7 +87,205 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapters — withheld: sacred or restricted dance — Episode 1 only
+## Chapter 1 · First steps — the first steps of Seungmu · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 1 — First steps. Today: the first steps of Seungmu.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
+NARRATION: Your instructor: A formal, respectful practitioner of Korean traditional dance.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Dignified and graceful, moving between stillness and sharp, dynamic motion.
+NARRATION: Long, white sleeves are used to create expressive shapes, mimicking the galaxy, blooming flowers, and wind.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
+NARRATION: Rhythm pattern: Eight cycles including yeombul, dodeuri, taryeong, jajin taryeong, gutgeori, dwit gutgeori, gujeong nori, and saesanjo..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: the teacher uses rhythmic vocalizations like 'dong-gi-dong'  · repetitions: 3
+NEEDS: teaching steps
+
+### 5. Step B — the next layer (150 s) · `step_b`
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+COUNTS: the teacher uses rhythmic vocalizations like 'dong-gi-dong'  · repetitions: 3
+NEEDS: teaching steps
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: rolling the eyes instead of looking in the direction of the sleeve movement
+NARRATION: Teachers of this dance warn against: moving the eyes too much instead of keeping a steady gaze
+ON SCREEN: Side-by-side: source-supported correction
+MUSIC: silence
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: the first steps of Seungmu.
+NARRATION: Seungmu is a form of art that communicates to the public.
+NARRATION: Next: Chapter 2.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 2 · Building the dance — the building the dance of Seungmu · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Seungmu.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Your instructor: A formal, respectful practitioner of Korean traditional dance.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Dignified and graceful, moving between stillness and sharp, dynamic motion.
+NARRATION: Long, white sleeves are used to create expressive shapes, mimicking the galaxy, blooming flowers, and wind.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
+NARRATION: Rhythm pattern: Eight cycles including yeombul, dodeuri, taryeong, jajin taryeong, gutgeori, dwit gutgeori, gujeong nori, and saesanjo..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: the teacher uses rhythmic vocalizations like 'dong-gi-dong'  · repetitions: 3
+NEEDS: teaching steps
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Sleeve expansion: Using long white sleeves to trace shapes like the galaxy or blooming flowers.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+COUNTS: the teacher uses rhythmic vocalizations like 'dong-gi-dong'  · repetitions: 3
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: rolling the eyes instead of looking in the direction of the sleeve movement
+NARRATION: Teachers of this dance warn against: moving the eyes too much instead of keeping a steady gaze
+ON SCREEN: Side-by-side: source-supported correction
+MUSIC: silence
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance; utilizes space to represent the four azimuths.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: the building the dance of Seungmu.
+NARRATION: Lee Mae Bang (deceased 2015), Kim Myo Seon, Kim Myung Ja, and Han Young-suk are noted as masters or master assistants of this tradition.
+NARRATION: Next: Chapter 3.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 3 · Dancing it fully — the dancing it fully of Seungmu · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Seungmu.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
+NARRATION: Your instructor: A formal, respectful practitioner of Korean traditional dance.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Dignified and graceful, moving between stillness and sharp, dynamic motion.
+NARRATION: Long, white sleeves are used to create expressive shapes, mimicking the galaxy, blooming flowers, and wind.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
+NARRATION: Rhythm pattern: Eight cycles including yeombul, dodeuri, taryeong, jajin taryeong, gutgeori, dwit gutgeori, gujeong nori, and saesanjo..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: the teacher uses rhythmic vocalizations like 'dong-gi-dong'  · repetitions: 3
+NEEDS: teaching steps
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Sleeve expansion: Using long white sleeves to trace shapes like the galaxy or blooming flowers.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+COUNTS: the teacher uses rhythmic vocalizations like 'dong-gi-dong'  · repetitions: 3
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: rolling the eyes instead of looking in the direction of the sleeve movement
+NARRATION: Teachers of this dance warn against: moving the eyes too much instead of keeping a steady gaze
+ON SCREEN: Side-by-side: source-supported correction
+MUSIC: silence
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance; utilizes space to represent the four azimuths.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: the dancing it fully of Seungmu.
+NARRATION: The dance is a descendant of folk art traditions and shares commonalities with Buddhist ritual dances, though it is distinct from them.
+NARRATION: You know the dance. Go and dance it with people.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
@@ -98,7 +297,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
+Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dancer wears a 'jangsam' (a robe with long, white sleeves) and a 'gokkal' (a white hood). The costume is described as radiant with elegant lines.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'cutUivfBScc', 'checked_by_vision_model': True, 'title': 'SEUNGMU (僧舞, KOREAN BUDDHIST DANCE)'}

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "nguni-stick-fighting",
  "name": "Nguni stick fighting",
- "state": "teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ZA"
@@ -54,9 +54,7 @@
   "profile_long": "Nguni stick fighting, known locally as donga or dlala 'nduku—which translates literally to 'playing sticks'—is a martial art and weapon dance deeply embedded in the cultural fabric of Nguni communities in South Africa. Traditionally, the practice was the domain of teenage herdboys, serving as a vital rite of passage that prepared young men for the responsibilities of adulthood and defense. The tradition is inextricably linked to the pastoralist lifestyle of the region; as the adage suggests, where there are cows, there are stick-fighters. The practice has evolved from its origins in herding societies to become a significant feature of modern social life, particularly during wedding ceremonies. In these instances, warriors from the bridegroom's household and the bride's household gather to engage in combat, a process that allows the two groups to 'get to know each other' through the display of strength and agility. The objective of these encounters is to determine which of the two opposing warriors is the strongest, a victor known as the 'Inkunzi' or 'Bull.' The combat is not chaotic; it is highly structured and overseen by an 'induna,' or War Captain and referee, who represents each group of warriors. The induna’s role is to keep his crew in check and ensure that order is maintained between the fighters throughout the match, which can last for up to five hours. The weaponry used in the practice varies by region and style. While the Xhosa styles often utilize two long sticks—one for offense and one for defense—Zulu stick-fighting incorporates a more complex array of equipment. This includes the 'isikhwili' (attacking stick), the 'ubhoko' (defending stick), and the 'ihawu' (defending shield). Despite the intensity of the combat, little armor is worn, placing a premium on the participant's speed, agility, and precision. The scoring system is based on the specific body parts struck during the exchange, requiring a high degree of focus and tactical awareness. The historical legacy of the practice is profound, with modern Zulu stick-fighting still dominated by the old regimental structures established by the great Zulu leader uShaka KaSenzangakhona KaJama. This continuity is captured in contemporary media, such as the film 'We Still are Warriors' by director SiyaBonga Makhathini, which highlights the modern-day Zulu stick-fighter as a descendant of the kings of old. The tradition has also gained international visibility through its inclusion in television programs like the Discovery and BBC reality show 'Last Man Standing' and the series 'Deadliest Warrior.' Notably, the practice is a part of the personal history of Nelson Mandela, who practiced the art as a child. While the tradition has faced challenges, including historical bans in certain parts of South Africa, it is currently resurfacing and attracting significant crowds, serving as a testament to the enduring nature of Nguni cultural identity.",
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
    "verdict": "pass",
@@ -74,6 +72,12 @@
    "notable_figures": "Nelson Mandela (practiced as a child), SiyaBonga Makhathini (filmmaker).",
    "regional_variants": "Xhosa styles typically use two sticks; Zulu styles incorporate the isikhwili (attack stick), ubhoko (defense stick), and ihawu (shield).",
    "lineage": "Bantu/Nguni cultural groups."
+  },
+  "teaching": {
+   "rhythm": "not described in sources",
+   "formation": "Two opposing warriors facing each other, overseen by an induna.",
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -127,6 +131,24 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "Two sticks are held; one for offense, one for defense. Zulu style includes a shield.",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Two opposing warriors.",
+   "partnering": "Combatants alternate between offense and defense.",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Striking",
+     "description": "Scoring points by hitting specific body parts."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "advanced",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Bull of the Wedding",
    "logline": "Witness the ancient martial art of Nguni stick fighting, where strength is tested and warriors are crowned.",
@@ -144,22 +166,47 @@
     "Open fields",
     "Wedding celebrations"
    ],
+   "instructor_persona": "An experienced induna or traditional practitioner.",
    "music_cue": "not described in sources"
   },
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "researched_at": "2026-11-10T17:14:49Z",
   "qc_score": 9.45
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 4,
-  "of": 6,
+  "have": 8,
+  "of": 15,
   "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -171,16 +218,63 @@
    "signature_moves": "performance"
   }
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "performances": [
+  {
+   "youtube_id": "sTGBOi9-5bc",
+   "url": "https://www.youtube.com/watch?v=sTGBOi9-5bc",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "outdoor dirt yard and grassy field areas, surrounded by large crowds of spectators watching",
+    "dancers": "pairs of male participants dueling; large group of spectators watching",
+    "formation_and_space": "pairs facing each other in an open space, surrounded by a ring of standing spectators",
+    "posture": "athletic, slightly crouched forward with bent knees and weight balanced on the balls of the feet",
+    "footwork": "quick stepping, sliding, and dodging on the balls of the feet to evade strikes",
+    "arms_and_hands": "arms actively swinging, holding and crossing long sticks overhead and in front to parry and strike",
+    "hips_and_torso": "torso twists and bends dynamically to dodge incoming strikes",
+    "partnering": "competitive interaction between pairs with direct stick contact and blocking, no physical body contact",
+    "levels_jumps_turns": "low crouching, sudden lunges, occasional ducking low to the ground",
+    "costume_and_props": "casual clothing including jackets, t-shirts, caps, some wearing protective gear like helmets; holding two long wooden sticks each, some with small shields or cloth wrapped around hands",
+    "cannot_infer": "exact footwork details and weight transfers are obscured by rapid camera cuts and distance",
+    "music_heard": {
+     "instruments": [],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": ""
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 4,
+      "what": "two men circling and clashing long sticks together overhead in a rapid duel"
+     },
+     {
+      "start_s": 9,
+      "end_s": 12,
+      "what": "intense overhead stick blocking and parrying between two opponents close together"
+     },
+     {
+      "start_s": 13,
+      "end_s": 16,
+      "what": "two men holding long sticks and small shields, stepping back and forth in a fighting stance"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 8,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 10,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/nguni-stick-fighting.json"
  },
- "fingerprint": "d93347c93c74d081",
- "updated": "2026-12-22"
+ "fingerprint": "79a64b09142e5d31",
+ "updated": "2026-12-23"
 }

@@ -2,9 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "khattak-dance-pakistan",
  "name": "Khattak Dance",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
- "same_as": "khattak-dance-pashtun",
+ "same_as": "khattak-dance",
  "countries": [
   "PK"
  ],
@@ -64,10 +64,6 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "same_dance",
-   "with": "khattak-dance"
-  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -90,6 +86,17 @@
    "notable_figures": "Malik Shahbaz Khan Khattak, Khushal Khan Khattak, and Amanullah Ghilzai are key historical and theoretical figures associated with the tradition.",
    "regional_variants": "Includes Bangrai (bangle-shaped circles with Takkay songs), Balbala (fast rhythm without swords), Qamar balbala (hillside balance exercise with swords), individual performances featuring 12 steps, Laila (four performers with two swords each), and Braghoni (soloist with three swords, one held in the mouth).",
    "lineage": "A martial variant and early-preserved form of the Attan dance, classified under Asian sword dances."
+  },
+  "teaching": {
+   "basic_steps": [
+    "5-step routine with half and full spins",
+    "Exaggerated backward and forward strides",
+    "Air thrusts and parries with swords",
+    "Continuous toe-twirling in a circle"
+   ],
+   "rhythm": "Begins with slow, irregular dhol beats, accelerating into a fast, driving uptempo rhythm",
+   "formation": "Concentric circles around central lanterns, bonfires, or musicians",
+   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -165,6 +172,28 @@
    "reference_recordings": [],
    "sound_description": "Set to uptempo music featuring the piper, clarion, and stick-beaten drums, beginning with the slow and irregular beating of a dhol before accelerating into a fast, driving rhythm."
   },
+  "movement_profile": {
+   "posture": "Performed with the zeal of a hero, displaying physical fitness through upright, agile body movements",
+   "footwork": "5-step routine involving spins, exaggerated backward and forward strides, and rapid toe-twirling",
+   "arms_and_hands": "Holding one, two, or three swords with elbows outward, swords crossed over backs or held out to the sides",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Concentric circles around lanterns, bonfires, or musicians, moving across open terrain or hillsides",
+   "partnering": "Individual solo interludes synchronized with group circle formations",
+   "tempo_feel": "Starts brisk or slow and irregular, rapidly accelerating into a fast, frenetic pace",
+   "signature_moves": [
+    {
+     "name": "Braghoni",
+     "description": "A single dancer performs with three swords, swinging two in the air while holding the third in his mouth."
+    },
+    {
+     "name": "Laila",
+     "description": "A group of four performers holding two swords each execute stunts while moving in a circle."
+    }
+   ],
+   "levels_and_jumps": "Continuous twirling on toes and acrobatic feats around fires",
+   "difficulty": "advanced",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Fierce Frontier Warriors of Pakistan",
    "logline": "Witness the swift martial Khattak dance where men wield up to three heavy swords in a breathless circle around the fire.",
@@ -175,11 +204,23 @@
     "Acceleration into the 5-step routine with rapid spins, air thrusts, and parries",
     "The climax of the Braghoni solo with three swords"
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Learn basic circular footwork and posture",
+     "drills": [
+      "Circle formation walking",
+      "Posture alignment with elbows outward",
+      "Slow forward and backward strides"
+     ]
+    }
+   ],
    "visual_motifs": [
     "Swords gleaming in lantern and bonfire light",
     "Waving handkerchiefs",
     "Dancers twirling rapidly on their toes"
    ],
+   "instructor_persona": "A traditional Khattak practitioner emphasizing physical fitness, discipline, and martial heritage",
    "music_cue": "Slow irregular dhol beat accelerating into fast piper and clarion rhythm"
   },
   "connections": [
@@ -192,24 +233,67 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated arm and torso circles mimicking sword holds without weapons",
+    "standing_version": "Slow walking in a circle without swords or deep spins",
+    "tempo_and_range": "Reduced tempo, elimination of full spins and heavy weapons",
+    "counts": "5-step slow count",
+    "avoid": [
+     "heavy swords",
+     "full spins",
+     "exhaustion",
+     "uneven terrain"
+    ]
+   },
+   "children": {
+    "game_version": "Circle game using handkerchiefs instead of swords to mimic rhythmic movement",
+    "duration_minutes": "3",
+    "counts": "5-step routine at half speed",
+    "avoid": [
+     "real swords",
+     "high-speed twirling",
+     "exhaustion"
+    ]
+   },
+   "derived": true
+  },
   "researched_at": "2026-12-17T17:25:37Z",
   "qc_score": 9.1
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
+  "ritual_context": true
  },
- "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Khattak Dance): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 6,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/khattak-dance-pakistan.json"
  },
- "fingerprint": "124223607acc3176",
- "updated": "2026-12-22"
+ "fingerprint": "ea6979a0d1a34270",
+ "updated": "2026-12-23"
 }

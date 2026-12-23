@@ -1,8 +1,8 @@
 # Panyembrama — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A poised Balinese dance master who emphasizes precise classical line, reverence for tradition, and welcoming warmth.
@@ -77,13 +77,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Kneel on the floor in a prayer-like opening posture holding a metal flower dish.
-NARRATION: Rise slowly into standing posture, executing slow arm gestures welcoming guests.
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: How a Balinese master choreographer created a brand-new secular welcoming dance to protect sacred temple rituals from tourism.
@@ -91,11 +88,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the initial kneeling stance and metal dish hold · 13 min
+## Chapter 1 · First steps — the first steps of Panyembrama · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the initial kneeling stance and metal dish hold.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Panyembrama.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A poised Balinese dance master who emphasizes precise classical line, reverence for tradition, and welcoming warmth.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -116,19 +113,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Kneel on the floor in a prayer-like opening posture holding a metal flower dish.
-NARRATION: Step 2: Rise slowly into standing posture, executing slow arm gestures welcoming guests.
-NARRATION: Drill: Practice kneeling smoothly into a prayer posture with weighted posture balance.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Maintain accentuated torso and body posture to the rhythm of gamelan music.
-NARRATION: Step 4: Form circular group spatial paths while scattering flower petals toward guests.
-NARRATION: Drill: Hold a dish elevated at chest level while executing controlled head shifts.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -151,18 +144,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the initial kneeling stance and metal dish hold.
+NARRATION: You can now: the first steps of Panyembrama.
 NARRATION: Derived from the Balinese word 'sambrama' meaning 'welcome', Panyembrama serves as an opening welcoming dance at events, often preceding a secular legong.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute gentle torso curves and welcoming hand gestures · 13 min
+## Chapter 2 · Building the dance — the building the dance of Panyembrama · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute gentle torso curves and welcoming hand gestures.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Panyembrama.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A poised Balinese dance master who emphasizes precise classical line, reverence for tradition, and welcoming warmth.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -183,19 +176,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Kneel on the floor in a prayer-like opening posture holding a metal flower dish.
-NARRATION: Step 2: Rise slowly into standing posture, executing slow arm gestures welcoming guests.
-NARRATION: Drill: Isolate upper torso movement to accentuate body curves in cadence with gamelan pulses.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Maintain accentuated torso and body posture to the rhythm of gamelan music.
-NARRATION: Step 4: Form circular group spatial paths while scattering flower petals toward guests.
 NARRATION: Kneeling prayer opening: Performers open the dance in a kneeling position as if in prayer before rising to deliver welcoming gestures.
 NARRATION: Flower tossing finale: Dancers move in circles and scatter fragrant flowers from their metal dishes over one another and into the audience.
-NARRATION: Drill: Perform fluid welcoming arm sweeps while keeping the dish steady.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -221,18 +209,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute gentle torso curves and welcoming hand gestures.
+NARRATION: You can now: the building the dance of Panyembrama.
 NARRATION: I Wayan Beratha created and choreographed the dance for the Karawitan Conservatory.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Coordinate circular spatial group paths and flower tossing · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Panyembrama · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Coordinate circular spatial group paths and flower tossing.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Panyembrama.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A poised Balinese dance master who emphasizes precise classical line, reverence for tradition, and welcoming warmth.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -253,17 +241,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Maintain accentuated torso and body posture to the rhythm of gamelan music.
-NARRATION: Step 2: Form circular group spatial paths while scattering flower petals toward guests.
-NARRATION: Drill: Practice synchronized circular group travel while maintaining classical posture.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Kneeling prayer opening: Performers open the dance in a kneeling position as if in prayer before rising to deliver welcoming gestures.
 NARRATION: Flower tossing finale: Dancers move in circles and scatter fragrant flowers from their metal dishes over one another and into the audience.
-NARRATION: Drill: Time the flower-scattering gesture gracefully at the climax of the piece.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -289,7 +274,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate circular spatial group paths and flower tossing.
+NARRATION: You can now: the dancing it fully of Panyembrama.
 NARRATION: Panyembrama incorporates movements from legong, condong, and pendet.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

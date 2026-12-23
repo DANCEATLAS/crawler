@@ -1,6 +1,6 @@
 # Bump — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -68,12 +68,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Two partners bump hips against each other to the beat
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore the 1970s disco couple dance where partners bump hips to the beat.
@@ -81,10 +79,10 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic hip bumping to the beat · 13 min
+## Chapter 1 · First steps — the first steps of Bump · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic hip bumping to the beat.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bump.
 NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: 1970s dance historian and instructor
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -104,14 +102,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Two partners bump hips against each other to the beat
-NARRATION: Drill: Partner alignment
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Rhythmic hip contact
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -137,7 +133,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic hip bumping to the beat.
+NARRATION: You can now: the first steps of Bump.
 NARRATION: Associated with 1970s popular and disco dance culture.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -167,10 +163,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Two partners bump hips against each other to the beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hip Bump: Partners bump their hips against each other to the beat
@@ -229,10 +225,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Two partners bump hips against each other to the beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hip Bump: Partners bump their hips against each other to the beat

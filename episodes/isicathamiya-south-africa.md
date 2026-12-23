@@ -1,14 +1,14 @@
 # Isicathamiya — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable choir leader familiar with Zulu choral traditions.
 **Say it:** Isicathamiya, Mbube, Cothoza mfana, Isikhunzi, ingoma ebusuku
 
-## Episode 1 · Meet Isicathamiya · 8 min
+## Episode 1 · Meet Isicathamiya · 9 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Sound of the Night: Isicathamiya
@@ -72,10 +72,14 @@ NARRATION: Isicathamiya is shares music of Maskanda: Traditional Zulu music styl
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. A respectful note (30 s) · `first_step`
-NARRATION: The pre-performance circle formation is considered a sacred space for prayer and ancestral connection.
-ON SCREEN: Calm wide shot, no demonstration
-MUSIC: underscore
+### 9. Try one step (60 s) · `first_step`
+NARRATION: Before we go, one step. Semicircle formation with leader in front
+NARRATION: Standing still in makwaya choral position
+NARRATION: Count it: .
+NARRATION: Chapter 1 takes it slowly from here.
+ON SCREEN: Instructor, front view, slow
+ON SCREEN: Count on screen
+MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover the Zulu choral tradition that moved from the mining camps of South Africa to the global stage.
@@ -83,7 +87,206 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapters — withheld: sacred or restricted dance — Episode 1 only
+## Chapter 1 · First steps — Understand the vocal formation · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 1 — First steps. Today: Understand the vocal formation.
+NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: A knowledgeable choir leader familiar with Zulu choral traditions.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+ON SCREEN: Demonstration withheld until posture is sourced
+MUSIC: silence
+NEEDS: posture
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Call-and-response polyphony.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Semicircle formation with leader in front
+NARRATION: Step 2: Standing still in makwaya choral position
+NARRATION: Footwork from the sources: Soft tip-toe steps and synchronized leg movements known as 'i-steps'
+NARRATION: Drill: Practice call-and-response
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Executing synchronized 'i-steps' (leg dances)
+NARRATION: Drill: Learn the SATB roles
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+ON SCREEN: Options card: Seated or supported option: Performers can remain seated while focusing on vocal harmony and upper body gestures. · For children: A simplified call-and-response game focusing on vocal imitation and basic group movement.
+MUSIC: silence
+OPTIONS: Seated or supported option: Performers can remain seated while focusing on vocal harmony and upper body gestures. · For children: A simplified call-and-response game focusing on vocal imitation and basic group movement. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Understand the vocal formation.
+NARRATION: Competitions are a public platform for identity and social status.
+NARRATION: Next: Chapter 2.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 2 · Building the dance — the building the dance of Isicathamiya · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Isicathamiya.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: A knowledgeable choir leader familiar with Zulu choral traditions.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+ON SCREEN: Demonstration withheld until posture is sourced
+MUSIC: silence
+NEEDS: posture
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Call-and-response polyphony.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Semicircle formation with leader in front
+NARRATION: Step 2: Standing still in makwaya choral position
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Executing synchronized 'i-steps' (leg dances)
+NARRATION: i-steps: Synchronized leg dances performed to the rhythm of the song
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+ON SCREEN: Options card: Seated or supported option: Performers can remain seated while focusing on vocal harmony and upper body gestures. · For children: A simplified call-and-response game focusing on vocal imitation and basic group movement.
+MUSIC: silence
+OPTIONS: Seated or supported option: Performers can remain seated while focusing on vocal harmony and upper body gestures. · For children: A simplified call-and-response game focusing on vocal imitation and basic group movement. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Semicircle with leader in front
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: the building the dance of Isicathamiya.
+NARRATION: Joseph Shabalala, founder of Ladysmith Black Mambazo, and Solomon Linda, composer of 'Mbube'.
+NARRATION: Next: Chapter 3.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 3 · Dancing it fully — the dancing it fully of Isicathamiya · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Isicathamiya.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: A knowledgeable choir leader familiar with Zulu choral traditions.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+ON SCREEN: Demonstration withheld until posture is sourced
+MUSIC: silence
+NEEDS: posture
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Call-and-response polyphony.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Standing still in makwaya choral position
+NARRATION: Step 2: Executing synchronized 'i-steps' (leg dances)
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: i-steps: Synchronized leg dances performed to the rhythm of the song
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+ON SCREEN: Options card: Seated or supported option: Performers can remain seated while focusing on vocal harmony and upper body gestures. · For children: A simplified call-and-response game focusing on vocal imitation and basic group movement.
+MUSIC: silence
+OPTIONS: Seated or supported option: Performers can remain seated while focusing on vocal harmony and upper body gestures. · For children: A simplified call-and-response game focusing on vocal imitation and basic group movement. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Semicircle with leader in front
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: the dancing it fully of Isicathamiya.
+NARRATION: Evolved from traditional Zulu music and American minstrel/vaudeville influences; related to the 'Mbube' style.
+NARRATION: You know the dance. Go and dance it with people.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 

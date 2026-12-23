@@ -1,8 +1,8 @@
 # Tsestos — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic, clear folk dance practitioner focused on communal alignment and rhythm.
@@ -73,13 +73,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Grasp the belts (zonaria) of adjacent dancers on the left and right.
-NARRATION: Bend both knees deeply to maintain a low center of gravity throughout.
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how dancers in northern Greece lock belts and drop low into bent knees as the steady Zonaradiko explodes into the fast Tsestos.
@@ -87,11 +84,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the belt hold and continuous bent-knee stance · 13 min
+## Chapter 1 · First steps — the first steps of Tsestos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the belt hold and continuous bent-knee stance.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Tsestos.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An energetic, clear folk dance practitioner focused on communal alignment and rhythm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -111,19 +108,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Grasp the belts (zonaria) of adjacent dancers on the left and right.
-NARRATION: Step 2: Bend both knees deeply to maintain a low center of gravity throughout.
-NARRATION: Drill: Practice holding adjacent belts while maintaining a low bent-knee posture.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Follow the leader on the right side of the line in step with the Thracian rhythm.
-NARRATION: Step 4: Accelerate footwork speed while maintaining belt-hold as the transition to fast tsestos occurs.
-NARRATION: Drill: Walk in line to a steady rhythm while preserving hand placement on belts.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -146,18 +139,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the belt hold and continuous bent-knee stance.
+NARRATION: You can now: the first steps of Tsestos.
 NARRATION: Tsestos is performed during traditional Thracian village gatherings and celebrations, serving as an energetic communal line dance that transitions from the steady social pacing of Zonaradiko to an intense, high-energy finale.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute tempo transitions without breaking line hold · 13 min
+## Chapter 2 · Building the dance — the building the dance of Tsestos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute tempo transitions without breaking line hold.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Tsestos.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An energetic, clear folk dance practitioner focused on communal alignment and rhythm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -177,19 +170,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Grasp the belts (zonaria) of adjacent dancers on the left and right.
-NARRATION: Step 2: Bend both knees deeply to maintain a low center of gravity throughout.
-NARRATION: Drill: Practice accelerating footwork while maintaining knee flex.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Follow the leader on the right side of the line in step with the Thracian rhythm.
-NARRATION: Step 4: Accelerate footwork speed while maintaining belt-hold as the transition to fast tsestos occurs.
 NARRATION: Zonaria hold: Holding the belt of the adjacent dancer on each side throughout the movement.
 NARRATION: Inner belt-hold line: Forming a secondary fast line inside towards the center of the original dance line.
-NARRATION: Drill: Drill transitioning from regular line spacing into an inner center line.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,7 +203,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute tempo transitions without breaking line hold.
+NARRATION: You can now: the building the dance of Tsestos.
 NARRATION: Yiannis Katevas is documented as a notable performer associated with live Thracian Zonaradiko and Tsestos recordings.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -246,11 +234,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Follow the leader on the right side of the line in step with the Thracian rhythm.
-NARRATION: Step 2: Accelerate footwork speed while maintaining belt-hold as the transition to fast tsestos occurs.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Zonaria hold: Holding the belt of the adjacent dancer on each side throughout the movement.

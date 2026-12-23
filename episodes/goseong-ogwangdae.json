@@ -2,7 +2,7 @@
  "slug": "goseong-ogwangdae",
  "name": "Goseong ogwangdae",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-20T19:20:12Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -188,17 +188,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Enter the performance space with a rhythmic, grounded walk",
-     "Perform character-specific gestures (e.g., the aristocrat's swagger)",
-     "Count it: 다섯-여섯-일곱-여덟.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -220,15 +218,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Understand character through mask",
-   "level": "beginner",
+   "goal": "the first steps of Goseong ogwangdae",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Understand character through mask.",
+      "Chapter 1 — First steps. Today: the first steps of Goseong ogwangdae.",
       "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: The National Human Treasure, a grounded and wise farmer-dancer"
      ],
@@ -273,34 +271,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Enter the performance space with a rhythmic, grounded walk",
-      "Step 2: Perform character-specific gestures (e.g., the aristocrat's swagger)",
-      "Drill: Walking in the posture of a commoner"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "다섯-여섯-일곱-여덟",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Execute the 'Youngnam' style fluid arm movements",
-      "Step 4: Deliver dramatic lines while maintaining dance posture",
-      "Drill: Basic arm extensions in the Youngnam style"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "다섯-여섯-일곱-여덟",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -309,8 +305,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinating breath with simple percussion beats"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -329,14 +324,10 @@
       "Teachers of this dance warn against: the teacher corrects the students' posture, specifically emphasizing the need to lower the center of gravity and bend the knees"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the expressive arm gestures and facial mimicry (even without masks) while seated. · For children: A 'follow the leader' game where children mimic the different character masks (e.g., the 'clown' or the 'noble')."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the expressive arm gestures and facial mimicry (even without masks) while seated.",
-      "For children: A 'follow the leader' game where children mimic the different character masks (e.g., the 'clown' or the 'noble')."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -358,7 +349,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Understand character through mask.",
+      "You can now: the first steps of Goseong ogwangdae.",
       "The drama serves as social satire, mocking the landed gentry and exploring the domestic problems of wives.",
       "Next: Chapter 2."
      ],
@@ -426,16 +417,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Exit following the completion of the act's story"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "다섯-여섯-일곱-여덟",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -478,14 +470,10 @@
       "Teachers of this dance warn against: the teacher corrects the students' posture, specifically emphasizing the need to lower the center of gravity and bend the knees"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the expressive arm gestures and facial mimicry (even without masks) while seated. · For children: A 'follow the leader' game where children mimic the different character masks (e.g., the 'clown' or the 'noble')."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the expressive arm gestures and facial mimicry (even without masks) while seated.",
-      "For children: A 'follow the leader' game where children mimic the different character masks (e.g., the 'clown' or the 'noble')."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -575,17 +563,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Deliver dramatic lines while maintaining dance posture",
-      "Step 2: Exit following the completion of the act's story"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "다섯-여섯-일곱-여덟",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -628,14 +616,10 @@
       "Teachers of this dance warn against: the teacher corrects the students' posture, specifically emphasizing the need to lower the center of gravity and bend the knees"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the expressive arm gestures and facial mimicry (even without masks) while seated. · For children: A 'follow the leader' game where children mimic the different character masks (e.g., the 'clown' or the 'noble')."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the expressive arm gestures and facial mimicry (even without masks) while seated.",
-      "For children: A 'follow the leader' game where children mimic the different character masks (e.g., the 'clown' or the 'noble')."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -821,7 +805,8 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "the origins & history section",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Goseong_ogwangdae",
@@ -830,6 +815,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "7bfa403a1df9b619b7f537a1f76a606046afecb50575c0431587e1126182ae9f",
+ "input_fingerprint": "9f240f2fc9dd0a5a7b740e0dc9927645d6592b532fcdcf40101fbd7d4ba2546d",
  "hero_checked": "pass"
 }

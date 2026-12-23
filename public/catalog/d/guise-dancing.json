@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "guise-dancing",
  "name": "Guise dancing",
- "state": "teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GB"
@@ -72,9 +72,7 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "related_slugs": [
    "furry-dance"
   ]
@@ -89,6 +87,12 @@
    "notable_figures": "Historical and key groups noted in sources include antiquarian M. A. Courtney, author William Bottrell, music collectors Merv and Alison Davy, the Madron Guise Dancers, The St Ives Guisers, the Turkey Rhubarb band, and Pyba.",
    "regional_variants": "Regional expressions occur across West Cornwall, including Penzance, St Ives, Newlyn, Mousehole, and Madron. Padstow's Mummer's Day is considered by many as a surviving traditional form, distinguished by different music and blackened faces instead of masks. Modern celebrations feature processional parades, pub performances, and street plays.",
    "lineage": "Guise dancing belongs to the wider English and Cornish tradition of seasonal mummings and disguising. It incorporates custom figures of the skull-and-pole variety such as Penglaz and Pengyn, often performing alongside processional music groups."
+  },
+  "teaching": {
+   "rhythm": "technique not described in sources",
+   "formation": "processional parades, intimate pub circles, or theatrical play formations",
+   "level_notes": "technique not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -174,6 +178,24 @@
    "reference_recordings": [],
    "sound_description": "A traditional Cornish folk soundscape consisting of traditional tunes collected in West Cornwall, used to accompany mummers' plays and masked processional walking or dancing."
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "large processional parades, pub interiors, or open outdoor play spaces",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Turkey Rhubarb dance",
+     "description": "A traditional dance allegedly performed at the conclusion of guise dancing plays."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "Masks of Christmastide: The Guisers of West Cornwall",
    "logline": "Explore how West Cornwall's centuries-old tradition of masked mumming and street performance survives in modern winter festivals.",
@@ -190,6 +212,7 @@
     "Skull-and-pole figures Penglaz and Pengyn moving through crowds",
     "Mummers performing plays in public house interiors"
    ],
+   "instructor_persona": "A Cornish tradition enthusiast and mummer explaining the history of regional winter disguising.",
    "music_cue": "Traditional Cornish tunes collected by Merv and Alison Davy played on traditional folk instruments."
   },
   "connections": [
@@ -202,34 +225,69 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "researched_at": "2026-12-04T18:45:00Z",
   "qc_score": 9.7
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 4,
-  "of": 6,
+  "have": 5,
+  "of": 15,
   "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ]
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 9,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 12,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/guise-dancing.json"
  },
- "fingerprint": "5aac526fd9262ad3",
- "updated": "2026-12-22"
+ "fingerprint": "1165cb8b6cfa5f06",
+ "updated": "2026-12-23"
 }

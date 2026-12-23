@@ -1,8 +1,8 @@
 # Khon — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A veteran master dancer from the Thammasat University tradition who balances strict preservation of court gesture with martial agility
@@ -79,13 +79,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Assume the foundational grounded stance with flexed knees and aligned spine
-NARRATION: Perform codified head gestures, such as shaking the head sideways to signify refusal
-NARRATION: Count it: 1-2-3-4.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Step inside Thailand's royal court theater where silent dancers in monstrous masks enact the epic Ramakien using a centuries-old physical sign language.
@@ -93,11 +90,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the primary physical vocabulary of Khon language · 13 min
+## Chapter 1 · First steps — the first steps of Khon · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the primary physical vocabulary of Khon language.
-NARRATION: Level: Novice. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Khon.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: A veteran master dancer from the Thammasat University tradition who balances strict preservation of court gesture with martial agility
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -118,27 +115,22 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Assume the foundational grounded stance with flexed knees and aligned spine
-NARRATION: Step 2: Perform codified head gestures, such as shaking the head sideways to signify refusal
-NARRATION: Drill: Practice the torso and shoulder posture of court drama
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute character-specific physical vocabulary using synchronized movements of the neck, shoulders, and arms
-NARRATION: Step 4: Practice Vanara acrobatic drills including back flips and agile postures for monkey roles
-NARRATION: Drill: Isolate head and neck rotations to signal refusal and agreement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute basic arm and hand coordinates used by hero characters
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -157,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the primary physical vocabulary of Khon language.
+NARRATION: You can now: the first steps of Khon.
 NARRATION: Khon was traditionally presented exclusively at the royal court as a ritualized theatrical performance depicting the eternal struggle between good and evil through episodes of the Ramakien.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate character postures with piphat rhythms · 13 min
+## Chapter 2 · Building the dance — the building the dance of Khon · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate character postures with piphat rhythms.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Khon.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: A veteran master dancer from the Thammasat University tradition who balances strict preservation of court gesture with martial agility
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -189,20 +181,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Assume the foundational grounded stance with flexed knees and aligned spine
-NARRATION: Step 2: Perform codified head gestures, such as shaking the head sideways to signify refusal
-NARRATION: Drill: Rehearse the deep-knee martial stance of the demon warrior
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute character-specific physical vocabulary using synchronized movements of the neck, shoulders, and arms
-NARRATION: Step 4: Practice Vanara acrobatic drills including back flips and agile postures for monkey roles
 NARRATION: Head Shake of Refusal: Shaking the head distinctly to signify denial or refusal in the codified Khon movement language.
 NARRATION: Vanara Back Flip: Acrobatic backward flip executed by dancers portraying monkey warriors to display supernatural agility.
-NARRATION: Drill: Drill the light-footed, crouched movement of the monkey role
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +199,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Match steps to the rhythmic strikes of the klong khon drum
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -231,18 +217,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate character postures with piphat rhythms.
+NARRATION: You can now: the building the dance of Khon.
 NARRATION: Key historical and contemporary figures include King Narai of the Ayutthaya Kingdom; French diplomat Simon de la Loubère who documented the dance in 1687; choreographer Paew Snidvongseni who choreographed the 1958 film The Diamond Finger; former Prime Minister Kukrit Pramoj, a former Khon dancer who founded the Thammasat University Khon troupe; Queen Sirikit, who revived the annual performances by royal decree in 2007; and contemporary dancer Pichet Klunchun.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform combat partnering sequences and acrobatics · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Khon · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform combat partnering sequences and acrobatics.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Khon.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: A veteran master dancer from the Thammasat University tradition who balances strict preservation of court gesture with martial agility
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -263,18 +249,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Execute character-specific physical vocabulary using synchronized movements of the neck, shoulders, and arms
-NARRATION: Step 2: Practice Vanara acrobatic drills including back flips and agile postures for monkey roles
-NARRATION: Drill: Execute the Vanara back flip and landing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Head Shake of Refusal: Shaking the head distinctly to signify denial or refusal in the codified Khon movement language.
 NARRATION: Vanara Back Flip: Acrobatic backward flip executed by dancers portraying monkey warriors to display supernatural agility.
-NARRATION: Drill: Perform a stylized stage duel between a monkey warrior and a masked demon
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +267,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine continuous narrative pantomime with side-chorus recitation
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -303,7 +285,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform combat partnering sequences and acrobatics.
+NARRATION: You can now: the dancing it fully of Khon.
 NARRATION: Khon evolved from Ayutthaya court dramatic forms based on the Ramayana, incorporating staging conventions from lakhon nai.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

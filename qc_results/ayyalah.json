@@ -1,6 +1,6 @@
 {
  "slug": "ayyalah",
- "qc_at": "2026-11-07T17:30:18Z",
+ "qc_at": "2026-12-23T03:52:03Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['ritual']"
+   "detail": "sacred=False cues=['ritual'] read=open"
   }
  ],
  "judge": {
@@ -106,9 +106,10 @@
   "verdict": "publish",
   "notes": "The profile is high quality but suffers from a common conflation between the collective Ayyalah and the solo sport/performance of Yowlah. While the UNESCO-recognized Ayyalah is described well, the inclusion of 'Al-Yawlah' as a synonym is a significant terminological error that should be corrected for academic rigor."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "judge_score=8.5",
   "doubts=2"

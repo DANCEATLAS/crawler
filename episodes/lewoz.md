@@ -1,6 +1,6 @@
 # Lewoz — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
 
@@ -87,11 +87,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Internalize the communal call-and-response and two-beat lewoz meter. · 13 min
+## Chapter 1 · First steps — the first steps of Lewoz · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Internalize the communal call-and-response and two-beat lewoz meter..
-NARRATION: Level: Level 1: The Lawonn Pulse. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Lewoz.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A seasoned practitioner from northern Basse-Terre who respects the combative roots and conversational intimacy of the swaré léwoz.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -111,7 +111,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Listen to the two-beat boula rhythm and count the fundamental meter.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -119,7 +118,6 @@ COUNTS: count the 2-beat bar out loud, then in pairs of bars · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Practice vocal response in unison with the ensemble chorus.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 2-beat bar out loud, then in pairs of bars · repetitions: 3
@@ -129,7 +127,6 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Hold the circle boundary while stepping on the primary pulse.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,18 +144,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Internalize the communal call-and-response and two-beat lewoz meter..
+NARRATION: You can now: the first steps of Lewoz.
 NARRATION: Historically held fortnightly on Saturdays near large plantations around payday and during carnival season, swaré léwoz provided agricultural laborers an outlet for communication, celebration, and resistance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Step into the lawonn and establish direct physical connection with the drummer. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Lewoz · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Step into the lawonn and establish direct physical connection with the drummer..
-NARRATION: Level: Level 2: Entering the Circle. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Lewoz.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A seasoned practitioner from northern Basse-Terre who respects the combative roots and conversational intimacy of the swaré léwoz.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -178,7 +175,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Practice stepping forward into the center on the opening theme.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -186,7 +182,6 @@ COUNTS: count the 2-beat bar out loud, then in pairs of bars · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Orient the torso and gaze directly toward the makè drummer.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 2-beat bar out loud, then in pairs of bars · repetitions: 3
@@ -196,7 +191,6 @@ NEEDS: signature moves
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute steady transitional walking steps across the floor.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -214,18 +208,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Step into the lawonn and establish direct physical connection with the drummer..
+NARRATION: You can now: the building the dance of Lewoz.
 NARRATION: Celebrated masters of the swaré léwoz tradition, particularly in the northern Basse-Terre cane-growing region, include Antoine Sopta, Christian Aigle, François Mauléon (known as Carnot), Marcel Lollia (known as Vélo), and Henri Délos.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Improvise movement phrases that interact with percussion breaks. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Lewoz · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Improvise movement phrases that interact with percussion breaks..
-NARRATION: Level: Level 3: The Makè Dialogue. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Lewoz.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A seasoned practitioner from northern Basse-Terre who respects the combative roots and conversational intimacy of the swaré léwoz.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -245,7 +239,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Deliver sudden rhythmic stops that signal a repriz break to the drum.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -253,7 +246,6 @@ COUNTS: count the 2-beat bar out loud, then in pairs of bars · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Vary movement intensity in response to improvised drum accents.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 2-beat bar out loud, then in pairs of bars · repetitions: 3
@@ -263,7 +255,6 @@ NEEDS: signature moves
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Exit the lawonn gracefully to yield the clearing to the next dancer.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -281,7 +272,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Improvise movement phrases that interact with percussion breaks..
+NARRATION: You can now: the dancing it fully of Lewoz.
 NARRATION: Rooted in West African drumming and song traditions from the Gulf of Guinea and the Congo basin brought by enslaved laborers, gwoka shares kinship with other Caribbean diaspora traditions including Martinican bèlè, Cuban rumba, Haitian rasin, and Puerto Rican bomba.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

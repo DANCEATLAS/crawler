@@ -1,6 +1,6 @@
 {
  "slug": "siva-afi",
- "qc_at": "2026-11-20T19:45:48Z",
+ "qc_at": "2026-12-23T03:52:03Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=[]"
+   "detail": "sacred=False cues=[] read=open"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "Well-sourced profile on Siva Afi with precise historical details and correct cultural context. Teaching and music sections lack deep detail due to source limitations, but overall structure is solid and safe."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "judge_score=8.5"
  ],

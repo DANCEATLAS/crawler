@@ -2,7 +2,7 @@
  "slug": "dhamal-sufi",
  "name": "Dhamail",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-09T20:36:27Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -183,17 +183,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Form a circle with other dancers.",
-     "Begin clapping hands rhythmically in time with the music.",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -215,16 +213,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn basic circle formation and hand clapping rhythm.",
-   "level": "Beginner",
+   "goal": "the first steps of Dhamail",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn basic circle formation and hand clapping rhythm..",
-      "Level: Beginner. Difficulty of the dance overall: beginner to intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Dhamail.",
+      "Level: beginner. Difficulty of the dance overall: beginner to intermediate.",
       "Your instructor: A Sylheti woman experienced in traditional wedding dances, warm and encouraging, emphasizing communal joy and spiritual meaning."
      ],
      "on_screen": [
@@ -267,34 +265,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a circle with other dancers.",
-      "Step 2: Begin clapping hands rhythmically in time with the music.",
-      "Drill: Practice standing in a circle facing inward."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Follow the lead singer's vocal cues.",
-      "Step 4: Increase movement speed as tempo accelerates.",
-      "Drill: Clap hands steadily to a slow beat."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -303,8 +299,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Follow a lead vocal cue with simple call and response."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -345,7 +340,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn basic circle formation and hand clapping rhythm..",
+      "You can now: the first steps of Dhamail.",
       "Dhamail is performed mainly by women during marriages and auspicious events.",
       "Next: Chapter 2."
      ],
@@ -360,16 +355,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Increase tempo and maintain rhythm while moving.",
-   "level": "Intermediate",
+   "goal": "the building the dance of Dhamail",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Increase tempo and maintain rhythm while moving..",
-      "Level: Intermediate. Difficulty of the dance overall: beginner to intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Dhamail.",
+      "Level: intermediate. Difficulty of the dance overall: beginner to intermediate.",
       "Your instructor: A Sylheti woman experienced in traditional wedding dances, warm and encouraging, emphasizing communal joy and spiritual meaning."
      ],
      "on_screen": [
@@ -412,17 +407,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Step out when unable to keep pace as dancers are removed.",
-      "Drill: Clap hands at a faster tempo."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -430,8 +425,7 @@
      "duration_s": 150,
      "narration": [
       "Circle Clapping: Dancers clap hands rhythmically while moving in a circle.",
-      "Removal Step: Dancers unable to keep pace step out as tempo accelerates.",
-      "Drill: Step lightly in a circle while clapping."
+      "Removal Step: Dancers unable to keep pace step out as tempo accelerates."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -448,8 +442,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Practice stepping out safely when unable to keep pace."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -490,7 +483,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Increase tempo and maintain rhythm while moving..",
+      "You can now: the building the dance of Dhamail.",
       "Folk composers Radharaman Dutta and Arkum Shah are noted for introducing the dhamail dance tradition to Sylhet.",
       "Next: Chapter 3."
      ],
@@ -505,16 +498,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Sustain fast tempo and coordinate group dynamics.",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Dhamail",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Sustain fast tempo and coordinate group dynamics..",
-      "Level: Advanced. Difficulty of the dance overall: beginner to intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Dhamail.",
+      "Level: advanced. Difficulty of the dance overall: beginner to intermediate.",
       "Your instructor: A Sylheti woman experienced in traditional wedding dances, warm and encouraging, emphasizing communal joy and spiritual meaning."
      ],
      "on_screen": [
@@ -557,18 +550,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Increase movement speed as tempo accelerates.",
-      "Step 2: Step out when unable to keep pace as dancers are removed.",
-      "Drill: Maintain clapping and foot movement at peak tempo."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -576,8 +568,7 @@
      "duration_s": 150,
      "narration": [
       "Circle Clapping: Dancers clap hands rhythmically while moving in a circle.",
-      "Removal Step: Dancers unable to keep pace step out as tempo accelerates.",
-      "Drill: React quickly to tempo changes and removal cues."
+      "Removal Step: Dancers unable to keep pace step out as tempo accelerates."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -594,8 +585,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Support other dancers and maintain group cohesion."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -636,7 +626,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Sustain fast tempo and coordinate group dynamics..",
+      "You can now: the dancing it fully of Dhamail.",
       "Dhamail is part of the Bengali folk music and dance tradition, with historical references from the 14th century and development influenced by regional poets and composers in Bengal.",
       "You know the dance. Go and dance it with people."
      ],
@@ -790,7 +780,8 @@
   "licensed reference footage",
   "the how-it-is-danced section",
   "the costume & setting section",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Dhamail",
@@ -799,6 +790,6 @@
  "claims_verified": 9,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "13342ac90ab9489496880ee19ee91bb9678b414165bd91e632be2d57562e135b",
+ "input_fingerprint": "1b34b7c3440e1ef8883ddd64b27440f04063d03248a533ce9d3206e4185eff73",
  "hero_checked": "pass"
 }

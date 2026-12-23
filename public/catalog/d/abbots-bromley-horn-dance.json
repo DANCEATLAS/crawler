@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "abbots-bromley-horn-dance",
  "name": "Abbots Bromley Horn Dance",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GB"
@@ -136,9 +136,7 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -163,6 +161,12 @@
    "notable_figures": "Historical figures associated with the documentation and preservation of the dance include Robert Plot, who detailed the custom in 1686, Richard Wilkes, Cecil Sharp who published its music in 1912, and Violet Alford who analyzed its folklore characteristics.",
    "regional_variants": "Shortly after Sharp recorded the Abbots Bromley horn dance, versions of it began to be performed outside of the village by members of the English Folk Dance Society. The dance was brought to America in the 1920s by May Gadd and Frank Smith, and has been performed by the Thaxted Morris Men at Morris Ring meetings.",
    "lineage": "According to local tradition, the dance has been led by the same family throughout the period since its 18th-century re-establishment, passing from the Bentley family to the Fowells in the early 20th century."
+  },
+  "teaching": {
+   "rhythm": "4/4 meter",
+   "formation": "Circular procession and double column rows",
+   "level_notes": "Steady rhythmical plod, carrying heavy antlers weighing up to 25.5 lbs.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -327,6 +331,24 @@
    "reference_recordings": [],
    "sound_description": "Accompanied by an accordion, a triangle, and the percussive clatter of a hobby horse's jaw and a bow and arrow marking time in a steady processional rhythm."
   },
+  "movement_profile": {
+   "posture": "steady rhythmical plod",
+   "footwork": "not described in sources",
+   "arms_and_hands": "holding wooden poles mounted with heavy reindeer antlers",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Circular procession and two opposing rows facing off and crossing over",
+   "partnering": "not described in sources",
+   "tempo_feel": "steady",
+   "signature_moves": [
+    {
+     "name": "Horn Carrier Circle",
+     "description": "Dancers process in a circle carrying heavy reindeer antlers on wooden poles."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "moving the authentic 11th-century horns outside the parish"
+  },
   "episode_brief": {
    "title_hook": "The 1,000-Year-Old Antlers of Abbots Bromley",
    "logline": "Twelve performers march through an English village carrying medieval reindeer antlers in a living rural ritual.",
@@ -342,6 +364,7 @@
     "Green and red jackets with oak leaf patterns",
     "Hobby horse frame"
    ],
+   "instructor_persona": "A traditional local folk dancer grounded in Staffordshire history.",
    "music_cue": "Traditional Buckley tune or a 4/4 processional accordion melody."
   },
   "connections": [
@@ -354,27 +377,89 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "researched_at": "2026-12-03T12:21:17Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
   "via": {
    "posture": "performance"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "performances": [
+  {
+   "youtube_id": "q5qCfQlipqE",
+   "url": "https://www.youtube.com/watch?v=q5qCfQlipqE",
+   "analysed_on": "2026-11-24",
+   "observation": {
+    "setting": "an outdoor stone paved courtyard at night, illuminated by soft ground lighting and candlelight, with an audience watching from the edges",
+    "dancers": "a group of mixed adults and children, mostly men/boys visible wearing horn sets, plus supporting characters including someone carrying a red umbrella, a hobby horse, and a jester figure",
+    "formation_and_space": "a single-file procession entering and moving in a curving line around the stone courtyard, following a fiddler standing near the steps",
+    "posture": "upright torso, relaxed knees, carrying weight naturally while walking or stepping in rhythm",
+    "footwork": "marching or stepping to the beat in a continuous progression along the path; exact footwork details obscured by darkness and camera angle",
+    "arms_and_hands": "each dancer holds a large pair of real antlers raised near their chest or head with both hands; auxiliary performers hold bows, umbrellas, or props",
+    "hips_and_torso": "minimal torso movement, upright and steady while walking in procession",
+    "partnering": "none; dancers move individually in single file procession",
+    "levels_jumps_turns": "none observed; steady ground-level walking and marching",
+    "costume_and_props": "tunics in rust-orange and blue over shirts, dark trousers or sandals, each wearing a large set of real deer antlers held in front of their chest/shoulders; auxiliary characters include a jester in multi-colored ragged clothes, a hobby horse operator, and a person holding a red parasol",
+    "cannot_infer": "exact footwork, weight changes, and subtle upper body nuances are obscured by low-light night conditions and distance from the camera",
+    "music_heard": {
+     "instruments": [
+      "fiddle"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 7,
+      "end_s": 25,
+      "what": "dancers file into the courtyard in a single-file line, each holding up a large pair of antlers in front of their chests while marching to the fiddle tune"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 5,
-  "runtime_min": 9,
-  "polished": false,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 6,
+  "runtime_min": 50,
+  "polished": true,
   "file": "episodes/abbots-bromley-horn-dance.json"
  },
- "fingerprint": "fedc2c6dc8bd6765",
- "updated": "2026-12-22"
+ "fingerprint": "91ff0a09f479f723",
+ "updated": "2026-12-23"
 }

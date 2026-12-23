@@ -1,8 +1,8 @@
 # Perkhuli — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A village elder from Svaneti, emphasizing strength, unity, and the weight of tradition
@@ -76,13 +76,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Form a closed circle with other male dancers
-NARRATION: Link arms or shoulders to establish a communal frame
-NARRATION: Count it: 1-2-3, 2-2-3 (three counts a bar).
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: In the high Caucasus, men build rotating towers of flesh and bone to the sound of ancient polyphony.
@@ -90,11 +87,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic circle rotation · 13 min
+## Chapter 1 · First steps — the first steps of Perkhuli · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic circle rotation.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Perkhuli.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: A village elder from Svaneti, emphasizing strength, unity, and the weight of tradition
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -116,27 +113,22 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form a closed circle with other male dancers
-NARRATION: Step 2: Link arms or shoulders to establish a communal frame
-NARRATION: Drill: Walking in a synchronized circle to a 4/4 beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute slow walking steps in a circular path for the 4/4 slow round
-NARRATION: Step 4: Increase tempo for the fast round while maintaining the circle integrity
-NARRATION: Drill: Maintaining arm linkage while changing tempo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practicing the transition from slow to fast rounds
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +136,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Loss of synchronization in the circle which can destabilize the multi-level tower
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Participants sit in a circle and perform synchronized arm movements and rhythmic clapping to the 4/4 time. · For children: A 'follow the leader' circle dance where children try to match the speed of the 'elder' in the center.
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants sit in a circle and perform synchronized arm movements and rhythmic clapping to the 4/4 time. · For children: A 'follow the leader' circle dance where children try to match the speed of the 'elder' in the center. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -156,18 +146,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic circle rotation.
+NARRATION: You can now: the first steps of Perkhuli.
 NARRATION: As a round dance, it serves as a communal expression of unity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Develop the strength for the base · 13 min
+## Chapter 2 · Building the dance — the building the dance of Perkhuli · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Develop the strength for the base.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Perkhuli.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: A village elder from Svaneti, emphasizing strength, unity, and the weight of tradition
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -189,16 +179,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: For advanced levels, ascend to the shoulders of the base dancers to form the second tier
-NARRATION: Drill: Weight-bearing stance practice
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Multi-level tower: Dancers stand on the shoulders of the base circle to create a two-tiered rotating structure
-NARRATION: Drill: Synchronized circular movement while carrying static weight
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,7 +196,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Communication cues for the circle
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -216,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Loss of synchronization in the circle which can destabilize the multi-level tower
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Participants sit in a circle and perform synchronized arm movements and rhythmic clapping to the 4/4 time. · For children: A 'follow the leader' circle dance where children try to match the speed of the 'elder' in the center.
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants sit in a circle and perform synchronized arm movements and rhythmic clapping to the 4/4 time. · For children: A 'follow the leader' circle dance where children try to match the speed of the 'elder' in the center. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -228,17 +213,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Develop the strength for the base.
+NARRATION: You can now: the building the dance of Perkhuli.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the multi-level tower · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Perkhuli · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the multi-level tower.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Perkhuli.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: A village elder from Svaneti, emphasizing strength, unity, and the weight of tradition
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -260,17 +245,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Increase tempo for the fast round while maintaining the circle integrity
-NARRATION: Step 2: For advanced levels, ascend to the shoulders of the base dancers to form the second tier
-NARRATION: Drill: Safe mounting techniques for the upper tier
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Multi-level tower: Dancers stand on the shoulders of the base circle to create a two-tiered rotating structure
-NARRATION: Drill: Balancing on moving shoulders
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,7 +262,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Rotating the full two-level structure in 3/4 time
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -288,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Loss of synchronization in the circle which can destabilize the multi-level tower
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Participants sit in a circle and perform synchronized arm movements and rhythmic clapping to the 4/4 time. · For children: A 'follow the leader' circle dance where children try to match the speed of the 'elder' in the center.
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants sit in a circle and perform synchronized arm movements and rhythmic clapping to the 4/4 time. · For children: A 'follow the leader' circle dance where children try to match the speed of the 'elder' in the center. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -300,7 +279,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the multi-level tower.
+NARRATION: You can now: the dancing it fully of Perkhuli.
 NARRATION: Perkhuli is a 'predominantly male folk round dance' that has evolved into at least 20 distinct versions across Georgia.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

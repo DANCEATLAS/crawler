@@ -2,7 +2,7 @@
  "slug": "orunyege-ntogoro",
  "name": "Orunyege-Ntogoro",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-04T18:57:35Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -191,17 +191,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Leg shaking: Men shake the leg to sound the ebinyege rattles in time with the drum",
-     "Hip rotation: Women rotate hips to move the entogoro waist rings",
-     "Count it: the rhythm is dictated by the drum beats rather than verbal .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -223,16 +221,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Mastering the rattle sound",
-   "level": "1",
+   "goal": "the first steps of Orunyege-Ntogoro",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Mastering the rattle sound.",
-      "Level: 1. Difficulty of the dance overall: advanced.",
+      "Chapter 1 — First steps. Today: the first steps of Orunyege-Ntogoro.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: A respected community elder or a lead dancer from a traditional troupe who emphasizes both the physical demand and the cultural respect required."
      ],
      "on_screen": [
@@ -276,34 +274,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Leg shaking: Men shake the leg to sound the ebinyege rattles in time with the drum",
-      "Step 2: Hip rotation: Women rotate hips to move the entogoro waist rings",
-      "Drill: Isolating the leg shake to create a clean rattle sound"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "the rhythm is dictated by the drum beats rather than verbal ",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Jumping: Acrobatic vertical jumps performed by male dancers",
-      "Step 4: Spinning: Rapid turns to showcase agility",
-      "Drill: Matching the rattle strike to a basic drum pulse"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "the rhythm is dictated by the drum beats rather than verbal ",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -331,14 +327,10 @@
       "Teachers of this dance warn against: not moving the waist correctly"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the leg shaking movements while seated to sound the rattles without the strain of jumping. · For children: A 'last one standing' game where children try to keep their rattles sounding the longest."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the leg shaking movements while seated to sound the rattles without the strain of jumping.",
-      "For children: A 'last one standing' game where children try to keep their rattles sounding the longest."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -360,7 +352,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Mastering the rattle sound.",
+      "You can now: the first steps of Orunyege-Ntogoro.",
       "Beyond courtship, the dance is performed at weddings, initiation ceremonies, and social gatherings.",
       "Next: Chapter 2."
      ],
@@ -375,16 +367,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Hip and torso fluidity",
-   "level": "2",
+   "goal": "the building the dance of Orunyege-Ntogoro",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Hip and torso fluidity.",
-      "Level: 2. Difficulty of the dance overall: advanced.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Orunyege-Ntogoro.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
       "Your instructor: A respected community elder or a lead dancer from a traditional troupe who emphasizes both the physical demand and the cultural respect required."
      ],
      "on_screen": [
@@ -428,17 +420,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Syncopated stepping: Coordinated footwork following the master of ceremonies' cues",
-      "Drill: Rotating the hips to move a waist-level weight"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "the rhythm is dictated by the drum beats rather than verbal ",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -446,8 +438,7 @@
      "duration_s": 150,
      "narration": [
       "Ebinyege Shaking: Rhythmic leg vibration to sound the gourd rattles",
-      "Entogoro Sway: Hip movements designed to highlight the beaded waist rings",
-      "Drill: Walking in a circle while maintaining hip rhythm"
+      "Entogoro Sway: Hip movements designed to highlight the beaded waist rings"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -483,14 +474,10 @@
       "Teachers of this dance warn against: not moving the waist correctly"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the leg shaking movements while seated to sound the rattles without the strain of jumping. · For children: A 'last one standing' game where children try to keep their rattles sounding the longest."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the leg shaking movements while seated to sound the rattles without the strain of jumping.",
-      "For children: A 'last one standing' game where children try to keep their rattles sounding the longest."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -512,7 +499,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Hip and torso fluidity.",
+      "You can now: the building the dance of Orunyege-Ntogoro.",
       "The performance is led by the omukama, a master of ceremonies who acts as the singer and director.",
       "Next: Chapter 3."
      ],
@@ -527,16 +514,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Stamina and Agility",
-   "level": "3",
+   "goal": "the dancing it fully of Orunyege-Ntogoro",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Stamina and Agility.",
-      "Level: 3. Difficulty of the dance overall: advanced.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Orunyege-Ntogoro.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
       "Your instructor: A respected community elder or a lead dancer from a traditional troupe who emphasizes both the physical demand and the cultural respect required."
      ],
      "on_screen": [
@@ -580,18 +567,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Spinning: Rapid turns to showcase agility",
-      "Step 2: Syncopated stepping: Coordinated footwork following the master of ceremonies' cues",
-      "Drill: Combining leg shakes with vertical jumps"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "the rhythm is dictated by the drum beats rather than verbal ",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -599,8 +585,7 @@
      "duration_s": 150,
      "narration": [
       "Ebinyege Shaking: Rhythmic leg vibration to sound the gourd rattles",
-      "Entogoro Sway: Hip movements designed to highlight the beaded waist rings",
-      "Drill: Sustaining high-energy movement for five minutes without breaking rhythm"
+      "Entogoro Sway: Hip movements designed to highlight the beaded waist rings"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -636,14 +621,10 @@
       "Teachers of this dance warn against: not moving the waist correctly"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the leg shaking movements while seated to sound the rattles without the strain of jumping. · For children: A 'last one standing' game where children try to keep their rattles sounding the longest."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the leg shaking movements while seated to sound the rattles without the strain of jumping.",
-      "For children: A 'last one standing' game where children try to keep their rattles sounding the longest."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -665,7 +646,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Stamina and Agility.",
+      "You can now: the dancing it fully of Orunyege-Ntogoro.",
       "The dance belongs to the folk traditions of the Bunyoro-Kitara and Tooro Kingdoms.",
       "You know the dance. Go and dance it with people."
      ],
@@ -881,7 +862,8 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Orunyege-Ntogoro",
@@ -890,6 +872,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "727d356c36cce5c2d2d2d12b862e7b8ce733cac3388b50e757be4eae164fc971",
+ "input_fingerprint": "d7202bb489579b9b24cacc3deeeba2587d837efb0ab4e80e478140ac57e9f576",
  "hero_checked": "pass"
 }

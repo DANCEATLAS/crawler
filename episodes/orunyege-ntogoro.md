@@ -1,8 +1,8 @@
 # Orunyege-Ntogoro — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respected community elder or a lead dancer from a traditional troupe who emphasizes both the physical demand and the cultural respect required.
@@ -78,13 +78,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Leg shaking: Men shake the leg to sound the ebinyege rattles in time with the drum
-NARRATION: Hip rotation: Women rotate hips to move the entogoro waist rings
-NARRATION: Count it: the rhythm is dictated by the drum beats rather than verbal .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: In the kingdoms of western Uganda, a suitor's marriage prospects depend on his ability to out-dance his rivals in a grueling test of stamina and rhythm.
@@ -92,11 +89,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Mastering the rattle sound · 13 min
+## Chapter 1 · First steps — the first steps of Orunyege-Ntogoro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Mastering the rattle sound.
-NARRATION: Level: 1. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Orunyege-Ntogoro.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: A respected community elder or a lead dancer from a traditional troupe who emphasizes both the physical demand and the cultural respect required.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -117,21 +114,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Leg shaking: Men shake the leg to sound the ebinyege rattles in time with the drum
-NARRATION: Step 2: Hip rotation: Women rotate hips to move the entogoro waist rings
-NARRATION: Drill: Isolating the leg shake to create a clean rattle sound
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: the rhythm is dictated by the drum beats rather than verbal  · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Jumping: Acrobatic vertical jumps performed by male dancers
-NARRATION: Step 4: Spinning: Rapid turns to showcase agility
-NARRATION: Drill: Matching the rattle strike to a basic drum pulse
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: the rhythm is dictated by the drum beats rather than verbal  · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -147,9 +140,7 @@ NARRATION: Teachers of this dance warn against: waist not moving correctly
 NARRATION: Teachers of this dance warn against: moving out of position
 NARRATION: Teachers of this dance warn against: not moving the waist correctly
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the leg shaking movements while seated to sound the rattles without the strain of jumping. · For children: A 'last one standing' game where children try to keep their rattles sounding the longest.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the leg shaking movements while seated to sound the rattles without the strain of jumping. · For children: A 'last one standing' game where children try to keep their rattles sounding the longest. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the rhythm is dictated by the drum beats rather than verbal .
@@ -159,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Mastering the rattle sound.
+NARRATION: You can now: the first steps of Orunyege-Ntogoro.
 NARRATION: Beyond courtship, the dance is performed at weddings, initiation ceremonies, and social gatherings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Hip and torso fluidity · 13 min
+## Chapter 2 · Building the dance — the building the dance of Orunyege-Ntogoro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Hip and torso fluidity.
-NARRATION: Level: 2. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Orunyege-Ntogoro.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: A respected community elder or a lead dancer from a traditional troupe who emphasizes both the physical demand and the cultural respect required.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -191,17 +182,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Syncopated stepping: Coordinated footwork following the master of ceremonies' cues
-NARRATION: Drill: Rotating the hips to move a waist-level weight
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: the rhythm is dictated by the drum beats rather than verbal  · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ebinyege Shaking: Rhythmic leg vibration to sound the gourd rattles
 NARRATION: Entogoro Sway: Hip movements designed to highlight the beaded waist rings
-NARRATION: Drill: Walking in a circle while maintaining hip rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -221,9 +210,7 @@ NARRATION: Teachers of this dance warn against: waist not moving correctly
 NARRATION: Teachers of this dance warn against: moving out of position
 NARRATION: Teachers of this dance warn against: not moving the waist correctly
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the leg shaking movements while seated to sound the rattles without the strain of jumping. · For children: A 'last one standing' game where children try to keep their rattles sounding the longest.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the leg shaking movements while seated to sound the rattles without the strain of jumping. · For children: A 'last one standing' game where children try to keep their rattles sounding the longest. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the rhythm is dictated by the drum beats rather than verbal .
@@ -233,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Hip and torso fluidity.
+NARRATION: You can now: the building the dance of Orunyege-Ntogoro.
 NARRATION: The performance is led by the omukama, a master of ceremonies who acts as the singer and director.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Stamina and Agility · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Orunyege-Ntogoro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Stamina and Agility.
-NARRATION: Level: 3. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Orunyege-Ntogoro.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: A respected community elder or a lead dancer from a traditional troupe who emphasizes both the physical demand and the cultural respect required.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -265,18 +252,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Spinning: Rapid turns to showcase agility
-NARRATION: Step 2: Syncopated stepping: Coordinated footwork following the master of ceremonies' cues
-NARRATION: Drill: Combining leg shakes with vertical jumps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: the rhythm is dictated by the drum beats rather than verbal  · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ebinyege Shaking: Rhythmic leg vibration to sound the gourd rattles
 NARRATION: Entogoro Sway: Hip movements designed to highlight the beaded waist rings
-NARRATION: Drill: Sustaining high-energy movement for five minutes without breaking rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -296,9 +280,7 @@ NARRATION: Teachers of this dance warn against: waist not moving correctly
 NARRATION: Teachers of this dance warn against: moving out of position
 NARRATION: Teachers of this dance warn against: not moving the waist correctly
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the leg shaking movements while seated to sound the rattles without the strain of jumping. · For children: A 'last one standing' game where children try to keep their rattles sounding the longest.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the leg shaking movements while seated to sound the rattles without the strain of jumping. · For children: A 'last one standing' game where children try to keep their rattles sounding the longest. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the rhythm is dictated by the drum beats rather than verbal .
@@ -308,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Stamina and Agility.
+NARRATION: You can now: the dancing it fully of Orunyege-Ntogoro.
 NARRATION: The dance belongs to the folk traditions of the Bunyoro-Kitara and Tooro Kingdoms.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

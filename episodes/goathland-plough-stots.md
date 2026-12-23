@@ -1,6 +1,6 @@
 # Goathland Plough Stots — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; two or more connections; teaching steps written out
 

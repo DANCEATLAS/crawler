@@ -1,6 +1,6 @@
 # Argentine Tango — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); teaching steps written out
 
@@ -70,13 +70,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Improvised walking step in embrace
-NARRATION: Cortes y quebradas pauses and poses
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover the improvised, passionate world of Argentine tango from the bustling ports of Buenos Aires to global stages.
@@ -84,10 +81,10 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the basic embrace and rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Argentine Tango · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the basic embrace and rhythm.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Argentine Tango.
 NARRATION: Level: beginner. 
 NARRATION: Your instructor: A knowledgeable milonguero rooted in traditional Buenos Aires culture
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -109,16 +106,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Improvised walking step in embrace
-NARRATION: Step 2: Cortes y quebradas pauses and poses
-NARRATION: Drill: Listen to the 2/4 dos por cuatro pulse
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Practice the basic walking step in embrace
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -145,7 +139,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the basic embrace and rhythm.
+NARRATION: You can now: the first steps of Argentine Tango.
 NARRATION: Expresses nostalgia, sadness, and the socio-economic realities of immigrants and the working class in the Río de la Plata region, celebrated as cultural heritage.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -177,12 +171,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Improvised walking step in embrace
-NARRATION: Step 2: Cortes y quebradas pauses and poses
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: cortes y quebradas: cuts and breaks, pauses and poses
@@ -244,12 +237,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Improvised walking step in embrace
-NARRATION: Step 2: Cortes y quebradas pauses and poses
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: cortes y quebradas: cuts and breaks, pauses and poses

@@ -2,7 +2,7 @@
  "slug": "mazurka-creole",
  "name": "Mazurka Creole",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-11-23T23:53:13Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -180,16 +180,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Suspension",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -211,15 +210,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn the basic swaying movement.",
-   "level": "beginner",
+   "goal": "the first steps of Mazurka Creole",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn the basic swaying movement..",
+      "Chapter 1 — First steps. Today: the first steps of Mazurka Creole.",
       "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: Cultural historian or traditional Martinican dance practitioner"
      ],
@@ -263,25 +262,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Suspension",
-      "Drill: Weight transfer"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Rhythmic swaying"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -341,7 +338,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn the basic swaying movement..",
+      "You can now: the first steps of Mazurka Creole.",
       "It is a traditional dance of Martinique and serves as the etymological root for the modern zouk dance style.",
       "Next: Chapter 2."
      ],
@@ -408,16 +405,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Suspension"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -550,16 +548,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Suspension"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -793,6 +792,6 @@
  "claims_verified": 5,
  "claims": 5,
  "polished": false,
- "input_fingerprint": "f07e2d3d6079122631495513b87fc47ff45bdb3a1afb7a42ac90b260474989c7",
+ "input_fingerprint": "317333b39324041c5a6cfdba01a9b3fc1eeb262817b1ca7d23de538a4d961e62",
  "hero_checked": null
 }

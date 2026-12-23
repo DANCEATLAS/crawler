@@ -2,13 +2,13 @@
  "slug": "mbende-jerusarema-dance",
  "name": "Mbende Jerusarema dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-19T15:32:14Z",
  "qc_score": 10.0,
- "status": "withheld-chapters",
+ "status": "draft",
  "release_status": "not_validated",
- "sacred": true,
- "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "sacred": false,
+ "chapters_note": null,
  "formula": {
   "episode_1": [
    "hook",
@@ -188,15 +188,19 @@
    },
    {
     "code": "first_step",
-    "title": "A respectful note",
-    "duration_s": 30,
+    "title": "Try one step",
+    "duration_s": 60,
     "narration": [
-     "While initially used for ritual, fertility, and death commemorations, it is performed openly today at social celebrations, funerals, and civic events; sacred origins do not impose outside participant bans."
+     "Before we go, one step. Assume a grounded crouch with knees bent and torso forward.",
+     "Jerk both elbows back and forward in a sharp, rhythmic pump.",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
-     "Calm wide shot, no demonstration"
+     "Instructor, front view, slow",
+     "Count on screen"
     ],
-    "music": "underscore"
+    "music": "lesson_slow"
    },
    {
     "code": "close",
@@ -212,9 +216,464 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 525
+  "runtime_s": 555
  },
- "chapters": [],
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the ground stance and mole-mimicry kick",
+   "level": "Foundations",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the ground stance and mole-mimicry kick.",
+      "Level: Foundations. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A senior Murewa dance club elder who balances technical precision in pelvic isolation with historical pride in anti-colonial resistance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low crouch with knees deeply bent, torso angled forward over the thighs, and pelvis engaged.",
+      "Both arms jerked vigorously in synchronization with the body rhythm, held close with elbows bent.",
+      "Acrobatic waist-shaking and rapid hip vibrations culminating in sharp, forceful forward pelvic thrusts."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Polyrhythmic interlocking pattern of master mutumba drum strokes, hard wooden clappers (maja), syncopated handclapping, and whistle blasts..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Assume a grounded crouch with knees bent and torso forward.",
+      "Step 2: Jerk both elbows back and forward in a sharp, rhythmic pump.",
+      "Footwork from the sources: Forceful right-leg ground kick directed backward/downward while the supporting foot maintains stability in a crouch; does not rely on intricate foot stamping.",
+      "Drill: Practice dropping into a stable low crouch with weight grounded over the left leg."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Vigorously kick the ground surface backward with the right leg while keeping balance on the left.",
+      "Step 4: Isolate and rotate the hips and waist in an acrobatic, rapid vibration.",
+      "Drill: Coordinate continuous bilateral arm jerks with rhythmic breath."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Execute the right-leg backward ground strike imitating a tunneling mole."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid excessive stomping or intricate step dancing, as the style prioritizes pelvic oscillations and ground-kicking mole mimicry over tap-like footwork."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the arm jerks and rhythmic right foot taps while seated firmly on a sturdy chair, eliminating the deep crouch. · For children: The Burrowing Mole game: children take turns darting forward like mice, kicking dust, and freezing when the master drum stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the arm jerks and rhythmic right foot taps while seated firmly on a sturdy chair, eliminating the deep crouch.",
+      "For children: The Burrowing Mole game: children take turns darting forward like mice, kicking dust, and freezing when the master drum stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the ground stance and mole-mimicry kick.",
+      "Performed at weddings, funerals, festivals, recreational contests, and political events, the dance carries deep symbolic links to agility, fertility, sexuality, and kinship.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Isolate the rapid waist and hip shaking",
+   "level": "Hip Mechanics",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Isolate the rapid waist and hip shaking.",
+      "Level: Hip Mechanics. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A senior Murewa dance club elder who balances technical precision in pelvic isolation with historical pride in anti-colonial resistance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low crouch with knees deeply bent, torso angled forward over the thighs, and pelvis engaged.",
+      "Both arms jerked vigorously in synchronization with the body rhythm, held close with elbows bent.",
+      "Acrobatic waist-shaking and rapid hip vibrations culminating in sharp, forceful forward pelvic thrusts."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Polyrhythmic interlocking pattern of master mutumba drum strokes, hard wooden clappers (maja), syncopated handclapping, and whistle blasts..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Face your partner and execute a sharp, synchronized pelvic thrust forward on the master drum accent.",
+      "Drill: Isolate lateral waist vibrations without shifting shoulder levels."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Mole burrowing kick: Dancer assumes a deep crouch, pumps both arms rapidly, and vigorously kicks the floor with the right leg as if tossing soil.",
+      "Synchronized pelvic thrust: Male and female partners align face-to-face and drive their hips in an intense forward thrust toward each other.",
+      "Drill: Drill quick pelvic thrusts returning cleanly to the center line."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combine hip vibrations with the low crouching stance."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid excessive stomping or intricate step dancing, as the style prioritizes pelvic oscillations and ground-kicking mole mimicry over tap-like footwork."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the arm jerks and rhythmic right foot taps while seated firmly on a sturdy chair, eliminating the deep crouch. · For children: The Burrowing Mole game: children take turns darting forward like mice, kicking dust, and freezing when the master drum stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the arm jerks and rhythmic right foot taps while seated firmly on a sturdy chair, eliminating the deep crouch.",
+      "For children: The Burrowing Mole game: children take turns darting forward like mice, kicking dust, and freezing when the master drum stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: A linear row of musicians and chorus facing an open dance circle or clearing where pairs take turns advancing, dancing, and clearing."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Isolate the rapid waist and hip shaking.",
+      "Master drummer Douglas Vembe is noted for contributing significantly to the international recognition and UNESCO inscription of the dance.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Coordinate the full sequence and culminating pelvic thrust",
+   "level": "Partner Sync",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Coordinate the full sequence and culminating pelvic thrust.",
+      "Level: Partner Sync. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A senior Murewa dance club elder who balances technical precision in pelvic isolation with historical pride in anti-colonial resistance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low crouch with knees deeply bent, torso angled forward over the thighs, and pelvis engaged.",
+      "Both arms jerked vigorously in synchronization with the body rhythm, held close with elbows bent.",
+      "Acrobatic waist-shaking and rapid hip vibrations culminating in sharp, forceful forward pelvic thrusts."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Polyrhythmic interlocking pattern of master mutumba drum strokes, hard wooden clappers (maja), syncopated handclapping, and whistle blasts..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Isolate and rotate the hips and waist in an acrobatic, rapid vibration.",
+      "Step 2: Face your partner and execute a sharp, synchronized pelvic thrust forward on the master drum accent.",
+      "Drill: Time the entrance from the perimeter line onto the master drum accent."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Acrobatic waist vibration: Continuous rapid shaking and oscillation of the hips and pelvic girdle while sustaining an acrobatic stance.",
+      "Drill: Synchronize waist shaking with a facing partner across two measure cycles."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Execute the explosive mutual pelvic thrust exactly on the drum cadence."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid excessive stomping or intricate step dancing, as the style prioritizes pelvic oscillations and ground-kicking mole mimicry over tap-like footwork."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the arm jerks and rhythmic right foot taps while seated firmly on a sturdy chair, eliminating the deep crouch. · For children: The Burrowing Mole game: children take turns darting forward like mice, kicking dust, and freezing when the master drum stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the arm jerks and rhythmic right foot taps while seated firmly on a sturdy chair, eliminating the deep crouch.",
+      "For children: The Burrowing Mole game: children take turns darting forward like mice, kicking dust, and freezing when the master drum stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: A linear row of musicians and chorus facing an open dance circle or clearing where pairs take turns advancing, dancing, and clearing."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Coordinate the full sequence and culminating pelvic thrust.",
+      "Maintained continuously across pre-colonial (prior to 1890), colonial (1890–1980), and post-colonial eras, the tradition descends from Zezuru Shona ancestral fertility and diversion dances, passing through localized communal dance clubs and chiefdom custodians.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -376,6 +835,6 @@
  "claims_verified": 10,
  "claims": 10,
  "polished": false,
- "input_fingerprint": "c4317216e836911727d9df221dc13762ed421c5ff8834c46090c7c100ea8fed8",
+ "input_fingerprint": "f4330da5c648e154fc665d0f617d320b239b44f475b1029abf39c42008fd88a6",
  "hero_checked": null
 }

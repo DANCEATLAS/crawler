@@ -1,6 +1,6 @@
 # Yankee Dutch crossing — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the music & instruments section; teaching steps written out
 
@@ -84,11 +84,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master corner neighbor orientation and the initial minor part interaction · 13 min
+## Chapter 1 · First steps — the first steps of Yankee Dutch crossing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master corner neighbor orientation and the initial minor part interaction.
-NARRATION: Level: Corner Anchoring. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Yankee Dutch crossing.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: An analytical, enthusiastic contra dance caller who treats square choreography like a kinetic clockwork puzzle.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -107,14 +107,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Establish home corners and neighbor couple eye contact
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Execute minor part interaction with the designated adjacent corner foursome
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -123,7 +121,6 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Reset to home corner base
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -141,18 +138,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master corner neighbor orientation and the initial minor part interaction.
+NARRATION: You can now: the first steps of Yankee Dutch crossing.
 NARRATION: The dance is performed as a recreational and intellectual challenge at festival weekends.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Navigate the outer grand right and left without drifting into the interior · 13 min
+## Chapter 2 · Building the dance — the building the dance of Yankee Dutch crossing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Navigate the outer grand right and left without drifting into the interior.
-NARRATION: Level: The Perimeter Ring (O Team). Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Yankee Dutch crossing.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: An analytical, enthusiastic contra dance caller who treats square choreography like a kinetic clockwork puzzle.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -171,7 +168,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Walk the outer perimeter pathway with hands free
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -180,7 +176,6 @@ NEEDS: teaching steps
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Diagonal Dutch crossing: Four members of the X team traverse a diagonal across the center and return, interacting with diagonal counterparts and corner O team members.
 NARRATION: Perimeter Grand Right and Left: Eight members of the O team weave around the entire circumference of the 16-dancer square.
-NARRATION: Drill: Add right-and-left passing rhythm with the eight outer dancers
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -189,7 +184,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Time corner interactions with incoming diagonal dancers
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -207,18 +201,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Navigate the outer grand right and left without drifting into the interior.
+NARRATION: You can now: the building the dance of Yankee Dutch crossing.
 NARRATION: Ernst van Brakel choreographed the original Dutch Crossing in 1990.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Cross center diagonals cleanly and execute the full four-part rotation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Yankee Dutch crossing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Cross center diagonals cleanly and execute the full four-part rotation.
-NARRATION: Level: The Diagonal Traverse (X Team). Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Yankee Dutch crossing.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: An analytical, enthusiastic contra dance caller who treats square choreography like a kinetic clockwork puzzle.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -237,7 +231,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Track diagonal pathway from corner to corner and back
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -246,7 +239,6 @@ NEEDS: teaching steps
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Diagonal Dutch crossing: Four members of the X team traverse a diagonal across the center and return, interacting with diagonal counterparts and corner O team members.
 NARRATION: Perimeter Grand Right and Left: Eight members of the O team weave around the entire circumference of the 16-dancer square.
-NARRATION: Drill: Coordinate the center intersection pass with the opposite diagonal group
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -255,7 +247,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Cycle through all four 90-degree rotational changes
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -273,7 +264,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Cross center diagonals cleanly and execute the full four-part rotation.
+NARRATION: You can now: the dancing it fully of Yankee Dutch crossing.
 NARRATION: Derived directly from Ernst van Brakel's 1990 Dutch Crossing via Joseph Pimentel's 2004 American contra choreography.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

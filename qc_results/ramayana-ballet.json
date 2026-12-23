@@ -1,6 +1,6 @@
 {
  "slug": "ramayana-ballet",
- "qc_at": "2026-11-12T18:37:02Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['temple']"
+   "detail": "sacred=False cues=['temple'] read=open"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "The profile is well-supported by evidence, respectful, and specific with clear regional variants and cultural context. Teaching details are limited but appropriately cautious. No harm or factual issues detected."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "sections_filled",
   "judge_score=9.15"

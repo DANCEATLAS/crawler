@@ -1,6 +1,6 @@
 # makossa — episode pack
 
-*Status: draft · built 2026-12-22 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); the how-it-is-danced section; teaching steps written out
 
@@ -84,10 +84,10 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the rhythm · 13 min
+## Chapter 1 · First steps — the first steps of makossa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the rhythm.
+NARRATION: Chapter 1 — First steps. Today: the first steps of makossa.
 NARRATION: Level: beginner. 
 NARRATION: Your instructor: A music historian or local Cameroonian dance expert
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -140,7 +140,7 @@ ON SCREEN: Track: lesson_full at 150 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the rhythm.
+NARRATION: You can now: the first steps of makossa.
 NARRATION: Makossa serves as a pillar of Cameroonian urban culture.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

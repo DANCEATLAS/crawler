@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "ori-tahiti",
  "name": "Ori Tahiti",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PF"
@@ -68,9 +68,7 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -93,6 +91,17 @@
    "notable_figures": "Louis Martin (Tāmūrē Martin), James Cook, John Webber, William Ellis, Patrick O'Reilly, Jane Freeman Moulin.",
    "regional_variants": "The dance spans Tahiti and the Society Islands, with variants like the Cook Islands style featuring side-to-side hip movements rather than Tahitian round-and-round rotations. The tāmūrē functions as a popular, playful variation of the core tradition.",
    "lineage": "Directly descended from ancient Polynesian traditions rooted in the proto-Polynesian root koli, with contemporary practices categorized into five traditional genres: ōte'a, 'aparima, hivināu, pā'ō'ā, and pāta'uta'u."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Flat foot stance with alternating knee flexions",
+    "Round-and-round hip rotation (fa'arapu) for women",
+    "Knee-shaking scissors movement (pāʻoti) for men",
+    "Fluid arm and hand undulations"
+   ],
+   "rhythm": "Percussion-driven with a continuously accelerating tempo",
+   "formation": "Groups of boys and girls arranged in coordinated stage formations",
+   "level_notes": "Tempo increases progressively until only experienced and fittest dancers can maintain the movement"
   },
   "claims": [
    {
@@ -168,6 +177,28 @@
    ],
    "sound_description": "Traditional Tahitian singing and percussion instruments drive an accelerating rhythm that pushes performers to their physical limits."
   },
+  "movement_profile": {
+   "posture": "Women maintain back and bust alignment while freeing pelvic mobility; men adopt open postures, flexed positions, and robust stances.",
+   "footwork": "Feet stay flat on the ground with flexible leg play reinforced by alternating knee flexions.",
+   "arms_and_hands": "Arms have secondary importance in tamure; for women, upper limbs move with fluid articulation from thumb-index rubbing to finger and wrist undulation.",
+   "hips_and_torso": "Women shake hips in round-and-round rotations (fa'arapu); men shake knees (pāʻoti) to drive motion.",
+   "formation_and_space": "Groups of boys and girls where boys move around their partner, facing front or hiding behind her back.",
+   "partnering": "Group partner dancing with boys circling female partners.",
+   "tempo_feel": "Continuously increasing tempo.",
+   "signature_moves": [
+    {
+     "name": "fa'arapu",
+     "description": "Round and round hip rotation performed by women."
+    },
+    {
+     "name": "pāʻoti",
+     "description": "Scissors-like knee shaking performed by men."
+    }
+   ],
+   "levels_and_jumps": "Men's choreography incorporates jumps and strikes.",
+   "difficulty": "advanced",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Accelerating Pulse of Ori Tahiti",
    "logline": "Explore the traditional Tahitian dance where lower-body percussion drives an accelerating rhythm and storytelling upper limbs.",
@@ -178,11 +209,38 @@
     "The accelerating musical tempo pushing dancers to their limits",
     "The legacy of the tamure and its French intangible heritage inscription"
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Maintain flat feet and basic knee flexion",
+     "drills": [
+      "Practice flat foot stance",
+      "Alternate knee flexions"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Coordinate hip movements and fluid arms",
+     "drills": [
+      "Isolate hip rotation (fa'arapu)",
+      "Isolate thumb-to-index hand undulations"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Keep pace with the accelerating tempo",
+     "drills": [
+      "High-speed knee shaking (pāʻoti)",
+      "Endurance stamina drills"
+     ]
+    }
+   ],
    "visual_motifs": [
     "Plant-fiber grass skirt (more)",
     "Accelerating foot and knee movements",
     "Fluid hand gestures narrating a legend"
    ],
+   "instructor_persona": "A knowledgeable Tahitian cultural practitioner",
    "music_cue": "Traditional percussion accelerating into a fast-paced tamure rhythm"
   },
   "connections": [
@@ -195,24 +253,86 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated rhythmic knee and arm movement maintaining upper body posture.",
+    "standing_version": "Supported standing stance with reduced hip rotation range.",
+    "tempo_and_range": "Slowed tempo, restricted range of motion.",
+    "counts": "not described in sources",
+    "avoid": [
+     "High-speed accelerating tempos",
+     "Deep knee flexions",
+     "Jumps"
+    ]
+   },
+   "children": {
+    "game_version": "Playful group circle game following basic knee shakes and arm waves.",
+    "duration_minutes": "3",
+    "counts": "not described in sources",
+    "avoid": [
+     "Accelerating tempo exhaustion",
+     "Complex spatial partner chases"
+    ]
+   },
+   "derived": true
+  },
+  "footage": [
+   {
+    "title": "Interviewing Dancers from Heiva i Kaua'i Behind the Scenes! - THW Community Connections 07.18.2025",
+    "url": "https://archive.org/details/hctvhi-Interviewing_Dancers_from_Heiva_i_Kaua_i_Behind_the_Scenes_THW_Community_Connections_07.18",
+    "year": 2025,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "In this week’s Community Connections, we go behind the scenes at Heiva I Kauaʻi—the island’s annual Tahitian dance and drumming festival at Kapa‘a Beach Park! Meet the passionate committee members and talented dancers of Tumuana (formerly Ori Tahiti) as they prepare for a weekend filled with traditi",
+    "source": "archive"
+   },
+   {
+    "title": "4Culture Touring Arts Roster: Tahitian Showcase",
+    "url": "https://archive.org/details/4Culture_Touring_Arts_Roster_-_Tahitian_Showcase",
+    "year": 2015,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Enjoy of the magic and fire of traditional Tahitian Dance.",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-22T18:27:46Z",
   "qc_score": 9.25
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ]
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 4,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/ori-tahiti.json"
  },
- "fingerprint": "b220b42a44cea6c3",
- "updated": "2026-12-22"
+ "fingerprint": "fbe4858d5d1963fb",
+ "updated": "2026-12-23"
 }

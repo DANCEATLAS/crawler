@@ -1,6 +1,6 @@
 # Manang Biday — episode pack
 
-*Status: draft · built 2026-12-22 · judge 7.65 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 7.65 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -78,11 +78,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand courtship narrative and character roles · 13 min
+## Chapter 1 · First steps — the first steps of Manang Biday · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand courtship narrative and character roles.
-NARRATION: Level: Introduction. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Manang Biday.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: An Ilocano cultural tradition bearer with expertise in regional music, storytelling, and customary dance pantomime
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -101,14 +101,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Establish suitor and maiden spatial relationship
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Practice vocal delivery or listening cues to the Ilocano lyrics
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -134,7 +132,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand courtship narrative and character roles.
+NARRATION: You can now: the first steps of Manang Biday.
 NARRATION: Performed as an expression of courtship and cultural identity, Manang Biday reflects traditional values of modesty, persistent wooing, and playful testing between prospective partners.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

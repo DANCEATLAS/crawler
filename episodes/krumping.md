@@ -1,11 +1,11 @@
 # Krumping — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-23 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A 'Big' from a Krump fam: intense, protective, deeply spiritual, and physically commanding.
+**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 **Say it:** Krumping, Krump, Clown Dancing, K.R.U.M.P.
 
 ## Episode 1 · Meet Krumping · 8 min

@@ -1,6 +1,6 @@
 {
  "slug": "maculele",
- "qc_at": "2026-12-15T07:28:48Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['ancestor'] read=None"
+   "detail": "sacred=False cues=['ancestor'] read=open"
   }
  ],
  "judge": {
@@ -103,10 +103,10 @@
   "verdict": "publish",
   "notes": "Comprehensive, highly specific, and accurate profile of Maculelê, fully supported by evidence claims."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
- "restriction": null,
+ "restriction": "open",
  "reasons": [
   "judge_score=10.0"
  ],

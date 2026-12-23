@@ -2,7 +2,7 @@
  "slug": "pajoge",
  "name": "Pajoge",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-11-10T17:16:54Z",
  "qc_score": 8.95,
  "status": "draft",
@@ -181,17 +181,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Tettong mabborong: Standing and gathering together",
-     "Mappakaraja: Performing a gesture of respect",
-     "Count it: tum-ta-ta-tum-tum.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -213,16 +211,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn the basic gathering and respect gestures.",
-   "level": "Beginner",
+   "goal": "the first steps of Pajoge",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn the basic gathering and respect gestures..",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Pajoge.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A local cultural practitioner from South Sulawesi."
      ],
      "on_screen": [
@@ -266,34 +264,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Tettong mabborong: Standing and gathering together",
-      "Step 2: Mappakaraja: Performing a gesture of respect",
-      "Drill: Tettong mabborong practice"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "tum-ta-ta-tum-tum",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Mappasompe: Giving a gift to a partner",
-      "Step 4: Ballung: Reclining near an audience member",
-      "Drill: Mappakaraja gesture"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "tum-ta-ta-tum-tum",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -302,8 +298,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Massimang goodbye gesture"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -344,7 +339,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn the basic gathering and respect gestures..",
+      "You can now: the first steps of Pajoge.",
       "Historically a royal court performance, it is now performed at weddings, to welcome guests, and during important government activities.",
       "Next: Chapter 2."
      ],
@@ -412,25 +407,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Mappacanda: Expressing rejoicing",
-      "Step 2: Matteka: Crossing steps"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "tum-ta-ta-tum-tum",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Massessere: Surrounding the space",
-      "Step 4: Majjulekkalebba: Stepping wide",
       "Ballung: The dancer lies down near the audience member who is offering a gift."
      ],
      "on_screen": [
@@ -557,25 +550,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Mattappo: Spreading out",
-      "Step 2: Maggalio: Bending the body"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "tum-ta-ta-tum-tum",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Mappaleppa: Clapping hands",
-      "Step 4: Massimang: Performing a goodbye gesture",
       "Ballung: The dancer lies down near the audience member who is offering a gift."
      ],
      "on_screen": [
@@ -858,7 +849,8 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "licensed reference footage"
+  "licensed reference footage",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Pajoge",
@@ -867,6 +859,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "faa61984ef017008f1e3a9bcbb3a7a3d3d502660b827457418bb6153cc699ca5",
+ "input_fingerprint": "25900eda49110e54635793b4ac48afeaf7722fb4a9b3409fa49820229a0635ca",
  "hero_checked": "pass"
 }

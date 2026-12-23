@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "atilogwu-nigeria",
  "name": "Atilogwu",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "atilogwu",
  "countries": [
@@ -63,10 +63,6 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "same_dance",
-   "with": "atilogwu"
-  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -90,6 +86,18 @@
    "notable_figures": "Augustine Ene was a key early figure who brought Atilogwu to international prominence through his performances at the 1952 Nigerian Festival of Arts and his 1956 broadcast on BBC Television's Panorama. The Nkpokiti dance troupe played a major role in popularizing the dance nationally after winning the 1970 folklore competition in Lagos, subsequently becoming state and federal cultural ambassadors.",
    "regional_variants": "The Ile-Wonder Atilogwu of Umunede is a regional variant described by Odunze, featuring specialized acrobatic stunts, climbing and falling from human formations, high jumps, flips, and twists performed to an ensemble featuring the opi flute.",
    "lineage": "Atilogwu originated within Igbo farming communities in the Udi Hills and Ezeagu area near Enugu. It evolved from localized village youth performances into standardized state cultural troupe repertoire and international staged theatrical presentations while retaining its core percussion patterns and acrobatic structures."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Measured foot taps accented by leg rattle sound",
+    "Waist shaking accompanied by rhythmic swinging arms",
+    "Forward movement following lead dancer chant 'Iru nuo'",
+    "Backward movement following lead dancer chant 'Azu nuo'",
+    "Group acrobatic building into human towers and jumps"
+   ],
+   "rhythm": "Dynamic tempo driven by the beat of the drum, metal gongs (ogene, alo), and modulated speed cues from the oja flute player.",
+   "formation": "Row of dancers led by the Otu Ugo lead dancer, expanding into center solos by the Nnekwu Uno and multi-tiered human towers.",
+   "level_notes": "Requires high physical conditioning, endurance, and acrobatic training due to multi-hour performances, high leaps, and multi-person tower formations."
   },
   "claims": [
    {
@@ -170,6 +178,28 @@
    "reference_recordings": [],
    "sound_description": "A high-energy percussion layer of striking metal gongs (ogene and alo) and wooden slit-drums (ekwe) punctuated by high-pitched melodic cues from the oja whistle-flute and rhythmic rustling from ankle rattles."
   },
+  "movement_profile": {
+   "posture": "Upright, athletic posture capable of rapid foot taps, waist shaking, and supporting multi-person weight in towers.",
+   "footwork": "Rhythmic footwork, measured foot taps, and heavy foot stomps accented by ankle seed rattles.",
+   "arms_and_hands": "Swinging arms; carrying hand fans, palm-leaf akupe, horse whisks, or stylized swords depending on the sequence role.",
+   "hips_and_torso": "Vigorous body movement including waist shaking, turns, sways, and torso control for acrobatic stunts.",
+   "formation_and_space": "Row formation led by Otu Ugo, expanding across open festival spaces or stages and stacking into human formations.",
+   "partnering": "Coordinated multi-dancer weight-bearing formations creating human towers of five, six, or more people.",
+   "tempo_feel": "Vigorous and accelerating, shifting directly with the speed of the oja flute and drum beats.",
+   "signature_moves": [
+    {
+     "name": "Human Tower",
+     "description": "A multi-person formation of five or six dancers stacked on shoulders."
+    },
+    {
+     "name": "Iru nuo / Azu nuo",
+     "description": "Call-and-response row stepping moving forward or backward on vocal cue."
+    }
+   ],
+   "levels_and_jumps": "High jumps, flips, twists, and deliberate climbing and falling from human towers.",
+   "difficulty": "advanced",
+   "what_to_avoid": "Attempting multi-tier human pyramids without proper physical conditioning and group coordination."
+  },
   "episode_brief": {
    "title_hook": "Is This Magic? The Acrobats of Enugu",
    "logline": "Explore the vibrant Igbo tradition of Atilogwu, where lightning footwork and human towers turn village celebrations into high-energy spectacle.",
@@ -180,12 +210,42 @@
     "Transition into the War and Harvest sequences featuring palm-leaf akupe fans and swords.",
     "Climax showing the construction of multi-tiered human towers and acrobatic falls."
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master basic foot taps and ankle-rattle timing",
+     "drills": [
+      "Rhythmic foot stomps in time with the ogene beat",
+      "Swinging arms while maintaining a steady torso",
+      "Responding to forward/backward directional verbal cues"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Incorporate waist shaking and rapid transitions",
+     "drills": [
+      "Waist shaking integrated with measured foot taps",
+      "Lead flautist cue response drill for tempo changes",
+      "Solo lead dancer (Nnekwu Uno) sway and turn sequence"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Perform multi-dancer acrobatic formations",
+     "drills": [
+      "Base stability drill for weight support",
+      "Climbing mechanics onto partner shoulders",
+      "Controlled fall and flip dismount technique"
+     ]
+    }
+   ],
    "visual_motifs": [
     "Brightly striped red, yellow, and green skirts and headpieces with tall plumes",
     "Detailed close-ups of ankle seed rattles striking during stomps",
     "Hand-carved wooden oja whistle-flute directing the ensemble",
     "Human towers silhouetted against festival crowds"
    ],
+   "instructor_persona": "An energetic cultural troupe leader with dynamic presence, emphasizing physical stamina, group synchronization, and sharp timing.",
    "music_cue": "Fast metal gong ogene patterns paired with rapid, rising notes on the oja flute."
   },
   "connections": [
@@ -198,6 +258,30 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated rhythmic foot tapping and arm swinging while holding hand fans, matching the ogene gong beat.",
+    "standing_version": "Standing foot taps and gentle waist sways without jumps, flips, or tower formations.",
+    "tempo_and_range": "Moderate, steady tempo; avoid rapid acceleration cues from the flute.",
+    "counts": "Standard 4-count or 8-count foot tap patterns.",
+    "avoid": [
+     "Jumps",
+     "Human towers",
+     "Flips",
+     "Rapid directional changes"
+    ]
+   },
+   "children": {
+    "game_version": "Follow-the-leader call-and-response game using the 'Iru nuo' (forward) and 'Azu nuo' (backward) chants with simple ankle rattles.",
+    "duration_minutes": "15",
+    "counts": "4-count forward steps, 4-count backward steps.",
+    "avoid": [
+     "Multi-tiered human towers",
+     "High-impact acrobatic falls"
+    ]
+   },
+   "derived": true
+  },
   "footage": [
    {
     "title": "ATILOGU DANCE",
@@ -215,19 +299,32 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ]
  },
- "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Atilogwu): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
   "gaps": 5,
-  "runtime_min": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/atilogwu-nigeria.json"
  },
- "fingerprint": "063c7443ed96c61f",
- "updated": "2026-12-22"
+ "fingerprint": "62169d2f65aff8e1",
+ "updated": "2026-12-23"
 }

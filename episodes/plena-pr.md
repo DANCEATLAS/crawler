@@ -1,6 +1,6 @@
 # Plena — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out
 
@@ -87,11 +87,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Internalize the 2/4 meter and identify the three pandereta drum voices alongside the güiro · 13 min
+## Chapter 1 · First steps — the first steps of Plena · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Internalize the 2/4 meter and identify the three pandereta drum voices alongside the güiro.
-NARRATION: Level: Rhythmic Grounding. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Plena.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A knowledgeable Ponceño plenero and cultural historian who treats the hand frame drum as both an instrument and a community chronicle.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -111,7 +111,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Clap on the accented beats of the 2/4 frame drum rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -119,7 +118,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Distinguish the steady low thud of the seguidor from the high accents of the requinto
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -129,7 +127,6 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sing call-and-response refrains while maintaining a steady two-count step
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,18 +144,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Internalize the 2/4 meter and identify the three pandereta drum voices alongside the güiro.
+NARRATION: You can now: the first steps of Plena.
 NARRATION: Plena functions as a narrative chronicle of popular life, romance, politics, and current news, tackling topics ranging from crimes and drownings to hurricanes and bank moratoriums.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute couple placement in open spacing without physical contact as historically performed · 13 min
+## Chapter 2 · Building the dance — the building the dance of Plena · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute couple placement in open spacing without physical contact as historically performed.
-NARRATION: Level: Partner Spatial Awareness. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Plena.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A knowledgeable Ponceño plenero and cultural historian who treats the hand frame drum as both an instrument and a community chronicle.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -178,7 +175,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Face partner across open floor maintaining visual connection in 2/4 time
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -186,7 +182,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Coordinate step-and-touch transitions across simple forward and backward orientations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -196,7 +191,6 @@ NEEDS: signature moves
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Incorporate spontaneous partner rotation while matching the antiphonal chorus
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -214,18 +208,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute couple placement in open spacing without physical contact as historically performed.
+NARRATION: You can now: the building the dance of Plena.
 NARRATION: Key historical composers and performers who established the genre include Manuel 'El Canario' Jiménez, Rafael Hernández Marín, Efraín 'Mon' Rivera Castillo, Ángel Luis Torruellas, César Concepción, Rafael Cortijo, and Ismael Rivera.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Participate in an open-circle plena gathering with handclapping and responsive dancing · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Plena · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Participate in an open-circle plena gathering with handclapping and responsive dancing.
-NARRATION: Level: Communal Integration. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Plena.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A knowledgeable Ponceño plenero and cultural historian who treats the hand frame drum as both an instrument and a community chronicle.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -245,7 +239,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Step into and out of an interactive dance circle following chorus cues
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -253,7 +246,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Execute syncopated weight changes responding to requinto improvisations without breaking partner alignment
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -263,7 +255,6 @@ NEEDS: signature moves
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Lead a social chorus line responding to an improvising soloist
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -281,7 +272,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Participate in an open-circle plena gathering with handclapping and responsive dancing.
+NARRATION: You can now: the dancing it fully of Plena.
 NARRATION: Plena shares Afro-Puerto Rican roots with bomba, but diverged into couple dance and portable hand-drum ensembles that integrated Spanish melodic traits, Caribbean calypso-like rhythms, and Cuban musical textures.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

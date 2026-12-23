@@ -1,8 +1,8 @@
 # Gambhira — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; posture, arms and hands; the music & instruments section; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; posture, arms and hands; the music & instruments section; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced Chapai Nawabganj folk performer adept in satirical delivery and village stagecraft.
@@ -70,13 +70,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Face performance partner in grandfather-grandson character stance
-NARRATION: Step in cadence with distinctive dialogue rhythm
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: In the borderlands of Bengal, two performers use wooden masks and sharp wit to hold authorities accountable before an assembled village.
@@ -84,11 +81,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish grandfather and grandson character spacing and conversational rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Gambhira · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish grandfather and grandson character spacing and conversational rhythm.
-NARRATION: Level: Level 1: The Duo Dynamic. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Gambhira.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An experienced Chapai Nawabganj folk performer adept in satirical delivery and village stagecraft.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -108,18 +105,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Face performance partner in grandfather-grandson character stance
-NARRATION: Step 2: Step in cadence with distinctive dialogue rhythm
-NARRATION: Drill: Maintain facing orientation across two performers
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Gesture emphatically toward audience and partner during satirical delivery
-NARRATION: Drill: Practice spoken comedic pacing to a rhythmic pulse
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,7 +136,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish grandfather and grandson character spacing and conversational rhythm.
+NARRATION: You can now: the first steps of Gambhira.
 NARRATION: Performances occur widely during the festival of Chaitra Sankranti in Malda District.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -173,14 +167,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Face performance partner in grandfather-grandson character stance
-NARRATION: Step 2: Step in cadence with distinctive dialogue rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Gesture emphatically toward audience and partner during satirical delivery
 NARRATION: Intergenerational Dialogue Duet: Two performers actively converse and dance in tandem to debate social issues.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
@@ -238,11 +230,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step in cadence with distinctive dialogue rhythm
-NARRATION: Step 2: Gesture emphatically toward audience and partner during satirical delivery
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Intergenerational Dialogue Duet: Two performers actively converse and dance in tandem to debate social issues.

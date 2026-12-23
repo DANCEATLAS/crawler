@@ -1,6 +1,6 @@
 {
  "slug": "fancy-shawl-dance",
- "qc_at": "2026-11-10T19:07:02Z",
+ "qc_at": "2026-12-23T03:52:03Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=[]"
+   "detail": "sacred=False cues=[] read=open"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "The profile is well supported by evidence, respectful, and specific about origins and symbolism. Teaching details are sparse but the insight is concrete and helpful. No harm or factual issues detected."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "judge_score=8.4"
  ],

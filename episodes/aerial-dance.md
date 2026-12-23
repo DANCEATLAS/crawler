@@ -1,8 +1,8 @@
 # Aerial dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-23 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced aerial choreographer emphasizing safety, core engagement, and spatial awareness.
@@ -19,8 +19,8 @@ MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
 NARRATION: Aerial modern dance was first recognized in the United States in the 1970s.
-NARRATION: Trisha Brown pioneered suspended movement with her equipment pieces between 1968 and 1971, placing pedestrian dancers on vertical walls.
-NARRATION: In the San Francisco Bay Area, Terry Sendgraff developed single-point trapeze dance in the early 1970s, establishing the motivity trapeze before retiring in 2005.
+NARRATION: Trisha Brown pioneered suspended movement with her 'equipment pieces' between 1968 and 1971, placing pedestrian dancers on vertical walls.
+NARRATION: In the San Francisco Bay Area, Terry Sendgraff developed single-point trapeze dance in the early 1970s, establishing the 'motivity' trapeze before retiring in 2005.
 ON SCREEN: Map: United States · Global
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
@@ -33,7 +33,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Performers interact with suspended apparatuses such as low-flying trapezes, vertical ropes, or aerial silks.
-NARRATION: Dancers engage low-stretch fabrics, often 40 denier nylon measuring 153 to 250 cm wide, using manual grips, foot locks, and torso wraps.
+NARRATION: Dancers engage low-stretch fabrics (often 40 denier nylon measuring 153 to 250 cm wide) using manual grips, foot locks, and torso wraps.
 NARRATION: In vertical dance, dancers wear harnesses attached to ropes, rebounding off walls or executing contemporary extensions while suspended.
 NARRATION: Watch for Motivity trapeze spin, Vertical rebound.
 ON SCREEN: Hero video full screen, 30–45 s (gLt_4CBdqlA)
@@ -60,9 +60,9 @@ ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 
 MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
-NARRATION: Key pioneers include Trisha Brown, Terry Sendgraff, Wanda Moretti, Joanna Haigood of Zaccho Dance Theatre, Amelia Rudolph of Project Bandaloop, and Sally Jacques of Blue Lapis Light.
-NARRATION: Variants include vertical dance, building and cliff harness dance, aerial silks or telas acrobáticas, site-specific architectural dance, and single-point low-flying trapeze.
-NARRATION: It evolved from modern dance experimentalism by Trisha Brown and Terry Sendgraff, and European circus arts including French rope and trapeze traditions.
+NARRATION: Key pioneers include Trisha Brown, Terry Sendgraff, Wanda Moretti, Joanna Haigood (Zaccho Dance Theatre), Amelia Rudolph (Project Bandaloop), and Sally Jacques (Blue Lapis Light).
+NARRATION: Variants include vertical dance (building and cliff harness dance), aerial silks (telas acrobáticas), site-specific architectural dance, and single-point low-flying trapeze.
+NARRATION: Evolved from modern dance experimentalism (Trisha Brown, Terry Sendgraff) and European circus arts (French rope and trapeze traditions).
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
@@ -74,13 +74,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Manual grip setup on apparatus
-NARRATION: Torso wrapping or harness weight-transfer
-NARRATION: Count it: none.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Choreographers swap the floor for the ceiling, turning gravity into a creative partner across ropes, silks, and tall buildings.
@@ -88,11 +85,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand apparatus grip and low-height weight distribution · 13 min
+## Chapter 1 · First steps — the first steps of Aerial dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand apparatus grip and low-height weight distribution.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Aerial dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: An experienced aerial choreographer emphasizing safety, core engagement, and spatial awareness.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -113,21 +110,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Manual grip setup on apparatus
-NARRATION: Step 2: Torso wrapping or harness weight-transfer
-NARRATION: Drill: Manual grip hold on low-elasticity fabric
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: none · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Vertical leg extension and wall rebound
-NARRATION: Step 4: Controlled spiral or rotational descent
-NARRATION: Drill: Harness weight shift on ground level
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: none · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -153,7 +146,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand apparatus grip and low-height weight distribution.
+NARRATION: You can now: the first steps of Aerial dance.
 NARRATION: Aerial dance transforms everyday pedestrian or theatrical choreography by introducing three-dimensional spatial paths, combining contemporary dance expression with spatial research and architectural history.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -163,7 +156,7 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Aerial dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: building the dance of Aerial dance.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Aerial dance.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: An experienced aerial choreographer emphasizing safety, core engagement, and spatial awareness.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -185,16 +178,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Manual grip setup on apparatus
-NARRATION: Step 2: Torso wrapping or harness weight-transfer
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: none · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Vertical leg extension and wall rebound
-NARRATION: Step 4: Controlled spiral or rotational descent
 NARRATION: Motivity trapeze spin: Single-point attachment allowed trapeze to spin, twist, and fly in circles.
 NARRATION: Vertical rebound: Dancer in harness uses wall surface to push off and explore altered gravity.
 ON SCREEN: Instructor front and back view; slow, then half tempo
@@ -236,7 +226,7 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Aerial dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: dancing it fully of Aerial dance.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Aerial dance.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: An experienced aerial choreographer emphasizing safety, core engagement, and spatial awareness.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -258,12 +248,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Vertical leg extension and wall rebound
-NARRATION: Step 2: Controlled spiral or rotational descent
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: none · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Motivity trapeze spin: Single-point attachment allowed trapeze to spin, twist, and fly in circles.

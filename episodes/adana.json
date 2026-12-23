@@ -2,7 +2,7 @@
  "slug": "adana",
  "name": "Adana",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:04Z",
+ "built_at": "2026-12-23T03:53:18Z",
  "researched_at": "2026-11-17T20:43:29Z",
  "qc_score": 9.6,
  "status": "draft",
@@ -60,7 +60,7 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "The Pulse of Veles: Unlocking the Adana",
+     "The Pulse of Veles: Unlocking the Adana.",
      "This is Adana. 20th century."
     ],
     "on_screen": [
@@ -180,17 +180,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Balance in a half-circle formation while holding shoulders.",
-     "Transition to holding hands as the tempo increases.",
-     "Count it: 2 fast, 4 slow.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -212,16 +210,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Establish the half-circle formation and shoulder-hold balance.",
-   "level": "Beginner",
+   "goal": "the first steps of Adana",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Establish the half-circle formation and shoulder-hold balance..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Adana.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A local Macedonian dance expert from the Veles region."
      ],
      "on_screen": [
@@ -234,7 +232,7 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "Initially hold shoulders, then transition to holding hands."
+      "Initially holding shoulders, transitioning to holding hands."
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -262,33 +260,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Balance in a half-circle formation while holding shoulders.",
-      "Step 2: Transition to holding hands as the tempo increases.",
-      "Drill: Formation practice"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "2 fast, 4 slow",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Executing jumps, kneeling, and turning movements.",
-      "Drill: Shoulder-hold connection"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "2 fast, 4 slow",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -297,8 +294,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Basic balancing rhythm"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -312,14 +308,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the arm movements and torso rotations while seated in a semi-circle. · For children: A follow-the-leader game in a half-circle, focusing on the transition from slow to fast movements."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm movements and torso rotations while seated in a semi-circle.",
-      "For children: A follow-the-leader game in a half-circle, focusing on the transition from slow to fast movements."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -344,7 +336,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Establish the half-circle formation and shoulder-hold balance.",
+      "You can now: the first steps of Adana.",
       "It is a traditional men's dance from the town of Veles.",
       "Next: Chapter 2."
      ],
@@ -359,16 +351,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Transition to hand-holding and increase tempo.",
-   "level": "Intermediate",
+   "goal": "the building the dance of Adana",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Transition to hand-holding and increase tempo.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Adana.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A local Macedonian dance expert from the Veles region."
      ],
      "on_screen": [
@@ -381,7 +373,7 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "Initially hold shoulders, then transition to holding hands."
+      "Initially holding shoulders, transitioning to holding hands."
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -409,28 +401,25 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Balance in a half-circle formation while holding shoulders.",
-      "Step 2: Transition to holding hands as the tempo increases.",
-      "Drill: Hand-hold transition"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "2 fast, 4 slow",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Executing jumps, kneeling, and turning movements.",
       "Balancing: Controlled movement performed in the initial phase.",
-      "Jumping: Athletic movement performed during the faster phase.",
-      "Drill: Tempo acceleration"
+      "Jumping: Athletic movement performed during the faster phase."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -447,8 +436,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Basic jump technique"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -462,14 +450,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the arm movements and torso rotations while seated in a semi-circle. · For children: A follow-the-leader game in a half-circle, focusing on the transition from slow to fast movements."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm movements and torso rotations while seated in a semi-circle.",
-      "For children: A follow-the-leader game in a half-circle, focusing on the transition from slow to fast movements."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -494,7 +478,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Transition to hand-holding and increase tempo.",
+      "You can now: the building the dance of Adana.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -508,16 +492,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Integrate kneeling and turning into the full sequence.",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Adana",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Integrate kneeling and turning into the full sequence..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Adana.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: A local Macedonian dance expert from the Veles region."
      ],
      "on_screen": [
@@ -530,7 +514,7 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "Initially hold shoulders, then transition to holding hands."
+      "Initially holding shoulders, transitioning to holding hands."
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -558,27 +542,25 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Transitioning to holding hands as the tempo increases.",
-      "Step 2: Executing jumps, kneeling, and turning movements.",
-      "Drill: Kneeling mechanics"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "2 fast, 4 slow",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Kneeling: Lower to the ground during the faster phase.",
-      "Turning: Rotation performed during the faster phase.",
-      "Drill: Turning technique"
+      "Kneeling: Lowering to the ground during the faster phase.",
+      "Turning: Rotation performed during the faster phase."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -595,8 +577,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Full sequence flow"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -610,14 +591,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the arm movements and torso rotations while seated in a semi-circle. · For children: A follow-the-leader game in a half-circle, focusing on the transition from slow to fast movements."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm movements and torso rotations while seated in a semi-circle.",
-      "For children: A follow-the-leader game in a half-circle, focusing on the transition from slow to fast movements."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -642,7 +619,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Integrate kneeling and turning into the full sequence.",
+      "You can now: the dancing it fully of Adana.",
       "It is a subclass of the Macedonian Oro.",
       "You know the dance. Go and dance it with people."
      ],
@@ -795,6 +772,7 @@
   "the costume & setting section",
   "notable figures",
   "two or more connections",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -804,7 +782,7 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": true,
- "input_fingerprint": "087c5144a6bc34be244bf8952d8765a25a393498aa46b8e1e37b0d5b10987aac",
+ "input_fingerprint": "2fd04bfee5f8611803fa019d2f32e1f568a754d8335d03736040eb39ebbcbe82",
  "hero_checked": null,
- "polish_kept_scenes": 22
+ "polish_kept_scenes": 20
 }

@@ -1,6 +1,6 @@
 # Pung Cholom — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the costume & setting section; notable figures; teaching steps written out
 
@@ -84,10 +84,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master hand striking patterns on the drum while maintaining steady steps · 13 min
+## Chapter 1 · First steps — the first steps of Pung Cholom · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master hand striking patterns on the drum while maintaining steady steps.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Pung Cholom.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: Disciplined master combining martial arts precision with high devotional energy.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -108,7 +108,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Practice basic hand-striking rhythm on the pung while stationary.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -116,7 +115,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Coordinate step patterns with simple drum counts.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -143,17 +141,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master hand striking patterns on the drum while maintaining steady steps.
+NARRATION: You can now: the first steps of Pung Cholom.
 NARRATION: Pung Cholom serves as an integral prelude to the Ras Lila in Manipuri classical performance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate eye-gaze discipline across varying spatial distances · 13 min
+## Chapter 2 · Building the dance — the building the dance of Pung Cholom · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate eye-gaze discipline across varying spatial distances.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Pung Cholom.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: Disciplined master combining martial arts precision with high devotional energy.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -174,7 +172,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Practice shifting focus between 2.6m, 4.3m, and 6m focal targets while moving.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -183,7 +180,6 @@ NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Eye Gaze Focus (Anakpa, Mayāi, Arāppa): Directing actions through eye movements set at close (2.6m), middle (4.3m), or distant (6m) visual ranges.
-NARRATION: Drill: Combine gaze shifts with continuous drum striking.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,16 +206,16 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate eye-gaze discipline across varying spatial distances.
+NARRATION: You can now: the building the dance of Pung Cholom.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute acrobatic elements while sustaining uninterrupted drum rhythms · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Pung Cholom · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute acrobatic elements while sustaining uninterrupted drum rhythms.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Pung Cholom.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: Disciplined master combining martial arts precision with high devotional energy.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -240,7 +236,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Practice controlled leaps without breaking drum rhythm.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -249,7 +244,6 @@ NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Eye Gaze Focus (Anakpa, Mayāi, Arāppa): Directing actions through eye movements set at close (2.6m), middle (4.3m), or distant (6m) visual ranges.
-NARRATION: Drill: Perform full sequence building from soft tempo to thunderous climax.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,7 +270,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute acrobatic elements while sustaining uninterrupted drum rhythms.
+NARRATION: You can now: the dancing it fully of Pung Cholom.
 NARRATION: movement elements drawn from Thang Ta (Meitei martial art), Sarit Sarak (Meitei martial art), and Maibi Jagoi (traditional Meitei ritual dance).
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
  "slug": "goralski",
  "name": "Goralski",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-07T17:24:35Z",
  "qc_score": 9.15,
  "status": "draft",
@@ -181,17 +181,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. ozwodnom",
-     "zwyrtanom",
-     "Count it: 1-2-3.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -213,15 +211,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Understand the basic structure",
-   "level": "beginner",
+   "goal": "the first steps of Goralski",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Understand the basic structure.",
+      "Chapter 1 — First steps. Today: the first steps of Goralski.",
       "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
      ],
@@ -265,34 +263,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: ozwodnom",
-      "Step 2: zwyrtanom",
-      "Drill: Observe the pair formation"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: obijanom",
-      "Step 4: grzybowom",
-      "Drill: Listen to the rhythmic structure"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -343,7 +339,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Understand the basic structure.",
+      "You can now: the first steps of Goralski.",
       "Goralski is a popular dance of the Goral highlanders, reflecting the culture of the mountainous regions of southern Poland.",
       "Next: Chapter 2."
      ],
@@ -410,17 +406,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: po razie",
-      "Step 2: po śtyry"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -553,17 +549,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: po razie",
-      "Step 2: po śtyry"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -840,6 +836,7 @@
   "posture, arms and hands",
   "the costume & setting section",
   "notable figures",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -850,6 +847,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "19343fd3b724006003cd7623ae42c55c780f73cad4208a1ee72aa851a0f28628",
+ "input_fingerprint": "14965d2076aefce949f896d477f6fddce63c0c93db8545b0f50cd70003f26ea1",
  "hero_checked": "pass"
 }

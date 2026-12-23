@@ -2,7 +2,7 @@
  "slug": "finger-tutting",
  "name": "Finger Tutting",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-21T18:34:35Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -184,17 +184,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. The Box: Create a square shape using the index fingers and thumbs of both hands.",
-     "The Staircase: Stack fingers horizontally one above the other in a stepped pattern.",
-     "Count it: 1-2-3-4-5-6-7-8.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -216,16 +214,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic 90-degree box.",
-   "level": "The Square",
+   "goal": "the first steps of Finger Tutting",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic 90-degree box..",
-      "Level: The Square. Difficulty of the dance overall: advanced.",
+      "Chapter 1 — First steps. Today: the first steps of Finger Tutting.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: A technical 'architect' of movement who emphasizes precision and geometry."
      ],
      "on_screen": [
@@ -266,34 +264,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: The Box: Create a square shape using the index fingers and thumbs of both hands.",
-      "Step 2: The Staircase: Stack fingers horizontally one above the other in a stepped pattern.",
-      "Drill: Thumb-to-thumb connection"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: The Pivot: Rotate one hand 90 degrees while keeping a finger joint connected to the other hand.",
-      "Step 4: Finger Isolation: Lift or fold one finger at a time while keeping the others perfectly still.",
-      "Drill: Index-to-index connection"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -302,8 +298,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Rotating the box 90 degrees"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,14 +316,10 @@
       "Teachers of this dance warn against: tech vomit"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Inherently performed seated; excellent for fine motor skill maintenance. · For children: Shadow puppets: create shapes and have others guess the object."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Inherently performed seated; excellent for fine motor skill maintenance.",
-      "For children: Shadow puppets: create shapes and have others guess the object."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -350,7 +341,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic 90-degree box..",
+      "You can now: the first steps of Finger Tutting.",
       "Originally a form of self-expression within street dance culture, finger tutting has become a staple of digital performance art.",
       "Next: Chapter 2."
      ],
@@ -365,16 +356,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Move fingers independently.",
-   "level": "The Isolation",
+   "goal": "the building the dance of Finger Tutting",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Move fingers independently..",
-      "Level: The Isolation. Difficulty of the dance overall: advanced.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Finger Tutting.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
       "Your instructor: A technical 'architect' of movement who emphasizes precision and geometry."
      ],
      "on_screen": [
@@ -415,29 +406,25 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: The Box: Create a square shape using the index fingers and thumbs of both hands.",
-      "Step 2: The Staircase: Stack fingers horizontally one above the other in a stepped pattern.",
-      "Drill: The 'Finger Walk' across a flat palm"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: The Pivot: Rotate one hand 90 degrees while keeping a finger joint connected to the other hand.",
-      "Step 4: Finger Isolation: Lift or fold one finger at a time while keeping the others perfectly still.",
       "The King Tut Box: Creating a perfect square using the thumbs and index fingers.",
-      "Digital Waves: A sequential rippling movement through the fingers from pinky to thumb.",
-      "Drill: Folding individual fingers while keeping others extended"
+      "Digital Waves: A sequential rippling movement through the fingers from pinky to thumb."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -454,8 +441,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: The pinky-to-thumb wave"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -473,14 +459,10 @@
       "Teachers of this dance warn against: tech vomit"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Inherently performed seated; excellent for fine motor skill maintenance. · For children: Shadow puppets: create shapes and have others guess the object."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Inherently performed seated; excellent for fine motor skill maintenance.",
-      "For children: Shadow puppets: create shapes and have others guess the object."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -502,7 +484,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Move fingers independently..",
+      "You can now: the building the dance of Finger Tutting.",
       "Key practitioners include Jay 'Jsmooth' Gutierrez, who showcased the style in Step Up 3D; Julian 'JayFunk' Daniels, known for the 'Unleash Your Fingers' campaign; and John 'Pnut' Hunt, whose 'Greasy Fingers' video and appearance in Taylor Swift's 'Shake It Off' brought the style to a mass audience.",
       "Next: Chapter 3."
      ],
@@ -517,16 +499,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Connect shapes into a continuous sequence.",
-   "level": "The Flow",
+   "goal": "the dancing it fully of Finger Tutting",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Connect shapes into a continuous sequence..",
-      "Level: The Flow. Difficulty of the dance overall: advanced.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Finger Tutting.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
       "Your instructor: A technical 'architect' of movement who emphasizes precision and geometry."
      ],
      "on_screen": [
@@ -567,18 +549,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: The Pivot: Rotate one hand 90 degrees while keeping a finger joint connected to the other hand.",
-      "Step 2: Finger Isolation: Lift or fold one finger at a time while keeping the others perfectly still.",
-      "Drill: Transitioning from a box to a staircase"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -586,8 +567,7 @@
      "duration_s": 150,
      "narration": [
       "The King Tut Box: Creating a perfect square using the thumbs and index fingers.",
-      "Digital Waves: A sequential rippling movement through the fingers from pinky to thumb.",
-      "Drill: The 'Mirror' drill (both hands mimicking each other)"
+      "Digital Waves: A sequential rippling movement through the fingers from pinky to thumb."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -604,8 +584,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Hitting the beat with a finger snap"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -623,14 +602,10 @@
       "Teachers of this dance warn against: tech vomit"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Inherently performed seated; excellent for fine motor skill maintenance. · For children: Shadow puppets: create shapes and have others guess the object."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Inherently performed seated; excellent for fine motor skill maintenance.",
-      "For children: Shadow puppets: create shapes and have others guess the object."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -652,7 +627,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Connect shapes into a continuous sequence..",
+      "You can now: the dancing it fully of Finger Tutting.",
       "Finger tutting is a direct descendant of 'tutting' (King Tut), which itself is a branch of the 'popping' and 'funk styles' family of street dance.",
       "You know the dance. Go and dance it with people."
      ],
@@ -891,7 +866,8 @@
  },
  "gaps": [
   "a verified recording to listen to",
-  "licensed images (3 needed)"
+  "licensed images (3 needed)",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Finger-tutting",
@@ -900,6 +876,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c62947b60db4e3352987b0ca952976c21a376de07f9d6703f707c949bfd33b1a",
+ "input_fingerprint": "7a5c035f96936a2ac60905fc72d91f9985090df50328ab14b65c140b5d19a453",
  "hero_checked": "pass"
 }

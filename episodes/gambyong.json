@@ -2,7 +2,7 @@
  "slug": "gambyong",
  "name": "Gambyong",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-06T19:22:43Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -186,17 +186,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. beginning (awal) movement",
-     "content (isi) movement",
-     "Count it: 1-2-3-4-5-6-7-8.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -218,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn basic head, arm, and hand coordination following finger directions.",
-   "level": "Beginner",
+   "goal": "the first steps of Gambyong",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn basic head, arm, and hand coordination following finger directions..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Gambyong.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A knowledgeable Javanese dance trainer trained in the Surakarta tradition."
      ],
      "on_screen": [
@@ -271,34 +269,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: beginning (awal) movement",
-      "Step 2: content (isi) movement",
-      "Drill: Head and finger tracking drill"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: end (akhir) movement",
-      "Step 4: hand movement following finger direction",
-      "Drill: Basic arm positioning"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -307,8 +303,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Posture alignment"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -350,7 +345,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn basic head, arm, and hand coordination following finger directions..",
+      "You can now: the first steps of Gambyong.",
       "Gambyong represents a dancing rice goddess (Dewi Sri).",
       "Next: Chapter 2."
      ],
@@ -418,25 +413,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: beginning (awal) movement",
-      "Step 2: content (isi) movement"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: end (akhir) movement",
-      "Step 4: hand movement following finger direction",
       "Awal (Beginning): The opening sequence accompanied by Gendhing Pangkur.",
       "Isi (Content): The main choreographic body focusing on legs, arms, body, and head."
      ],
@@ -565,17 +558,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: end (akhir) movement",
-      "Step 2: hand movement following finger direction"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -910,6 +903,7 @@
   "meter",
   "a verified recording to listen to",
   "two or more connections",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -919,6 +913,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c3b91889447037b8c7e7929bef99ac678da244cbcee021be277824db13d46496",
+ "input_fingerprint": "f54ccf711fb80e9a59b04534a26ed7ed5e76f4921479d4af285f94972e965511",
  "hero_checked": "pass"
 }

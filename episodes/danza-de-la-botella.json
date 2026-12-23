@@ -2,7 +2,7 @@
  "slug": "danza-de-la-botella",
  "name": "Danza de la Botella",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-03T12:22:03Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -181,17 +181,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. balancing glass bottles on the head",
-     "holding skirt ruffles with outstretched arms",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -213,16 +211,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn basic posture and skirt holding",
-   "level": "Beginner",
+   "goal": "the first steps of Danza de la Botella",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn basic posture and skirt holding.",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Chapter 1 — First steps. Today: the first steps of Danza de la Botella.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: A traditional folk dance instructor"
      ],
      "on_screen": [
@@ -264,33 +262,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: balancing glass bottles on the head",
-      "Step 2: holding skirt ruffles with outstretched arms",
-      "Drill: Hold skirt ruffles with outstretched arms"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: improvised movement",
-      "Drill: Practice basic posture without bottles"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -340,7 +337,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn basic posture and skirt holding.",
+      "You can now: the first steps of Danza de la Botella.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -405,24 +402,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: balancing glass bottles on the head",
-      "Step 2: holding skirt ruffles with outstretched arms"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: improvised movement",
       "bottle balancing: balancing one or two bottles or up to ten or more stacked bottles on the head while maintaining poise"
      ],
      "on_screen": [
@@ -547,17 +543,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: holding skirt ruffles with outstretched arms",
-      "Step 2: improvised movement"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -767,7 +763,8 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "the occasions & meaning section",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Paraguayan_bottle_dance",
@@ -777,6 +774,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "0ba77cbab65020c76966b86155a0992190131c17c13e4ca38f36289a6ddab37f",
+ "input_fingerprint": "f7ab66f5eeb98b3dd61a2f298db899d08c4c981c5e360338ec821f1a4ac45b0a",
  "hero_checked": "pass"
 }

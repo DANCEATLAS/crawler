@@ -2,7 +2,7 @@
  "slug": "jacking",
  "name": "Jacking",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-18T21:06:37Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -176,17 +176,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Undulate the torso back and forth in a rhythmic motion",
-     "Move the body up and down in time with the beat",
-     "Count it: 5-6-7-8.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -208,16 +206,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic torso undulation",
-   "level": "Beginner",
+   "goal": "the first steps of Jacking",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic torso undulation.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Jacking.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A house dance historian or experienced club dancer."
      ],
      "on_screen": [
@@ -259,26 +257,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Undulate the torso back and forth in a rhythmic motion",
-      "Step 2: Move the body up and down in time with the beat",
-      "Drill: Isolate the chest and ribcage"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Practice forward and backward torso pulses"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -296,8 +291,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Sync torso movement to a steady 4/4 beat"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -340,7 +334,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic torso undulation.",
+      "You can now: the first steps of Jacking.",
       "The dance is associated with themes of liberation, sexual expression, and the abandonment of self-will in response to the music's beat.",
       "Next: Chapter 2."
      ],
@@ -406,17 +400,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Undulate the torso back and forth in a rhythmic motion",
-      "Step 2: Move the body up and down in time with the beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -549,17 +543,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Undulate the torso back and forth in a rhythmic motion",
-      "Step 2: Move the body up and down in time with the beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -843,6 +837,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a355d9d5ffc7c3ca8120aa2142824cb8accc4bff2e34a62d69dc350967eeb5ed",
+ "input_fingerprint": "6037b84d8ed45b30138ad6546dfb6a5e990ae697b5a90c6ae98c0152f40590ad",
  "hero_checked": "pass"
 }

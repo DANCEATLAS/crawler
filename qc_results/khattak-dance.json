@@ -1,6 +1,6 @@
 {
  "slug": "khattak-dance",
- "qc_at": "2026-12-08T00:33:23Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['dervish'] read=None"
+   "detail": "sacred=False cues=['dervish'] read=open"
   }
  ],
  "judge": {
@@ -103,10 +103,10 @@
   "verdict": "publish",
   "notes": "Comprehensive, well-sourced profile with excellent adherence to the evidence."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
- "restriction": null,
+ "restriction": "open",
  "reasons": [
   "judge_score=9.7"
  ],

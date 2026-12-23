@@ -2,7 +2,7 @@
  "slug": "jhumar-pakistan",
  "name": "Jhumar",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-17T16:33:43Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -187,17 +187,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Swaying movements",
-     "Mimicry of agricultural operations",
-     "Count it: 1-2-3-4-5-6-7-8.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -219,16 +217,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Understand the 16-beat rhythm",
-   "level": "Beginner",
+   "goal": "the first steps of Jhumar",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Understand the 16-beat rhythm.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Jhumar.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A local folk dance practitioner from the Punjab region."
      ],
      "on_screen": [
@@ -270,33 +268,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Swaying movements",
-      "Step 2: Mimicry of agricultural operations",
-      "Drill: Clapping to a 16-beat cycle"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Mimicry of domesticated animal gaits",
-      "Drill: Walking to the beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -346,7 +343,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Understand the 16-beat rhythm.",
+      "You can now: the first steps of Jhumar.",
       "Jhumar is a harvest dance, performed to celebrate agricultural cycles and rural life.",
       "Next: Chapter 2."
      ],
@@ -412,24 +409,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Swaying movements",
-      "Step 2: Mimicry of agricultural operations"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Mimicry of domesticated animal gaits",
       "Agricultural mimicry: Dancers depict various agricultural operations through dance movements.",
       "Animal gait mimicry: Dancers execute the gaits of different domesticated animals."
      ],
@@ -554,17 +550,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Mimicry of agricultural operations",
-      "Step 2: Mimicry of domesticated animal gaits"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -874,7 +870,8 @@
   "posture, arms and hands",
   "the costume & setting section",
   "notable figures",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Jhumar",
@@ -884,6 +881,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "0d7197767a5a5acb343bcaf230b1558e8180d1081ea169c6ac0ef40fc0a45a48",
+ "input_fingerprint": "a48cf1ae88cebb126147d72f8a9393c0145beba0459751c1bbf63ce1cc9ec28a",
  "hero_checked": "pass"
 }

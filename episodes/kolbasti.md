@@ -1,6 +1,6 @@
 # Kolbastı — episode pack
 
-*Status: draft · built 2026-12-22 · judge 8.15 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 8.15 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out
 
@@ -84,11 +84,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic energetic moves and rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Kolbastı · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic energetic moves and rhythm.
-NARRATION: Level: Beginner. 
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kolbastı.
+NARRATION: Level: beginner. 
 NARRATION: Your instructor: A charismatic young male dancer from Trabzon, knowledgeable in local history and dance culture
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -107,7 +107,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Observe and mimic simple steps
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -115,7 +114,6 @@ COUNTS: the teacher does not use a formal counting scheme, but inste · repetiti
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Practice timing with music
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: the teacher does not use a formal counting scheme, but inste · repetitions: 3
@@ -125,7 +123,6 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Focus on posture and energy
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,18 +142,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic energetic moves and rhythm.
+NARRATION: You can now: the first steps of Kolbastı.
 NARRATION: Kolbastı is mainly danced by youth at weddings and social gatherings to show off energetic moves and attract girls.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Add showy arm and body gestures · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kolbastı · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Add showy arm and body gestures.
-NARRATION: Level: Intermediate. 
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kolbastı.
+NARRATION: Level: intermediate. 
 NARRATION: Your instructor: A charismatic young male dancer from Trabzon, knowledgeable in local history and dance culture
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -175,7 +172,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Combine footwork with arm movements
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -183,7 +179,6 @@ COUNTS: the teacher does not use a formal counting scheme, but inste · repetiti
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Increase tempo gradually
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: the teacher does not use a formal counting scheme, but inste · repetitions: 3
@@ -193,7 +188,6 @@ NEEDS: signature moves
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice group synchronization
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -213,18 +207,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Add showy arm and body gestures.
+NARRATION: You can now: the building the dance of Kolbastı.
 NARRATION: Nejat Buhara (music compiler), Piçoğlu Osman (first recording, 1943), Üç Hürel (folk-rock group, 1974), İbrahim Tatlıses (popularizer), Sinan Yilmaz (dance-pop version, 2008).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform full energetic routine with style · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kolbastı · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform full energetic routine with style.
-NARRATION: Level: Advanced. 
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kolbastı.
+NARRATION: Level: advanced. 
 NARRATION: Your instructor: A charismatic young male dancer from Trabzon, knowledgeable in local history and dance culture
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -243,7 +237,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Master fast footwork
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -251,7 +244,6 @@ COUNTS: the teacher does not use a formal counting scheme, but inste · repetiti
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Add personal flair
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: the teacher does not use a formal counting scheme, but inste · repetitions: 3
@@ -261,7 +253,6 @@ NEEDS: signature moves
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Lead group formations
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -281,7 +272,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform full energetic routine with style.
+NARRATION: You can now: the dancing it fully of Kolbastı.
 NARRATION: A street dance originating from local social history and police encounters in 1930s Trabzon, not linked to classical or court traditions.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

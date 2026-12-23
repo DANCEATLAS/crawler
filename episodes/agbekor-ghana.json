@@ -2,7 +2,7 @@
  "slug": "agbekor-ghana",
  "name": "Agbekor",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:27Z",
  "researched_at": "2026-12-18T17:15:35Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -187,17 +187,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Listen for the lead drummer's call to turn",
-     "Execute the slow section movements in response to specific drum patterns",
-     "Count it: count the Polymetric bar out loud, then in pairs of bars.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -219,16 +217,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Recognize the Call to Turn",
-   "level": "1",
+   "goal": "the first steps of Agbekor",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Recognize the Call to Turn.",
-      "Level: 1. Difficulty of the dance overall: advanced.",
+      "Chapter 1 — First steps. Today: the first steps of Agbekor.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: A master drummer from the Dzogadze community who emphasizes the 'language' of the drums."
      ],
      "on_screen": [
@@ -271,34 +269,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Listen for the lead drummer's call to turn",
-      "Step 2: Execute the slow section movements in response to specific drum patterns",
-      "Drill: Listen to the specific rhythm of the lead drum signal"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the Polymetric bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Transition to the fast section upon the drummer's cue",
-      "Step 4: Perform hatsiatsia interlude songs between drumming cycles",
-      "Drill: Practice the physical turn associated with the signal"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "count the Polymetric bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -307,8 +303,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintain steady pulse against a simple bell pattern"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -324,14 +319,10 @@
       "Moving out of sync with the lead drummer's specific rhythmic calls."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the upper body responses to the drum calls and participating in the hatsiatsia singing. · For children: A 'Simon Says' style game where children must change movements only when they hear the lead drum's 'call'."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the upper body responses to the drum calls and participating in the hatsiatsia singing.",
-      "For children: A 'Simon Says' style game where children must change movements only when they hear the lead drum's 'call'."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -353,7 +344,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Recognize the Call to Turn.",
+      "You can now: the first steps of Agbekor.",
       "In the past, it was an actual war dance used for taking oaths before battle.",
       "Next: Chapter 2."
      ],
@@ -368,16 +359,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Slow Section Response",
-   "level": "2",
+   "goal": "the building the dance of Agbekor",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Slow Section Response.",
-      "Level: 2. Difficulty of the dance overall: advanced.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Agbekor.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
       "Your instructor: A master drummer from the Dzogadze community who emphasizes the 'language' of the drums."
      ],
      "on_screen": [
@@ -420,28 +411,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Listen for the lead drummer's call to turn",
-      "Step 2: Execute the slow section movements in response to specific drum patterns",
-      "Drill: Identify the drum call for the first slow movement"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the Polymetric bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Transition to the fast section upon the drummer's cue",
-      "Step 4: Perform hatsiatsia interlude songs between drumming cycles",
-      "The Call to Turn: A specific movement pattern that precedes and follows every drum-cued sequence.",
-      "Drill: Execute the movement in time with the polyrhythmic base"
+      "The Call to Turn: A specific movement pattern that precedes and follows every drum-cued sequence."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -458,8 +445,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Transition back to the turn signal"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -475,14 +461,10 @@
       "Moving out of sync with the lead drummer's specific rhythmic calls."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the upper body responses to the drum calls and participating in the hatsiatsia singing. · For children: A 'Simon Says' style game where children must change movements only when they hear the lead drum's 'call'."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the upper body responses to the drum calls and participating in the hatsiatsia singing.",
-      "For children: A 'Simon Says' style game where children must change movements only when they hear the lead drum's 'call'."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -504,7 +486,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Slow Section Response.",
+      "You can now: the building the dance of Agbekor.",
       "The people of Dzogadze, a community near Akatsi, are identified as the primary practitioners and preservers of the tradition in the southern Volta Region.",
       "Next: Chapter 3."
      ],
@@ -519,16 +501,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Tempo Transition",
-   "level": "3",
+   "goal": "the dancing it fully of Agbekor",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Tempo Transition.",
-      "Level: 3. Difficulty of the dance overall: advanced.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Agbekor.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
       "Your instructor: A master drummer from the Dzogadze community who emphasizes the 'language' of the drums."
      ],
      "on_screen": [
@@ -571,26 +553,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Transition to the fast section upon the drummer's cue",
-      "Step 2: Perform hatsiatsia interlude songs between drumming cycles",
-      "Drill: Practice the shift from slow to fast drumming cues"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the Polymetric bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "The Call to Turn: A specific movement pattern that precedes and follows every drum-cued sequence.",
-      "Drill: Maintain form during the increased speed of the fast section"
+      "The Call to Turn: A specific movement pattern that precedes and follows every drum-cued sequence."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -607,8 +587,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Integrate hatsiatsia singing while walking the rhythm"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -624,14 +603,10 @@
       "Moving out of sync with the lead drummer's specific rhythmic calls."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the upper body responses to the drum calls and participating in the hatsiatsia singing. · For children: A 'Simon Says' style game where children must change movements only when they hear the lead drum's 'call'."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the upper body responses to the drum calls and participating in the hatsiatsia singing.",
-      "For children: A 'Simon Says' style game where children must change movements only when they hear the lead drum's 'call'."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -653,7 +628,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Tempo Transition.",
+      "You can now: the dancing it fully of Agbekor.",
       "Agbekor is a subclass of Ewe music and African dance, descending from the ancient Atamga tradition.",
       "You know the dance. Go and dance it with people."
      ],
@@ -810,7 +785,8 @@
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "posture, arms and hands",
-  "the costume & setting section"
+  "the costume & setting section",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Agbekor",
@@ -819,6 +795,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f1a881967d508464893286654756b50fa6f59a4e2f86113a7ad8eb24f140ce88",
+ "input_fingerprint": "baeb68ffeca146d81a0d127e1ac62f91117485bd10f2284722ada9e6f2ef5b11",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sisingaan",
  "name": "Sisingaan",
- "state": "story_ready_teaching_withheld",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -150,15 +150,29 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-17T21:04:33Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "pcjgVsrxn-I",
+    "title": "PEMBELAJARAN TARI SISINGAAN PUTRI",
+    "channel": "SMPN 1 CIASEM",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "EZYTYabsG24",
+    "title": "Belajar Tari Gotong Sisingaan  Sukawarna Menari @antikkapiraray",
+    "channel": "Antik Kapiraray Channel",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "reog-ponorogo"
   ]
@@ -173,6 +187,12 @@
    "notable_figures": "not described in sources",
    "regional_variants": "Known by various names including Gotong Singa, Singa Ungkleuk, Singa Depok, Kuda Ungkleuk, Pergosi, and Odong-odong.",
    "lineage": "Influenced by Reog Ponorogo from East Java and the local Sundanese 'oesungan' tradition."
+  },
+  "teaching": {
+   "rhythm": "not described in sources",
+   "formation": "The lion effigy is carried by two or four men, with the child rider positioned on top.",
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -337,6 +357,24 @@
    "reference_recordings": [],
    "sound_description": "A traditional ensemble featuring the percussive drive of the kendang and gong, melodic lines from the suling bamboo flute, and the bright, piercing tone of the trumpet."
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "The lion effigy is carried by four or two men using bamboo rods in a procession through the village.",
+   "partnering": "The carriers must work in unison to balance and move the lion-shaped palanquin while carrying a child.",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Lion carrying",
+     "description": "Supporting a lion-shaped effigy on a palanquin while performing dance movements."
+    }
+   ],
+   "levels_and_jumps": "The performance involves carrying the lion high, sometimes involving acrobatics.",
+   "difficulty": "advanced",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Lion of Subang",
    "logline": "Discover how a 1975 invention became a symbol of Sundanese pride and a rite of passage for children.",
@@ -353,6 +391,7 @@
     "Bamboo support rods",
     "Village streets of Subang"
    ],
+   "instructor_persona": "A local Subang artist or cultural historian.",
    "music_cue": "Traditional Sundanese ensemble featuring kendang and trumpet."
   },
   "connections": [
@@ -365,13 +404,17 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "researched_at": "2026-11-10T17:40:09Z",
   "qc_score": 9.45
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 15,
+  "of": 15,
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
@@ -381,18 +424,301 @@
    "lesson_plan": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "EZYTYabsG24",
+   "url": "https://www.youtube.com/watch?v=EZYTYabsG24",
+   "title": "Belajar Tari Gotong Sisingaan  Sukawarna Menari @antikkapiraray",
+   "channel": "Antik Kapiraray Channel",
+   "analysed_on": "2026-12-06",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Young host introduces the dance tutorial."
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates arm and leg movements with a small group of boys."
+    },
+    {
+     "t": "1:32",
+     "seconds": 92,
+     "segment": "breakdown",
+     "note": "Teacher explains foot placement and posture in detail."
+    },
+    {
+     "t": "3:03",
+     "seconds": 183,
+     "segment": "follow_along",
+     "note": "Full sequence practice with music and kids."
+    },
+    {
+     "t": "5:47",
+     "seconds": 347,
+     "segment": "other",
+     "note": "Group of girls practicing the choreography separately."
+    },
+    {
+     "t": "7:31",
+     "seconds": 451,
+     "segment": "recap",
+     "note": "Group sitting together with concluding remarks."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Squat step",
+     "counts": "1 to 8",
+     "description": "Feet apart in place, bending knees up and down on each count; Hands in fists up at shoulder height, bobbing up and down with knees",
+     "t": "0:47",
+     "seconds": 47
+    },
+    {
+     "name": "Gotong Sisingaan Basic Step",
+     "counts": "7-8",
+     "description": "Stepping forward and backward with arms raised and coordinated leg lifts."
+    }
+   ],
+   "cues": [
+    "7-8",
+    "Depan belakang",
+    "Ke atas ke bawah",
+    "Jangan diangkat segini"
+   ],
+   "common_mistakes": [
+    "Lifting the leg too high during kicks",
+    "Not moving together as a group"
+   ],
+   "teacher_style": "The teacher demonstrates choreography outdoors on a court while guiding a group of children. She provides verbal corrections and counts to keep the dancers synchronized.",
+   "distinctive_method": "Teaching separate groups of boys and girls in an outdoor public court setting before bringing them together.",
+   "what_works": [
+    "Clear visual demonstration by the teacher facing the students",
+    "Repetitive practice of steps"
+   ],
+   "what_hinders": [
+    "Outdoor environment with distractions and background noise"
+   ],
+   "evidence": [
+    {
+     "start_s": 30,
+     "end_s": 38,
+     "topic": "teaching",
+     "observation": "Teacher faces a line of four boys on an outdoor court, demonstrating arm movements and counting 7-8.",
+     "viewpoint": "front",
+     "cannot_infer": "exact footwork details due to wide angle",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 132,
+     "end_s": 145,
+     "topic": "movement",
+     "observation": "Teacher demonstrates leg lifting while stepping forward and backward alongside children.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 10,
+    "to_s": 490,
+    "asked_on": "2026-12-06",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "pcjgVsrxn-I",
+   "url": "https://www.youtube.com/watch?v=pcjgVsrxn-I",
+   "title": "PEMBELAJARAN TARI SISINGAAN PUTRI",
+   "channel": "SMPN 1 CIASEM",
+   "analysed_on": "2026-12-04",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "the teacher does not use a verbal counting scheme, relying o",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "full_demo",
+     "note": "The group performs the dance in a studio setting."
+    },
+    {
+     "t": "0:33",
+     "seconds": 33,
+     "segment": "breakdown",
+     "note": "A smaller group demonstrates specific steps."
+    },
+    {
+     "t": "1:31",
+     "seconds": 91,
+     "segment": "follow_along",
+     "note": "The teacher leads a larger group in a follow-along session on a stage."
+    },
+    {
+     "t": "2:07",
+     "seconds": 127,
+     "segment": "slow_practice",
+     "note": "The group practices the movements at a slower pace."
+    },
+    {
+     "t": "3:06",
+     "seconds": 186,
+     "segment": "music_practice",
+     "note": "The group practices the dance with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Sisingaan step",
+     "description": "A rhythmic, swaying movement with the arms and legs."
+    }
+   ],
+   "teacher_style": "The teacher leads a group of students in a structured, repetitive practice of the dance. The instruction is primarily visual, with the teacher demonstrating movements for the students to follow.",
+   "distinctive_method": "The teacher uses a group-based, observational learning approach, where students learn by watching and imitating the teacher and each other, rather than through verbal instruction.",
+   "what_works": [
+    "The clear, repetitive demonstrations make the steps easy to follow.",
+    "The use of a group setting allows students to learn from each other."
+   ],
+   "what_hinders": [
+    "The lack of verbal instruction or counting makes it difficult to understand the timing of the movements.",
+    "The video does not provide close-ups of the footwork, making it hard to see the details of the steps."
+   ],
+   "evidence": [
+    {
+     "start_s": 5,
+     "end_s": 15,
+     "topic": "movement",
+     "observation": "A group of students performs a synchronized dance with scarves.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 33,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "A smaller group demonstrates a specific step involving leg lifts.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 131,
+     "end_s": 140,
+     "topic": "teaching",
+     "observation": "The teacher leads a larger group in a follow-along session on a stage.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 207,
+     "end_s": 215,
+     "topic": "movement",
+     "observation": "The group practices the movements at a slower pace, including a squatting motion.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 306,
+     "end_s": 315,
+     "topic": "movement",
+     "observation": "The group practices the dance with music, incorporating arm movements.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "66jouszDYNI",
+   "url": "https://www.youtube.com/watch?v=66jouszDYNI",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "outdoor paved courtyard in front of a covered stage with musicians sitting in the background",
+    "dancers": "six young female dancers",
+    "formation_and_space": "group formation moving between rows, circle, and kneeling floor patterns",
+    "posture": "upright torso with bent knees and low stances during crouching movements",
+    "footwork": "stepping, tapping, and lifting knees high to the beat; fast footwork details obscured by video resolution",
+    "arms_and_hands": "arms held out to sides or curved, hands gesturing with fluid wrist movements and holding long red sashes",
+    "hips_and_torso": "slight upper body dips and turns with stable hips",
+    "partnering": "none",
+    "levels_jumps_turns": "levels vary between standing and low kneeling/crouching positions; circular turns",
+    "costume_and_props": "gold patterned tops, patterned skirts, red sashes draped over shoulders, green boots, hair ornaments; holding long red sashes",
+    "cannot_infer": "exact weight transfer and subtle footwork details are obscured by video resolution and sample rate",
+    "music_heard": {
+     "instruments": [
+      "drum",
+      "gong",
+      "xylophone-like percussion",
+      "flute"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 20,
+      "end_s": 30,
+      "what": "dancers enter in line, holding sashes outstretched while stepping in sync"
+     },
+     {
+      "start_s": 35,
+      "end_s": 40,
+      "what": "dancers crouch low in a circle while moving arms and sashes"
+     },
+     {
+      "start_s": 135,
+      "end_s": 145,
+      "what": "dancers kneel in a semicircle and perform graceful hand gestures upward"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 6,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 8,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/sisingaan.json"
  },
- "fingerprint": "7fd44d99a542ae59",
- "updated": "2026-12-22"
+ "fingerprint": "9c7e88970673d8ed",
+ "updated": "2026-12-23"
 }

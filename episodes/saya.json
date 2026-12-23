@@ -2,7 +2,7 @@
  "slug": "saya",
  "name": "Saya",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-08T00:19:24Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -191,17 +191,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Stepping in time with the continuous drum rhythm",
-     "Swaying hips and torso laterally",
-     "Count it: the teacher does not use a formal counting scheme, instead r.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -223,15 +221,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn the basic body rhythm and posture",
-   "level": "beginner",
+   "goal": "the first steps of Saya",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn the basic body rhythm and posture.",
+      "Chapter 1 — First steps. Today: the first steps of Saya.",
       "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: An Afro-Bolivian cultural bearer from the Yungas region"
      ],
@@ -276,33 +274,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stepping in time with the continuous drum rhythm",
-      "Step 2: Swaying hips and torso laterally",
-      "Drill: Practice the 4/4 and 12/8 drum rhythm feel"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "the teacher does not use a formal counting scheme, instead r",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Executing fluid arm and hand movements",
-      "Drill: Gentle hip swaying to the percussion"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "the teacher does not use a formal counting scheme, instead r",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -311,8 +308,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Fluid arm and hand placements"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -328,14 +324,10 @@
       "Do not confuse with Caporales or use whips (which belong to the overseer character in Caporales)"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated upper-body rhythm practice with gentle arm and hand movements · For children: Call-and-response rhythm matching game in a circle"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated upper-body rhythm practice with gentle arm and hand movements",
-      "For children: Call-and-response rhythm matching game in a circle"
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -357,7 +349,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn the basic body rhythm and posture.",
+      "You can now: the first steps of Saya.",
       "Saya is performed during community festivals, carnivals, agricultural celebrations, and political demonstrations.",
       "Next: Chapter 2."
      ],
@@ -372,15 +364,15 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Incorporate troupe formations and guiding movements",
-   "level": "intermediate",
+   "goal": "the building the dance of Saya",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Incorporate troupe formations and guiding movements.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Saya.",
       "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: An Afro-Bolivian cultural bearer from the Yungas region"
      ],
@@ -425,27 +417,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stepping in time with the continuous drum rhythm",
-      "Step 2: Swaying hips and torso laterally",
-      "Drill: Walking in a troupe formation behind the guide"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "the teacher does not use a formal counting scheme, instead r",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Executing fluid arm and hand movements",
-      "Guía movement: Guides leading the troupe with rattles or bells while turning and singing coplas",
-      "Drill: Practicing call-and-response vocal cues"
+      "Guía movement: Guides leading the troupe with rattles or bells while turning and singing coplas"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -462,8 +451,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Managing arm positioning with gloves or props"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -479,14 +467,10 @@
       "Do not confuse with Caporales or use whips (which belong to the overseer character in Caporales)"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated upper-body rhythm practice with gentle arm and hand movements · For children: Call-and-response rhythm matching game in a circle"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated upper-body rhythm practice with gentle arm and hand movements",
-      "For children: Call-and-response rhythm matching game in a circle"
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -508,7 +492,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Incorporate troupe formations and guiding movements.",
+      "You can now: the building the dance of Saya.",
       "Key figures include tradition-bearers Manuel Barra and Angélica Pinedo, cultural activists and leaders Jorge Medina Barra, Marfa Inofuentes, Paola Yáñez, and Mónica Rey, who advanced the MOCUSABOL movement and academic research.",
       "Next: Chapter 3."
      ],
@@ -523,15 +507,15 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Express the cultural narrative and regional variants",
-   "level": "advanced",
+   "goal": "the dancing it fully of Saya",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Express the cultural narrative and regional variants.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Saya.",
       "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: An Afro-Bolivian cultural bearer from the Yungas region"
      ],
@@ -576,26 +560,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Swaying hips and torso laterally",
-      "Step 2: Executing fluid arm and hand movements",
-      "Drill: Executing regional style differences from Tocaña"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "the teacher does not use a formal counting scheme, instead r",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Guía movement: Guides leading the troupe with rattles or bells while turning and singing coplas",
-      "Drill: Expressing identity through movement dynamics"
+      "Guía movement: Guides leading the troupe with rattles or bells while turning and singing coplas"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -612,8 +594,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintaining rhythm while singing coplas"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -629,14 +610,10 @@
       "Do not confuse with Caporales or use whips (which belong to the overseer character in Caporales)"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated upper-body rhythm practice with gentle arm and hand movements · For children: Call-and-response rhythm matching game in a circle"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated upper-body rhythm practice with gentle arm and hand movements",
-      "For children: Call-and-response rhythm matching game in a circle"
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -658,7 +635,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Express the cultural narrative and regional variants.",
+      "You can now: the dancing it fully of Saya.",
       "Rooted in historical African traditions adapted in the Bolivian Yungas, Saya served as the direct inspiration for the urban mestizo dance Caporales, created in 1969 by the Estrada brothers based on the hacienda overseer character.",
       "You know the dance. Go and dance it with people."
      ],
@@ -868,7 +845,8 @@
   "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Saya_(art_form)",
@@ -881,6 +859,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "733f5b7ae121204c613d9c75114b09ec5cf2cd3eb1b3204fc370864c5f116a72",
+ "input_fingerprint": "f97a1a35840dd5f19b1ecafc740fbb2311628513413641a9b21fe36fed4c348a",
  "hero_checked": "pass"
 }

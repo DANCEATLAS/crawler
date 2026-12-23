@@ -1,6 +1,6 @@
 {
  "slug": "waka-waka",
- "qc_at": "2026-12-02T08:12:58Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=[] read=None"
+   "detail": "sacred=False cues=[] read=open"
   }
  ],
  "judge": {
@@ -103,10 +103,10 @@
   "verdict": "publish",
   "notes": "The profile is exceptionally well-researched, accurate, and respectful. It correctly identifies the dance's satirical nature and colonial roots while providing specific cultural context. The teaching value is high for a descriptive profile, though technical dance instruction is limited by the nature of the source material."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
- "restriction": null,
+ "restriction": "open",
  "reasons": [
   "judge_score=9.7"
  ],

@@ -2,7 +2,7 @@
  "slug": "tippani",
  "name": "Tippani",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:30Z",
  "researched_at": "2026-12-15T04:02:46Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -181,17 +181,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Stand in two opposite facing rows holding the 175 cm tippani stick with both hands.",
-     "Strike the floor in unison with the weighted garbo block at the lower end of the stick in time with the song beat.",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -213,15 +211,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master holding and lifting the weighted tippani stick in rhythm.",
-   "level": "beginner",
+   "goal": "the first steps of Tippani",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master holding and lifting the weighted tippani stick in rhythm..",
+      "Chapter 1 — First steps. Today: the first steps of Tippani.",
       "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: An authoritative, respectful folk heritage educator highlighting labor traditions and community rhythm."
      ],
@@ -265,26 +263,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stand in two opposite facing rows holding the 175 cm tippani stick with both hands.",
-      "Step 2: Strike the floor in unison with the weighted garbo block at the lower end of the stick in time with the song beat.",
-      "Drill: Practice holding long sticks vertically with balanced posture."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Perform simple downwards striking taps on a cushioned floor to count."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -344,7 +339,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master holding and lifting the weighted tippani stick in rhythm..",
+      "You can now: the first steps of Tippani.",
       "Originally a functional work dance designed to relieve the boredom of ground-leveling labor, Tippani is performed during festivals and weddings.",
       "Next: Chapter 2."
      ],
@@ -359,15 +354,15 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Synchronize floor strikes across two facing lines.",
-   "level": "intermediate",
+   "goal": "the building the dance of Tippani",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Synchronize floor strikes across two facing lines..",
+      "Chapter 2 — Building the dance. Today: the building the dance of Tippani.",
       "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: An authoritative, respectful folk heritage educator highlighting labor traditions and community rhythm."
      ],
@@ -411,26 +406,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stand in two opposite facing rows holding the 175 cm tippani stick with both hands.",
-      "Step 2: Strike the floor in unison with the weighted garbo block at the lower end of the stick in time with the song beat.",
-      "Drill: Execute alternating row strikes in response to facing partners."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Garbo floor strike: Rhythmically beating the wooden or iron garbo block attached to 175 cm sticks against the floor in synchronization with facing dancers.",
-      "Drill: Integrate unison vocal chanting while maintaining striking rhythm."
+      "Garbo floor strike: Rhythmically beating the wooden or iron garbo block attached to 175 cm sticks against the floor in synchronization with facing dancers."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -489,7 +482,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Synchronize floor strikes across two facing lines..",
+      "You can now: the building the dance of Tippani.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -503,15 +496,15 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Perform full Tippani routine with live instrumental accompaniment.",
-   "level": "advanced",
+   "goal": "the dancing it fully of Tippani",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Perform full Tippani routine with live instrumental accompaniment..",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Tippani.",
       "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: An authoritative, respectful folk heritage educator highlighting labor traditions and community rhythm."
      ],
@@ -555,26 +548,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stand in two opposite facing rows holding the 175 cm tippani stick with both hands.",
-      "Step 2: Strike the floor in unison with the weighted garbo block at the lower end of the stick in time with the song beat.",
-      "Drill: Match floor strikes to dhol and thali tempo shifts."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Garbo floor strike: Rhythmically beating the wooden or iron garbo block attached to 175 cm sticks against the floor in synchronization with facing dancers.",
-      "Drill: Execute complete sequence within two facing rows without breaking striking cadence."
+      "Garbo floor strike: Rhythmically beating the wooden or iron garbo block attached to 175 cm sticks against the floor in synchronization with facing dancers."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -633,7 +624,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform full Tippani routine with live instrumental accompaniment..",
+      "You can now: the dancing it fully of Tippani.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -810,6 +801,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "371dee370a1ff2db6bdfdd449e96c3d164387901179ee936989b245030543cbb",
+ "input_fingerprint": "d7d4b92a6ad1c62b4718edefacd0e92cd9251911174a01bf560a59a4cde6bff3",
  "hero_checked": "pass"
 }

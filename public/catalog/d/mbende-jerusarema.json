@@ -2,9 +2,8 @@
  "contract": "da_dance_v1",
  "slug": "mbende-jerusarema",
  "name": "Mbende Jerusarema",
- "state": "teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
- "same_as": "mbende-jerusarema-zimbabwe",
  "countries": [
   "ZW"
  ],
@@ -71,9 +70,7 @@
   "ich_ref": "169",
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -89,6 +86,18 @@
   ]
  },
  "profile": {
+  "teaching": {
+   "basic_steps": [
+    "Assume a deep crouched posture with feet grounded.",
+    "Jerk both arms rhythmically while stepping in place.",
+    "Vigorously kick the ground with the right leg to strike the soil.",
+    "Execute acrobatic waist-shaking and sensual hip rotation in sync with the polyrhythmic drumming.",
+    "Advance toward a partner and complete the phrase with a direct pelvic thrust."
+   ],
+   "rhythm": "Polyrhythmic driving beat led by a single master drum, woodblock clappers, handclapping, yodelling, and whistles without vocal lyrics.",
+   "formation": "A line of musicians facing alternating pairs of male and female dancers in a central performance area.",
+   "level_notes": "Requires strong pelvic isolation, hip flexibility, and explosive lower-body leg strength for the ground-kicking and acrobatic waist movements."
+  },
   "claims": [
    {
     "text": "Mbende Jerusarema is practiced by the Zezuru Shona people living in eastern Zimbabwe, particularly in Murewa and Uzumba-Maramba-Pfungwe districts.",
@@ -174,6 +183,28 @@
    "reference_recordings": [],
    "sound_description": "A driving polyrhythmic acoustic soundscape dominated by the resonant thud of a single mutumba log drum, sharp wooden block claps from mutara wood, energetic women's handclapping, shrill whistles, and vocal yodelling without sung words."
   },
+  "movement_profile": {
+   "posture": "Deeply crouched upper body for men during mole-imitation movements; upright dynamic torso during waist-shaking.",
+   "footwork": "Forceful right leg ground kicking combined with minimal complex stamping, focusing instead on rapid position changes.",
+   "arms_and_hands": "Jerking arm motions performed while crouched.",
+   "hips_and_torso": "Sensual and acrobatic waist-shaking, hip rotation, and dramatic pelvic thrusts.",
+   "formation_and_space": "A stationary line of musicians facing an open floor where male and female dancers take turns in pairs.",
+   "partnering": "Male and female partners dance in sync facing each other, culminating in coordinated pelvic thrusts.",
+   "tempo_feel": "Fast, darting, driving speed mimicking a mole or mouse.",
+   "signature_moves": [
+    {
+     "name": "Mole Kick",
+     "description": "Crouching low while jerking both arms and forcefully kicking the ground with the right leg."
+    },
+    {
+     "name": "Pelvic Thrust",
+     "description": "An intense, sensual forward pelvic motion executed by paired dancers facing one another."
+    }
+   ],
+   "levels_and_jumps": "Alternates between low crouched ground work and high upright dynamic stance.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid relying on complex foot stamping, as the style centers on hip, pelvic, and arm dynamics."
+  },
   "episode_brief": {
    "title_hook": "The Dance That Outsmarted the Missionaries",
    "logline": "Discover how the Zezuru Shona people saved their explosive mole-imitation fertility dance from colonial bans by renaming it Jerusarema.",
@@ -184,12 +215,39 @@
     "Re-enactment of the historical shift in the 1910s when village chiefs convinced clergy to permit the dance for Christmas under the name Jerusarema.",
     "Duet performance featuring acrobatic waist-shaking and the signature synchronized pelvic thrust."
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the polyrhythmic clapping rhythm and basic lower stance.",
+     "drills": [
+      "Practice matching wooden clapper timing with handclaps.",
+      "Hold a low crouched stance while keeping the torso fluid."
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute the mole kick and arm jerking combination.",
+     "drills": [
+      "Jerk arms rhythmically while maintaining a crouch.",
+      "Execute right-leg ground kicks on driving accents."
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Combine waist-shaking with partner pelvic thrust timing.",
+     "drills": [
+      "Isolate rapid waist-shaking transitions.",
+      "Coordinate the explosive climax thrust opposite a partner."
+     ]
+    }
+   ],
    "visual_motifs": [
     "Carved wooden mutumba drums made from indigenous mutiti trees.",
     "Flying soil from a dancer's right foot kicking the ground.",
     "Animal skin costumes mixed with woven textiles.",
     "Hand-carved wooden clappers striking in unison."
    ],
+   "instructor_persona": "An energetic Zezuru Shona master performer who balances historical storytelling with precise rhythmic instruction.",
    "music_cue": "A single mutumba drum breaking into a fast polyrhythmic drive alongside sharp wooden clappers and women's yodelling."
   },
   "connections": [
@@ -207,30 +265,121 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the arm jerking motions and polyrhythmic wooden block handclapping while seated in a sturdy chair.",
+    "standing_version": "Execute gentle waist rotation and right-foot taps while holding a support bar instead of crouching low.",
+    "tempo_and_range": "Reduce the pelvic movement range and slow the rhythmic tempo.",
+    "counts": "Count in steady 4-beat phrases focusing on alternating handclaps and arm jerks.",
+    "avoid": [
+     "Deep crouches",
+     "Forceful leg kicks",
+     "Explosive pelvic thrusts"
+    ]
+   },
+   "children": {
+    "game_version": "The Burrowing Mole game where children imitate fast-running moles using arm jerks and light foot taps to the drumbeat.",
+    "duration_minutes": "15",
+    "counts": "Simple 1-2-3-4 count matching the master drum beat.",
+    "avoid": [
+     "Explicit pelvic thrusts",
+     "Over-straining low crouches"
+    ]
+   },
+   "derived": true
+  },
   "researched_at": "2026-12-22T17:50:16Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
-  "of": 6,
+  "have": 12,
+  "of": 15,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
+   },
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "performances": [
+  {
+   "youtube_id": "AQigQzpy8JM",
+   "url": "https://www.youtube.com/watch?v=AQigQzpy8JM",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "outdoor stage at a public event",
+    "dancers": "group of men and women",
+    "formation_and_space": "group in a line, with soloists moving in front",
+    "posture": "torso bent forward, knees bent, weight low",
+    "footwork": "fast, rhythmic stomping and kicking, often in sync with the drum beat",
+    "arms_and_hands": "arms held out to the sides or raised, hands often open",
+    "hips_and_torso": "hips and torso move with the rhythm, often with a slight shimmy or shake",
+    "partnering": "none",
+    "levels_jumps_turns": "jumps, squats, and low-level movements",
+    "costume_and_props": "traditional attire with animal skins, headpieces, and some dancers holding or interacting with a clay pot",
+    "cannot_infer": "low-resolution video makes it difficult to see precise footwork and weight transfer",
+    "music_heard": {
+     "instruments": [
+      "drums"
+     ],
+     "vocals": "call and response",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "dancers stomping in unison while moving across the stage"
+     },
+     {
+      "start_s": 28,
+      "end_s": 35,
+      "what": "a dancer kneeling and interacting with a clay pot on the ground"
+     },
+     {
+      "start_s": 113,
+      "end_s": 120,
+      "what": "a dancer performing a low, crouching movement while moving across the stage"
+     },
+     {
+      "start_s": 147,
+      "end_s": 155,
+      "what": "dancers performing a series of high kicks and jumps in unison"
+     },
+     {
+      "start_s": 222,
+      "end_s": 230,
+      "what": "dancers performing a series of rapid, rhythmic jumps"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
   "gaps": 11,
-  "runtime_min": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/mbende-jerusarema.json"
  },
- "fingerprint": "dc758a6f76a99f5c",
- "updated": "2026-12-22"
+ "fingerprint": "95d2e6c547428688",
+ "updated": "2026-12-23"
 }

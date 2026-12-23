@@ -1,6 +1,6 @@
 # Atilogwu — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); two or more connections
 
@@ -8,7 +8,7 @@
 **Instructor:** An energetic cultural troupe leader with dynamic presence, emphasizing physical stamina, group synchronization, and sharp timing.
 **Say it:** Atilogwu, Atilogwu dance, Igbo acrobatic dance, Ezeagu dance
 
-## Episode 1 · Meet Atilogwu · 8 min
+## Episode 1 · Meet Atilogwu · 9 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Is This Magic? The Acrobats of Enugu
@@ -77,10 +77,14 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
-### 9. A respectful note (30 s) · `first_step`
-NARRATION: Atilogwu is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
-ON SCREEN: Calm wide shot, no demonstration
-MUSIC: underscore
+### 9. Try one step (60 s) · `first_step`
+NARRATION: Before we go, one step. Measured foot taps accented by leg rattle sound
+NARRATION: Waist shaking accompanied by rhythmic swinging arms
+NARRATION: Count it: .
+NARRATION: Chapter 1 takes it slowly from here.
+ON SCREEN: Instructor, front view, slow
+ON SCREEN: Count on screen
+MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore the vibrant Igbo tradition of Atilogwu, where lightning footwork and human towers turn village celebrations into high-energy spectacle.
@@ -88,7 +92,220 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapters — withheld: sacred or restricted dance — Episode 1 only
+## Chapter 1 · First steps — Master basic foot taps and ankle-rattle timing · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 1 — First steps. Today: Master basic foot taps and ankle-rattle timing.
+NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Your instructor: An energetic cultural troupe leader with dynamic presence, emphasizing physical stamina, group synchronization, and sharp timing.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright, athletic posture capable of rapid foot taps, waist shaking, and supporting multi-person weight in towers.
+NARRATION: Swinging arms; carrying hand fans, palm-leaf akupe, horse whisks, or stylized swords depending on the sequence role.
+NARRATION: Vigorous body movement including waist shaking, turns, sways, and torso control for acrobatic stunts.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Rhythmic percussion drive accented by foot stomps and leg rattles, guided by timing cues from the alo gong..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Measured foot taps accented by leg rattle sound
+NARRATION: Step 2: Waist shaking accompanied by rhythmic swinging arms
+NARRATION: Footwork from the sources: Rhythmic footwork, measured foot taps, and heavy foot stomps accented by ankle seed rattles.
+NARRATION: Drill: Rhythmic foot stomps in time with the ogene beat
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Forward movement following lead dancer chant 'Iru nuo'
+NARRATION: Step 4: Backward movement following lead dancer chant 'Azu nuo'
+NARRATION: Drill: Swinging arms while maintaining a steady torso
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Responding to forward/backward directional verbal cues
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Attempting multi-tier human pyramids without proper physical conditioning and group coordination.
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Seated rhythmic foot tapping and arm swinging while holding hand fans, matching the ogene gong beat. · For children: Follow-the-leader call-and-response game using the 'Iru nuo' (forward) and 'Azu nuo' (backward) chants with simple ankle rattles.
+MUSIC: silence
+OPTIONS: Seated or supported option: Seated rhythmic foot tapping and arm swinging while holding hand fans, matching the ogene gong beat. · For children: Follow-the-leader call-and-response game using the 'Iru nuo' (forward) and 'Azu nuo' (backward) chants with simple ankle rattles. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Master basic foot taps and ankle-rattle timing.
+NARRATION: Atilogwu is performed during significant Igbo community events, public celebrations, and seasonal festivals.
+NARRATION: Next: Chapter 2.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 2 · Building the dance — Incorporate waist shaking and rapid transitions · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 2 — Building the dance. Today: Incorporate waist shaking and rapid transitions.
+NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Your instructor: An energetic cultural troupe leader with dynamic presence, emphasizing physical stamina, group synchronization, and sharp timing.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright, athletic posture capable of rapid foot taps, waist shaking, and supporting multi-person weight in towers.
+NARRATION: Swinging arms; carrying hand fans, palm-leaf akupe, horse whisks, or stylized swords depending on the sequence role.
+NARRATION: Vigorous body movement including waist shaking, turns, sways, and torso control for acrobatic stunts.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Rhythmic percussion drive accented by foot stomps and leg rattles, guided by timing cues from the alo gong..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Group acrobatic building into human towers and jumps
+NARRATION: Drill: Waist shaking integrated with measured foot taps
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Human Tower: A multi-person formation of five or six dancers stacked on shoulders.
+NARRATION: Iru nuo / Azu nuo: Call-and-response row stepping moving forward or backward on vocal cue.
+NARRATION: Drill: Lead flautist cue response drill for tempo changes
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Solo lead dancer (Nnekwu Uno) sway and turn sequence
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Attempting multi-tier human pyramids without proper physical conditioning and group coordination.
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Seated rhythmic foot tapping and arm swinging while holding hand fans, matching the ogene gong beat. · For children: Follow-the-leader call-and-response game using the 'Iru nuo' (forward) and 'Azu nuo' (backward) chants with simple ankle rattles.
+MUSIC: silence
+OPTIONS: Seated or supported option: Seated rhythmic foot tapping and arm swinging while holding hand fans, matching the ogene gong beat. · For children: Follow-the-leader call-and-response game using the 'Iru nuo' (forward) and 'Azu nuo' (backward) chants with simple ankle rattles. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Row formation led by Otu Ugo, expanding across open festival spaces or stages and stacking into human formations.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Incorporate waist shaking and rapid transitions.
+NARRATION: Augustine Ene was a key early figure who brought Atilogwu to international prominence through his performances at the 1952 Nigerian Festival of Arts and his 1956 broadcast on BBC Television's Panorama.
+NARRATION: Next: Chapter 3.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 3 · Dancing it fully — Perform multi-dancer acrobatic formations · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 3 — Dancing it fully. Today: Perform multi-dancer acrobatic formations.
+NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Your instructor: An energetic cultural troupe leader with dynamic presence, emphasizing physical stamina, group synchronization, and sharp timing.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright, athletic posture capable of rapid foot taps, waist shaking, and supporting multi-person weight in towers.
+NARRATION: Swinging arms; carrying hand fans, palm-leaf akupe, horse whisks, or stylized swords depending on the sequence role.
+NARRATION: Vigorous body movement including waist shaking, turns, sways, and torso control for acrobatic stunts.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Rhythmic percussion drive accented by foot stomps and leg rattles, guided by timing cues from the alo gong..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Backward movement following lead dancer chant 'Azu nuo'
+NARRATION: Step 2: Group acrobatic building into human towers and jumps
+NARRATION: Drill: Base stability drill for weight support
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Human Tower: A multi-person formation of five or six dancers stacked on shoulders.
+NARRATION: Iru nuo / Azu nuo: Call-and-response row stepping moving forward or backward on vocal cue.
+NARRATION: Drill: Climbing mechanics onto partner shoulders
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Controlled fall and flip dismount technique
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Attempting multi-tier human pyramids without proper physical conditioning and group coordination.
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Seated rhythmic foot tapping and arm swinging while holding hand fans, matching the ogene gong beat. · For children: Follow-the-leader call-and-response game using the 'Iru nuo' (forward) and 'Azu nuo' (backward) chants with simple ankle rattles.
+MUSIC: silence
+OPTIONS: Seated or supported option: Seated rhythmic foot tapping and arm swinging while holding hand fans, matching the ogene gong beat. · For children: Follow-the-leader call-and-response game using the 'Iru nuo' (forward) and 'Azu nuo' (backward) chants with simple ankle rattles. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Row formation led by Otu Ugo, expanding across open festival spaces or stages and stacking into human formations.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Perform multi-dancer acrobatic formations.
+NARRATION: Atilogwu originated within Igbo farming communities in the Udi Hills and Ezeagu area near Enugu.
+NARRATION: You know the dance. Go and dance it with people.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 

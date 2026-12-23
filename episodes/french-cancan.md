@@ -1,8 +1,8 @@
 # French Cancan — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): a verified recording to listen to; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An exacting Parisian cabaret ballet mistress who balances technical acrobatic discipline with playful theatrical showmanship.
@@ -78,13 +78,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Skirt grip: grasp the ruffled outer skirt and layered petticoats at hip height, lifting to reveal undergarments and swishing rhythmically in 2/4 time.
-NARRATION: Knee lift and lower leg pump: raise one knee high to hip level while hopping on the supporting foot.
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Step inside 1890s Montmartre to discover how an outlawed working-class dance hall protest became the world's most athletic cabaret spectacle.
@@ -92,11 +89,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master skirt manipulation, posture, and galop skips in 2/4 time. · 13 min
+## Chapter 1 · First steps — the first steps of French Cancan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master skirt manipulation, posture, and galop skips in 2/4 time..
-NARRATION: Level: Cabaret Foundation. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of French Cancan.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: An exacting Parisian cabaret ballet mistress who balances technical acrobatic discipline with playful theatrical showmanship.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -117,27 +114,22 @@ ON SCREEN: Metronome at 112 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Skirt grip: grasp the ruffled outer skirt and layered petticoats at hip height, lifting to reveal undergarments and swishing rhythmically in 2/4 time.
-NARRATION: Step 2: Knee lift and lower leg pump: raise one knee high to hip level while hopping on the supporting foot.
-NARRATION: Drill: Skirt hold and side-to-side ruffle swish drill.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Rond de jambe: keep the raised knee stable while rapidly rotating the lower leg from the knee joint.
-NARRATION: Step 4: Battement: kick the working leg vigorously upward toward eye or head level while maintaining upright or slightly arched posture.
-NARRATION: Drill: Galop skip across the floor keeping chest lifted.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Rhythmic vocal shout cues on downbeats.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -157,18 +149,18 @@ ON SCREEN: Track: lesson_full at 160 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master skirt manipulation, posture, and galop skips in 2/4 time..
+NARRATION: You can now: the first steps of French Cancan.
 NARRATION: Originally a rebellious social dance favored by washerwomen, shop clerks, and Parisian students in the 1830s, the cancan symbolized anti-authoritarian youth culture and early female sexual emancipation.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Build dynamic flexibility and balance for battements and leg rotations. · 13 min
+## Chapter 2 · Building the dance — the building the dance of French Cancan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Build dynamic flexibility and balance for battements and leg rotations..
-NARRATION: Level: Kicks and Turns. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of French Cancan.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: An exacting Parisian cabaret ballet mistress who balances technical acrobatic discipline with playful theatrical showmanship.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -189,18 +181,15 @@ ON SCREEN: Metronome at 112 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Port d'armes: balance and pivot on one leg while grabbing the ankle of the opposite leg and holding it vertically.
-NARRATION: Step 2: Grand écart: spring into the air and land in a full sliding split on the floor, recovering quickly back to standing.
-NARRATION: Drill: Supported barre high battements with upright torso.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Battement: Explosive straight-leg high kick thrown directly upward toward the face or shoulder.
 NARRATION: Rond de jambe: Rapid rotary whipping motion of the lower leg while the knee is held high and skirt is lifted.
-NARRATION: Drill: Center rond de jambe rotation with knee lifted at 90 degrees.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +199,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Single-leg balance and ankle-grab preparation for port d'armes.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -230,18 +218,18 @@ ON SCREEN: Track: lesson_full at 160 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Build dynamic flexibility and balance for battements and leg rotations..
+NARRATION: You can now: the building the dance of French Cancan.
 NARRATION: Early acrobatic dancer Charles-François Mazurier inspired many of the dance's signature jumps.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate chorus unison with acrobatic specialty figures. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of French Cancan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate chorus unison with acrobatic specialty figures..
-NARRATION: Level: The Chorus Climax. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of French Cancan.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: An exacting Parisian cabaret ballet mistress who balances technical acrobatic discipline with playful theatrical showmanship.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -262,19 +250,16 @@ ON SCREEN: Metronome at 112 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Port d'armes: balance and pivot on one leg while grabbing the ankle of the opposite leg and holding it vertically.
-NARRATION: Step 2: Grand écart: spring into the air and land in a full sliding split on the floor, recovering quickly back to standing.
-NARRATION: Drill: Synchronized line kicking to Offenbach's Galop infernal.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Port d'armes: Pivoting on one supporting foot while grasping the opposite ankle and extending the leg vertically.
 NARRATION: Grand écart: Flying leap dropping directly down into a full flat split on the stage floor.
 NARRATION: Mitraillette: Rapid machine-gun series of rapid repetitive kicks executed in place.
-NARRATION: Drill: Cartwheel into standing chorus line transition.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +269,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Controlled grand écart split drop and immediate recovery.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -304,7 +288,7 @@ ON SCREEN: Track: lesson_full at 160 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate chorus unison with acrobatic specialty figures..
+NARRATION: You can now: the dancing it fully of French Cancan.
 NARRATION: The cancan developed directly as an offshoot of the French quadrille and the rapid galop.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

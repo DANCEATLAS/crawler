@@ -1,6 +1,6 @@
 # Ballet de cour — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed reference footage; posture, arms and hands; the how-it-is-danced section; teaching steps written out; what to avoid / common mistakes
 
@@ -86,11 +86,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Spatial alignment and overhead geometric pathways · 13 min
+## Chapter 1 · First steps — the first steps of Ballet de cour · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Spatial alignment and overhead geometric pathways.
-NARRATION: Level: Level 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Ballet de cour.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A precise court historian and baroque ballet master focused on floor architecture, royal etiquette, and spatial discipline.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -109,14 +109,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Walk in linear and circular spatial paths keeping equal distance from partners
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Confrontation and withdrawal: four counts advancing toward centre, four counts retreating to perimeter
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -125,7 +123,6 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronized group quarter-turns executed in unison
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,18 +140,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Spatial alignment and overhead geometric pathways.
+NARRATION: You can now: the first steps of Ballet de cour.
 NARRATION: Ballets de cour marked royal weddings, state receptions of foreign ambassadors, and celebrations of political triumphs.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Interlacing and figure navigation · 13 min
+## Chapter 2 · Building the dance — the building the dance of Ballet de cour · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Interlacing and figure navigation.
-NARRATION: Level: Level 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Ballet de cour.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A precise court historian and baroque ballet master focused on floor architecture, royal etiquette, and spatial discipline.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -173,7 +170,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Figure-eight weaving through opposing lines
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -182,7 +178,6 @@ NEEDS: teaching steps
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Figure geometric patterns: Floor-level configurations of circles, squares, and lines designed to be interpreted from overhead galleries.
 NARRATION: Entrée: Thematic movement sequences performed by specific characters or courtier groups matching dramatic acts.
-NARRATION: Drill: Concentric circle rotations with opposite directional flow
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -191,7 +186,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Entrée transitions: peeling off the floor while maintaining steady group cadence
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -209,18 +203,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Interlacing and figure navigation.
+NARRATION: You can now: the building the dance of Ballet de cour.
 NARRATION: Key historic figures include Queen Catherine de' Medici; choreographer and master of revels Balthasar de Beaujoyeulx (Baldassarino de Belgioioso); poet Isaac de Benserade; Académie founders Jean-Antoine de Baif and Thibault de Courville; monarchs Henri III, Louis XIII, and Louis XIV; composer Jean-Baptiste Lully; and ballet superintendent Pierre Beauchamp.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Grand Ballet ensemble assembly · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Ballet de cour · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Grand Ballet ensemble assembly.
-NARRATION: Level: Level 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Ballet de cour.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A precise court historian and baroque ballet master focused on floor architecture, royal etiquette, and spatial discipline.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -239,7 +233,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Merging separate entrée groups into a collective symmetrical shape
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -247,7 +240,6 @@ NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Grand Ballet: The culminating apothéose uniting all dancers in collective geometric choreography.
-NARRATION: Drill: Dynamic expansion from a central cluster to the perimeter of the hall
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -256,7 +248,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Resolution into a courtly bow and ball invitation sequence
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -274,7 +265,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Grand Ballet ensemble assembly.
+NARRATION: You can now: the dancing it fully of Ballet de cour.
 NARRATION: Evolved from medieval mummeries and Italian Renaissance court festivals into French court ballet; later transformed into comédie-ballet and opéra-ballet, directly providing the technical and organizational foundation for codified classical ballet.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
  "slug": "atsiagbekor",
  "name": "Atsiagbekor",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:31Z",
+ "built_at": "2026-12-23T03:53:27Z",
  "researched_at": "2026-12-10T01:06:11Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -190,17 +190,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Slow section: Stealthy, deliberate movements representing reconnaissance",
-     "Fast section: High-intensity movements representing combat",
-     "Count it: count the Polyrhythmic bar out loud, then in pairs of bars.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -222,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Understanding the Drum Cue",
-   "level": "1",
+   "goal": "the first steps of Atsiagbekor",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Understanding the Drum Cue.",
-      "Level: 1. Difficulty of the dance overall: advanced.",
+      "Chapter 1 — First steps. Today: the first steps of Atsiagbekor.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: A master drummer or lead dancer from the Ghana Dance Ensemble"
      ],
      "on_screen": [
@@ -274,34 +272,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Slow section: Stealthy, deliberate movements representing reconnaissance",
-      "Step 2: Fast section: High-intensity movements representing combat",
-      "Drill: Listen to the Atimavu call"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the Polyrhythmic bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Drum response: Executing specific gestures in response to Atimavu cues",
-      "Step 4: Call-and-response: Participating in vocal chants with the leader",
-      "Drill: Identify the change in tempo between slow and fast sections"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "count the Polyrhythmic bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -310,8 +306,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Basic call-and-response vocal practice"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -325,14 +320,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Focus on the upper body gestures of the slow section and the call-and-response chanting. · For children: A 'follow the leader' game where children must change their movement based on different drum signals."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the upper body gestures of the slow section and the call-and-response chanting.",
-      "For children: A 'follow the leader' game where children must change their movement based on different drum signals."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -357,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Understanding the Drum Cue.",
+      "You can now: the first steps of Atsiagbekor.",
       "Atsiagbekor functions as a living archive of Ewe values, specifically bravery, strategic unity, and communal solidarity.",
       "Next: Chapter 2."
      ],
@@ -424,25 +415,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Slow section: Stealthy, deliberate movements representing reconnaissance",
-      "Step 2: Fast section: High-intensity movements representing combat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the Polyrhythmic bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Drum response: Executing specific gestures in response to Atimavu cues",
-      "Step 4: Call-and-response: Participating in vocal chants with the leader",
       "Reconnaissance: Slow, stealthy movements symbolizing preparation for battle",
       "Combat Maneuvers: Fast, intense movements representing active fighting"
      ],
@@ -475,14 +464,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Focus on the upper body gestures of the slow section and the call-and-response chanting. · For children: A 'follow the leader' game where children must change their movement based on different drum signals."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the upper body gestures of the slow section and the call-and-response chanting.",
-      "For children: A 'follow the leader' game where children must change their movement based on different drum signals."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -574,17 +559,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Drum response: Executing specific gestures in response to Atimavu cues",
-      "Step 2: Call-and-response: Participating in vocal chants with the leader"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the Polyrhythmic bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -623,14 +608,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Focus on the upper body gestures of the slow section and the call-and-response chanting. · For children: A 'follow the leader' game where children must change their movement based on different drum signals."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the upper body gestures of the slow section and the call-and-response chanting.",
-      "For children: A 'follow the leader' game where children must change their movement based on different drum signals."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -801,6 +782,7 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -810,6 +792,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "46529ae62cb756a2ff90f13272a826cf6342a5651c98d1c9624cc9e0d0a959a3",
+ "input_fingerprint": "8a16387340b32996700a5861cafb1cb87754615396e3deb5915f16d055c2cd9f",
  "hero_checked": null
 }

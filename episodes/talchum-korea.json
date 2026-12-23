@@ -2,13 +2,13 @@
  "slug": "talchum-korea",
  "name": "Talchum",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-18T17:11:21Z",
  "qc_score": 9.85,
- "status": "withheld-chapters",
+ "status": "draft",
  "release_status": "not_validated",
- "sacred": true,
- "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "sacred": false,
+ "chapters_note": null,
  "formula": {
   "episode_1": [
    "hook",
@@ -187,15 +187,19 @@
    },
    {
     "code": "first_step",
-    "title": "A respectful note",
-    "duration_s": 30,
+    "title": "Try one step",
+    "duration_s": 60,
     "narration": [
-     "While it originated in shamanic rituals (gut), it is now primarily a secular folk art and theatrical performance."
+     "Before we go, one step. Purification walk (Sang-jwa entrance)",
+     "Hansam snapping (flicking the long sleeves)",
+     "Count it: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
-     "Calm wide shot, no demonstration"
+     "Instructor, front view, slow",
+     "Count on screen"
     ],
-    "music": "underscore"
+    "music": "lesson_slow"
    },
    {
     "code": "close",
@@ -211,9 +215,462 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 525
+  "runtime_s": 555
  },
- "chapters": [],
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic rhythmic bounce",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic rhythmic bounce.",
+      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned performer who balances the technical precision of the dance with the mischievous, improvisational spirit of the satire."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Grounded, slightly crouched, with an emphasis on upward and downward rhythmic bouncing.",
+      "Extensive use of 'hansam' (sleeve extensions) which are flicked, thrown, and snapped to extend the dancer's reach and expression.",
+      "Fluid but controlled, used to convey the character's age or social standing (e.g., the stiff noble or the flexible servant)."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars. The meter is Compound meters (typically 12/8 or 6/8).",
+      "Rhythm pattern: Jangdan (traditional rhythmic cycles).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Purification walk (Sang-jwa entrance)",
+      "Step 2: Hansam snapping (flicking the long sleeves)",
+      "Footwork from the sources: High knee lifts and flat-footed landings that emphasize a connection to the earth.",
+      "Drill: Knee-bending in 12/8 time"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: High-knee rhythmic stepping",
+      "Step 4: Mime gestures (e.g., weeping, eating, or mocking)",
+      "Drill: Flat-footed rhythmic walking"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic arm extensions"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff, balletic movements; the dance must remain grounded and the 'hansam' snaps must be timed precisely with the drum beats."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body rhythmic swaying while seated. · For children: A 'follow the leader' game where children mimic the animal characters like the lion or the monkey."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on the 'hansam' sleeve movements and upper body rhythmic swaying while seated.",
+      "For children: A 'follow the leader' game where children mimic the animal characters like the lion or the monkey."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic rhythmic bounce.",
+      "Traditionally performed on the First Full Moon, Buddha's Birthday, Dano, and Chuseok.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Hansam sleeve technique",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Hansam sleeve technique.",
+      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned performer who balances the technical precision of the dance with the mischievous, improvisational spirit of the satire."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Grounded, slightly crouched, with an emphasis on upward and downward rhythmic bouncing.",
+      "Extensive use of 'hansam' (sleeve extensions) which are flicked, thrown, and snapped to extend the dancer's reach and expression.",
+      "Fluid but controlled, used to convey the character's age or social standing (e.g., the stiff noble or the flexible servant)."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars. The meter is Compound meters (typically 12/8 or 6/8).",
+      "Rhythm pattern: Jangdan (traditional rhythmic cycles).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Collective circle dance",
+      "Drill: The 'snap' release of the sleeve"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Hansam-ppurigi: The vigorous snapping or throwing of the long white sleeve extensions.",
+      "Saja-chum: The lion dance involving two performers mimicking the movements of a beast.",
+      "Drill: Circular arm paths with fabric"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinating sleeve snaps with foot strikes"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff, balletic movements; the dance must remain grounded and the 'hansam' snaps must be timed precisely with the drum beats."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body rhythmic swaying while seated. · For children: A 'follow the leader' game where children mimic the animal characters like the lion or the monkey."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on the 'hansam' sleeve movements and upper body rhythmic swaying while seated.",
+      "For children: A 'follow the leader' game where children mimic the animal characters like the lion or the monkey."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Open arena; dancers move in circles or across the center to engage directly with the surrounding audience."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Hansam sleeve technique.",
+      "While individual historical performers are rarely named in general sources, the 'Malttugi' (servant) and 'Nojang' (old monk) are the most iconic character archetypes.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Characterization",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Characterization.",
+      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned performer who balances the technical precision of the dance with the mischievous, improvisational spirit of the satire."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Grounded, slightly crouched, with an emphasis on upward and downward rhythmic bouncing.",
+      "Extensive use of 'hansam' (sleeve extensions) which are flicked, thrown, and snapped to extend the dancer's reach and expression.",
+      "Fluid but controlled, used to convey the character's age or social standing (e.g., the stiff noble or the flexible servant)."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars. The meter is Compound meters (typically 12/8 or 6/8).",
+      "Rhythm pattern: Jangdan (traditional rhythmic cycles).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Mime gestures (e.g., weeping, eating, or mocking)",
+      "Step 2: Collective circle dance",
+      "Drill: The bumbling walk of the Yangban"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Hansam-ppurigi: The vigorous snapping or throwing of the long white sleeve extensions.",
+      "Saja-chum: The lion dance involving two performers mimicking the movements of a beast.",
+      "Drill: The agile, mocking gestures of Malttugi"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Integrating dialogue with movement"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff, balletic movements; the dance must remain grounded and the 'hansam' snaps must be timed precisely with the drum beats."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body rhythmic swaying while seated. · For children: A 'follow the leader' game where children mimic the animal characters like the lion or the monkey."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on the 'hansam' sleeve movements and upper body rhythmic swaying while seated.",
+      "For children: A 'follow the leader' game where children mimic the animal characters like the lion or the monkey."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Open arena; dancers move in circles or across the center to engage directly with the surrounding audience."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Characterization.",
+      "Talchum is a subclass of Korean mask dance drama.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -401,6 +858,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "658c3852564e7b4aef4bcbe07fd96f41d02f768c3a9425e89d87f8ab1c4e610e",
+ "input_fingerprint": "c47194764188559953d6d063c50099d927823a00ce5e22966fb37f6e9c7fd34d",
  "hero_checked": "pass"
 }

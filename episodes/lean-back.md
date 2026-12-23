@@ -1,6 +1,6 @@
 # Lean Back — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); licensed reference footage; two or more connections; teaching steps written out
 
@@ -70,12 +70,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. {'movement': 'Shoulder Lean', 'description': 'Isolate the right shoulder and throw it backward in exact timing with the heavy club beat.'}
-NARRATION: Count it: 1-1-2 / 1-2-3.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore the club phenomenon of Terror Squad's 'Lean Back' and its iconic shoulder movement.
@@ -83,10 +81,10 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Isolate and execute the shoulder lean to the beat · 13 min
+## Chapter 1 · First steps — the first steps of Lean Back · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Isolate and execute the shoulder lean to the beat.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Lean Back.
 NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: An urban dance historian with a deep knowledge of 2000s hip-hop club culture
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -108,15 +106,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: {'movement': 'Shoulder Lean', 'description': 'Isolate the right shoulder and throw it backward in exact timing with the heavy club beat.'}
-NARRATION: Drill: Stand in a relaxed urban posture with feet shoulder-width apart
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-1-2 / 1-2-3 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Listen to the percussion and isolate the right shoulder
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-1-2 / 1-2-3 · repetitions: 3
@@ -126,7 +122,6 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Throw the right shoulder backward precisely on the heavy beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -136,9 +131,7 @@ NARRATION: Teachers of this dance warn against: being too stiff
 NARRATION: Teachers of this dance warn against: looking robotic
 NARRATION: Teachers of this dance warn against: not bending the knees enough
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Sit upright in a stable chair with feet flat on the floor, maintaining a relaxed posture. · For children: A rhythm game where children freeze or lean their shoulder back whenever the main hook plays.
 MUSIC: silence
-OPTIONS: Seated or supported option: Sit upright in a stable chair with feet flat on the floor, maintaining a relaxed posture. · For children: A rhythm game where children freeze or lean their shoulder back whenever the main hook plays. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-1-2 / 1-2-3.
@@ -148,7 +141,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Isolate and execute the shoulder lean to the beat.
+NARRATION: You can now: the first steps of Lean Back.
 NARRATION: The song reflects gangsta-rap themes of wealth, status symbols, and rising out of hardship, becoming a fixture in nightclubs, video game soundtracks, and sports advertisements.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -180,11 +173,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: {'movement': 'Shoulder Lean', 'description': 'Isolate the right shoulder and throw it backward in exact timing with the heavy club beat.'}
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-1-2 / 1-2-3 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shoulder Lean: Throwing back the right shoulder to the beat of the song.
@@ -206,9 +199,7 @@ NARRATION: Teachers of this dance warn against: being too stiff
 NARRATION: Teachers of this dance warn against: looking robotic
 NARRATION: Teachers of this dance warn against: not bending the knees enough
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Sit upright in a stable chair with feet flat on the floor, maintaining a relaxed posture. · For children: A rhythm game where children freeze or lean their shoulder back whenever the main hook plays.
 MUSIC: silence
-OPTIONS: Seated or supported option: Sit upright in a stable chair with feet flat on the floor, maintaining a relaxed posture. · For children: A rhythm game where children freeze or lean their shoulder back whenever the main hook plays. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-1-2 / 1-2-3.
@@ -250,11 +241,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: {'movement': 'Shoulder Lean', 'description': 'Isolate the right shoulder and throw it backward in exact timing with the heavy club beat.'}
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-1-2 / 1-2-3 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shoulder Lean: Throwing back the right shoulder to the beat of the song.
@@ -276,9 +267,7 @@ NARRATION: Teachers of this dance warn against: being too stiff
 NARRATION: Teachers of this dance warn against: looking robotic
 NARRATION: Teachers of this dance warn against: not bending the knees enough
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Sit upright in a stable chair with feet flat on the floor, maintaining a relaxed posture. · For children: A rhythm game where children freeze or lean their shoulder back whenever the main hook plays.
 MUSIC: silence
-OPTIONS: Seated or supported option: Sit upright in a stable chair with feet flat on the floor, maintaining a relaxed posture. · For children: A rhythm game where children freeze or lean their shoulder back whenever the main hook plays. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-1-2 / 1-2-3.

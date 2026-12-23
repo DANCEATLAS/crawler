@@ -2,7 +2,7 @@
  "slug": "gaur-maria-dance",
  "name": "Gaur Maria Dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-19T19:04:26Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -191,17 +191,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Men enter the ground beating drums in a steady rhythm",
-     "Women join the circle wearing brass fillets and bead necklaces",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -223,15 +221,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic drum-walk",
-   "level": "beginner",
+   "goal": "the first steps of Gaur Maria Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic drum-walk.",
+      "Chapter 1 — First steps. Today: the first steps of Gaur Maria Dance.",
       "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A village elder from the Sing Maria community, emphasizing the joy and ancestral pride of the hunt."
      ],
@@ -276,34 +274,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Men enter the ground beating drums in a steady rhythm",
-      "Step 2: Women join the circle wearing brass fillets and bead necklaces",
-      "Drill: Step in time to a steady 4/4 drum beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Dancers begin a rhythmic walk following the drum beat",
-      "Step 4: Men perform 'horn tossing' by swaying the head-dress to the tempo",
-      "Drill: Maintain posture while carrying a simulated weight on the head"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -328,14 +324,10 @@
       "Avoid stiff neck movements which may cause injury due to the weight of the head-dress."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Participants can sit in a circle and use hand-held percussion to mimic the drum beats while performing gentle head sways. · For children: A 'follow the leader' hunt game where children mimic animal movements to the drum beat."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Participants can sit in a circle and use hand-held percussion to mimic the drum beats while performing gentle head sways.",
-      "For children: A 'follow the leader' hunt game where children mimic animal movements to the drum beat."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -357,7 +349,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic drum-walk.",
+      "You can now: the first steps of Gaur Maria Dance.",
       "Performed primarily for marriages, the dance is a celebration of joy and a tribute to the spirit of hunting.",
       "Next: Chapter 2."
      ],
@@ -372,15 +364,15 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Incorporate the horn-toss",
-   "level": "intermediate",
+   "goal": "the building the dance of Gaur Maria Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Incorporate the horn-toss.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Gaur Maria Dance.",
       "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A village elder from the Sing Maria community, emphasizing the joy and ancestral pride of the hunt."
      ],
@@ -425,17 +417,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: The group accelerates movement as the drum tempo increases to a 'wild' pace",
-      "Drill: Practice rhythmic neck swaying without losing step"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -443,8 +435,7 @@
      "duration_s": 150,
      "narration": [
       "Horn Tossing: Men sway and toss their bison-horn head-gears to the rising tempo of the drums.",
-      "Hunting Depiction: Choreographed movements that mimic the procedures and spirit of a traditional hunt.",
-      "Drill: Coordinate drum striking with the 'toss' movement"
+      "Hunting Depiction: Choreographed movements that mimic the procedures and spirit of a traditional hunt."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -477,14 +468,10 @@
       "Avoid stiff neck movements which may cause injury due to the weight of the head-dress."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Participants can sit in a circle and use hand-held percussion to mimic the drum beats while performing gentle head sways. · For children: A 'follow the leader' hunt game where children mimic animal movements to the drum beat."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Participants can sit in a circle and use hand-held percussion to mimic the drum beats while performing gentle head sways.",
-      "For children: A 'follow the leader' hunt game where children mimic animal movements to the drum beat."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -506,7 +493,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Incorporate the horn-toss.",
+      "You can now: the building the dance of Gaur Maria Dance.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -520,15 +507,15 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute the accelerando",
-   "level": "advanced",
+   "goal": "the dancing it fully of Gaur Maria Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute the accelerando.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Gaur Maria Dance.",
       "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: A village elder from the Sing Maria community, emphasizing the joy and ancestral pride of the hunt."
      ],
@@ -573,18 +560,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Men perform 'horn tossing' by swaying the head-dress to the tempo",
-      "Step 2: The group accelerates movement as the drum tempo increases to a 'wild' pace",
-      "Drill: Transition from slow walk to high-tempo 'wild' movement"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -592,8 +578,7 @@
      "duration_s": 150,
      "narration": [
       "Horn Tossing: Men sway and toss their bison-horn head-gears to the rising tempo of the drums.",
-      "Hunting Depiction: Choreographed movements that mimic the procedures and spirit of a traditional hunt.",
-      "Drill: Maintain group synchronization during the hunting depiction"
+      "Hunting Depiction: Choreographed movements that mimic the procedures and spirit of a traditional hunt."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -626,14 +611,10 @@
       "Avoid stiff neck movements which may cause injury due to the weight of the head-dress."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Participants can sit in a circle and use hand-held percussion to mimic the drum beats while performing gentle head sways. · For children: A 'follow the leader' hunt game where children mimic animal movements to the drum beat."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Participants can sit in a circle and use hand-held percussion to mimic the drum beats while performing gentle head sways.",
-      "For children: A 'follow the leader' hunt game where children mimic animal movements to the drum beat."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -655,7 +636,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute the accelerando.",
+      "You can now: the dancing it fully of Gaur Maria Dance.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -826,7 +807,8 @@
   "licensed reference footage",
   "notable figures",
   "lineage",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Gaur_Maria_Dance",
@@ -835,6 +817,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "a19bec3d91686dc7fea1207f829ab18d655d24cb3fb3d5647f92263d4e7e7cb6",
+ "input_fingerprint": "2ddcb17ad38d16adbc6bc7dfee2264c2f7825d75fa0485737f1caf0eb0550917",
  "hero_checked": "pass"
 }

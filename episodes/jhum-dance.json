@@ -2,7 +2,7 @@
  "slug": "jhum-dance",
  "name": "Jhum dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-20T18:44:57Z",
  "qc_score": 8.7,
  "status": "draft",
@@ -189,17 +189,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Gather in a mixed group of boys and girls",
-     "Follow the rhythmic beat of the khamb (drum)",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -221,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Understand the agricultural rhythm",
-   "level": "Basics",
+   "goal": "the first steps of Jhum dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Understand the agricultural rhythm.",
-      "Level: Basics. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Jhum dance.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A local Tripuri youth leader who emphasizes the connection between the dance and the survival of their agricultural heritage."
      ],
      "on_screen": [
@@ -273,34 +271,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Gather in a mixed group of boys and girls",
-      "Step 2: Follow the rhythmic beat of the khamb (drum)",
-      "Drill: Step in time with the basic khamb beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Maintain a tempo that gradually increases throughout the performance",
-      "Step 4: Incorporate gestures that mimic the natural environment or agricultural actions",
-      "Drill: Practice simple nature-mimicking hand gestures"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -323,14 +319,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Focus on the mimetic hand gestures (mudras) and upper body swaying to the rhythm of the flute. · For children: A 'follow the leader' game where children mimic different animals or plants using the dance's mudras."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the mimetic hand gestures (mudras) and upper body swaying to the rhythm of the flute.",
-      "For children: A 'follow the leader' game where children mimic different animals or plants using the dance's mudras."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -355,7 +347,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Understand the agricultural rhythm.",
+      "You can now: the first steps of Jhum dance.",
       "The dance is performed during annual regional celebrations that revolve around the agricultural seasons, specifically sowing and harvesting.",
       "Next: Chapter 2."
      ],
@@ -422,32 +414,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Gather in a mixed group of boys and girls",
-      "Step 2: Follow the rhythmic beat of the khamb (drum)"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Maintain a tempo that gradually increases throughout the performance",
-      "Step 4: Incorporate gestures that mimic the natural environment or agricultural actions"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
     },
     {
      "code": "combine",
@@ -470,14 +462,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Focus on the mimetic hand gestures (mudras) and upper body swaying to the rhythm of the flute. · For children: A 'follow the leader' game where children mimic different animals or plants using the dance's mudras."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the mimetic hand gestures (mudras) and upper body swaying to the rhythm of the flute.",
-      "For children: A 'follow the leader' game where children mimic different animals or plants using the dance's mudras."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -569,17 +557,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Maintain a tempo that gradually increases throughout the performance",
-      "Step 2: Incorporate gestures that mimic the natural environment or agricultural actions"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -617,14 +605,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Focus on the mimetic hand gestures (mudras) and upper body swaying to the rhythm of the flute. · For children: A 'follow the leader' game where children mimic different animals or plants using the dance's mudras."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the mimetic hand gestures (mudras) and upper body swaying to the rhythm of the flute.",
-      "For children: A 'follow the leader' game where children mimic different animals or plants using the dance's mudras."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -809,6 +793,7 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "signature moves",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -818,6 +803,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "43650295541f8a094adee04a10723813fbb16cb7f0bf999713402ef41994c4a4",
+ "input_fingerprint": "cc704fe4869eaf1441917627ad0e50065307b55e48884855bbe419774bdf5a5f",
  "hero_checked": null
 }

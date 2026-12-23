@@ -2,7 +2,7 @@
  "slug": "masque",
  "name": "Masque",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-08T22:07:03Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -191,17 +191,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Processional entry onto the stage area in character",
-     "Figured courtly group entry dance",
-     "Count it: count the Binary meter transitioning to ternary meter bar out loud, then in pairs of bars.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -223,16 +221,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master processional court entry and spatial awareness",
-   "level": "Beginner",
+   "goal": "the first steps of Masque",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master processional court entry and spatial awareness.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Masque.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: An authoritative dance historian and court dance specialist knowledgeable in Renaissance revels."
      ],
      "on_screen": [
@@ -274,34 +272,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Processional entry onto the stage area in character",
-      "Step 2: Figured courtly group entry dance",
-      "Drill: Practice walking in upright court posture in processional lines"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the Binary meter transitioning to ternary meter bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Unmasking ritual to reveal performer identities",
-      "Step 4: Main Dance social selection of partners from the audience",
-      "Drill: Execute basic binary step-timing in unison"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "count the Binary meter transitioning to ternary meter bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -310,8 +306,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Perform a simple bow and unmasking gesture"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -352,7 +347,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master processional court entry and spatial awareness.",
+      "You can now: the first steps of Masque.",
       "Masques were staged as grand complimentary offerings to honor monarchs and noble patrons during dynastic celebrations, marriages, royal entries, and diplomatic summits.",
       "Next: Chapter 2."
      ],
@@ -418,16 +413,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Final general dance with all court guests"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the Binary meter transitioning to ternary meter bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -559,17 +555,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Main Dance social selection of partners from the audience",
-      "Step 2: Final general dance with all court guests"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the Binary meter transitioning to ternary meter bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -783,7 +779,8 @@
   "a verified recording to listen to",
   "the hero video's vision check",
   "licensed images (3 needed)",
-  "licensed reference footage"
+  "licensed reference footage",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Masque",
@@ -796,6 +793,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "6713a7caee0e4c89f6522f5fa391a2f8c4d7ddd7e94dec6286c42ecf85ccd561",
+ "input_fingerprint": "102a68a5aaa96fbf4f805342a9e586ef54e5a13a5e2e5005f0ea56effb8aed1f",
  "hero_checked": "fail"
 }

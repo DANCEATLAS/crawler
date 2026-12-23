@@ -1,8 +1,8 @@
 # Petrunino Horo — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the occasions & meaning section; the how-it-is-danced section; signature moves; the costume & setting section; two or more connections
+**Gaps** (handed to the research queue): instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the occasions & meaning section; the how-it-is-danced section; signature moves; the costume & setting section; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable Balkan ethnochoreologist and rhythm specialist.
@@ -66,13 +66,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Step on count 1 (slow)
-NARRATION: Step on count 2 (quick)
-NARRATION: Count it: 1-2-3-4-5.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore the complex asymmetrical rhythm of Petrunino horo, one of Bulgaria's most striking 12/16 chain dances.
@@ -80,11 +77,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Clap and vocalize the 12/16 meter count · 13 min
+## Chapter 1 · First steps — the first steps of Petrunino Horo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Clap and vocalize the 12/16 meter count.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Petrunino Horo.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A knowledgeable Balkan ethnochoreologist and rhythm specialist.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -103,21 +100,17 @@ ON SCREEN: Metronome at 91 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step on count 1 (slow)
-NARRATION: Step 2: Step on count 2 (quick)
-NARRATION: Drill: Count aloud 'slow, quick, quick, quick, medium' to a steady pulse
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Step on count 3 (quick)
-NARRATION: Step 4: Step on count 4 (quick)
-NARRATION: Drill: Clap on the primary beats of the 12/16 meter
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5 · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,17 +133,17 @@ ON SCREEN: Track: lesson_full at 130 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Clap and vocalize the 12/16 meter count.
+NARRATION: You can now: the first steps of Petrunino Horo.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Step basic footwork matching the exact rhythmic weights · 13 min
+## Chapter 2 · Building the dance — the building the dance of Petrunino Horo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Step basic footwork matching the exact rhythmic weights.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Petrunino Horo.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A knowledgeable Balkan ethnochoreologist and rhythm specialist.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -169,15 +162,13 @@ ON SCREEN: Metronome at 91 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step or lift on count 5 (medium)
-NARRATION: Drill: Weight transfer on the slow count followed by rapid steps on the three quick counts
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Pause/hold stability on the medium count
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5 · repetitions: 3
@@ -204,18 +195,18 @@ ON SCREEN: Track: lesson_full at 130 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Step basic footwork matching the exact rhythmic weights.
+NARRATION: You can now: the building the dance of Petrunino Horo.
 NARRATION: Key instructors and preservers who have taught Petrunino horo include David Vinski, Dick Crum, Jaap Leegwater, and Daniela Ivanova-Nyberg.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute full continuous line steps in performance tempo · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Petrunino Horo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute full continuous line steps in performance tempo.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Petrunino Horo.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A knowledgeable Balkan ethnochoreologist and rhythm specialist.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -234,13 +225,11 @@ ON SCREEN: Metronome at 91 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step on count 4 (quick)
-NARRATION: Step 2: Step or lift on count 5 (medium)
-NARRATION: Drill: Full sequence integration at full speed in chain formation
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
@@ -269,7 +258,7 @@ ON SCREEN: Track: lesson_full at 130 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute full continuous line steps in performance tempo.
+NARRATION: You can now: the dancing it fully of Petrunino Horo.
 NARRATION: Petrunino horo belongs to the Shopluk regional dance tradition of middle-west Bulgaria and is closely related in meter structure to Eleno Mome.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

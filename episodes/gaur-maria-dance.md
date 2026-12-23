@@ -1,8 +1,8 @@
 # Gaur Maria Dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; lineage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; lineage; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A village elder from the Sing Maria community, emphasizing the joy and ancestral pride of the hunt.
@@ -75,13 +75,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Men enter the ground beating drums in a steady rhythm
-NARRATION: Women join the circle wearing brass fillets and bead necklaces
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: On the Bastar plateau, the Maria tribe transforms the ancient ritual of the hunt into a thunderous wedding celebration of drums and bison horns.
@@ -89,10 +86,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic drum-walk · 13 min
+## Chapter 1 · First steps — the first steps of Gaur Maria Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic drum-walk.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Gaur Maria Dance.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A village elder from the Sing Maria community, emphasizing the joy and ancestral pride of the hunt.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -114,19 +111,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Men enter the ground beating drums in a steady rhythm
-NARRATION: Step 2: Women join the circle wearing brass fillets and bead necklaces
-NARRATION: Drill: Step in time to a steady 4/4 drum beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Dancers begin a rhythmic walk following the drum beat
-NARRATION: Step 4: Men perform 'horn tossing' by swaying the head-dress to the tempo
-NARRATION: Drill: Maintain posture while carrying a simulated weight on the head
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -139,9 +132,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff neck movements which may cause injury due to the weight of the head-dress.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Participants can sit in a circle and use hand-held percussion to mimic the drum beats while performing gentle head sways. · For children: A 'follow the leader' hunt game where children mimic animal movements to the drum beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants can sit in a circle and use hand-held percussion to mimic the drum beats while performing gentle head sways. · For children: A 'follow the leader' hunt game where children mimic animal movements to the drum beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -151,17 +142,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic drum-walk.
+NARRATION: You can now: the first steps of Gaur Maria Dance.
 NARRATION: Performed primarily for marriages, the dance is a celebration of joy and a tribute to the spirit of hunting.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate the horn-toss · 13 min
+## Chapter 2 · Building the dance — the building the dance of Gaur Maria Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate the horn-toss.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Gaur Maria Dance.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A village elder from the Sing Maria community, emphasizing the joy and ancestral pride of the hunt.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -183,16 +174,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: The group accelerates movement as the drum tempo increases to a 'wild' pace
-NARRATION: Drill: Practice rhythmic neck swaying without losing step
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Horn Tossing: Men sway and toss their bison-horn head-gears to the rising tempo of the drums.
 NARRATION: Hunting Depiction: Choreographed movements that mimic the procedures and spirit of a traditional hunt.
-NARRATION: Drill: Coordinate drum striking with the 'toss' movement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,9 +197,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff neck movements which may cause injury due to the weight of the head-dress.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Participants can sit in a circle and use hand-held percussion to mimic the drum beats while performing gentle head sways. · For children: A 'follow the leader' hunt game where children mimic animal movements to the drum beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants can sit in a circle and use hand-held percussion to mimic the drum beats while performing gentle head sways. · For children: A 'follow the leader' hunt game where children mimic animal movements to the drum beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -220,16 +207,16 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate the horn-toss.
+NARRATION: You can now: the building the dance of Gaur Maria Dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the accelerando · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Gaur Maria Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the accelerando.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Gaur Maria Dance.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A village elder from the Sing Maria community, emphasizing the joy and ancestral pride of the hunt.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -251,17 +238,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Men perform 'horn tossing' by swaying the head-dress to the tempo
-NARRATION: Step 2: The group accelerates movement as the drum tempo increases to a 'wild' pace
-NARRATION: Drill: Transition from slow walk to high-tempo 'wild' movement
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Horn Tossing: Men sway and toss their bison-horn head-gears to the rising tempo of the drums.
 NARRATION: Hunting Depiction: Choreographed movements that mimic the procedures and spirit of a traditional hunt.
-NARRATION: Drill: Maintain group synchronization during the hunting depiction
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -277,9 +261,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff neck movements which may cause injury due to the weight of the head-dress.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Participants can sit in a circle and use hand-held percussion to mimic the drum beats while performing gentle head sways. · For children: A 'follow the leader' hunt game where children mimic animal movements to the drum beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants can sit in a circle and use hand-held percussion to mimic the drum beats while performing gentle head sways. · For children: A 'follow the leader' hunt game where children mimic animal movements to the drum beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -289,7 +271,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the accelerando.
+NARRATION: You can now: the dancing it fully of Gaur Maria Dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card

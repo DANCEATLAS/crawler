@@ -1,8 +1,8 @@
 # Pirgousikos — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.3 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.3 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; the costume & setting section; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; the costume & setting section; notable figures; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic Aegean folk dance ethnographer who emphasizes spatial coordination and local island context.
@@ -70,13 +70,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Arrange group into a trio of three dancers (typically two men and one woman)
-NARRATION: Form a tight V shape formation
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover the unique 2/4 trio dance from the labyrinthine village of Pyrgi, where dancers move in a V formation to the sound of the island violin.
@@ -84,11 +81,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish spatial positioning · 13 min
+## Chapter 1 · First steps — the first steps of Pirgousikos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish spatial positioning.
-NARRATION: Level: Level 1: Formation. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Pirgousikos.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: An energetic Aegean folk dance ethnographer who emphasizes spatial coordination and local island context.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -108,19 +105,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Arrange group into a trio of three dancers (typically two men and one woman)
-NARRATION: Step 2: Form a tight V shape formation
-NARRATION: Drill: Position three dancers in a V formation with the central dancer slightly recessed or advanced.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Step in synchronization to the 2/4 meter, following the violin melody
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,18 +138,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish spatial positioning.
+NARRATION: You can now: the first steps of Pirgousikos.
 NARRATION: Pirgousikos is a festive social dance performed during the pre-Lenten Apokries (Carnival) season and at weddings, serving as a celebratory tradition among the villagers of Pyrgi.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Lock into the 2/4 meter · 13 min
+## Chapter 2 · Building the dance — the building the dance of Pirgousikos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Lock into the 2/4 meter.
-NARRATION: Level: Level 2: Timing. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Pirgousikos.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: An energetic Aegean folk dance ethnographer who emphasizes spatial coordination and local island context.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -174,16 +169,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Arrange group into a trio of three dancers (typically two men and one woman)
-NARRATION: Step 2: Form a tight V shape formation
-NARRATION: Drill: Step in place to the count of 1-2 following the 2/4 violin tempo.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Step in synchronization to the 2/4 meter, following the violin melody
 NARRATION: V-Formation Trio Shift: Three dancers position themselves in a V shape and travel together in synchronized steps.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
@@ -211,17 +203,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Lock into the 2/4 meter.
+NARRATION: You can now: the building the dance of Pirgousikos.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Move in unison while retaining the V shape · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Pirgousikos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Move in unison while retaining the V shape.
-NARRATION: Level: Level 3: Travelling in Trio. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Pirgousikos.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: An energetic Aegean folk dance ethnographer who emphasizes spatial coordination and local island context.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -241,13 +233,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form a tight V shape formation
-NARRATION: Step 2: Step in synchronization to the 2/4 meter, following the violin melody
-NARRATION: Drill: Travel forward and laterally as a trio in 2/4 time while holding exact formation distances.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: V-Formation Trio Shift: Three dancers position themselves in a V shape and travel together in synchronized steps.
@@ -277,7 +267,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Move in unison while retaining the V shape.
+NARRATION: You can now: the dancing it fully of Pirgousikos.
 NARRATION: Pirgousikos belongs to the family of traditional Greek island folk dances originating specifically from the island of Chios.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
  "slug": "gainjeonmokdan",
  "name": "Gainjeonmokdan",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-02T20:55:12Z",
  "qc_score": 8.8,
  "status": "draft",
@@ -176,17 +176,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Move in two groups around the central vase of peonies",
-     "Pick a peony from the vase one by one",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -208,16 +206,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Walk in two groups around a central marker",
-   "level": "Level 1",
+   "goal": "the first steps of Gainjeonmokdan",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Walk in two groups around a central marker.",
-      "Level: Level 1. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Gainjeonmokdan.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A precise court dance researcher with a focus on historical jeongjae records like the Mujajinjak uiqwe."
      ],
      "on_screen": [
@@ -259,33 +257,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Move in two groups around the central vase of peonies",
-      "Step 2: Pick a peony from the vase one by one",
-      "Drill: Form two groups"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Execute calm movements",
-      "Drill: Circle a central point calmly"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -336,7 +333,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Walk in two groups around a central marker.",
+      "You can now: the first steps of Gainjeonmokdan.",
       "Created by Crown Prince Hyomyeong in 1829 as a court performance to please King Sunjo, the name translates to 'beautiful people plucking peonies.'",
       "Next: Chapter 2."
      ],
@@ -351,16 +348,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Practice the gesture of picking a flower",
-   "level": "Level 2",
+   "goal": "the building the dance of Gainjeonmokdan",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Practice the gesture of picking a flower.",
-      "Level: Level 2. Difficulty of the dance overall: beginner.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Gainjeonmokdan.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
       "Your instructor: A precise court dance researcher with a focus on historical jeongjae records like the Mujajinjak uiqwe."
      ],
      "on_screen": [
@@ -402,27 +399,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Move in two groups around the central vase of peonies",
-      "Step 2: Pick a peony from the vase one by one",
-      "Drill: Reach and gently grasp a prop flower"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Execute calm movements",
-      "Peony Plucking: Dancers move around a central vase and pick a peony one by one.",
-      "Drill: Transition into a calm movement sequence"
+      "Peony Plucking: Dancers move around a central vase and pick a peony one by one."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -481,7 +475,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Practice the gesture of picking a flower.",
+      "You can now: the building the dance of Gainjeonmokdan.",
       "Hyomyeong Seja (Crown Prince Hyomyeong) and King Sunjo.",
       "Next: Chapter 3."
      ],
@@ -496,16 +490,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Integrate group movement with song accompaniment",
-   "level": "Level 3",
+   "goal": "the dancing it fully of Gainjeonmokdan",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Integrate group movement with song accompaniment.",
-      "Level: Level 3. Difficulty of the dance overall: beginner.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Gainjeonmokdan.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
       "Your instructor: A precise court dance researcher with a focus on historical jeongjae records like the Mujajinjak uiqwe."
      ],
      "on_screen": [
@@ -547,26 +541,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Pick a peony from the vase one by one",
-      "Step 2: Execute calm movements",
-      "Drill: Move in sync with Changsa vocal verses"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Peony Plucking: Dancers move around a central vase and pick a peony one by one.",
-      "Drill: Maintain calm courtly posture"
+      "Peony Plucking: Dancers move around a central vase and pick a peony one by one."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -625,7 +617,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Integrate group movement with song accompaniment.",
+      "You can now: the dancing it fully of Gainjeonmokdan.",
       "Subclass of Korean dance and a type of jeongjae court dance.",
       "You know the dance. Go and dance it with people."
      ],
@@ -781,6 +773,7 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "the music & instruments section",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -790,6 +783,6 @@
  "claims_verified": 4,
  "claims": 4,
  "polished": false,
- "input_fingerprint": "66514c3950b011c0b77e51689e8c3a071557573cdc2dd9b16d40c7b76eb5748d",
+ "input_fingerprint": "9592ead544b9e716bc5bf02bbb9cc6baaff1c5a065fe9b0d6ac8e1d057213e4e",
  "hero_checked": "pass"
 }

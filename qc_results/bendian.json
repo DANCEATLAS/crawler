@@ -1,6 +1,6 @@
 {
  "slug": "bendian",
- "qc_at": "2026-11-07T17:30:19Z",
+ "qc_at": "2026-12-23T03:52:03Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=[]"
+   "detail": "sacred=False cues=[] read=open"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "review",
   "notes": "The profile is accurate but lacks sufficient depth to be useful as a dance guide. It correctly identifies the dance's origin and cultural context but fails to provide any technical information on movement or music, which is expected for a dance atlas entry."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "citations",
   "profile_long_len",

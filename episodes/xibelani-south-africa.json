@@ -2,7 +2,7 @@
  "slug": "xibelani-south-africa",
  "name": "Xibelani",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:44Z",
+ "built_at": "2026-12-23T03:53:30Z",
  "researched_at": "2026-12-22T18:20:07Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -186,17 +186,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Tie the tinguvu skirt securely around the waist",
-     "Engage the whole body to guide movements",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -218,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn basic waist engagement and rhythm coordination",
-   "level": "Beginner",
+   "goal": "the first steps of Xibelani",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn basic waist engagement and rhythm coordination.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Xibelani.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: Tsonga cultural practitioner"
      ],
      "on_screen": [
@@ -270,33 +268,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Tie the tinguvu skirt securely around the waist",
-      "Step 2: Engage the whole body to guide movements",
-      "Drill: Listen to call-and-response vocal cues"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Shake the hips from the waist in tune with the rhythm",
-      "Drill: Practice isolated waist shaking"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -305,8 +302,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinate whole body stance with rhythm"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -348,7 +344,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn basic waist engagement and rhythm coordination.",
+      "You can now: the first steps of Xibelani.",
       "Tsonga girls learn the dance to express cultural pride.",
       "Next: Chapter 2."
      ],
@@ -415,24 +411,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Tie the tinguvu skirt securely around the waist",
-      "Step 2: Engage the whole body to guide movements"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Shake the hips from the waist in tune with the rhythm",
       "Tinguvu waist shake: Rapid hip shaking from the waist designed to create a visual swirl with the weighted skirt."
      ],
      "on_screen": [
@@ -558,17 +553,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Engage the whole body to guide movements",
-      "Step 2: Shake the hips from the waist in tune with the rhythm"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -794,6 +789,7 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "notable figures",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -803,6 +799,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "3a982fa2ead73208bd696282739338f9e96f42f1114fceaab7b247f824340ca6",
+ "input_fingerprint": "18384df4e7302e5ddb02928958669d5f7edbaf700e62551731af6dbdd377ebc1",
  "hero_checked": "pass"
 }

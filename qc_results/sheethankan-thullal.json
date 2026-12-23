@@ -1,6 +1,6 @@
 {
  "slug": "sheethankan-thullal",
- "qc_at": "2026-11-13T18:17:18Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=[]"
+   "detail": "sacred=False cues=[] read=open"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "The profile is well-supported by the evidence provided. While the teaching section is sparse due to the nature of the source material, the cultural context and descriptive elements are accurate and respectful. It correctly identifies the form as a specific branch of the Thullal tradition."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "sections_filled",
   "judge_score=8.65"

@@ -1,11 +1,11 @@
 # Baishou Dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-23 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; notable figures; lineage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A focused community cultural keeper from Xiangxi who emphasizes grounded knee bends, deep respect for lineage ancestors, and deliberate, powerful hand gestures.
+**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 **Say it:** Baishou Dance, Baishouwu, 摆手舞, Danse Baishou, Tujia Baishou Dance
 
 ## Episode 1 · Meet Baishou Dance · 8 min

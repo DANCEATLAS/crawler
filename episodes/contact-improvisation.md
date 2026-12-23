@@ -1,8 +1,8 @@
 # Contact Improvisation — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Calm, observational, somatic, and deeply grounded in physical mechanics and weight sharing.
@@ -63,13 +63,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Small Dance: Stand upright in stillness, observing internal micro-adjustments of balance and weight.
-NARRATION: Rolling Point of Contact: Maintain continuous physical touch with a partner while moving, allowing the touchpoint to roll smoothly over body surfaces.
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore how dancers use gravity, momentum, and tactile touch to hold an unchoreographed physical dialogue.
@@ -77,11 +74,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Develop somatic awareness of posture and micro-weight adjustments. · 13 min
+## Chapter 1 · First steps — the first steps of Contact Improvisation · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Develop somatic awareness of posture and micro-weight adjustments..
-NARRATION: Level: Sensing Weight. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Contact Improvisation.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: Calm, observational, somatic, and deeply grounded in physical mechanics and weight sharing.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -102,25 +99,20 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Small Dance: Stand upright in stillness, observing internal micro-adjustments of balance and weight.
-NARRATION: Step 2: Rolling Point of Contact: Maintain continuous physical touch with a partner while moving, allowing the touchpoint to roll smoothly over body surfaces.
-NARRATION: Drill: Practice the Small Dance standing still for 5 minutes.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Table-Top Position: Support a partner's weight on all fours with a stable flat back.
-NARRATION: Step 4: Aikido Roll: Roll shoulder-to-hip across the floor to absorb weight and transition smoothly into or out of contact.
-NARRATION: Drill: Floor rolling focusing on full body relaxation.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Partner leaning to give and take light shoulder weight.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -129,9 +121,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid forced muscular grabbing, forcing movement against joint structures, or losing tactile awareness of shared weight.
 NARRATION: Teachers of this dance warn against: being too perpendicular like two logs
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the Small Dance seated in a chair, focusing on spinal micro-adjustments and gentle touch contact through palms or arms with a partner. · For children: Play 'Sticky Points' where partners must keep a soft ball or palm touching while moving together across the room without dropping contact.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the Small Dance seated in a chair, focusing on spinal micro-adjustments and gentle touch contact through palms or arms with a partner. · For children: Play 'Sticky Points' where partners must keep a soft ball or palm touching while moving together across the room without dropping contact. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -141,17 +131,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Develop somatic awareness of posture and micro-weight adjustments..
+NARRATION: You can now: the first steps of Contact Improvisation.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Maintain continuous contact without losing tactile focus. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Contact Improvisation · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Maintain continuous contact without losing tactile focus..
-NARRATION: Level: The Rolling Contact. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Contact Improvisation.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: Calm, observational, somatic, and deeply grounded in physical mechanics and weight sharing.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -172,16 +162,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Surfing: Pass fluidly over a partner's rolling or kneeling body using shared momentum.
-NARRATION: Drill: Palm-to-palm touch tracking around the room.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Small Dance: Standing solo meditation observing tiny involuntary postural adjustments that maintain balance.
 NARRATION: Rolling Point: Continuous, smooth movement maintaining a single shifting point of tactile contact between partners.
-NARRATION: Drill: Back-to-back rolling while maintaining single contact point.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -190,7 +178,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Table-top support entry and exit.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -199,9 +186,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid forced muscular grabbing, forcing movement against joint structures, or losing tactile awareness of shared weight.
 NARRATION: Teachers of this dance warn against: being too perpendicular like two logs
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the Small Dance seated in a chair, focusing on spinal micro-adjustments and gentle touch contact through palms or arms with a partner. · For children: Play 'Sticky Points' where partners must keep a soft ball or palm touching while moving together across the room without dropping contact.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the Small Dance seated in a chair, focusing on spinal micro-adjustments and gentle touch contact through palms or arms with a partner. · For children: Play 'Sticky Points' where partners must keep a soft ball or palm touching while moving together across the room without dropping contact. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -211,17 +196,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Maintain continuous contact without losing tactile focus..
+NARRATION: You can now: the building the dance of Contact Improvisation.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate momentum, lifts, and falling into fluid improvisation. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Contact Improvisation · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate momentum, lifts, and falling into fluid improvisation..
-NARRATION: Level: Dynamic Momentum. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Contact Improvisation.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: Calm, observational, somatic, and deeply grounded in physical mechanics and weight sharing.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -242,17 +227,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Aikido Roll: Roll shoulder-to-hip across the floor to absorb weight and transition smoothly into or out of contact.
-NARRATION: Step 2: Surfing: Pass fluidly over a partner's rolling or kneeling body using shared momentum.
-NARRATION: Drill: Surfing rolls over a low partner.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Table-Top Position: On all fours on the floor, providing a stable platform to support a partner's body weight.
 NARRATION: Surfing: Rolling over the floor or across a partner's back while maintaining continuous rolling contact.
-NARRATION: Drill: Aikido shoulder rolls from standing to floor.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -261,7 +243,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Round-robin continuous jam entry and exit.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -270,9 +251,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid forced muscular grabbing, forcing movement against joint structures, or losing tactile awareness of shared weight.
 NARRATION: Teachers of this dance warn against: being too perpendicular like two logs
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the Small Dance seated in a chair, focusing on spinal micro-adjustments and gentle touch contact through palms or arms with a partner. · For children: Play 'Sticky Points' where partners must keep a soft ball or palm touching while moving together across the room without dropping contact.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the Small Dance seated in a chair, focusing on spinal micro-adjustments and gentle touch contact through palms or arms with a partner. · For children: Play 'Sticky Points' where partners must keep a soft ball or palm touching while moving together across the room without dropping contact. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -282,7 +261,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate momentum, lifts, and falling into fluid improvisation..
+NARRATION: You can now: the dancing it fully of Contact Improvisation.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card

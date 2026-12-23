@@ -40,7 +40,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Jenkka",
   "wikidata_qid": "Q7127157",
   "unesco": false,
-  "hero_video_youtube_id": "IDbIYXEsdx0",
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -75,13 +74,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-09T21:40:51Z",
-   "soft_fail": [
-    "hd"
-   ]
+   "verdict": "fail",
+   "checked_at": "2026-12-22T19:20:17Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "schottische-bohemia",
@@ -309,12 +305,16 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -326,11 +326,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 3,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/jenkka.json"
  },
- "fingerprint": "1a6bdebbe696d605",
- "updated": "2026-12-22"
+ "fingerprint": "68a098222c170f11",
+ "updated": "2026-12-23"
 }

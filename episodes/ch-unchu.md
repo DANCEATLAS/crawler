@@ -1,6 +1,6 @@
 # Ch'unchu — episode pack
 
-*Status: draft · built 2026-12-22 · judge 8.15 · 5/5 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 8.15 · 5/5 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the music & instruments section; the costume & setting section; notable figures; teaching steps written out; what to avoid / common mistakes
 
@@ -79,11 +79,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the cultural context of Ch'unchu · 13 min
+## Chapter 1 · First steps — the first steps of Ch'unchu · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the cultural context of Ch'unchu.
-NARRATION: Level: Beginner. 
+NARRATION: Chapter 1 — First steps. Today: the first steps of Ch'unchu.
+NARRATION: Level: beginner. 
 NARRATION: Your instructor: A cultural anthropologist specializing in Andean indigenous dances
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -102,14 +102,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Learn the names and meanings of the dance varieties
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Identify the festivals where Ch'unchu is performed
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -118,7 +116,6 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Discuss the significance of the dance's name
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -136,18 +133,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the cultural context of Ch'unchu.
+NARRATION: You can now: the first steps of Ch'unchu.
 NARRATION: Ch'unchu is performed during major festivals in the Cusco Region, notably Mamacha Carmen in Paucartambo and Quyllur Rit'i.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Recognize visual elements of Ch'unchu performance · 13 min
+## Chapter 2 · Building the dance — the building the dance of Ch'unchu · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Recognize visual elements of Ch'unchu performance.
-NARRATION: Level: Intermediate. 
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Ch'unchu.
+NARRATION: Level: intermediate. 
 NARRATION: Your instructor: A cultural anthropologist specializing in Andean indigenous dances
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -166,14 +163,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Observe festival footage to note costumes and formations
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Practice basic festival movements (not detailed in sources)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: signature moves
@@ -182,7 +177,6 @@ NEEDS: signature moves
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Explore the symbolic representation of Amazonian natives
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -200,17 +194,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Recognize visual elements of Ch'unchu performance.
+NARRATION: You can now: the building the dance of Ch'unchu.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Analyze Ch'unchu's role in regional identity · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Ch'unchu · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Analyze Ch'unchu's role in regional identity.
-NARRATION: Level: Advanced. 
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Ch'unchu.
+NARRATION: Level: advanced. 
 NARRATION: Your instructor: A cultural anthropologist specializing in Andean indigenous dances
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -229,14 +223,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Research local perspectives on the dance
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Compare Ch'unchu to related dances like Qhapaq negro
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: signature moves
@@ -245,7 +237,6 @@ NEEDS: signature moves
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Prepare a presentation on Ch'unchu's cultural impact
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -263,7 +254,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Analyze Ch'unchu's role in regional identity.
+NARRATION: You can now: the dancing it fully of Ch'unchu.
 NARRATION: Ch'unchu is classified as an indigenous American folk dance from Peru's Cusco Region, with no further lineage details provided.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

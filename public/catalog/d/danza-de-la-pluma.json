@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "danza-de-la-pluma",
  "name": "Danza de la Pluma",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MX"
@@ -95,15 +95,36 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-04T19:08:38Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "4I5XB7-AvHk",
+    "title": "Paso a paso Danza de la Pluma",
+    "channel": "PURO GUAJE ",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "de68emTAdgI",
+    "title": "Danza de la pluma, (reseña, vestuario y pasos básicos) Danza folcklorica de Oaxaca, México.",
+    "channel": "Gis y Borrador",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "CI4Fu5Fr2ZY",
+    "title": "¡Danza de la pluma! Pasos básicos \"Espacio\"",
+    "channel": "Bray-Brau",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "salsa",
    "charleston",
@@ -121,6 +142,12 @@
    "notable_figures": "Moctezuma, Hernán Cortés, Alvarado, Malinche, Zahuapila (Cihuapilli).",
    "regional_variants": "Versions exist in Cuilápam de Guerrero, Villa de Zaachila, Teotitlán del Valle, San Bartolo Coyotepec, and San Jerónimo Tlacochahuaya.",
    "lineage": "A syncretic tradition blending pre-Hispanic Mesoamerican dance forms with Spanish colonial theatrical and religious influences."
+  },
+  "teaching": {
+   "rhythm": "not described in sources",
+   "formation": "not described in sources",
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -239,6 +266,19 @@
    "reference_recordings": [],
    "sound_description": "The music is characterized by the use of wind instruments and percussion, blending Spanish and pre-Hispanic influences."
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "not described in sources",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "not described in sources",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Feathered Crown: Oaxaca's Living Conquest",
    "logline": "Explore the Danza de la Pluma, a multi-day pageant in the Oaxacan valleys that turns the history of the Spanish conquest into a spectacular dance-drama.",
@@ -256,18 +296,29 @@
     "Wooden shields (manillas)",
     "Traditional village plazas"
    ],
+   "instructor_persona": "A local cultural historian or community dance leader from the Central Valleys of Oaxaca.",
    "music_cue": "Traditional Oaxacan wind band music."
   },
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "researched_at": "2026-12-16T05:34:53Z",
   "qc_score": 8.7
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
   "via": {
    "posture": "performance",
    "arms": "performance",
@@ -279,16 +330,368 @@
    "study_video": "lesson"
   }
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "4I5XB7-AvHk",
+   "url": "https://www.youtube.com/watch?v=4I5XB7-AvHk",
+   "title": "Paso a paso Danza de la Pluma",
+   "channel": "PURO GUAJE ",
+   "analysed_on": "2026-12-18",
+   "level": "beginner",
+   "language": "es",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title screen and introduction to Danza de la Pluma steps."
+    },
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "context",
+     "note": "Explanation of posture and hand placement for balance."
+    },
+    {
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown of the right foot movement."
+    },
+    {
+     "t": "0:50",
+     "seconds": 50,
+     "segment": "breakdown",
+     "note": "Instruction on repeating the step with the left foot."
+    },
+    {
+     "t": "0:58",
+     "seconds": 58,
+     "segment": "context",
+     "note": "Detailed breakdown of the costume elements."
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "full_demo",
+     "note": "Full performance footage of dancers on stage."
+    },
+    {
+     "t": "2:35",
+     "seconds": 155,
+     "segment": "other",
+     "note": "Closing remarks and encouragement to practice."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso básico con piquete",
+     "description": "Levantar el pie derecho hacia atrás con un pequeño salto, hacer un piquete en el suelo y cambiar de peso."
+    }
+   ],
+   "cues": [
+    "manos en los costados de las costillas",
+    "levantar pie derecho",
+    "piquete en el suelo"
+   ],
+   "safety": [
+    "apretando el abdomen, esencial para mantener el equilibrio y evitar que el peso del penacho nos tambalee"
+   ],
+   "teacher_style": "The teacher breaks down the basic footwork step by step using text overlays on screen. They combine instructional footage with humorous reaction clips and costume breakdown graphics.",
+   "distinctive_method": "Combining traditional step tutorials with meme cutaways and detailed costume explanations using labeled graphics.",
+   "what_works": [
+    "Clear text instructions on screen describing each movement",
+    "Repetition of the steps with alternate legs"
+   ],
+   "what_hinders": [
+    "Meme overlays and rapid cuts can distract from instructional clarity"
+   ],
+   "evidence": [
+    {
+     "start_s": 26,
+     "end_s": 49,
+     "topic": "movement",
+     "observation": "Dancer demonstrates footwork showing weight transfer and jumps in place.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "exact weight distribution under shoes",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "CI4Fu5Fr2ZY",
+   "url": "https://www.youtube.com/watch?v=CI4Fu5Fr2ZY",
+   "title": "¡Danza de la pluma! Pasos básicos \"Espacio\"",
+   "channel": "Bray-Brau",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "none",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "The teacher performs the basic steps of the dance repeatedly."
+    },
+    {
+     "t": "0:24",
+     "seconds": 24,
+     "segment": "breakdown",
+     "note": "The teacher isolates and repeats specific footwork patterns."
+    },
+    {
+     "t": "3:07",
+     "seconds": 187,
+     "segment": "other",
+     "note": "The teacher performs a final, slightly different variation of the step."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pasos básicos",
+     "description": "A series of rhythmic, percussive footwork patterns involving hops and steps."
+    }
+   ],
+   "teacher_style": "The teacher demonstrates the steps in a repetitive, non-verbal manner, focusing on physical execution. He does not provide verbal explanations or guidance, relying entirely on visual modeling.",
+   "distinctive_method": "The teacher uses a purely observational, non-verbal teaching method, relying entirely on the student's ability to mimic the movements shown.",
+   "what_works": [
+    "The repetitive nature of the demonstration allows for clear observation of the footwork."
+   ],
+   "what_hinders": [
+    "The lack of verbal explanation, counting, or slow-motion breakdown makes it difficult to understand the rhythm and timing."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The dancer performs a series of rhythmic hops and steps, moving across the floor.",
+     "viewpoint": "front",
+     "cannot_infer": "rhythm and timing",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 24,
+     "end_s": 35,
+     "topic": "movement",
+     "observation": "The dancer repeats a specific sequence of footwork, focusing on the placement of the feet.",
+     "viewpoint": "front",
+     "cannot_infer": "rhythm and timing",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 40,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "The dancer performs a variation of the basic step, emphasizing the percussive nature of the movement.",
+     "viewpoint": "front",
+     "cannot_infer": "rhythm and timing",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 125,
+     "end_s": 135,
+     "topic": "movement",
+     "observation": "The dancer continues to practice the basic steps, maintaining a consistent pace.",
+     "viewpoint": "front",
+     "cannot_infer": "rhythm and timing",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 215,
+     "end_s": 225,
+     "topic": "movement",
+     "observation": "The dancer demonstrates another variation of the footwork, incorporating more complex movements.",
+     "viewpoint": "front",
+     "cannot_infer": "rhythm and timing",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 305,
+     "end_s": 313,
+     "topic": "movement",
+     "observation": "The dancer performs a final, distinct sequence of steps before ending the demonstration.",
+     "viewpoint": "front",
+     "cannot_infer": "rhythm and timing",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "de68emTAdgI",
+   "url": "https://www.youtube.com/watch?v=de68emTAdgI",
+   "title": "Danza de la pluma, (reseña, vestuario y pasos básicos) Danza folcklorica de Oaxaca, México.",
+   "channel": "Gis y Borrador",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "es",
+   "parts": [
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "context",
+     "note": "Reseña and history of the dance"
+    },
+    {
+     "t": "1:34",
+     "seconds": 94,
+     "segment": "other",
+     "note": "Vestuario explanation"
+    },
+    {
+     "t": "2:50",
+     "seconds": 170,
+     "segment": "breakdown",
+     "note": "Pasos Básicos demonstrated sequentially (Paso 1 to Paso 6)"
+    }
+   ],
+   "steps": [
+    {
+     "name": "PASO 1",
+     "description": "Basic step demonstrated in white traditional clothing."
+    },
+    {
+     "name": "PASO 2",
+     "description": "Second basic step involving knee drops/squats."
+    },
+    {
+     "name": "PASO 3",
+     "description": "Third basic step with leg lifts and foot taps."
+    },
+    {
+     "name": "PASO 4",
+     "description": "Fourth basic step moving across the floor."
+    },
+    {
+     "name": "PASO 5",
+     "description": "Fifth basic step with crossing footwork."
+    },
+    {
+     "name": "PASO 6",
+     "description": "Sixth basic step featuring intricate footwork."
+    }
+   ],
+   "teacher_style": "The teacher presents the history, costume details, and basic steps of the dance in structured sections. Demonstrations are performed cleanly without spoken narration during the step breakdowns.",
+   "distinctive_method": "Structuring the tutorial into distinct historical context, costume overview, and numbered basic steps with text overlays.",
+   "what_works": [
+    "Clear visual text labels for each step",
+    "Focused demonstrations on a clean studio stage"
+   ],
+   "what_hinders": [
+    "Lack of verbal instruction or counting during step breakdowns"
+   ],
+   "evidence": [
+    {
+     "start_s": 256,
+     "end_s": 331,
+     "topic": "movement",
+     "observation": "Dancer demonstrates step one with high leg lifts and hopping on sandals.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 331,
+     "end_s": 351,
+     "topic": "movement",
+     "observation": "Dancer demonstrates step two with alternating lunges and kneeling.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "-2_SMWlKvvs",
+   "url": "https://www.youtube.com/watch?v=-2_SMWlKvvs",
+   "analysed_on": "2026-11-26",
+   "observation": {
+    "setting": "outdoor public space and historic stone ruins courtyard with arches and columns under a blue sky with clouds",
+    "dancers": "a group of men, approximately 10 dancers",
+    "formation_and_space": "a circle or lines facing inward or moving in a circle around the performance space",
+    "posture": "upright torso, knees bent with energetic stepping and jumping",
+    "footwork": "lively stepping and hopping on the beat, featuring high kicks and jumps, detailed foot placement is obscured by low-resolution motion blur",
+    "arms_and_hands": "arms held near the torso or holding small rattles or objects while dancing",
+    "hips_and_torso": "torso remains upright while the body moves with energetic jumps and bounces",
+    "partnering": "none",
+    "levels_jumps_turns": "frequent energetic jumps and high leaps with bent knees, turns while jumping",
+    "costume_and_props": "elaborate headdresses with large circular arrangements of colorful feathers, tunics, vests, sashes, and patterned trousers with boots",
+    "cannot_infer": "exact footwork details and weight transfer are obscured by video resolution and motion blur.",
+    "music_heard": {
+     "instruments": [
+      "brass band",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 2,
+      "end_s": 15,
+      "what": "dancers in feathered headdresses perform high knee jumps in place facing outward"
+     },
+     {
+      "start_s": 40,
+      "end_s": 53,
+      "what": "dancers circle the open courtyard with lively high-stepping footwork"
+     },
+     {
+      "start_s": 112,
+      "end_s": 125,
+      "what": "dancers rhythmically step and leap in place amidst stone columns"
+     },
+     {
+      "start_s": 154,
+      "end_s": 165,
+      "what": "a dancer performs a dynamic leaping turn while others maintain a bouncing step"
+     },
+     {
+      "start_s": 200,
+      "end_s": 213,
+      "what": "group moves in unison with lively hopping and jumping across the courtyard space"
+     },
+     {
+      "start_s": 226,
+      "end_s": 240,
+      "what": "dancers face inward and execute coordinated high-knee leaps to the beat"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 7,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 10,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/danza-de-la-pluma.json"
  },
- "fingerprint": "3a35d70a86ae5b40",
- "updated": "2026-12-22"
+ "fingerprint": "2dc93b8a12840e86",
+ "updated": "2026-12-23"
 }

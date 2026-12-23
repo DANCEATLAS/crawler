@@ -2,7 +2,7 @@
  "slug": "panyembrama",
  "name": "Panyembrama",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-11-19T19:33:30Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -184,17 +184,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Kneel on the floor in a prayer-like opening posture holding a metal flower dish.",
-     "Rise slowly into standing posture, executing slow arm gestures welcoming guests.",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -216,16 +214,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the initial kneeling stance and metal dish hold",
-   "level": "Beginner",
+   "goal": "the first steps of Panyembrama",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the initial kneeling stance and metal dish hold.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Panyembrama.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A poised Balinese dance master who emphasizes precise classical line, reverence for tradition, and welcoming warmth."
      ],
      "on_screen": [
@@ -269,34 +267,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Kneel on the floor in a prayer-like opening posture holding a metal flower dish.",
-      "Step 2: Rise slowly into standing posture, executing slow arm gestures welcoming guests.",
-      "Drill: Practice kneeling smoothly into a prayer posture with weighted posture balance."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Maintain accentuated torso and body posture to the rhythm of gamelan music.",
-      "Step 4: Form circular group spatial paths while scattering flower petals toward guests.",
-      "Drill: Hold a dish elevated at chest level while executing controlled head shifts."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -346,7 +342,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the initial kneeling stance and metal dish hold.",
+      "You can now: the first steps of Panyembrama.",
       "Derived from the Balinese word 'sambrama' meaning 'welcome', Panyembrama serves as an opening welcoming dance at events, often preceding a secular legong.",
       "Next: Chapter 2."
      ],
@@ -361,16 +357,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute gentle torso curves and welcoming hand gestures",
-   "level": "Intermediate",
+   "goal": "the building the dance of Panyembrama",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute gentle torso curves and welcoming hand gestures.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Panyembrama.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A poised Balinese dance master who emphasizes precise classical line, reverence for tradition, and welcoming warmth."
      ],
      "on_screen": [
@@ -414,29 +410,25 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Kneel on the floor in a prayer-like opening posture holding a metal flower dish.",
-      "Step 2: Rise slowly into standing posture, executing slow arm gestures welcoming guests.",
-      "Drill: Isolate upper torso movement to accentuate body curves in cadence with gamelan pulses."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Maintain accentuated torso and body posture to the rhythm of gamelan music.",
-      "Step 4: Form circular group spatial paths while scattering flower petals toward guests.",
       "Kneeling prayer opening: Performers open the dance in a kneeling position as if in prayer before rising to deliver welcoming gestures.",
-      "Flower tossing finale: Dancers move in circles and scatter fragrant flowers from their metal dishes over one another and into the audience.",
-      "Drill: Perform fluid welcoming arm sweeps while keeping the dish steady."
+      "Flower tossing finale: Dancers move in circles and scatter fragrant flowers from their metal dishes over one another and into the audience."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -494,7 +486,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute gentle torso curves and welcoming hand gestures.",
+      "You can now: the building the dance of Panyembrama.",
       "I Wayan Beratha created and choreographed the dance for the Karawitan Conservatory.",
       "Next: Chapter 3."
      ],
@@ -509,16 +501,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Coordinate circular spatial group paths and flower tossing",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Panyembrama",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Coordinate circular spatial group paths and flower tossing.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Panyembrama.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: A poised Balinese dance master who emphasizes precise classical line, reverence for tradition, and welcoming warmth."
      ],
      "on_screen": [
@@ -562,18 +554,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Maintain accentuated torso and body posture to the rhythm of gamelan music.",
-      "Step 2: Form circular group spatial paths while scattering flower petals toward guests.",
-      "Drill: Practice synchronized circular group travel while maintaining classical posture."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -581,8 +572,7 @@
      "duration_s": 150,
      "narration": [
       "Kneeling prayer opening: Performers open the dance in a kneeling position as if in prayer before rising to deliver welcoming gestures.",
-      "Flower tossing finale: Dancers move in circles and scatter fragrant flowers from their metal dishes over one another and into the audience.",
-      "Drill: Time the flower-scattering gesture gracefully at the climax of the piece."
+      "Flower tossing finale: Dancers move in circles and scatter fragrant flowers from their metal dishes over one another and into the audience."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -640,7 +630,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Coordinate circular spatial group paths and flower tossing.",
+      "You can now: the dancing it fully of Panyembrama.",
       "Panyembrama incorporates movements from legong, condong, and pendet.",
       "You know the dance. Go and dance it with people."
      ],
@@ -844,7 +834,8 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "licensed reference footage"
+  "licensed reference footage",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Panyembrama",
@@ -854,6 +845,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "678ebf607e163d4e2c82a755e8ed6fe181dcc0d8176e2b94ccc36d1259cd14c7",
+ "input_fingerprint": "c3622d6b0f2fbb7ca6e1f4b8a0be8a5f8aebae33e1e72d9f1aaa4601c81e0cd2",
  "hero_checked": "pass"
 }

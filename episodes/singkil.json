@@ -2,7 +2,7 @@
  "slug": "singkil",
  "name": "Singkil",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-20T16:00:52Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -187,17 +187,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Step between parallel or crisscrossed bamboo poles in rhythm with the clacking beats",
-     "Execute wrist rotations fan manipulation using apir fans",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -273,31 +271,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Step between parallel or crisscrossed bamboo poles in rhythm with the clacking beats",
-      "Step 2: Execute wrist rotations fan manipulation using apir fans"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Maintain upright regal posture while stepping quickly in and out of opening and closing poles"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -416,24 +415,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Step between parallel or crisscrossed bamboo poles in rhythm with the clacking beats",
-      "Step 2: Execute wrist rotations fan manipulation using apir fans"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Maintain upright regal posture while stepping quickly in and out of opening and closing poles",
       "Apir Fan Twirling: Elaborate manipulation of fan pairs with fluid wrist turns while stepping between poles.",
       "Bamboo Weaving: Rapid stepping into and out of closing bamboo poles in syncopated rhythm."
      ],
@@ -562,17 +560,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Execute wrist rotations fan manipulation using apir fans",
-      "Step 2: Maintain upright regal posture while stepping quickly in and out of opening and closing poles"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -816,7 +814,8 @@
   "meter",
   "a verified recording to listen to",
   "licensed reference footage",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Singkil",
@@ -825,6 +824,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "d94ccbc3e7b172d4ad4a53c69a5730f15702643c8f2363a0a25869a3d79c6fcf",
+ "input_fingerprint": "0c4650b6f4056b80601724ccb67a8e2e1e0cb54ee2b0cbba06fe6b6b770938be",
  "hero_checked": "pass"
 }

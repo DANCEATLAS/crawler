@@ -2,7 +2,7 @@
  "slug": "gown-and-glove-dance",
  "name": "Gown-and-glove dance",
  "pack_version": "e2",
- "built_at": "2026-12-21T22:13:55Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-21T16:54:29Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -189,17 +189,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Establish stage posture in evening gown and opera gloves.",
-     "Execute slow arm extensions emphasizing elbow-length gloves.",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -221,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master stage posture and glove awareness",
-   "level": "Beginner",
+   "goal": "the first steps of Gown-and-glove dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master stage posture and glove awareness.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Gown-and-glove dance.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: An elegant burlesque historian and performer who teaches garment control and stage presence with precision."
      ],
      "on_screen": [
@@ -274,34 +272,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Establish stage posture in evening gown and opera gloves.",
-      "Step 2: Execute slow arm extensions emphasizing elbow-length gloves.",
-      "Drill: Practice arm extensions while wearing opera gloves."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Gently peel down the first opera glove finger-by-finger or from the cuff.",
-      "Step 4: Remove the second opera glove in a slow, teasing manner.",
-      "Drill: Maintain audience eye contact during slow hand movements."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -326,14 +322,10 @@
       "Avoid rushing garment removal, as the aesthetic relies on slow, intentional teasing."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform glove removal gestures while seated comfortably in an armless chair, focusing entirely on upper-body posture, arm extensions, and slow glove peeling. · For children: Dress-up costume parade where children practice slow, dramatic removal of oversized play gloves to rhythm."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform glove removal gestures while seated comfortably in an armless chair, focusing entirely on upper-body posture, arm extensions, and slow glove peeling.",
-      "For children: Dress-up costume parade where children practice slow, dramatic removal of oversized play gloves to rhythm."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -355,7 +347,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master stage posture and glove awareness.",
+      "You can now: the first steps of Gown-and-glove dance.",
       "Originally developed as theatrical striptease entertainment, the gown-and-glove dance functions as an iconic exercise in theatrical seduction and glamour.",
       "Next: Chapter 2."
      ],
@@ -370,16 +362,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute the single glove peel sequence",
-   "level": "Intermediate",
+   "goal": "the building the dance of Gown-and-glove dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute the single glove peel sequence.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Gown-and-glove dance.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: An elegant burlesque historian and performer who teaches garment control and stage presence with precision."
      ],
      "on_screen": [
@@ -423,18 +415,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Reach behind to slide down the back zipper of the evening gown.",
-      "Step 2: Peel down and remove the evening gown.",
-      "Drill: Isolate glove removal to a slow multi-count rhythm."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -442,8 +433,7 @@
      "duration_s": 150,
      "narration": [
       "Single Glove Peel: Removing one opera glove at a time in a slow, teasing manner.",
-      "Back Zipper Release: Reaching behind the back to undo the evening gown zipper prior to peeling the dress.",
-      "Drill: Peel one glove while maintaining fluid torso position."
+      "Back Zipper Release: Reaching behind the back to undo the evening gown zipper prior to peeling the dress."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -476,14 +466,10 @@
       "Avoid rushing garment removal, as the aesthetic relies on slow, intentional teasing."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform glove removal gestures while seated comfortably in an armless chair, focusing entirely on upper-body posture, arm extensions, and slow glove peeling. · For children: Dress-up costume parade where children practice slow, dramatic removal of oversized play gloves to rhythm."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform glove removal gestures while seated comfortably in an armless chair, focusing entirely on upper-body posture, arm extensions, and slow glove peeling.",
-      "For children: Dress-up costume parade where children practice slow, dramatic removal of oversized play gloves to rhythm."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -505,7 +491,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute the single glove peel sequence.",
+      "You can now: the building the dance of Gown-and-glove dance.",
       "Key historical figures who popularized the style on screen include Rita Hayworth, whose 1946 performance in Gilda remains a primary touchstone, and Natalie Wood in Gypsy (1962).",
       "Next: Chapter 3."
      ],
@@ -520,16 +506,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Seamless gown and glove integration",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Gown-and-glove dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Seamless gown and glove integration.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Gown-and-glove dance.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: An elegant burlesque historian and performer who teaches garment control and stage presence with precision."
      ],
      "on_screen": [
@@ -573,18 +559,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Reach behind to slide down the back zipper of the evening gown.",
-      "Step 2: Peel down and remove the evening gown.",
-      "Drill: Combine dual glove removal with smooth back-zipper reach."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -592,8 +577,7 @@
      "duration_s": 150,
      "narration": [
       "Single Glove Peel: Removing one opera glove at a time in a slow, teasing manner.",
-      "Back Zipper Release: Reaching behind the back to undo the evening gown zipper prior to peeling the dress.",
-      "Drill: Perform complete routine with cinematic timing to musical cues."
+      "Back Zipper Release: Reaching behind the back to undo the evening gown zipper prior to peeling the dress."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -626,14 +610,10 @@
       "Avoid rushing garment removal, as the aesthetic relies on slow, intentional teasing."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform glove removal gestures while seated comfortably in an armless chair, focusing entirely on upper-body posture, arm extensions, and slow glove peeling. · For children: Dress-up costume parade where children practice slow, dramatic removal of oversized play gloves to rhythm."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform glove removal gestures while seated comfortably in an armless chair, focusing entirely on upper-body posture, arm extensions, and slow glove peeling.",
-      "For children: Dress-up costume parade where children practice slow, dramatic removal of oversized play gloves to rhythm."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -655,7 +635,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Seamless gown and glove integration.",
+      "You can now: the dancing it fully of Gown-and-glove dance.",
       "The gown-and-glove dance originated as a subclass of striptease within North American burlesque and variety entertainment.",
       "You know the dance. Go and dance it with people."
      ],
@@ -804,7 +784,8 @@
   "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Gown-and-glove_striptease",
@@ -813,6 +794,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "a1d87482ff111d89defd3d07b9dd90bf08241ba7dbb6991b55dd1cd933cf3695",
+ "input_fingerprint": "f095c0cf27af1d4c1223bc0924f6b7fe2e93b1c2fd08cd84e0e99264af115f4d",
  "hero_checked": null
 }

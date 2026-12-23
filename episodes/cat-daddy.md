@@ -1,6 +1,6 @@
 # Cat Daddy — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); two or more connections; teaching steps written out
 
@@ -74,13 +74,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Buckle seatbelt movement: Reach arm across torso diagonally as if pulling a seatbelt harness.
-NARRATION: Wheelchair roll movement: Push hands forward and down in circular sweeps mimicking wheel rotation.
-NARRATION: Count it: 5-6-7-8.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore how DJ Major League turned everyday mechanical motions into a West Coast hip-hop dance trend that conquered late-night TV and viral video culture.
@@ -88,11 +85,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the upper body seatbelt harness reach. · 13 min
+## Chapter 1 · First steps — the first steps of Cat Daddy · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the upper body seatbelt harness reach..
-NARRATION: Level: Basic. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Cat Daddy.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: High-energy street dance instructor rooted in West Coast hip-hop history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -113,13 +110,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Buckle seatbelt movement: Reach arm across torso diagonally as if pulling a seatbelt harness.
-NARRATION: Step 2: Wheelchair roll movement: Push hands forward and down in circular sweeps mimicking wheel rotation.
-NARRATION: Drill: Practice diagonal cross-body arm sweeps to a 4/4 beat.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
@@ -138,9 +133,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff posture or static arm positions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Execute the seatbelt diagonal arm reach and circular wheelchair arm sweeps while seated comfortably in a stable chair. · For children: Buckle & Roll Follow-the-Leader game where children take turns leading seatbelt and wheel motions.
 MUSIC: silence
-OPTIONS: Seated or supported option: Execute the seatbelt diagonal arm reach and circular wheelchair arm sweeps while seated comfortably in a stable chair. · For children: Buckle & Roll Follow-the-Leader game where children take turns leading seatbelt and wheel motions. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -150,18 +143,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the upper body seatbelt harness reach..
+NARRATION: You can now: the first steps of Cat Daddy.
 NARRATION: The Cat Daddy functioned primarily as a viral party dance, music video movement trend, and social media staple during the early 2010s.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Combine seatbelt buckle with wheelchair rotation sweeps. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Cat Daddy · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Combine seatbelt buckle with wheelchair rotation sweeps..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Cat Daddy.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: High-energy street dance instructor rooted in West Coast hip-hop history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -182,13 +175,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Buckle seatbelt movement: Reach arm across torso diagonally as if pulling a seatbelt harness.
-NARRATION: Step 2: Wheelchair roll movement: Push hands forward and down in circular sweeps mimicking wheel rotation.
-NARRATION: Drill: Alternate seatbelt reach with double-arm forward rolling movements.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Seatbelt Buckle: Diagonal arm reach across chest simulating latching a seatbelt.
@@ -209,9 +200,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff posture or static arm positions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Execute the seatbelt diagonal arm reach and circular wheelchair arm sweeps while seated comfortably in a stable chair. · For children: Buckle & Roll Follow-the-Leader game where children take turns leading seatbelt and wheel motions.
 MUSIC: silence
-OPTIONS: Seated or supported option: Execute the seatbelt diagonal arm reach and circular wheelchair arm sweeps while seated comfortably in a stable chair. · For children: Buckle & Roll Follow-the-Leader game where children take turns leading seatbelt and wheel motions. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -221,7 +210,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine seatbelt buckle with wheelchair rotation sweeps..
+NARRATION: You can now: the building the dance of Cat Daddy.
 NARRATION: Key figures associated with the dance include creator Reject Sam Awolope (DJ Major League), group members of The Rej3ctz, featured video dancer Chris Brown, video director Alex Nazari, music producer JHawk, director Mario Van Peebles (who created the Cat Daddy 2.0 video), and public figures Justin Bieber, Selena Gomez, Jimmy Fallon, and Kate Upton.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -253,12 +242,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Buckle seatbelt movement: Reach arm across torso diagonally as if pulling a seatbelt harness.
-NARRATION: Step 2: Wheelchair roll movement: Push hands forward and down in circular sweeps mimicking wheel rotation.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Seatbelt Buckle: Diagonal arm reach across chest simulating latching a seatbelt.
@@ -279,9 +267,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff posture or static arm positions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Execute the seatbelt diagonal arm reach and circular wheelchair arm sweeps while seated comfortably in a stable chair. · For children: Buckle & Roll Follow-the-Leader game where children take turns leading seatbelt and wheel motions.
 MUSIC: silence
-OPTIONS: Seated or supported option: Execute the seatbelt diagonal arm reach and circular wheelchair arm sweeps while seated comfortably in a stable chair. · For children: Buckle & Roll Follow-the-Leader game where children take turns leading seatbelt and wheel motions. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.

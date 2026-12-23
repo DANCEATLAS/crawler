@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "hivinau-french-polynesia",
  "name": "Hivinau",
- "state": "teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FR"
@@ -51,9 +51,7 @@
   "profile_long": "The hivinau is a distinct Tahitian dance form that occupies a specific functional role within the broader 'Ori Tahiti tradition. Unlike dances that focus solely on percussive accompaniment, the hivinau is defined by its vocal structure, where a leader, the ra'atira, recites a narrative or set of calls that the ensemble of dancers must answer. This call-and-response pattern is a defining feature of the dance, creating a rhythmic dialogue between the leader and the group. The dancers operate in two concentric circles, with the men forming one ring and the women forming another. These circles rotate around a central axis where the orchestra is positioned. This spatial arrangement is not merely aesthetic; it is functional, mirroring the circular movement of a ship's crew working a capstan. The name of the dance itself is widely attributed to the English nautical command 'Heave now!', which was likely heard by locals from the crews of visiting European vessels in the 19th century. The physical movement of the dancers—turning in pairs as they pass one another—further reinforces this maritime connection. When a male and female dancer meet during the rotation, they turn to face each other, perform a specific vocalization—'Hiri, haʻa, haʻa'—and execute subtle knee or hip shakes. The orchestration for the hivinau typically mirrors that of the 'ote'a, utilizing a variety of percussion instruments, occasionally supplemented by the ukulele. The costumes worn by the performers are also consistent with those used in the 'ote'a, maintaining a visual continuity within the Tahitian dance canon. Because the hivinau is often used as an opening or closing piece for festivals, or as a transition between more complex choreographic sequences, it serves as a vital structural element in the pacing of a performance. It is a joyful, mixed-gender dance that emphasizes collective movement and synchronization, requiring the dancers to maintain the rotation of the circles while simultaneously engaging in the vocal and physical cues that occur upon meeting their counterparts. The dance remains a living tradition, frequently performed at events such as the Heiva i Tahiti, where it continues to serve its historical function of bringing the ensemble together in a unified, rhythmic display.",
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -78,6 +76,12 @@
    "notable_figures": "not described in sources",
    "regional_variants": "not described in sources",
    "lineage": "The hivinau is a type of Tahitian dance and is linked to the 'Ori Tahiti tradition."
+  },
+  "teaching": {
+   "rhythm": "not described in sources",
+   "formation": "Two concentric circles, one for men and one for women, rotating around a central orchestra.",
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -133,6 +137,24 @@
    "reference_recordings": [],
    "sound_description": "The music is characterized by percussive rhythms similar to the 'ote'a, with the addition of a vocal call-and-response structure."
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "Knee or hip shakes performed when meeting a partner.",
+   "formation_and_space": "Two concentric circles rotating around a central axis.",
+   "partnering": "Dancers turn to face each other when they meet in the circle.",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Partner Meeting",
+     "description": "Dancers turn to face each other, yell 'Hiri, haʻa, haʻa', and perform knee or hip shakes."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Nautical Roots of the Hivinau",
    "logline": "Discover the Tahitian circle dance that mimics the rhythmic labor of 19th-century sailors.",
@@ -149,6 +171,7 @@
     "Orchestra at the center",
     "Pairs turning to face each other"
    ],
+   "instructor_persona": "A knowledgeable practitioner of 'Ori Tahiti with a focus on historical context.",
    "music_cue": "Percussive rhythm with a clear vocal call-and-response."
   },
   "connections": [
@@ -161,30 +184,65 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "researched_at": "2026-12-17T17:23:46Z",
   "qc_score": 9.85
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
-  "of": 6,
+  "have": 6,
+  "of": 15,
   "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ]
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 7,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/hivinau-french-polynesia.json"
  },
- "fingerprint": "e16a0d8c905ebd38",
- "updated": "2026-12-22"
+ "fingerprint": "f1204a0617231608",
+ "updated": "2026-12-23"
 }

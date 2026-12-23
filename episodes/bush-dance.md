@@ -1,8 +1,8 @@
 # Bush dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An encouraging, down-to-earth rural dance caller
@@ -78,13 +78,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Positioning within designated floor formation (circle, line, or square)
-NARRATION: Knee slap sequence (slapping own knees)
-NARRATION: Count it: 1-2-3, 2-2-3 (three counts a bar).
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Step into the woolsheds and halls of rural Australia where folk tunes, percussion, and community sets keep everyone moving together.
@@ -92,11 +89,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master spatial positioning in a longways set or big circle · 13 min
+## Chapter 1 · First steps — the first steps of Bush dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master spatial positioning in a longways set or big circle.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bush dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: An encouraging, down-to-earth rural dance caller
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -116,20 +113,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Positioning within designated floor formation (circle, line, or square)
-NARRATION: Step 2: Knee slap sequence (slapping own knees)
-NARRATION: Drill: Practice moving to assigned spots on cue
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Hand clap sequence (slapping own hands then partner's hands)
-NARRATION: Drill: Learn basic hand-clapping and knee-slapping patterns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -152,7 +146,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master spatial positioning in a longways set or big circle.
+NARRATION: You can now: the first steps of Bush dance.
 NARRATION: Bush dance functions primarily as a social community gathering.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -183,15 +177,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Positioning within designated floor formation (circle, line, or square)
-NARRATION: Step 2: Knee slap sequence (slapping own knees)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Hand clap sequence (slapping own hands then partner's hands)
 NARRATION: Heel-Toe Polka Slap: Dancers slap their own knees, hands, and their partner's hands in rhythm.
 NARRATION: Drongo Exclusion: An extra unpartnered dancer is left out of the set and playfully mocked by the group.
 ON SCREEN: Instructor front and back view; slow, then half tempo
@@ -251,12 +243,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Knee slap sequence (slapping own knees)
-NARRATION: Step 2: Hand clap sequence (slapping own hands then partner's hands)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Heel-Toe Polka Slap: Dancers slap their own knees, hands, and their partner's hands in rhythm.

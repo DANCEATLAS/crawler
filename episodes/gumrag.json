@@ -2,7 +2,7 @@
  "slug": "gumrag",
  "name": "Gumrag",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-15T03:43:08Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -186,17 +186,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Form a circular group arrangement in an open courtyard space.",
-     "Step and circle continuously around the central space in rhythm with the dhul and gong beats.",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -218,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Establish basic circular space and cadence in a group.",
-   "level": "Level 1: Circle Spatial Awareness",
+   "goal": "the first steps of Gumrag",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Establish basic circular space and cadence in a group..",
-      "Level: Level 1: Circle Spatial Awareness. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Gumrag.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: An encouraging cultural tradition bearer sharing the communal spring rituals of the Mising folk community."
      ],
      "on_screen": [
@@ -270,33 +268,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a circular group arrangement in an open courtyard space.",
-      "Step 2: Step and circle continuously around the central space in rhythm with the dhul and gong beats.",
-      "Drill: Walk in a continuous counter-clockwise circle holding communal space."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Expand the circular path from domestic courtyards outward toward open fields.",
-      "Drill: Match stepping cadence to steady dhul drum beats."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -346,7 +343,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Establish basic circular space and cadence in a group..",
+      "You can now: the first steps of Gumrag.",
       "Gumrag is performed specifically during the five-day Ali A:yé Lígang festival every February to mark the beginning of sowing seeds for Ahu paddy and legumes.",
       "Next: Chapter 2."
      ],
@@ -413,24 +410,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a circular group arrangement in an open courtyard space.",
-      "Step 2: Step and circle continuously around the central space in rhythm with the dhul and gong beats."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Expand the circular path from domestic courtyards outward toward open fields.",
       "Gumraag Soman: Circular folk dancing performed in open home courtyards by Mising youth."
      ],
      "on_screen": [
@@ -555,17 +551,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Step and circle continuously around the central space in rhythm with the dhul and gong beats.",
-      "Step 2: Expand the circular path from domestic courtyards outward toward open fields."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -804,7 +800,8 @@
   "the how-it-is-danced section",
   "the costume & setting section",
   "notable figures",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang",
@@ -813,6 +810,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "1479bf88807f2696ddf06f41f6d1f326d4a440cd32bc7b9684a68e3de11bc6d0",
+ "input_fingerprint": "70430d9439d9dcc17d1914d86cfa7858a9cf86bbfee743497ad9d9951b7b433c",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "cinta-sayang",
  "name": "Cinta Sayang",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-28T18:21:16Z",
  "qc_score": 8.7,
  "status": "draft",
@@ -189,17 +189,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Stand in male-female pairs",
-     "Men maintain a steady posture in Baju Melayu",
-     "Count it: 1-2-3-4-5-6-7-8.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -221,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic Malay sway",
-   "level": "1",
+   "goal": "the first steps of Cinta Sayang",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic Malay sway.",
-      "Level: 1. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Cinta Sayang.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A cultural elder from Kedah who emphasizes the emotional history of the fishing families."
      ],
      "on_screen": [
@@ -274,34 +272,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stand in male-female pairs",
-      "Step 2: Men maintain a steady posture in Baju Melayu",
-      "Drill: Side-to-side weight transfer"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Women drape the long scarf over the shoulder",
-      "Step 4: Execute swaying motions (lenggang) typical of Malay folk dance",
-      "Drill: Gentle arm swaying without the scarf"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -326,14 +322,10 @@
       "Avoid aggressive or jerky movements; maintain the 'sayang' (affectionate) and graceful quality."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the upper body swaying and the manipulation of the scarf while seated in a chair. · For children: A 'follow the leader' game where children mimic the 'goodbye' gestures of the fishing families."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the upper body swaying and the manipulation of the scarf while seated in a chair.",
-      "For children: A 'follow the leader' game where children mimic the 'goodbye' gestures of the fishing families."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -355,7 +347,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic Malay sway.",
+      "You can now: the first steps of Cinta Sayang.",
       "Originally a dance of farewell and a post-harvest relaxation tool, it is now used as an opening dance for significant events to welcome guests and showcase Kedah culture.",
       "Next: Chapter 2."
      ],
@@ -370,16 +362,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Incorporate the scarf",
-   "level": "2",
+   "goal": "the building the dance of Cinta Sayang",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Incorporate the scarf.",
-      "Level: 2. Difficulty of the dance overall: beginner.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Cinta Sayang.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
       "Your instructor: A cultural elder from Kedah who emphasizes the emotional history of the fishing families."
      ],
      "on_screen": [
@@ -423,25 +415,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Coordinate movements to reflect the narrative of farewell or relaxation",
-      "Drill: Draping the scarf over the shoulder"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Scarf Draping: The manipulation of the long scarf over the shoulder by female dancers",
-      "Drill: Using the scarf to extend hand gestures"
+      "Scarf Draping: The manipulation of the long scarf over the shoulder by female dancers"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -474,14 +465,10 @@
       "Avoid aggressive or jerky movements; maintain the 'sayang' (affectionate) and graceful quality."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the upper body swaying and the manipulation of the scarf while seated in a chair. · For children: A 'follow the leader' game where children mimic the 'goodbye' gestures of the fishing families."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the upper body swaying and the manipulation of the scarf while seated in a chair.",
-      "For children: A 'follow the leader' game where children mimic the 'goodbye' gestures of the fishing families."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -503,7 +490,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Incorporate the scarf.",
+      "You can now: the building the dance of Cinta Sayang.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -517,16 +504,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Partner coordination",
-   "level": "3",
+   "goal": "the dancing it fully of Cinta Sayang",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Partner coordination.",
-      "Level: 3. Difficulty of the dance overall: beginner.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Cinta Sayang.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
       "Your instructor: A cultural elder from Kedah who emphasizes the emotional history of the fishing families."
      ],
      "on_screen": [
@@ -570,26 +557,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Execute swaying motions (lenggang) typical of Malay folk dance",
-      "Step 2: Coordinate movements to reflect the narrative of farewell or relaxation",
-      "Drill: Mirroring the partner's movements"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Scarf Draping: The manipulation of the long scarf over the shoulder by female dancers",
-      "Drill: Maintaining spatial distance in pairs"
+      "Scarf Draping: The manipulation of the long scarf over the shoulder by female dancers"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -622,14 +607,10 @@
       "Avoid aggressive or jerky movements; maintain the 'sayang' (affectionate) and graceful quality."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the upper body swaying and the manipulation of the scarf while seated in a chair. · For children: A 'follow the leader' game where children mimic the 'goodbye' gestures of the fishing families."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the upper body swaying and the manipulation of the scarf while seated in a chair.",
-      "For children: A 'follow the leader' game where children mimic the 'goodbye' gestures of the fishing families."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -651,7 +632,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Partner coordination.",
+      "You can now: the dancing it fully of Cinta Sayang.",
       "Derived from the earlier form known as Zikir Rahmat.",
       "You know the dance. Go and dance it with people."
      ],
@@ -814,7 +795,8 @@
   "licensed reference footage",
   "the how-it-is-danced section",
   "notable figures",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Cinta_Sayang_(dance)",
@@ -823,6 +805,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "e226209359d07b480021ec6577937e9416f277ab13ff3c48c500ed9d9d696176",
+ "input_fingerprint": "38e2c9072804dc2663ca3be774156219e941b41b7b53322f2e733014d82b3c5b",
  "hero_checked": "pass"
 }

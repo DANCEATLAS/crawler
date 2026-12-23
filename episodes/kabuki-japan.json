@@ -2,7 +2,7 @@
  "slug": "kabuki-japan",
  "name": "Kabuki",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-15T07:20:11Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -187,17 +187,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Mie: A dramatic, frozen pose used to emphasize a character's emotional state.",
-     "Hanamichi walk: A measured, stylized walk along the runway extending into the audience.",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -219,16 +217,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Understand the mie pose",
-   "level": "Beginner",
+   "goal": "the first steps of Kabuki",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Understand the mie pose.",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Chapter 1 — First steps. Today: the first steps of Kabuki.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: A senior Kabuki practitioner or theatre historian."
      ],
      "on_screen": [
@@ -273,26 +271,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Mie: A dramatic, frozen pose used to emphasize a character's emotional state.",
-      "Step 2: Hanamichi walk: A measured, stylized walk along the runway extending into the audience.",
-      "Drill: Practice holding a static, dramatic pose."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Focus on facial expression and eye movement (mie)."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -324,14 +319,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Focus on hand gestures and facial expressions (mie) while seated. · For children: A 'freeze-frame' game based on the mie pose."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on hand gestures and facial expressions (mie) while seated.",
-      "For children: A 'freeze-frame' game based on the mie pose."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -356,7 +347,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Understand the mie pose.",
+      "You can now: the first steps of Kabuki.",
       "Plays typically focus on historical events, moral conflicts, and romantic struggles.",
       "Next: Chapter 2."
      ],
@@ -425,17 +416,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Mie: A dramatic, frozen pose used to emphasize a character's emotional state.",
-      "Step 2: Hanamichi walk: A measured, stylized walk along the runway extending into the audience."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -473,14 +464,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Focus on hand gestures and facial expressions (mie) while seated. · For children: A 'freeze-frame' game based on the mie pose."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on hand gestures and facial expressions (mie) while seated.",
-      "For children: A 'freeze-frame' game based on the mie pose."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -574,17 +561,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Mie: A dramatic, frozen pose used to emphasize a character's emotional state.",
-      "Step 2: Hanamichi walk: A measured, stylized walk along the runway extending into the audience."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -622,14 +609,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Focus on hand gestures and facial expressions (mie) while seated. · For children: A 'freeze-frame' game based on the mie pose."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on hand gestures and facial expressions (mie) while seated.",
-      "For children: A 'freeze-frame' game based on the mie pose."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -906,6 +889,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9cfbb5804f7bf00e800a7708761ebdcb5f9c64b9819b18a4fb2e57d394678b2a",
+ "input_fingerprint": "775dd6cdfae9c0d9b015fcfb272d500da8d040d60b70e77bfdf80910f67cf2d0",
  "hero_checked": "pass"
 }

@@ -1,8 +1,8 @@
 # Janger dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.55 · 10/10 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.55 · 10/10 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the how-it-is-danced section; the costume & setting section; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the how-it-is-danced section; the costume & setting section; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A Balinese cultural expert and dance practitioner familiar with traditional youth dances and kecak chanting.
@@ -72,13 +72,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Begin with a tableau vivant and welcoming song
-NARRATION: Male group performs an elaborate kecak routine
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore Janger, a 1920s Balinese youth dance blending kecak chants and fluid female movements in a dramatic social performance.
@@ -86,11 +83,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic formation and welcoming song · 13 min
+## Chapter 1 · First steps — the first steps of Janger dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic formation and welcoming song.
-NARRATION: Level: Beginner. 
+NARRATION: Chapter 1 — First steps. Today: the first steps of Janger dance.
+NARRATION: Level: beginner. 
 NARRATION: Your instructor: A Balinese cultural expert and dance practitioner familiar with traditional youth dances and kecak chanting.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -109,25 +106,20 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Begin with a tableau vivant and welcoming song
-NARRATION: Step 2: Male group performs an elaborate kecak routine
-NARRATION: Drill: Practice sitting in two rows of six
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Male dancers sit in two rows of six facing each other
-NARRATION: Step 4: Female group enters singing traditional folk songs
-NARRATION: Drill: Learn simple arm undulations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sing or listen to the welcoming song
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,18 +137,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic formation and welcoming song.
+NARRATION: You can now: the first steps of Janger dance.
 NARRATION: Janger is a social dance performed by youth groups, emphasizing flirtation and community interaction.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Perform male kecak routine and female fluid dance · 13 min
+## Chapter 2 · Building the dance — the building the dance of Janger dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Perform male kecak routine and female fluid dance.
-NARRATION: Level: Intermediate. 
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Janger dance.
+NARRATION: Level: intermediate. 
 NARRATION: Your instructor: A Balinese cultural expert and dance practitioner familiar with traditional youth dances and kecak chanting.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -175,18 +167,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Female group performs slower dance with fluid arm movements
-NARRATION: Step 2: Female dancers form two lines of six
-NARRATION: Drill: Rehearse basic kecak chanting rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Male dancers form a boundary around the playing area
 NARRATION: Kecak routine: Elaborate vocal and movement routine performed by 12 male dancers
 NARRATION: Fluid arm movements: Slower dance by female group emphasizing undulating arm gestures
-NARRATION: Drill: Coordinate fluid arm movements with music
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -195,7 +183,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice formation transitions
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -213,18 +200,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform male kecak routine and female fluid dance.
+NARRATION: You can now: the building the dance of Janger dance.
 NARRATION: I Madé Kredek is noted for claiming the dance originated in Menyali village and for linking the songs to horse drivers in the area.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine dance with dramatic storytelling · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Janger dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine dance with dramatic storytelling.
-NARRATION: Level: Advanced. 
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Janger dance.
+NARRATION: Level: advanced. 
 NARRATION: Your instructor: A Balinese cultural expert and dance practitioner familiar with traditional youth dances and kecak chanting.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -243,17 +230,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Female dancers form two lines of six
-NARRATION: Step 2: Male dancers form a boundary around the playing area
-NARRATION: Drill: Integrate facial expressions and gestures
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Kecak routine: Elaborate vocal and movement routine performed by 12 male dancers
 NARRATION: Fluid arm movements: Slower dance by female group emphasizing undulating arm gestures
-NARRATION: Drill: Perform full dance with drama
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -262,7 +246,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Refine timing and group coordination
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -280,7 +263,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine dance with dramatic storytelling.
+NARRATION: You can now: the dancing it fully of Janger dance.
 NARRATION: Janger is related to Balinese dance traditions and incorporates the kecak chant routine.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

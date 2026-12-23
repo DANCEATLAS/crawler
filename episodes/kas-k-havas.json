@@ -2,7 +2,7 @@
  "slug": "kas-k-havas",
  "name": "Kaşık Havası",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-28T17:50:34Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -187,17 +187,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Grasp a pair of wooden spoons in each hand",
-     "Click spoons together to establish a 2/4 or 4/4 pulse",
-     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -219,16 +217,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Hold wooden spoons properly in each hand and produce clear clicks on count.",
-   "level": "Level 1: The Spoon Grip and Click",
+   "goal": "the first steps of Kaşık Havası",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Hold wooden spoons properly in each hand and produce clear clicks on count..",
-      "Level: Level 1: The Spoon Grip and Click. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Kaşık Havası.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: An experienced folk musician and dance instructor with deep knowledge of Mediterranean wooden spoon techniques and rhythmic phrasing."
      ],
      "on_screen": [
@@ -270,33 +268,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Grasp a pair of wooden spoons in each hand",
-      "Step 2: Click spoons together to establish a 2/4 or 4/4 pulse",
-      "Drill: Grip placement drill for wooden spoons between fingers"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Step in coordination with the spoon clicks and melodic tempo",
-      "Drill: Single hand isolated strikes on whole beats"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -305,8 +302,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Alternating hand clicks in continuous 2/4 meter"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -347,7 +343,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Hold wooden spoons properly in each hand and produce clear clicks on count..",
+      "You can now: the first steps of Kaşık Havası.",
       "The dance is performed as a celebratory social and folk dance tradition across Mediterranean communities, accompanied by vocal folk songs, serving as a display of musical coordination and rhythmic dance skill.",
       "Next: Chapter 2."
      ],
@@ -362,16 +358,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute steady 2/4 and 4/4 patterns matching song tempo.",
-   "level": "Level 2: Rhythmic Pulse and Meter",
+   "goal": "the building the dance of Kaşık Havası",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute steady 2/4 and 4/4 patterns matching song tempo..",
-      "Level: Level 2: Rhythmic Pulse and Meter. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Kaşık Havası.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: An experienced folk musician and dance instructor with deep knowledge of Mediterranean wooden spoon techniques and rhythmic phrasing."
      ],
      "on_screen": [
@@ -413,27 +409,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Grasp a pair of wooden spoons in each hand",
-      "Step 2: Click spoons together to establish a 2/4 or 4/4 pulse",
-      "Drill: Clacking steady 4/4 tempo without losing utensil control"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Step in coordination with the spoon clicks and melodic tempo",
-      "Wooden spoon clicking: Manipulating pairs of wooden spoons in the hands to strike out rhythm in 2/4 or 4/4 meter.",
-      "Drill: Syncopated dynamic accenting on the primary beats"
+      "Wooden spoon clicking: Manipulating pairs of wooden spoons in the hands to strike out rhythm in 2/4 or 4/4 meter."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -450,8 +443,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Shifting between 2/4 and 4/4 rhythmic figures"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -492,7 +484,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute steady 2/4 and 4/4 patterns matching song tempo..",
+      "You can now: the building the dance of Kaşık Havası.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -506,16 +498,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Coordinate sustained spoon clicking with basic stepping to folk melodies.",
-   "level": "Level 3: Music and Movement Integration",
+   "goal": "the dancing it fully of Kaşık Havası",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Coordinate sustained spoon clicking with basic stepping to folk melodies..",
-      "Level: Level 3: Music and Movement Integration. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Kaşık Havası.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: An experienced folk musician and dance instructor with deep knowledge of Mediterranean wooden spoon techniques and rhythmic phrasing."
      ],
      "on_screen": [
@@ -557,26 +549,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Click spoons together to establish a 2/4 or 4/4 pulse",
-      "Step 2: Step in coordination with the spoon clicks and melodic tempo",
-      "Drill: Stepping in place while maintaining 2/4 spoon clicks"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Wooden spoon clicking: Manipulating pairs of wooden spoons in the hands to strike out rhythm in 2/4 or 4/4 meter.",
-      "Drill: Directional stepping aligned with musical phrases of the bağlama and clarinet"
+      "Wooden spoon clicking: Manipulating pairs of wooden spoons in the hands to strike out rhythm in 2/4 or 4/4 meter."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -593,8 +583,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Full sequence integration accompanied by recorded folk song"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -635,7 +624,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Coordinate sustained spoon clicking with basic stepping to folk melodies..",
+      "You can now: the dancing it fully of Kaşık Havası.",
       "Categorized as a folk dance form belonging to Turkish and Greek folk dance traditions, Kaşık Havası preserves an idiophonic percussive dance lineage linking Mediterranean song traditions with wooden spoon instrumentation.",
       "You know the dance. Go and dance it with people."
      ],
@@ -795,7 +784,8 @@
   "the how-it-is-danced section",
   "the costume & setting section",
   "notable figures",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Ka%C5%9F%C4%B1k_Havas%C4%B1",
@@ -804,6 +794,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "80294f71371b37dcb78c03ed17f0e5dd5787ab7098c3ca2d5b29c8f2e57a8983",
+ "input_fingerprint": "936187f4188c9c350702ed5ac8f9709b00c597923f7ebcaf1cfb438e9f95b439",
  "hero_checked": "pass"
 }

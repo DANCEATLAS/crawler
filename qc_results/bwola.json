@@ -1,6 +1,6 @@
 {
  "slug": "bwola",
- "qc_at": "2026-11-07T17:29:31Z",
+ "qc_at": "2026-12-23T03:52:03Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['ceremon']"
+   "detail": "sacred=False cues=['ceremon'] read=None"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "A well-researched and respectful profile. It accurately identifies the cultural significance and the specific challenges regarding traditional materials. The teaching section is sparse due to the lack of documented technical sources, which is handled with appropriate transparency."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": null,
  "reasons": [
   "sections_filled",
   "judge_score=9.3"

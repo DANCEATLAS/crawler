@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "muchongoyo-zimbabwe",
  "name": "Muchongoyo",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "muchongoyo",
  "countries": [
@@ -59,10 +59,6 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "same_dance",
-   "with": "muchongoyo"
-  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -82,6 +78,16 @@
    "notable_figures": "Wilson Kumbula, Enock Porusingazi, Marcia Moyana, and Phillip Kusasa.",
    "regional_variants": "Known as Muchongolo among the Tsonga (Shangani) people.",
    "lineage": "not described in sources"
+  },
+  "teaching": {
+   "basic_steps": [
+    "Mungeneso: Solo introductory movement led by the chikopo.",
+    "Chibhubhubhu: Synchronized, forceful foot-stomping in formation.",
+    "Chigiyo: Individual or duo showcase of unique talents."
+   ],
+   "rhythm": "Sharp, synchronized clapping and drumming.",
+   "formation": "Cow horn formation: six men in front, two drummers in middle, women in rear.",
+   "level_notes": "Requires high physical stamina for forceful stomping."
   },
   "claims": [
    {
@@ -152,6 +158,32 @@
    "reference_recordings": [],
    "sound_description": "Characterized by rhythmic drumming, sharp, synchronized hand-clapping, and whistling used for instruction."
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "Forceful foot-stomping.",
+   "arms_and_hands": "Hand-clapping by women; stick and shield gestures by men.",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Cow horn formation.",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Mungeneso",
+     "description": "Solo introductory act led by the chikopo."
+    },
+    {
+     "name": "Chibhubhubhu",
+     "description": "Synchronized, choreographed stomping sequence."
+    },
+    {
+     "name": "Chigiyo",
+     "description": "Solo or duo performance to display unique talents."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Stomping out of synchronization, which is viewed as an outcast behavior."
+  },
   "episode_brief": {
    "title_hook": "The Stomp of the Ndau",
    "logline": "Discover the high-energy, synchronized world of Muchongoyo, Zimbabwe's signature warrior-derived dance.",
@@ -164,34 +196,83 @@
     "The role of women in supporting and refreshing the dancers.",
     "Modern evolution from war dance to cultural galas."
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Learn the basic rhythm and clapping.",
+     "drills": [
+      "Practice rhythmic hand-clapping in unison.",
+      "Learn the basic foot-stamping pattern."
+     ]
+    }
+   ],
    "visual_motifs": [
     "Feathered headgear",
     "Cow horn formation",
     "Traditional vests and beads"
    ],
+   "instructor_persona": "A knowledgeable Ndau cultural practitioner.",
    "music_cue": "Rhythmic drumming and sharp, synchronized clapping."
   },
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Focus on rhythmic hand-clapping and arm gestures.",
+    "standing_version": "Reduced-intensity stomping with support.",
+    "tempo_and_range": "Reduced tempo.",
+    "counts": "not derivable yet",
+    "avoid": [
+     "High-impact stomping",
+     "Rapid changes in level"
+    ]
+   },
+   "children": {
+    "game_version": "Focus on the synchronized clapping and simple foot-stamping patterns.",
+    "duration_minutes": "10-15 minutes",
+    "counts": "not derivable yet",
+    "avoid": [
+     "Excessive force in stomping"
+    ]
+   },
+   "derived": true
+  },
   "researched_at": "2026-12-18T17:21:39Z",
   "qc_score": 9.5
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ]
  },
- "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Muchongoyo): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
   "gaps": 7,
-  "runtime_min": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/muchongoyo-zimbabwe.json"
  },
- "fingerprint": "972dbc13e4592637",
- "updated": "2026-12-22"
+ "fingerprint": "3c6ce929c8230d7f",
+ "updated": "2026-12-23"
 }

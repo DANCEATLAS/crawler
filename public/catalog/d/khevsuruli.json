@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "khevsuruli",
  "name": "Khevsuruli",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "kazbeguri",
  "countries": [
@@ -145,9 +145,7 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -171,6 +169,12 @@
    "notable_figures": "Iliko Sukhishvili and Nino Ramishvili are credited with popularizing the dance through the Georgian National Ballet.",
    "regional_variants": "Related to other mountain dances like Mtiuluri and the warrior dance Parikaoba.",
    "lineage": "Part of the broader tradition of Georgian folk dance, specifically the mountain-style warrior dances."
+  },
+  "teaching": {
+   "rhythm": "not described in sources",
+   "formation": "Group and pair",
+   "level_notes": "Highly technical; requires intense practice and skill.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -338,6 +342,28 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "not described in sources",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Sword and shield combat",
+     "description": "Vigorous fighting between men and their supporters using traditional weaponry."
+    },
+    {
+     "name": "Veil intervention",
+     "description": "A woman throws her head veil between combatants to force a temporary halt to the fighting."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "advanced",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Veil and the Blade",
    "logline": "Discover the high-stakes mountain dance where a single piece of fabric can stop a sword fight.",
@@ -354,6 +380,7 @@
     "Traditional chokha",
     "Head veils"
    ],
+   "instructor_persona": "A professional Georgian folk dancer with expertise in mountain styles.",
    "music_cue": "Traditional Georgian percussion and string ensemble."
   },
   "connections": [
@@ -371,13 +398,35 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "researched_at": "2026-11-25T20:38:05Z",
   "qc_score": 9.3
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
   "via": {
    "posture": "performance",
    "arms": "performance",
@@ -386,16 +435,66 @@
    "sound": "performance"
   }
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "performances": [
+  {
+   "youtube_id": "_C058dG_KxI",
+   "url": "https://www.youtube.com/watch?v=_C058dG_KxI",
+   "analysed_on": "2026-11-25",
+   "observation": {
+    "setting": "A dance studio with wooden floors, large windows, and a mural on one wall.",
+    "dancers": "4 women, group.",
+    "formation_and_space": "The dancers are arranged in a staggered formation, moving across the floor in a diagonal line.",
+    "posture": "The torso is held upright and tall, with a slight forward lean in some movements. Knees are slightly bent.",
+    "footwork": "The dancers perform quick, intricate steps, including toe taps and small, rapid steps on the balls of the feet. The footwork is precise and rhythmic, matching the music's beat.",
+    "arms_and_hands": "The arms are held in various positions, often extended to the sides or raised above the head. The hands are graceful and expressive.",
+    "hips_and_torso": "The torso remains relatively still, with subtle movements and shifts in weight.",
+    "partnering": "None.",
+    "levels_jumps_turns": "The dancers perform small, controlled jumps and turns, maintaining a consistent level throughout the dance.",
+    "costume_and_props": "The dancers are wearing black, form-fitting outfits, including long-sleeved tops and pants.",
+    "cannot_infer": "The exact nature of the footwork is difficult to determine due to the camera's distance and the speed of the movements.",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "The dancers perform a series of quick, rhythmic steps while extending their arms to the sides."
+     },
+     {
+      "start_s": 10,
+      "end_s": 15,
+      "what": "The dancers execute a series of small, rapid jumps while maintaining their upright posture."
+     },
+     {
+      "start_s": 20,
+      "end_s": 25,
+      "what": "The dancers perform a series of graceful turns, with their arms held in a high, curved position."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 4,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/khevsuruli.json"
  },
- "fingerprint": "6430ac758758c278",
- "updated": "2026-12-22"
+ "fingerprint": "7dd0c1e029cb19ea",
+ "updated": "2026-12-23"
 }

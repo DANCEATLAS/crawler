@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "welsh-stepdance",
  "name": "Welsh stepdance (Clocsio)",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GB"
@@ -74,9 +74,7 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -100,6 +98,18 @@
    "notable_figures": "Notable figures include Gwenyth Thomas, who revived the tradition in Porthmadog; Hywel Wood, a traveller from Parc near Bala; Caradog Pugh hailing from Llanuwchlyn; and Huw Williams, a recent clog-dancing figure. Notable dancing groups include Nantgarw Dancers from the Pontypridd area and Talog Dancers from Carmarthen.",
    "regional_variants": "Steps have their own names, although these can vary by individual and area. Welsh clog dancing is stylistically distinct from English clog dancing, Irish dancing, and Scottish dancing, with new steps and tricks constantly being invented.",
    "lineage": "Subclass of Welsh dance and clog dance. Stylistically distinct from English clog dancing, Irish dancing, and Scottish dancing."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Producing stronger or lighter sounds using the toe, heel, and sides of the clog against each other or objects",
+    "Toby stepping by propelling the feet forward alternatively in a squat position",
+    "Straddle jumping and high leaps into the air",
+    "Stepping and jumping over brooms",
+    "Extinguishing a candle flame using the wooden soles of the shoes"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "Solo, duets, trios, and groups",
+   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -179,6 +189,36 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "producing a variety of stronger or lighter sounds and a mixture of rhythms using both feet, utilizing different regions of the clog which include the toe, heel and sides of the clog against each other or other objects",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "performed on wood and slate; solo, duets, trios, and groups",
+   "partnering": "dancers attempting to out-perform or out-dance each other",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Snuffing out a candle",
+     "description": "Extinguishing a candle flame using the wooden soles of the shoes"
+    },
+    {
+     "name": "Toby stepping",
+     "description": "Kicking legs out or propelling feet forward alternatively in a squat position similarly to Cossack dancing"
+    },
+    {
+     "name": "Straddle jumping",
+     "description": "High leaps into the air with a straddle jump"
+    },
+    {
+     "name": "Broom jumping",
+     "description": "Stepping and leaping over brooms"
+    }
+   ],
+   "levels_and_jumps": "high leaps into the air, straddle jumping, jumping over brooms, squat position for toby stepping",
+   "difficulty": "advanced",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "Clocsio: The Slate-Splitting Clog Dance of Wales",
    "logline": "Explore the athletic, unbroken tradition of Welsh stepdance, from quarry work breaks to national eisteddfod stages.",
@@ -190,12 +230,41 @@
     "The precision trick of extinguishing a candle flame with the wooden clog sole",
     "An eisteddfod group performance featuring broom leaps"
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Produce basic percussive sounds with clog toes and heels",
+     "drills": [
+      "Tap toe against wood or slate",
+      "Tap heel against wood or slate",
+      "Alternate toe and heel sounds"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute rhythmic stepping combinations",
+     "drills": [
+      "Mix stronger and lighter sounds",
+      "Practice individual named steps passed down by observation"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Perform signature theatrical tricks",
+     "drills": [
+      "Toby stepping in a squat position",
+      "Straddle jumps and leaping over brooms",
+      "Extinguishing a candle flame with the shoe sole"
+     ]
+    }
+   ],
    "visual_motifs": [
     "Ash-wood clogs with leather uppers",
     "Grey slate floor plates",
     "Burning candles on the floor",
     "Wooden brooms used for jumping"
    ],
+   "instructor_persona": "A knowledgeable eisteddfod competitor grounded in the emulation-based transmission style of Welsh masters",
    "music_cue": "Traditional Welsh folk tune played on acoustic instruments with crisp percussive clog accents"
   },
   "connections": [
@@ -218,13 +287,43 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "0",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
   "researched_at": "2026-12-20T16:48:05Z",
   "qc_score": 9.55
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
   "via": {
    "posture": "performance",
    "arms": "performance",
@@ -232,16 +331,55 @@
    "sound": "performance"
   }
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "performances": [
+  {
+   "youtube_id": "qIQ-nz4W4ks",
+   "url": "https://www.youtube.com/watch?v=qIQ-nz4W4ks",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "on a stage with dark curtains in the background and musicians seated behind",
+    "dancers": "one female solo dancer in the foreground, with other musicians joining or playing in the background",
+    "formation_and_space": "stationary solo dancer facing forward on stage",
+    "posture": "upright torso, slight knee bend, weight shifting between feet",
+    "footwork": "rapid tapping and striking with clogs creating audible percussion, stepping quickly in place",
+    "arms_and_hands": "arms held relaxed by the sides, moving naturally with the body's rhythm",
+    "hips_and_torso": "torso remains upright with minimal hip movement",
+    "partnering": "none",
+    "levels_jumps_turns": "performed entirely standing with fast footwork and weight changes, no major jumps or turns",
+    "costume_and_props": "striped long-sleeve crop top, yellow skirt, and clogs",
+    "cannot_infer": "exact weight transfer details are obscured by the camera angle and video resolution",
+    "music_heard": {
+     "instruments": [
+      "fiddle"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 4,
+      "end_s": 30,
+      "what": "rapid rhythmic clog dancing with fast tapping of heels and toes in place"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 6,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 8,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/welsh-stepdance.json"
  },
- "fingerprint": "27cffc7c1042b403",
- "updated": "2026-12-22"
+ "fingerprint": "4cf3dab913e500a5",
+ "updated": "2026-12-23"
 }

@@ -2,7 +2,7 @@
  "slug": "petrunino-horo",
  "name": "Petrunino Horo",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-11-22T18:32:04Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -178,17 +178,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Step on count 1 (slow)",
-     "Step on count 2 (quick)",
-     "Count it: 1-2-3-4-5.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -210,16 +208,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Clap and vocalize the 12/16 meter count",
-   "level": "Beginner",
+   "goal": "the first steps of Petrunino Horo",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Clap and vocalize the 12/16 meter count.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Petrunino Horo.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A knowledgeable Balkan ethnochoreologist and rhythm specialist."
      ],
      "on_screen": [
@@ -259,34 +257,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Step on count 1 (slow)",
-      "Step 2: Step on count 2 (quick)",
-      "Drill: Count aloud 'slow, quick, quick, quick, medium' to a steady pulse"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Step on count 3 (quick)",
-      "Step 4: Step on count 4 (quick)",
-      "Drill: Clap on the primary beats of the 12/16 meter"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -336,7 +332,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Clap and vocalize the 12/16 meter count.",
+      "You can now: the first steps of Petrunino Horo.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -350,16 +346,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Step basic footwork matching the exact rhythmic weights",
-   "level": "Intermediate",
+   "goal": "the building the dance of Petrunino Horo",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Step basic footwork matching the exact rhythmic weights.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Petrunino Horo.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A knowledgeable Balkan ethnochoreologist and rhythm specialist."
      ],
      "on_screen": [
@@ -399,25 +395,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Step or lift on count 5 (medium)",
-      "Drill: Weight transfer on the slow count followed by rapid steps on the three quick counts"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Pause/hold stability on the medium count"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -476,7 +470,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Step basic footwork matching the exact rhythmic weights.",
+      "You can now: the building the dance of Petrunino Horo.",
       "Key instructors and preservers who have taught Petrunino horo include David Vinski, Dick Crum, Jaap Leegwater, and Daniela Ivanova-Nyberg.",
       "Next: Chapter 3."
      ],
@@ -491,16 +485,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute full continuous line steps in performance tempo",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Petrunino Horo",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute full continuous line steps in performance tempo.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Petrunino Horo.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: A knowledgeable Balkan ethnochoreologist and rhythm specialist."
      ],
      "on_screen": [
@@ -540,18 +534,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Step on count 4 (quick)",
-      "Step 2: Step or lift on count 5 (medium)",
-      "Drill: Full sequence integration at full speed in chain formation"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -616,7 +609,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute full continuous line steps in performance tempo.",
+      "You can now: the dancing it fully of Petrunino Horo.",
       "Petrunino horo belongs to the Shopluk regional dance tradition of middle-west Bulgaria and is closely related in meter structure to Eleno Mome.",
       "You know the dance. Go and dance it with people."
      ],
@@ -775,7 +768,8 @@
   "the how-it-is-danced section",
   "signature moves",
   "the costume & setting section",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Petrunino_horo",
@@ -784,6 +778,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "17407ddddf9913774258c6a28e586349a982b5d3b25709dd60d68f70ae6aa827",
+ "input_fingerprint": "11cff47751b80d8ba465b02c69d60b85375b8abed13b0123a91b99223909a5cb",
  "hero_checked": "pass"
 }

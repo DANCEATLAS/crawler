@@ -1,6 +1,6 @@
 # Etighi — episode pack
 
-*Status: draft · built 2026-12-22 · judge 8.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 8.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out
 
@@ -74,11 +74,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Introduce basic waist and leg coordination · 13 min
+## Chapter 1 · First steps — the first steps of Etighi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Introduce basic waist and leg coordination.
-NARRATION: Level: Level 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Etighi.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An engaging Nigerian dancer sharing the history and foundational body isolations of Etighi.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -97,7 +97,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Practice isolating hip movements while balancing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -105,7 +104,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Coordinate step shifts with waist movement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -132,7 +130,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce basic waist and leg coordination.
+NARRATION: You can now: the first steps of Etighi.
 NARRATION: The dance serves as a popular social and celebratory form across Nigeria, prominently showcased in contemporary pop music videos and community gatherings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

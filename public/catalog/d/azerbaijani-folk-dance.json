@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "azerbaijani-folk-dance",
  "name": "Azerbaijani folk dance",
- "state": "story_ready_teaching_withheld",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AZ"
@@ -129,16 +129,28 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "same_dance",
-   "with": "asma-kasma"
-  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-15T18:01:03Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "fyKAk8A8wxk",
+    "title": "Azerbaijani Folk Dance classes in NYC",
+    "channel": "Elya Os",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "7WRJt0byxyw",
+    "title": "Azerbaijani Dance Tutorial – Part 6 | Learn Azerbaijani Folk Dance",
+    "channel": "Anisdance studio",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "iranian-dance"
   ]
@@ -153,6 +165,17 @@
    "notable_figures": "Key figures include choreographers and dancers Alibaba Abdullayev, Amina Dilbazi, Rosa Jalilova, Afaq Melikova, and composer Uzeyir Hajibeyov, who systematically processed traditional dance melodies.",
    "regional_variants": "Regional dances include Abayi and Agir Karadaghi (from Shaki and Zaqatala), Asta Karabagi (from Karabakh), Qazakhi (from Qazakh District), and various forms of Yally such as Kochari and Sharur.",
    "lineage": "Rooted in ancient Caucasian folk traditions and ritual celebrations, developing through court ensembles into contemporary stage and community practices."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Synchronous step-touch and walking steps in circle formations",
+    "Upright stepping with arm extensions",
+    "Toe-raises and knee-drops for male physical displays",
+    "Hand articulation and wrist rotations for female upper body expression"
+   ],
+   "rhythm": "6/8 and 3/4 meters",
+   "formation": "Circles, lines, or solo/couple arrangements",
+   "level_notes": "Beginners start with basic group Yally circle steps focusing on hand holds and steady meter before advancing to intricate hand movements and rapid footwork."
   },
   "claims": [
    {
@@ -285,6 +308,28 @@
    "reference_recordings": [],
    "sound_description": "Characterized by quick tempos and traditional eastern melodies driven by the reedy tone of the balaban and the punchy accents of nagara drums."
   },
+  "movement_profile": {
+   "posture": "Upright posture with proud head carriage for men; graceful, fluid upper body posture for women",
+   "footwork": "Men's footwork features rising onto the toes and dropping to the knees; group circle steps involve synchronized walking and running",
+   "arms_and_hands": "Women's arms and hands use complex, graceful movements, wrist rotations, and handkerchief holds; group dancers hold hands or shoulders",
+   "hips_and_torso": "Controlled torso with expressive upper body movement and facial expressions",
+   "formation_and_space": "Concentric circles, lines, triangles, and solo/couple staging",
+   "partnering": "Group connection via hand-holds or shoulder-holds; couple dances featuring graceful courtship and respectful distance",
+   "tempo_feel": "Gradual acceleration from slow, flowing intros to rapid, energetic conclusions",
+   "signature_moves": [
+    {
+     "name": "Yally circle hold",
+     "description": "Participants hold hands or shoulders in a large ring, synchronously raising and lowering arms while stepping."
+    },
+    {
+     "name": "Toe and knee drop",
+     "description": "Male dancers rise onto their toes with agility and swiftly drop down to their knees."
+    }
+   ],
+   "levels_and_jumps": "Includes jumps in wedding dances like Asma Kasma and floor-level knee drops in men's dances",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "Rhythms of Fire: The Living Tradition of Azerbaijani Folk Dance",
    "logline": "Explore how prehistoric rock carvings and wedding rituals shaped the energetic steps and expressive upper-body language of Azerbaijani folk dance.",
@@ -295,11 +340,41 @@
     "Highlight of male athletic footwork including toe-stands and knee drops",
     "Performance excerpt of a wedding procession dance accompanied by balaban and nagara"
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic Yally circle formation step and grip",
+     "drills": [
+      "Hand-in-hand posture and alignment check",
+      "Basic side-step in 6/8 meter",
+      "Synchronized arm raise and lower drill"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute female wrist articulation and male upright posture",
+     "drills": [
+      "Wrist rotation and finger articulation exercises",
+      "Controlled posture walking with head held high",
+      "Gradual tempo acceleration drill"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Combine spatial geometric patterns with rapid footwork",
+     "drills": [
+      "Triangle and circle transition footwork",
+      "Stamina building for accelerating Lezginka rhythms",
+      "Expressive facial framing during partnered interaction"
+     ]
+    }
+   ],
    "visual_motifs": [
     "Intricate metallic embroidered national costumes",
     "Linked hands forming unbroken community circles",
     "Traditional balaban and nagara instruments"
    ],
+   "instructor_persona": "An experienced Azerbaijani folk dance exponent who emphasizes cultural history, posture, and communal joy.",
    "music_cue": "Opening with a slow lyrical balaban intro that builds into a fast 6/8 nagara-driven rhythm."
   },
   "connections": [
@@ -317,29 +392,266 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform hand and arm articulation exercises, wrist rotations, and upper body framing while seated.",
+    "standing_version": "Executed with wall or chair support for balance, focusing on gentle stepping without jumps or rapid floor drops.",
+    "tempo_and_range": "Reduced tempo with limited range of arm motion and elimination of fast running steps.",
+    "counts": "Counted in steady 4/4 or slow 6/8 time.",
+    "avoid": [
+     "balance challenges",
+     "knee drops",
+     "rapid spins",
+     "jumps"
+    ]
+   },
+   "children": {
+    "game_version": "A community circle game mimicking animal movements like gazelles or growing violet flowers in rhythm with music.",
+    "duration_minutes": "3",
+    "counts": "Simplified 4-count or 6-count walking patterns.",
+    "avoid": [
+     "complex floor work",
+     "rapid acceleration",
+     "heavy physical exertion"
+    ]
+   },
+   "derived": true
+  },
   "researched_at": "2026-11-16T20:50:39Z",
   "qc_score": 9.5
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 15,
+  "of": 15,
   "via": {
    "footwork_counts": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Asma kasma): the story is told, the dance is not taught under any of its entries.",
+ "lessons": [
+  {
+   "youtube_id": "7WRJt0byxyw",
+   "url": "https://www.youtube.com/watch?v=7WRJt0byxyw",
+   "title": "Azerbaijani Dance Tutorial – Part 6 | Learn Azerbaijani Folk Dance",
+   "channel": "Anisdance studio",
+   "analysed_on": "2026-12-03",
+   "level": "beginner",
+   "language": "Azerbaijani",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction and overview of the lesson on the suzmeh move"
+    },
+    {
+     "t": "0:22",
+     "seconds": 22,
+     "segment": "breakdown",
+     "note": "Demonstration and counting of foot movements"
+    },
+    {
+     "t": "0:35",
+     "seconds": 35,
+     "segment": "breakdown",
+     "note": "Explanation of arm movements with storytelling analogy"
+    },
+    {
+     "t": "1:26",
+     "seconds": 86,
+     "segment": "layering",
+     "note": "Combining arm and leg movements"
+    },
+    {
+     "t": "1:48",
+     "seconds": 108,
+     "segment": "music_practice",
+     "note": "Practicing the movement with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Suzmeh leg movement",
+     "counts": "1-2-3-4",
+     "description": "Step right, step left, step right, step left in place, traveling or turning slightly; Arms relaxed by sides",
+     "t": "0:25",
+     "seconds": 25
+    },
+    {
+     "name": "Suzmeh full movement to the right",
+     "counts": "1-2",
+     "description": "Step right and left; Right hand in front of chest palm up, left arm extended; then right arm raised and bent in front of face, left hand extended side",
+     "t": "1:29",
+     "seconds": 89
+    }
+   ],
+   "cues": [
+    "Repeat after me",
+    "one two"
+   ],
+   "images": [
+    "For instance, when we want to grasp an object, we open our hands",
+    "Elə bil küsübsünüz (as if you are sulking)"
+   ],
+   "common_mistakes": [
+    "Make sure your right hand is resting against your face, as if you are sulking."
+   ],
+   "teacher_style": "The teacher breaks down complex hand and arm movements step-by-step and demonstrates them from different angles. She connects technique directly to storytelling imagery before combining footwork and upper body.",
+   "distinctive_method": "Uses narrative emotional cues like 'making a request' and 'sulking' to guide hand positioning and facial expression.",
+   "what_works": [
+    "Clear separation of footwork and arm movements before combining them",
+    "Visual storytelling cues for hand positions"
+   ],
+   "what_hinders": [
+    "Rapid transition between explanation and execution"
+   ],
+   "evidence": [
+    {
+     "start_s": 24,
+     "end_s": 34,
+     "topic": "movement",
+     "observation": "Teacher demonstrates footwork facing away from the camera, then turns back to front",
+     "viewpoint": "back and front, unknown",
+     "cannot_infer": "exact weight distribution in soft shoes",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 37,
+     "end_s": 61,
+     "topic": "teaching",
+     "observation": "Teacher explains arm positioning and wrist movements with verbal narrative",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "subtle finger tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 129,
+     "end_s": 147,
+     "topic": "movement",
+     "observation": "Teacher combines arm and leg movements while turning around",
+     "viewpoint": "front and back, unknown",
+     "cannot_infer": "balance mechanics during turn",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.67,
+    "from_s": 2,
+    "to_s": 482,
+    "asked_on": "2026-12-04",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "fyKAk8A8wxk",
+   "url": "https://www.youtube.com/watch?v=fyKAk8A8wxk",
+   "title": "Azerbaijani Folk Dance classes in NYC",
+   "channel": "Elya Os",
+   "analysed_on": "2026-12-02",
+   "level": "mixed",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Class opening and title cards introducing Azerbaijani folk dance"
+    }
+   ],
+   "teacher_style": "The teacher leads the class through energetic steps, demonstrating footwork and arm movements alongside the students. He maintains an enthusiastic and encouraging presence throughout the studio session.",
+   "what_works": [
+    "Clear demonstration by the instructor in front of the mirror"
+   ],
+   "what_hinders": [
+    "Lack of verbal breakdown or counts"
+   ],
+   "evidence": [
+    {
+     "start_s": 3,
+     "end_s": 12,
+     "topic": "movement",
+     "observation": "Instructor and students practicing leg raises and stepping movements facing mirrors",
+     "viewpoint": "front and mirror view, unknown if mirrored",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "VlSeUtRN6g4",
+   "url": "https://www.youtube.com/watch?v=VlSeUtRN6g4",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "stage, public performance",
+    "dancers": "5 women, group",
+    "formation_and_space": "initially a line, then a circle, then a line, then a formation with one dancer in front and four behind",
+    "posture": "upright, torso held straight, knees slightly bent",
+    "footwork": "small, quick steps, often on the balls of the feet; the feet are mostly obscured by the long skirts",
+    "arms_and_hands": "arms are held high, often in a curved position above the head, with hands making delicate, fluid, and expressive movements",
+    "hips_and_torso": "torso is mostly still, with subtle, graceful movements of the upper body and arms",
+    "partnering": "none",
+    "levels_jumps_turns": "dancers perform small, quick turns and occasionally drop to their knees",
+    "costume_and_props": "long, flowing, red and gold traditional-style dresses with headscarves",
+    "cannot_infer": "the long skirts obscure the precise footwork and weight transfer",
+    "music_heard": {
+     "instruments": [
+      "zurna",
+      "dhol"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 19,
+      "end_s": 24,
+      "what": "dancers in a circle, arms raised, performing small, quick steps while rotating"
+     },
+     {
+      "start_s": 234,
+      "end_s": 240,
+      "what": "four dancers kneel in a semi-circle while one dancer performs a solo in the center"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
   "gaps": 3,
-  "runtime_min": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/azerbaijani-folk-dance.json"
  },
- "fingerprint": "529d0e1ae96db619",
- "updated": "2026-12-22"
+ "fingerprint": "701f99fe2c853698",
+ "updated": "2026-12-23"
 }

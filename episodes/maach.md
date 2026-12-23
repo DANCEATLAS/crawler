@@ -1,8 +1,8 @@
 # Maach — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.45 · 17/17 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.45 · 17/17 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; signature moves; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; signature moves; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned Maach performer skilled in singing, acting, and traditional storytelling
@@ -76,13 +76,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Begin seated or standing on the raised stage (manch)
-NARRATION: Perform opening bhishti rag vocalization
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore Maach, a Malwa folk theatre where male singers and dancers perform epic tales through song and color until dawn.
@@ -90,11 +87,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn the opening bhishti rag and basic dance overture · 13 min
+## Chapter 1 · First steps — the first steps of Maach · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn the opening bhishti rag and basic dance overture.
-NARRATION: Level: Beginner. 
+NARRATION: Chapter 1 — First steps. Today: the first steps of Maach.
+NARRATION: Level: beginner. 
 NARRATION: Your instructor: A seasoned Maach performer skilled in singing, acting, and traditional storytelling
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -113,34 +110,27 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Begin seated or standing on the raised stage (manch)
-NARRATION: Step 2: Perform opening bhishti rag vocalization
-NARRATION: Drill: Vocal exercises for bhishti rag
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute preliminary dances as an overture
-NARRATION: Step 4: Engage in sung dialogue with minimal spoken lines
-NARRATION: Drill: Simple hand and foot movements on stage
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Understanding the role of singing in Maach
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated singing and hand gestures to reduce physical strain · For children: Shortened storytelling with simple call-and-response songs
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated singing and hand gestures to reduce physical strain · For children: Shortened storytelling with simple call-and-response songs (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -151,18 +141,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the opening bhishti rag and basic dance overture.
+NARRATION: You can now: the first steps of Maach.
 NARRATION: Originally associated with the Holi festival, Maach is now performed on various occasions in the Malwa region.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Perform character dances and sing narrative songs · 13 min
+## Chapter 2 · Building the dance — the building the dance of Maach · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Perform character dances and sing narrative songs.
-NARRATION: Level: Intermediate. 
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Maach.
+NARRATION: Level: intermediate. 
 NARRATION: Your instructor: A seasoned Maach performer skilled in singing, acting, and traditional storytelling
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -181,14 +171,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Perform character dances culminating in colorful powder finale
-NARRATION: Drill: Role-playing male and female characters
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Singing seasonal ragas with emotion
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: signature moves
@@ -197,16 +185,13 @@ NEEDS: signature moves
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Group coordination on the manch
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated singing and hand gestures to reduce physical strain · For children: Shortened storytelling with simple call-and-response songs
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated singing and hand gestures to reduce physical strain · For children: Shortened storytelling with simple call-and-response songs (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -217,18 +202,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform character dances and sing narrative songs.
+NARRATION: You can now: the building the dance of Maach.
 NARRATION: Gopalji Guru is noted as an important figure who introduced Maach to Madhya Pradesh and authored several Maach plays.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Master humor roles and the colorful climax dance · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Maach · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Master humor roles and the colorful climax dance.
-NARRATION: Level: Advanced. 
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Maach.
+NARRATION: Level: advanced. 
 NARRATION: Your instructor: A seasoned Maach performer skilled in singing, acting, and traditional storytelling
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -247,15 +232,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Engage in sung dialogue with minimal spoken lines
-NARRATION: Step 2: Perform character dances culminating in colorful powder finale
-NARRATION: Drill: Impersonating shemarkhan and clown roles
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Timing dance with colored powder effects
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: signature moves
@@ -264,16 +246,13 @@ NEEDS: signature moves
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sustaining performance through night
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated singing and hand gestures to reduce physical strain · For children: Shortened storytelling with simple call-and-response songs
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated singing and hand gestures to reduce physical strain · For children: Shortened storytelling with simple call-and-response songs (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -284,7 +263,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master humor roles and the colorful climax dance.
+NARRATION: You can now: the dancing it fully of Maach.
 NARRATION: Maach descends from the Khyal theatre form of Rajasthan and possibly from Turra Kalagi troupes linked to Maratha military movements.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

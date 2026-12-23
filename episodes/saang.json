@@ -2,7 +2,7 @@
  "slug": "saang",
  "name": "Saang",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-15T04:01:58Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -192,17 +192,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Googa Dhamoda opening dance movement",
-     "Theatrical spatial walking in circular performance area",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -224,16 +222,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master arena spatial awareness and basic expressive vocal projection",
-   "level": "Beginner",
+   "goal": "the first steps of Saang",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master arena spatial awareness and basic expressive vocal projection.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Saang.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: An authoritative yet engaging traditional folk artist deep in the Haryanvi oral theatre tradition."
      ],
      "on_screen": [
@@ -277,33 +275,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Googa Dhamoda opening dance movement",
-      "Step 2: Theatrical spatial walking in circular performance area",
-      "Drill: Practice 360-degree dramatic positioning on an open floor"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Improvised facial and gesture mimicry (naqal)",
-      "Drill: Recite simple poetic lines while maintaining continuous eye contact around a circle"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -353,7 +350,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master arena spatial awareness and basic expressive vocal projection.",
+      "You can now: the first steps of Saang.",
       "Saang is performed during community festivals such as Holi, seasonal celebrations, and folk theatre gatherings.",
       "Next: Chapter 2."
      ],
@@ -421,24 +418,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Googa Dhamoda opening dance movement",
-      "Step 2: Theatrical spatial walking in circular performance area"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Improvised facial and gesture mimicry (naqal)",
       "Googa Dhamoda: Traditional dance form executed at the start of the Saang performance"
      ],
      "on_screen": [
@@ -565,17 +561,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Theatrical spatial walking in circular performance area",
-      "Step 2: Improvised facial and gesture mimicry (naqal)"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -832,7 +828,8 @@
   "meter",
   "a verified recording to listen to",
   "the hero video's vision check",
-  "licensed images (3 needed)"
+  "licensed images (3 needed)",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Saang",
@@ -842,6 +839,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "c2ec2414983ee84a14579c09349c655fe5c0bba2eba4fc02f791baaee2cd450c",
+ "input_fingerprint": "d9492c4a8f871269f154a48aab79dd60493b3971daaf381bbb361c8136e0505f",
  "hero_checked": "fail"
 }

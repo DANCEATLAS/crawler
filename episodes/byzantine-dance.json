@@ -2,7 +2,7 @@
  "slug": "byzantine-dance",
  "name": "Byzantine dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-14T16:19:13Z",
  "qc_score": 8.95,
  "status": "draft",
@@ -186,17 +186,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Form a circle with men and women separated",
-     "Raise hands high or wave them side to side",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -218,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Form and maintain circle formation with basic hand gestures",
-   "level": "Beginner",
+   "goal": "the first steps of Byzantine dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Form and maintain circle formation with basic hand gestures.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Byzantine dance.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A historian-dancer specializing in Byzantine culture, knowledgeable in both ancient texts and modern Greek dance traditions"
      ],
      "on_screen": [
@@ -270,34 +268,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a circle with men and women separated",
-      "Step 2: Raise hands high or wave them side to side",
-      "Drill: Practice walking in a circle maintaining equal spacing"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Hold cymbals or kerchiefs if available",
-      "Step 4: Follow the leader who initiates the song",
-      "Drill: Raise and wave hands in time with simple rhythm"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -306,8 +302,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Follow leader’s call and repeat simple song phrases"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -348,7 +343,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Form and maintain circle formation with basic hand gestures.",
+      "You can now: the first steps of Byzantine dance.",
       "Byzantine dance was performed at religious festivals like Easter and Christmas (sometimes inside churches), weddings, banquets, taverns, and public celebrations such as the return of victorious armies.",
       "Next: Chapter 2."
      ],
@@ -363,16 +358,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Incorporate kerchief or cymbal use and coordinated footwork",
-   "level": "Intermediate",
+   "goal": "the building the dance of Byzantine dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Incorporate kerchief or cymbal use and coordinated footwork.",
-      "Level: Intermediate. Difficulty of the dance overall: beginner.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Byzantine dance.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
       "Your instructor: A historian-dancer specializing in Byzantine culture, knowledgeable in both ancient texts and modern Greek dance traditions"
      ],
      "on_screen": [
@@ -415,28 +410,25 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Sing or repeat verses in unison or refrain",
-      "Step 2: Maintain the circle formation throughout",
-      "Drill: Hold and wave kerchiefs or cymbals while maintaining circle"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: At the end, face the dancer opposite you",
       "Circle formation: Dancers form a circle holding hands or with hands free, maintaining the shape.",
-      "Hand wave: Waving hands left and right to emphasize movement.",
-      "Drill: Practice basic footwork emphasizing agility"
+      "Hand wave: Waving hands left and right to emphasize movement."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -453,8 +445,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Sing in unison and respond to leader’s cues"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -495,7 +486,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Incorporate kerchief or cymbal use and coordinated footwork.",
+      "You can now: the building the dance of Byzantine dance.",
       "Emperor Constantine Porphyrogenitus authored the Book of Ceremonies detailing court dances.",
       "Next: Chapter 3."
      ],
@@ -510,16 +501,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Perform a full dance sequence including facing partner movements",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Byzantine dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Perform a full dance sequence including facing partner movements.",
-      "Level: Advanced. Difficulty of the dance overall: beginner.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Byzantine dance.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
       "Your instructor: A historian-dancer specializing in Byzantine culture, knowledgeable in both ancient texts and modern Greek dance traditions"
      ],
      "on_screen": [
@@ -562,26 +553,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Maintain the circle formation throughout",
-      "Step 2: At the end, face the dancer opposite you",
-      "Drill: Transition from circle to facing partner formation"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Kerchief or cymbal play: Using kerchiefs or cymbals in hands to accentuate rhythm.",
-      "Drill: Coordinate hand and foot movements with group"
+      "Kerchief or cymbal play: Using kerchiefs or cymbals in hands to accentuate rhythm."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -598,8 +587,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Improvise simple verses within traditional style"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -640,7 +628,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform a full dance sequence including facing partner movements.",
+      "You can now: the dancing it fully of Byzantine dance.",
       "Byzantine dance is a direct descendant of ancient Greek dance traditions, transformed by Christian reinterpretation during the Byzantine Empire.",
       "You know the dance. Go and dance it with people."
      ],
@@ -807,7 +795,8 @@
   "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
-  "the how-it-is-danced section"
+  "the how-it-is-danced section",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Byzantine_dance",
@@ -818,6 +807,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "e2b2ba595828f55708e2380190aaef414eb334d9086a647878dbc7dd5e20a57c",
+ "input_fingerprint": "092e2812cb43382f04dd519a91c3a7178238afec61de2ff7b6faf4c9a7f243cd",
  "hero_checked": "fail"
 }

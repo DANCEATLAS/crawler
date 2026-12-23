@@ -1,8 +1,8 @@
 # Malay gamelan — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A senior cultural guardian or 'Adiguru' who emphasizes the spiritual and courtly discipline of the dance.
@@ -78,13 +78,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Controlled walking with slight knee flexion
-NARRATION: Synchronized head movements following the gong strikes
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover the journey of a royal dance tradition from the private halls of 19th-century palaces to its modern revival as a national treasure.
@@ -92,10 +89,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic courtly posture · 13 min
+## Chapter 1 · First steps — the first steps of Malay gamelan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic courtly posture.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Malay gamelan.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: A senior cultural guardian or 'Adiguru' who emphasizes the spiritual and courtly discipline of the dance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -118,24 +115,20 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Controlled walking with slight knee flexion
-NARRATION: Step 2: Synchronized head movements following the gong strikes
-NARRATION: Drill: Standing with slight knee bend and upright spine
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Prop manipulation (fans or scarves) for specific repertoire pieces
-NARRATION: Drill: Slow, controlled walking to the beat of the gong
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic hand placement at waist level
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +136,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive or jerky movements; maintain the 'halus' (refined) court aesthetic
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the upper body and hand gestures while seated in a sturdy chair. · For children: A 'follow the leader' game where children mimic the 'bird' movements of the Timang Burung dance.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the upper body and hand gestures while seated in a sturdy chair. · For children: A 'follow the leader' game where children mimic the 'bird' movements of the Timang Burung dance. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -155,7 +146,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic courtly posture.
+NARRATION: You can now: the first steps of Malay gamelan.
 NARRATION: Historically, Malay gamelan was a private court entertainment performed for royal weddings, receptions, and installations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -188,14 +179,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Controlled walking with slight knee flexion
-NARRATION: Step 2: Synchronized head movements following the gong strikes
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Prop manipulation (fans or scarves) for specific repertoire pieces
 NARRATION: Timang Burung: A central dance piece involving movements mimicking or themed around a bird
 NARRATION: Topeng: A masked dance piece within the repertoire
 ON SCREEN: Instructor front and back view; slow, then half tempo
@@ -213,9 +202,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive or jerky movements; maintain the 'halus' (refined) court aesthetic
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the upper body and hand gestures while seated in a sturdy chair. · For children: A 'follow the leader' game where children mimic the 'bird' movements of the Timang Burung dance.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the upper body and hand gestures while seated in a sturdy chair. · For children: A 'follow the leader' game where children mimic the 'bird' movements of the Timang Burung dance. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -258,11 +245,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Synchronized head movements following the gong strikes
-NARRATION: Step 2: Prop manipulation (fans or scarves) for specific repertoire pieces
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Timang Burung: A central dance piece involving movements mimicking or themed around a bird
@@ -282,9 +268,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive or jerky movements; maintain the 'halus' (refined) court aesthetic
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the upper body and hand gestures while seated in a sturdy chair. · For children: A 'follow the leader' game where children mimic the 'bird' movements of the Timang Burung dance.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the upper body and hand gestures while seated in a sturdy chair. · For children: A 'follow the leader' game where children mimic the 'bird' movements of the Timang Burung dance. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .

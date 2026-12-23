@@ -1,11 +1,11 @@
 # Nora (Menora) — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-23 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A respected Nora master from a Southern Thai village, emphasizing both physical discipline and spiritual gratitude.
+**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 **Say it:** Nora (Menora), menora, manora, nora chatri
 
 ## Episode 1 · Meet Nora (Menora) · 8 min

@@ -2,7 +2,7 @@
  "slug": "floss",
  "name": "Floss",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-17T20:37:21Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -179,17 +179,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Clench fists.",
-     "Swing arms from back to front on alternating sides.",
-     "Count it: 1-and-2-3-and-4-5-and-6-7-and-8.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -211,16 +209,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the arm swing motion.",
-   "level": "Beginner",
+   "goal": "the first steps of Floss",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the arm swing motion..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Floss.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: An energetic digital culture historian."
      ],
      "on_screen": [
@@ -264,34 +262,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Clench fists.",
-      "Step 2: Swing arms from back to front on alternating sides.",
-      "Drill: Practice clenching fists."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-and-2-3-and-4-5-and-6-7-and-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Perform two swings in front of the body.",
-      "Step 4: Perform one swing behind the body.",
-      "Drill: Swing arms side to side without hip movement."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-and-2-3-and-4-5-and-6-7-and-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -317,14 +313,10 @@
       "Teachers of this dance warn against: stopping when losing the rhythm"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm swings while seated, focusing on shoulder range of motion. · For children: The 'Floss-Off' challenge: who can keep the rhythm longest."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm swings while seated, focusing on shoulder range of motion.",
-      "For children: The 'Floss-Off' challenge: who can keep the rhythm longest."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -346,7 +338,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the arm swing motion..",
+      "You can now: the first steps of Floss.",
       "The dance is performed as a social media trend, a video game emote, and in television performances.",
       "Next: Chapter 2."
      ],
@@ -361,16 +353,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Integrate hip movement.",
-   "level": "Intermediate",
+   "goal": "the building the dance of Floss",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Integrate hip movement..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Floss.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: An energetic digital culture historian."
      ],
      "on_screen": [
@@ -414,25 +406,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Coordinate with counter-hip movements.",
-      "Drill: Add counter-hip swings to the arm motion."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-and-2-3-and-4-5-and-6-7-and-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "The Floss: Two swings in front of the body, one swing behind the body.",
-      "Drill: Practice the 2-front, 1-back rhythm."
+      "The Floss: Two swings in front of the body, one swing behind the body."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -466,14 +457,10 @@
       "Teachers of this dance warn against: stopping when losing the rhythm"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm swings while seated, focusing on shoulder range of motion. · For children: The 'Floss-Off' challenge: who can keep the rhythm longest."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm swings while seated, focusing on shoulder range of motion.",
-      "For children: The 'Floss-Off' challenge: who can keep the rhythm longest."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -495,7 +482,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Integrate hip movement..",
+      "You can now: the building the dance of Floss.",
       "Russell Horning (the 'backpack kid'), Justin Stewart, and Andrew Scites.",
       "Next: Chapter 3."
      ],
@@ -563,17 +550,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Perform one swing behind the body.",
-      "Step 2: Coordinate with counter-hip movements."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-and-2-3-and-4-5-and-6-7-and-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -614,14 +601,10 @@
       "Teachers of this dance warn against: stopping when losing the rhythm"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm swings while seated, focusing on shoulder range of motion. · For children: The 'Floss-Off' challenge: who can keep the rhythm longest."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm swings while seated, focusing on shoulder range of motion.",
-      "For children: The 'Floss-Off' challenge: who can keep the rhythm longest."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -833,7 +816,8 @@
   "the music & instruments section",
   "the costume & setting section",
   "lineage",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Floss_(dance)",
@@ -846,6 +830,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "1ac08718768b62e7ad449fbf3fae6a75001382885a18bd61783ed1492ef0eac0",
+ "input_fingerprint": "d2f1672c31a34d29bfd0f4ca0511dbc476b6253eee895af5e2e024a943f64568",
  "hero_checked": null
 }

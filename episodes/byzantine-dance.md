@@ -1,8 +1,8 @@
 # Byzantine dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 8.95 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 8.95 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A historian-dancer specializing in Byzantine culture, knowledgeable in both ancient texts and modern Greek dance traditions
@@ -75,13 +75,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Form a circle with men and women separated
-NARRATION: Raise hands high or wave them side to side
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore how Byzantine dance blended ancient Greek traditions with Christian ritual and imperial ceremony in Constantinople.
@@ -89,11 +86,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Form and maintain circle formation with basic hand gestures · 13 min
+## Chapter 1 · First steps — the first steps of Byzantine dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Form and maintain circle formation with basic hand gestures.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Byzantine dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A historian-dancer specializing in Byzantine culture, knowledgeable in both ancient texts and modern Greek dance traditions
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -113,25 +110,20 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form a circle with men and women separated
-NARRATION: Step 2: Raise hands high or wave them side to side
-NARRATION: Drill: Practice walking in a circle maintaining equal spacing
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Hold cymbals or kerchiefs if available
-NARRATION: Step 4: Follow the leader who initiates the song
-NARRATION: Drill: Raise and wave hands in time with simple rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Follow leader’s call and repeat simple song phrases
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -149,18 +141,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Form and maintain circle formation with basic hand gestures.
+NARRATION: You can now: the first steps of Byzantine dance.
 NARRATION: Byzantine dance was performed at religious festivals like Easter and Christmas (sometimes inside churches), weddings, banquets, taverns, and public celebrations such as the return of victorious armies.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate kerchief or cymbal use and coordinated footwork · 13 min
+## Chapter 2 · Building the dance — the building the dance of Byzantine dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate kerchief or cymbal use and coordinated footwork.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Byzantine dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A historian-dancer specializing in Byzantine culture, knowledgeable in both ancient texts and modern Greek dance traditions
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -180,18 +172,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Sing or repeat verses in unison or refrain
-NARRATION: Step 2: Maintain the circle formation throughout
-NARRATION: Drill: Hold and wave kerchiefs or cymbals while maintaining circle
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: At the end, face the dancer opposite you
 NARRATION: Circle formation: Dancers form a circle holding hands or with hands free, maintaining the shape.
 NARRATION: Hand wave: Waving hands left and right to emphasize movement.
-NARRATION: Drill: Practice basic footwork emphasizing agility
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -200,7 +188,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sing in unison and respond to leader’s cues
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,18 +205,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate kerchief or cymbal use and coordinated footwork.
+NARRATION: You can now: the building the dance of Byzantine dance.
 NARRATION: Emperor Constantine Porphyrogenitus authored the Book of Ceremonies detailing court dances.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform a full dance sequence including facing partner movements · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Byzantine dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform a full dance sequence including facing partner movements.
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Byzantine dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A historian-dancer specializing in Byzantine culture, knowledgeable in both ancient texts and modern Greek dance traditions
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -249,16 +236,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Maintain the circle formation throughout
-NARRATION: Step 2: At the end, face the dancer opposite you
-NARRATION: Drill: Transition from circle to facing partner formation
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Kerchief or cymbal play: Using kerchiefs or cymbals in hands to accentuate rhythm.
-NARRATION: Drill: Coordinate hand and foot movements with group
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -267,7 +251,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Improvise simple verses within traditional style
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -285,7 +268,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform a full dance sequence including facing partner movements.
+NARRATION: You can now: the dancing it fully of Byzantine dance.
 NARRATION: Byzantine dance is a direct descendant of ancient Greek dance traditions, transformed by Christian reinterpretation during the Byzantine Empire.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

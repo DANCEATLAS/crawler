@@ -2,7 +2,7 @@
  "slug": "tipri-dance",
  "name": "Tipri dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:30Z",
  "researched_at": "2026-11-11T17:59:45Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -187,17 +187,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Striking own sticks together",
-     "Striking sticks with a partner",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -219,16 +217,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn basic stick striking rhythm",
-   "level": "Beginner",
+   "goal": "the first steps of Tipri dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn basic stick striking rhythm.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Tipri dance.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A local cultural historian or practitioner from Patiala."
      ],
      "on_screen": [
@@ -270,32 +268,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Striking own sticks together",
-      "Step 2: Striking sticks with a partner",
-      "Drill: Tap sticks together in 4/4 time"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Weaving ropes while moving in a circle"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -346,7 +344,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn basic stick striking rhythm.",
+      "You can now: the first steps of Tipri dance.",
       "Tipri is performed during the Bavan Dvadasi festival, a local event in Patiala and Ambala districts held during the lunar month of Bhadra to celebrate the victory of Lord Vishnu.",
       "Next: Chapter 2."
      ],
@@ -412,24 +410,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Striking own sticks together",
-      "Step 2: Striking sticks with a partner"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Weaving ropes while moving in a circle",
       "Rope weaving: Dancers hold ropes tied to a central pole and weave them while dancing.",
       "Stick striking: Striking own sticks or partner's sticks to create rhythm."
      ],
@@ -555,17 +552,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Striking sticks with a partner",
-      "Step 2: Weaving ropes while moving in a circle"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -778,6 +775,7 @@
   "licensed reference footage",
   "notable figures",
   "lineage",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -787,6 +785,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "0810a4a15d63aa676e9c73405c1fd0f1b7eb26239a272d35554d89a790b8e78c",
+ "input_fingerprint": "b057558aa1ac1bd2898b1fdcf705ad52385139f0c3c22ff038bc151343404726",
  "hero_checked": "pass"
 }

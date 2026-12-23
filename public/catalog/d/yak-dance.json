@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "yak-dance",
  "name": "Yak dance",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -37,6 +37,13 @@
     "role": "hero",
     "title": "Beautiful Yak Dance & Song | LEH LADAKH | Tserkarmo monastery",
     "channel": "Ladakh videos",
+    "hd": true
+   },
+   {
+    "youtube_id": "MWCpoL2siJs",
+    "role": "rendition",
+    "title": "YAK Dance Tutorials - GOKU Tutorial Electro Dance Concepts | YAK FILMS",
+    "channel": "YAKfilms",
     "hd": true
    },
    {
@@ -80,9 +87,7 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -100,6 +105,12 @@
    "notable_figures": "not described in sources",
    "regional_variants": "The dance is performed in Arunachal Pradesh, Sikkim, and Ladakh.",
    "lineage": "It is a pantomime of the Mahayana sect of Buddhist Tribes."
+  },
+  "teaching": {
+   "rhythm": "not described in sources",
+   "formation": "not described in sources",
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -165,6 +176,19 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "not described in sources",
+   "partnering": "The dancer impersonating the yak carries a man on their back.",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "not described in sources",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Yak Chham: A Himalayan Legend",
    "logline": "Discover the story of the Theopa Gali family and the magical bird that led them to the yak.",
@@ -181,11 +205,16 @@
     "Himalayan mountain ranges",
     "Republic Day parade footage"
    ],
+   "instructor_persona": "Cultural historian specializing in Himalayan folk traditions.",
    "music_cue": "not described in sources"
   },
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "footage": [
    {
     "title": "Gaden Ngari Monks Yak Dance",
@@ -203,8 +232,26 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
   "via": {
    "posture": "performance",
    "arms": "performance",
@@ -212,18 +259,70 @@
    "signature_moves": "performance",
    "rhythm": "performance",
    "sound": "performance"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "performances": [
+  {
+   "youtube_id": "R7AqZsjBbgA",
+   "url": "https://www.youtube.com/watch?v=R7AqZsjBbgA",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "Outdoor courtyard of a monastery or temple in a mountainous region, with seated audience watching from the ground and balconies",
+    "dancers": "Three performers: two human characters in traditional attire and one person inside a large black yak costume",
+    "formation_and_space": "Open space in courtyard where performers move around each other, sometimes in pairs or interacting with the yak costume",
+    "posture": "Upright with expressive upper body movement, occasional deep kneeling or bending for dramatic effect",
+    "footwork": "Rhythmic stepping and high stepping or prancing, especially visible in the yak movements and character footwork",
+    "arms_and_hands": "Gestural arm movements, holding props such as prayer wheels or interacting with the yak costume",
+    "hips_and_torso": "Torso bends forward and sways in rhythm with the music and character actions",
+    "partnering": "None in the social sense; interaction between characters and the yak costume representing a pantomime story",
+    "levels_jumps_turns": "Low level kneeling/crouching, medium standing level, turns and prancing movements by the yak",
+    "costume_and_props": "Elaborate black furry yak costume with horns and red tassels; traditional Himalayan robes, fur hats, jewelry, and a prayer wheel",
+    "cannot_infer": "Exact footwork details on the ground are partially obscured by long robes and distance",
+    "music_heard": {
+     "instruments": [
+      "traditional stringed instruments",
+      "percussion",
+      "flute-like wind instruments"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 37,
+      "end_s": 43,
+      "what": "Male performer kneels gracefully on one knee while extending arm and holding a prayer wheel"
+     },
+     {
+      "start_s": 150,
+      "end_s": 158,
+      "what": "The male performer bends over the back of the yak costume in a pantomime gesture"
+     },
+     {
+      "start_s": 215,
+      "end_s": 225,
+      "what": "The black yak costume prances and leaps on the spot with rhythmic leg lifts"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 9,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 12,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/yak-dance.json"
  },
- "fingerprint": "101262be0317ed53",
- "updated": "2026-12-22"
+ "fingerprint": "ae238be79539ad92",
+ "updated": "2026-12-23"
 }

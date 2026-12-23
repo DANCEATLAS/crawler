@@ -1,9 +1,9 @@
 {
  "slug": "serra",
- "qc_at": "2026-11-14T17:26:04Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 9.3,
  "gates": [
   {
@@ -78,13 +78,13 @@
   },
   {
    "gate": "not_duplicate",
-   "ok": false,
-   "detail": "{\"slug\": \"pyrrhichios\", \"score\": 1.0, \"via_alias\": \"Pyrrhichios\"}"
+   "ok": true,
+   "detail": ""
   },
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['spirit']"
+   "detail": "sacred=False cues=['spirit'] read=None"
   }
  ],
  "judge": {
@@ -103,15 +103,11 @@
   "verdict": "publish",
   "notes": "The profile is highly accurate and well-sourced. While the 'how_it_is_danced' section lacks granular technical detail, this is correctly attributed to the source material. The distinction between Serra and Atsiapat is handled clearly, and the cultural context is respectful."
  },
- "judge_reused": false,
- "duplicate_of": {
-  "slug": "pyrrhichios",
-  "score": 1.0,
-  "via_alias": "Pyrrhichios"
- },
+ "judge_reused": true,
+ "duplicate_of": null,
  "is_sacred": false,
+ "restriction": null,
  "reasons": [
-  "not_duplicate",
   "judge_score=9.3"
  ],
  "citation": {

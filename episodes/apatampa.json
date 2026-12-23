@@ -2,7 +2,7 @@
  "slug": "apatampa",
  "name": "Apatampa",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:27Z",
  "researched_at": "2026-11-13T17:34:36Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -179,17 +179,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Hit both thighs with both hands twice.",
-     "Clap hands once on the third beat.",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -211,16 +209,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the five-beat percussion sequence.",
-   "level": "Beginner",
+   "goal": "the first steps of Apatampa",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the five-beat percussion sequence..",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Apatampa.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A Fanti cultural educator or dance practitioner."
      ],
      "on_screen": [
@@ -263,33 +261,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Hit both thighs with both hands twice.",
-      "Step 2: Clap hands once on the third beat.",
-      "Drill: Practice thigh slaps to a steady count."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Beat the chest twice on the fourth and fifth beats.",
-      "Drill: Add the clap on the third beat."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -298,8 +295,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Integrate the chest beats on the fourth and fifth beats."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -313,14 +309,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the thigh-clap-chest sequence while seated in a stable chair. · For children: Turn the five-beat sequence into a rhythmic game with a partner."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the thigh-clap-chest sequence while seated in a stable chair.",
-      "For children: Turn the five-beat sequence into a rhythmic game with a partner."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -345,7 +337,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the five-beat percussion sequence..",
+      "You can now: the first steps of Apatampa.",
       "The dance commemorates a historical incident involving a giant and a woman who saved her community.",
       "Next: Chapter 2."
      ],
@@ -412,24 +404,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Hit both thighs with both hands twice.",
-      "Step 2: Clap hands once on the third beat."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Beat the chest twice on the fourth and fifth beats.",
       "Thigh-Clap-Chest Sequence: A five-beat sequence: two thigh slaps, one clap, two chest beats."
      ],
      "on_screen": [
@@ -461,14 +452,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the thigh-clap-chest sequence while seated in a stable chair. · For children: Turn the five-beat sequence into a rhythmic game with a partner."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the thigh-clap-chest sequence while seated in a stable chair.",
-      "For children: Turn the five-beat sequence into a rhythmic game with a partner."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -559,17 +546,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Clap hands once on the third beat.",
-      "Step 2: Beat the chest twice on the fourth and fifth beats."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -607,14 +594,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the thigh-clap-chest sequence while seated in a stable chair. · For children: Turn the five-beat sequence into a rhythmic game with a partner."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the thigh-clap-chest sequence while seated in a stable chair.",
-      "For children: Turn the five-beat sequence into a rhythmic game with a partner."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -810,6 +793,7 @@
   "notable figures",
   "lineage",
   "two or more connections",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -819,6 +803,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "f05303477003ced4c51caf7f90ef6550c631a19a8a907f02083129d3fa2da84e",
+ "input_fingerprint": "2bf70cb22918903100be05badd76d7e628b717d1344171a0d3d7da13a6f04040",
  "hero_checked": "pass"
 }

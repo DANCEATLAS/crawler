@@ -2,7 +2,7 @@
  "slug": "wotagei",
  "name": "Wotagei",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-23T03:53:30Z",
  "researched_at": "2026-11-14T16:29:55Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -188,17 +188,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Learn chorus techniques: thundersnake, muramasa, romance",
-     "Practice rhythmic clapping and calls like PPPH",
-     "Count it: count the not explicitly described; follows J-pop song structure bar out loud, then in pairs of bars.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -220,16 +218,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn basic chorus techniques and clapping patterns",
-   "level": "Beginner",
+   "goal": "the first steps of Wotagei",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn basic chorus techniques and clapping patterns.",
-      "Level: Beginner. Difficulty of the dance overall: beginner to advanced depending on choreography.",
+      "Chapter 1 — First steps. Today: the first steps of Wotagei.",
+      "Level: beginner. Difficulty of the dance overall: beginner to advanced depending on choreography.",
       "Your instructor: Experienced wotagei performer and fan, enthusiastic and clear in teaching moves"
      ],
      "on_screen": [
@@ -273,34 +271,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Learn chorus techniques: thundersnake, muramasa, romance",
-      "Step 2: Practice rhythmic clapping and calls like PPPH",
-      "Drill: Practice thundersnake arm swings"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the not explicitly described; follows J-pop song structure bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Perform MIX calls during intros and breaks",
-      "Step 4: Combine arm swings and body movements with claps",
-      "Drill: Clap PPPH rhythm"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "count the not explicitly described; follows J-pop song structure bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -309,8 +305,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Perform simple MIX calls"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -351,7 +346,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn basic chorus techniques and clapping patterns.",
+      "You can now: the first steps of Wotagei.",
       "Wotagei is performed to support Japanese female idol singers during concerts and public appearances.",
       "Next: Chapter 2."
      ],
@@ -366,16 +361,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Combine multiple techniques into a short routine",
-   "level": "Intermediate",
+   "goal": "the building the dance of Wotagei",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Combine multiple techniques into a short routine.",
-      "Level: Intermediate. Difficulty of the dance overall: beginner to advanced depending on choreography.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Wotagei.",
+      "Level: intermediate. Difficulty of the dance overall: beginner to advanced depending on choreography.",
       "Your instructor: Experienced wotagei performer and fan, enthusiastic and clear in teaching moves"
      ],
      "on_screen": [
@@ -419,17 +414,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Use glow sticks to create light trails in choreography",
-      "Drill: Sequence rosario and romance moves"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the not explicitly described; follows J-pop song structure bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -437,8 +432,7 @@
      "duration_s": 150,
      "narration": [
       "Thundersnake: Chorus technique involving rapid arm movements",
-      "Rosario: Crossing arms then swinging them down",
-      "Drill: Add body swings (OAD)"
+      "Rosario: Crossing arms then swinging them down"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -455,8 +449,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Use glow sticks for light trails"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -497,7 +490,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Combine multiple techniques into a short routine.",
+      "You can now: the building the dance of Wotagei.",
       "Miki Fujimoto is notable for her song 'Romantic Ukare Mode,' closely associated with wotagei.",
       "Next: Chapter 3."
      ],
@@ -512,16 +505,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Choreograph full song wotagei routine",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Wotagei",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Choreograph full song wotagei routine.",
-      "Level: Advanced. Difficulty of the dance overall: beginner to advanced depending on choreography.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Wotagei.",
+      "Level: advanced. Difficulty of the dance overall: beginner to advanced depending on choreography.",
       "Your instructor: Experienced wotagei performer and fan, enthusiastic and clear in teaching moves"
      ],
      "on_screen": [
@@ -565,18 +558,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Combine arm swings and body movements with claps",
-      "Step 2: Use glow sticks to create light trails in choreography",
-      "Drill: Integrate sliding romeo"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the not explicitly described; follows J-pop song structure bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -585,8 +577,7 @@
      "narration": [
       "Amaterasu: Chorus technique with specific arm and body movements",
       "Muramasa: Chorus technique involving sharp arm swings",
-      "Romance: Swinging body side to side while pointing upward",
-      "Drill: Synchronize calls with music sections"
+      "Romance: Swinging body side to side while pointing upward"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -603,8 +594,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Perform group formations"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -645,7 +635,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Choreograph full song wotagei routine.",
+      "You can now: the dancing it fully of Wotagei.",
       "Wotagei descends from 1970s ōendan cheering squads supporting idols, evolving through idol fan culture and the development of choreographed cheering and light-stick dance.",
       "You know the dance. Go and dance it with people."
      ],
@@ -801,7 +791,8 @@
   "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
-  "licensed reference footage"
+  "licensed reference footage",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Wotagei",
@@ -813,6 +804,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "ff6106ed4bbcdf4f38899882857a107c1e04bb970b8b9555af5abf164f5691e2",
+ "input_fingerprint": "e87b1ce3fff75e3c57261b41b9971713588e798794bf342fb2a00030945d97cf",
  "hero_checked": "pass"
 }

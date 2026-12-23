@@ -2,7 +2,7 @@
  "slug": "maruni",
  "name": "Maruni",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-22T17:32:59Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -189,17 +189,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Follow the madal rhythm (tal)",
-     "Execute the Jhyaure sequence",
-     "Count it: 5-6-7-8 and 1 through 16.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -221,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Mastering the Madal Pulse",
-   "level": "1",
+   "goal": "the first steps of Maruni",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Mastering the Madal Pulse.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Maruni.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A Magar elder or a preservationist like the late Subi Shah, emphasizing history and rhythmic precision"
      ],
      "on_screen": [
@@ -273,34 +271,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Follow the madal rhythm (tal)",
-      "Step 2: Execute the Jhyaure sequence",
-      "Drill: Clapping to the basic tal"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 16",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8 and 1 through 16",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Execute the Khyali sequence",
-      "Step 4: Perform the concluding welfare sequence",
-      "Drill: Walking in time with the madal beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8 and 1 through 16",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -309,8 +305,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Identifying the change in rhythm between sections"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -328,14 +323,10 @@
       "Teachers of this dance warn against: confusion when combining hands and legs"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on hand gestures and upper body swaying to the madal rhythm while seated. · For children: The 'Dhatu Waray' game: one child plays the liar-clown and others must maintain the dance rhythm without laughing."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on hand gestures and upper body swaying to the madal rhythm while seated.",
-      "For children: The 'Dhatu Waray' game: one child plays the liar-clown and others must maintain the dance rhythm without laughing."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -357,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Mastering the Madal Pulse.",
+      "You can now: the first steps of Maruni.",
       "Originally a festival dance for Dashain and Tihar, it commemorates the victory of good over evil.",
       "Next: Chapter 2."
      ],
@@ -372,16 +363,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "The Jhyaure Step",
-   "level": "2",
+   "goal": "the building the dance of Maruni",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: The Jhyaure Step.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Maruni.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A Magar elder or a preservationist like the late Subi Shah, emphasizing history and rhythmic precision"
      ],
      "on_screen": [
@@ -424,28 +415,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Follow the madal rhythm (tal)",
-      "Step 2: Execute the Jhyaure sequence",
-      "Drill: Basic folk step synchronization"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 16",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8 and 1 through 16",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Execute the Khyali sequence",
-      "Step 4: Perform the concluding welfare sequence",
-      "Dhatu Waray antics: Comedic, improvisational movements by the clown figure to provide relief",
-      "Drill: Arm movements corresponding to the song-dance lyrics"
+      "Dhatu Waray antics: Comedic, improvisational movements by the clown figure to provide relief"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -462,8 +449,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintaining group formation"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -481,14 +467,10 @@
       "Teachers of this dance warn against: confusion when combining hands and legs"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on hand gestures and upper body swaying to the madal rhythm while seated. · For children: The 'Dhatu Waray' game: one child plays the liar-clown and others must maintain the dance rhythm without laughing."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on hand gestures and upper body swaying to the madal rhythm while seated.",
-      "For children: The 'Dhatu Waray' game: one child plays the liar-clown and others must maintain the dance rhythm without laughing."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -510,7 +492,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Jhyaure Step.",
+      "You can now: the building the dance of Maruni.",
       "King Balihang Rana Magar is the central historical figure associated with the dance's creation.",
       "Next: Chapter 3."
      ],
@@ -525,16 +507,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Character and Sequence",
-   "level": "3",
+   "goal": "the dancing it fully of Maruni",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Character and Sequence.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Maruni.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: A Magar elder or a preservationist like the late Subi Shah, emphasizing history and rhythmic precision"
      ],
      "on_screen": [
@@ -577,26 +559,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Execute the Khyali sequence",
-      "Step 2: Perform the concluding welfare sequence",
-      "Drill: Performing the Saran Maruni opening"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 16",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8 and 1 through 16",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Dhatu Waray antics: Comedic, improvisational movements by the clown figure to provide relief",
-      "Drill: Interacting with the Dhatu Waray figure"
+      "Dhatu Waray antics: Comedic, improvisational movements by the clown figure to provide relief"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -613,8 +593,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Executing the concluding welfare sequence"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -632,14 +611,10 @@
       "Teachers of this dance warn against: confusion when combining hands and legs"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on hand gestures and upper body swaying to the madal rhythm while seated. · For children: The 'Dhatu Waray' game: one child plays the liar-clown and others must maintain the dance rhythm without laughing."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on hand gestures and upper body swaying to the madal rhythm while seated.",
-      "For children: The 'Dhatu Waray' game: one child plays the liar-clown and others must maintain the dance rhythm without laughing."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -661,7 +636,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Character and Sequence.",
+      "You can now: the dancing it fully of Maruni.",
       "The dance is a subclass of Nepalese folk dance, specifically belonging to the Magar community's heritage, with later influences from and on Gurung and Kirat traditions.",
       "You know the dance. Go and dance it with people."
      ],
@@ -836,7 +811,8 @@
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
-  "posture, arms and hands"
+  "posture, arms and hands",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Maruni",
@@ -846,6 +822,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "8070a1a8b4db131e2afa2bd3be1d3ad187bcbc785715ba62710cd17d89c3acbe",
+ "input_fingerprint": "2fd781ff914a62821edfa2a5438878e4b9f70ae1c35c9c1767e43577e3cba3f9",
  "hero_checked": "pass"
 }

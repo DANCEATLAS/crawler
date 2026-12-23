@@ -1,8 +1,8 @@
 # Fa'ataupati — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the occasions & meaning section; the how-it-is-danced section; the costume & setting section; notable figures
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the occasions & meaning section; the how-it-is-danced section; the costume & setting section; notable figures; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An authoritative Samoan male dancer emphasizing ensemble discipline, acoustic clarity, and physical resilience.
@@ -68,13 +68,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Stomp feet forcefully into the ground to mark the tempo
-NARRATION: Clap hands together in sync with the ensemble
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how 19th-century Samoan men transformed the daily struggle of swatting mosquitoes into an instrument-free discipline of body percussion.
@@ -82,11 +79,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish stability and the base percussive stomp · 13 min
+## Chapter 1 · First steps — the first steps of Fa'ataupati · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish stability and the base percussive stomp.
-NARRATION: Level: Level 1: Grounding and Stomp. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Fa'ataupati.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An authoritative Samoan male dancer emphasizing ensemble discipline, acoustic clarity, and physical resilience.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -105,24 +102,20 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stomp feet forcefully into the ground to mark the tempo
-NARRATION: Step 2: Clap hands together in sync with the ensemble
-NARRATION: Drill: Practice wide stance for stability
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Forcefully slap bare skin on the torso, arms, or legs
-NARRATION: Drill: Single-foot synchronized stomps on the beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Alternating foot stomps maintaining balanced posture
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -130,9 +123,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Slapping bare skin without applying coconut oil, which can cause skin marks and bruising.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform gentle hand claps and soft patting on thighs while seated, tapping feet on the floor to maintain tempo. · For children: Play 'Catch the Mosquito' where kids clap and gently pat their knees whenever a simulated buzzing sound stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform gentle hand claps and soft patting on thighs while seated, tapping feet on the floor to maintain tempo. · For children: Play 'Catch the Mosquito' where kids clap and gently pat their knees whenever a simulated buzzing sound stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -142,17 +133,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish stability and the base percussive stomp.
+NARRATION: You can now: the first steps of Fa'ataupati.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduce hand claps and controlled body contact · 13 min
+## Chapter 2 · Building the dance — the building the dance of Fa'ataupati · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduce hand claps and controlled body contact.
-NARRATION: Level: Level 2: Hand Claps and Basic Slap. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Fa'ataupati.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An authoritative Samoan male dancer emphasizing ensemble discipline, acoustic clarity, and physical resilience.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -171,18 +162,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stomp feet forcefully into the ground to mark the tempo
-NARRATION: Step 2: Clap hands together in sync with the ensemble
-NARRATION: Drill: Ensemble hand clapping drills for crisp acoustic timing
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Forcefully slap bare skin on the torso, arms, or legs
 NARRATION: Forceful body slap: A rapid, forceful strike of the palm against the oiled skin of the body mimicking swatting biting mosquitoes.
 NARRATION: Synchronized clap and stomp: Simultaneous clapping of the hands and stomping of the feet providing the primary percussive drive.
-NARRATION: Drill: Light palm taps to upper body while stomping
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -191,7 +178,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronized stomp-and-clap combinations
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -199,9 +185,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Slapping bare skin without applying coconut oil, which can cause skin marks and bruising.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform gentle hand claps and soft patting on thighs while seated, tapping feet on the floor to maintain tempo. · For children: Play 'Catch the Mosquito' where kids clap and gently pat their knees whenever a simulated buzzing sound stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform gentle hand claps and soft patting on thighs while seated, tapping feet on the floor to maintain tempo. · For children: Play 'Catch the Mosquito' where kids clap and gently pat their knees whenever a simulated buzzing sound stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -211,17 +195,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce hand claps and controlled body contact.
+NARRATION: You can now: the building the dance of Fa'ataupati.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute forceful slapping patterns in lockstep · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Fa'ataupati · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute forceful slapping patterns in lockstep.
-NARRATION: Level: Level 3: Full Ensemble Synchronization. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Fa'ataupati.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An authoritative Samoan male dancer emphasizing ensemble discipline, acoustic clarity, and physical resilience.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -240,17 +224,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Clap hands together in sync with the ensemble
-NARRATION: Step 2: Forcefully slap bare skin on the torso, arms, or legs
-NARRATION: Drill: Rapid alternating body slaps across thighs and chest
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Forceful body slap: A rapid, forceful strike of the palm against the oiled skin of the body mimicking swatting biting mosquitoes.
 NARRATION: Synchronized clap and stomp: Simultaneous clapping of the hands and stomping of the feet providing the primary percussive drive.
-NARRATION: Drill: Dynamic tempo acceleration drills in group formation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -259,7 +240,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Continuous slap, clap, and stomp sequence without pauses
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -267,9 +247,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Slapping bare skin without applying coconut oil, which can cause skin marks and bruising.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform gentle hand claps and soft patting on thighs while seated, tapping feet on the floor to maintain tempo. · For children: Play 'Catch the Mosquito' where kids clap and gently pat their knees whenever a simulated buzzing sound stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform gentle hand claps and soft patting on thighs while seated, tapping feet on the floor to maintain tempo. · For children: Play 'Catch the Mosquito' where kids clap and gently pat their knees whenever a simulated buzzing sound stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -279,7 +257,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute forceful slapping patterns in lockstep.
+NARRATION: You can now: the dancing it fully of Fa'ataupati.
 NARRATION: Categorized as a Samoan dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -1,8 +1,8 @@
 # tajaraste — episode pack
 
-*Status: draft · built 2026-12-22 · judge 8.35 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 8.35 · 6/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; notable figures; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local 'parranda' leader who emphasizes the connection between the song's story and the feet's rhythm.
@@ -77,13 +77,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Establish the syncopated pulse with the feet
-NARRATION: Form pairs within a collective group
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover the ancient Berber pulse that traveled from the caves of the Canary Islands to the royal courts of Europe.
@@ -91,11 +88,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the syncopated beat · 13 min
+## Chapter 1 · First steps — the first steps of tajaraste · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the syncopated beat.
-NARRATION: Level: The Pulse. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of tajaraste.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A local 'parranda' leader who emphasizes the connection between the song's story and the feet's rhythm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -115,34 +112,27 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Establish the syncopated pulse with the feet
-NARRATION: Step 2: Form pairs within a collective group
-NARRATION: Drill: Clap the syncopated rhythm without moving
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Coordinate hand movements with the rhythm of the chácaras
-NARRATION: Step 4: Execute island-specific turns and partner changes
-NARRATION: Drill: Step on the 'one' while maintaining the syncopation in the hands
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Walk in a circle following the drum beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on the upper body and the playing of chácaras or clapping the syncopated rhythm while seated. · For children: A call-and-response game where children mimic the rhythm of the chácaras with their hands.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the upper body and the playing of chácaras or clapping the syncopated rhythm while seated. · For children: A call-and-response game where children mimic the rhythm of the chácaras with their hands. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -153,7 +143,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the syncopated beat.
+NARRATION: You can now: the first steps of tajaraste.
 NARRATION: The Tajaraste is a celebratory dance used to tell stories through song.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -184,17 +174,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Establish the syncopated pulse with the feet
-NARRATION: Step 2: Form pairs within a collective group
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Coordinate hand movements with the rhythm of the chácaras
-NARRATION: Step 4: Execute island-specific turns and partner changes
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -206,9 +194,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on the upper body and the playing of chácaras or clapping the syncopated rhythm while seated. · For children: A call-and-response game where children mimic the rhythm of the chácaras with their hands.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the upper body and the playing of chácaras or clapping the syncopated rhythm while seated. · For children: A call-and-response game where children mimic the rhythm of the chácaras with their hands. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -249,11 +235,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Coordinate hand movements with the rhythm of the chácaras
-NARRATION: Step 2: Execute island-specific turns and partner changes
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
@@ -270,9 +255,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on the upper body and the playing of chácaras or clapping the syncopated rhythm while seated. · For children: A call-and-response game where children mimic the rhythm of the chácaras with their hands.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the upper body and the playing of chácaras or clapping the syncopated rhythm while seated. · For children: A call-and-response game where children mimic the rhythm of the chácaras with their hands. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

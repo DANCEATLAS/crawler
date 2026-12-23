@@ -1,6 +1,6 @@
 # Bankhead Bounce — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; lineage; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -67,13 +67,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Bend arms toward the chest.
-NARRATION: Move shoulders rhythmically up and down.
-NARRATION: Count it: 5-6-7-8 / 1-2-3.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover the 1995 Atlanta dance move that conquered the MTV stage.
@@ -81,11 +78,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the shoulder bounce · 13 min
+## Chapter 1 · First steps — the first steps of Bankhead Bounce · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the shoulder bounce.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bankhead Bounce.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: An Atlanta-based hip-hop dance historian.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -104,16 +101,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Bend arms toward the chest.
-NARRATION: Step 2: Move shoulders rhythmically up and down.
-NARRATION: Drill: Isolate shoulder movement
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 / 1-2-3 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Bend arms to chest
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 / 1-2-3 · repetitions: 3
@@ -123,16 +117,13 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sync shoulders to a 4/4 beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the shoulder bounce while seated with arms bent at chest level. · For children: Follow the leader: children mimic the shoulder bounce of the instructor.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the shoulder bounce while seated with arms bent at chest level. · For children: Follow the leader: children mimic the shoulder bounce of the instructor. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -143,7 +134,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the shoulder bounce.
+NARRATION: You can now: the first steps of Bankhead Bounce.
 NARRATION: Originally a social dance in Atlanta nightlife, it has become a staple in dance fitness routines.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -173,12 +164,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Bend arms toward the chest.
-NARRATION: Step 2: Move shoulders rhythmically up and down.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 / 1-2-3 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shoulder Bounce: Moving shoulders up and down rhythmically.
@@ -197,9 +187,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the shoulder bounce while seated with arms bent at chest level. · For children: Follow the leader: children mimic the shoulder bounce of the instructor.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the shoulder bounce while seated with arms bent at chest level. · For children: Follow the leader: children mimic the shoulder bounce of the instructor. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -240,12 +228,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Bend arms toward the chest.
-NARRATION: Step 2: Move shoulders rhythmically up and down.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 / 1-2-3 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shoulder Bounce: Moving shoulders up and down rhythmically.
@@ -264,9 +251,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the shoulder bounce while seated with arms bent at chest level. · For children: Follow the leader: children mimic the shoulder bounce of the instructor.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the shoulder bounce while seated with arms bent at chest level. · For children: Follow the leader: children mimic the shoulder bounce of the instructor. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

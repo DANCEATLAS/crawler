@@ -2,7 +2,7 @@
  "slug": "janger",
  "name": "Janger",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-08T21:36:03Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -182,17 +182,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Tableau vivant opening posture",
-     "Elaborate male kecak movement sequence",
-     "Count it: 1-2-3-4-5-6-7-8.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -214,16 +212,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the spatial layout and opening tableau",
-   "level": "Level 1: Formation and Stillness",
+   "goal": "the first steps of Janger",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the spatial layout and opening tableau.",
-      "Level: Level 1: Formation and Stillness. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Janger.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: An exacting village dance teacher focusing on spatial discipline, sharp formation transitions, and expressive, fluid arm execution."
      ],
      "on_screen": [
@@ -266,34 +264,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Tableau vivant opening posture",
-      "Step 2: Elaborate male kecak movement sequence",
-      "Drill: Hold the static opening tableau vivant position for 30 seconds"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Two-row seated formation for male dancers",
-      "Step 4: Slow female janger entrance with singing",
-      "Drill: Transition into two facing lines of six dancers"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -302,8 +298,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintain seated boundary posture while tracking center space"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -344,7 +339,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the spatial layout and opening tableau.",
+      "You can now: the first steps of Janger.",
       "Janger is a social dance drama performed by youth.",
       "Next: Chapter 2."
      ],
@@ -359,16 +354,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Develop continuous fluid arm movements",
-   "level": "Level 2: Undulating Arms",
+   "goal": "the building the dance of Janger",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Develop continuous fluid arm movements.",
-      "Level: Level 2: Undulating Arms. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Janger.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: An exacting village dance teacher focusing on spatial discipline, sharp formation transitions, and expressive, fluid arm execution."
      ],
      "on_screen": [
@@ -411,18 +406,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Fluid, undulating arm movements",
-      "Step 2: Perimeter seating forming theatrical playing boundary",
-      "Drill: Isolate wrist and elbow articulation in slow tempo"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -430,8 +424,7 @@
      "duration_s": 150,
      "narration": [
       "Fluid undulating arm movement: Continuous flowing wave-like motions of the arms performed by female janger dancers while singing",
-      "Tableau vivant: A static ensemble pose held at the opening of the performance during the welcoming song",
-      "Drill: Coordinate continuous arm waves across horizontal planes"
+      "Tableau vivant: A static ensemble pose held at the opening of the performance during the welcoming song"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -448,8 +441,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Execute fluid arm undulations while maintaining vocal breath support"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -490,7 +482,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Develop continuous fluid arm movements.",
+      "You can now: the building the dance of Janger.",
       "I Madé Kredek is documented as a notable figure who recorded the historical background of the dance, tracing its origin to the village of Menyali and the North Balinese horse drivers.",
       "Next: Chapter 3."
      ],
@@ -505,16 +497,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Combine vocal delivery with coordinated group entrance",
-   "level": "Level 3: Song and Entrance Integration",
+   "goal": "the dancing it fully of Janger",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Combine vocal delivery with coordinated group entrance.",
-      "Level: Level 3: Song and Entrance Integration. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Janger.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: An exacting village dance teacher focusing on spatial discipline, sharp formation transitions, and expressive, fluid arm execution."
      ],
      "on_screen": [
@@ -557,18 +549,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Fluid, undulating arm movements",
-      "Step 2: Perimeter seating forming theatrical playing boundary",
-      "Drill: Sing the welcoming song while holding group alignment"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -576,8 +567,7 @@
      "duration_s": 150,
      "narration": [
       "Fluid undulating arm movement: Continuous flowing wave-like motions of the arms performed by female janger dancers while singing",
-      "Tableau vivant: A static ensemble pose held at the opening of the performance during the welcoming song",
-      "Drill: Paced walking entrance into the interior lane"
+      "Tableau vivant: A static ensemble pose held at the opening of the performance during the welcoming song"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -594,8 +584,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Synchronize the complete sequence from tableau to seated perimeter framing"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -636,7 +625,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Combine vocal delivery with coordinated group entrance.",
+      "You can now: the dancing it fully of Janger.",
       "Janger arose in the 1920s from the vocal culture of horse drivers in North Bali, sharing ensemble roles with the kecak tradition and standing alongside other regional forms like Gandrung.",
       "You know the dance. Go and dance it with people."
      ],
@@ -862,7 +851,8 @@
   "a verified recording to listen to",
   "licensed reference footage",
   "the music & instruments section",
-  "the costume & setting section"
+  "the costume & setting section",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Janger_dance",
@@ -871,6 +861,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "c1abf4eb6e1466649a5a2f05a60092c80d6b3b4cd7a4656b85977441d6a3b009",
+ "input_fingerprint": "dc83794f2fc91fb9e48cd512de61cb15ea86bb1fd717ab7e9c589d0361659910",
  "hero_checked": "pass"
 }

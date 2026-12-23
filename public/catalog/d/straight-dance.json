@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "straight-dance",
  "name": "Straight dance",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -77,9 +77,7 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -102,6 +100,16 @@
    "notable_figures": "not described in sources",
    "regional_variants": "The dance is shared among Southern Plains tribes in Oklahoma, including the Ponca, Pawnee, Omaha, Osage, and Kiowa.",
    "lineage": "The dance evolved directly out of the ancestral war dances of Southern Plains warrior societies, particularly the Ponca Hethuska society."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Toe tap: On count 1 (first drum beat), tap the ball or toe of the leading foot to the ground in front of the body.",
+    "Heel drop: On count 2 (second drum beat), place the whole foot firmly down onto the ground to support full body weight.",
+    "Step progression: Advance the opposite foot forward, repeating the toe-heel cadence continuously without reversing direction."
+   ],
+   "rhythm": "Two-beat meter played on a Southern Drum, matching toe tap (beat 1) and heel drop (beat 2).",
+   "formation": "Clockwise circle around the powwow arena.",
+   "level_notes": "Beginners must maintain posture and forward orientation, strictly avoiding any backward steps while staying synchronized to the Southern Drum."
   },
   "claims": [
    {
@@ -194,6 +202,28 @@
    "reference_recordings": [],
    "sound_description": "A resonant Southern Drum drives the dance with steady, authoritative pulses, over which singers deliver Southern Plains powwow songs."
   },
+  "movement_profile": {
+   "posture": "Dignified, upright, poised scouting posture",
+   "footwork": "Toe-heel step: tapping the ground with the toe on the first drum beat and placing the full foot down on the second drum beat; always progressing forward clockwise.",
+   "arms_and_hands": "Carrying an eagle or feather fan, mirror board, or tail stick in the hands while maintaining formal poise.",
+   "hips_and_torso": "Stable, controlled torso reflecting the dignity of tracking quarry.",
+   "formation_and_space": "Clockwise circular path around the arena floor.",
+   "partnering": "Solo dancing within a communal circle.",
+   "tempo_feel": "Deliberate, formal, and controlled.",
+   "signature_moves": [
+    {
+     "name": "Toe-heel step",
+     "description": "Tapping the toe to the ground on the first drum beat and placing the full foot down on the second beat."
+    },
+    {
+     "name": "Tracking path",
+     "description": "Continuous forward advance around the circle, never taking a step backwards."
+    }
+   ],
+   "levels_and_jumps": "Ground-bound, level walking steps; no jumping.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Never dance backwards, as taking backward steps represents retreating from an enemy."
+  },
   "episode_brief": {
    "title_hook": "The Step That Never Retreats",
    "logline": "On the red dirt of Oklahoma, Southern Plains dancers step clockwise to the Southern Drum, tracking unseen quarry in an unbroken line of warrior memory.",
@@ -205,12 +235,42 @@
     "Archival and cultural reflection on the Ponca Hethuska society transferring warrior discipline into powwow tradition.",
     "The full circle of dancers moving clockwise in synchronized, dignified progression."
    ],
+   "lesson_ladder": [
+    {
+     "level": "Foundations",
+     "goal": "Master the primary toe-heel foot placement to a two-beat count.",
+     "drills": [
+      "Count 1: tap right toe lightly in front of torso.",
+      "Count 2: step down onto the right heel and whole foot.",
+      "Repeat on alternating feet in place to establish pulse."
+     ]
+    },
+    {
+     "level": "Progression",
+     "goal": "Integrate forward progression along a clockwise perimeter.",
+     "drills": [
+      "Execute alternating toe-heel steps moving continuously forward.",
+      "Maintain steady spatial spacing in a clockwise circle.",
+      "Practice stopping without stepping backward."
+     ]
+    },
+    {
+     "level": "Expression",
+     "goal": "Coordinate hand apparatus carriage and formal posture.",
+     "drills": [
+      "Hold simulated fan and tail stick while sustaining toe-heel steps.",
+      "Maintain dignified scouting posture with eyes scanning ahead.",
+      "Synchronize steps precisely to Southern Drum accents."
+     ]
+    }
+   ],
    "visual_motifs": [
     "Otterhide dragger trailing along the arena floor",
     "German silver armbands reflecting arena lights",
     "Clockwise sweeping aerial views of the circular dance arbor",
     "Close-up footwork marking beat 1 on the toe and beat 2 on the full sole"
    ],
+   "instructor_persona": "A respectful Southern Plains traditional dancer and songkeeper explaining the protocol and physical discipline of the drum.",
    "music_cue": "A traditional Southern Drum powwow track with resonant drum strikes and rising Southern Plains vocal lines."
   },
   "connections": [
@@ -223,6 +283,30 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the toe-heel movement while seated in a chair: touch toe to floor on beat 1, press full sole down on beat 2, alternating feet.",
+    "standing_version": "Execute the toe-heel step in a small clockwise circle with light hand support on a railing if needed.",
+    "tempo_and_range": "Keep step lengths short (6-12 inches) and match a steady, gentle Southern drum pace.",
+    "counts": "Count 1: toe tap; Count 2: full foot drop.",
+    "avoid": [
+     "Stepping backwards",
+     "Abrupt pivoting",
+     "Unbalanced lunging"
+    ]
+   },
+   "children": {
+    "game_version": "Play 'The Scout Trail': children move forward in a clockwise circle matching drumbeats, practicing never taking a single step backward.",
+    "duration_minutes": "15",
+    "counts": "1 (toe tap), 2 (foot plant)",
+    "avoid": [
+     "Jumping or leaping",
+     "Stepping in reverse",
+     "Running ahead of the drum beat"
+    ]
+   },
+   "derived": true
+  },
   "footage": [
    {
     "title": "1994 VHS • Native American Men's and Women's Dance Styles Vol 1 60 FPS",
@@ -240,19 +324,70 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ]
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "performances": [
+  {
+   "youtube_id": "FQBb723CC9g",
+   "url": "https://www.youtube.com/watch?v=FQBb723CC9g",
+   "analysed_on": "2026-12-06",
+   "observation": {
+    "setting": "outdoor grassy arena at night, surrounded by seated spectators on benches and bleachers",
+    "dancers": "one main male dancer visible solo in the foreground, with other dancers seated or standing at the edge",
+    "formation_and_space": "solo dancer moving in place and stepping in a small circle on the grass",
+    "posture": "torso slightly leaning forward, knees bent in a low stance, weight shifted continuously between feet",
+    "footwork": "light stepping and heel-toe shifts matching the drumbeats, too fast and low-resolution to distinguish exact weight transfers",
+    "arms_and_hands": "holding a fan and/or stick in hands, arms moving rhythmically up and down or side to side",
+    "hips_and_torso": "torso held slightly hinged forward, maintaining a steady low crouch with subtle bobbing",
+    "partnering": "none",
+    "levels_jumps_turns": "low level maintained with deep knee bends, small stepping turns",
+    "costume_and_props": "elaborate regalia including feathered roach headdress, beadwork, colorful sash, leggings, and holding a fan",
+    "cannot_infer": "exact footwork details and weight distribution due to low resolution and dark lighting",
+    "music_heard": {
+     "instruments": [
+      "drum",
+      "shaker"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 20,
+      "end_s": 35,
+      "what": "dancer crouches low while stepping in a circle, holding a fan in one hand and rotating"
+     },
+     {
+      "start_s": 115,
+      "end_s": 135,
+      "what": "dancer bends deeply at the knees while pumping arms up and down with feathered fan"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
   "gaps": 5,
-  "runtime_min": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/straight-dance.json"
  },
- "fingerprint": "ff3e8923a66d6f9d",
- "updated": "2026-12-22"
+ "fingerprint": "b48ffc5e1346f7ec",
+ "updated": "2026-12-23"
 }

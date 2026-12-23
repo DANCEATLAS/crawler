@@ -1,6 +1,6 @@
 # Crnogorsko Oro — episode pack
 
-*Status: draft · built 2026-12-22 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -83,11 +83,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the circle formation · 13 min
+## Chapter 1 · First steps — the first steps of Crnogorsko Oro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the circle formation.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Crnogorsko Oro.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A cultural historian or traditional dance practitioner from Montenegro.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -137,7 +137,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the circle formation.
+NARRATION: You can now: the first steps of Crnogorsko Oro.
 NARRATION: The dance serves as a national symbol of Montenegro.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

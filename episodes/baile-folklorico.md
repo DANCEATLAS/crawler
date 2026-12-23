@@ -1,11 +1,11 @@
 # baile folklorico — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-23 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A professional dancer from a Mexican folkloric company
+**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 **Say it:** baile folklorico, ballet folklórico
 
 ## Episode 1 · Meet baile folklorico · 8 min

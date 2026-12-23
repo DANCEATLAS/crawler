@@ -1,8 +1,8 @@
 # Singkil — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An authoritative dance historian and master performer focusing on precision, cultural context, and rhythmic timing.
@@ -77,13 +77,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Step between parallel or crisscrossed bamboo poles in rhythm with the clacking beats
-NARRATION: Execute wrist rotations fan manipulation using apir fans
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how a Maranao bamboo game was transformed into a national stage spectacle depicting epic royalty and mythical forest spirits.
@@ -117,16 +114,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step between parallel or crisscrossed bamboo poles in rhythm with the clacking beats
-NARRATION: Step 2: Execute wrist rotations fan manipulation using apir fans
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Maintain upright regal posture while stepping quickly in and out of opening and closing poles
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -182,14 +178,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step between parallel or crisscrossed bamboo poles in rhythm with the clacking beats
-NARRATION: Step 2: Execute wrist rotations fan manipulation using apir fans
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Maintain upright regal posture while stepping quickly in and out of opening and closing poles
 NARRATION: Apir Fan Twirling: Elaborate manipulation of fan pairs with fluid wrist turns while stepping between poles.
 NARRATION: Bamboo Weaving: Rapid stepping into and out of closing bamboo poles in syncopated rhythm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
@@ -250,11 +244,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Execute wrist rotations fan manipulation using apir fans
-NARRATION: Step 2: Maintain upright regal posture while stepping quickly in and out of opening and closing poles
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Apir Fan Twirling: Elaborate manipulation of fan pairs with fluid wrist turns while stepping between poles.

@@ -2,7 +2,7 @@
  "slug": "khada-nach",
  "name": "Khada Nach",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-15T03:50:12Z",
  "qc_score": 9.6,
  "status": "draft",
@@ -181,17 +181,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Balance an earthenware pot securely on the head",
-     "Drape a veil over the face while maintaining equilibrium",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -213,16 +211,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Establish steady head balance with a lightweight object.",
-   "level": "Orientation",
+   "goal": "the first steps of Khada Nach",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Establish steady head balance with a lightweight object..",
-      "Level: Orientation. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Khada Nach.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A poised folk dancer from Madhya Pradesh familiar with Malwa wedding customs and balance techniques."
      ],
      "on_screen": [
@@ -264,33 +262,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Balance an earthenware pot securely on the head",
-      "Step 2: Drape a veil over the face while maintaining equilibrium",
-      "Drill: Practice static posture with an object on the crown."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Move along a circular pathway to the beat of the dhol",
-      "Drill: Walk forward along a line maintaining neck alignment."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -299,8 +296,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Perform slow head holds without shifting eye level."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -341,7 +337,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Establish steady head balance with a lightweight object..",
+      "You can now: the first steps of Khada Nach.",
       "Khada Nach is staged during joyous life events including weddings, birthdays, and special social occasions, celebrating domestic milestones and customary skill in the Malwa area.",
       "Next: Chapter 2."
      ],
@@ -356,16 +352,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Add circular trajectory while maintaining equilibrium.",
-   "level": "Progression",
+   "goal": "the building the dance of Khada Nach",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Add circular trajectory while maintaining equilibrium..",
-      "Level: Progression. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Khada Nach.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A poised folk dancer from Madhya Pradesh familiar with Malwa wedding customs and balance techniques."
      ],
      "on_screen": [
@@ -407,27 +403,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Balance an earthenware pot securely on the head",
-      "Step 2: Drape a veil over the face while maintaining equilibrium",
-      "Drill: Walk in an even circle around a central marker."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Move along a circular pathway to the beat of the dhol",
-      "Matki balance: Balancing an earthenware pitcher on the head while moving under a facial veil.",
-      "Drill: Synchronize steps to a steady dhol pulse."
+      "Matki balance: Balancing an earthenware pitcher on the head while moving under a facial veil."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -444,8 +437,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Practice smooth weight transfers to avoid jarring the head."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -486,7 +478,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Add circular trajectory while maintaining equilibrium..",
+      "You can now: the building the dance of Khada Nach.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -500,16 +492,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Incorporate traditional costume constraints.",
-   "level": "Styling",
+   "goal": "the dancing it fully of Khada Nach",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Incorporate traditional costume constraints..",
-      "Level: Styling. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Khada Nach.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: A poised folk dancer from Madhya Pradesh familiar with Malwa wedding customs and balance techniques."
      ],
      "on_screen": [
@@ -551,26 +543,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Drape a veil over the face while maintaining equilibrium",
-      "Step 2: Move along a circular pathway to the beat of the dhol",
-      "Drill: Walk circular paths with a lightweight veil draped over the face."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Matki balance: Balancing an earthenware pitcher on the head while moving under a facial veil.",
-      "Drill: Practice balance corrections using peripheral vision."
+      "Matki balance: Balancing an earthenware pitcher on the head while moving under a facial veil."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -587,8 +577,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Sustain uninterrupted circular movement through musical acceleration."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -629,7 +618,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Incorporate traditional costume constraints..",
+      "You can now: the dancing it fully of Khada Nach.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -806,7 +795,8 @@
   "the how-it-is-danced section",
   "the music & instruments section",
   "notable figures",
-  "lineage"
+  "lineage",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Matki_dance",
@@ -815,6 +805,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "4ac872915f453e722ad32150d75bb2624284618d83b7d608692445b0eeaf4574",
+ "input_fingerprint": "dcbc395051859ff5ed7b9f9a0006cbf990321e911aca2d479ca835fe0987e0f6",
  "hero_checked": "fail"
 }

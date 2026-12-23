@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "al-razfa",
  "name": "Al-Razfa",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "ayyalah",
  "countries": [
@@ -104,9 +104,7 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
    "verdict": "pass",
@@ -124,6 +122,12 @@
    "notable_figures": "not described in sources",
    "regional_variants": "not described in sources",
    "lineage": "Al-Razfa is a traditional performing art of the United Arab Emirates and Oman, and is related to the Yowlah/Al-Ayyala tradition."
+  },
+  "teaching": {
+   "rhythm": "not described in sources",
+   "formation": "Two facing lines with dancers in the middle.",
+   "level_notes": "Inclusive of all ages and social classes.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -225,6 +229,28 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "Holding wooden replica rifles.",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Two facing lines with dancers filling the space between.",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Rifle manipulation",
+     "description": "Choreographed movements while holding wooden replica rifles."
+    },
+    {
+     "name": "Hair swinging",
+     "description": "Young girls swing their hair in time to the music."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Rhythms of Victory: Al-Razfa",
    "logline": "Discover the antiphonal chants and rifle-spinning heritage of the UAE and Oman.",
@@ -240,6 +266,7 @@
     "Wooden replica rifles",
     "Traditional dress"
    ],
+   "instructor_persona": "A local practitioner or elder from the UAE or Oman.",
    "music_cue": "not described in sources"
   },
   "connections": [
@@ -252,29 +279,95 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "researched_at": "2026-11-19T20:20:28Z",
   "qc_score": 9.6
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
   "via": {
    "posture": "performance",
    "rhythm": "performance",
    "sound": "performance"
   }
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "performances": [
+  {
+   "youtube_id": "PeeqKQl39_g",
+   "url": "https://www.youtube.com/watch?v=PeeqKQl39_g",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "Outdoor public stage area with a large branded backdrop ('Abu Dhabi HSBC Golf Championship'), lawns, and a modern building in the background",
+    "dancers": "Group of men in traditional white dishdashas and headdresses forming lines on the stage, plus a group of women/girls in red dresses positioned in front",
+    "formation_and_space": "Men standing in two facing lines across the stage with drummers on the flanks, and female performers kneeling/swaying in front of the stage",
+    "posture": "Upright torso, relaxed knees",
+    "footwork": "Minimal foot travel visible on the raised platform; stationary swaying or light stepping",
+    "arms_and_hands": "Men hold sticks/rifles upright in one hand, often raising them in the air; women swing their long hair from side to side",
+    "hips_and_torso": "Subtle swaying and upper body movement; women perform rhythmic hair-swinging bends",
+    "partnering": "None",
+    "levels_jumps_turns": "Standing and kneeling levels; no jumps or complex turns",
+    "costume_and_props": "Men wear white kanduras (dishdashas) and ghutras; women wear long red dresses with ornate embroidery; men hold wooden replica rifle sticks",
+    "cannot_infer": "Exact footwork details are obscured by long garments and low camera angles.",
+    "music_heard": {
+     "instruments": [
+      "drum"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 20,
+      "end_s": 40,
+      "what": "Women in red dresses kneeling and swinging their long hair rhythmically from side to side while men in white robes stand in lines holding sticks up"
+     },
+     {
+      "start_s": 115,
+      "end_s": 135,
+      "what": "Men standing in a line holding sticks raised high in the right hand while swaying slightly to the rhythm of the chanting and drumming"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 6,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 8,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/al-razfa.json"
  },
- "fingerprint": "ed5c501f57a46f64",
- "updated": "2026-12-22"
+ "fingerprint": "d8a98d385ec14b87",
+ "updated": "2026-12-23"
 }

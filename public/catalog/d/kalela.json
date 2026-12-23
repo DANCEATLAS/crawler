@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kalela",
  "name": "Kalela",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ZM"
@@ -60,9 +60,7 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -86,6 +84,17 @@
    "notable_figures": "J. Clyde Mitchell (anthropologist who documented the dance in the 1950s).",
    "regional_variants": "not described in sources",
    "lineage": "not described in sources"
+  },
+  "teaching": {
+   "basic_steps": [
+    "Form two or three lines.",
+    "Step forward in unison to the drumbeat.",
+    "Step backward in unison to the drumbeat.",
+    "Lead dancers move around the central drums."
+   ],
+   "rhythm": "Drum-led rhythmic pulse.",
+   "formation": "Two or three lines with drums at the center.",
+   "level_notes": "Beginners should focus on maintaining the line formation while moving forward and backward in time with the drums."
   },
   "claims": [
    {
@@ -157,6 +166,28 @@
    "reference_recordings": [],
    "sound_description": "A percussive, drum-heavy sound featuring a lead vocalist and a chorus singing satirical lyrics, designed to accompany a structured dance drill."
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "Forwards and backwards movement in lines.",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Two or three lines moving in a drill formation around central drums.",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Line Drill",
+     "description": "Coordinated forward and backward movement in two or three lines."
+    },
+    {
+     "name": "Drum Circle",
+     "description": "Lead dancers circling the central drums."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Satirical Pulse of the Copperbelt",
    "logline": "Discover how Zambian mine workers turned a rhythmic drill into a powerful tool for social commentary.",
@@ -169,39 +200,141 @@
     "Modern transmission and the role of the Chief's Palace.",
     "The importance of the dance in contemporary Zambian ceremonies."
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the forward and backward line movement.",
+     "drills": [
+      "Walking in a straight line to a steady 4/4 beat.",
+      "Coordinating forward steps with the group.",
+      "Coordinating backward steps with the group."
+     ]
+    }
+   ],
    "visual_motifs": [
     "Two or three lines of dancers.",
     "Three drums placed in a central cluster.",
     "Urban landscapes of the Copperbelt."
    ],
+   "instructor_persona": "A cultural historian or a local Zambian dance practitioner.",
    "music_cue": "Steady, rhythmic drumming with a clear call-and-response vocal overlay."
   },
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the rhythmic arm movements and vocal parts while seated.",
+    "standing_version": "Perform the forward and backward steps with support if necessary, focusing on the rhythm.",
+    "tempo_and_range": "Reduced tempo and limited range of motion.",
+    "counts": "Simplified 4-count rhythm.",
+    "avoid": [
+     "rapid changes in direction",
+     "unsupported balance"
+    ]
+   },
+   "children": {
+    "game_version": "A follow-the-leader game where children move in lines mimicking the lead dancer.",
+    "duration_minutes": "5",
+    "counts": "Simple 1-2-3-4 counts.",
+    "avoid": [
+     "complex footwork"
+    ]
+   },
+   "derived": true
+  },
   "researched_at": "2026-11-05T19:01:47Z",
   "qc_score": 9.85
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
   "via": {
    "posture": "performance",
    "arms": "performance",
    "rhythm": "performance"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "performances": [
+  {
+   "youtube_id": "5Lin-oDewqs",
+   "url": "https://www.youtube.com/watch?v=5Lin-oDewqs",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "Open-air school courtyard or yard with a multi-story blue and white building in the background, surrounded by a large crowd of spectators standing and watching from balconies and ground level.",
+    "dancers": "A mixed group of approximately 10 to 15 teenagers and young adults, featuring both male and female dancers in uniform-style outfits and suits.",
+    "formation_and_space": "Dancers form shifting lines and groups, moving back and forth in front of seated musicians and drummers while occasionally breaking into pairs or solo formations across the open performance area.",
+    "posture": "Upright yet relaxed torsos with slightly bent knees and weight shifting actively between feet on the beat.",
+    "footwork": "Bouncy, energetic stepping and hopping patterns on the spot and traveling forward or backward, keeping pace with the rapid drumbeats.",
+    "arms_and_hands": "Arms swing freely, gesture outwards, or are held up with hands relaxed, sometimes pointing or clapping to the rhythm.",
+    "hips_and_torso": "Subtle hip movement and bouncing torso action coordinated with the stepping rhythm.",
+    "partnering": "Independent dancing alongside peers with occasional light interaction or positioning near each other, but no close partner holds.",
+    "levels_jumps_turns": "Frequent small jumps, energetic leaping turns, and synchronized low crouching or squatting movements.",
+    "costume_and_props": "Dancers wear a mix of smart suits, school uniforms, yellow shirts with black skirts or trousers, and police-style vests; musicians wear matching yellow and red patterned tunics and headwraps.",
+    "cannot_infer": "Low resolution and fast camera panning obscure exact foot placements and individual weight transfer details.",
+    "music_heard": {
+     "instruments": [
+      "drums"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 45,
+      "end_s": 55,
+      "what": "Dancers hop and step rapidly in a line formation, swinging arms in unison to the fast drumbeat."
+     },
+     {
+      "start_s": 100,
+      "end_s": 110,
+      "what": "Group synchronizes a sudden low squatting bounce while maintaining an upright posture."
+     },
+     {
+      "start_s": 135,
+      "end_s": 145,
+      "what": "Dancers execute energetic leaps and fast footwork changes across the performance space."
+     },
+     {
+      "start_s": 235,
+      "end_s": 245,
+      "what": "Dancers drop into a low crouch and jump back up on the heavy drum accents."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 8,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 10,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/kalela.json"
  },
- "fingerprint": "c52f4411ed8fba03",
- "updated": "2026-12-22"
+ "fingerprint": "d3160e30514fe695",
+ "updated": "2026-12-23"
 }

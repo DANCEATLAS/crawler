@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kolkali",
  "name": "Kolkali",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -101,15 +101,22 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-17T21:10:01Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "94IDUX9D0Ws",
+    "title": "BEST OF EVER SEEN KOLKALI VEDIO KOLKALI STEPS MALAYALAM കോല്‍കളി പഠിക്കാം കോല്‍കളിയുടെ പഠന രീതി",
+    "channel": "Thekkil Suhail",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "parichamuttukali",
    "velakali",
@@ -126,6 +133,16 @@
    "notable_figures": "not described in sources",
    "regional_variants": "There are two primary styles of Kolkali in Kerala: the actual Kolkali (which includes Thacholikali and Rajasooyam) and Thekkan Koladi. The actual Kolkali is nearly extinct, while Thekkan Koladi remains active in state festivals. A distinct regional variant is performed as a marriage dance in Lakshadweep.",
    "lineage": "Kolkali belongs to a lineage of Kerala performing arts that evolved from Kalarippayattu, alongside related forms such as Parichhamuttumkali, Velakali, Oachirakah, and Yatrakali."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Circular formation step keeping rhythm with special steps",
+    "Expanding and contracting the circle",
+    "Striking two-foot-long sticks in attack and defense patterns"
+   ],
+   "rhythm": "Begins with a slow tempo that gradually increases in speed and pitch toward a climax",
+   "formation": "Circular formation of 10 to 20 dancers (12 to 16 in Lakshadweep)",
+   "level_notes": "Requires physical stamina, deep bends, and coordination derived from martial art conditioning."
   },
   "claims": [
    {
@@ -216,6 +233,24 @@
    "reference_recordings": [],
    "sound_description": "The music features driving percussion from a small Chenda drum and small cymbals, accompanied by group singing. The sound begins at a slow, measured pace and progressively increases in pitch and tempo, driving the dancers toward an energetic climax."
   },
+  "movement_profile": {
+   "posture": "Body postures and deep bends taken directly from Kalarippayattu training",
+   "footwork": "Special steps and footwork borrowed directly from Kalarippayattu",
+   "arms_and_hands": "Wielding two-foot long sticks, striking stick against stick in attack and defense",
+   "hips_and_torso": "Body extension and deep bending required in performance",
+   "formation_and_space": "Circular formation where the circle expands and contracts as the dance progresses",
+   "partnering": "not described in sources",
+   "tempo_feel": "Begins with a slow tempo that gradually increases",
+   "signature_moves": [
+    {
+     "name": "Stick Striking Circle",
+     "description": "Dancers move in an expanding and contracting circle while striking two-foot sticks together."
+    }
+   ],
+   "levels_and_jumps": "Includes leaps, turns, and deep bends",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "Striking Rhythm: The Martial Roots of Kolkali",
    "logline": "Explore how dancers in Kerala and Lakshadweep transform martial arts training into a fast-paced, stick-striking circle dance.",
@@ -226,11 +261,38 @@
     "The gradual acceleration of tempo and rise in pitch of the Chenda drum and cymbals.",
     "The climax of the dance at the Kerala School Kalolsavam festival."
    ],
+   "lesson_ladder": [
+    {
+     "level": "Level 1",
+     "goal": "Learn the basic circular walking step and rhythm.",
+     "drills": [
+      "Walk in a circle maintaining even spacing.",
+      "Keep basic time to a slow drum beat."
+     ]
+    },
+    {
+     "level": "Level 2",
+     "goal": "Introduce stick striking in pairs.",
+     "drills": [
+      "Tap sticks on alternating counts.",
+      "Practice expanding and contracting the circle radius."
+     ]
+    },
+    {
+     "level": "Level 3",
+     "goal": "Execute deep bends and accelerated tempo.",
+     "drills": [
+      "Incorporate deep knee bends modeled on martial postures.",
+      "Practice the gradual tempo acceleration leading to the climax."
+     ]
+    }
+   ],
    "visual_motifs": [
     "Two-foot wooden sticks striking against each other",
     "Expanding and contracting human circles",
     "Traditional white lungi and headscarf in Lakshadweep"
    ],
+   "instructor_persona": "A traditional practitioner grounded in regional folk arts and martial conditioning.",
    "music_cue": "Starts with a steady, slow rhythm on a small Chenda drum and cymbals, gradually quickening in pitch and tempo."
   },
   "connections": [
@@ -253,6 +315,31 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the stick-striking patterns while seated in a chair, keeping upper body movements moderate.",
+    "standing_version": "Stand in place without traveling in a circle, practicing stick strikes at a reduced, steady tempo.",
+    "tempo_and_range": "Reduced tempo with limited range of motion for deep bends and leaps.",
+    "counts": "Count in steady 4/4 time without acceleration.",
+    "avoid": [
+     "balance",
+     "knees",
+     "spine",
+     "jumps"
+    ]
+   },
+   "children": {
+    "game_version": "A rhythmic stick-tapping game performed in a circle where children match their strikes to a steady drumbeat.",
+    "duration_minutes": "3",
+    "counts": "Simplified 4-count rhythm.",
+    "avoid": [
+     "deep martial bends",
+     "rapid acceleration",
+     "leaps"
+    ]
+   },
+   "derived": true
+  },
   "footage": [
    {
     "title": "File:Kolkali of Hindus of Malabar.webm",
@@ -280,25 +367,186 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
   "via": {
    "signature_moves": "performance",
    "rhythm": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "94IDUX9D0Ws",
+   "url": "https://www.youtube.com/watch?v=94IDUX9D0Ws",
+   "title": "BEST OF EVER SEEN KOLKALI VEDIO KOLKALI STEPS MALAYALAM കോല്‍കളി പഠിക്കാം കോല്‍കളിയുടെ പഠന രീതി",
+   "channel": "Thekkil Suhail",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "Malayalam",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the basic stick-striking pattern with a group of students."
+    },
+    {
+     "t": "1:14",
+     "seconds": 74,
+     "segment": "breakdown",
+     "note": "The teacher explains the importance of the rhythm and the role of the cymbals."
+    },
+    {
+     "t": "2:18",
+     "seconds": 138,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the specific stick-striking sequence for the students."
+    },
+    {
+     "t": "4:00",
+     "seconds": 240,
+     "segment": "other",
+     "note": "The teacher shares his experience and passion for teaching Kolkali."
+    },
+    {
+     "t": "4:53",
+     "seconds": 293,
+     "segment": "other",
+     "note": "A student shares her perspective on learning the dance."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic strike",
+     "counts": "1-2-3-4",
+     "description": "A rhythmic pattern of striking sticks together in a circular formation."
+    }
+   ],
+   "cues": [
+    "1-2-3-4",
+    "1-2"
+   ],
+   "images": [
+    "The rhythm is compared to the sound of cymbals."
+   ],
+   "common_mistakes": [
+    "The teacher corrects the students' timing and the way they hold the sticks."
+   ],
+   "teacher_style": "The teacher is a patient and encouraging instructor who uses a hands-on approach to guide his students. He breaks down complex movements into manageable parts and provides clear, rhythmic demonstrations.",
+   "distinctive_method": "The teacher uses a hands-on approach, physically guiding the students' movements and correcting their posture and timing.",
+   "what_works": [
+    "The teacher's hands-on approach and clear demonstrations make the steps easy to follow.",
+    "The repetition of the rhythmic patterns helps students internalize the movements."
+   ],
+   "what_hinders": [
+    "The lack of a formal structure or progression might make it difficult for some students to grasp the full dance."
+   ],
+   "evidence": [
+    {
+     "start_s": 10,
+     "end_s": 20,
+     "topic": "teaching",
+     "observation": "The teacher is standing in the center of a circle of students, demonstrating the stick-striking pattern.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 114,
+     "end_s": 124,
+     "topic": "teaching",
+     "observation": "The teacher is explaining the importance of the rhythm and the role of the cymbals.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 218,
+     "end_s": 228,
+     "topic": "teaching",
+     "observation": "The teacher is breaking down the specific stick-striking sequence for the students.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "MfkfGjlqaf4",
+   "url": "https://www.youtube.com/watch?v=MfkfGjlqaf4",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "on a covered outdoor stage with a red carpet at a college festival in India",
+    "dancers": "ten young men in a group",
+    "formation_and_space": "initially standing in a line facing forward, transitioning into a circular formation and crouching patterns",
+    "posture": "upright to deeply bent knees with athletic stances",
+    "footwork": "stepping, skipping, and leaping on the beat with quick weight shifts",
+    "arms_and_hands": "each dancer holds a wooden stick in each hand, striking them together and overhead in rhythm",
+    "hips_and_torso": "bouncing and bending the torso forward and upright in coordination with leg movements",
+    "partnering": "none; dancers coordinate stick strikes with neighbors",
+    "levels_jumps_turns": "standing, leaping, and dropping down to kneel on the floor in sequence",
+    "costume_and_props": "matching maroon short-sleeve shirts worn over various patterned dhotis/lungis; each holds two wooden sticks",
+    "cannot_infer": "exact foot placement details are partially obscured by long garments and quick motion",
+    "music_heard": {
+     "instruments": [
+      "drum",
+      "cymbals"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 19,
+      "end_s": 27,
+      "what": "dancers raise sticks high overhead while skipping and leaping in a circle"
+     },
+     {
+      "start_s": 51,
+      "end_s": 63,
+      "what": "dancers squat and kneel in a row while continuing to strike sticks"
+     },
+     {
+      "start_s": 219,
+      "end_s": 230,
+      "what": "dancers crouch low and strike sticks across from each other in a line"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
   "gaps": 5,
-  "runtime_min": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/kolkali.json"
  },
- "fingerprint": "b7b7d65b92dcaad9",
- "updated": "2026-12-22"
+ "fingerprint": "761e77209eed7f5f",
+ "updated": "2026-12-23"
 }

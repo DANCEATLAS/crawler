@@ -2,7 +2,7 @@
  "slug": "aleke",
  "name": "Aleke",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:27Z",
  "researched_at": "2026-11-27T20:02:12Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -188,17 +188,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Step in time with the primary drum beat",
-     "Engage in call-and-response vocalizing if part of the ensemble",
-     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -220,15 +218,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Find the pulse",
-   "level": "beginner",
+   "goal": "the first steps of Aleke",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Find the pulse.",
+      "Chapter 1 — First steps. Today: the first steps of Aleke.",
       "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: An energetic Maroon youth leader who bridges traditional knowledge with modern style."
      ],
@@ -269,33 +267,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Step in time with the primary drum beat",
-      "Step 2: Engage in call-and-response vocalizing if part of the ensemble",
-      "Drill: Clapping the basic 4/4 beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Maintain a rhythmic bounce in the knees to match the fast tempo",
-      "Drill: Walking in place to a fast tempo"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -304,8 +301,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Basic knee bounce on every beat"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,14 +317,10 @@
       "Stiffness; the dance requires fluid response to rapid percussion."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on upper body rhythmic pulsing and hand clapping to the beat. · For children: A call-and-response game where children mimic the leader's movements."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on upper body rhythmic pulsing and hand clapping to the beat.",
-      "For children: A call-and-response game where children mimic the leader's movements."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -350,7 +342,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Find the pulse.",
+      "You can now: the first steps of Aleke.",
       "Aleke is primarily a genre of entertainment and social expression.",
       "Next: Chapter 2."
      ],
@@ -365,15 +357,15 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Syncopation",
-   "level": "intermediate",
+   "goal": "the building the dance of Aleke",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Syncopation.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Aleke.",
       "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: An energetic Maroon youth leader who bridges traditional knowledge with modern style."
      ],
@@ -414,33 +406,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Step in time with the primary drum beat",
-      "Step 2: Engage in call-and-response vocalizing if part of the ensemble",
-      "Drill: Shifting weight on the off-beats"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Maintain a rhythmic bounce in the knees to match the fast tempo",
-      "Drill: Coordinating torso pulses with drum accents"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
     },
     {
      "code": "combine",
@@ -449,8 +440,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Basic call-and-response vocalizing while moving"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -466,14 +456,10 @@
       "Stiffness; the dance requires fluid response to rapid percussion."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on upper body rhythmic pulsing and hand clapping to the beat. · For children: A call-and-response game where children mimic the leader's movements."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on upper body rhythmic pulsing and hand clapping to the beat.",
-      "For children: A call-and-response game where children mimic the leader's movements."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -495,7 +481,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Syncopation.",
+      "You can now: the building the dance of Aleke.",
       "The genre is associated with the Ndjuka (Aukan) people of eastern Suriname.",
       "Next: Chapter 3."
      ],
@@ -559,17 +545,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Engage in call-and-response vocalizing if part of the ensemble",
-      "Step 2: Maintain a rhythmic bounce in the knees to match the fast tempo"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -609,14 +595,10 @@
       "Stiffness; the dance requires fluid response to rapid percussion."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on upper body rhythmic pulsing and hand clapping to the beat. · For children: A call-and-response game where children mimic the leader's movements."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on upper body rhythmic pulsing and hand clapping to the beat.",
-      "For children: A call-and-response game where children mimic the leader's movements."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -788,7 +770,8 @@
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
-  "signature moves"
+  "signature moves",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Music_of_Suriname",
@@ -797,6 +780,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9722299f35fc1a5ae7049dc49fadda9aff372f11b6e2fc212fe4246c6ee783ad",
+ "input_fingerprint": "4e81f6dc1126928fe2a05c392d0c65809ca2a10c0c140a17a20cb993291d59f2",
  "hero_checked": "pass"
 }

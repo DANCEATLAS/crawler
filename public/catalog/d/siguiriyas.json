@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "siguiriyas",
  "name": "siguiriyas",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ES"
@@ -103,15 +103,36 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-16T22:04:03Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "6NRHUNNjSi0",
+    "title": "Seguiriyas- beginner class by Judith Garcia",
+    "channel": "Judith Garcia",
+    "level": "beginner",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "kQMbs2Q8d2s",
+    "title": "Flamenco Paso a Paso Vol.63 | Marcaje y remate en Seguiriyas sin detener el baile",
+    "channel": "BG FLAMENCO",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "AkvA5pdFJxM",
+    "title": "Ritmo Flamenco master class siguiriyas",
+    "channel": "Anjelica Scannura",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "solea"
   ]
@@ -126,6 +147,18 @@
    "notable_figures": "El Planeta (credited with the oldest style), El Fillo, Frasco el Colorao, La Niña de los Peines, Vicente Escudero (who introduced the dance in 1940), Paco La Luz, Silverio Franconetti, Diego Bermúdez Cala ('El Tenazas'), and Manolo Caracol.",
    "regional_variants": "Variants differ across Andalusian regions: Cádiz features simple, unornamented styles (El Planeta), while Triana offers highly ornate interpretations (Frasco el Colorao, La Niña de los Peines). Related styles governed by the same compás include serranas, livianas, and cabales (major-key siguiriyas).",
    "lineage": "Derived from primitive tonás. It forms part of the core cante jondo alongside soleares and tientos, and shares rhythmic frameworks with serranas and livianas."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Guitar and singer introduction",
+    "Entrada (ceremonious entrance)",
+    "Letra response",
+    "Escobilla (footwork section)",
+    "Danced falseta"
+   ],
+   "rhythm": "12-count compás with accents on 1, 3, 5, 8, 11",
+   "formation": "Solo or duet performance",
+   "level_notes": "Advanced due to rubato timing, emotional intensity, and complex compás structure."
   },
   "claims": [
    {
@@ -221,6 +254,24 @@
    ],
    "sound_description": "A deep, agonizing vocal performance delivered with rubato flexibility, anchored by sharp guitar bass attacks, steady palmas, and intricate counter-rhythms."
   },
+  "movement_profile": {
+   "posture": "Solemn, ceremonious, and pausado",
+   "footwork": "Escobilla footwork creating interlocking counter-rhythms with the compás",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Solo performance space focused on theatrical or traditional staging",
+   "partnering": "not described in sources",
+   "tempo_feel": "Pausado with fluctuating rubato speed",
+   "signature_moves": [
+    {
+     "name": "Escobilla",
+     "description": "A dedicated footwork section performed by the dancer creating counter-rhythms."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "advanced",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Dark Heart of Flamenco",
    "logline": "Discover siguiriyas, the solemn cante jondo palo born from Romani heritage and driven by a haunting 12-beat compás.",
@@ -231,11 +282,39 @@
     "Vicente Escudero's 1940 invention of the siguiriyas dance",
     "Mastering the solemn entrada and escobilla footwork"
    ],
+   "lesson_ladder": [
+    {
+     "level": "beginner",
+     "goal": "Understand the 12-count compás rhythm structure",
+     "drills": [
+      "Clapping the 1, 3, 5, 8, 11 accent pattern",
+      "Walking slowly on the primary beat",
+      "Practicing basic palmas timing"
+     ]
+    },
+    {
+     "level": "intermediate",
+     "goal": "Align movement with the singer's letra",
+     "drills": [
+      "Stepping to the 6-6-11-6 verse meter",
+      "Matching footwork timing with guitar strokes"
+     ]
+    },
+    {
+     "level": "advanced",
+     "goal": "Perform the solemn entrance and escobilla",
+     "drills": [
+      "Executing the ceremonious entrada",
+      "Interlocking footwork counter-rhythms"
+     ]
+    }
+   ],
    "visual_motifs": [
     "A lone guitarist striking deep bass notes under moody lighting",
     "A dancer's shoes sharply tapping counter-rhythms against wooden boards",
     "The raw, expressive face of a singer delivering an 'Ay' melisma"
    ],
+   "instructor_persona": "A rigorous flamenco historian emphasizing emotional gravity, historical respect, and rhythmic precision.",
    "music_cue": "A sharp guitar introduction with heavy bass attacks followed by a wailing cante jondo 'Ay'."
   },
   "connections": [
@@ -268,29 +347,345 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated rhythmic tapping of the 12-count compás using hands and soft foot stamps",
+    "standing_version": "Slow, supported weight shifts matching the 12-beat cycle without deep bends",
+    "tempo_and_range": "Reduced tempo, minimal physical range of motion",
+    "counts": "Count 1, 3, 5, 8, 11",
+    "avoid": [
+     "fast footwork",
+     "sudden shifts",
+     "balance strain"
+    ]
+   },
+   "children": {
+    "game_version": "Rhythmic clapping game following the 12-count accent pattern",
+    "duration_minutes": "5",
+    "counts": "Simplified 5-beat count",
+    "avoid": [
+     "complex emotional themes",
+     "intense physical strain"
+    ]
+   },
+   "derived": true
+  },
   "researched_at": "2026-11-06T17:06:57Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
   "via": {
    "arms": "performance",
    "signature_moves": "performance",
    "study_video": "lesson"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "6NRHUNNjSi0",
+   "url": "https://www.youtube.com/watch?v=6NRHUNNjSi0",
+   "title": "Seguiriyas- beginner class by Judith Garcia",
+   "channel": "Judith Garcia",
+   "analysed_on": "2026-12-05",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12",
+   "parts": [
+    {
+     "t": "0:39",
+     "seconds": 39,
+     "segment": "intro",
+     "note": "Teacher walks onto the studio floor and takes position"
+    },
+    {
+     "t": "1:45",
+     "seconds": 105,
+     "segment": "full_demo",
+     "note": "Full demonstration of posture and arm movements"
+    },
+    {
+     "t": "2:13",
+     "seconds": 133,
+     "segment": "breakdown",
+     "note": "Demonstrating footwork and counts"
+    },
+    {
+     "t": "5:57",
+     "seconds": 357,
+     "segment": "follow_along",
+     "note": "Practicing along with another participant in the studio"
+    }
+   ],
+   "teacher_style": "Judith Garcia demonstrates steps with steady poise in a mirror-walled studio, guiding learners through traditional counts. She primarily dances along and marks rhythms clearly while maintaining a calm instructor presence.",
+   "distinctive_method": "Demonstrating continuously with minimal verbal interruption while relying on the music and rhythm.",
+   "what_works": [
+    "Clear repetition and full studio view"
+   ],
+   "what_hinders": [
+    "No verbal instruction during the initial segments"
+   ],
+   "evidence": [
+    {
+     "start_s": 39,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "Teacher enters the studio and sets posture facing the mirror",
+     "viewpoint": "front view, mirrored",
+     "cannot_infer": "exact technique details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 145,
+     "end_s": 210,
+     "topic": "movement",
+     "observation": "Teacher executes arm positions and upper body carriage",
+     "viewpoint": "back view, mirrored",
+     "cannot_infer": "precise hand styling",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "AkvA5pdFJxM",
+   "url": "https://www.youtube.com/watch?v=AkvA5pdFJxM",
+   "title": "Ritmo Flamenco master class siguiriyas",
+   "channel": "Anjelica Scannura",
+   "analysed_on": "2026-12-04",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "1-2-1-2-1-2-3-1-2-3-1",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Teacher introduces the material from a master class at Ritmo Flamenco"
+    },
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates compas and footwork sequences counting aloud"
+    },
+    {
+     "t": "2:30",
+     "seconds": 150,
+     "segment": "breakdown",
+     "note": "Teacher adjusts pants and breaks down footwork phrase facing front and back"
+    },
+    {
+     "t": "4:50",
+     "seconds": 290,
+     "segment": "slow_practice",
+     "note": "Teacher reviews the full phrase of footwork slowly"
+    },
+    {
+     "t": "5:37",
+     "seconds": 337,
+     "segment": "recap",
+     "note": "Closing remarks and encouragement for practice"
+    }
+   ],
+   "steps": [
+    {
+     "name": "plantas",
+     "counts": "1-2-1-2-1-2-3-1-2-3-1",
+     "description": "Flamenco footwork pattern starting on the left leg"
+    }
+   ],
+   "cues": [
+    "Left leg starts",
+    "These are plantas",
+    "Flick down and flip and back"
+   ],
+   "teacher_style": "The teacher breaks down flamenco footwork and counts slowly for students without music. She demonstrates combinations from multiple angles, including front and back views.",
+   "distinctive_method": "Counting the complex 12-beat compás verbally without musical accompaniment while performing complex footwork variations.",
+   "what_works": [
+    "Counting out loud helps follow the rhythm without music",
+    "Showing the footwork from both front and back angles"
+   ],
+   "what_hinders": [
+    "Lack of background music makes timing harder to internalize"
+   ],
+   "evidence": [
+    {
+     "start_s": 25,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "Teacher demonstrates footwork sequence facing sideways and front in a studio",
+     "viewpoint": "front and side, unknown if mirrored",
+     "cannot_infer": "exact weight transfer details in soft shoes",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 230,
+     "end_s": 250,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates intricate footwork facing forward with hands on hips",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "sound dynamics without direct audio feedback",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "kQMbs2Q8d2s",
+   "url": "https://www.youtube.com/watch?v=kQMbs2Q8d2s",
+   "title": "Flamenco Paso a Paso Vol.63 | Marcaje y remate en Seguiriyas sin detener el baile",
+   "channel": "BG FLAMENCO",
+   "analysed_on": "2026-12-06",
+   "level": "intermediate",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6-7-8-9-10-11-12",
+   "parts": [
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates footwork and body placement for marcaje y remate"
+    },
+    {
+     "t": "0:44",
+     "seconds": 44,
+     "segment": "slow_practice",
+     "note": "Breaking down footwork step by step with slower tempo and counts"
+    },
+    {
+     "t": "1:10",
+     "seconds": 70,
+     "segment": "full_demo",
+     "note": "Demonstrating the sequence with arm movements and footwork combined"
+    },
+    {
+     "t": "1:47",
+     "seconds": 107,
+     "segment": "recap",
+     "note": "Repeating the sequence from another angle or with counts"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Marcaje y remate",
+     "counts": "12-beat compas",
+     "description": "Footwork and arm coordination sequence in Seguiriyas"
+    }
+   ],
+   "cues": [
+    "Ese piececito hay que levantarlo",
+    "Ese bracito"
+   ],
+   "teacher_style": "The teacher demonstrates footwork and body positioning step by step, using verbal counts and clapping to guide the students. He performs the movements facing away from the camera in front of a mirror while explaining details.",
+   "distinctive_method": "Combining detailed footwork breakdowns with mirror-guided group practice",
+   "what_works": [
+    "Clear visual demonstration facing the mirror",
+    "Repetition of footwork sequences at a slower pace"
+   ],
+   "what_hinders": [
+    "Limited verbal explanation of counts",
+    "Fast transitions between steps"
+   ],
+   "evidence": [
+    {
+     "start_s": 12,
+     "end_s": 42,
+     "topic": "movement",
+     "observation": "Teacher demonstrates footwork pattern while facing the mirror with students behind him",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "xumQS4tDDdk",
+   "url": "https://www.youtube.com/watch?v=xumQS4tDDdk",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "a studio or stage with a plain light-colored backdrop, also showing musicians nearby",
+    "dancers": "one man and one woman, partnered",
+    "formation_and_space": "the couple moves together in the center of the open floor space",
+    "posture": "upright torso, erect and proud posture with slightly bent knees and weight shifted dynamically",
+    "footwork": "percussive heel and toe strikes tapping and stamping rapidly against the floor in rhythm with the music",
+    "arms_and_hands": "arms held high with graceful wrist rotations and expressive hand movements; the woman holds her ruffled skirt at times",
+    "hips_and_torso": "torso remains upright and restrained while hips adjust slightly with shifts in weight and footwork",
+    "partnering": "partnered couple dancing closely in coordination, occasionally holding hands or moving in tandem without continuous physical contact",
+    "levels_jumps_turns": "upright dancing with sharp turns and rapid footwork steps on the floor, no floor work or high jumps",
+    "costume_and_props": "woman wears a white ruffled flamenco dress with a low back; man wears a dark jacket, trousers, and shirt",
+    "cannot_infer": "exact 12-beat compás counting from visual cues alone and subtle micro-movements of the feet due to monochrome low-resolution footage",
+    "music_heard": {
+     "instruments": [
+      "guitar",
+      "percussion / clapping"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "compound"
+    },
+    "signature_moments": [
+     {
+      "start_s": 12,
+      "end_s": 16,
+      "what": "the dancers strike sharp percussive footwork stamps while holding arms aloft"
+     },
+     {
+      "start_s": 27,
+      "end_s": 32,
+      "what": "close-up on rapid heel work tapping out intricate counter-rhythms"
+     },
+     {
+      "start_s": 44,
+      "end_s": 49,
+      "what": "the female dancer executes a sharp turn while holding her ruffled skirt out"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 5,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 6,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/siguiriyas.json"
  },
- "fingerprint": "41992636fbbcb399",
- "updated": "2026-12-22"
+ "fingerprint": "d7f78101e0c758ce",
+ "updated": "2026-12-23"
 }

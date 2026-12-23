@@ -1,6 +1,6 @@
 {
  "slug": "didong",
- "qc_at": "2026-11-17T20:48:50Z",
+ "qc_at": "2026-12-23T03:52:03Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['religious']"
+   "detail": "sacred=False cues=['religious'] read=open"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "Accurate and well-supported profile on Didong from Aceh. Excellent adherence to evidence claims."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "judge_score=9.3"
  ],

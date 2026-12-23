@@ -1,8 +1,8 @@
 # Metelytsia — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; notable figures; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A traditionalist who emphasizes the connection between the weather and the body.
@@ -76,13 +76,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Form a closed circle with the group
-NARRATION: Begin choral singing or wait for the violin cue
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how ancient Slavic communities transformed the chaos of a winter storm into a disciplined, spinning circle dance.
@@ -90,11 +87,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Circle · 13 min
+## Chapter 1 · First steps — the first steps of Metelytsia · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Circle.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Metelytsia.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A traditionalist who emphasizes the connection between the weather and the body.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -113,19 +110,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form a closed circle with the group
-NARRATION: Step 2: Begin choral singing or wait for the violin cue
-NARRATION: Drill: Walking the Khorovod circle in unison
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute rapid spinning movements while maintaining the circle
-NARRATION: Step 4: Transition swiftly between choreographed figures to mimic wind patterns
-NARRATION: Drill: Maintaining equal spacing while moving
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -137,9 +130,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the choral singing while using arm rotations to mimic the spinning figures. · For children: The 'Snowstorm' game: dancers must spin when the music speeds up and freeze when it stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the choral singing while using arm rotations to mimic the spinning figures. · For children: The 'Snowstorm' game: dancers must spin when the music speeds up and freeze when it stops. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -150,18 +141,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Circle.
+NARRATION: You can now: the first steps of Metelytsia.
 NARRATION: The dance is a symbolic representation of a snowstorm (metelitsa).
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Spin · 13 min
+## Chapter 2 · Building the dance — the building the dance of Metelytsia · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Spin.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Metelytsia.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A traditionalist who emphasizes the connection between the weather and the body.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -180,18 +171,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form a closed circle with the group
-NARRATION: Step 2: Begin choral singing or wait for the violin cue
-NARRATION: Drill: Individual spinning while moving along the circle's path
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute rapid spinning movements while maintaining the circle
-NARRATION: Step 4: Transition swiftly between choreographed figures to mimic wind patterns
 NARRATION: Spinning Figures: Swift, choreographed rotations that symbolize a snowstorm.
-NARRATION: Drill: Coordinating the start and stop of a spin with a vocal cue
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,9 +192,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the choral singing while using arm rotations to mimic the spinning figures. · For children: The 'Snowstorm' game: dancers must spin when the music speeds up and freeze when it stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the choral singing while using arm rotations to mimic the spinning figures. · For children: The 'Snowstorm' game: dancers must spin when the music speeds up and freeze when it stops. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -219,17 +203,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Spin.
+NARRATION: You can now: the building the dance of Metelytsia.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Blizzard · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Metelytsia · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Blizzard.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Metelytsia.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A traditionalist who emphasizes the connection between the weather and the body.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -248,16 +232,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Execute rapid spinning movements while maintaining the circle
-NARRATION: Step 2: Transition swiftly between choreographed figures to mimic wind patterns
-NARRATION: Drill: Executing 'swift changes' of figures without breaking the formation
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Spinning Figures: Swift, choreographed rotations that symbolize a snowstorm.
-NARRATION: Drill: Increasing tempo to match a violin accompaniment
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -272,9 +253,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the choral singing while using arm rotations to mimic the spinning figures. · For children: The 'Snowstorm' game: dancers must spin when the music speeds up and freeze when it stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the choral singing while using arm rotations to mimic the spinning figures. · For children: The 'Snowstorm' game: dancers must spin when the music speeds up and freeze when it stops. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -285,7 +264,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Blizzard.
+NARRATION: You can now: the dancing it fully of Metelytsia.
 NARRATION: Metelytsia is a subclass of East-Slavic folk dance and retains the character of the ancient Khorovod.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

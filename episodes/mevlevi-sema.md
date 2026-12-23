@@ -1,11 +1,11 @@
 # Mevlevi Sema Ceremony — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-23 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** Reverent, calm documentary narrator presenting historical and spiritual context without exoticism.
+**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 **Say it:** Mevlevi Sema Ceremony, Sema, Whirling Dervishes, Mevlevi ayin, Semazen ceremony
 
 ## Episode 1 · Meet Mevlevi Sema Ceremony · 8 min

@@ -1,6 +1,6 @@
 # Dhemsa — episode pack
 
-*Status: draft · built 2026-12-22 · judge 8.95 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 8.95 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the costume & setting section; two or more connections; teaching steps written out
 
@@ -71,13 +71,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Interlock arms by holding adjacent dancers by the shoulder and waist
-NARRATION: Step in group synchronization following the lead beat of the dhol, tamak', changu, and mahuri
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Desia and Gond dancers interlock shoulders and waists to perform Dhemsa late into the night during the annual festival of Chait Parab.
@@ -85,11 +82,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish group interlock position · 13 min
+## Chapter 1 · First steps — the first steps of Dhemsa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish group interlock position.
-NARRATION: Level: Level 1. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Dhemsa.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A respectful, grounded documentary host focused on collective movement mechanics and indigenous instrumental music.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -110,15 +107,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Interlock arms by holding adjacent dancers by the shoulder and waist
-NARRATION: Step 2: Step in group synchronization following the lead beat of the dhol, tamak', changu, and mahuri
-NARRATION: Drill: Stand side-by-side in a line and place right hand on adjacent dancer's waist and left hand on shoulder
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Practice walking in sync while maintaining shoulder and waist contact without breaking grip
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -144,18 +138,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish group interlock position.
+NARRATION: You can now: the first steps of Dhemsa.
 NARRATION: Dhemsa is generally performed late at night during annual community ceremonies including Chait Parab and Pus Puni (also referred to as Pus Parab).
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Synchronize movement with percussion cues · 13 min
+## Chapter 2 · Building the dance — the building the dance of Dhemsa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Synchronize movement with percussion cues.
-NARRATION: Level: Level 2. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Dhemsa.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A respectful, grounded documentary host focused on collective movement mechanics and indigenous instrumental music.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -176,16 +170,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Interlock arms by holding adjacent dancers by the shoulder and waist
-NARRATION: Step 2: Step in group synchronization following the lead beat of the dhol, tamak', changu, and mahuri
-NARRATION: Drill: Step in group formation to the steady beat of the dhol and changu drums
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shoulder-Waist Hold: Dancers interlock by holding adjacent participants firmly by the shoulder and waist while stepping to the drum rhythm.
-NARRATION: Drill: Maintain uniform group spatial distance during line movement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,18 +202,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Synchronize movement with percussion cues.
+NARRATION: You can now: the building the dance of Dhemsa.
 NARRATION: The sources note musical roles such as the Mohuria (the mahuri player) and cultural performance groups including the Gondwana Jangom Dhemsa Rela Nrutya Dal and artists of the Gond Tribe.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Full group performance simulation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Dhemsa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Full group performance simulation.
-NARRATION: Level: Level 3. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Dhemsa.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A respectful, grounded documentary host focused on collective movement mechanics and indigenous instrumental music.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -243,12 +234,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Interlock arms by holding adjacent dancers by the shoulder and waist
-NARRATION: Step 2: Step in group synchronization following the lead beat of the dhol, tamak', changu, and mahuri
-NARRATION: Drill: Execute full continuous group dance following live mahuri (Mohuria) melodic changes and drum accents
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shoulder-Waist Hold: Dancers interlock by holding adjacent participants firmly by the shoulder and waist while stepping to the drum rhythm.
@@ -277,7 +266,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Full group performance simulation.
+NARRATION: You can now: the dancing it fully of Dhemsa.
 NARRATION: Dhemsa is classified as an Indian tribal folk dance, often associated alongside related tribal forms such as the Rela dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

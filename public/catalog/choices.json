@@ -5,11 +5,11 @@
  "how_to_read": "axes: one question each. options: the choices under it. Every count is of the dances on the starting line (ready_dances) unless its name says otherwise. to_show: up to three dances with a moment of a lesson; a dance two kinds of witness stand behind comes first, then one whose moment is the dance danced. dances: the ready dances under the choice, in the same order. A part of the world has its places under 'then'.",
  "what_a_demonstration_is_today": {
   "says": "A moment of a teacher's lesson, opened at its second on the film's own platform; the name of a recording, which opens as a search on a music service; pictures the library may show. The mentor has no body that moves and no voice that sings: nothing here is the mentor's own.",
-  "ready_dances": 210,
-  "with_a_moment_of_a_lesson": 209,
-  "of_them_the_dance_danced": 89,
+  "ready_dances": 223,
+  "with_a_moment_of_a_lesson": 222,
+  "of_them_the_dance_danced": 94,
   "with_a_song_named": 85,
-  "with_three_pictures": 92,
+  "with_three_pictures": 98,
   "a_recording_the_mentor_may_play_itself": 0,
   "a_figure_that_dances_the_step": "not made",
   "dress_and_place_that_change_with_the_dance": "not made",
@@ -98,8 +98,8 @@
     "Central Asia",
     "Oceania"
    ],
-   "ready_dances": 210,
-   "with_the_dance_danced": 89,
+   "ready_dances": 223,
+   "with_the_dance_danced": 94,
    "with_a_song_named": 85
   },
   {
@@ -108,7 +108,7 @@
    "choices": [
     "hips"
    ],
-   "ready_dances": 26,
+   "ready_dances": 27,
    "with_the_dance_danced": 11,
    "with_a_song_named": 13
   },
@@ -118,8 +118,8 @@
    "choices": [
     "sensual_and_romantic"
    ],
-   "ready_dances": 22,
-   "with_the_dance_danced": 10,
+   "ready_dances": 24,
+   "with_the_dance_danced": 11,
    "with_a_song_named": 14
   },
   {
@@ -128,7 +128,7 @@
    "choices": [
     "powerful"
    ],
-   "ready_dances": 18,
+   "ready_dances": 20,
    "with_the_dance_danced": 5,
    "with_a_song_named": 7
   }
@@ -141,14 +141,14 @@
   "axes": 11,
   "choices": 64,
   "choices_nothing_answers": 6,
-  "choices_with_a_ready_dance": 54,
-  "choices_with_a_moment_to_show": 54,
-  "choices_with_the_dance_danced": 54,
+  "choices_with_a_ready_dance": 55,
+  "choices_with_a_moment_to_show": 55,
+  "choices_with_the_dance_danced": 55,
   "choices_with_a_song_named": 49,
-  "choices_with_nothing_to_show": 10,
+  "choices_with_nothing_to_show": 9,
   "places": 165,
-  "places_with_a_ready_dance": 56,
-  "ready_dances": 210,
+  "places_with_a_ready_dance": 60,
+  "ready_dances": 223,
   "ready_dances_with_no_place": 0,
   "subjects_of_study_it_waits_for": 5,
   "of_them_read": 3
@@ -162,9 +162,9 @@
     {
      "choice": "Africa",
      "says": "Africa",
-     "dances_that_may_be_taught": 92,
-     "ready_dances": 10,
-     "with_a_moment_of_a_lesson": 10,
+     "dances_that_may_be_taught": 120,
+     "ready_dances": 11,
+     "with_a_moment_of_a_lesson": 11,
      "with_the_dance_danced": 5,
      "with_a_song_named": 6,
      "with_three_pictures": 3,
@@ -234,15 +234,16 @@
       "batuque",
       "funana",
       "makossa",
-      "mbalax"
+      "mbalax",
+      "sega"
      ],
      "places": 37,
-     "places_with_a_ready_dance": 7,
+     "places_with_a_ready_dance": 8,
      "then": [
       {
        "choice": "ZA",
        "says": "South Africa",
-       "dances_that_may_be_taught": 12,
+       "dances_that_may_be_taught": 14,
        "ready_dances": 3,
        "with_a_moment_of_a_lesson": 3,
        "with_the_dance_danced": 2,
@@ -380,9 +381,41 @@
        ]
       },
       {
+       "choice": "MU",
+       "says": "Mauritius",
+       "dances_that_may_be_taught": 1,
+       "ready_dances": 1,
+       "with_a_moment_of_a_lesson": 1,
+       "with_the_dance_danced": 0,
+       "with_a_song_named": 0,
+       "with_three_pictures": 0,
+       "to_show": [
+        {
+         "dance": "sega",
+         "name": "Sega",
+         "country": "Mauritius",
+         "moment": {
+          "what": "breakdown",
+          "the_dance_danced": false,
+          "url": "https://www.youtube.com/watch?v=5zWhcMRjHoI&t=16s",
+          "youtube_id": "5zWhcMRjHoI",
+          "start": 16,
+          "end": 36,
+          "seconds": 20,
+          "the_lesson_study_says": "The teacher breaks down the three main components of the dance: grounded movement, travel, and the basic roll."
+         },
+         "song": null,
+         "three_pictures": false
+        }
+       ],
+       "dances": [
+        "sega"
+       ]
+      },
+      {
        "choice": "NG",
        "says": "Nigeria",
-       "dances_that_may_be_taught": 3,
+       "dances_that_may_be_taught": 5,
        "ready_dances": 1,
        "with_a_moment_of_a_lesson": 1,
        "with_the_dance_danced": 1,
@@ -414,7 +447,7 @@
       {
        "choice": "SN",
        "says": "Senegal",
-       "dances_that_may_be_taught": 1,
+       "dances_that_may_be_taught": 3,
        "ready_dances": 1,
        "with_a_moment_of_a_lesson": 1,
        "with_the_dance_danced": 0,
@@ -449,7 +482,7 @@
       {
        "choice": "UG",
        "says": "Uganda",
-       "dances_that_may_be_taught": 13,
+       "dances_that_may_be_taught": 14,
        "ready_dances": 1,
        "with_a_moment_of_a_lesson": 1,
        "with_the_dance_danced": 1,
@@ -496,7 +529,6 @@
       "Madagascar",
       "Malawi",
       "Mali",
-      "Mauritius",
       "Morocco",
       "Mozambique",
       "Niger",
@@ -515,12 +547,12 @@
     {
      "choice": "Middle East",
      "says": "Middle East",
-     "dances_that_may_be_taught": 42,
-     "ready_dances": 5,
-     "with_a_moment_of_a_lesson": 4,
+     "dances_that_may_be_taught": 58,
+     "ready_dances": 7,
+     "with_a_moment_of_a_lesson": 6,
      "with_the_dance_danced": 1,
      "with_a_song_named": 0,
-     "with_three_pictures": 4,
+     "with_three_pictures": 6,
      "to_show": [
       {
        "dance": "kochari",
@@ -578,21 +610,23 @@
       "kochari",
       "shalakho",
       "dabke",
+      "yarkhushta",
       "raqs-baladi-egypt",
+      "azerbaijani-folk-dance",
       "raqs-sharqi-egypt"
      ],
      "places": 14,
-     "places_with_a_ready_dance": 3,
+     "places_with_a_ready_dance": 4,
      "then": [
       {
        "choice": "AM",
        "says": "Armenia",
-       "dances_that_may_be_taught": 7,
-       "ready_dances": 2,
-       "with_a_moment_of_a_lesson": 2,
+       "dances_that_may_be_taught": 8,
+       "ready_dances": 3,
+       "with_a_moment_of_a_lesson": 3,
        "with_the_dance_danced": 1,
        "with_a_song_named": 0,
-       "with_three_pictures": 2,
+       "with_three_pictures": 3,
        "to_show": [
         {
          "dance": "kochari",
@@ -614,13 +648,14 @@
        ],
        "dances": [
         "kochari",
-        "shalakho"
+        "shalakho",
+        "yarkhushta"
        ]
       },
       {
        "choice": "EG",
        "says": "Egypt",
-       "dances_that_may_be_taught": 4,
+       "dances_that_may_be_taught": 5,
        "ready_dances": 2,
        "with_a_moment_of_a_lesson": 1,
        "with_the_dance_danced": 0,
@@ -648,6 +683,38 @@
        "dances": [
         "raqs-baladi-egypt",
         "raqs-sharqi-egypt"
+       ]
+      },
+      {
+       "choice": "AZ",
+       "says": "Azerbaijan",
+       "dances_that_may_be_taught": 6,
+       "ready_dances": 1,
+       "with_a_moment_of_a_lesson": 1,
+       "with_the_dance_danced": 0,
+       "with_a_song_named": 0,
+       "with_three_pictures": 1,
+       "to_show": [
+        {
+         "dance": "azerbaijani-folk-dance",
+         "name": "Azerbaijani folk dance",
+         "country": "Azerbaijan",
+         "moment": {
+          "what": "breakdown",
+          "the_dance_danced": false,
+          "url": "https://www.youtube.com/watch?v=7WRJt0byxyw&t=22s",
+          "youtube_id": "7WRJt0byxyw",
+          "start": 22,
+          "end": 35,
+          "seconds": 13,
+          "the_lesson_study_says": "Demonstration and counting of foot movements"
+         },
+         "song": null,
+         "three_pictures": true
+        }
+       ],
+       "dances": [
+        "azerbaijani-folk-dance"
        ]
       },
       {
@@ -684,7 +751,6 @@
       }
      ],
      "places_with_none_ready": [
-      "Azerbaijan",
       "Georgia",
       "Iran",
       "Iraq",
@@ -700,10 +766,10 @@
     {
      "choice": "Europe",
      "says": "Europe",
-     "dances_that_may_be_taught": 322,
-     "ready_dances": 62,
-     "with_a_moment_of_a_lesson": 62,
-     "with_the_dance_danced": 23,
+     "dances_that_may_be_taught": 340,
+     "ready_dances": 63,
+     "with_a_moment_of_a_lesson": 63,
+     "with_the_dance_danced": 24,
      "with_a_song_named": 24,
      "with_three_pictures": 27,
      "to_show": [
@@ -790,6 +856,7 @@
       "courante",
       "schottische-bohemia",
       "treble-reel",
+      "solea",
       "yablochko",
       "earl-of-erroll",
       "flamenco",
@@ -807,8 +874,7 @@
       "bulerias",
       "fandango-spain",
       "minuet-france",
-      "circassian-dance",
-      "irish-dance"
+      "circassian-dance"
      ],
      "places": 38,
      "places_with_a_ready_dance": 17,
@@ -816,7 +882,7 @@
       {
        "choice": "GB",
        "says": "United Kingdom",
-       "dances_that_may_be_taught": 55,
+       "dances_that_may_be_taught": 63,
        "ready_dances": 13,
        "with_a_moment_of_a_lesson": 13,
        "with_the_dance_danced": 6,
@@ -863,10 +929,10 @@
       {
        "choice": "ES",
        "says": "Spain",
-       "dances_that_may_be_taught": 32,
-       "ready_dances": 11,
-       "with_a_moment_of_a_lesson": 11,
-       "with_the_dance_danced": 2,
+       "dances_that_may_be_taught": 36,
+       "ready_dances": 12,
+       "with_a_moment_of_a_lesson": 12,
+       "with_the_dance_danced": 3,
        "with_a_song_named": 8,
        "with_three_pictures": 3,
        "to_show": [
@@ -894,6 +960,7 @@
        "dances": [
         "fandango",
         "macarena-dance",
+        "solea",
         "flamenco",
         "muneira",
         "passacaglia",
@@ -908,7 +975,7 @@
       {
        "choice": "FR",
        "says": "France",
-       "dances_that_may_be_taught": 46,
+       "dances_that_may_be_taught": 47,
        "ready_dances": 9,
        "with_a_moment_of_a_lesson": 9,
        "with_the_dance_danced": 2,
@@ -1199,7 +1266,7 @@
       {
        "choice": "AT",
        "says": "Austria",
-       "dances_that_may_be_taught": 2,
+       "dances_that_may_be_taught": 3,
        "ready_dances": 1,
        "with_a_moment_of_a_lesson": 1,
        "with_the_dance_danced": 1,
@@ -1301,7 +1368,7 @@
       {
        "choice": "PL",
        "says": "Poland",
-       "dances_that_may_be_taught": 7,
+       "dances_that_may_be_taught": 8,
        "ready_dances": 1,
        "with_a_moment_of_a_lesson": 1,
        "with_the_dance_danced": 0,
@@ -1397,7 +1464,7 @@
       {
        "choice": "RS",
        "says": "Serbia",
-       "dances_that_may_be_taught": 2,
+       "dances_that_may_be_taught": 5,
        "ready_dances": 1,
        "with_a_moment_of_a_lesson": 1,
        "with_the_dance_danced": 1,
@@ -1454,7 +1521,7 @@
     {
      "choice": "Caribbean",
      "says": "Caribbean",
-     "dances_that_may_be_taught": 56,
+     "dances_that_may_be_taught": 60,
      "ready_dances": 18,
      "with_a_moment_of_a_lesson": 18,
      "with_the_dance_danced": 9,
@@ -1697,7 +1764,7 @@
       {
        "choice": "MQ",
        "says": "Martinique/Trinidad",
-       "dances_that_may_be_taught": 3,
+       "dances_that_may_be_taught": 4,
        "ready_dances": 1,
        "with_a_moment_of_a_lesson": 1,
        "with_the_dance_danced": 0,
@@ -1777,7 +1844,7 @@
     {
      "choice": "North America",
      "says": "North America",
-     "dances_that_may_be_taught": 167,
+     "dances_that_may_be_taught": 175,
      "ready_dances": 44,
      "with_a_moment_of_a_lesson": 44,
      "with_the_dance_danced": 19,
@@ -1893,7 +1960,7 @@
       {
        "choice": "US",
        "says": "United States and Canada",
-       "dances_that_may_be_taught": 153,
+       "dances_that_may_be_taught": 159,
        "ready_dances": 37,
        "with_a_moment_of_a_lesson": 37,
        "with_the_dance_danced": 19,
@@ -1964,7 +2031,7 @@
       {
        "choice": "MX",
        "says": "Mexico",
-       "dances_that_may_be_taught": 11,
+       "dances_that_may_be_taught": 12,
        "ready_dances": 7,
        "with_a_moment_of_a_lesson": 7,
        "with_the_dance_danced": 0,
@@ -2034,9 +2101,9 @@
     {
      "choice": "South America",
      "says": "South America",
-     "dances_that_may_be_taught": 77,
-     "ready_dances": 34,
-     "with_a_moment_of_a_lesson": 34,
+     "dances_that_may_be_taught": 88,
+     "ready_dances": 37,
+     "with_a_moment_of_a_lesson": 37,
      "with_the_dance_danced": 15,
      "with_a_song_named": 13,
      "with_three_pictures": 13,
@@ -2133,17 +2200,20 @@
       "tondero",
       "huayno",
       "sanjuanito",
-      "son-de-los-diablos"
+      "maculele",
+      "maculele-brazil",
+      "son-de-los-diablos",
+      "tobas"
      ],
      "places": 11,
-     "places_with_a_ready_dance": 7,
+     "places_with_a_ready_dance": 8,
      "then": [
       {
        "choice": "BR",
        "says": "Brazil",
-       "dances_that_may_be_taught": 23,
-       "ready_dances": 10,
-       "with_a_moment_of_a_lesson": 10,
+       "dances_that_may_be_taught": 29,
+       "ready_dances": 12,
+       "with_a_moment_of_a_lesson": 12,
        "with_the_dance_danced": 5,
        "with_a_song_named": 4,
        "with_three_pictures": 6,
@@ -2179,7 +2249,9 @@
         "lambada",
         "samba-ballroom-dance",
         "samba-de-roda-brazil",
-        "bumba-meu-boi"
+        "bumba-meu-boi",
+        "maculele",
+        "maculele-brazil"
        ]
       },
       {
@@ -2224,7 +2296,7 @@
       {
        "choice": "PE",
        "says": "Peru",
-       "dances_that_may_be_taught": 13,
+       "dances_that_may_be_taught": 14,
        "ready_dances": 7,
        "with_a_moment_of_a_lesson": 7,
        "with_the_dance_danced": 2,
@@ -2364,6 +2436,38 @@
        ]
       },
       {
+       "choice": "BO",
+       "says": "Peru",
+       "dances_that_may_be_taught": 7,
+       "ready_dances": 1,
+       "with_a_moment_of_a_lesson": 1,
+       "with_the_dance_danced": 0,
+       "with_a_song_named": 0,
+       "with_three_pictures": 0,
+       "to_show": [
+        {
+         "dance": "tobas",
+         "name": "Tobas",
+         "country": "Bolivia",
+         "moment": {
+          "what": "breakdown",
+          "the_dance_danced": false,
+          "url": "https://www.youtube.com/watch?v=7T4EJHETnHw&t=135s",
+          "youtube_id": "7T4EJHETnHw",
+          "start": 135,
+          "end": 175,
+          "seconds": 40,
+          "the_lesson_study_says": "Breakdown of the entrance step"
+         },
+         "song": null,
+         "three_pictures": false
+        }
+       ],
+       "dances": [
+        "tobas"
+       ]
+      },
+      {
        "choice": "VE",
        "says": "Venezuela",
        "dances_that_may_be_taught": 3,
@@ -2401,7 +2505,6 @@
      ],
      "places_with_none_ready": [
       "Paraguay",
-      "Peru",
       "Suriname",
       "Uruguay"
      ]
@@ -2409,12 +2512,12 @@
     {
      "choice": "South Asia",
      "says": "South Asia",
-     "dances_that_may_be_taught": 83,
-     "ready_dances": 14,
-     "with_a_moment_of_a_lesson": 14,
+     "dances_that_may_be_taught": 96,
+     "ready_dances": 15,
+     "with_a_moment_of_a_lesson": 15,
      "with_the_dance_danced": 6,
      "with_a_song_named": 1,
-     "with_three_pictures": 6,
+     "with_three_pictures": 7,
      "to_show": [
       {
        "dance": "dappankuthu",
@@ -2481,6 +2584,7 @@
       "bhangra-india",
       "lavani",
       "oyilattam",
+      "kuchipudi-india",
       "lezim",
       "bihu-dance-india",
       "giddha",
@@ -2493,12 +2597,12 @@
       {
        "choice": "IN",
        "says": "India",
-       "dances_that_may_be_taught": 70,
-       "ready_dances": 12,
-       "with_a_moment_of_a_lesson": 12,
+       "dances_that_may_be_taught": 80,
+       "ready_dances": 13,
+       "with_a_moment_of_a_lesson": 13,
        "with_the_dance_danced": 4,
        "with_a_song_named": 1,
-       "with_three_pictures": 5,
+       "with_three_pictures": 6,
        "to_show": [
         {
          "dance": "dappankuthu",
@@ -2529,6 +2633,7 @@
         "bhangra-india",
         "lavani",
         "oyilattam",
+        "kuchipudi-india",
         "lezim",
         "bihu-dance-india",
         "giddha",
@@ -2539,7 +2644,7 @@
       {
        "choice": "PK",
        "says": "Pakistan",
-       "dances_that_may_be_taught": 5,
+       "dances_that_may_be_taught": 8,
        "ready_dances": 2,
        "with_a_moment_of_a_lesson": 2,
        "with_the_dance_danced": 2,
@@ -2581,10 +2686,10 @@
     {
      "choice": "East Asia",
      "says": "East Asia",
-     "dances_that_may_be_taught": 35,
-     "ready_dances": 9,
-     "with_a_moment_of_a_lesson": 9,
-     "with_the_dance_danced": 5,
+     "dances_that_may_be_taught": 44,
+     "ready_dances": 11,
+     "with_a_moment_of_a_lesson": 11,
+     "with_the_dance_danced": 7,
      "with_a_song_named": 0,
      "with_three_pictures": 4,
      "to_show": [
@@ -2646,13 +2751,15 @@
       "dunhuang-dance",
       "buchaechum-korea",
       "wotagei",
+      "biyelgee",
+      "seungmu",
       "geommu",
       "kachashi",
       "soran-bushi",
       "yangge-china"
      ],
      "places": 6,
-     "places_with_a_ready_dance": 3,
+     "places_with_a_ready_dance": 4,
      "then": [
       {
        "choice": "JP",
@@ -2692,7 +2799,7 @@
       {
        "choice": "CN",
        "says": "China",
-       "dances_that_may_be_taught": 11,
+       "dances_that_may_be_taught": 13,
        "ready_dances": 3,
        "with_a_moment_of_a_lesson": 3,
        "with_the_dance_danced": 2,
@@ -2726,10 +2833,10 @@
       {
        "choice": "KR",
        "says": "South Korea",
-       "dances_that_may_be_taught": 8,
-       "ready_dances": 2,
-       "with_a_moment_of_a_lesson": 2,
-       "with_the_dance_danced": 1,
+       "dances_that_may_be_taught": 11,
+       "ready_dances": 3,
+       "with_a_moment_of_a_lesson": 3,
+       "with_the_dance_danced": 2,
        "with_a_song_named": 0,
        "with_three_pictures": 1,
        "to_show": [
@@ -2753,12 +2860,44 @@
        ],
        "dances": [
         "buchaechum-korea",
+        "seungmu",
         "geommu"
+       ]
+      },
+      {
+       "choice": "MN",
+       "says": "Mongolia",
+       "dances_that_may_be_taught": 3,
+       "ready_dances": 1,
+       "with_a_moment_of_a_lesson": 1,
+       "with_the_dance_danced": 1,
+       "with_a_song_named": 0,
+       "with_three_pictures": 0,
+       "to_show": [
+        {
+         "dance": "biyelgee",
+         "name": "Biyelgee",
+         "country": "Mongolia",
+         "moment": {
+          "what": "demo",
+          "the_dance_danced": true,
+          "url": "https://www.youtube.com/watch?v=QnrwXUSxbpE&t=27s",
+          "youtube_id": "QnrwXUSxbpE",
+          "start": 27,
+          "end": 67,
+          "seconds": 40,
+          "the_lesson_study_says": "The teacher and students perform the dance routine to music."
+         },
+         "song": null,
+         "three_pictures": false
+        }
+       ],
+       "dances": [
+        "biyelgee"
        ]
       }
      ],
      "places_with_none_ready": [
-      "Mongolia",
       "North Korea",
       "Taiwan"
      ]
@@ -2766,12 +2905,12 @@
     {
      "choice": "Southeast Asia",
      "says": "Southeast Asia",
-     "dances_that_may_be_taught": 60,
-     "ready_dances": 10,
-     "with_a_moment_of_a_lesson": 10,
-     "with_the_dance_danced": 5,
+     "dances_that_may_be_taught": 74,
+     "ready_dances": 13,
+     "with_a_moment_of_a_lesson": 13,
+     "with_the_dance_danced": 7,
      "with_a_song_named": 0,
-     "with_three_pictures": 8,
+     "with_three_pictures": 11,
      "to_show": [
       {
        "dance": "janger",
@@ -2829,12 +2968,15 @@
       "janger",
       "lam-vong-laos",
       "yapong-dance",
+      "sisingaan",
+      "tandok-dance",
       "khon-thailand",
       "pangalay",
       "traditional-vietnamese-dance",
       "cendrawasih",
       "lilin-dance",
       "condong",
+      "saman-aceh-indonesia",
       "dikir-barat"
      ],
      "places": 9,
@@ -2843,12 +2985,12 @@
       {
        "choice": "ID",
        "says": "Indonesia",
-       "dances_that_may_be_taught": 29,
-       "ready_dances": 5,
-       "with_a_moment_of_a_lesson": 5,
-       "with_the_dance_danced": 2,
+       "dances_that_may_be_taught": 41,
+       "ready_dances": 8,
+       "with_a_moment_of_a_lesson": 8,
+       "with_the_dance_danced": 4,
        "with_a_song_named": 0,
-       "with_three_pictures": 5,
+       "with_three_pictures": 8,
        "to_show": [
         {
          "dance": "janger",
@@ -2871,9 +3013,12 @@
        "dances": [
         "janger",
         "yapong-dance",
+        "sisingaan",
+        "tandok-dance",
         "cendrawasih",
         "lilin-dance",
-        "condong"
+        "condong",
+        "saman-aceh-indonesia"
        ]
       },
       {
@@ -2911,7 +3056,7 @@
       {
        "choice": "MY",
        "says": "Malaysia",
-       "dances_that_may_be_taught": 13,
+       "dances_that_may_be_taught": 14,
        "ready_dances": 1,
        "with_a_moment_of_a_lesson": 1,
        "with_the_dance_danced": 0,
@@ -3069,7 +3214,7 @@
     {
      "choice": "Oceania",
      "says": "Oceania",
-     "dances_that_may_be_taught": 17,
+     "dances_that_may_be_taught": 28,
      "ready_dances": 4,
      "with_a_moment_of_a_lesson": 4,
      "with_the_dance_danced": 1,
@@ -3143,7 +3288,7 @@
       {
        "choice": "TO",
        "says": "Tonga",
-       "dances_that_may_be_taught": 6,
+       "dances_that_may_be_taught": 11,
        "ready_dances": 2,
        "with_a_moment_of_a_lesson": 2,
        "with_the_dance_danced": 1,
@@ -3211,7 +3356,7 @@
       {
        "choice": "WS",
        "says": "Samoa",
-       "dances_that_may_be_taught": 3,
+       "dances_that_may_be_taught": 5,
        "ready_dances": 1,
        "with_a_moment_of_a_lesson": 1,
        "with_the_dance_danced": 0,
@@ -3266,7 +3411,7 @@
     {
      "choice": "classical-court",
      "says": "Classical & court",
-     "dances_that_may_be_taught": 64,
+     "dances_that_may_be_taught": 66,
      "ready_dances": 13,
      "with_a_moment_of_a_lesson": 12,
      "with_the_dance_danced": 3,
@@ -3344,12 +3489,12 @@
     {
      "choice": "folk-circle",
      "says": "Folk & circle",
-     "dances_that_may_be_taught": 601,
-     "ready_dances": 109,
-     "with_a_moment_of_a_lesson": 109,
-     "with_the_dance_danced": 39,
+     "dances_that_may_be_taught": 626,
+     "ready_dances": 111,
+     "with_a_moment_of_a_lesson": 111,
+     "with_the_dance_danced": 40,
      "with_a_song_named": 32,
-     "with_three_pictures": 53,
+     "with_three_pictures": 54,
      "to_show": [
       {
        "dance": "cumbia",
@@ -3450,9 +3595,9 @@
       "swange",
       "wotagei",
       "yablochko",
+      "biyelgee",
       "pangalay",
-      "earl-of-erroll",
-      "cumbia-colombia"
+      "earl-of-erroll"
      ]
     },
     {
@@ -3546,9 +3691,9 @@
     {
      "choice": "african-diaspora",
      "says": "African & diaspora",
-     "dances_that_may_be_taught": 65,
-     "ready_dances": 25,
-     "with_a_moment_of_a_lesson": 25,
+     "dances_that_may_be_taught": 68,
+     "ready_dances": 26,
+     "with_a_moment_of_a_lesson": 26,
      "with_the_dance_danced": 13,
      "with_a_song_named": 10,
      "with_three_pictures": 7,
@@ -3636,6 +3781,7 @@
       "cuban-rumba",
       "tribal-fusion-belly-dance",
       "pachanga",
+      "maculele-brazil",
       "son-de-los-diablos"
      ]
     },
@@ -3835,19 +3981,82 @@
     {
      "choice": "ritual-sacred",
      "says": "Ritual & sacred",
-     "dances_that_may_be_taught": 0,
-     "ready_dances": 0,
-     "with_a_moment_of_a_lesson": 0,
-     "with_the_dance_danced": 0,
+     "dances_that_may_be_taught": 100,
+     "ready_dances": 10,
+     "with_a_moment_of_a_lesson": 10,
+     "with_the_dance_danced": 4,
      "with_a_song_named": 0,
-     "with_three_pictures": 0,
-     "to_show": [],
-     "dances": []
+     "with_three_pictures": 5,
+     "to_show": [
+      {
+       "dance": "sisingaan",
+       "name": "Sisingaan",
+       "country": "Indonesia",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=pcjgVsrxn-I&t=5s",
+        "youtube_id": "pcjgVsrxn-I",
+        "start": 5,
+        "end": 33,
+        "seconds": 28,
+        "the_lesson_study_says": "The group performs the dance in a studio setting."
+       },
+       "song": null,
+       "three_pictures": true
+      },
+      {
+       "dance": "tandok-dance",
+       "name": "Tandok dance",
+       "country": "Indonesia",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=SIGO_2_imp4&t=86s",
+        "youtube_id": "SIGO_2_imp4",
+        "start": 86,
+        "end": 126,
+        "seconds": 40,
+        "the_lesson_study_says": "The teacher performs the full dance routine."
+       },
+       "song": null,
+       "three_pictures": true
+      },
+      {
+       "dance": "solea",
+       "name": "Soleá",
+       "country": "Spain",
+       "moment": {
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=LQcX7FgRvyM&t=267s",
+        "youtube_id": "LQcX7FgRvyM",
+        "start": 267,
+        "end": 307,
+        "seconds": 40,
+        "the_lesson_study_says": "Demonstration of the full sequence with music."
+       },
+       "song": null,
+       "three_pictures": false
+      }
+     ],
+     "dances": [
+      "sisingaan",
+      "tandok-dance",
+      "solea",
+      "seungmu",
+      "yarkhushta",
+      "kuchipudi-india",
+      "saman-aceh-indonesia",
+      "maculele",
+      "sega",
+      "tobas"
+     ]
     },
     {
      "choice": "stage-contemporary",
      "says": "Stage & contemporary",
-     "dances_that_may_be_taught": 30,
+     "dances_that_may_be_taught": 31,
      "ready_dances": 4,
      "with_a_moment_of_a_lesson": 4,
      "with_the_dance_danced": 1,
@@ -4042,13 +4251,13 @@
     {
      "choice": "alone",
      "says": "it is danced alone",
-     "dances_that_may_be_taught": 497,
-     "ready_dances": 96,
+     "dances_that_may_be_taught": 578,
+     "ready_dances": 103,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 95,
-     "with_the_dance_danced": 40,
+     "with_a_moment_of_a_lesson": 102,
+     "with_the_dance_danced": 44,
      "with_a_song_named": 38,
-     "with_three_pictures": 41,
+     "with_three_pictures": 44,
      "to_show": [
       {
        "dance": "cupid-shuffle",
@@ -4137,6 +4346,7 @@
       "maypole-dance",
       "sean-nos-dance",
       "sogdian-whirl-dance",
+      "tandok-dance",
       "dunhuang-dance",
       "zeibekiko",
       "charme",
@@ -4146,24 +4356,23 @@
       "gwoka",
       "treble-reel",
       "kummi-tamil-nadu",
+      "solea",
       "rebolation",
       "wotagei",
       "yablochko",
-      "pangalay",
-      "winterguard",
-      "earl-of-erroll"
+      "biyelgee"
      ]
     },
     {
      "choice": "with_a_partner",
      "says": "it is danced by two",
-     "dances_that_may_be_taught": 313,
-     "ready_dances": 93,
+     "dances_that_may_be_taught": 326,
+     "ready_dances": 95,
      "of_them_held_by_two_kinds_of_witness": 5,
-     "with_a_moment_of_a_lesson": 93,
+     "with_a_moment_of_a_lesson": 95,
      "with_the_dance_danced": 35,
      "with_a_song_named": 46,
-     "with_three_pictures": 33,
+     "with_three_pictures": 34,
      "to_show": [
       {
        "dance": "viennese-waltz",
@@ -4269,13 +4478,13 @@
     {
      "choice": "in_a_group",
      "says": "it is danced in a circle, a line or a set",
-     "dances_that_may_be_taught": 608,
-     "ready_dances": 140,
+     "dances_that_may_be_taught": 688,
+     "ready_dances": 147,
      "of_them_held_by_two_kinds_of_witness": 5,
-     "with_a_moment_of_a_lesson": 140,
-     "with_the_dance_danced": 58,
+     "with_a_moment_of_a_lesson": 147,
+     "with_the_dance_danced": 59,
      "with_a_song_named": 54,
-     "with_three_pictures": 69,
+     "with_three_pictures": 73,
      "to_show": [
       {
        "dance": "line-dance",
@@ -4374,8 +4583,8 @@
       "matki-dance",
       "maypole-dance",
       "sean-nos-dance",
-      "sogdian-whirl-dance",
-      "dunhuang-dance"
+      "sisingaan",
+      "sogdian-whirl-dance"
      ]
     },
     {
@@ -4397,11 +4606,11 @@
     {
      "choice": "on_the_spot",
      "says": "it needs little room: it is danced on the spot",
-     "dances_that_may_be_taught": 54,
-     "ready_dances": 18,
+     "dances_that_may_be_taught": 61,
+     "ready_dances": 20,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 18,
-     "with_the_dance_danced": 8,
+     "with_a_moment_of_a_lesson": 20,
+     "with_the_dance_danced": 10,
      "with_a_song_named": 10,
      "with_three_pictures": 7,
      "to_show": [
@@ -4474,6 +4683,8 @@
       "clog-dance",
       "zydeco",
       "texas-tommy-dance",
+      "solea",
+      "biyelgee",
       "earl-of-erroll",
       "charleston-stroll",
       "joropo",
@@ -4491,13 +4702,13 @@
     {
      "choice": "travels_across_the_floor",
      "says": "it travels: it needs a floor to cross",
-     "dances_that_may_be_taught": 181,
-     "ready_dances": 61,
+     "dances_that_may_be_taught": 194,
+     "ready_dances": 62,
      "of_them_held_by_two_kinds_of_witness": 10,
-     "with_a_moment_of_a_lesson": 61,
-     "with_the_dance_danced": 29,
+     "with_a_moment_of_a_lesson": 62,
+     "with_the_dance_danced": 30,
      "with_a_song_named": 28,
-     "with_three_pictures": 30,
+     "with_three_pictures": 31,
      "to_show": [
       {
        "dance": "gay-gordons",
@@ -4582,6 +4793,7 @@
       "yakshagana",
       "ceroc",
       "janger",
+      "sisingaan",
       "horos",
       "khon-thailand",
       "casino-cuban",
@@ -4593,8 +4805,7 @@
       "earl-of-erroll",
       "tango",
       "cumbia-colombia",
-      "merengue",
-      "charleston-stroll"
+      "merengue"
      ]
     }
    ]
@@ -4607,7 +4818,7 @@
     {
      "choice": "feet_stay_on_the_ground",
      "says": "the feet stay on the ground",
-     "dances_that_may_be_taught": 85,
+     "dances_that_may_be_taught": 88,
      "ready_dances": 29,
      "of_them_held_by_two_kinds_of_witness": 0,
      "with_a_moment_of_a_lesson": 29,
@@ -4712,13 +4923,13 @@
     {
      "choice": "jumps_and_leaps",
      "says": "it jumps, hops or leaps",
-     "dances_that_may_be_taught": 255,
-     "ready_dances": 80,
+     "dances_that_may_be_taught": 282,
+     "ready_dances": 82,
      "of_them_held_by_two_kinds_of_witness": 10,
-     "with_a_moment_of_a_lesson": 80,
+     "with_a_moment_of_a_lesson": 82,
      "with_the_dance_danced": 37,
      "with_a_song_named": 28,
-     "with_three_pictures": 40,
+     "with_three_pictures": 41,
      "to_show": [
       {
        "dance": "clog-dance",
@@ -4818,7 +5029,7 @@
     {
      "choice": "bounces",
      "says": "it bounces",
-     "dances_that_may_be_taught": 69,
+     "dances_that_may_be_taught": 72,
      "ready_dances": 18,
      "of_them_held_by_two_kinds_of_witness": 1,
      "with_a_moment_of_a_lesson": 18,
@@ -4911,7 +5122,7 @@
     {
      "choice": "turns_and_spins",
      "says": "it turns and spins",
-     "dances_that_may_be_taught": 163,
+     "dances_that_may_be_taught": 171,
      "ready_dances": 61,
      "of_them_held_by_two_kinds_of_witness": 14,
      "with_a_moment_of_a_lesson": 60,
@@ -5026,10 +5237,10 @@
     {
      "choice": "hips",
      "says": "the hips lead",
-     "dances_that_may_be_taught": 77,
-     "ready_dances": 26,
+     "dances_that_may_be_taught": 87,
+     "ready_dances": 27,
      "of_them_held_by_two_kinds_of_witness": 1,
-     "with_a_moment_of_a_lesson": 26,
+     "with_a_moment_of_a_lesson": 27,
      "with_the_dance_danced": 11,
      "with_a_song_named": 13,
      "with_three_pictures": 8,
@@ -5121,19 +5332,20 @@
       "raqs-baladi-egypt",
       "bumba-meu-boi",
       "bihu-dance-india",
-      "jota-spain"
+      "jota-spain",
+      "sega"
      ]
     },
     {
      "choice": "shoulders_and_chest",
      "says": "the shoulders and the chest lead",
-     "dances_that_may_be_taught": 90,
-     "ready_dances": 20,
+     "dances_that_may_be_taught": 102,
+     "ready_dances": 22,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 20,
+     "with_a_moment_of_a_lesson": 22,
      "with_the_dance_danced": 11,
      "with_a_song_named": 6,
-     "with_three_pictures": 8,
+     "with_three_pictures": 10,
      "to_show": [
       {
        "dance": "breaking-usa",
@@ -5212,6 +5424,8 @@
       "bhangra-india",
       "tribal-fusion-belly-dance",
       "raqs-baladi-egypt",
+      "azerbaijani-folk-dance",
+      "saman-aceh-indonesia",
       "jazz-dance",
       "soran-bushi"
      ]
@@ -5219,13 +5433,13 @@
     {
      "choice": "arms_and_hands",
      "says": "the arms and the hands lead",
-     "dances_that_may_be_taught": 255,
-     "ready_dances": 72,
+     "dances_that_may_be_taught": 281,
+     "ready_dances": 78,
      "of_them_held_by_two_kinds_of_witness": 14,
-     "with_a_moment_of_a_lesson": 72,
-     "with_the_dance_danced": 29,
+     "with_a_moment_of_a_lesson": 78,
+     "with_the_dance_danced": 31,
      "with_a_song_named": 26,
-     "with_three_pictures": 29,
+     "with_three_pictures": 33,
      "to_show": [
       {
        "dance": "virginia-reel",
@@ -5312,6 +5526,7 @@
       "schuhplattler",
       "janger",
       "matki-dance",
+      "tandok-dance",
       "dunhuang-dance",
       "orunyege-ntogoro",
       "big-apple",
@@ -5323,21 +5538,20 @@
       "stepping",
       "wotagei",
       "yablochko",
-      "winterguard",
-      "merengue",
-      "charleston-stroll"
+      "biyelgee",
+      "winterguard"
      ]
     },
     {
      "choice": "fast_feet",
      "says": "the feet do the work: heels, toes, stamps",
-     "dances_that_may_be_taught": 201,
-     "ready_dances": 82,
+     "dances_that_may_be_taught": 215,
+     "ready_dances": 83,
      "of_them_held_by_two_kinds_of_witness": 16,
-     "with_a_moment_of_a_lesson": 82,
+     "with_a_moment_of_a_lesson": 83,
      "with_the_dance_danced": 34,
      "with_a_song_named": 37,
-     "with_three_pictures": 38,
+     "with_three_pictures": 39,
      "to_show": [
       {
        "dance": "cupid-shuffle",
@@ -5446,11 +5660,11 @@
     {
      "choice": "gentle",
      "says": "it is slow or gentle",
-     "dances_that_may_be_taught": 138,
-     "ready_dances": 34,
+     "dances_that_may_be_taught": 149,
+     "ready_dances": 36,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 34,
-     "with_the_dance_danced": 18,
+     "with_a_moment_of_a_lesson": 36,
+     "with_the_dance_danced": 20,
      "with_a_song_named": 13,
      "with_three_pictures": 14,
      "to_show": [
@@ -5531,7 +5745,9 @@
       "chamame",
       "kizomba-angola",
       "marinera",
+      "solea",
       "pangalay",
+      "seungmu",
       "winterguard",
       "earl-of-erroll",
       "tango",
@@ -5555,13 +5771,13 @@
     {
      "choice": "vigorous",
      "says": "it is fast or vigorous",
-     "dances_that_may_be_taught": 278,
-     "ready_dances": 82,
+     "dances_that_may_be_taught": 317,
+     "ready_dances": 87,
      "of_them_held_by_two_kinds_of_witness": 3,
-     "with_a_moment_of_a_lesson": 82,
+     "with_a_moment_of_a_lesson": 87,
      "with_the_dance_danced": 30,
      "with_a_song_named": 41,
-     "with_three_pictures": 33,
+     "with_three_pictures": 35,
      "to_show": [
       {
        "dance": "jumpstyle",
@@ -5677,13 +5893,13 @@
     {
      "choice": "easy_to_begin",
      "says": "a beginner can start it",
-     "dances_that_may_be_taught": 637,
-     "ready_dances": 199,
-     "of_them_held_by_two_kinds_of_witness": 50,
-     "with_a_moment_of_a_lesson": 198,
-     "with_the_dance_danced": 82,
+     "dances_that_may_be_taught": 707,
+     "ready_dances": 211,
+     "of_them_held_by_two_kinds_of_witness": 53,
+     "with_a_moment_of_a_lesson": 210,
+     "with_the_dance_danced": 86,
      "with_a_song_named": 81,
-     "with_three_pictures": 89,
+     "with_three_pictures": 95,
      "to_show": [
       {
        "dance": "cumbia",
@@ -5769,6 +5985,7 @@
       "wititi",
       "yapong-dance",
       "sean-nos-dance",
+      "tandok-dance",
       "zydeco",
       "schottische-bohemia",
       "blues-dancing",
@@ -5785,20 +6002,19 @@
       "shim-sham",
       "pavane",
       "nutbush",
-      "robot",
-      "peruvian-waltz"
+      "robot"
      ]
     },
     {
      "choice": "for_the_experienced",
      "says": "it asks for experience",
-     "dances_that_may_be_taught": 161,
-     "ready_dances": 41,
+     "dances_that_may_be_taught": 196,
+     "ready_dances": 46,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 40,
-     "with_the_dance_danced": 19,
+     "with_a_moment_of_a_lesson": 45,
+     "with_the_dance_danced": 22,
      "with_a_song_named": 15,
-     "with_three_pictures": 19,
+     "with_three_pictures": 22,
      "to_show": [
       {
        "dance": "rueda-de-casino",
@@ -5869,6 +6085,7 @@
       "mambo-dance",
       "yakshagana",
       "matki-dance",
+      "sisingaan",
       "sogdian-whirl-dance",
       "dunhuang-dance",
       "khon-thailand",
@@ -5879,7 +6096,9 @@
       "texas-tommy-dance",
       "treble-reel",
       "marinera",
+      "solea",
       "yablochko",
+      "seungmu",
       "earl-of-erroll",
       "flamenco",
       "afro-fusion",
@@ -5898,22 +6117,19 @@
       "pointe-technique",
       "traditional-vietnamese-dance",
       "cendrawasih",
-      "highland-dance",
-      "marinera-nortena",
-      "son-de-los-diablos",
-      "pandanallur-style"
+      "kuchipudi-india"
      ]
     },
     {
      "choice": "competitive",
      "says": "it is danced in competition",
-     "dances_that_may_be_taught": 168,
-     "ready_dances": 60,
+     "dances_that_may_be_taught": 199,
+     "ready_dances": 61,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 60,
+     "with_a_moment_of_a_lesson": 61,
      "with_the_dance_danced": 30,
      "with_a_song_named": 24,
-     "with_three_pictures": 25,
+     "with_three_pictures": 26,
      "to_show": [
       {
        "dance": "pantsula",
@@ -6029,13 +6245,13 @@
     {
      "choice": "weddings",
      "says": "it is danced at weddings",
-     "dances_that_may_be_taught": 151,
-     "ready_dances": 33,
+     "dances_that_may_be_taught": 187,
+     "ready_dances": 36,
      "of_them_held_by_two_kinds_of_witness": 3,
-     "with_a_moment_of_a_lesson": 32,
-     "with_the_dance_danced": 12,
+     "with_a_moment_of_a_lesson": 35,
+     "with_the_dance_danced": 13,
      "with_a_song_named": 10,
-     "with_three_pictures": 16,
+     "with_three_pictures": 18,
      "to_show": [
       {
        "dance": "lam-vong-laos",
@@ -6101,6 +6317,7 @@
       "horos",
       "orunyege-ntogoro",
       "swange",
+      "biyelgee",
       "pangalay",
       "batuque",
       "lezginka",
@@ -6113,7 +6330,9 @@
       "dabke",
       "greek-dance",
       "hora-dance",
+      "yarkhushta",
       "raqs-baladi-egypt",
+      "azerbaijani-folk-dance",
       "lilin-dance",
       "vesnianky",
       "saltarello",
@@ -6128,13 +6347,13 @@
     {
      "choice": "festivals_and_carnival",
      "says": "it is danced at festivals or carnival",
-     "dances_that_may_be_taught": 336,
-     "ready_dances": 87,
+     "dances_that_may_be_taught": 386,
+     "ready_dances": 93,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 87,
-     "with_the_dance_danced": 31,
+     "with_a_moment_of_a_lesson": 93,
+     "with_the_dance_danced": 32,
      "with_a_song_named": 34,
-     "with_three_pictures": 45,
+     "with_three_pictures": 47,
      "to_show": [
       {
        "dance": "cumbia",
@@ -6227,6 +6446,7 @@
       "buchaechum-korea",
       "kummi-tamil-nadu",
       "marinera",
+      "solea",
       "pangalay",
       "queer-tango",
       "samba",
@@ -6236,15 +6456,14 @@
       "son-cubano",
       "candombe",
       "morris-dance",
-      "fandango-jarocho-mexico",
-      "hip-hop-dance"
+      "fandango-jarocho-mexico"
      ],
      "a_second_witness": "none can exist yet"
     },
     {
      "choice": "social_evenings",
      "says": "it is danced socially: parties, clubs, dance halls",
-     "dances_that_may_be_taught": 247,
+     "dances_that_may_be_taught": 251,
      "ready_dances": 61,
      "of_them_held_by_two_kinds_of_witness": 0,
      "with_a_moment_of_a_lesson": 60,
@@ -6360,13 +6579,13 @@
     {
      "choice": "ceremony_that_may_be_taught",
      "says": "it comes from a ceremony, and it may be taught",
-     "dances_that_may_be_taught": 178,
-     "ready_dances": 44,
+     "dances_that_may_be_taught": 220,
+     "ready_dances": 49,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 44,
+     "with_a_moment_of_a_lesson": 49,
      "with_the_dance_danced": 15,
      "with_a_song_named": 18,
-     "with_three_pictures": 30,
+     "with_three_pictures": 33,
      "to_show": [
       {
        "dance": "cumbia",
@@ -6467,16 +6686,16 @@
       "samba-de-roda-brazil",
       "traditional-vietnamese-dance",
       "tribal-fusion-belly-dance",
+      "yarkhushta",
       "basse-danse-france",
-      "lilin-dance",
-      "vesnianky"
+      "kuchipudi-india"
      ],
      "a_second_witness": "none can exist yet"
     },
     {
      "choice": "a_national_symbol",
      "says": "it is called a national dance",
-     "dances_that_may_be_taught": 44,
+     "dances_that_may_be_taught": 50,
      "ready_dances": 20,
      "of_them_held_by_two_kinds_of_witness": 0,
      "with_a_moment_of_a_lesson": 20,
@@ -6566,13 +6785,13 @@
     {
      "choice": "inscribed_by_unesco",
      "says": "UNESCO inscribed it as living heritage",
-     "dances_that_may_be_taught": 71,
-     "ready_dances": 26,
-     "of_them_held_by_two_kinds_of_witness": 11,
-     "with_a_moment_of_a_lesson": 26,
+     "dances_that_may_be_taught": 100,
+     "ready_dances": 28,
+     "of_them_held_by_two_kinds_of_witness": 12,
+     "with_a_moment_of_a_lesson": 28,
      "with_the_dance_danced": 12,
      "with_a_song_named": 11,
-     "with_three_pictures": 17,
+     "with_three_pictures": 18,
      "to_show": [
       {
        "dance": "bachata",
@@ -6644,6 +6863,7 @@
       "son-cubano",
       "candombe",
       "bachata-dance",
+      "saman-aceh-indonesia",
       "kolo-dance",
       "wititi",
       "khon-thailand",
@@ -6658,16 +6878,17 @@
       "dabke",
       "hora-dance",
       "samba-de-roda-brazil",
-      "bumba-meu-boi"
+      "bumba-meu-boi",
+      "sega"
      ]
     },
     {
      "choice": "a_workout",
      "says": "it is danced as exercise",
-     "dances_that_may_be_taught": 27,
-     "ready_dances": 12,
+     "dances_that_may_be_taught": 29,
+     "ready_dances": 13,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 12,
+     "with_a_moment_of_a_lesson": 13,
      "with_the_dance_danced": 2,
      "with_a_song_named": 5,
      "with_three_pictures": 7,
@@ -6742,7 +6963,8 @@
       "pointe-technique",
       "raqs-baladi-egypt",
       "highland-dance",
-      "lezim"
+      "lezim",
+      "maculele"
      ]
     },
     {
@@ -6773,13 +6995,13 @@
     {
      "choice": "joyful",
      "says": "its music is joyful",
-     "dances_that_may_be_taught": 484,
-     "ready_dances": 125,
+     "dances_that_may_be_taught": 538,
+     "ready_dances": 129,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 125,
-     "with_the_dance_danced": 49,
+     "with_a_moment_of_a_lesson": 129,
+     "with_the_dance_danced": 51,
      "with_a_song_named": 56,
-     "with_three_pictures": 57,
+     "with_three_pictures": 60,
      "to_show": [
       {
        "dance": "cumbia",
@@ -6873,29 +7095,29 @@
       "matki-dance",
       "maypole-dance",
       "sean-nos-dance",
+      "sisingaan",
       "sogdian-whirl-dance",
+      "tandok-dance",
       "horos",
       "orunyege-ntogoro",
       "casino-cuban",
       "mapale",
       "zydeco",
       "bomba-del-chota",
-      "courante",
-      "schottische-bohemia",
-      "treble-reel"
+      "courante"
      ],
      "a_second_witness": "none can exist yet"
     },
     {
      "choice": "calm_and_meditative",
      "says": "its music is calm",
-     "dances_that_may_be_taught": 44,
-     "ready_dances": 10,
+     "dances_that_may_be_taught": 50,
+     "ready_dances": 13,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 10,
-     "with_the_dance_danced": 2,
+     "with_a_moment_of_a_lesson": 13,
+     "with_the_dance_danced": 3,
      "with_a_song_named": 3,
-     "with_three_pictures": 9,
+     "with_three_pictures": 11,
      "to_show": [
       {
        "dance": "cumbia",
@@ -6935,35 +7157,35 @@
        "three_pictures": true
       },
       {
-       "dance": "cumbia-colombia",
-       "name": "Cumbia (Colombia)",
-       "country": "Colombia",
+       "dance": "seungmu",
+       "name": "Seungmu",
+       "country": "South Korea",
        "moment": {
-        "what": "breakdown",
-        "the_dance_danced": false,
-        "url": "https://www.youtube.com/watch?v=e6Z7HAFd8as&t=31s",
-        "youtube_id": "e6Z7HAFd8as",
-        "start": 31,
-        "end": 71,
-        "seconds": 40,
-        "the_lesson_study_says": "Breakdown of the man's basic cross step from the back"
+        "what": "demo",
+        "the_dance_danced": true,
+        "url": "https://www.youtube.com/watch?v=lC_U2ZRQoeE&t=3s",
+        "youtube_id": "lC_U2ZRQoeE",
+        "start": 3,
+        "end": 9,
+        "seconds": 6,
+        "the_lesson_study_says": "The teacher performs the drum sequence."
        },
-       "song": {
-        "title": "Mi niña mujer",
-        "artist": "Los Ángeles Azules"
-       },
-       "three_pictures": true
+       "song": null,
+       "three_pictures": false
       }
      ],
      "dances": [
       "cumbia",
       "dunhuang-dance",
+      "seungmu",
       "cumbia-colombia",
       "romantic-ballet",
       "circassian-dance",
       "pointe-technique",
       "basse-danse-france",
       "sardana",
+      "azerbaijani-folk-dance",
+      "kuchipudi-india",
       "lilin-dance",
       "vesnianky"
      ],
@@ -6972,13 +7194,13 @@
     {
      "choice": "sensual_and_romantic",
      "says": "its music is sensual or romantic",
-     "dances_that_may_be_taught": 73,
-     "ready_dances": 22,
+     "dances_that_may_be_taught": 82,
+     "ready_dances": 24,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 22,
-     "with_the_dance_danced": 10,
+     "with_a_moment_of_a_lesson": 24,
+     "with_the_dance_danced": 11,
      "with_a_song_named": 14,
-     "with_three_pictures": 10,
+     "with_three_pictures": 11,
      "to_show": [
       {
        "dance": "cumbia",
@@ -7052,6 +7274,7 @@
       "blues-dancing",
       "gato-artform",
       "kizomba-angola",
+      "solea",
       "salsa",
       "tango",
       "cumbia-colombia",
@@ -7061,6 +7284,7 @@
       "bachata-dance",
       "lambada",
       "cendrawasih",
+      "kuchipudi-india",
       "bihu-dance-india",
       "marinera-nortena",
       "tondero"
@@ -7070,13 +7294,13 @@
     {
      "choice": "powerful",
      "says": "its music is powerful",
-     "dances_that_may_be_taught": 104,
-     "ready_dances": 18,
+     "dances_that_may_be_taught": 128,
+     "ready_dances": 20,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 18,
+     "with_a_moment_of_a_lesson": 20,
      "with_the_dance_danced": 5,
      "with_a_song_named": 7,
-     "with_three_pictures": 11,
+     "with_three_pictures": 12,
      "to_show": [
       {
        "dance": "breaking-usa",
@@ -7148,24 +7372,26 @@
       "joropo",
       "fandango-spain",
       "circassian-dance",
+      "yarkhushta",
       "condong",
       "highland-dance",
       "fa-ataupati",
       "lezim",
       "jota-aragonesa",
       "tsamiko",
-      "mazurka"
+      "mazurka",
+      "maculele-brazil"
      ],
      "a_second_witness": "none can exist yet"
     },
     {
      "choice": "melancholic",
      "says": "its music is melancholic",
-     "dances_that_may_be_taught": 38,
-     "ready_dances": 18,
+     "dances_that_may_be_taught": 41,
+     "ready_dances": 19,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 18,
-     "with_the_dance_danced": 7,
+     "with_a_moment_of_a_lesson": 19,
+     "with_the_dance_danced": 8,
      "with_a_song_named": 11,
      "with_three_pictures": 6,
      "to_show": [
@@ -7238,6 +7464,7 @@
       "bolero",
       "courante",
       "chamame",
+      "solea",
       "son-cubano",
       "bachata-dance",
       "passacaglia",
@@ -7255,7 +7482,7 @@
     {
      "choice": "playful_and_humorous",
      "says": "it is playful",
-     "dances_that_may_be_taught": 110,
+     "dances_that_may_be_taught": 117,
      "ready_dances": 16,
      "of_them_held_by_two_kinds_of_witness": 0,
      "with_a_moment_of_a_lesson": 16,
@@ -7354,7 +7581,7 @@
     {
      "choice": "made_famous_by_film_tv_or_viral",
      "says": "films, television or the internet made it famous",
-     "dances_that_may_be_taught": 75,
+     "dances_that_may_be_taught": 77,
      "ready_dances": 21,
      "of_them_held_by_two_kinds_of_witness": 0,
      "with_a_moment_of_a_lesson": 21,
@@ -7451,13 +7678,13 @@
     {
      "choice": "danced_by_women",
      "says": "it is a dance of women",
-     "dances_that_may_be_taught": 59,
-     "ready_dances": 13,
+     "dances_that_may_be_taught": 72,
+     "ready_dances": 15,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 13,
-     "with_the_dance_danced": 5,
+     "with_a_moment_of_a_lesson": 15,
+     "with_the_dance_danced": 7,
      "with_a_song_named": 1,
-     "with_three_pictures": 7,
+     "with_three_pictures": 8,
      "to_show": [
       {
        "dance": "janger",
@@ -7494,18 +7721,18 @@
        "three_pictures": true
       },
       {
-       "dance": "orunyege-ntogoro",
-       "name": "Orunyege-Ntogoro",
-       "country": "Uganda",
+       "dance": "tandok-dance",
+       "name": "Tandok dance",
+       "country": "Indonesia",
        "moment": {
         "what": "demo",
         "the_dance_danced": true,
-        "url": "https://www.youtube.com/watch?v=vgm6HOkS5hA&t=0s",
-        "youtube_id": "vgm6HOkS5hA",
-        "start": 0,
-        "end": 20,
-        "seconds": 20,
-        "the_lesson_study_says": "The group performs the dance together to the rhythm of the drums."
+        "url": "https://www.youtube.com/watch?v=SIGO_2_imp4&t=86s",
+        "youtube_id": "SIGO_2_imp4",
+        "start": 86,
+        "end": 126,
+        "seconds": 40,
+        "the_lesson_study_says": "The teacher performs the full dance routine."
        },
        "song": null,
        "three_pictures": true
@@ -7514,8 +7741,10 @@
      "dances": [
       "janger",
       "lam-vong-laos",
+      "tandok-dance",
       "orunyege-ntogoro",
       "marinera",
+      "solea",
       "pangalay",
       "bullerengue",
       "qaytarma",
@@ -7531,13 +7760,13 @@
     {
      "choice": "danced_by_men",
      "says": "it is a dance of men",
-     "dances_that_may_be_taught": 90,
-     "ready_dances": 15,
+     "dances_that_may_be_taught": 114,
+     "ready_dances": 17,
      "of_them_held_by_two_kinds_of_witness": 0,
-     "with_a_moment_of_a_lesson": 15,
+     "with_a_moment_of_a_lesson": 17,
      "with_the_dance_danced": 8,
      "with_a_song_named": 1,
-     "with_three_pictures": 14,
+     "with_three_pictures": 15,
      "to_show": [
       {
        "dance": "jhumar-pakistan",
@@ -7604,16 +7833,18 @@
       "bhangra-india",
       "qaytarma",
       "hora-dance",
+      "yarkhushta",
       "geommu",
       "highland-dance",
-      "fa-ataupati"
+      "fa-ataupati",
+      "tobas"
      ],
      "a_second_witness": "none can exist yet"
     },
     {
      "choice": "modern",
      "says": "it was born after 1950",
-     "dances_that_may_be_taught": 144,
+     "dances_that_may_be_taught": 150,
      "ready_dances": 33,
      "of_them_held_by_two_kinds_of_witness": 0,
      "with_a_moment_of_a_lesson": 33,
@@ -7747,5 +7978,5 @@
    ]
   }
  ],
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }

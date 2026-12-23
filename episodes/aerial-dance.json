@@ -2,7 +2,7 @@
  "slug": "aerial-dance",
  "name": "Aerial dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:17Z",
+ "built_at": "2026-12-23T03:53:27Z",
  "researched_at": "2026-12-18T15:53:46Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -79,8 +79,8 @@
     "duration_s": 70,
     "narration": [
      "Aerial modern dance was first recognized in the United States in the 1970s.",
-     "Trisha Brown pioneered suspended movement with her equipment pieces between 1968 and 1971, placing pedestrian dancers on vertical walls.",
-     "In the San Francisco Bay Area, Terry Sendgraff developed single-point trapeze dance in the early 1970s, establishing the motivity trapeze before retiring in 2005."
+     "Trisha Brown pioneered suspended movement with her 'equipment pieces' between 1968 and 1971, placing pedestrian dancers on vertical walls.",
+     "In the San Francisco Bay Area, Terry Sendgraff developed single-point trapeze dance in the early 1970s, establishing the 'motivity' trapeze before retiring in 2005."
     ],
     "on_screen": [
      "Map: United States · Global",
@@ -107,7 +107,7 @@
     "duration_s": 75,
     "narration": [
      "Performers interact with suspended apparatuses such as low-flying trapezes, vertical ropes, or aerial silks.",
-     "Dancers engage low-stretch fabrics, often 40 denier nylon measuring 153 to 250 cm wide, using manual grips, foot locks, and torso wraps.",
+     "Dancers engage low-stretch fabrics (often 40 denier nylon measuring 153 to 250 cm wide) using manual grips, foot locks, and torso wraps.",
      "In vertical dance, dancers wear harnesses attached to ropes, rebounding off walls or executing contemporary extensions while suspended.",
      "Watch for Motivity trapeze spin, Vertical rebound."
     ],
@@ -158,9 +158,9 @@
     "title": "The people",
     "duration_s": 60,
     "narration": [
-     "Key pioneers include Trisha Brown, Terry Sendgraff, Wanda Moretti, Joanna Haigood of Zaccho Dance Theatre, Amelia Rudolph of Project Bandaloop, and Sally Jacques of Blue Lapis Light.",
-     "Variants include vertical dance, building and cliff harness dance, aerial silks or telas acrobáticas, site-specific architectural dance, and single-point low-flying trapeze.",
-     "It evolved from modern dance experimentalism by Trisha Brown and Terry Sendgraff, and European circus arts including French rope and trapeze traditions."
+     "Key pioneers include Trisha Brown, Terry Sendgraff, Wanda Moretti, Joanna Haigood (Zaccho Dance Theatre), Amelia Rudolph (Project Bandaloop), and Sally Jacques (Blue Lapis Light).",
+     "Variants include vertical dance (building and cliff harness dance), aerial silks (telas acrobáticas), site-specific architectural dance, and single-point low-flying trapeze.",
+     "Evolved from modern dance experimentalism (Trisha Brown, Terry Sendgraff) and European circus arts (French rope and trapeze traditions)."
     ],
     "on_screen": [
      "Names on screen as they are spoken",
@@ -187,17 +187,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Manual grip setup on apparatus",
-     "Torso wrapping or harness weight-transfer",
-     "Count it: none.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -219,16 +217,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Understand apparatus grip and low-height weight distribution",
-   "level": "Beginner",
+   "goal": "the first steps of Aerial dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Understand apparatus grip and low-height weight distribution.",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Chapter 1 — First steps. Today: the first steps of Aerial dance.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: An experienced aerial choreographer emphasizing safety, core engagement, and spatial awareness."
      ],
      "on_screen": [
@@ -272,34 +270,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Manual grip setup on apparatus",
-      "Step 2: Torso wrapping or harness weight-transfer",
-      "Drill: Manual grip hold on low-elasticity fabric"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "none",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Vertical leg extension and wall rebound",
-      "Step 4: Controlled spiral or rotational descent",
-      "Drill: Harness weight shift on ground level"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "none",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -352,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Understand apparatus grip and low-height weight distribution.",
+      "You can now: the first steps of Aerial dance.",
       "Aerial dance transforms everyday pedestrian or theatrical choreography by introducing three-dimensional spatial paths, combining contemporary dance expression with spatial research and architectural history.",
       "Next: Chapter 2."
      ],
@@ -375,7 +371,7 @@
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: building the dance of Aerial dance.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Aerial dance.",
       "Level: intermediate. Difficulty of the dance overall: advanced.",
       "Your instructor: An experienced aerial choreographer emphasizing safety, core engagement, and spatial awareness."
      ],
@@ -420,25 +416,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Manual grip setup on apparatus",
-      "Step 2: Torso wrapping or harness weight-transfer"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "none",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Vertical leg extension and wall rebound",
-      "Step 4: Controlled spiral or rotational descent",
       "Motivity trapeze spin: Single-point attachment allowed trapeze to spin, twist, and fly in circles.",
       "Vertical rebound: Dancer in harness uses wall surface to push off and explore altered gravity."
      ],
@@ -524,7 +518,7 @@
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: dancing it fully of Aerial dance.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Aerial dance.",
       "Level: advanced. Difficulty of the dance overall: advanced.",
       "Your instructor: An experienced aerial choreographer emphasizing safety, core engagement, and spatial awareness."
      ],
@@ -569,17 +563,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Vertical leg extension and wall rebound",
-      "Step 2: Controlled spiral or rotational descent"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "none",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -944,7 +938,8 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Aerial_dance",
@@ -954,8 +949,7 @@
  ],
  "claims_verified": 6,
  "claims": 6,
- "polished": true,
- "input_fingerprint": "24ea5e7d597634e1ab11e00063f6ff88e4e34f6885635ed1f77003258af64164",
- "hero_checked": "pass",
- "polish_kept_scenes": 25
+ "polished": false,
+ "input_fingerprint": "4aa3c67853c4c4df46d6fe146f986a3c39406004cd29c85ba5d3f10bacae4065",
+ "hero_checked": "pass"
 }

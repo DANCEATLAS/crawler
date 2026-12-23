@@ -1,6 +1,6 @@
 # Te Kaimatoa — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 8.65 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-23 · judge 8.65 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; the costume & setting section; two or more connections
 

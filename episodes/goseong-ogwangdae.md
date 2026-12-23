@@ -1,8 +1,8 @@
 # Goseong ogwangdae — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** The National Human Treasure, a grounded and wise farmer-dancer
@@ -74,13 +74,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Enter the performance space with a rhythmic, grounded walk
-NARRATION: Perform character-specific gestures (e.g., the aristocrat's swagger)
-NARRATION: Count it: 다섯-여섯-일곱-여덟.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: A humble farmer preserves a centuries-old satire that mocks the powerful through the art of the mask.
@@ -88,10 +85,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand character through mask · 13 min
+## Chapter 1 · First steps — the first steps of Goseong ogwangdae · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand character through mask.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Goseong ogwangdae.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: The National Human Treasure, a grounded and wise farmer-dancer
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -113,27 +110,22 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Enter the performance space with a rhythmic, grounded walk
-NARRATION: Step 2: Perform character-specific gestures (e.g., the aristocrat's swagger)
-NARRATION: Drill: Walking in the posture of a commoner
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 다섯-여섯-일곱-여덟 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute the 'Youngnam' style fluid arm movements
-NARRATION: Step 4: Deliver dramatic lines while maintaining dance posture
-NARRATION: Drill: Basic arm extensions in the Youngnam style
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 다섯-여섯-일곱-여덟 · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating breath with simple percussion beats
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +136,7 @@ NARRATION: Teachers of this dance warn against: 박자가 안 맞았던 거요
 NARRATION: Teachers of this dance warn against: 다른 생각해서
 NARRATION: Teachers of this dance warn against: the teacher corrects the students' posture, specifically emphasizing the need to lower the center of gravity and bend the knees
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the expressive arm gestures and facial mimicry (even without masks) while seated. · For children: A 'follow the leader' game where children mimic the different character masks (e.g., the 'clown' or the 'noble').
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the expressive arm gestures and facial mimicry (even without masks) while seated. · For children: A 'follow the leader' game where children mimic the different character masks (e.g., the 'clown' or the 'noble'). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 다섯-여섯-일곱-여덟.
@@ -156,7 +146,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand character through mask.
+NARRATION: You can now: the first steps of Goseong ogwangdae.
 NARRATION: The drama serves as social satire, mocking the landed gentry and exploring the domestic problems of wives.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -188,11 +178,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Exit following the completion of the act's story
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 다섯-여섯-일곱-여덟 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Youngnam Style: A regional aesthetic characterized by specific lines and mask-work preserved from the early 1900s.
@@ -215,9 +205,7 @@ NARRATION: Teachers of this dance warn against: 박자가 안 맞았던 거요
 NARRATION: Teachers of this dance warn against: 다른 생각해서
 NARRATION: Teachers of this dance warn against: the teacher corrects the students' posture, specifically emphasizing the need to lower the center of gravity and bend the knees
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the expressive arm gestures and facial mimicry (even without masks) while seated. · For children: A 'follow the leader' game where children mimic the different character masks (e.g., the 'clown' or the 'noble').
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the expressive arm gestures and facial mimicry (even without masks) while seated. · For children: A 'follow the leader' game where children mimic the different character masks (e.g., the 'clown' or the 'noble'). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 다섯-여섯-일곱-여덟.
@@ -259,12 +247,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Deliver dramatic lines while maintaining dance posture
-NARRATION: Step 2: Exit following the completion of the act's story
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 다섯-여섯-일곱-여덟 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Youngnam Style: A regional aesthetic characterized by specific lines and mask-work preserved from the early 1900s.
@@ -287,9 +274,7 @@ NARRATION: Teachers of this dance warn against: 박자가 안 맞았던 거요
 NARRATION: Teachers of this dance warn against: 다른 생각해서
 NARRATION: Teachers of this dance warn against: the teacher corrects the students' posture, specifically emphasizing the need to lower the center of gravity and bend the knees
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the expressive arm gestures and facial mimicry (even without masks) while seated. · For children: A 'follow the leader' game where children mimic the different character masks (e.g., the 'clown' or the 'noble').
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the expressive arm gestures and facial mimicry (even without masks) while seated. · For children: A 'follow the leader' game where children mimic the different character masks (e.g., the 'clown' or the 'noble'). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 다섯-여섯-일곱-여덟.

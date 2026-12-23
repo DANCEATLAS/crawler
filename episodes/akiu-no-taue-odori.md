@@ -1,8 +1,8 @@
 # Akiu no Taue Odori — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local elder from Akiu who emphasizes the connection between the physical labor of the ancestors and the grace of the dance.
@@ -78,13 +78,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Align in one or two straight rows facing the audience
-NARRATION: Hold a fan or bell in the hand
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: In the heart of Sendai, ten women in floral crowns recreate a 300-year-old ritual to ensure the survival of their community's harvest.
@@ -92,11 +89,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the row formation and posture · 13 min
+## Chapter 1 · First steps — the first steps of Akiu no Taue Odori · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the row formation and posture.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Akiu no Taue Odori.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A local elder from Akiu who emphasizes the connection between the physical labor of the ancestors and the grace of the dance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -117,34 +114,27 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Align in one or two straight rows facing the audience
-NARRATION: Step 2: Hold a fan or bell in the hand
-NARRATION: Drill: Practice standing in a perfectly straight line with even spacing
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Perform rhythmic bending motions to simulate seedling transplantation
-NARRATION: Step 4: Step in synchronization with the flute and drum beat
-NARRATION: Drill: Maintain a slight forward lean consistent with agricultural labor
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Hold the fan at a specific ritual angle
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the arm and torso bending motions while seated in a chair, focusing on the fan and bell gestures. · For children: A 'follow the leader' game where children mimic the planting of imaginary seeds in a row.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm and torso bending motions while seated in a chair, focusing on the fan and bell gestures. · For children: A 'follow the leader' game where children mimic the planting of imaginary seeds in a row. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -155,18 +145,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the row formation and posture.
+NARRATION: You can now: the first steps of Akiu no Taue Odori.
 NARRATION: Originally performed at the Lunar New Year to pray for a good harvest, the dance now takes place during spring and autumn festivals.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Simulate the planting gesture · 13 min
+## Chapter 2 · Building the dance — the building the dance of Akiu no Taue Odori · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Simulate the planting gesture.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Akiu no Taue Odori.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A local elder from Akiu who emphasizes the connection between the physical labor of the ancestors and the grace of the dance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -187,15 +177,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Execute hand gestures that mimic the rice-planting cycle
-NARRATION: Drill: Practice the rhythmic bending motion from the waist
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Taue simulation: Movements designed to evoke the gestures of transplanting seedlings into a large rice field filled with water
-NARRATION: Drill: Coordinate the hand reaching down with the beat of the drum
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -204,16 +192,13 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronize the 'planting' movement with the person to the left and right
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the arm and torso bending motions while seated in a chair, focusing on the fan and bell gestures. · For children: A 'follow the leader' game where children mimic the planting of imaginary seeds in a row.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm and torso bending motions while seated in a chair, focusing on the fan and bell gestures. · For children: A 'follow the leader' game where children mimic the planting of imaginary seeds in a row. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -224,18 +209,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Simulate the planting gesture.
+NARRATION: You can now: the building the dance of Akiu no Taue Odori.
 NARRATION: The sources do not name individual historical figures, as the dance is maintained by the collective residents of the town of Akiu.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate props and rhythm · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Akiu no Taue Odori · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate props and rhythm.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Akiu no Taue Odori.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A local elder from Akiu who emphasizes the connection between the physical labor of the ancestors and the grace of the dance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -256,16 +241,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step in synchronization with the flute and drum beat
-NARRATION: Step 2: Execute hand gestures that mimic the rice-planting cycle
-NARRATION: Drill: Incorporate bell ringing into the planting gestures
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Taue simulation: Movements designed to evoke the gestures of transplanting seedlings into a large rice field filled with water
-NARRATION: Drill: Execute fan transitions between different segments of the repertoire
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -274,16 +256,13 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain the formation while moving through the six to ten different dance sequences
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the arm and torso bending motions while seated in a chair, focusing on the fan and bell gestures. · For children: A 'follow the leader' game where children mimic the planting of imaginary seeds in a row.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm and torso bending motions while seated in a chair, focusing on the fan and bell gestures. · For children: A 'follow the leader' game where children mimic the planting of imaginary seeds in a row. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -294,7 +273,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate props and rhythm.
+NARRATION: You can now: the dancing it fully of Akiu no Taue Odori.
 NARRATION: Akiu no Taue Odori is a specific subclass of 'taue odori' (rice-planting dances), a broader category of Japanese folk performance related to agricultural rituals.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

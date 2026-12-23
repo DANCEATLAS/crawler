@@ -1,8 +1,8 @@
 # Innaby — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; notable figures; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respectful elder or cultural historian familiar with Azerbaijani folk traditions.
@@ -73,13 +73,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Maintain a slow and quiet upper body posture
-NARRATION: Step in time with the 6/8 rhythm
-NARRATION: Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how Azerbaijani girls turn a moderately lively 6/8 rhythm into a display of slow, quiet elegance.
@@ -87,11 +84,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 6/8 pulse · 13 min
+## Chapter 1 · First steps — the first steps of Innaby · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 6/8 pulse.
-NARRATION: Level: 1. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Innaby.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A respectful elder or cultural historian familiar with Azerbaijani folk traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -111,20 +108,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Maintain a slow and quiet upper body posture
-NARRATION: Step 2: Step in time with the 6/8 rhythm
-NARRATION: Drill: Clap the 6/8 rhythm of the daf
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Coordinate hand movements with the moderately lively pace of the tar
-NARRATION: Drill: Step on the 1 and 4 of the 6/8 count
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -137,9 +131,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid aggressive or rapid jerky movements; the sources emphasize 'slow and quiet' motions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'slow and quiet' arm and hand gestures while seated, focusing on the 6/8 rhythm. · For children: A 'statue' game where children move slowly and quietly while the music is lively, stopping when the daf stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'slow and quiet' arm and hand gestures while seated, focusing on the 6/8 rhythm. · For children: A 'statue' game where children move slowly and quietly while the music is lively, stopping when the daf stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
@@ -149,7 +141,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 6/8 pulse.
+NARRATION: You can now: the first steps of Innaby.
 NARRATION: It is a celebratory dance used to mark significant life events like weddings and communal holidays.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -180,18 +172,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Maintain a slow and quiet upper body posture
-NARRATION: Step 2: Step in time with the 6/8 rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Coordinate hand movements with the moderately lively pace of the tar
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -204,9 +195,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid aggressive or rapid jerky movements; the sources emphasize 'slow and quiet' motions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'slow and quiet' arm and hand gestures while seated, focusing on the 6/8 rhythm. · For children: A 'statue' game where children move slowly and quietly while the music is lively, stopping when the daf stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'slow and quiet' arm and hand gestures while seated, focusing on the 6/8 rhythm. · For children: A 'statue' game where children move slowly and quietly while the music is lively, stopping when the daf stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
@@ -246,12 +235,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step in time with the 6/8 rhythm
-NARRATION: Step 2: Coordinate hand movements with the moderately lively pace of the tar
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
@@ -270,9 +258,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid aggressive or rapid jerky movements; the sources emphasize 'slow and quiet' motions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'slow and quiet' arm and hand gestures while seated, focusing on the 6/8 rhythm. · For children: A 'statue' game where children move slowly and quietly while the music is lively, stopping when the daf stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'slow and quiet' arm and hand gestures while seated, focusing on the 6/8 rhythm. · For children: A 'statue' game where children move slowly and quietly while the music is lively, stopping when the daf stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).

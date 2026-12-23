@@ -1,6 +1,6 @@
 {
  "slug": "alardah-alnajdiyah",
- "qc_at": "2026-11-18T21:17:36Z",
+ "qc_at": "2026-12-23T03:52:03Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['ceremon']"
+   "detail": "sacred=False cues=['ceremon'] read=open"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "The profile is extremely well-sourced, accurate, and culturally respectful. All claims align directly with the provided evidence quotes. Teaching and structural sections are clear and concrete."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "insight_concrete",
   "judge_score=9.85"

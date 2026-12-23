@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "cacak",
  "name": "Cacak",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "RS"
@@ -118,15 +118,22 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-03T18:25:27Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "rVXATjAWshE",
+    "title": "Cacak kolo koraci za pocetnike - NAUCI KOLO",
+    "channel": "Nauči Kolo",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "flamenco",
    "waltz",
@@ -144,6 +151,14 @@
    "notable_figures": "not described in sources",
    "regional_variants": "There are many variants named after the region they are danced in, including Crnotravski, Banjski, Niški, Medevački and Šilovački.",
    "lineage": "Originates from southeastern Serbia with historical documentation dating back to the second half of the 19th century."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Fast, energetic steps in a circle formation"
+   ],
+   "rhythm": "2/4 meter across 10 measures",
+   "formation": "Circle",
+   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -276,6 +291,19 @@
    "reference_recordings": [],
    "sound_description": "A fast and dynamic 2/4 melody accompanying energetic circle choreography."
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "fast, energetic steps",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "often performed in a circle",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Fast Pulse of Čačak",
    "logline": "Discover the 10-measure energetic circle dance rooted in the history of southeastern Serbia.",
@@ -286,10 +314,12 @@
     "Highlight regional variants like Crnotravski and Niški.",
     "Observe its popularity across western and central Serbia."
    ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "circle formation",
     "energetic footwork"
    ],
+   "instructor_persona": "A Serbian folk dance specialist focused on regional kolo traditions.",
    "music_cue": "A fast 2/4 Serbian folk tune."
   },
   "connections": [
@@ -302,13 +332,43 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
   "researched_at": "2026-11-29T19:34:13Z",
   "qc_score": 9.3
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
   "via": {
    "posture": "performance",
    "arms": "performance",
@@ -317,16 +377,198 @@
    "study_video": "lesson"
   }
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "rVXATjAWshE",
+   "url": "https://www.youtube.com/watch?v=rVXATjAWshE",
+   "title": "Cacak kolo koraci za pocetnike - NAUCI KOLO",
+   "channel": "Nauči Kolo",
+   "analysed_on": "2026-12-01",
+   "level": "beginner",
+   "language": "Serbian",
+   "counting_scheme": "1-2, 2-2, 3-2, 4-2, 5-2, 6-2, 7-2, 8-2, 9-2, 10-2",
+   "parts": [
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates the basic step of the Cacak kolo."
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "intro",
+     "note": "The teacher introduces the Cacak kolo and explains that it is one of the most popular dances in Serbia."
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 10-measure step, explaining the two basic steps to the right and three hops."
+    },
+    {
+     "t": "1:06",
+     "seconds": 66,
+     "segment": "follow_along",
+     "note": "The teacher leads the viewer through the steps, counting aloud."
+    },
+    {
+     "t": "2:35",
+     "seconds": 155,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates the entire 10-measure sequence."
+    },
+    {
+     "t": "3:40",
+     "seconds": 220,
+     "segment": "music_practice",
+     "note": "The teacher performs the dance to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "counts": "10 measures",
+     "description": "Two basic steps to the right followed by three hops, then a step to the left."
+    }
+   ],
+   "cues": [
+    "1-2, 2-2, 3-2, 4-2, 5-2, 6-2, 7-2, 8-2, 9-2, 10-2"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions for the basic steps of the dance. He demonstrates the movements from the back to allow the viewer to follow along easily.",
+   "distinctive_method": "The teacher uses a consistent counting scheme throughout the lesson, which helps the viewer keep track of the steps.",
+   "what_works": [
+    "The teacher demonstrates the steps from the back, making it easy to follow along.",
+    "The counting is clear and consistent."
+   ],
+   "what_hinders": [
+    "The video lacks a slow-motion breakdown of the steps."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic step of the Cacak kolo from the back.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 21,
+     "end_s": 30,
+     "topic": "teaching",
+     "observation": "The teacher introduces the dance and explains its popularity.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 45,
+     "end_s": 55,
+     "topic": "teaching",
+     "observation": "The teacher breaks down the 10-measure step.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 106,
+     "end_s": 115,
+     "topic": "teaching",
+     "observation": "The teacher leads the viewer through the steps, counting aloud.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 235,
+     "end_s": 245,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the entire 10-measure sequence.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 340,
+     "end_s": 350,
+     "topic": "movement",
+     "observation": "The teacher performs the dance to music.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "s0AlDY5NqFI",
+   "url": "https://www.youtube.com/watch?v=s0AlDY5NqFI",
+   "analysed_on": "2026-11-25",
+   "observation": {
+    "setting": "A large indoor hall with a wooden floor, a stage with a band at the back, and a crowd seated along the sides and back.",
+    "dancers": "A mixed group of around 15-20 men and women of various ages, dancing in a line and circle.",
+    "formation_and_space": "Dancers start in a line holding hands, later forming a circle and moving around the floor counter-clockwise.",
+    "posture": "Upright posture with slight knee bends and weight shifting from foot to foot.",
+    "footwork": "Rhythmic stepping side-to-side, hopping, and kicking or lifting knees on the beat; foot patterns include quick side steps and hops.",
+    "arms_and_hands": "Dancers hold hands in a line/circle, arms extended at shoulder height or resting on adjacent dancers' shoulders.",
+    "hips_and_torso": "Torso remains relatively upright and stable while hips move with the stepping and hopping rhythm.",
+    "partnering": "Group dance with hand-to-hand and shoulder-to-shoulder contact in a line or circle, no individual couples partnering.",
+    "levels_jumps_turns": "Frequent small hops and knee lifts, no floor work or high jumps.",
+    "costume_and_props": "Casual everyday clothing: jeans, shirts, sweaters, skirts, and boots.",
+    "cannot_infer": "Exact foot placement on the floor and fast micro-steps are partially occluded by camera movement and wide angles.",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "guitar",
+      "keyboard",
+      "drums"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 22,
+      "end_s": 28,
+      "what": "Dancers in a line stepping sideways with synchronized knee lifts and hops."
+     },
+     {
+      "start_s": 110,
+      "end_s": 118,
+      "what": "Circle of dancers hopping and lifting knees together while holding hands outstretched."
+     },
+     {
+      "start_s": 178,
+      "end_s": 186,
+      "what": "Line breaking into a tighter circle with rapid hopping steps."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 7,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 10,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/cacak.json"
  },
- "fingerprint": "c3f6336c9ee4c701",
- "updated": "2026-12-22"
+ "fingerprint": "cfdaf460d9a35b27",
+ "updated": "2026-12-23"
 }

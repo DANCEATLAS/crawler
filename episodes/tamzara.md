@@ -1,8 +1,8 @@
 # Tamzara — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Warm, rhythm-focused documentary host with deep appreciation for Caucasian and Anatolian folk traditions.
@@ -77,13 +77,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Interlock pinkie fingers with adjacent dancers to form a continuous line or circle.
-NARRATION: Step laterally to the 9/8 meter, accentuating the final two beats of each measure.
-NARRATION: Count it: 1-2-3-4.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore how communities across Anatolia and the Caucasus unite in a shared 9/8 line dance bound by interlocked pinkies and rich heritage.
@@ -91,11 +88,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Pinkie Hold and Line Alignment · 13 min
+## Chapter 1 · First steps — the first steps of Tamzara · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Pinkie Hold and Line Alignment.
-NARRATION: Level: Level 1. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Tamzara.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: Warm, rhythm-focused documentary host with deep appreciation for Caucasian and Anatolian folk traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -115,20 +112,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Interlock pinkie fingers with adjacent dancers to form a continuous line or circle.
-NARRATION: Step 2: Step laterally to the 9/8 meter, accentuating the final two beats of each measure.
-NARRATION: Drill: Practice linking pinkies securely without tension.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: In partner variant: stand shoulder-to-shoulder, wrap arms around partner waists, and step in unison facing forward.
-NARRATION: Drill: Maintain side-by-side line alignment while walking to a basic pulse.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -151,18 +145,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Pinkie Hold and Line Alignment.
+NARRATION: You can now: the first steps of Tamzara.
 NARRATION: Originally a ritual wedding song and dance in Armenia, Tamzara historically marked major life transitions and community events.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Internalize the 9/8 Accents · 13 min
+## Chapter 2 · Building the dance — the building the dance of Tamzara · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Internalize the 9/8 Accents.
-NARRATION: Level: Level 2. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Tamzara.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: Warm, rhythm-focused documentary host with deep appreciation for Caucasian and Anatolian folk traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -182,19 +176,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Interlock pinkie fingers with adjacent dancers to form a continuous line or circle.
-NARRATION: Step 2: Step laterally to the 9/8 meter, accentuating the final two beats of each measure.
-NARRATION: Drill: Clap the 9/8 meter, accentuating the final two beats of the measure.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: In partner variant: stand shoulder-to-shoulder, wrap arms around partner waists, and step in unison facing forward.
 NARRATION: Pinkie Interlock Hold: Dancers join in line or circle with pinkie fingers interlocked.
 NARRATION: Waist Wrap Trio Formation: One man and one or two women stand shoulder-to-shoulder with arms around each other's waists.
-NARRATION: Drill: Step in place, emphasizing the two accented end beats with foot taps.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -221,18 +211,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Internalize the 9/8 Accents.
+NARRATION: You can now: the building the dance of Tamzara.
 NARRATION: Key contemporary and historical preservers of the dance include the Karin Folk Ensemble in Armenia, the Armenian Folk Dance Society (who brought the tradition to international audiences at the New York World's Fairs in 1939 and 1964), and Armenian-American traditional musician Richard Hagopian, whose Fresno-based performances helped preserve the music in the United States.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Full Line and Partner Execution · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Tamzara · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Full Line and Partner Execution.
-NARRATION: Level: Level 3. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Tamzara.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: Warm, rhythm-focused documentary host with deep appreciation for Caucasian and Anatolian folk traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -252,18 +242,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step laterally to the 9/8 meter, accentuating the final two beats of each measure.
-NARRATION: Step 2: In partner variant: stand shoulder-to-shoulder, wrap arms around partner waists, and step in unison facing forward.
-NARRATION: Drill: Combine pinkie hold line movement with full 9/8 step timing.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pinkie Interlock Hold: Dancers join in line or circle with pinkie fingers interlocked.
 NARRATION: Waist Wrap Trio Formation: One man and one or two women stand shoulder-to-shoulder with arms around each other's waists.
-NARRATION: Drill: Execute the shoulder-to-shoulder waist hold variant in trios.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -290,7 +277,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Full Line and Partner Execution.
+NARRATION: You can now: the dancing it fully of Tamzara.
 NARRATION: Tamzara shares cultural and stylistic ties with broader Anatolian, Balkan, and Caucasian line dance traditions.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

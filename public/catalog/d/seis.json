@@ -2,9 +2,8 @@
  "contract": "da_dance_v1",
  "slug": "seis",
  "name": "Seis",
- "state": "teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
- "same_as": "seis-puerto-rico",
  "countries": [
   "PR"
  ],
@@ -70,10 +69,6 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "same_dance",
-   "with": "seis-puerto-rico"
-  },
   "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
@@ -97,6 +92,17 @@
    "notable_figures": "Florencio Morales Ramos is noted in the context of the tradition.",
    "regional_variants": "Variations include the seis fajardeño (from Fajardo), the seis de Andino, the seis chorreao (a specific dance style), and the seis mapeyé (le lo lai).",
    "lineage": "The Seis is closely associated with the décima poetry form."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Form two parallel lines with partners facing each other.",
+    "Step forward to approach the opposite line.",
+    "Cross through the opposite line.",
+    "Tap the rhythm with the feet at prescribed intervals."
+   ],
+   "rhythm": "not described in sources",
+   "formation": "Two lines of dancers facing each other.",
+   "level_notes": "Beginner-friendly structure with complex rhythmic footwork."
   },
   "claims": [
    {
@@ -178,6 +184,24 @@
    "reference_recordings": [],
    "sound_description": "A blend of Spanish-derived harmonies and Afro-Caribbean syncopation, featuring a prominent cuatro and rhythmic percussion from the bongó and güiro."
   },
+  "movement_profile": {
+   "posture": "upright",
+   "footwork": "tapping out the rhythm with feet",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "two lines facing each other",
+   "partnering": "couples in lines",
+   "tempo_feel": "varies by variation",
+   "signature_moves": [
+    {
+     "name": "Line Crossing",
+     "description": "The two lines of dancers approach and cross each other."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Six-Couple Dance: Puerto Rico's Jíbaro Soul",
    "logline": "Discover the Seis, a rhythmic dance that tells the story of Puerto Rico through the poetry of the décima.",
@@ -190,11 +214,23 @@
     "Historical context of migration and the Seis in New York.",
     "Closing performance at a local festival."
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic line formation and approach.",
+     "drills": [
+      "Practice walking in two parallel lines.",
+      "Practice the approach and retreat motion.",
+      "Sync foot taps to a steady beat."
+     ]
+    }
+   ],
    "visual_motifs": [
     "The cuatro instrument",
     "Two lines of dancers in traditional attire",
     "Open rural landscape"
    ],
+   "instructor_persona": "A local Jíbaro music and dance expert.",
    "music_cue": "A lively seis featuring the cuatro and güiro."
   },
   "connections": [
@@ -207,30 +243,73 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
   "researched_at": "2026-11-11T18:24:53Z",
   "qc_score": 9.45
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
-  "of": 6,
+  "have": 7,
+  "of": 15,
   "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ]
  },
- "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Seis): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 7,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/seis.json"
  },
- "fingerprint": "c201435b63594a7d",
- "updated": "2026-12-22"
+ "fingerprint": "755d7963d38fce12",
+ "updated": "2026-12-23"
 }

@@ -1,6 +1,6 @@
 # Eskista — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section
 
@@ -8,7 +8,7 @@
 **Instructor:** A knowledgeable Ethiopian dance practitioner grounded in traditional and modern forms.
 **Say it:** Eskista, Eskesta, Shoulder dance
 
-## Episode 1 · Meet Eskista · 8 min
+## Episode 1 · Meet Eskista · 9 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Spectators stick paper money directly onto the foreheads of dancers as they execute rapid vertical chest and shoulder waves.
@@ -70,10 +70,14 @@ NARRATION: Eskista is variant of Beja Hadendoa traditional dance: Shares similar
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. A respectful note (30 s) · `first_step`
-NARRATION: Eskista is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
-ON SCREEN: Calm wide shot, no demonstration
-MUSIC: underscore
+### 9. Try one step (60 s) · `first_step`
+NARRATION: Before we go, one step. Simple foot steps with bent knees
+NARRATION: Vertical shoulder and chest rolls/waves
+NARRATION: Count it: the teacher uses verbal descriptions of the movement rather .
+NARRATION: Chapter 1 takes it slowly from here.
+ON SCREEN: Instructor, front view, slow
+ON SCREEN: Count on screen
+MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore Eskista, Ethiopia's high-tech upper-body dance where shoulders roll and money adorns foreheads.
@@ -81,7 +85,216 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapters — withheld: sacred or restricted dance — Episode 1 only
+## Chapter 1 · First steps — Master basic simple steps with bent knees. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 1 — First steps. Today: Master basic simple steps with bent knees..
+NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Your instructor: A knowledgeable Ethiopian dance practitioner grounded in traditional and modern forms.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Standing with bent knees and vertical upper body orientation.
+NARRATION: Rapid, rhythmic isolations and vertical rolling waves of the shoulders, chest, head, and neck.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: the teacher uses verbal descriptions of the movement rather .
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Simple foot steps with bent knees
+NARRATION: Step 2: Vertical shoulder and chest rolls/waves
+NARRATION: Footwork from the sources: Relatively small foot movements, often reduced to simple steps.
+NARRATION: Drill: Gentle knee flexion and extension
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: the teacher uses verbal descriptions of the movement rather  · repetitions: 3
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Isolated neck and head movements
+NARRATION: Drill: Basic weight shifts
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+COUNTS: the teacher uses verbal descriptions of the movement rather  · repetitions: 3
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: moving the neck too much
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Seated upright in a stable chair, focusing exclusively on upper body shoulder rolls and chest movements. · For children: A short mirroring game focusing on shoulder shakes and simple steps.
+MUSIC: silence
+OPTIONS: Seated or supported option: Seated upright in a stable chair, focusing exclusively on upper body shoulder rolls and chest movements. · For children: A short mirroring game focusing on shoulder shakes and simple steps. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: the teacher uses verbal descriptions of the movement rather .
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Master basic simple steps with bent knees..
+NARRATION: Eskista serves as a vibrant expression of joy and communal bonding during weddings, celebrations, and gatherings.
+NARRATION: Next: Chapter 2.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 2 · Building the dance — Isolate shoulder rolls. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 2 — Building the dance. Today: Isolate shoulder rolls..
+NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Your instructor: A knowledgeable Ethiopian dance practitioner grounded in traditional and modern forms.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Standing with bent knees and vertical upper body orientation.
+NARRATION: Rapid, rhythmic isolations and vertical rolling waves of the shoulders, chest, head, and neck.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: the teacher uses verbal descriptions of the movement rather .
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Simple foot steps with bent knees
+NARRATION: Step 2: Vertical shoulder and chest rolls/waves
+NARRATION: Drill: Single shoulder lifts
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: the teacher uses verbal descriptions of the movement rather  · repetitions: 3
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Isolated neck and head movements
+NARRATION: Shoulder and chest wave: Rapid, rhythmic rolling and vertical shaking of the shoulders, chest, head, and neck.
+NARRATION: Drill: Alternating shoulder rolls
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+COUNTS: the teacher uses verbal descriptions of the movement rather  · repetitions: 3
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: moving the neck too much
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Seated upright in a stable chair, focusing exclusively on upper body shoulder rolls and chest movements. · For children: A short mirroring game focusing on shoulder shakes and simple steps.
+MUSIC: silence
+OPTIONS: Seated or supported option: Seated upright in a stable chair, focusing exclusively on upper body shoulder rolls and chest movements. · For children: A short mirroring game focusing on shoulder shakes and simple steps. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: the teacher uses verbal descriptions of the movement rather .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Performed in almost every corner of the country, individually or in groups, from village celebrations to modern stages.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Isolate shoulder rolls..
+NARRATION: Performance groups and artists incorporating Eskista include Ethiopiawinet, Ethiocolor, and Ethiopian rapper Kassmasse.
+NARRATION: Next: Chapter 3.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 3 · Dancing it fully — Combine upper-body waves with chest and neck movement. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 3 — Dancing it fully. Today: Combine upper-body waves with chest and neck movement..
+NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Your instructor: A knowledgeable Ethiopian dance practitioner grounded in traditional and modern forms.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Standing with bent knees and vertical upper body orientation.
+NARRATION: Rapid, rhythmic isolations and vertical rolling waves of the shoulders, chest, head, and neck.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: the teacher uses verbal descriptions of the movement rather .
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Vertical shoulder and chest rolls/waves
+NARRATION: Step 2: Isolated neck and head movements
+NARRATION: Drill: Continuous vertical chest waves
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: the teacher uses verbal descriptions of the movement rather  · repetitions: 3
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Shoulder and chest wave: Rapid, rhythmic rolling and vertical shaking of the shoulders, chest, head, and neck.
+NARRATION: Drill: Synchronized head and shoulder isolation
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+COUNTS: the teacher uses verbal descriptions of the movement rather  · repetitions: 3
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: moving the neck too much
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Seated upright in a stable chair, focusing exclusively on upper body shoulder rolls and chest movements. · For children: A short mirroring game focusing on shoulder shakes and simple steps.
+MUSIC: silence
+OPTIONS: Seated or supported option: Seated upright in a stable chair, focusing exclusively on upper body shoulder rolls and chest movements. · For children: A short mirroring game focusing on shoulder shakes and simple steps. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: the teacher uses verbal descriptions of the movement rather .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Performed in almost every corner of the country, individually or in groups, from village celebrations to modern stages.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Combine upper-body waves with chest and neck movement..
+NARRATION: Linked culturally and historically to upper-body and shoulder dances across East Africa and regions influenced by historical Semitic migrations, with stylistic parallels found in dances like the Luhya 'amabegha khu mabekha'.
+NARRATION: You know the dance. Go and dance it with people.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
@@ -95,7 +308,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
+Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'UR__Z16AuLY', 'checked_by_vision_model': True, 'title': None}

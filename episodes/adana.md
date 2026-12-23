@@ -1,8 +1,8 @@
 # Adana — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.6 · 6/6 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-23 · judge 9.6 · 6/6 claims verified · narration polished by the model and verified*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local Macedonian dance expert from the Veles region.
@@ -11,7 +11,7 @@
 ## Episode 1 · Meet Adana · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Pulse of Veles: Unlocking the Adana
+NARRATION: The Pulse of Veles: Unlocking the Adana.
 NARRATION: This is Adana. 20th century.
 ON SCREEN: Hero video, first 10 seconds (BtIkXCTVM70)
 ON SCREEN: Title card: Adana · North Macedonia · 20th century
@@ -67,13 +67,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Balance in a half-circle formation while holding shoulders.
-NARRATION: Transition to holding hands as the tempo increases.
-NARRATION: Count it: 2 fast, 4 slow.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore the transition from shoulder-held balance to high-energy athleticism in this traditional Macedonian men's dance.
@@ -81,17 +78,17 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish the half-circle formation and shoulder-hold balance. · 13 min
+## Chapter 1 · First steps — the first steps of Adana · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish the half-circle formation and shoulder-hold balance..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Adana.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A local Macedonian dance expert from the Veles region.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Initially hold shoulders, then transition to holding hands.
+NARRATION: Initially holding shoulders, transitioning to holding hands.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -104,35 +101,29 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Balance in a half-circle formation while holding shoulders.
-NARRATION: Step 2: Transition to holding hands as the tempo increases.
-NARRATION: Drill: Formation practice
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 2 fast, 4 slow · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Executing jumps, kneeling, and turning movements.
-NARRATION: Drill: Shoulder-hold connection
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 2 fast, 4 slow · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic balancing rhythm
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and torso rotations while seated in a semi-circle. · For children: A follow-the-leader game in a half-circle, focusing on the transition from slow to fast movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and torso rotations while seated in a semi-circle. · For children: A follow-the-leader game in a half-circle, focusing on the transition from slow to fast movements. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -143,24 +134,24 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish the half-circle formation and shoulder-hold balance.
+NARRATION: You can now: the first steps of Adana.
 NARRATION: It is a traditional men's dance from the town of Veles.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Transition to hand-holding and increase tempo. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Adana · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Transition to hand-holding and increase tempo.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Adana.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A local Macedonian dance expert from the Veles region.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Initially hold shoulders, then transition to holding hands.
+NARRATION: Initially holding shoulders, transitioning to holding hands.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -173,19 +164,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Balance in a half-circle formation while holding shoulders.
-NARRATION: Step 2: Transition to holding hands as the tempo increases.
-NARRATION: Drill: Hand-hold transition
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 2 fast, 4 slow · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Executing jumps, kneeling, and turning movements.
 NARRATION: Balancing: Controlled movement performed in the initial phase.
 NARRATION: Jumping: Athletic movement performed during the faster phase.
-NARRATION: Drill: Tempo acceleration
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -195,16 +182,13 @@ COUNTS: 2 fast, 4 slow · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic jump technique
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and torso rotations while seated in a semi-circle. · For children: A follow-the-leader game in a half-circle, focusing on the transition from slow to fast movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and torso rotations while seated in a semi-circle. · For children: A follow-the-leader game in a half-circle, focusing on the transition from slow to fast movements. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -215,23 +199,23 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Transition to hand-holding and increase tempo.
+NARRATION: You can now: the building the dance of Adana.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate kneeling and turning into the full sequence. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Adana · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate kneeling and turning into the full sequence..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Adana.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A local Macedonian dance expert from the Veles region.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Initially hold shoulders, then transition to holding hands.
+NARRATION: Initially holding shoulders, transitioning to holding hands.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -244,18 +228,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Transitioning to holding hands as the tempo increases.
-NARRATION: Step 2: Executing jumps, kneeling, and turning movements.
-NARRATION: Drill: Kneeling mechanics
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 2 fast, 4 slow · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Kneeling: Lower to the ground during the faster phase.
+NARRATION: Kneeling: Lowering to the ground during the faster phase.
 NARRATION: Turning: Rotation performed during the faster phase.
-NARRATION: Drill: Turning technique
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -265,16 +246,13 @@ COUNTS: 2 fast, 4 slow · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full sequence flow
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and torso rotations while seated in a semi-circle. · For children: A follow-the-leader game in a half-circle, focusing on the transition from slow to fast movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and torso rotations while seated in a semi-circle. · For children: A follow-the-leader game in a half-circle, focusing on the transition from slow to fast movements. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -285,7 +263,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate kneeling and turning into the full sequence.
+NARRATION: You can now: the dancing it fully of Adana.
 NARRATION: It is a subclass of the Macedonian Oro.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

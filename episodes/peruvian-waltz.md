@@ -1,6 +1,6 @@
 # Peruvian waltz — episode pack
 
-*Status: draft · built 2026-12-22 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; teaching steps written out
 
@@ -85,7 +85,7 @@ MUSIC: theme (20 s)
 
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: the first steps of Peruvian waltz.
-NARRATION: Level: not derivable yet. Difficulty of the dance overall: beginner.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A musicologist or cultural historian specializing in Peruvian criollo music.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence

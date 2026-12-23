@@ -2,7 +2,7 @@
  "slug": "money-musk",
  "name": "Money Musk",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-11-13T17:30:34Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -182,17 +182,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Right-hand allemande",
-     "Moving down the outside of the set",
-     "Count it: 1-2-3-4-5-6-7-8.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -214,16 +212,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Understand the triple minor formation",
-   "level": "Beginner",
+   "goal": "the first steps of Money Musk",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Understand the triple minor formation.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Money Musk.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A knowledgeable folk dance historian with a focus on contra dance mechanics."
      ],
      "on_screen": [
@@ -264,34 +262,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Right-hand allemande",
-      "Step 2: Moving down the outside of the set",
-      "Drill: Forming lines of three"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Forward and back in lines of three",
-      "Step 4: Passing through the set",
-      "Drill: Basic right-hand turn"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -342,7 +338,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Understand the triple minor formation.",
+      "You can now: the first steps of Money Musk.",
       "It is a social dance, historically popular in ballrooms and folk dance settings.",
       "Next: Chapter 2."
      ],
@@ -357,16 +353,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute the A part sequence",
-   "level": "Intermediate",
+   "goal": "the building the dance of Money Musk",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute the A part sequence.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Money Musk.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A knowledgeable folk dance historian with a focus on contra dance mechanics."
      ],
      "on_screen": [
@@ -407,17 +403,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Turning as a pair",
-      "Drill: Right-hand allemande"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -425,8 +421,7 @@
      "duration_s": 150,
      "narration": [
       "Right-hand allemande: Dancers join right hands and rotate around each other.",
-      "Passing through: Top two couples walk to each other's places, passing by the right shoulder.",
-      "Drill: Moving down the outside of the set"
+      "Passing through: Top two couples walk to each other's places, passing by the right shoulder."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -485,7 +480,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute the A part sequence.",
+      "You can now: the building the dance of Money Musk.",
       "Daniel Dow (composer), Ralph Page (dance historian), David Smukler and David Millstone (revivalists).",
       "Next: Chapter 3."
      ],
@@ -500,16 +495,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Master the C part reorientation",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Money Musk",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Master the C part reorientation.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Money Musk.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: A knowledgeable folk dance historian with a focus on contra dance mechanics."
      ],
      "on_screen": [
@@ -550,18 +545,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Passing through the set",
-      "Step 2: Turning as a pair",
-      "Drill: Passing through the set"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -569,8 +563,7 @@
      "duration_s": 150,
      "narration": [
       "Right-hand allemande: Dancers join right hands and rotate around each other.",
-      "Passing through: Top two couples walk to each other's places, passing by the right shoulder.",
-      "Drill: Turning as a pair"
+      "Passing through: Top two couples walk to each other's places, passing by the right shoulder."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -629,7 +622,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the C part reorientation.",
+      "You can now: the dancing it fully of Money Musk.",
       "Derived from 18th-century Scottish strathspeys and country dance traditions.",
       "You know the dance. Go and dance it with people."
      ],
@@ -799,6 +792,7 @@
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "the costume & setting section",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -809,6 +803,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "2f397bdb0d6dec6b8d7e09b0c240063093e881a96d8961385325e3c6095f4673",
+ "input_fingerprint": "348e11722bd9cf5581632fdbb1d4595f019a95ab9135317637740906f382b925",
  "hero_checked": "pass"
 }

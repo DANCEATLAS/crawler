@@ -2,7 +2,7 @@
  "slug": "jaipongan",
  "name": "Jaipongan",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-08T22:11:32Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -184,17 +184,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. pencak silat-derived martial arts stances",
-     "energetic hip movements",
-     "Count it: 1-2-3-4-5-6-7-8.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -216,16 +214,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master basic posture and shoulder isolations",
-   "level": "Level 1",
+   "goal": "the first steps of Jaipongan",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master basic posture and shoulder isolations.",
-      "Level: Level 1. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Jaipongan.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A knowledgeable Sundanese cultural dance guide grounded in historical context."
      ],
      "on_screen": [
@@ -269,33 +267,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: pencak silat-derived martial arts stances",
-      "Step 2: energetic hip movements",
-      "Drill: Shoulder movement drills"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: shoulder and torso gestures",
-      "Drill: Pencak silat stance alignment"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -321,14 +318,10 @@
       "Teachers of this dance warn against: arm position: keeping arms too low or not straight"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: seated upper-body and arm movement variations · For children: rhythm-mimicking call-and-response drum game"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: seated upper-body and arm movement variations",
-      "For children: rhythm-mimicking call-and-response drum game"
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -350,7 +343,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master basic posture and shoulder isolations.",
+      "You can now: the first steps of Jaipongan.",
       "Performed at weddings, cultural festivals, and theatrical events.",
       "Next: Chapter 2."
      ],
@@ -365,16 +358,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Integrate hip movements with drum rhythms",
-   "level": "Level 2",
+   "goal": "the building the dance of Jaipongan",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Integrate hip movements with drum rhythms.",
-      "Level: Level 2. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Jaipongan.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A knowledgeable Sundanese cultural dance guide grounded in historical context."
      ],
      "on_screen": [
@@ -418,25 +411,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: pencak silat-derived martial arts stances",
-      "Step 2: energetic hip movements",
-      "Drill: Hip isolation exercises to barrel drum beats"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: shoulder and torso gestures",
       "Ketuk Tilu adaptation: Sensual village dance movements elevated into an elegant performance style"
      ],
      "on_screen": [
@@ -471,14 +462,10 @@
       "Teachers of this dance warn against: arm position: keeping arms too low or not straight"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: seated upper-body and arm movement variations · For children: rhythm-mimicking call-and-response drum game"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: seated upper-body and arm movement variations",
-      "For children: rhythm-mimicking call-and-response drum game"
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -500,7 +487,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Integrate hip movements with drum rhythms.",
+      "You can now: the building the dance of Jaipongan.",
       "Gugum Gumbira (creator/composer), Idjah Hadidjah (vocalist), Euis Komariah (singer/dancer), Gerard Mosterd (choreographer).",
       "Next: Chapter 3."
      ],
@@ -515,16 +502,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Partner interaction and expressive phrasing",
-   "level": "Level 3",
+   "goal": "the dancing it fully of Jaipongan",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Partner interaction and expressive phrasing.",
-      "Level: Level 3. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Jaipongan.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: A knowledgeable Sundanese cultural dance guide grounded in historical context."
      ],
      "on_screen": [
@@ -568,18 +555,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: energetic hip movements",
-      "Step 2: shoulder and torso gestures",
-      "Drill: Sinden-led partner responsiveness drills"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -620,14 +606,10 @@
       "Teachers of this dance warn against: arm position: keeping arms too low or not straight"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: seated upper-body and arm movement variations · For children: rhythm-mimicking call-and-response drum game"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: seated upper-body and arm movement variations",
-      "For children: rhythm-mimicking call-and-response drum game"
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -649,7 +631,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Partner interaction and expressive phrasing.",
+      "You can now: the dancing it fully of Jaipongan.",
       "Directly descended from traditional ketuk tilu and infused with pencak silat martial arts movements, evolving into a modern classical and popular genre.",
       "You know the dance. Go and dance it with people."
      ],
@@ -900,7 +882,8 @@
   "a verified recording to listen to",
   "the hero video's vision check",
   "licensed reference footage",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Jaipongan",
@@ -910,6 +893,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "d493a549232e18ab77ea7d3cf3341b10567a174e80b3ecce3a181ba8384907bc",
+ "input_fingerprint": "dc9e222bfa230c2da1cd8cc1209a6ca18ddd8b12f7cae95dcbe4aa4dd5700ece",
  "hero_checked": null
 }

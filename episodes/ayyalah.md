@@ -1,14 +1,14 @@
 # Ayyalah (Al-Ayyala) — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 8.5 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 8.5 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A community elder or a trained lead performer from the region.
 **Say it:** Ayyalah (Al-Ayyala), Al-Yawlah, Al-Ayyala, Al-Razha, Emirati stick dance
 
-## Episode 1 · Meet Ayyalah (Al-Ayyala) · 8 min
+## Episode 1 · Meet Ayyalah (Al-Ayyala) · 9 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Rhythm of the Desert: The Ayyalah
@@ -75,10 +75,14 @@ NARRATION: Ayyalah (Al-Ayyala) is variant of Razfah: A variation of the standard
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. A respectful note (30 s) · `first_step`
-NARRATION: Ayyalah (Al-Ayyala) is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
-ON SCREEN: Calm wide shot, no demonstration
-MUSIC: underscore
+### 9. Try one step (60 s) · `first_step`
+NARRATION: Before we go, one step. Stand in two parallel rows facing the opposite line.
+NARRATION: Hold a bamboo stick in the right hand.
+NARRATION: Count it: .
+NARRATION: Chapter 1 takes it slowly from here.
+ON SCREEN: Instructor, front view, slow
+ON SCREEN: Count on screen
+MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover the Ayyalah, a powerful Gulf tradition that turns the history of tribal battle into a rhythmic celebration of unity.
@@ -86,7 +90,215 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapters — withheld: sacred or restricted dance — Episode 1 only
+## Chapter 1 · First steps — Master the basic rhythmic stick movement. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 1 — First steps. Today: Master the basic rhythmic stick movement..
+NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: A community elder or a trained lead performer from the region.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright, facing the opposite row.
+NARRATION: Holding sticks, swords, or rifles; moving them up and down synchronously.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Seven-tone irregular repeated pattern.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Stand in two parallel rows facing the opposite line.
+NARRATION: Step 2: Hold a bamboo stick in the right hand.
+NARRATION: Footwork from the sources: Hopping from one foot to another.
+NARRATION: Drill: Rhythmic tapping with a stick.
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Synchronize head and stick movements with the drum beat.
+NARRATION: Step 4: Hop lightly from one foot to the other in time with the rhythm.
+NARRATION: Drill: Synchronizing movement with a drum beat.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+ON SCREEN: Options card: Seated or supported option: Perform the stick movements while seated, focusing on arm and wrist rhythm. · For children: A rhythmic game using bamboo sticks to tap out the beat.
+MUSIC: silence
+OPTIONS: Seated or supported option: Perform the stick movements while seated, focusing on arm and wrist rhythm. · For children: A rhythmic game using bamboo sticks to tap out the beat. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Master the basic rhythmic stick movement..
+NARRATION: Performed for weddings, national holidays, state visits, and football matches.
+NARRATION: Next: Chapter 2.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 2 · Building the dance — Coordinate footwork and stick movement. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 2 — Building the dance. Today: Coordinate footwork and stick movement..
+NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: A community elder or a trained lead performer from the region.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright, facing the opposite row.
+NARRATION: Holding sticks, swords, or rifles; moving them up and down synchronously.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Seven-tone irregular repeated pattern.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Stand in two parallel rows facing the opposite line.
+NARRATION: Step 2: Hold a bamboo stick in the right hand.
+NARRATION: Drill: Hopping from foot to foot in time.
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Synchronize head and stick movements with the drum beat.
+NARRATION: Step 4: Hop lightly from one foot to the other in time with the rhythm.
+NARRATION: Naash: Women tossing their long hair from side to side.
+NARRATION: Stick movement: Moving bamboo sticks up and down synchronously with the drum rhythm.
+NARRATION: Drill: Adding head movement to the stick rhythm.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+ON SCREEN: Options card: Seated or supported option: Perform the stick movements while seated, focusing on arm and wrist rhythm. · For children: A rhythmic game using bamboo sticks to tap out the beat.
+MUSIC: silence
+OPTIONS: Seated or supported option: Perform the stick movements while seated, focusing on arm and wrist rhythm. · For children: A rhythmic game using bamboo sticks to tap out the beat. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Two rows of dancers facing each other.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Coordinate footwork and stick movement..
+NARRATION: The lead performer is typically an inherited role responsible for training other dancers.
+NARRATION: Next: Chapter 3.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 3 · Dancing it fully — the dancing it fully of Ayyalah (Al-Ayyala) · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Ayyalah (Al-Ayyala).
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: A community elder or a trained lead performer from the region.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright, facing the opposite row.
+NARRATION: Holding sticks, swords, or rifles; moving them up and down synchronously.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Seven-tone irregular repeated pattern.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Synchronize head and stick movements with the drum beat.
+NARRATION: Step 2: Hop lightly from one foot to the other in time with the rhythm.
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Naash: Women tossing their long hair from side to side.
+NARRATION: Stick movement: Moving bamboo sticks up and down synchronously with the drum rhythm.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+ON SCREEN: Options card: Seated or supported option: Perform the stick movements while seated, focusing on arm and wrist rhythm. · For children: A rhythmic game using bamboo sticks to tap out the beat.
+MUSIC: silence
+OPTIONS: Seated or supported option: Perform the stick movements while seated, focusing on arm and wrist rhythm. · For children: A rhythmic game using bamboo sticks to tap out the beat. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Two rows of dancers facing each other.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: the dancing it fully of Ayyalah (Al-Ayyala).
+NARRATION: The dance descends from Bedouin tribal war traditions and pearl diving celebrations.
+NARRATION: You know the dance. Go and dance it with people.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
@@ -98,7 +310,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
+Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Men wear the traditional white dishdasha. Women wear traditional dresses. The dance is performed in open spaces during weddings, national celebrations, and official state visits.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'd7tTQ7we_H4', 'checked_by_vision_model': True, 'title': 'Ayyalah UAE National Traditional'}

@@ -2,7 +2,7 @@
  "slug": "fa-ataupati-samoa",
  "name": "Fa'ataupati",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-19T15:51:22Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -184,17 +184,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Stomp feet forcefully into the ground to mark the tempo",
-     "Clap hands together in sync with the ensemble",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -216,16 +214,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Establish stability and the base percussive stomp",
-   "level": "Level 1: Grounding and Stomp",
+   "goal": "the first steps of Fa'ataupati",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Establish stability and the base percussive stomp.",
-      "Level: Level 1: Grounding and Stomp. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Fa'ataupati.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: An authoritative Samoan male dancer emphasizing ensemble discipline, acoustic clarity, and physical resilience."
      ],
      "on_screen": [
@@ -267,33 +265,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stomp feet forcefully into the ground to mark the tempo",
-      "Step 2: Clap hands together in sync with the ensemble",
-      "Drill: Practice wide stance for stability"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Forcefully slap bare skin on the torso, arms, or legs",
-      "Drill: Single-foot synchronized stomps on the beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -302,8 +299,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Alternating foot stomps maintaining balanced posture"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -319,14 +315,10 @@
       "Slapping bare skin without applying coconut oil, which can cause skin marks and bruising."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform gentle hand claps and soft patting on thighs while seated, tapping feet on the floor to maintain tempo. · For children: Play 'Catch the Mosquito' where kids clap and gently pat their knees whenever a simulated buzzing sound stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform gentle hand claps and soft patting on thighs while seated, tapping feet on the floor to maintain tempo.",
-      "For children: Play 'Catch the Mosquito' where kids clap and gently pat their knees whenever a simulated buzzing sound stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -348,7 +340,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Establish stability and the base percussive stomp.",
+      "You can now: the first steps of Fa'ataupati.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -362,16 +354,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Introduce hand claps and controlled body contact",
-   "level": "Level 2: Hand Claps and Basic Slap",
+   "goal": "the building the dance of Fa'ataupati",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Introduce hand claps and controlled body contact.",
-      "Level: Level 2: Hand Claps and Basic Slap. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Fa'ataupati.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: An authoritative Samoan male dancer emphasizing ensemble discipline, acoustic clarity, and physical resilience."
      ],
      "on_screen": [
@@ -413,28 +405,25 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stomp feet forcefully into the ground to mark the tempo",
-      "Step 2: Clap hands together in sync with the ensemble",
-      "Drill: Ensemble hand clapping drills for crisp acoustic timing"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Forcefully slap bare skin on the torso, arms, or legs",
       "Forceful body slap: A rapid, forceful strike of the palm against the oiled skin of the body mimicking swatting biting mosquitoes.",
-      "Synchronized clap and stomp: Simultaneous clapping of the hands and stomping of the feet providing the primary percussive drive.",
-      "Drill: Light palm taps to upper body while stomping"
+      "Synchronized clap and stomp: Simultaneous clapping of the hands and stomping of the feet providing the primary percussive drive."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -451,8 +440,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Synchronized stomp-and-clap combinations"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -468,14 +456,10 @@
       "Slapping bare skin without applying coconut oil, which can cause skin marks and bruising."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform gentle hand claps and soft patting on thighs while seated, tapping feet on the floor to maintain tempo. · For children: Play 'Catch the Mosquito' where kids clap and gently pat their knees whenever a simulated buzzing sound stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform gentle hand claps and soft patting on thighs while seated, tapping feet on the floor to maintain tempo.",
-      "For children: Play 'Catch the Mosquito' where kids clap and gently pat their knees whenever a simulated buzzing sound stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -497,7 +481,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Introduce hand claps and controlled body contact.",
+      "You can now: the building the dance of Fa'ataupati.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -511,16 +495,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute forceful slapping patterns in lockstep",
-   "level": "Level 3: Full Ensemble Synchronization",
+   "goal": "the dancing it fully of Fa'ataupati",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute forceful slapping patterns in lockstep.",
-      "Level: Level 3: Full Ensemble Synchronization. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Fa'ataupati.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: An authoritative Samoan male dancer emphasizing ensemble discipline, acoustic clarity, and physical resilience."
      ],
      "on_screen": [
@@ -562,18 +546,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Clap hands together in sync with the ensemble",
-      "Step 2: Forcefully slap bare skin on the torso, arms, or legs",
-      "Drill: Rapid alternating body slaps across thighs and chest"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -581,8 +564,7 @@
      "duration_s": 150,
      "narration": [
       "Forceful body slap: A rapid, forceful strike of the palm against the oiled skin of the body mimicking swatting biting mosquitoes.",
-      "Synchronized clap and stomp: Simultaneous clapping of the hands and stomping of the feet providing the primary percussive drive.",
-      "Drill: Dynamic tempo acceleration drills in group formation"
+      "Synchronized clap and stomp: Simultaneous clapping of the hands and stomping of the feet providing the primary percussive drive."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -599,8 +581,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Continuous slap, clap, and stomp sequence without pauses"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -616,14 +597,10 @@
       "Slapping bare skin without applying coconut oil, which can cause skin marks and bruising."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform gentle hand claps and soft patting on thighs while seated, tapping feet on the floor to maintain tempo. · For children: Play 'Catch the Mosquito' where kids clap and gently pat their knees whenever a simulated buzzing sound stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform gentle hand claps and soft patting on thighs while seated, tapping feet on the floor to maintain tempo.",
-      "For children: Play 'Catch the Mosquito' where kids clap and gently pat their knees whenever a simulated buzzing sound stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -645,7 +622,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute forceful slapping patterns in lockstep.",
+      "You can now: the dancing it fully of Fa'ataupati.",
       "Categorized as a Samoan dance.",
       "You know the dance. Go and dance it with people."
      ],
@@ -793,7 +770,8 @@
   "the occasions & meaning section",
   "the how-it-is-danced section",
   "the costume & setting section",
-  "notable figures"
+  "notable figures",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Fa%27ataupati",
@@ -802,6 +780,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "b361726119116628b11448ed818103f925539b236ecd4428651ff4b77d933239",
+ "input_fingerprint": "2f297f27fe1f8c3724ff79b5a10bdae56e1067884bd37bd66d1c7f306d50e506",
  "hero_checked": "pass"
 }

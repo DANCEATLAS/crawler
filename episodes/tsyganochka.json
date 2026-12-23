@@ -2,7 +2,7 @@
  "slug": "tsyganochka",
  "name": "Tsyganochka",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-23T03:53:30Z",
  "researched_at": "2026-11-09T20:22:54Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -186,17 +186,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Walk slowly into the dance area during the slow introduction",
-     "Show off with expressive but simple movements",
-     "Count it: 1-2-3.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -218,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the slow entrance walk and simple expressive gestures",
-   "level": "Beginner",
+   "goal": "the first steps of Tsyganochka",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the slow entrance walk and simple expressive gestures.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Tsyganochka.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A knowledgeable Russian folk dance teacher with Roma music expertise"
      ],
      "on_screen": [
@@ -269,34 +267,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Walk slowly into the dance area during the slow introduction",
-      "Step 2: Show off with expressive but simple movements",
-      "Drill: Practice slow walking with posture"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Gradually increase tempo and intensity of movements",
-      "Step 4: Perform solo with freedom of interpretation",
-      "Drill: Add arm movements to show off"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -305,8 +301,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Repeat the entrance with gradual tempo increase"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -348,7 +343,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the slow entrance walk and simple expressive gestures.",
+      "You can now: the first steps of Tsyganochka.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -362,16 +357,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Increase movement intensity and tempo control",
-   "level": "Intermediate",
+   "goal": "the building the dance of Tsyganochka",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Increase movement intensity and tempo control.",
-      "Level: Intermediate. Difficulty of the dance overall: beginner.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Tsyganochka.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
       "Your instructor: A knowledgeable Russian folk dance teacher with Roma music expertise"
      ],
      "on_screen": [
@@ -413,28 +408,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Walk slowly into the dance area during the slow introduction",
-      "Step 2: Show off with expressive but simple movements",
-      "Drill: Practice accelerating footwork"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Gradually increase tempo and intensity of movements",
-      "Step 4: Perform solo with freedom of interpretation",
-      "Entrance Walk: Slow walk into the dance area showing off without complicated figures",
-      "Drill: Add expressive arm and hand gestures"
+      "Entrance Walk: Slow walk into the dance area showing off without complicated figures"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -451,8 +442,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Combine slow and fast tempo transitions"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -494,7 +484,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Increase movement intensity and tempo control.",
+      "You can now: the building the dance of Tsyganochka.",
       "Ivan Vasilievich Vasiliev, 19th-century Russian Roma choir director and composer of the melody 'Gypsy Vengerka'; Nikolay Vasiliev, descendant and singer of Russian Roma songs; Vladimir Vysotsky, who performed Tsyganochka-style songs in film and concerts.",
       "Next: Chapter 3."
      ],
@@ -509,16 +499,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Personalize the dance with expressive interpretation",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Tsyganochka",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Personalize the dance with expressive interpretation.",
-      "Level: Advanced. Difficulty of the dance overall: beginner.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Tsyganochka.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
       "Your instructor: A knowledgeable Russian folk dance teacher with Roma music expertise"
      ],
      "on_screen": [
@@ -560,26 +550,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Gradually increase tempo and intensity of movements",
-      "Step 2: Perform solo with freedom of interpretation",
-      "Drill: Improvise movements within the tempo changes"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Entrance Walk: Slow walk into the dance area showing off without complicated figures",
-      "Drill: Incorporate dynamic changes in posture and gestures"
+      "Entrance Walk: Slow walk into the dance area showing off without complicated figures"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -596,8 +584,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Perform full dance with musical phrasing"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -639,7 +626,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Personalize the dance with expressive interpretation.",
+      "You can now: the dancing it fully of Tsyganochka.",
       "Tsyganochka is a Russian folk dance influenced by Russian Roma musical traditions, evolving from a 19th-century melody without fixed choreography.",
       "You know the dance. Go and dance it with people."
      ],
@@ -804,7 +791,8 @@
   "the how-it-is-danced section",
   "the music & instruments section",
   "the costume & setting section",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Tsyganochka",
@@ -815,6 +803,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "8d1473622121c56dee71a1e8703e80b409a364c29cd5f439f989533e8978a6e8",
+ "input_fingerprint": "b99376b9d2acad0f4133325162d40c0b57ba8169ccf681cf704e0f0a425a1132",
  "hero_checked": "pass"
 }

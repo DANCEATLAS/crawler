@@ -2,7 +2,7 @@
  "slug": "kerala-natanam",
  "name": "Kerala Natanam",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-22T19:29:49Z",
  "qc_score": 9.5,
  "status": "draft",
@@ -187,17 +187,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Assume the modified tribhanga stance, departing from the wide Kathakali square pose.",
-     "Practice angika abhinaya using gestures to represent specific characters or objects.",
-     "Count it: tha-ka-di-ki-ta / tha-the-hi-tha.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -219,15 +217,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic stance",
-   "level": "beginner",
+   "goal": "the first steps of Kerala Natanam",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic stance.",
+      "Chapter 1 — First steps. Today: the first steps of Kerala Natanam.",
       "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A knowledgeable practitioner who emphasizes the balance between classical rigor and creative freedom."
      ],
@@ -272,34 +270,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Assume the modified tribhanga stance, departing from the wide Kathakali square pose.",
-      "Step 2: Practice angika abhinaya using gestures to represent specific characters or objects.",
-      "Drill: Transitioning from a neutral standing position to the tribhanga pose."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "tha-ka-di-ki-ta / tha-the-hi-tha",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Execute satvika abhinaya to convey facial expressions and internal emotions.",
-      "Step 4: Coordinate hand mudras with rhythmic footwork adapted from Kathakali patterns.",
-      "Drill: Basic hand mudras for common objects (e.g., flower, bird)."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "tha-ka-di-ki-ta / tha-the-hi-tha",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -308,8 +304,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Simple facial expression exercises (satvika abhinaya)."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -323,14 +318,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Focus on angika abhinaya (hand gestures) and satvika abhinaya (facial expressions) while seated. · For children: A 'character transformation' game where children use mudras to become different animals or workers."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on angika abhinaya (hand gestures) and satvika abhinaya (facial expressions) while seated.",
-      "For children: A 'character transformation' game where children use mudras to become different animals or workers."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -355,7 +346,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic stance.",
+      "You can now: the first steps of Kerala Natanam.",
       "Kerala Natanam is used to present a wide variety of themes, ranging from traditional Hindu mythology (like Srikrishna) to social themes and stories from other religions.",
       "Next: Chapter 2."
      ],
@@ -423,25 +414,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Assume the modified tribhanga stance, departing from the wide Kathakali square pose.",
-      "Step 2: Practice angika abhinaya using gestures to represent specific characters or objects."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "tha-ka-di-ki-ta / tha-the-hi-tha",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Execute satvika abhinaya to convey facial expressions and internal emotions.",
-      "Step 4: Coordinate hand mudras with rhythmic footwork adapted from Kathakali patterns.",
       "Tribhanga Stance: A three-bend body posture replacing the traditional square Kathakali stance.",
       "Angika Abhinaya: The use of body movements and gestures to convey meaning."
      ],
@@ -474,14 +463,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Focus on angika abhinaya (hand gestures) and satvika abhinaya (facial expressions) while seated. · For children: A 'character transformation' game where children use mudras to become different animals or workers."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on angika abhinaya (hand gestures) and satvika abhinaya (facial expressions) while seated.",
-      "For children: A 'character transformation' game where children use mudras to become different animals or workers."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -574,17 +559,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Execute satvika abhinaya to convey facial expressions and internal emotions.",
-      "Step 2: Coordinate hand mudras with rhythmic footwork adapted from Kathakali patterns."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "tha-ka-di-ki-ta / tha-the-hi-tha",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -622,14 +607,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Focus on angika abhinaya (hand gestures) and satvika abhinaya (facial expressions) while seated. · For children: A 'character transformation' game where children use mudras to become different animals or workers."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on angika abhinaya (hand gestures) and satvika abhinaya (facial expressions) while seated.",
-      "For children: A 'character transformation' game where children use mudras to become different animals or workers."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -827,6 +808,7 @@
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -836,6 +818,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "aa7d64906ad21c6289a661bcdba6a546c29be6aa5f78693be84dabca547ec52c",
+ "input_fingerprint": "aa8d3a6ecf99a855eb75b6b1d28199b1fd25a1fff83cd5cd5b0fab8a35ce9879",
  "hero_checked": "pass"
 }

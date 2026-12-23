@@ -1,11 +1,11 @@
 # Gnawa — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-23 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A knowledgeable cultural researcher and practitioner grounded in Moroccan musical history.
+**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 **Say it:** Gnawa, Gnaoua, Gnawa Lila, Moroccan Sufi music, كناوة
 
 ## Episode 1 · Meet Gnawa · 8 min

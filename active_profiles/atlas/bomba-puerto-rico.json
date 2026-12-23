@@ -1,0 +1,155 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex rhythmic challenges",
+          "Long durations"
+        ],
+        "counts": "Simplified 4-count patterns.",
+        "duration_minutes": "15",
+        "game_version": "Call-and-response rhythm game."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid pivots",
+          "High-impact steps"
+        ],
+        "counts": "Simplified 4/4 or 2/4 counts.",
+        "seated_version": "Seated rhythmic movement focusing on arm and skirt gestures.",
+        "standing_version": "Supported standing with focus on upper body and skirt work.",
+        "tempo_and_range": "Reduced tempo; avoid rapid footwork."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Women use skirts and petticoats; men use body movement.",
+      "difficulty": "intermediate",
+      "footwork": "Improvised 'piquetes' that challenge the drummer.",
+      "formation_and_space": "Batey (circle).",
+      "hips_and_torso": "Fluid, expressive movement.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Non-couple; individual challenge to the drummer.",
+      "posture": "Firm, elegant, and upright.",
+      "signature_moves": [
+        {
+          "description": "Spontaneous, rhythmic steps performed by the dancer to challenge the drummer.",
+          "name": "Piquetes"
+        }
+      ],
+      "tempo_feel": "Varies by rhythm (e.g., Yubá is moderate-fast, Belén is slow).",
+      "what_to_avoid": "Skirt should not be held above the chest or dragged on the floor."
+    },
+    "music_profile": {
+      "instruments": [
+        "barriles de bombas",
+        "maracas",
+        "cuás"
+      ],
+      "meter": "2/4, 6/8, 12/8",
+      "mood_keywords": [
+        "dynamic",
+        "rhythmic",
+        "conversational"
+      ],
+      "musical_form": "Call-and-response.",
+      "reference_recordings": [
+        {
+          "artist": "Roberto Angleró",
+          "title": "Si Dios fuera negro"
+        }
+      ],
+      "rhythm_pattern": "Dynamic call-and-response between lead singer and chorus; primo drum follows the dancer.",
+      "sound_description": "A percussive, drum-heavy sound defined by the sharp, improvisational 'repique' of the primo drum responding to a dancer, supported by the steady, lower-pitched rhythm of the buleador and the crisp shake of maracas.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Lead singer improvises verses; chorus provides antiphonary response."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Enter the batey and walk to mark territory.",
+        "Greet the primo drum.",
+        "Execute 'piquetes' (improvised rhythmic steps).",
+        "Bow to the primo drum to signal the end of the challenge."
+      ],
+      "formation": "Batey or Sobera'o (circle).",
+      "level_notes": "Beginners should focus on maintaining rhythm and learning the call-and-response structure before attempting complex piquetes.",
+      "rhythm": "Varies by style (e.g., 2/4, 6/8, 12/8)."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "99d0009546db30e5f7570ec0d35ad9b299ffb4b03fec464c13d3c8aee8ffa658",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific, standardized pedagogical steps for teaching 'piquetes' to beginners? Evidence needed: Instructional manuals or curriculum from recognized Bomba schools like those of the Cepeda family."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:bomba-puerto-rico",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Bomba",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "0fa42d04a7b0064c",
+      "next_evidence": "Instructional manuals or curriculum from recognized Bomba schools like those of the Cepeda family.",
+      "question": "What are the specific, standardized pedagogical steps for teaching 'piquetes' to beginners?",
+      "source": "https://en.wikipedia.org/wiki/Bomba_(Puerto_Rico)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources describe the concept but lack a step-by-step technical guide for instruction."
+    }
+  ],
+  "research_file": "research_results/bomba-puerto-rico.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "bomba-puerto-rico",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bomba_(Puerto_Rico)",
+    "https://www.wikidata.org/wiki/Q2278063",
+    "https://es.wikipedia.org/wiki/Bomba_(música)",
+    "https://fr.wikipedia.org/wiki/Bomba",
+    "https://pt.wikipedia.org/wiki/Bomba_(gênero_musical)",
+    "https://it.wikipedia.org/wiki/Bomba_(musica)",
+    "https://archive.org/details/Pokemon_Revista_27"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

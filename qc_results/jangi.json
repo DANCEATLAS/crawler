@@ -1,6 +1,6 @@
 {
  "slug": "jangi",
- "qc_at": "2026-11-20T19:49:25Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['spirit']"
+   "detail": "sacred=False cues=['spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "review",
   "notes": "Profile is completely faithful to the evidence claims, but low specificity in choreography and movement due to source limitations impacts teaching value."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "profile_long_len",
   "judge_score=8.45"

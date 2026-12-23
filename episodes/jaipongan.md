@@ -1,8 +1,8 @@
 # Jaipongan — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed reference footage; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable Sundanese cultural dance guide grounded in historical context.
@@ -72,13 +72,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. pencak silat-derived martial arts stances
-NARRATION: energetic hip movements
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how a West Javan choreographer fused village folk music and martial arts to create Jaipongan.
@@ -86,11 +83,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic posture and shoulder isolations · 13 min
+## Chapter 1 · First steps — the first steps of Jaipongan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic posture and shoulder isolations.
-NARRATION: Level: Level 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Jaipongan.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A knowledgeable Sundanese cultural dance guide grounded in historical context.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -112,20 +109,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: pencak silat-derived martial arts stances
-NARRATION: Step 2: energetic hip movements
-NARRATION: Drill: Shoulder movement drills
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: shoulder and torso gestures
-NARRATION: Drill: Pencak silat stance alignment
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -139,9 +133,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: weight distribution: putting weight on the front foot instead of the back foot
 NARRATION: Teachers of this dance warn against: arm position: keeping arms too low or not straight
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: seated upper-body and arm movement variations · For children: rhythm-mimicking call-and-response drum game
 MUSIC: silence
-OPTIONS: Seated or supported option: seated upper-body and arm movement variations · For children: rhythm-mimicking call-and-response drum game (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -151,18 +143,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic posture and shoulder isolations.
+NARRATION: You can now: the first steps of Jaipongan.
 NARRATION: Performed at weddings, cultural festivals, and theatrical events.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate hip movements with drum rhythms · 13 min
+## Chapter 2 · Building the dance — the building the dance of Jaipongan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate hip movements with drum rhythms.
-NARRATION: Level: Level 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Jaipongan.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A knowledgeable Sundanese cultural dance guide grounded in historical context.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -184,16 +176,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: pencak silat-derived martial arts stances
-NARRATION: Step 2: energetic hip movements
-NARRATION: Drill: Hip isolation exercises to barrel drum beats
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: shoulder and torso gestures
 NARRATION: Ketuk Tilu adaptation: Sensual village dance movements elevated into an elegant performance style
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
@@ -212,9 +201,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: weight distribution: putting weight on the front foot instead of the back foot
 NARRATION: Teachers of this dance warn against: arm position: keeping arms too low or not straight
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: seated upper-body and arm movement variations · For children: rhythm-mimicking call-and-response drum game
 MUSIC: silence
-OPTIONS: Seated or supported option: seated upper-body and arm movement variations · For children: rhythm-mimicking call-and-response drum game (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -224,18 +211,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate hip movements with drum rhythms.
+NARRATION: You can now: the building the dance of Jaipongan.
 NARRATION: Gugum Gumbira (creator/composer), Idjah Hadidjah (vocalist), Euis Komariah (singer/dancer), Gerard Mosterd (choreographer).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Partner interaction and expressive phrasing · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Jaipongan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Partner interaction and expressive phrasing.
-NARRATION: Level: Level 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Jaipongan.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A knowledgeable Sundanese cultural dance guide grounded in historical context.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -257,13 +244,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: energetic hip movements
-NARRATION: Step 2: shoulder and torso gestures
-NARRATION: Drill: Sinden-led partner responsiveness drills
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ketuk Tilu adaptation: Sensual village dance movements elevated into an elegant performance style
@@ -284,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: weight distribution: putting weight on the front foot instead of the back foot
 NARRATION: Teachers of this dance warn against: arm position: keeping arms too low or not straight
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: seated upper-body and arm movement variations · For children: rhythm-mimicking call-and-response drum game
 MUSIC: silence
-OPTIONS: Seated or supported option: seated upper-body and arm movement variations · For children: rhythm-mimicking call-and-response drum game (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -296,7 +279,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Partner interaction and expressive phrasing.
+NARRATION: You can now: the dancing it fully of Jaipongan.
 NARRATION: Directly descended from traditional ketuk tilu and infused with pencak silat martial arts movements, evolving into a modern classical and popular genre.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

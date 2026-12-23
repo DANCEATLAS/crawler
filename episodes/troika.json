@@ -2,7 +2,7 @@
  "slug": "troika",
  "name": "Troika",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-23T03:53:30Z",
  "researched_at": "2026-11-06T17:39:11Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -176,17 +176,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Trotting in a circle while holding hands",
-     "Passing under the raised arms of the center dancer",
-     "Count it: 1-2-3-4-5-6-7-8 / left-right-left.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -208,16 +206,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn the circular formation",
-   "level": "Beginner",
+   "goal": "the first steps of Troika",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn the circular formation.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Troika.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: An ethnographic dance specialist"
      ],
      "on_screen": [
@@ -259,34 +257,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Trotting in a circle while holding hands",
-      "Step 2: Passing under the raised arms of the center dancer",
-      "Drill: Walking in a circle in groups of three"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8 / left-right-left",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Rotating in a round formation clockwise",
-      "Step 4: Rotating in a round formation counter-clockwise",
-      "Drill: Holding hands while moving"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8 / left-right-left",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -336,7 +332,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn the circular formation.",
+      "You can now: the first steps of Troika.",
       "The dance symbolizes the three-horse team used by noble families to pull their carriages.",
       "Next: Chapter 2."
      ],
@@ -402,16 +398,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Transitioning the center dancer to the next trio"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8 / left-right-left",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -542,17 +539,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Rotating in a round formation counter-clockwise",
-      "Step 2: Transitioning the center dancer to the next trio"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8 / left-right-left",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -789,7 +786,8 @@
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "the music & instruments section",
-  "the costume & setting section"
+  "the costume & setting section",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Troika_(dance)",
@@ -800,6 +798,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f32ce396a6bf75ddcb5d01910bc0efefb30f928766755b9ccbdcbf4e05699650",
+ "input_fingerprint": "9c6828e725969e5503b408860f454bfe1e24896370a28e7ed8ac35670a48dfbb",
  "hero_checked": "pass"
 }

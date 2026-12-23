@@ -2,9 +2,8 @@
  "contract": "da_dance_v1",
  "slug": "legong",
  "name": "Legong",
- "state": "teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
- "same_as": "legong-bali-indonesia",
  "countries": [
   "ID"
  ],
@@ -222,10 +221,6 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "same_dance",
-   "with": "legong-bali-indonesia"
-  },
   "related_slugs": [
    "baris",
    "kecak",
@@ -243,6 +238,18 @@
    "notable_figures": "Ni Reneng of Kedaton and I.G.A. Susilawati are noted as significant instructors in the preservation of the dance. Putu Evie Suyadnyani is a contemporary dancer and instructor known for her work with the Mekar Bhuana Conservatory to preserve rare Legong forms.",
    "regional_variants": "Variants exist across different Balinese regencies: Saba, Bedulu, Pejeng, and Peliatan in Gianyar; Binoh and Kuta in Badung; Kelandis in Denpasar; and Tista in Tabanan. Each may have specific nuances in movement or narrative.",
    "lineage": "Legong is believed to be a descendant of the Gambuh dance drama and the Sanghyang Dedari trance ritual. It has influenced many other Balinese dances and is itself a precursor to the more modern, vigorous styles like Kebyar."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Agem: The fundamental low-centered posture with knees turned out",
+    "Seledet: Rapid, rhythmic eye movements coordinated with the music",
+    "Ngeligig: Intricate, fast-paced footwork patterns",
+    "Ngepel: Specific finger positions and fan manipulation",
+    "Mirroring: Synchronized movement with a partner"
+   ],
+   "rhythm": "Complex, interlocking percussive cycles",
+   "formation": "Solo introduction followed by a synchronized duo",
+   "level_notes": "Extremely difficult; requires high flexibility in the fingers and torso, and precise rhythmic timing."
   },
   "claims": [
    {
@@ -414,6 +421,28 @@
    ],
    "sound_description": "A shimmering, metallic soundscape created by bronze metallophones, punctuated by deep gong strikes and rapid, complex drumming that signals movement changes."
   },
+  "movement_profile": {
+   "posture": "Low-centered with knees deeply bent and turned out (agem), spine arched",
+   "footwork": "Complicated and rapid; involves shifting weight quickly while maintaining a low profile",
+   "arms_and_hands": "Intricate finger movements; arms held at shoulder level with sharp angles at the elbows",
+   "hips_and_torso": "Fluid torso shifts and subtle vibrations (ngeder)",
+   "formation_and_space": "Linear and mirrored; dancers move in precise synchronization across the performance space",
+   "partnering": "Non-contact; focus is on perfect unison and 'mirror' movements",
+   "tempo_feel": "Highly responsive to the drum (kendang) which dictates sudden shifts in speed",
+   "signature_moves": [
+    {
+     "name": "Seledet",
+     "description": "Expressive, rapid darting of the eyes without moving the head"
+    },
+    {
+     "name": "Mirroring",
+     "description": "Two dancers performing identical movements in perfect synchronicity"
+    }
+   ],
+   "levels_and_jumps": "Primarily low to medium levels; no significant jumps",
+   "difficulty": "advanced",
+   "what_to_avoid": "Avoid lack of facial expression; the eyes and face must be as active as the body."
+  },
   "episode_brief": {
    "title_hook": "The Dream of the Prince",
    "logline": "Discover the 'quintessence of femininity' in a dance born from a royal fever dream and perfected by five-year-old prodigies.",
@@ -426,12 +455,42 @@
     "The Raven's omen: the stylized pantomime of the King of Lasem",
     "The legacy: how Legong survives in modern Bali"
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic Agem posture",
+     "drills": [
+      "Holding the low-centered stance",
+      "Basic arm positioning at shoulder height",
+      "Simple side-to-side weight shifts"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Introduce facial and finger isolation",
+     "drills": [
+      "Seledet (eye movement) drills to counts",
+      "Finger flicking and fan opening/closing",
+      "Coordinating eye shifts with hand movements"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Synchronized choreography",
+     "drills": [
+      "Mirroring a partner's movements",
+      "Executing rapid footwork sequences (ngeligig)",
+      "Full narrative sequence of the Legong Lasem"
+     ]
+    }
+   ],
    "visual_motifs": [
     "Golden brocade shimmering under lights",
     "Fresh frangipani flowers falling from headdresses",
     "Close-ups of darting eyes (seledet)",
     "The opening of a brightly colored fan"
    ],
+   "instructor_persona": "A master teacher from a village like Peliatan, emphasizing precision and grace.",
    "music_cue": "The sudden, sharp 'angsel' (rhythmic break) of the gamelan that triggers a change in dance direction."
   },
   "connections": [
@@ -454,6 +513,29 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Focus entirely on the 'Seledet' (eye movements) and 'Ngepel' (finger gestures) while seated.",
+    "standing_version": "Perform movements with a higher center of gravity to reduce knee strain.",
+    "tempo_and_range": "Reduce the speed of footwork and the depth of the agem posture.",
+    "counts": "Use simplified 4/4 counts instead of complex gamelan cycles.",
+    "avoid": [
+     "Deep knee bends",
+     "Rapid weight shifts",
+     "Prolonged arched spine"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' mirror game to practice synchronization.",
+    "duration_minutes": "5",
+    "counts": "Simplified 8-count phrases.",
+    "avoid": [
+     "Rigorous 5-hour training sessions",
+     "Heavy headdresses for long periods"
+    ]
+   },
+   "derived": true
+  },
   "footage": [
    {
     "title": "Legong Dancers [1928, Bali]",
@@ -481,25 +563,33 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
-  "of": 6,
+  "have": 12,
+  "of": 15,
   "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "ritual_context": true
  },
- "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Legong): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
   "gaps": 3,
-  "runtime_min": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/legong.json"
  },
- "fingerprint": "d93cfd1ad36410b6",
- "updated": "2026-12-22"
+ "fingerprint": "e5b4dbd7344b5e26",
+ "updated": "2026-12-23"
 }

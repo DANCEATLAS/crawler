@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "saman",
  "name": "Saman",
- "state": "teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "saman-aceh-indonesia",
  "countries": [
@@ -241,10 +241,6 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "same_dance",
-   "with": "saman-aceh-indonesia"
-  },
   "related_slugs": [
    "likok-pulo",
    "indang"
@@ -260,6 +256,18 @@
    "notable_figures": "Syekh Saman is the central historical figure, credited with developing the dance into its current form for religious preaching. The 'syekh' or leader of a contemporary troupe continues this role by directing the rhythm and song.",
    "regional_variants": "While originating in Gayo Lues, variants exist across Aceh, including Southeast Aceh and Southwest Aceh. Related but distinct forms include Ratoh Duek and Likok Pulo, which may use different instrumentation or gender compositions.",
    "lineage": "Saman is a subclass of Indonesian dance and a primary cultural expression of the Gayo people. It has influenced various other Acehnese sitting dances and is now practiced widely across Indonesia in schools and universities."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Sit in seiza position (kneeling on heels) in a tight shoulder-to-shoulder line",
+    "Perform rhythmic hand claps in front of the chest",
+    "Alternating chest slaps and thigh slaps using both hands",
+    "Sway the torso left and right in synchronization with the row",
+    "Click fingers and slap the ground in front of the knees"
+   ],
+   "rhythm": "Accelerating tempo starting medium and reaching a fast, trepidant pace",
+   "formation": "A single, tightly packed horizontal line",
+   "level_notes": "Requires high endurance and extreme synchronization with neighbors."
   },
   "claims": [
    {
@@ -427,6 +435,24 @@
    ],
    "sound_description": "A percussive soundscape created entirely by the human body, featuring sharp claps, hollow chest thumps, and rhythmic chanting in the Gayo language."
   },
+  "movement_profile": {
+   "posture": "Kneeling or sitting on heels (seiza-like), upright torso",
+   "footwork": "Static seated position; no footwork described in sources",
+   "arms_and_hands": "Clapping, finger clicking, and striking the chest and thighs",
+   "hips_and_torso": "Swaying, twisting, and bending the upper body in unison",
+   "formation_and_space": "Tight horizontal line, shoulder-to-shoulder",
+   "partnering": "None; group synchronization only",
+   "tempo_feel": "Starts steady and builds to an intense, rapid-fire speed",
+   "signature_moves": [
+    {
+     "name": "Thousand Hands",
+     "description": "Rapidly alternating arm movements that create a visual ripple effect across the line"
+    }
+   ],
+   "levels_and_jumps": "Low level (seated); no jumps",
+   "difficulty": "advanced",
+   "what_to_avoid": "Breaking the line's synchronization; moving out of time with the syekh's lead"
+  },
   "episode_brief": {
    "title_hook": "The Human Drum: The Thousand Hands of Aceh",
    "logline": "Discover how a 13th-century Islamic cleric transformed a seated line of dancers into a high-speed percussive machine that cements village bonds.",
@@ -439,12 +465,42 @@
     "The climax: the 'thousand hands' effect at maximum speed.",
     "The sudden, silent stop as the dancers exit the stage."
    ],
+   "lesson_ladder": [
+    {
+     "level": "The Foundation",
+     "goal": "Master the seated posture and basic clap",
+     "drills": [
+      "Seiza sitting endurance (3 minutes)",
+      "Synchronized chest-clap-thigh sequence at 60 BPM",
+      "Eye contact with the 'syekh' while maintaining rhythm"
+     ]
+    },
+    {
+     "level": "The Ripple",
+     "goal": "Introduce torso swaying and alternating patterns",
+     "drills": [
+      "Left-right torso sway in 4 counts",
+      "Alternating chest slaps (Left hand, then Right hand)",
+      "Coordinated finger clicks on the off-beat"
+     ]
+    },
+    {
+     "level": "The Acceleration",
+     "goal": "Execute the full sequence at high speed",
+     "drills": [
+      "Tempo ramp-up from 80 to 140 BPM",
+      "Ground-slap integration without losing posture",
+      "Full 5-minute endurance run with the group"
+     ]
+    }
+   ],
    "visual_motifs": [
     "Tight horizontal lines",
     "Colorful Gayo embroidery on black fabric",
     "Blurred hands against chests",
     "Sweat and focused facial expressions"
    ],
+   "instructor_persona": "A respected Gayo elder or 'syekh' who emphasizes discipline and communal harmony.",
    "music_cue": "A solo vocal start that transitions into a rapid-fire body percussion ensemble."
   },
   "connections": [
@@ -462,30 +518,65 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform in a standard chair to avoid knee strain from the seiza position.",
+    "standing_version": "Not recommended as the dance is fundamentally seated.",
+    "tempo_and_range": "Maintain a constant medium tempo; reduce the force of chest slaps.",
+    "counts": "Simple 1-2-3-4 patterns without acceleration.",
+    "avoid": [
+     "Rapid torso twisting",
+     "Deep kneeling",
+     "High-speed acceleration"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' game where children mimic the syekh's claps.",
+    "duration_minutes": "5",
+    "counts": "Basic 4-count rhythms.",
+    "avoid": [
+     "Complex alternating patterns",
+     "Extended periods of kneeling"
+    ]
+   },
+   "derived": true
+  },
   "researched_at": "2026-12-12T03:20:39Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
-  "of": 6,
+  "have": 11,
+  "of": 15,
   "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "ritual_context": true
  },
- "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Saman Dance): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
   "gaps": 3,
-  "runtime_min": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/saman.json"
  },
- "fingerprint": "1195577aff3cb74d",
- "updated": "2026-12-22"
+ "fingerprint": "46c060287ea3e55d",
+ "updated": "2026-12-23"
 }

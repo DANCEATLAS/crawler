@@ -2,7 +2,7 @@
  "slug": "traditional-square-dance",
  "name": "Traditional Square Dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:44Z",
+ "built_at": "2026-12-23T03:53:30Z",
  "researched_at": "2026-11-06T17:36:16Z",
  "qc_score": 9.6,
  "status": "draft",
@@ -180,17 +180,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Join hands in a square or circle formation with other couples",
-     "Execute basic movements such as 'ladies chain' or 'right and left' upon hearing the call",
-     "Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -212,15 +210,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Join a square set and walk through basic regional calls",
-   "level": "beginner",
+   "goal": "the first steps of Traditional Square Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Join a square set and walk through basic regional calls.",
+      "Chapter 1 — First steps. Today: the first steps of Traditional Square Dance.",
       "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A seasoned regional caller who teaches by walking dancers through steps rather than formal lessons."
      ],
@@ -260,33 +258,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Join hands in a square or circle formation with other couples",
-      "Step 2: Execute basic movements such as 'ladies chain' or 'right and left' upon hearing the call",
-      "Drill: Form a four-couple square formation on the floor"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Walk through dance figures step-by-step prior to dancing to live music",
-      "Drill: Walk through basic Northeastern figures without music"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -295,8 +292,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Practice listening to the caller's pre-determined sequence"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -310,14 +306,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform hand gestures, arm swings, and upper body turns while seated in a circle formation. · For children: A simplified circle game where children follow a caller's spoken directions to change partners."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hand gestures, arm swings, and upper body turns while seated in a circle formation.",
-      "For children: A simplified circle game where children follow a caller's spoken directions to change partners."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -342,7 +334,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Join a square set and walk through basic regional calls.",
+      "You can now: the first steps of Traditional Square Dance.",
       "Functioning as community gatherings, survival dances are sponsored by local churches, fire departments, or Granges where attendees mostly know one another.",
       "Next: Chapter 2."
      ],
@@ -405,24 +397,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Join hands in a square or circle formation with other couples",
-      "Step 2: Execute basic movements such as 'ladies chain' or 'right and left' upon hearing the call"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Walk through dance figures step-by-step prior to dancing to live music",
       "ladies chain: A basic movement common across the Northeastern repertoire where women chain across the square.",
       "right and left: A foundational movement shared across Northeastern figure sets."
      ],
@@ -455,14 +446,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform hand gestures, arm swings, and upper body turns while seated in a circle formation. · For children: A simplified circle game where children follow a caller's spoken directions to change partners."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hand gestures, arm swings, and upper body turns while seated in a circle formation.",
-      "For children: A simplified circle game where children follow a caller's spoken directions to change partners."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -550,17 +537,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Execute basic movements such as 'ladies chain' or 'right and left' upon hearing the call",
-      "Step 2: Walk through dance figures step-by-step prior to dancing to live music"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -598,14 +585,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform hand gestures, arm swings, and upper body turns while seated in a circle formation. · For children: A simplified circle game where children follow a caller's spoken directions to change partners."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hand gestures, arm swings, and upper body turns while seated in a circle formation.",
-      "For children: A simplified circle game where children follow a caller's spoken directions to change partners."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -827,6 +810,7 @@
  "gaps": [
   "a verified recording to listen to",
   "licensed images (3 needed)",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -837,6 +821,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "01a346187e0db05afcb0e53a78b358bf859e1e20825b50de44e4cb4da0c3a5b0",
+ "input_fingerprint": "f34da3d1fabdf000af23770d39b13a8a3b2b516bc79e3aabbd06a108c9a31b69",
  "hero_checked": "pass"
 }

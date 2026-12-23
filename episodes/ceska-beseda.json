@@ -2,7 +2,7 @@
  "slug": "ceska-beseda",
  "name": "Ceska beseda",
  "pack_version": "e2",
- "built_at": "2026-12-21T22:13:54Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-28T18:45:06Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -187,17 +187,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Quadrille formation setup with four facing pairs in a cross",
-     "Executing 3/4 time figures with introductory overtures",
-     "Count it: 1-2-3, 2-2-3 (three counts a bar).",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -219,16 +217,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Understand the quadrille formation and basic structure",
-   "level": "Level 1",
+   "goal": "the first steps of Ceska beseda",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Understand the quadrille formation and basic structure.",
-      "Level: Level 1. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Ceska beseda.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A knowledgeable folk dance historian with expertise in 19th-century Central European salon traditions."
      ],
      "on_screen": [
@@ -271,34 +269,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Quadrille formation setup with four facing pairs in a cross",
-      "Step 2: Executing 3/4 time figures with introductory overtures",
-      "Drill: Forming the four-couple cross layout"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3, 2-2-3 (three counts a bar)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Transitioning into the 16-bar furiant ending each first section",
-      "Step 4: Executing the 2/4 time second section figures",
-      "Drill: Listening to the introductory overtures of Part 1"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3, 2-2-3 (three counts a bar)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -307,8 +303,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Walking through basic square positioning"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -350,7 +345,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Understand the quadrille formation and basic structure.",
+      "You can now: the first steps of Ceska beseda.",
       "The term 'beseda' originally means a chat or conversation in Czech, extending to a social gathering or evening of entertainment.",
       "Next: Chapter 2."
      ],
@@ -365,16 +360,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Explore the rhythmic shifts between 3/4 and 2/4",
-   "level": "Level 2",
+   "goal": "the building the dance of Ceska beseda",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Explore the rhythmic shifts between 3/4 and 2/4.",
-      "Level: Level 2. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Ceska beseda.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A knowledgeable folk dance historian with expertise in 19th-century Central European salon traditions."
      ],
      "on_screen": [
@@ -417,172 +412,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Quadrille formation setup with four facing pairs in a cross",
-      "Step 2: Executing 3/4 time figures with introductory overtures",
-      "Drill: Identifying 3/4 furiant hemiolas"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3, 2-2-3 (three counts a bar)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Transitioning into the 16-bar furiant ending each first section",
-      "Step 4: Executing the 2/4 time second section figures",
-      "Drill: Practicing 2/4 timing transitions"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3, 2-2-3 (three counts a bar)",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Connecting section one to section two"
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
      "narration": [],
-     "on_screen": [
-      "Correction withheld until evidence is available"
-     ],
-     "music": "silence",
-     "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
-      "Full tempo, the whole sequence, twice. Formation: Four pairs arranged in a cross formation facing each other in a quadrille layout"
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Explore the rhythmic shifts between 3/4 and 2/4.",
-      "Key figures involved in the creation and popularization of the Česká beseda include dance master Karel Link, composer Ferdinand Heller, writer Jan Neruda, and composer Bedřich Smetana, all of whom participated in its early development and premiere.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "Execute full sequence transitions across the four parts",
-   "level": "Level 3",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute full sequence transitions across the four parts.",
-      "Level: Level 3. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A knowledgeable folk dance historian with expertise in 19th-century Central European salon traditions."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Demonstration withheld until posture is sourced"
-     ],
-     "music": "silence",
-     "needs": [
-      "posture"
-     ]
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 and 2/4.",
-      "Rhythm pattern: 2+2+2+3+3/4 for furiant sections.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Transitioning into the 16-bar furiant ending each first section",
-      "Step 2: Executing the 2/4 time second section figures",
-      "Drill: Linking multiple component dances"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3, 2-2-3 (three counts a bar)",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Drill: Maintaining partner framing across changes"
-     ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -600,8 +446,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Full 12-minute suite navigation"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -643,7 +488,150 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute full sequence transitions across the four parts.",
+      "You can now: the building the dance of Ceska beseda.",
+      "Key figures involved in the creation and popularization of the Česká beseda include dance master Karel Link, composer Ferdinand Heller, writer Jan Neruda, and composer Bedřich Smetana, all of whom participated in its early development and premiere.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Ceska beseda",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Ceska beseda.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A knowledgeable folk dance historian with expertise in 19th-century Central European salon traditions."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 and 2/4.",
+      "Rhythm pattern: 2+2+2+3+3/4 for furiant sections.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Four pairs arranged in a cross formation facing each other in a quadrille layout"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Ceska beseda.",
       "Classified as a subclass of Czech folk dance and structured as a traditional Bohemian salon dance in the style of a court quadrille (quadrille à la cour).",
       "You know the dance. Go and dance it with people."
      ],
@@ -824,6 +812,7 @@
   "licensed reference footage",
   "posture, arms and hands",
   "signature moves",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -834,6 +823,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "71dc41f222be46606886f55fa9488bcfff3fb8b04ea0b92b0ec3b0b27cd87b8e",
+ "input_fingerprint": "1c36e48b8e7a4d0dfe340c31f70d0902f25acf8ec4b3a9f096501826842cbc06",
  "hero_checked": "pass"
 }

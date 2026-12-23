@@ -1,6 +1,6 @@
 # Twoubadou — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.3 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.3 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; teaching steps written out; what to avoid / common mistakes
 
@@ -87,11 +87,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Identify twoubadou instruments and lock to the manibula bass pulse · 13 min
+## Chapter 1 · First steps — the first steps of Twoubadou · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Identify twoubadou instruments and lock to the manibula bass pulse.
-NARRATION: Level: Rhythm and Listening. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Twoubadou.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: An experienced Haitian musician and cultural historian who speaks Creole and French with warmth, celebrating the wit of migrant storytellers.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -111,14 +111,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Listen to the manibula bass line and step in place on the downbeats
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Distinguish the scrape of the graj from the tanbou drum accents
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -127,7 +125,6 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Follow verse-chorus transitions through active weight shifting
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,7 +142,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Identify twoubadou instruments and lock to the manibula bass pulse.
+NARRATION: You can now: the first steps of Twoubadou.
 NARRATION: Twoubadou songs express the bitterness, humor, and joy of love, often delivering risqué, suggestive lyrics alongside topical community critique.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

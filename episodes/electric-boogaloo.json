@@ -2,7 +2,7 @@
  "slug": "electric-boogaloo",
  "name": "electric boogaloo",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-17T17:23:35Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -178,17 +178,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Creepin: Entry step with arms out and legs extended.",
-     "The Slot: Side-to-side movement ending in a hard hit.",
-     "Count it: base-snare.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -262,31 +260,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Creepin: Entry step with arms out and legs extended.",
-      "Step 2: The Slot: Side-to-side movement ending in a hard hit."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "base-snare",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Twist-o-flex: Sequential twisting of body parts while keeping others still."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "base-snare",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -403,24 +402,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Creepin: Entry step with arms out and legs extended.",
-      "Step 2: The Slot: Side-to-side movement ending in a hard hit."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "base-snare",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Twist-o-flex: Sequential twisting of body parts while keeping others still.",
       "Twist-o-flex: Sequential twisting of body parts to create the impression of unnatural joints.",
       "The Slot: Side-to-side movement with a hit on each turn."
      ],
@@ -547,17 +545,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: The Slot: Side-to-side movement ending in a hard hit.",
-      "Step 2: Twist-o-flex: Sequential twisting of body parts while keeping others still."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "base-snare",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -800,7 +798,8 @@
   "instruments",
   "a verified recording to listen to",
   "licensed images (3 needed)",
-  "the costume & setting section"
+  "the costume & setting section",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Electric_boogaloo_(dance)",
@@ -810,6 +809,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ab29952d1b204bd141270e5a35724f9c2e96942a4a8dadd37c1edb719ed1aac4",
+ "input_fingerprint": "cfbdded0af6eab35f7b2c7725727aa0dfeaf7a1aaf89907867088ee422e828fa",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "beni-ngoma",
  "name": "Beni Ngoma",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:27Z",
  "researched_at": "2026-12-21T20:08:33Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -190,16 +190,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Military drill-inspired marching modified to polyrhythmic timing",
-     "Count it: count the Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time bar out loud, then in pairs of bars.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -221,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master military parade stepping tuned to indigenous drum beats",
-   "level": "Basic Drill Step",
+   "goal": "the first steps of Beni Ngoma",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master military parade stepping tuned to indigenous drum beats.",
-      "Level: Basic Drill Step. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Beni Ngoma.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A knowledgeable East African ethnomusicologist and parade band director"
      ],
      "on_screen": [
@@ -273,17 +272,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Military drill-inspired marching modified to polyrhythmic timing",
-      "Drill: Marching in line to polyrhythmic drum counts"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -349,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master military parade stepping tuned to indigenous drum beats.",
+      "You can now: the first steps of Beni Ngoma.",
       "Beni has served as competitive entertainment between neighborhood associations, an expression of youth independence in the late colonial period, a vehicle for political opposition, and a communication network during labor strikes.",
       "Next: Chapter 2."
      ],
@@ -416,16 +415,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Military drill-inspired marching modified to polyrhythmic timing"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -557,16 +557,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Military drill-inspired marching modified to polyrhythmic timing"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -816,6 +817,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "6677651523e5a24d6236fee05bf90464a5c1fefe230a78776c156303fb83c5bc",
+ "input_fingerprint": "52c072cefcf2657310216de98d6d9a4d685d2d3f23e065648d4df24d1a1fc030",
  "hero_checked": "pass"
 }

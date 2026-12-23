@@ -2,7 +2,7 @@
  "slug": "oleg",
  "name": "Oleg",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-11-22T17:27:33Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -186,17 +186,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Oscillating torso tilt with sheer scarf lift simulating bee flight",
-     "Agile female garden nectar gathering movement sequence",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -218,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the core Balinese swaying posture (oleg).",
-   "level": "Beginner",
+   "goal": "the first steps of Oleg",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the core Balinese swaying posture (oleg)..",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Chapter 1 — First steps. Today: the first steps of Oleg.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: An expressive, precise Balinese master dancer emphasizing posture agility, dramatic eye gaze, and playful storytelling."
      ],
      "on_screen": [
@@ -272,33 +270,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Oscillating torso tilt with sheer scarf lift simulating bee flight",
-      "Step 2: Agile female garden nectar gathering movement sequence",
-      "Drill: Practice rhythmic side-to-side torso swaying in a low Balinese stance."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Flirtatious male pursuit step with hand-fan gestures",
-      "Drill: Hold arms at shoulder height while keeping shoulders grounded."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -323,14 +320,10 @@
       "Avoid stiff upper body posture or static arm positions, as continuous swaying ('oleg') and fluid wing motion are vital."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the upper-body 'oleg' torso swaying and arm scarf movements while seated securely on a chair. · For children: Play the 'Bumblebee Garden' game where one child flutters scarf wings while another plays the fan-bearing pursuer."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the upper-body 'oleg' torso swaying and arm scarf movements while seated securely on a chair.",
-      "For children: Play the 'Bumblebee Garden' game where one child flutters scarf wings while another plays the fan-bearing pursuer."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -352,7 +345,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the core Balinese swaying posture (oleg)..",
+      "You can now: the first steps of Oleg.",
       "Oleg is a balih-balihan (secular entertainment) dance.",
       "Next: Chapter 2."
      ],
@@ -367,16 +360,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Incorporate wing scarf motion and head turns.",
-   "level": "Intermediate",
+   "goal": "the building the dance of Oleg",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Incorporate wing scarf motion and head turns..",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Oleg.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
       "Your instructor: An expressive, precise Balinese master dancer emphasizing posture agility, dramatic eye gaze, and playful storytelling."
      ],
      "on_screen": [
@@ -421,28 +414,25 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Oscillating torso tilt with sheer scarf lift simulating bee flight",
-      "Step 2: Agile female garden nectar gathering movement sequence",
-      "Drill: Flick wrists to wave a lightweight scarf rhythmically."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Flirtatious male pursuit step with hand-fan gestures",
       "Wing Flight Scarf Motion: Female dancer raises arms high to expand a sheer scarf, creating a buzzing flight illusion.",
-      "Fan Pursuit: Male dancer pursues the female across the floor using rhythmic fan movements.",
-      "Drill: Coordinate fast eye-gaze shifts with torso oscillations."
+      "Fan Pursuit: Male dancer pursues the female across the floor using rhythmic fan movements."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -475,14 +465,10 @@
       "Avoid stiff upper body posture or static arm positions, as continuous swaying ('oleg') and fluid wing motion are vital."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the upper-body 'oleg' torso swaying and arm scarf movements while seated securely on a chair. · For children: Play the 'Bumblebee Garden' game where one child flutters scarf wings while another plays the fan-bearing pursuer."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the upper-body 'oleg' torso swaying and arm scarf movements while seated securely on a chair.",
-      "For children: Play the 'Bumblebee Garden' game where one child flutters scarf wings while another plays the fan-bearing pursuer."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -504,7 +490,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Incorporate wing scarf motion and head turns..",
+      "You can now: the building the dance of Oleg.",
       "Choreographer I Ketut Marya (I Mario); presenter John Coast; original dancers I Gusti Rasmin Raka, I Wayan Sampih (1926–1954), and Raka Rasmi; ethnomusicologist Andrew McGraw.",
       "Next: Chapter 3."
      ],
@@ -519,16 +505,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Perform the full duet pursuit narrative with partner coordination.",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Oleg",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Perform the full duet pursuit narrative with partner coordination..",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Oleg.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
       "Your instructor: An expressive, precise Balinese master dancer emphasizing posture agility, dramatic eye gaze, and playful storytelling."
      ],
      "on_screen": [
@@ -573,18 +559,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Agile female garden nectar gathering movement sequence",
-      "Step 2: Flirtatious male pursuit step with hand-fan gestures",
-      "Drill: Practice female coy avoidance footwork paired with male fan chase patterns."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -592,8 +577,7 @@
      "duration_s": 150,
      "narration": [
       "Wing Flight Scarf Motion: Female dancer raises arms high to expand a sheer scarf, creating a buzzing flight illusion.",
-      "Fan Pursuit: Male dancer pursues the female across the floor using rhythmic fan movements.",
-      "Drill: Execute dynamic gamelan kebyar tempo transitions in sync."
+      "Fan Pursuit: Male dancer pursues the female across the floor using rhythmic fan movements."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -626,14 +610,10 @@
       "Avoid stiff upper body posture or static arm positions, as continuous swaying ('oleg') and fluid wing motion are vital."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the upper-body 'oleg' torso swaying and arm scarf movements while seated securely on a chair. · For children: Play the 'Bumblebee Garden' game where one child flutters scarf wings while another plays the fan-bearing pursuer."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the upper-body 'oleg' torso swaying and arm scarf movements while seated securely on a chair.",
-      "For children: Play the 'Bumblebee Garden' game where one child flutters scarf wings while another plays the fan-bearing pursuer."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -655,7 +635,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform the full duet pursuit narrative with partner coordination..",
+      "You can now: the dancing it fully of Oleg.",
       "Evolved from 1920s gamelan gong kebyar dance developments (kebyar duduk) and 1950s cross-cultural dialogue between Balinese masters and Western presenters.",
       "You know the dance. Go and dance it with people."
      ],
@@ -872,7 +852,8 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "the music & instruments section"
+  "the music & instruments section",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Oleg_dance",
@@ -883,6 +864,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "81ebe0e58afd7e48e1250bf2433974fc6a219f077657dbb95c3755f9bae3db5d",
+ "input_fingerprint": "3842f00faf122db1a2bf391f61dda26a06a610fa3bcb2b06a71468aa5c8f4701",
  "hero_checked": "pass"
 }

@@ -2,13 +2,13 @@
  "slug": "ayyala-uae-oman",
  "name": "Al-Ayyala",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:27Z",
  "researched_at": "2026-12-20T15:31:35Z",
  "qc_score": 10.0,
- "status": "withheld-chapters",
+ "status": "draft",
  "release_status": "not_validated",
- "sacred": true,
- "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "sacred": false,
+ "chapters_note": null,
  "formula": {
   "episode_1": [
    "hook",
@@ -188,15 +188,19 @@
    },
    {
     "code": "first_step",
-    "title": "A respectful note",
-    "duration_s": 30,
+    "title": "Try one step",
+    "duration_s": 60,
     "narration": [
-     "Al-Ayyala is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
+     "Before we go, one step. Stand in a linear row facing an opposing row, placing hands around the waist of adjacent dancers where customary.",
+     "Hold a thin bamboo stick upright in the hand to represent a spear or sword.",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
-     "Calm wide shot, no demonstration"
+     "Instructor, front view, slow",
+     "Count on screen"
     ],
-    "music": "underscore"
+    "music": "lesson_slow"
    },
    {
     "code": "close",
@@ -212,9 +216,465 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 525
+  "runtime_s": 555
  },
- "chapters": [],
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the synchronized row hop and cane nod.",
+   "level": "Level 1: The Line Foundation",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the synchronized row hop and cane nod..",
+      "Level: Level 1: The Line Foundation. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A master tradition-bearer carrying an inherited leadership mantle, commanding the lines with calm vocal authority and precise prop discipline."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, disciplined martial posture in closely spaced parallel ranks.",
+      "One hand holding a thin bamboo stick, dummy rifle, or sword; in Emirati formations, one arm wraps around the waist of the neighbor.",
+      "Controlled torso swaying forward and backward simulating the movement of a camel's head in Omani variants; stable linked torsos in Emirati lines."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Irregular repeated pattern across seven tones, punctuated by large and small drums..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Stand in a linear row facing an opposing row, placing hands around the waist of adjacent dancers where customary.",
+      "Step 2: Hold a thin bamboo stick upright in the hand to represent a spear or sword.",
+      "Footwork from the sources: Rhythmic hopping from one foot to the other, advancing forward in Omani lines or maintaining grounded line cohesion.",
+      "Drill: Practice transferring weight by hopping lightly from one foot to the other on counts 1 and 2."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Hop lightly from one foot to the other in continuous synchronization with the drum pulse.",
+      "Step 4: Incline the head and tilt the bamboo stick up and down synchronously with the percussion rhythm.",
+      "Drill: Hold a bamboo cane vertically at shoulder level, matching cane tilt to the head nod."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Lock arms around a partner's waist and hop in bilateral synchronization."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid breaking line synchrony with adjacent dancers and ensure safe clear zones when throwing weighted swords or rifles."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Performers sit in facing rows, tapping feet alternatively while raising and lowering light bamboo canes in synchrony with the head nod. · For children: Two opposing lines play 'The Fortress Wall', mirroring each other's bamboo stick nods and stepping forward in step without breaking line cohesion."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Performers sit in facing rows, tapping feet alternatively while raising and lowering light bamboo canes in synchrony with the head nod.",
+      "For children: Two opposing lines play 'The Fortress Wall', mirroring each other's bamboo stick nods and stepping forward in step without breaking line cohesion."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the synchronized row hop and cane nod..",
+      "Traditionally danced to summon tribal unity before battle or celebrate military and maritime success, Al-Ayyala is performed today at weddings, official state visits, national celebrations, and sports events.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute regional stylistic nuances and hair-tossing technique.",
+   "level": "Level 2: The Naash & Camel Sway",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute regional stylistic nuances and hair-tossing technique..",
+      "Level: Level 2: The Naash & Camel Sway. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A master tradition-bearer carrying an inherited leadership mantle, commanding the lines with calm vocal authority and precise prop discipline."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, disciplined martial posture in closely spaced parallel ranks.",
+      "One hand holding a thin bamboo stick, dummy rifle, or sword; in Emirati formations, one arm wraps around the waist of the neighbor.",
+      "Controlled torso swaying forward and backward simulating the movement of a camel's head in Omani variants; stable linked torsos in Emirati lines."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Irregular repeated pattern across seven tones, punctuated by large and small drums..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Chant poetic verses in call-and-response patterns matching the seven-tone melodic cycle.",
+      "Drill: Isolate lateral neck and head mobility to swing hair cleanly side to side across shoulders."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Stick and Head Nod: Synchronous dipping and raising of the thin bamboo stick accompanied by an identical nodding motion of the head to the drum beat.",
+      "Naash: Girls standing at the front tossing their long hair rhythmically from side to side in appreciation of male protection.",
+      "Drill: Perform forward stepping steps with torso undulating in the Omani camel-stride rhythm."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinate antiphonal call-and-response vocal chants over continuous hopping."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid breaking line synchrony with adjacent dancers and ensure safe clear zones when throwing weighted swords or rifles."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Performers sit in facing rows, tapping feet alternatively while raising and lowering light bamboo canes in synchrony with the head nod. · For children: Two opposing lines play 'The Fortress Wall', mirroring each other's bamboo stick nods and stepping forward in step without breaking line cohesion."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Performers sit in facing rows, tapping feet alternatively while raising and lowering light bamboo canes in synchrony with the head nod.",
+      "For children: Two opposing lines play 'The Fortress Wall', mirroring each other's bamboo stick nods and stepping forward in step without breaking line cohesion."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Two parallel rows of roughly twenty performers facing each other across a central corridor where instrumentalists and soloists operate."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute regional stylistic nuances and hair-tossing technique..",
+      "The lead performer occupies an inherited role tasked with training younger dancers.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Handle props safely with rotation and catch mechanics.",
+   "level": "Level 3: Central Weapon Tricks",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Handle props safely with rotation and catch mechanics..",
+      "Level: Level 3: Central Weapon Tricks. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A master tradition-bearer carrying an inherited leadership mantle, commanding the lines with calm vocal authority and precise prop discipline."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, disciplined martial posture in closely spaced parallel ranks.",
+      "One hand holding a thin bamboo stick, dummy rifle, or sword; in Emirati formations, one arm wraps around the waist of the neighbor.",
+      "Controlled torso swaying forward and backward simulating the movement of a camel's head in Omani variants; stable linked torsos in Emirati lines."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Irregular repeated pattern across seven tones, punctuated by large and small drums..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Incline the head and tilt the bamboo stick up and down synchronously with the percussion rhythm.",
+      "Step 2: Chant poetic verses in call-and-response patterns matching the seven-tone melodic cycle.",
+      "Drill: Execute continuous two-handed horizontal rifle or stick twirling."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Weapon Spin and Toss: Soloists in the center corridor twirling rifles or swords rapidly and hurling them into the air before catching them.",
+      "Camel Head Sway: Omani dancers moving lines forward while rocking torsos and heads forward and backward to emulate a walking camel.",
+      "Drill: Transition to single-handed vertical spins without breaking foot placement."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Drill low vertical throws, tracking rotation and hand placement on the catch."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid breaking line synchrony with adjacent dancers and ensure safe clear zones when throwing weighted swords or rifles."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Performers sit in facing rows, tapping feet alternatively while raising and lowering light bamboo canes in synchrony with the head nod. · For children: Two opposing lines play 'The Fortress Wall', mirroring each other's bamboo stick nods and stepping forward in step without breaking line cohesion."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Performers sit in facing rows, tapping feet alternatively while raising and lowering light bamboo canes in synchrony with the head nod.",
+      "For children: Two opposing lines play 'The Fortress Wall', mirroring each other's bamboo stick nods and stepping forward in step without breaking line cohesion."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Two parallel rows of roughly twenty performers facing each other across a central corridor where instrumentalists and soloists operate."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Handle props safely with rotation and catch mechanics..",
+      "Al-Ayyala descends from Arabian Peninsula Bedouin martial traditions and shares historical relationships with the ardah and razha weapon dances.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -394,6 +854,6 @@
  "claims_verified": 10,
  "claims": 10,
  "polished": false,
- "input_fingerprint": "b659f40cbdeb371be2259ceefa3fdd64e3d8e83913622a16290ebec1e1880da1",
+ "input_fingerprint": "9412706545858e27838243ed02bdf2cd4f6cca146be1ec4a87dda4ac2dd6d3be",
  "hero_checked": "pass"
 }

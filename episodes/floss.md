@@ -1,8 +1,8 @@
 # Floss — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); the music & instruments section; the costume & setting section; lineage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); the music & instruments section; the costume & setting section; lineage; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic digital culture historian.
@@ -64,13 +64,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Clench fists.
-NARRATION: Swing arms from back to front on alternating sides.
-NARRATION: Count it: 1-and-2-3-and-4-5-and-6-7-and-8.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore the origins and mechanics of the viral dance move that took over schoolyards and video games.
@@ -78,11 +75,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the arm swing motion. · 13 min
+## Chapter 1 · First steps — the first steps of Floss · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the arm swing motion..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Floss.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An energetic digital culture historian.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -103,21 +100,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Clench fists.
-NARRATION: Step 2: Swing arms from back to front on alternating sides.
-NARRATION: Drill: Practice clenching fists.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-and-2-3-and-4-5-and-6-7-and-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Perform two swings in front of the body.
-NARRATION: Step 4: Perform one swing behind the body.
-NARRATION: Drill: Swing arms side to side without hip movement.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-and-2-3-and-4-5-and-6-7-and-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -131,9 +124,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: elbows bending
 NARRATION: Teachers of this dance warn against: stopping when losing the rhythm
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm swings while seated, focusing on shoulder range of motion. · For children: The 'Floss-Off' challenge: who can keep the rhythm longest.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm swings while seated, focusing on shoulder range of motion. · For children: The 'Floss-Off' challenge: who can keep the rhythm longest. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2-3-and-4-5-and-6-7-and-8.
@@ -143,18 +134,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the arm swing motion..
+NARRATION: You can now: the first steps of Floss.
 NARRATION: The dance is performed as a social media trend, a video game emote, and in television performances.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate hip movement. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Floss · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate hip movement..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Floss.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An energetic digital culture historian.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -175,16 +166,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Coordinate with counter-hip movements.
-NARRATION: Drill: Add counter-hip swings to the arm motion.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-and-2-3-and-4-5-and-6-7-and-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Floss: Two swings in front of the body, one swing behind the body.
-NARRATION: Drill: Practice the 2-front, 1-back rhythm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -202,9 +191,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: elbows bending
 NARRATION: Teachers of this dance warn against: stopping when losing the rhythm
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm swings while seated, focusing on shoulder range of motion. · For children: The 'Floss-Off' challenge: who can keep the rhythm longest.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm swings while seated, focusing on shoulder range of motion. · For children: The 'Floss-Off' challenge: who can keep the rhythm longest. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2-3-and-4-5-and-6-7-and-8.
@@ -214,7 +201,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate hip movement..
+NARRATION: You can now: the building the dance of Floss.
 NARRATION: Russell Horning (the 'backpack kid'), Justin Stewart, and Andrew Scites.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -246,12 +233,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Perform one swing behind the body.
-NARRATION: Step 2: Coordinate with counter-hip movements.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-and-2-3-and-4-5-and-6-7-and-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Floss: Two swings in front of the body, one swing behind the body.
@@ -272,9 +258,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: elbows bending
 NARRATION: Teachers of this dance warn against: stopping when losing the rhythm
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm swings while seated, focusing on shoulder range of motion. · For children: The 'Floss-Off' challenge: who can keep the rhythm longest.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm swings while seated, focusing on shoulder range of motion. · For children: The 'Floss-Off' challenge: who can keep the rhythm longest. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2-3-and-4-5-and-6-7-and-8.

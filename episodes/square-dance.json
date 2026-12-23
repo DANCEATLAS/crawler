@@ -2,7 +2,7 @@
  "slug": "square-dance",
  "name": "Square dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-21T20:50:14Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -187,17 +187,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Allemande Left",
-     "Ladies' Chain",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -219,16 +217,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn the square formation and couple numbering",
-   "level": "Beginner",
+   "goal": "the first steps of Square dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn the square formation and couple numbering.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Square dance.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A seasoned western caller with a steady rhythmic voice and an encouraging demeanor"
      ],
      "on_screen": [
@@ -270,34 +268,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Allemande Left",
-      "Step 2: Ladies' Chain",
-      "Drill: Stand in a square of four couples"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Right and Left Through",
-      "Step 4: Promenade",
-      "Drill: Identify head and side couples"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -306,8 +302,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Walk counterclockwise around the set"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,14 +316,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Seated square dance using upper-body arm turns and clapping to calls. · For children: Simplified circle and square game following fun spoken prompts."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated square dance using upper-body arm turns and clapping to calls.",
-      "For children: Simplified circle and square game following fun spoken prompts."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -353,7 +344,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn the square formation and couple numbering.",
+      "You can now: the first steps of Square dance.",
       "Square dances occur at social gatherings, barn dances, club meetings, and international jamborees.",
       "Next: Chapter 2."
      ],
@@ -368,16 +359,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute basic calls on cue",
-   "level": "Intermediate",
+   "goal": "the building the dance of Square dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute basic calls on cue.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Square dance.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A seasoned western caller with a steady rhythmic voice and an encouraging demeanor"
      ],
      "on_screen": [
@@ -419,170 +410,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Allemande Left",
-      "Step 2: Ladies' Chain",
-      "Drill: Practice Allemande Left grip and turn"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Right and Left Through",
-      "Step 4: Promenade",
-      "Allemande Left: Grasping left hands or forearms with another dancer and walking halfway around a central axis.",
-      "Ladies' Chain: Ladies cross over the set and give hands, turning with the opposite gentleman.",
-      "Drill: Execute Right and Left Through"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Perform Ladies' Chain sequence"
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Seated square dance using upper-body arm turns and clapping to calls. · For children: Simplified circle and square game following fun spoken prompts."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Seated square dance using upper-body arm turns and clapping to calls.",
-      "For children: Simplified circle and square game following fun spoken prompts."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice. Formation: Four couples arranged in a square, with one couple on each side, facing the center of the set."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Execute basic calls on cue.",
-      "Lloyd 'Pappy' Shaw promoted traditional western square dancing in the 1930s by collecting definitions from callers nationwide.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "Master advanced western square dance figures",
-   "level": "Advanced",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: Master advanced western square dance figures.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned western caller with a steady rhythmic voice and an encouraging demeanor"
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Grasping left hands or forearms with another dancer, walking around a central axis."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Right and Left Through",
-      "Step 2: Promenade",
-      "Drill: Wagonwheel execution"
-     ],
-     "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -590,8 +428,7 @@
      "duration_s": 150,
      "narration": [
       "Allemande Left: Grasping left hands or forearms with another dancer and walking halfway around a central axis.",
-      "Ladies' Chain: Ladies cross over the set and give hands, turning with the opposite gentleman.",
-      "Drill: Teacup chain sequence"
+      "Ladies' Chain: Ladies cross over the set and give hands, turning with the opposite gentleman."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -622,14 +459,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Seated square dance using upper-body arm turns and clapping to calls. · For children: Simplified circle and square game following fun spoken prompts."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated square dance using upper-body arm turns and clapping to calls.",
-      "For children: Simplified circle and square game following fun spoken prompts."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -654,7 +487,150 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master advanced western square dance figures.",
+      "You can now: the building the dance of Square dance.",
+      "Lloyd 'Pappy' Shaw promoted traditional western square dancing in the 1930s by collecting definitions from callers nationwide.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Square dance",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Square dance.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned western caller with a steady rhythmic voice and an encouraging demeanor"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Grasping left hands or forearms with another dancer, walking around a central axis."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Allemande Left: Grasping left hands or forearms with another dancer and walking halfway around a central axis.",
+      "Ladies' Chain: Ladies cross over the set and give hands, turning with the opposite gentleman."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Four couples arranged in a square, with one couple on each side, facing the center of the set."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Square dance.",
       "Square dance descends directly from English country dances, Morris dances, and the 18th-century French quadrille and cotillion, branching into traditional American old-time styles and globally standardized modern western square dance.",
       "You know the dance. Go and dance it with people."
      ],
@@ -861,6 +837,7 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -876,6 +853,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "7a71ff11fb81c020e2c276b6fccc724489d9b1f599cf3e00ae9e1623dcd319f1",
+ "input_fingerprint": "a42e5cb8d481e6b1e32465b72ac72f50e950e1a463cebb8e98410c14272a8037",
  "hero_checked": "pass"
 }

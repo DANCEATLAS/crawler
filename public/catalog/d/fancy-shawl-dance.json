@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "fancy-shawl-dance",
  "name": "Fancy Shawl Dance",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "mens-fancy-dance",
  "countries": [
@@ -70,15 +70,22 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-04T19:09:39Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "2_ZJghlBSkQ",
+    "title": "Fancy Shawl Dance  HOW TO SPIN",
+    "channel": "How To Powwow Dance",
+    "level": "general",
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "men-s-northern-traditional-dance",
    "women-s-buckskin-dance",
@@ -96,6 +103,12 @@
    "notable_figures": "not described in sources",
    "regional_variants": "not described in sources",
    "lineage": "Derived from the broader Fancy Dance tradition, which originated with the Ponca Tribe."
+  },
+  "teaching": {
+   "rhythm": "not described in sources",
+   "formation": "not described in sources",
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -178,6 +191,19 @@
    "reference_recordings": [],
    "sound_description": "The music consists of varied drum beats including war, ruffle, and crow hop patterns, designed to challenge the dancer's ability to match the rhythm."
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "not described in sources",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "not described in sources",
    "logline": "not described in sources",
@@ -187,6 +213,7 @@
     "fringed shawl",
     "beadwork"
    ],
+   "instructor_persona": "not described in sources",
    "music_cue": "not described in sources"
   },
   "connections": [
@@ -199,6 +226,10 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "footage": [
    {
     "title": "Circle of Dance: \"Yakama - Girl's Fancy Shawl Dance\"",
@@ -226,8 +257,14 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
@@ -239,16 +276,236 @@
    "study_video": "lesson"
   }
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "2_ZJghlBSkQ",
+   "url": "https://www.youtube.com/watch?v=2_ZJghlBSkQ",
+   "title": "Fancy Shawl Dance  HOW TO SPIN",
+   "channel": "How To Powwow Dance",
+   "analysed_on": "2026-11-11",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "1-2 / 1-1-1",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the focus on shawl dancing."
+    },
+    {
+     "t": "1:22",
+     "seconds": 82,
+     "segment": "context",
+     "note": "Teacher explains shawl sizing and holding technique."
+    },
+    {
+     "t": "2:29",
+     "seconds": 149,
+     "segment": "breakdown",
+     "note": "Teacher breaks down traveling spin on two beats."
+    },
+    {
+     "t": "3:03",
+     "seconds": 183,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates spin on a single beat (1-1-1)."
+    },
+    {
+     "t": "3:27",
+     "seconds": 207,
+     "segment": "breakdown",
+     "note": "Teacher breaks down front cross spin."
+    },
+    {
+     "t": "4:00",
+     "seconds": 240,
+     "segment": "breakdown",
+     "note": "Teacher shows back cross spin."
+    },
+    {
+     "t": "4:20",
+     "seconds": 260,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates shawl pop step."
+    },
+    {
+     "t": "4:51",
+     "seconds": 291,
+     "segment": "breakdown",
+     "note": "Teacher shows backward traveling move."
+    },
+    {
+     "t": "5:13",
+     "seconds": 313,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates spinning on the spot."
+    },
+    {
+     "t": "5:33",
+     "seconds": 333,
+     "segment": "breakdown",
+     "note": "Teacher explains and demonstrates the grapevine move."
+    },
+    {
+     "t": "6:14",
+     "seconds": 374,
+     "segment": "breakdown",
+     "note": "Teacher reviews combining all moves together."
+    },
+    {
+     "t": "6:28",
+     "seconds": 388,
+     "segment": "music_practice",
+     "note": "Teacher performs the routine to music."
+    },
+    {
+     "t": "7:24",
+     "seconds": 444,
+     "segment": "recap",
+     "note": "Outro and sign-off."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Traveling spin",
+     "counts": "1-2",
+     "description": "Traveling spin on two beats."
+    },
+    {
+     "name": "Single beat spin",
+     "counts": "1-1-1",
+     "description": "Spin hopping from foot to foot with arms going up and down."
+    },
+    {
+     "name": "Front cross spin",
+     "counts": "1-2",
+     "description": "Cross right leg over front and spin forward."
+    },
+    {
+     "name": "Back cross spin",
+     "counts": "1-2",
+     "description": "Step back and spin."
+    },
+    {
+     "name": "Shawl pop",
+     "counts": "1-2",
+     "description": "Stepping forward with shawl action."
+    },
+    {
+     "name": "Grapevine",
+     "counts": "1-2",
+     "description": "Walking sideways with alternating front and back foot crosses."
+    }
+   ],
+   "cues": [
+    "One, two",
+    "Over and spin"
+   ],
+   "teacher_style": "The teacher introduces steps through clear breakdown and demonstration, explaining shawl construction and holding techniques before showing variations. She practices variations slowly and then demonstrates them fully to music.",
+   "distinctive_method": "Combines cultural context and traditional attribution (mentioning who made her shawl) with step-by-step physical breakdown of textile handling.",
+   "what_works": [
+    "Clear visual demonstrations of shawl positioning and footwork",
+    "Showing both slow breakdowns and full-speed demonstrations to music"
+   ],
+   "what_hinders": [
+    "Demonstrations are primarily from the front angle without mirrored views"
+   ],
+   "evidence": [
+    {
+     "start_s": 122,
+     "end_s": 160,
+     "topic": "movement",
+     "observation": "Teacher holds her arms out to measure shawl width and drapes material to demonstrate fit.",
+     "viewpoint": "front view, unknown if mirrored",
+     "cannot_infer": "exact measurements for individual body proportions",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 232,
+     "end_s": 246,
+     "topic": "movement",
+     "observation": "Teacher demonstrates traveling spin on a two beat with footwork and arm extension.",
+     "viewpoint": "front view, unknown if mirrored",
+     "cannot_infer": "exact weight transfer details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 329,
+     "end_s": 345,
+     "topic": "movement",
+     "observation": "Teacher steps across with the right foot and turns for the front cross spin.",
+     "viewpoint": "front view, unknown if mirrored",
+     "cannot_infer": "rotational force generation",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "dw7dOTQRphQ",
+   "url": "https://www.youtube.com/watch?v=dw7dOTQRphQ",
+   "analysed_on": "2026-11-17",
+   "observation": {
+    "setting": "outdoor public plaza with a glass roof, likely a festival or competition",
+    "dancers": "one woman, solo",
+    "formation_and_space": "solo dancer moving within a defined square performance area",
+    "posture": "upright torso, knees slightly bent, weight shifts between feet",
+    "footwork": "fast, rhythmic stepping, including toe-heel movements and hops, synchronized with the drum beat",
+    "arms_and_hands": "arms extended, holding the edges of a large, fringed shawl, moving them in wide, sweeping, and fluttering motions",
+    "hips_and_torso": "minimal torso movement, focus on arm and shawl manipulation",
+    "partnering": "none",
+    "levels_jumps_turns": "frequent small jumps, occasional turns, and rapid changes in direction",
+    "costume_and_props": "traditional regalia including a large, brightly colored, fringed shawl, beaded accessories, and moccasins",
+    "cannot_infer": "the exact nature of the footwork is obscured by the speed of movement and the camera angle",
+    "music_heard": {
+     "instruments": [
+      "drum"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "dancer rapidly fluttering the shawl while performing quick, rhythmic footwork"
+     },
+     {
+      "start_s": 30,
+      "end_s": 40,
+      "what": "dancer spinning while keeping the shawl fully extended"
+     },
+     {
+      "start_s": 50,
+      "end_s": 60,
+      "what": "dancer performing a series of quick, light jumps while maintaining arm extensions"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 8,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 11,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/fancy-shawl-dance.json"
  },
- "fingerprint": "21891c6d4bbf5d44",
- "updated": "2026-12-22"
+ "fingerprint": "f60e3106f0908dbd",
+ "updated": "2026-12-23"
 }

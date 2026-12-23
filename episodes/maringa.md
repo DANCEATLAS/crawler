@@ -1,6 +1,6 @@
 # Maringa — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; notable figures; teaching steps written out; what to avoid / common mistakes
 

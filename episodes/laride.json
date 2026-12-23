@@ -2,7 +2,7 @@
  "slug": "laride",
  "name": "Laridé",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-11-05T18:32:48Z",
  "qc_score": 8.55,
  "status": "draft",
@@ -181,17 +181,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Form a line with other dancers.",
-     "Link hands or little fingers with neighbors.",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -213,16 +211,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Understand the line formation.",
-   "level": "Beginner",
+   "goal": "the first steps of Laridé",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Understand the line formation..",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Laridé.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A local Breton dance enthusiast."
      ],
      "on_screen": [
@@ -264,26 +262,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a line with other dancers.",
-      "Step 2: Link hands or little fingers with neighbors.",
-      "Drill: Practice standing in a line."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Practice linking little fingers with neighbors."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -343,7 +338,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Understand the line formation..",
+      "You can now: the first steps of Laridé.",
       "The Laridé is a social, participatory dance performed at fest-noz and balfolk events, emphasizing community and shared movement.",
       "Next: Chapter 2."
      ],
@@ -409,17 +404,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a line with other dancers.",
-      "Step 2: Link hands or little fingers with neighbors."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -550,17 +545,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a line with other dancers.",
-      "Step 2: Link hands or little fingers with neighbors."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -819,6 +814,6 @@
  "claims_verified": 4,
  "claims": 4,
  "polished": false,
- "input_fingerprint": "830704ec210130b395294d4c19deb159f1737ba33d74bc78f91ca08a56be5b43",
+ "input_fingerprint": "6ef9f049726118c546b159a5d3b29346e8e10ed5110f881e2f1af8f8205ef118",
  "hero_checked": "pass"
 }

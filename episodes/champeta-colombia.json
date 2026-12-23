@@ -2,7 +2,7 @@
  "slug": "champeta-colombia",
  "name": "Champeta",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-22T18:21:18Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -188,17 +188,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Sacerdote",
-     "Caballito",
-     "Count it: 1-2-3-4-5-6-7-8 / and-1-and-2.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -220,16 +218,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Understand the rhythm and basic solo movement",
-   "level": "Beginner",
+   "goal": "the first steps of Champeta",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Understand the rhythm and basic solo movement.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Champeta.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A knowledgeable Afro-Colombian dance instructor from Cartagena with deep roots in local sound-system culture."
      ],
      "on_screen": [
@@ -272,26 +270,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Sacerdote",
-      "Step 2: Caballito",
-      "Drill: Listen to the three sequential parts of a champeta track"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8 / and-1-and-2",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Practice hip isolation and upper body posture"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -309,8 +304,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Execute basic stepping to the repetitive bassline"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -352,7 +346,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Understand the rhythm and basic solo movement.",
+      "You can now: the first steps of Champeta.",
       "Champeta is performed during street parties, community celebrations, and club gatherings across Colombia.",
       "Next: Chapter 2."
      ],
@@ -367,16 +361,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Learn named signature figures",
-   "level": "Intermediate",
+   "goal": "the building the dance of Champeta",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Learn named signature figures.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Champeta.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A knowledgeable Afro-Colombian dance instructor from Cartagena with deep roots in local sound-system culture."
      ],
      "on_screen": [
@@ -419,18 +413,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Sacerdote",
-      "Step 2: Caballito",
-      "Drill: Practice the Cama figure"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8 / and-1-and-2",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -438,8 +431,7 @@
      "duration_s": 150,
      "narration": [
       "Cama: A named dance figure in champeta.",
-      "Sacerdote: A named dance figure in champeta.",
-      "Drill: Practice the Caracol figure"
+      "Sacerdote: A named dance figure in champeta."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -456,8 +448,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Combine steps with partner interaction"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -499,7 +490,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn named signature figures.",
+      "You can now: the building the dance of Champeta.",
       "Prominent figures in champeta include early pioneers and stars such as Viviano Torres of Anne Swing, El Sayayín (Jhon Jairo Sayas), Mr. Black (Edwin Antequera), Kevin Flórez, Twister el Rey, Charles King, and more recently, Giblack.",
       "Next: Chapter 3."
      ],
@@ -514,16 +505,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Master el Espeluque section dynamics",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Champeta",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Master el Espeluque section dynamics.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Champeta.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: A knowledgeable Afro-Colombian dance instructor from Cartagena with deep roots in local sound-system culture."
      ],
      "on_screen": [
@@ -566,18 +557,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Sacerdote",
-      "Step 2: Caballito",
-      "Drill: Respond to placas with rhythmic variations"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8 / and-1-and-2",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -585,8 +575,7 @@
      "duration_s": 150,
      "narration": [
       "Caballito: A named dance figure in champeta.",
-      "Caracol: A named dance figure in champeta.",
-      "Drill: Increase movement speed during the third musical phase"
+      "Caracol: A named dance figure in champeta."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -603,8 +592,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintain stamina through fast-paced sections"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -646,7 +634,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master el Espeluque section dynamics.",
+      "You can now: the dancing it fully of Champeta.",
       "Champeta descends from a fusion of African styles (soukous, highlife, mbaqanga, juju), Antilles genres (ragga, compás haitiano), and traditional Afro-Colombian and Indigenous rhythms (bullerengue, mapalé, chalupa).",
       "You know the dance. Go and dance it with people."
      ],
@@ -831,6 +819,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "be3b42014f9b9913ade991973512ef37389a5bd3d17d1fe04e412b15fa5bf265",
+ "input_fingerprint": "c3f1c7350cde066a9992f6d22af6d59fb8a9299367c5f05bac90a8df4943f63d",
  "hero_checked": "pass"
 }

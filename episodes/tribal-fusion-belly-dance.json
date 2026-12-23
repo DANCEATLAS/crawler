@@ -2,7 +2,7 @@
  "slug": "tribal-fusion-belly-dance",
  "name": "Tribal Fusion Belly Dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-23T03:53:30Z",
  "researched_at": "2026-11-15T17:28:14Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -190,17 +190,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Muscular isolations",
-     "Belly dance undulations",
-     "Count it: free-form / breath-based.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -222,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn basic muscular isolations",
-   "level": "Beginner",
+   "goal": "the first steps of Tribal Fusion Belly Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn basic muscular isolations.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Tribal Fusion Belly Dance.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
      ],
      "on_screen": [
@@ -273,33 +271,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Muscular isolations",
-      "Step 2: Belly dance undulations",
-      "Drill: Torso isolations"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "free-form / breath-based",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Popping-inspired staccato movements",
-      "Drill: Hip undulations"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "free-form / breath-based",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -350,7 +347,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn basic muscular isolations.",
+      "You can now: the first steps of Tribal Fusion Belly Dance.",
       "Tribal Fusion is performed at festivals, haflas, and theatrical venues.",
       "Next: Chapter 2."
      ],
@@ -416,31 +413,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Muscular isolations",
-      "Step 2: Belly dance undulations"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "free-form / breath-based",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Popping-inspired staccato movements"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "free-form / breath-based",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
     },
     {
      "code": "combine",
@@ -557,17 +555,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Belly dance undulations",
-      "Step 2: Popping-inspired staccato movements"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "free-form / breath-based",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -880,7 +878,8 @@
   "meter",
   "a verified recording to listen to",
   "signature moves",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Tribal_Fusion",
@@ -891,6 +890,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "43e78d8eb7d0abd2d7230d2010153926c1b3c615726a83e8e6743a0b3f3790c1",
+ "input_fingerprint": "436f05a75f1f680ccde82f3f1accefe0cc79ab9bda626da4dca0f6464012ef1e",
  "hero_checked": "pass"
 }

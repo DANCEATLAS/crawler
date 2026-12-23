@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sundanese-dance",
  "name": "Sundanese dance",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -136,15 +136,36 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-12-13T02:07:22Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "pcmXR3rhQ1Q",
+    "title": "Learn to Sundanese Dance (Tarian Sunda)  TK Al - Falahiyah",
+    "channel": "Muhammad Dinul haq",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "4RyEk-hZjU8",
+    "title": "TOHOKU STUDENTS -  LEARNING SUNDANESE DANCE",
+    "channel": "amanda kamila",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "WPF1D8Hy8rU",
+    "title": "Learning Sundanese Dance – Bajidor Kahot Practice (Full Mirror View)",
+    "channel": "Deena Verawati",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "javanese-dance",
    "balinese-dance"
@@ -160,6 +181,12 @@
    "notable_figures": "Henry Spiller (ethnographer and researcher of Sundanese dance and gender identities); traditional creators among the Priangan menak (nobles).",
    "regional_variants": "Jaipongan, Topeng Sunda, Kandagan, Merak, Sisingaan, Badawang, Buyung dance, Rampak kendang, Reog Sunda, Keurseus, Badaya Sunda, Sarimpi Kasumedangan, Ratu Graeni, Dewi, and Wayang Orang in Sundanese Sandiwara style.",
    "lineage": "Subclass of Indonesian dance. Influenced by Javanese Mataram kingdom culture during the 17th century and shares frames of reference with Javanese Wayang traditions."
+  },
+  "teaching": {
+   "rhythm": "In sync with the beat of kendang",
+   "formation": "Solo, group of female dancers, or male and female couple",
+   "level_notes": "Accessible for beginners through social dancing, with advanced techniques found in classical and stylized forms like Merak or Jaipongan.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -311,6 +338,28 @@
    "reference_recordings": [],
    "sound_description": "Cheerful, dynamic music driven by the beat of the kendang drum, accompanied by the Gamelan degung ensemble, traditional angklung, or contemporary dangdut pop."
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "flowing movements",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "performed solo, in groups of female dancers, or between male and female couples",
+   "partnering": "performed between male and female couple, or professional dancers inviting audience members",
+   "tempo_feel": "dynamic and in-sync with drum beat",
+   "signature_moves": [
+    {
+     "name": "Merak peafowl mimicry",
+     "description": "Movements inspired by the peafowl and its feathers blended with classical Sundanese dance."
+    },
+    {
+     "name": "Ngibing social dance",
+     "description": "Spontaneous interaction where dancers respond enthusiastically to drum beats and a woman's voice."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Drum Beat That Breaks All Rules",
    "logline": "Explore the dynamic, expressive world of Sundanese dance, where a single drum beat commands the room.",
@@ -326,6 +375,7 @@
     "Peafowl-inspired Merak costumes",
     "A vibrant village wedding celebration"
    ],
+   "instructor_persona": "A knowledgeable Sundanese cultural guide and dance practitioner",
    "music_cue": "Gamelan degung opening with a sharp kendang drum accent"
   },
   "connections": [
@@ -338,30 +388,247 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "researched_at": "2026-11-21T18:18:06Z",
   "qc_score": 9.3
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
   "via": {
    "posture": "performance",
    "arms": "performance",
    "rhythm": "lesson",
    "study_video": "lesson"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "4RyEk-hZjU8",
+   "url": "https://www.youtube.com/watch?v=4RyEk-hZjU8",
+   "title": "TOHOKU STUDENTS -  LEARNING SUNDANESE DANCE",
+   "channel": "amanda kamila",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Indonesian",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "follow_along",
+     "note": "The teacher leads the students through a sequence of movements to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Sundanese dance movements",
+     "description": "A sequence of flowing arm and body movements characteristic of Sundanese dance."
+    }
+   ],
+   "cues": [
+    "Ayo"
+   ],
+   "teacher_style": "The teacher leads the group by performing the dance alongside them, providing visual guidance. She encourages the students with verbal prompts and positive reinforcement throughout the session.",
+   "distinctive_method": "The teacher uses a purely observational, follow-along approach without verbal instruction or breakdown of the steps.",
+   "what_works": [
+    "The teacher performs the movements in front of the students, allowing them to mirror her actions."
+   ],
+   "what_hinders": [
+    "There is no verbal explanation or breakdown of the steps, making it difficult to learn the specific technique."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher and students perform synchronized arm and body movements while moving in a line.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "WPF1D8Hy8rU",
+   "url": "https://www.youtube.com/watch?v=WPF1D8Hy8rU",
+   "title": "Learning Sundanese Dance – Bajidor Kahot Practice (Full Mirror View)",
+   "channel": "Deena Verawati",
+   "analysed_on": "2026-12-14",
+   "level": "intermediate",
+   "language": "Indonesian",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "Instructor performs the Bajidor Kahot dance routine from start to finish in a mirror view"
+    }
+   ],
+   "teacher_style": "The instructor demonstrates the choreography front-to-back in a mirror view without speaking. She moves through the entire dance accompanied by traditional music.",
+   "distinctive_method": "Silent full-length demonstration from behind facing a mirror for self-learning",
+   "what_works": [
+    "full mirror view allows following along easily"
+   ],
+   "what_hinders": [
+    "no verbal breakdown or counting provided"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 480,
+     "topic": "movement",
+     "observation": "Instructor performs full dance choreography with fans to traditional Sundanese music",
+     "viewpoint": "back",
+     "cannot_infer": "exact footwork details due to camera angle",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "pcmXR3rhQ1Q",
+   "url": "https://www.youtube.com/watch?v=pcmXR3rhQ1Q",
+   "title": "Learn to Sundanese Dance (Tarian Sunda)  TK Al - Falahiyah",
+   "channel": "Muhammad Dinul haq",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "follow_along",
+     "note": "Teacher leads children in practicing dance movements in a classroom."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Arm and Body Movements",
+     "counts": "1-4",
+     "description": "Flowing arm gestures coordinated with upper body and head movement."
+    }
+   ],
+   "cues": [
+    "atas kanan",
+    "atas kiri",
+    "kanan kiri",
+    "ke bawah"
+   ],
+   "teacher_style": "The teacher leads young children in a classroom setting through enthusiastic group practice. She demonstrates the choreography facing away from the group while calling out directional and positional cues.",
+   "distinctive_method": "Teaching dance to young children in a preschool classroom environment using call-and-response style verbal prompts.",
+   "what_works": [
+    "Clear verbal direction by the teacher guiding the steps"
+   ],
+   "what_hinders": [
+    "Children moving at different paces and some distractions in the classroom"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Teacher facing the back of the room leading children in arm movements.",
+     "viewpoint": "back, mirrored",
+     "cannot_infer": "exact footwork details due to wide classroom view",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "WPF1D8Hy8rU",
+   "url": "https://www.youtube.com/watch?v=WPF1D8Hy8rU",
+   "analysed_on": "2026-12-13",
+   "observation": {
+    "setting": "spacious indoor dance studio with wooden tile floor, mirrored wall on one side with shadow puppet mask murals above, and open windows/doorways leading to an outdoor courtyard",
+    "dancers": "solo female dancer practicing in the foreground, with another dancer visible in the background and reflection",
+    "formation_and_space": "solo dancer moving freely across the open floor space",
+    "posture": "upright torso with knees frequently bent in a low, wide stance (squat/plie position)",
+    "footwork": "quick stepping patterns with toe-heel shifts, alternating leg lifts, and pivoting turns, synchronized to the beat",
+    "arms_and_hands": "expressive arm movements holding a large red folding fan in one hand, extending, opening, and snapping the fan in coordination with body turns",
+    "hips_and_torso": "fluid hip sways and subtle torso twists, maintaining a dynamic posture",
+    "partnering": "none, solo performance",
+    "levels_jumps_turns": "frequent level changes between standing tall and deep low squatting postures, accompanied by graceful turns and pivots",
+    "costume_and_props": "black t-shirt with text, black trousers, yellow and patterned waist sash, holding a large red folding fan",
+    "cannot_infer": "exact foot placement details are partially obscured by the camera angle and wide shot",
+    "music_heard": {
+     "instruments": [
+      "gamelan percussion ensemble",
+      "kendang drum"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 5,
+      "end_s": 12,
+      "what": "dancer lowers into a deep squat while opening the red folding fan overhead and sweeping arms outward"
+     },
+     {
+      "start_s": 35,
+      "end_s": 42,
+      "what": "dancer performs quick foot pivots while holding the fan out to the side and shifting body weight low"
+     },
+     {
+      "start_s": 138,
+      "end_s": 145,
+      "what": "dancer bends torso forward while extending the fan outward and sweeping it across in a low arc"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 5,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 8,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/sundanese-dance.json"
  },
- "fingerprint": "52f7dbec563a5543",
- "updated": "2026-12-22"
+ "fingerprint": "775fa9cdee737383",
+ "updated": "2026-12-23"
 }

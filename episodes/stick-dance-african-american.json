@@ -2,7 +2,7 @@
  "slug": "stick-dance-african-american",
  "name": "stick dance (African-American)",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-11-25T19:40:42Z",
  "qc_score": 8.1,
  "status": "draft",
@@ -187,17 +187,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Enter with a slow, shuffling gait using the stick as a walking cane",
-     "Establish a rhythmic pulse through call-and-response singing with the audience",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -219,16 +217,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the call-and-response rhythm",
-   "level": "The Pulse",
+   "goal": "the first steps of stick dance (African-American)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the call-and-response rhythm.",
-      "Level: The Pulse. Difficulty of the dance overall: advanced.",
+      "Chapter 1 — First steps. Today: the first steps of stick dance (African-American).",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: A historian-martial artist who emphasizes the gravity of the dance as a tool for survival."
      ],
      "on_screen": [
@@ -273,34 +271,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Enter with a slow, shuffling gait using the stick as a walking cane",
-      "Step 2: Establish a rhythmic pulse through call-and-response singing with the audience",
-      "Drill: Clap on the off-beat while walking in a circle"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Transition from the shuffle into a wide, athletic stance",
-      "Step 4: Execute acrobatic maneuvers using the stick for balance or as a focal point",
-      "Drill: Respond to a lead caller's vocal cues while maintaining the step"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -325,14 +321,10 @@
       "Avoid treating the stick as a mere prop; it must be handled with the tension of a weapon."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the rhythmic stick tapping and call-and-response while seated, using the stick to tap patterns on the floor. · For children: A 'statue' game where children shuffle until the music changes, then strike a 'hero' pose with their stick."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic stick tapping and call-and-response while seated, using the stick to tap patterns on the floor.",
-      "For children: A 'statue' game where children shuffle until the music changes, then strike a 'hero' pose with their stick."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -354,7 +346,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the call-and-response rhythm.",
+      "You can now: the first steps of stick dance (African-American).",
       "Originally, the dance was a clandestine method for practicing combat and military drills.",
       "Next: Chapter 2."
      ],
@@ -369,16 +361,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Integrate the stick into basic movement",
-   "level": "The Cane",
+   "goal": "the building the dance of stick dance (African-American)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Integrate the stick into basic movement.",
-      "Level: The Cane. Difficulty of the dance overall: advanced.",
+      "Chapter 2 — Building the dance. Today: the building the dance of stick dance (African-American).",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
       "Your instructor: A historian-martial artist who emphasizes the gravity of the dance as a tool for survival."
      ],
      "on_screen": [
@@ -423,25 +415,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Perform competitive striking or defensive motions with the stick",
-      "Drill: Practice the 'elderly shuffle' with the stick as a third leg"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "The Cane Transformation: A sudden shift from shuffling like an elderly man to performing high-energy acrobatics.",
-      "Drill: Rapidly transition from a hunch to a wide defensive stance"
+      "The Cane Transformation: A sudden shift from shuffling like an elderly man to performing high-energy acrobatics."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -474,14 +465,10 @@
       "Avoid treating the stick as a mere prop; it must be handled with the tension of a weapon."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the rhythmic stick tapping and call-and-response while seated, using the stick to tap patterns on the floor. · For children: A 'statue' game where children shuffle until the music changes, then strike a 'hero' pose with their stick."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic stick tapping and call-and-response while seated, using the stick to tap patterns on the floor.",
-      "For children: A 'statue' game where children shuffle until the music changes, then strike a 'hero' pose with their stick."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -503,7 +490,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Integrate the stick into basic movement.",
+      "You can now: the building the dance of stick dance (African-American).",
       "The sources do not name specific individual dancers, but identify the anonymous subjects of 'The Old Plantation' watercolor as the earliest documented practitioners.",
       "Next: Chapter 3."
      ],
@@ -518,16 +505,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute basic martial maneuvers",
-   "level": "The Strike",
+   "goal": "the dancing it fully of stick dance (African-American)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute basic martial maneuvers.",
-      "Level: The Strike. Difficulty of the dance overall: advanced.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of stick dance (African-American).",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
       "Your instructor: A historian-martial artist who emphasizes the gravity of the dance as a tool for survival."
      ],
      "on_screen": [
@@ -572,26 +559,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Execute acrobatic maneuvers using the stick for balance or as a focal point",
-      "Step 2: Perform competitive striking or defensive motions with the stick",
-      "Drill: Rhythmic stick striking against a partner's stick"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "The Cane Transformation: A sudden shift from shuffling like an elderly man to performing high-energy acrobatics.",
-      "Drill: Low-level sweeps using the stick for balance"
+      "The Cane Transformation: A sudden shift from shuffling like an elderly man to performing high-energy acrobatics."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -624,14 +609,10 @@
       "Avoid treating the stick as a mere prop; it must be handled with the tension of a weapon."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the rhythmic stick tapping and call-and-response while seated, using the stick to tap patterns on the floor. · For children: A 'statue' game where children shuffle until the music changes, then strike a 'hero' pose with their stick."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic stick tapping and call-and-response while seated, using the stick to tap patterns on the floor.",
-      "For children: A 'statue' game where children shuffle until the music changes, then strike a 'hero' pose with their stick."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -653,7 +634,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute basic martial maneuvers.",
+      "You can now: the dancing it fully of stick dance (African-American).",
       "The dance is a subclass of weapon dance.",
       "You know the dance. Go and dance it with people."
      ],
@@ -819,7 +800,8 @@
   "a verified recording to listen to",
   "a hero video",
   "licensed images (3 needed)",
-  "licensed reference footage"
+  "licensed reference footage",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Stick_dance_(African-American)",
@@ -828,6 +810,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "366cc821ada9c5972530769fd328c96265551f62318151662a0f9998efd92c76",
+ "input_fingerprint": "4a7f7fa258376b26167b5ec32158f959cbba450cd3fcb8eceb850059396fb467",
  "hero_checked": null
 }

@@ -1,6 +1,6 @@
 # Kamarinskaya — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.55 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.55 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -82,11 +82,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Internalize the three-bar phrase structure of the naigrish · 13 min
+## Chapter 1 · First steps — the first steps of Kamarinskaya · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Internalize the three-bar phrase structure of the naigrish.
-NARRATION: Level: Level 1: Ear and Pulse. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kamarinskaya.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: An exacting Russian folk dance master and musical scholar who emphasizes both physical quadriceps endurance and musical appreciation of the naigrish form.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -106,14 +106,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Clap the downbeat of each measure across three-bar cycles
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Track the beginning of each repeating melodic loop without losing the underlying pulse
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -122,16 +120,13 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Shift body weight in place across the three-bar phrase without descending
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic foot taps and knee lifts from a stable chair, marking each measure of the three-bar phrase without squatting. · For children: Play an endurance freeze game: children dance in a low crouch as long as the balalaika naigrish plays, freezing the instant the music pauses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic foot taps and knee lifts from a stable chair, marking each measure of the three-bar phrase without squatting. · For children: Play an endurance freeze game: children dance in a low crouch as long as the balalaika naigrish plays, freezing the instant the music pauses. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -142,18 +137,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Internalize the three-bar phrase structure of the naigrish.
+NARRATION: You can now: the first steps of Kamarinskaya.
 NARRATION: Traditionally danced at community celebrations as a vigorous display of physical endurance, Kamarinskaya carries deep national resonance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Condition the legs for low-level Kazatsky movements · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kamarinskaya · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Condition the legs for low-level Kazatsky movements.
-NARRATION: Level: Level 2: Squat Transitions. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kamarinskaya.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: An exacting Russian folk dance master and musical scholar who emphasizes both physical quadriceps endurance and musical appreciation of the naigrish form.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -173,7 +168,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Lower into a supported squat and hold for one three-bar cycle
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -181,7 +175,6 @@ NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Kazatsky squat: Squatting dance movement performed continuously to the ostinato naigrish melody
-NARRATION: Drill: Practice alternating weight on the balls of the feet while maintaining low elevation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -190,16 +183,13 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute single squat-and-rise pulses synchronized to the balalaika pulse
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic foot taps and knee lifts from a stable chair, marking each measure of the three-bar phrase without squatting. · For children: Play an endurance freeze game: children dance in a low crouch as long as the balalaika naigrish plays, freezing the instant the music pauses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic foot taps and knee lifts from a stable chair, marking each measure of the three-bar phrase without squatting. · For children: Play an endurance freeze game: children dance in a low crouch as long as the balalaika naigrish plays, freezing the instant the music pauses. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -210,18 +200,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Condition the legs for low-level Kazatsky movements.
+NARRATION: You can now: the building the dance of Kamarinskaya.
 NARRATION: Mikhail Glinka composed the landmark 1848 orchestral score.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Sustain continuous squatting movement through multiple naigrish repetitions · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kamarinskaya · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Sustain continuous squatting movement through multiple naigrish repetitions.
-NARRATION: Level: Level 3: Moto Perpetuo Endurance. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kamarinskaya.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: An exacting Russian folk dance master and musical scholar who emphasizes both physical quadriceps endurance and musical appreciation of the naigrish form.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -241,7 +231,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Perform continuous low-level squats across 4 consecutive melody loops
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -249,7 +238,6 @@ NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Kazatsky squat: Squatting dance movement performed continuously to the ostinato naigrish melody
-NARRATION: Drill: Introduce directional travel during repeated three-bar cycles
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -258,16 +246,13 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Endure 12 full repetitions of the ostinato tune without breaking rhythm
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic foot taps and knee lifts from a stable chair, marking each measure of the three-bar phrase without squatting. · For children: Play an endurance freeze game: children dance in a low crouch as long as the balalaika naigrish plays, freezing the instant the music pauses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic foot taps and knee lifts from a stable chair, marking each measure of the three-bar phrase without squatting. · For children: Play an endurance freeze game: children dance in a low crouch as long as the balalaika naigrish plays, freezing the instant the music pauses. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -278,7 +263,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Sustain continuous squatting movement through multiple naigrish repetitions.
+NARRATION: You can now: the dancing it fully of Kamarinskaya.
 NARRATION: Kamarinskaya is classified as a subclass of the Russian plyaska.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

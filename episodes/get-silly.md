@@ -1,6 +1,6 @@
 # Get Silly — episode pack
 
-*Status: draft · built 2026-12-21 · judge 7.95 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 7.95 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; two or more connections; teaching steps written out
 
@@ -87,11 +87,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the snap music rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Get Silly · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the snap music rhythm.
-NARRATION: Level: Basics. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Get Silly.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: An energetic hip-hop historian with a focus on the late 2000s Atlanta scene.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -111,7 +111,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Identify the snap on the 2 and 4 counts
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -119,7 +118,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Bounce in place to the minimalist beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -136,9 +134,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Overly rigid or formal movements that contradict the 'silly' theme.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on rhythmic finger snapping and upper body swaying while seated. · For children: A 'freeze dance' style where children 'get silly' until the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on rhythmic finger snapping and upper body swaying while seated. · For children: A 'freeze dance' style where children 'get silly' until the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -148,7 +144,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the snap music rhythm.
+NARRATION: You can now: the first steps of Get Silly.
 NARRATION: The dance is performed as a social expression of the snap music culture.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -203,9 +199,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Overly rigid or formal movements that contradict the 'silly' theme.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on rhythmic finger snapping and upper body swaying while seated. · For children: A 'freeze dance' style where children 'get silly' until the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on rhythmic finger snapping and upper body swaying while seated. · For children: A 'freeze dance' style where children 'get silly' until the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -270,9 +264,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Overly rigid or formal movements that contradict the 'silly' theme.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on rhythmic finger snapping and upper body swaying while seated. · For children: A 'freeze dance' style where children 'get silly' until the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on rhythmic finger snapping and upper body swaying while seated. · For children: A 'freeze dance' style where children 'get silly' until the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).

@@ -2,7 +2,7 @@
  "slug": "letsina",
  "name": "Letsina",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-11-28T18:14:17Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -188,17 +188,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Join hands with neighbors in a circle or line",
-     "Identify the 7/8 rhythm (3+2+2 or 2+2+3)",
-     "Count it: count the 7/8 bar out loud, then in pairs of bars.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -220,16 +218,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Establish the formation",
-   "level": "1",
+   "goal": "the first steps of Letsina",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Establish the formation.",
-      "Level: 1. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Letsina.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A knowledgeable elder from a Pontic cultural association who emphasizes community and history."
      ],
      "on_screen": [
@@ -272,26 +270,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Join hands with neighbors in a circle or line",
-      "Step 2: Identify the 7/8 rhythm (3+2+2 or 2+2+3)",
-      "Drill: Forming a stable circle"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the 7/8 bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Practicing the hand-by-hand grip"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -325,14 +320,10 @@
       "Breaking the hand-by-hand connection with the group."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the hand-by-hand grip while seated, swaying the upper body and arms to the 7/8 rhythm. · For children: The 'Unbreakable Chain'—children try to keep the circle intact while moving to the music."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the hand-by-hand grip while seated, swaying the upper body and arms to the 7/8 rhythm.",
-      "For children: The 'Unbreakable Chain'—children try to keep the circle intact while moving to the music."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -354,7 +345,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Establish the formation.",
+      "You can now: the first steps of Letsina.",
       "As a folk dance, it serves as a communal celebration and a marker of regional identity for those from the Kars Province.",
       "Next: Chapter 2."
      ],
@@ -369,16 +360,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Internalize the rhythm",
-   "level": "2",
+   "goal": "the building the dance of Letsina",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Internalize the rhythm.",
-      "Level: 2. Difficulty of the dance overall: beginner.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Letsina.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
       "Your instructor: A knowledgeable elder from a Pontic cultural association who emphasizes community and history."
      ],
      "on_screen": [
@@ -421,26 +412,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Join hands with neighbors in a circle or line",
-      "Step 2: Identify the 7/8 rhythm (3+2+2 or 2+2+3)",
-      "Drill: Clapping the 7/8 meter"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the 7/8 bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Walking in place to the 7/8 pulse"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -474,14 +462,10 @@
       "Breaking the hand-by-hand connection with the group."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the hand-by-hand grip while seated, swaying the upper body and arms to the 7/8 rhythm. · For children: The 'Unbreakable Chain'—children try to keep the circle intact while moving to the music."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the hand-by-hand grip while seated, swaying the upper body and arms to the 7/8 rhythm.",
-      "For children: The 'Unbreakable Chain'—children try to keep the circle intact while moving to the music."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -503,7 +487,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Internalize the rhythm.",
+      "You can now: the building the dance of Letsina.",
       "The source does not name specific individuals, attributing the dance's survival to the collective Pontian refugee community.",
       "Next: Chapter 3."
      ],
@@ -518,16 +502,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Group synchronization",
-   "level": "3",
+   "goal": "the dancing it fully of Letsina",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Group synchronization.",
-      "Level: 3. Difficulty of the dance overall: beginner.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Letsina.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
       "Your instructor: A knowledgeable elder from a Pontic cultural association who emphasizes community and history."
      ],
      "on_screen": [
@@ -570,26 +554,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Join hands with neighbors in a circle or line",
-      "Step 2: Identify the 7/8 rhythm (3+2+2 or 2+2+3)",
-      "Drill: Moving the circle as one unit"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the 7/8 bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Maintaining the grip during directional changes"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -623,14 +604,10 @@
       "Breaking the hand-by-hand connection with the group."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the hand-by-hand grip while seated, swaying the upper body and arms to the 7/8 rhythm. · For children: The 'Unbreakable Chain'—children try to keep the circle intact while moving to the music."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the hand-by-hand grip while seated, swaying the upper body and arms to the 7/8 rhythm.",
-      "For children: The 'Unbreakable Chain'—children try to keep the circle intact while moving to the music."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -652,7 +629,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Group synchronization.",
+      "You can now: the dancing it fully of Letsina.",
       "It belongs to the family of Pontic Greek folk dances, sharing characteristics with other circle dances from the Black Sea region.",
       "You know the dance. Go and dance it with people."
      ],
@@ -808,6 +785,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "5212d255e0f2a182476c9f7e67a47f6cd5634f1c9d98d76b7d1fe3df521cfd8e",
+ "input_fingerprint": "9a55554828b92ea6eef889ffc39cd47d4a6e0a4598c864a41eab40ef1412c60e",
  "hero_checked": "pass"
 }

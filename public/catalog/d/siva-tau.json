@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "siva-tau",
  "name": "Siva Tau",
- "state": "teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "WS"
@@ -107,15 +107,36 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-06T18:44:04Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "ReDVK4yUW7g",
+    "title": "Pro Volleyballers learn the Siva Tau",
+    "channel": "Kam Family",
+    "level": "advanced",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "clxgk5A6hKA",
+    "title": "How To: Siva Tau with Mr Lavalava Vito Mcdenda",
+    "channel": "TheCoconetTV",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "XI8eRoWTpwU",
+    "title": "How to Siva Tau like the Toa Samoa",
+    "channel": "TheCoconetTV",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "siva-samoa",
    "hula",
@@ -133,6 +154,12 @@
    "notable_figures": "No specific individuals are named as creators or prominent performers of the Siva Tau in the sources.",
    "regional_variants": "A more aggressive version of the Siva Tau was used by the Manu Samoa team during the 2007 Rugby World Cup but was later dropped in favor of the original. The Toa Samoa rugby league team performs a version similar to the 2007 Manu Samoa variant but with final lines closer to the original Siva Tau.",
    "lineage": "The Siva Tau is part of the Polynesian war dance tradition, related to other Pacific dances such as the New Zealand haka, the Fijian cibi, and the Tongan kailao. It evolved from traditional Samoan war dances and replaced the Maulu'ulu Moa as the national team's pre-match ritual."
+  },
+  "teaching": {
+   "rhythm": "Energetic and forceful vocal chant with rhythmic knee strikes",
+   "formation": "Group standing formation facing opponents",
+   "level_notes": "Technique details such as footwork counts and arm positions are not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -271,6 +298,28 @@
    ],
    "sound_description": "The Siva Tau features a powerful, rhythmic vocal chant performed by multiple voices in unison, punctuated by sharp knee strikes and vigorous arm gestures that mimic spear handling, creating an atmosphere of martial intensity."
   },
+  "movement_profile": {
+   "posture": "Upright and strong, facing opponents directly",
+   "footwork": "not described in sources",
+   "arms_and_hands": "Mimic spear handling, striking knees rhythmically",
+   "hips_and_torso": "Engaged and stable to support vigorous gestures",
+   "formation_and_space": "Performed in a group standing formation facing opponents",
+   "partnering": "None; performed as a group without partnering",
+   "tempo_feel": "Energetic, forceful, and aggressive",
+   "signature_moves": [
+    {
+     "name": "Spear mimic",
+     "description": "Arm gestures mimicking the handling and thrusting of a spear"
+    },
+    {
+     "name": "Knee strikes",
+     "description": "Rhythmic striking of knees with hands to emphasize the chant"
+    }
+   ],
+   "levels_and_jumps": "None described",
+   "difficulty": "Beginner to intermediate",
+   "what_to_avoid": "Avoid disrespecting the cultural significance by performing without understanding Avoid unsafe vigorous movements without proper warm-up"
+  },
   "episode_brief": {
    "title_hook": "Siva Tau: Samoa's Fierce War Dance Challenge",
    "logline": "Explore how the Siva Tau war dance embodies Samoan pride and strength before rugby matches.",
@@ -291,6 +340,7 @@
     "Team formation",
     "Intense facial expressions"
    ],
+   "instructor_persona": "A Samoan rugby player experienced in performing the Siva Tau, emphasizing cultural pride and technique",
    "music_cue": "Start with the opening chant and rhythmic knee strikes to set tempo"
   },
   "connections": [
@@ -313,6 +363,10 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "footage": [
    {
     "title": "File:Siva Tau.webm",
@@ -340,8 +394,8 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
-  "of": 6,
+  "have": 14,
+  "of": 15,
   "missing": [
    {
     "key": "sound",
@@ -353,18 +407,405 @@
    "rhythm": "lesson",
    "lesson_plan": "lesson",
    "study_video": "lesson"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "ReDVK4yUW7g",
+   "url": "https://www.youtube.com/watch?v=ReDVK4yUW7g",
+   "title": "Pro Volleyballers learn the Siva Tau",
+   "channel": "Kam Family",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "chant-based",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces the lesson with two learners outdoors."
+    },
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "breakdown",
+     "note": "Breaking down the initial claps and chants."
+    },
+    {
+     "t": "0:37",
+     "seconds": 37,
+     "segment": "breakdown",
+     "note": "Teaching the next section with crouching and arm movements."
+    },
+    {
+     "t": "0:57",
+     "seconds": 57,
+     "segment": "breakdown",
+     "note": "Teaching the knee lift portion of the chant."
+    },
+    {
+     "t": "2:18",
+     "seconds": 138,
+     "segment": "music_practice",
+     "note": "Practicing the full routine with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Patia clap sequence",
+     "counts": "chant-based",
+     "description": "Clapping sequence with rhythmic chants."
+    },
+    {
+     "name": "Knee lift and strike",
+     "counts": "chant-based",
+     "description": "Crouching and lifting alternate knees with arm punches."
+    }
+   ],
+   "cues": [
+    "Patia",
+    "Lua pati",
+    "Le manu"
+   ],
+   "teacher_style": "The teacher breaks down the war dance step-by-step outdoors, combining clear verbal instructions with humorous encouragement. He demonstrates the routine alongside two learners and incorporates repetition to help them grasp the timing.",
+   "distinctive_method": "Teaching a cultural war challenge outdoors in an informal, humorous setting with complete beginners.",
+   "what_works": [
+    "Breaking the chant into smaller verbal and physical sections",
+    "Practicing slowly before adding music"
+   ],
+   "what_hinders": [
+    "Language barrier with the foreign words"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates hand clapping gestures while speaking to learners in an outdoor setting.",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot placement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 57,
+     "end_s": 75,
+     "topic": "movement",
+     "observation": "Teacher demonstrates knee raises and fist punches while chanting.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "XI8eRoWTpwU",
+   "url": "https://www.youtube.com/watch?v=XI8eRoWTpwU",
+   "title": "How to Siva Tau like the Toa Samoa",
+   "channel": "TheCoconetTV",
+   "analysed_on": "2026-12-05",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title screen and clips of Siva Tau performance"
+    },
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "context",
+     "note": "Introduction of Aliʻi Lauitiʻi and the mini Toa's"
+    },
+    {
+     "t": "0:36",
+     "seconds": 36,
+     "segment": "breakdown",
+     "note": "Explanation of the huddle and first part of the chant"
+    },
+    {
+     "t": "0:58",
+     "seconds": 58,
+     "segment": "breakdown",
+     "note": "Second part of the chant explained"
+    },
+    {
+     "t": "1:11",
+     "seconds": 71,
+     "segment": "breakdown",
+     "note": "Third part of the chant explained"
+    },
+    {
+     "t": "1:36",
+     "seconds": 96,
+     "segment": "breakdown",
+     "note": "Fourth part of the chant explained"
+    },
+    {
+     "t": "1:53",
+     "seconds": 113,
+     "segment": "breakdown",
+     "note": "Fifth part of the chant explained"
+    },
+    {
+     "t": "2:13",
+     "seconds": 133,
+     "segment": "breakdown",
+     "note": "Sixth part of the chant explained"
+    },
+    {
+     "t": "2:32",
+     "seconds": 152,
+     "segment": "breakdown",
+     "note": "Seventh part of the chant explained"
+    },
+    {
+     "t": "2:55",
+     "seconds": 175,
+     "segment": "breakdown",
+     "note": "Eighth part of the chant explained"
+    },
+    {
+     "t": "3:13",
+     "seconds": 193,
+     "segment": "follow_along",
+     "note": "Full practice with the boys on the field"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Siva Tau war challenge",
+     "counts": "uncounted call and response",
+     "description": "Traditional Samoan pre-match war challenge involving forceful chants and military gestures"
+    }
+   ],
+   "cues": [
+    "Samoa!",
+    "Aua!",
+    "Isa!",
+    "Toa!"
+   ],
+   "teacher_style": "The teacher introduces sections by explaining the Samoan phrasing and their English translations. He guides a group of young boys through the war challenge with clear call-and-response practice.",
+   "distinctive_method": "Breaking down a traditional cultural war challenge line-by-line with translations before performing it with youth.",
+   "what_works": [
+    "Translating each line of the chant into English gives clear meaning to the performance."
+   ],
+   "what_hinders": [
+    "Lack of detailed footwork counts or slow-motion breakdowns of physical gestures."
+   ],
+   "evidence": [
+    {
+     "start_s": 20,
+     "end_s": 30,
+     "topic": "teaching",
+     "observation": "Teacher stands with children in formation on a rugby field, speaking directly to camera.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact teaching progression",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "clxgk5A6hKA",
+   "url": "https://www.youtube.com/watch?v=clxgk5A6hKA",
+   "title": "How To: Siva Tau with Mr Lavalava Vito Mcdenda",
+   "channel": "TheCoconetTV",
+   "analysed_on": "2026-12-04",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Match footage introduction"
+    },
+    {
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "full_demo",
+     "note": "Full demonstration of Siva Tau"
+    },
+    {
+     "t": "1:03",
+     "seconds": 63,
+     "segment": "breakdown",
+     "note": "Breakdown of the first part"
+    },
+    {
+     "t": "1:41",
+     "seconds": 101,
+     "segment": "breakdown",
+     "note": "Breakdown of the second part"
+    },
+    {
+     "t": "2:34",
+     "seconds": 154,
+     "segment": "breakdown",
+     "note": "Breakdown of the third part"
+    },
+    {
+     "t": "3:01",
+     "seconds": 181,
+     "segment": "breakdown",
+     "note": "Breakdown of the final part"
+    },
+    {
+     "t": "3:45",
+     "seconds": 225,
+     "segment": "music_practice",
+     "note": "Group performance on the rugby field"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Call out and thigh slap",
+     "counts": "1-2-3-4",
+     "description": "Call out strongly and perform four thigh slaps"
+    }
+   ],
+   "cues": [
+    "Call out strongly to your boys",
+    "Count four times slap",
+    "Show your muscles, eyeball your foe"
+   ],
+   "images": [
+    "These forearms are your shields"
+   ],
+   "teacher_style": "The teacher demonstrates movements outdoors while speaking directly to the camera and breaking down sections step by step. He emphasizes powerful expression, posture, and vocal projection.",
+   "distinctive_method": "Breaking down a traditional war challenge phrase by phrase with focus on vocal projection and intimidation expression.",
+   "what_works": [
+    "Clear segment breakdowns with repeat demonstrations"
+   ],
+   "what_hinders": [
+    "Language barrier in translating lyrics"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "Rugby team walking onto the field and performing the Siva Tau in formation",
+     "viewpoint": "front",
+     "cannot_infer": "exact footwork details due to wide angle",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 30,
+     "end_s": 36,
+     "topic": "teaching",
+     "observation": "Teacher introduces himself outdoors wearing traditional attire",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 104,
+     "end_s": 117,
+     "topic": "teaching",
+     "observation": "Teacher explains the opening call and demonstrates with group",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 130,
+     "end_s": 137,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates thigh slaps and leg lift",
+     "viewpoint": "front",
+     "cannot_infer": "weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 345,
+     "end_s": 375,
+     "topic": "movement",
+     "observation": "Group practicing the routine together on a rugby field",
+     "viewpoint": "front",
+     "cannot_infer": "exact synchronization details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "kUuaJ9fFDX0",
+   "url": "https://www.youtube.com/watch?v=kUuaJ9fFDX0",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "outdoor rugby stadium on grass, daytime, public match event",
+    "dancers": "groups of male athletes, roughly 15-20 per team",
+    "formation_and_space": "groups facing each other in parallel lines across the field",
+    "posture": "upright torso with knees bent, wide stance, low centre of gravity",
+    "footwork": "stamping, stepping forward, and squatting down onto knees or half-knees",
+    "arms_and_hands": "fists clenched, arms thrusting forward and upward, slapping thighs or chest",
+    "hips_and_torso": "forward leans, chest puffing out, forceful torso thrusts",
+    "partnering": "none",
+    "levels_jumps_turns": "upright standing and kneeling on the turf, alternating levels",
+    "costume_and_props": "athletic jerseys, shorts, and socks in team colours (blue and red)",
+    "cannot_infer": "exact footwork details obscured by wide camera angles and rapid cuts",
+    "music_heard": {
+     "instruments": [],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 12,
+      "end_s": 16,
+      "what": "dancers rise from kneeling, beat chests, and shout in unison"
+     },
+     {
+      "start_s": 44,
+      "end_s": 48,
+      "what": "dancers march forward in a line while pumping fists and roaring"
+     },
+     {
+      "start_s": 194,
+      "end_s": 208,
+      "what": "leader steps forward shouting aggressively while teammates crouch and slap thighs"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 4,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/siva-tau.json"
  },
- "fingerprint": "151cf87993a4469b",
- "updated": "2026-12-22"
+ "fingerprint": "c755aa11bb01bf53",
+ "updated": "2026-12-23"
 }

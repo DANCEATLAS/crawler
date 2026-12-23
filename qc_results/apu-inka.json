@@ -1,6 +1,6 @@
 {
  "slug": "apu-inka",
- "qc_at": "2026-11-21T19:19:46Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['deity']"
+   "detail": "sacred=False cues=['deity'] read=None"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "review",
   "notes": "The profile is factually accurate based on the provided evidence but lacks any descriptive content regarding the dance itself (movement, music, or costume). It serves as a historical record rather than a dance guide. It requires further research into the actual performance practice to be useful."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": null,
  "reasons": [
   "profile_long_len",
   "sections_filled",

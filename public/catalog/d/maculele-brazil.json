@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "maculele-brazil",
  "name": "Maculelê",
- "state": "story_ready_teaching_withheld",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "maculele",
  "countries": [
@@ -110,16 +110,21 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "same_dance",
-   "with": "maculele"
-  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-12-21T21:10:04Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "vdexZYQjyek",
+    "title": "COMO DANÇAR O MACULELÊ - CAPOEIRA NA ESCOLA - Minuto Educação #208",
+    "channel": "Planneta Educação",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "capoeira",
    "frevo"
@@ -135,6 +140,18 @@
    "notable_figures": "Mestre Popó do Maculelê (Paulino Aluísio de Andrade) is the foremost historical figure, credited with reviving the dance in 1943 and founding the Conjunto de Maculelê de Santo Amaro. His early teachers included freed ex-slaves João Oléa, Tia Jô, and Zé do Brinquinho. In 1963, researcher Emília Biancardi introduced Maculelê to wider theatrical audiences through her ensemble Viva Bahia, which influenced capoeira mestres Bimba, Pastinha, and Canjiquinha to adopt the dance.",
    "regional_variants": "Originating in Santo Amaro da Purificação in the Recôncavo Baiano, Maculelê spread throughout Bahia and across Brazil via capoeira academies. A living community variant is maintained in the quilombola community of Monte Alegre in Cachoeiro de Itapemirim, Espírito Santo, where it has been transmitted across generations to preserve ancestral heritage.",
    "lineage": "Maculelê shares choreographic motifs with other regional stick dances of Brazil, such as Bate-pau in Mato Grosso, Moçambique in São Paulo, Cana-verde in Rio de Janeiro, Tudundun in Pará, and Frevo in Pernambuco. Its modern practice is deeply intertwined with capoeira regional and capoeira angola lineages worldwide."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Stand in the roda facing your partner holding a grima stick in each hand.",
+    "Beat 1: strike your own two sticks together in front of your torso while shifting weight.",
+    "Beat 2: strike your own two sticks together while lowering or swaying the body.",
+    "Beat 3: strike your own two sticks together preparing an athletic or lunging posture.",
+    "Beat 4: step forward and strike your right-hand stick against your partner's right-hand stick."
+   ],
+   "rhythm": "4/4 meter with personal stick clicks on beats 1, 2, 3 and partner cross-strike on beat 4",
+   "formation": "Circular roda with lead atabaque drums positioned at the entrance; paired dancers in the center",
+   "level_notes": "Beginners dance with wooden grima sticks; only advanced, experienced practitioners use steel machetes due to danger."
   },
   "claims": [
    {
@@ -232,6 +249,28 @@
    "reference_recordings": [],
    "sound_description": "A driving rhythmic acoustic environment driven by a trio of atabaques—the low rum and rumpi holding a steady pulse while the high-pitched lê drum improvises syncopated flourishes. The soundscape is punctuated by the rhythmic wooden clacking of grima sticks from the perimeter circle and the sharp crack of sticks colliding in the center, underneath antiphonal vocal calls in Portuguese, African, and indigenous languages."
   },
+  "movement_profile": {
+   "posture": "Low athletic stance, agile, grounded, prepared for mock combat and spontaneous movement.",
+   "footwork": "Free athletic steps and lunges on beats 1, 2, and 3, closing distance or stepping forward on beat 4 for the partner strike.",
+   "arms_and_hands": "Each hand grips a grima stick (or facão), clapping own sticks together on beats 1-3 and extending the right hand on beat 4 to meet the opponent's stick.",
+   "hips_and_torso": "Dynamic, expressive swaying and dodging; agile torso movement matching the percussive meter.",
+   "formation_and_space": "Circular roda formation with two combatants occupying the center ring.",
+   "partnering": "Paired mock combat dialogue characterized by mutual defense, evasion, and synchronized stick contact.",
+   "tempo_feel": "Urgent, driving, and syncopated.",
+   "signature_moves": [
+    {
+     "name": "Quarto tempo clash",
+     "description": "Striking own sticks on the first three counts and clashing right-hand stick against the partner's stick on the fourth count."
+    },
+    {
+     "name": "Facão spark clash",
+     "description": "Striking large plantation machetes together on the fourth beat to generate visible sparks."
+    }
+   ],
+   "levels_and_jumps": "Alternates between upright posture, low crouching, striking the floor with sticks, and athletic evasions.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Never introduce metal machetes or facões to novices; avoid miscalculating trajectory on beat four to prevent hand injuries."
+  },
   "episode_brief": {
    "title_hook": "Sparks in the Roda",
    "logline": "From the sugarcane fields of Bahia to global capoeira circles, dancers duel with wooden grimas and sparking blades to the heartbeat of the atabaque.",
@@ -243,12 +282,42 @@
     "Break down the fundamental four-count cycle: self-strike, self-strike, self-strike, partner strike.",
     "Showcase Viva Bahia's 1963 theatrical expansion and its permanent adoption by master capoeiristas across the globe."
    ],
+   "lesson_ladder": [
+    {
+     "level": "Level 1: Circle Pulse",
+     "goal": "Master the perimeter stick rhythm and chorus call-and-response",
+     "drills": [
+      "Hold two grimas and clap them together in steady 4/4 meter while swaying weight",
+      "Echo choral responses while maintaining the continuous stick-clack pulse",
+      "Practice safety grip with sticks measuring 50-60 cm"
+     ]
+    },
+    {
+     "level": "Level 2: The Four-Count Dialogue",
+     "goal": "Execute the self-to-partner strike sequence inside the circle",
+     "drills": [
+      "Count aloud 1-2-3-4, clapping own sticks on 1, 2, 3 and freezing right stick forward on 4",
+      "Pair drill: stand stationary and make right-to-right contact cleanly on beat 4",
+      "Incorporate lateral footwork shifts on counts 1 to 3 before striking on count 4"
+     ]
+    },
+    {
+     "level": "Level 3: Athletic Roda Play",
+     "goal": "Introduce dynamic floor touches, spins, and expressive combat improvisation",
+     "drills": [
+      "Touch one stick to the ground on count 2 before recovering for count 4 contact",
+      "Execute half-turn pivots between beats 1 and 3 while keeping eye contact",
+      "Simulate full mock combat flow in the center of the roda without breaking tempo"
+     ]
+    }
+   ],
    "visual_motifs": [
     "Sparks leaping from steel facões in the dark",
     "Sisal grass skirts rustling to drum strikes",
     "Hardwood grimas meeting squarely at eye level",
     "Three graduated atabaque hand drums standing at the circle opening"
    ],
+   "instructor_persona": "An experienced Bahian capoeira and Maculelê mestre, commanding yet playful, emphasizing timing, ancestral pride, and physical discipline.",
    "music_cue": "A driving three-atabaque battery laying down the Maculelê groove with call-and-response chorus in Portuguese."
   },
   "connections": [
@@ -276,27 +345,179 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the 4-count rhythm seated in a chair: strike own sticks together on counts 1, 2, and 3, and extend right stick gently to touch the partner's stick on count 4.",
+    "standing_version": "Stationary standing stance without rapid level drops, stepping gently forward with the right foot only on count 4.",
+    "tempo_and_range": "Moderate tempo; keep stick trajectories between chest and waist height.",
+    "counts": "Counts 1-2-3 (self-strike), count 4 (partner cross-strike).",
+    "avoid": [
+     "Rapid knee squats",
+     "Floor stick strikes",
+     "Machetes or heavy metal props",
+     "Jumping evasions"
+    ]
+   },
+   "children": {
+    "game_version": "Circle rhythm game where children sing the chorus, count '1, 2, 3, CLASH!', and practice tag-team entries into the center roda.",
+    "duration_minutes": "20",
+    "counts": "1-2-3-4 with audible vocal counting on beat 4.",
+    "avoid": [
+     "Facões or blades of any kind",
+     "Wild unchecked stick swings",
+     "Strikes aimed near fingers or heads"
+    ]
+   },
+   "derived": true
+  },
   "researched_at": "2026-12-20T16:19:34Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 15,
+  "of": 15,
   "via": {
    "study_video": "lesson"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Maculelê): the story is told, the dance is not taught under any of its entries.",
+ "lessons": [
+  {
+   "youtube_id": "vdexZYQjyek",
+   "url": "https://www.youtube.com/watch?v=vdexZYQjyek",
+   "title": "COMO DANÇAR O MACULELÊ - CAPOEIRA NA ESCOLA - Minuto Educação #208",
+   "channel": "Planneta Educação",
+   "analysed_on": "2026-12-22",
+   "level": "beginner",
+   "language": "Portuguese",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the topic of Maculelê"
+    },
+    {
+     "t": "0:19",
+     "seconds": 19,
+     "segment": "breakdown",
+     "note": "Breaking down the base footwork without sticks"
+    },
+    {
+     "t": "0:59",
+     "seconds": 59,
+     "segment": "breakdown",
+     "note": "Introducing the wooden sticks (grimas/esgrima) and basic strike"
+    },
+    {
+     "t": "1:50",
+     "seconds": 110,
+     "segment": "breakdown",
+     "note": "Practicing the step combining footwork and strikes"
+    },
+    {
+     "t": "2:12",
+     "seconds": 132,
+     "segment": "breakdown",
+     "note": "Teaching lateral strikes"
+    },
+    {
+     "t": "2:31",
+     "seconds": 151,
+     "segment": "breakdown",
+     "note": "Adding turns while striking"
+    },
+    {
+     "t": "3:06",
+     "seconds": 186,
+     "segment": "follow_along",
+     "note": "Putting steps together in a continuous sequence"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Passo base com os pés",
+     "counts": "1-2-3",
+     "description": "Stepping back with the left foot and shifting weight forward and back."
+    },
+    {
+     "name": "Batida básica com bastões",
+     "counts": "1-2",
+     "description": "Striking sticks from low to high while stepping."
+    },
+    {
+     "name": "Batida lateral",
+     "counts": "1-2",
+     "description": "Striking sticks horizontally to the side."
+    },
+    {
+     "name": "Giro",
+     "counts": "1-2",
+     "description": "Turning in the direction of the arm that is on top."
+    }
+   ],
+   "cues": [
+    "Perna esquerda para trás",
+    "Vamos lá",
+    "Mais um",
+    "Bate embaixo para cima"
+   ],
+   "teacher_style": "The teacher breaks down steps slowly, combining footwork with stick movements before adding speed. She encourages expression and explains the rhythm step-by-step in front of a chalkboard.",
+   "distinctive_method": "Breaking down the rhythm and footwork entirely without props first, before introducing the wooden sticks.",
+   "what_works": [
+    "Isolating footwork before adding the sticks",
+    "Counting out loud during demonstrations"
+   ],
+   "what_hinders": [
+    "Only front angle is shown"
+   ],
+   "evidence": [
+    {
+     "start_s": 28,
+     "end_s": 33,
+     "topic": "movement",
+     "observation": "Teacher steps back with her left foot and shifts weight back and forth in place.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution on the floor",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 120,
+     "end_s": 125,
+     "topic": "movement",
+     "observation": "Teacher holds sticks and practices hitting them together in alternating high and low positions.",
+     "viewpoint": "front",
+     "cannot_infer": "force of impact between sticks",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 244,
+     "end_s": 248,
+     "topic": "movement",
+     "observation": "Teacher performs a full turn while holding sticks crossed.",
+     "viewpoint": "front",
+     "cannot_infer": "spotting technique used during the turn",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
   "gaps": 4,
-  "runtime_min": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/maculele-brazil.json"
  },
- "fingerprint": "1d073e3c192aa909",
- "updated": "2026-12-22"
+ "fingerprint": "15a57789866fe480",
+ "updated": "2026-12-23"
 }

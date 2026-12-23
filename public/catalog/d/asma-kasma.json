@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "asma-kasma",
  "name": "Asma kasma",
- "state": "teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AZ"
@@ -122,9 +122,7 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "related_slugs": [
    "abay",
    "mirzayi"
@@ -140,6 +138,12 @@
    "notable_figures": "Twentieth-century Azerbaijani artists such as Alibaba Abdullayev, Amina Dilbazi, and Rosa Jalilova helped preserve and stage traditional folk dance repertoires.",
    "regional_variants": "Rooted in Azerbaijani folk traditions across the Republic of Azerbaijan and Iranian Azerbaijan.",
    "lineage": "Part of the ancient ceremonial and wedding dance category of Azerbaijan, closely related to other processional wedding dances like Vagzali."
+  },
+  "teaching": {
+   "rhythm": "not described in sources",
+   "formation": "Women dancing alongside or opposite the bride in a wedding procession",
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -273,6 +277,24 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Women dancing alongside and opposite the bride during the wedding procession",
+   "partnering": "not described in sources",
+   "tempo_feel": "slow and slightly exaggerated",
+   "signature_moves": [
+    {
+     "name": "Bridal procession jumps",
+     "description": "Several jumps performed during the slow wedding procession"
+    }
+   ],
+   "levels_and_jumps": "features several jumps",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "Escorting the Bride: The Ancient Steps of Asma Kasma",
    "logline": "Explore Asma Kasma, one of Azerbaijan's oldest wedding dances featuring slow, exaggerated movements and jumps.",
@@ -288,6 +310,7 @@
     "Traditional Azerbaijani clothing",
     "Dancers moving alongside a bride"
    ],
+   "instructor_persona": "A cultural historian specializing in Azerbaijani folk traditions",
    "music_cue": "Traditional Asma-Kasma wedding song"
   },
   "connections": [
@@ -305,34 +328,70 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "researched_at": "2026-11-29T19:33:49Z",
   "qc_score": 9.3
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 4,
-  "of": 6,
+  "have": 5,
+  "of": 15,
   "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 6,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/asma-kasma.json"
  },
- "fingerprint": "4cbf6c805a608541",
- "updated": "2026-12-22"
+ "fingerprint": "82f75f631f08eab4",
+ "updated": "2026-12-23"
 }

@@ -1,8 +1,8 @@
 # Jhum dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; signature moves; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; signature moves; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local Tripuri youth leader who emphasizes the connection between the dance and the survival of their agricultural heritage.
@@ -78,13 +78,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Gather in a mixed group of boys and girls
-NARRATION: Follow the rhythmic beat of the khamb (drum)
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: In the high hills of Tripura, the youth of the Tripuri tribe celebrate the ancient cycle of shifting cultivation through the high-energy Jhum dance.
@@ -92,11 +89,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the agricultural rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Jhum dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the agricultural rhythm.
-NARRATION: Level: Basics. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Jhum dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A local Tripuri youth leader who emphasizes the connection between the dance and the survival of their agricultural heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -116,19 +113,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Gather in a mixed group of boys and girls
-NARRATION: Step 2: Follow the rhythmic beat of the khamb (drum)
-NARRATION: Drill: Step in time with the basic khamb beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Maintain a tempo that gradually increases throughout the performance
-NARRATION: Step 4: Incorporate gestures that mimic the natural environment or agricultural actions
-NARRATION: Drill: Practice simple nature-mimicking hand gestures
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,9 +133,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on the mimetic hand gestures (mudras) and upper body swaying to the rhythm of the flute. · For children: A 'follow the leader' game where children mimic different animals or plants using the dance's mudras.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the mimetic hand gestures (mudras) and upper body swaying to the rhythm of the flute. · For children: A 'follow the leader' game where children mimic different animals or plants using the dance's mudras. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -153,7 +144,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the agricultural rhythm.
+NARRATION: You can now: the first steps of Jhum dance.
 NARRATION: The dance is performed during annual regional celebrations that revolve around the agricultural seasons, specifically sowing and harvesting.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -184,17 +175,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Gather in a mixed group of boys and girls
-NARRATION: Step 2: Follow the rhythmic beat of the khamb (drum)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Maintain a tempo that gradually increases throughout the performance
-NARRATION: Step 4: Incorporate gestures that mimic the natural environment or agricultural actions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -206,9 +195,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on the mimetic hand gestures (mudras) and upper body swaying to the rhythm of the flute. · For children: A 'follow the leader' game where children mimic different animals or plants using the dance's mudras.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the mimetic hand gestures (mudras) and upper body swaying to the rhythm of the flute. · For children: A 'follow the leader' game where children mimic different animals or plants using the dance's mudras. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -250,11 +237,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Maintain a tempo that gradually increases throughout the performance
-NARRATION: Step 2: Incorporate gestures that mimic the natural environment or agricultural actions
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
@@ -271,9 +257,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on the mimetic hand gestures (mudras) and upper body swaying to the rhythm of the flute. · For children: A 'follow the leader' game where children mimic different animals or plants using the dance's mudras.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the mimetic hand gestures (mudras) and upper body swaying to the rhythm of the flute. · For children: A 'follow the leader' game where children mimic different animals or plants using the dance's mudras. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

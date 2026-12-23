@@ -1,6 +1,6 @@
 {
  "slug": "kilic-kalkan",
- "qc_at": "2026-11-03T18:20:48Z",
+ "qc_at": "2026-12-23T03:52:03Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=[]"
+   "detail": "sacred=False cues=[] read=None"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "The profile is highly accurate based on the provided evidence. While it lacks technical teaching details, this is correctly attributed to the source material. The description is respectful and avoids exoticism. It is a solid, factual entry for a unique regional tradition."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": null,
  "reasons": [
   "citations",
   "sections_filled",

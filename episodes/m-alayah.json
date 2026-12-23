@@ -2,7 +2,7 @@
  "slug": "m-alayah",
  "name": "M'alayah",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-11-26T19:32:36Z",
  "qc_score": 9.6,
  "status": "draft",
@@ -191,17 +191,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Assume a stable stance with knees slightly bent",
-     "Isolate the pelvic region from the upper torso",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -223,16 +221,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Isolate the lower body",
-   "level": "Basics",
+   "goal": "the first steps of M'alayah",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Isolate the lower body.",
-      "Level: Basics. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of M'alayah.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A respected community elder or a seasoned wedding performer from the UAE."
      ],
      "on_screen": [
@@ -274,34 +272,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Assume a stable stance with knees slightly bent",
-      "Step 2: Isolate the pelvic region from the upper torso",
-      "Drill: Pelvic tilts to the beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Initiate a rapid vibration of the gluteal muscles",
-      "Step 4: Coordinate the hip oscillations with the percussive beat of the folk song",
-      "Drill: Slow hip sways"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -324,14 +320,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform hip isolations and gentle vibrations while seated in a firm chair. · For children: A 'freeze dance' where children must vibrate their hips when the music plays and stop when it hits a silent beat."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hip isolations and gentle vibrations while seated in a firm chair.",
-      "For children: A 'freeze dance' where children must vibrate their hips when the music plays and stop when it hits a silent beat."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -356,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Isolate the lower body.",
+      "You can now: the first steps of M'alayah.",
       "M'alayah is a celebratory art form.",
       "Next: Chapter 2."
      ],
@@ -371,16 +363,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Increase speed and vibration",
-   "level": "Intermediate",
+   "goal": "the building the dance of M'alayah",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Increase speed and vibration.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of M'alayah.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A respected community elder or a seasoned wedding performer from the UAE."
      ],
      "on_screen": [
@@ -422,28 +414,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Assume a stable stance with knees slightly bent",
-      "Step 2: Isolate the pelvic region from the upper torso",
-      "Drill: Rapid gluteal contractions"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Initiate a rapid vibration of the gluteal muscles",
-      "Step 4: Coordinate the hip oscillations with the percussive beat of the folk song",
-      "Hip Vibration: Rapid, rhythmic shaking of the hips and buttocks in time with folk music.",
-      "Drill: Sustaining the shimmy for 30 seconds"
+      "Hip Vibration: Rapid, rhythmic shaking of the hips and buttocks in time with folk music."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -474,14 +462,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform hip isolations and gentle vibrations while seated in a firm chair. · For children: A 'freeze dance' where children must vibrate their hips when the music plays and stop when it hits a silent beat."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hip isolations and gentle vibrations while seated in a firm chair.",
-      "For children: A 'freeze dance' where children must vibrate their hips when the music plays and stop when it hits a silent beat."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -506,7 +490,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Increase speed and vibration.",
+      "You can now: the building the dance of M'alayah.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -571,17 +555,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Initiate a rapid vibration of the gluteal muscles",
-      "Step 2: Coordinate the hip oscillations with the percussive beat of the folk song"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -619,14 +603,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform hip isolations and gentle vibrations while seated in a firm chair. · For children: A 'freeze dance' where children must vibrate their hips when the music plays and stop when it hits a silent beat."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hip isolations and gentle vibrations while seated in a firm chair.",
-      "For children: A 'freeze dance' where children must vibrate their hips when the music plays and stop when it hits a silent beat."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -800,6 +780,7 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "notable figures",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -809,6 +790,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b935fc990ed49c30791ab2a8d9b9c0cf5385e99f249d939ad818848859817586",
+ "input_fingerprint": "dea4dce127d89cf3622d834f4e874c34843b771efc615d5daf0dbd22eaae8f84",
  "hero_checked": "fail"
 }

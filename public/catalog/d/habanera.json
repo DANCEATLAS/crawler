@@ -45,7 +45,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Contradanza",
   "wikidata_qid": "Q835562",
   "unesco": false,
-  "hero_video_youtube_id": "1zsq3eGxDLM",
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -86,10 +85,9 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-08T17:21:56Z",
+   "verdict": "fail",
+   "checked_at": "2026-12-22T19:22:32Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -318,7 +316,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 11,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -334,6 +332,10 @@
     "label": "two or more signature moves"
    },
    {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
@@ -343,11 +345,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 3,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/habanera.json"
  },
- "fingerprint": "bb4fdc3a04a0b8e5",
- "updated": "2026-12-22"
+ "fingerprint": "4d1d2a8689c76eb6",
+ "updated": "2026-12-23"
 }

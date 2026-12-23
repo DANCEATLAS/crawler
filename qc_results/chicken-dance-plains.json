@@ -1,6 +1,6 @@
 {
  "slug": "chicken-dance-plains",
- "qc_at": "2026-11-13T18:17:19Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['ritual']"
+   "detail": "sacred=False cues=['ritual'] read=None"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "review",
   "notes": "The profile correctly identifies the Indigenous dance tradition but lacks any descriptive content regarding the actual movement, music, or performance. It is currently an encyclopedic entry about a bird rather than a dance profile. It must be distinguished from the unrelated European novelty 'Chicken Dance'."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": null,
  "reasons": [
   "sections_filled",
   "judge_score=6.7"

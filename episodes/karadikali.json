@@ -2,7 +2,7 @@
  "slug": "karadikali",
  "name": "Karadikali",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-14T15:59:24Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -190,17 +190,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Stepping to the rhythm as a bear in the courtyard",
-     "Enacting the final shooting sequence using a bow and arrow",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -222,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Understand the cultural context and character roles of bear and hunter.",
-   "level": "Level 1",
+   "goal": "the first steps of Karadikali",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Understand the cultural context and character roles of bear and hunter..",
-      "Level: Level 1. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Karadikali.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A Kerala cultural arts researcher with a focus on regional Onam folk traditions."
      ],
      "on_screen": [
@@ -274,26 +272,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stepping to the rhythm as a bear in the courtyard",
-      "Step 2: Enacting the final shooting sequence using a bow and arrow",
-      "Drill: Study the Onam festival background and regional presence in Kollam"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Identify the costume elements of the bear and the Sayippu hunter"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -353,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Understand the cultural context and character roles of bear and hunter..",
+      "You can now: the first steps of Karadikali.",
       "Karadikali is performed during the Onam festival.",
       "Next: Chapter 2."
      ],
@@ -368,16 +363,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Learn the basic courtyard movement and musical accompaniment.",
-   "level": "Level 2",
+   "goal": "the building the dance of Karadikali",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Learn the basic courtyard movement and musical accompaniment..",
-      "Level: Level 2. Difficulty of the dance overall: beginner.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Karadikali.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
       "Your instructor: A Kerala cultural arts researcher with a focus on regional Onam folk traditions."
      ],
      "on_screen": [
@@ -420,18 +415,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stepping to the rhythm as a bear in the courtyard",
-      "Step 2: Enacting the final shooting sequence using a bow and arrow",
-      "Drill: Listen to the instrumentation of kaimani, kanjira, and cymbals"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -439,8 +433,7 @@
      "duration_s": 150,
      "narration": [
       "Bear Rhythm Step: The bear steps to the rhythm of the music in the courtyard.",
-      "The Hunter's Shot: The hunter shoots the bear down using a bow and arrow or a wooden gun, causing the bear to 'die' in the courtyard.",
-      "Drill: Practice rhythmic stepping in an open courtyard setting"
+      "The Hunter's Shot: The hunter shoots the bear down using a bow and arrow or a wooden gun, causing the bear to 'die' in the courtyard."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -499,7 +492,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn the basic courtyard movement and musical accompaniment..",
+      "You can now: the building the dance of Karadikali.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -513,16 +506,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Recreate the narrative sequence of the hunt.",
-   "level": "Level 3",
+   "goal": "the dancing it fully of Karadikali",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Recreate the narrative sequence of the hunt..",
-      "Level: Level 3. Difficulty of the dance overall: beginner.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Karadikali.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
       "Your instructor: A Kerala cultural arts researcher with a focus on regional Onam folk traditions."
      ],
      "on_screen": [
@@ -565,18 +558,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stepping to the rhythm as a bear in the courtyard",
-      "Step 2: Enacting the final shooting sequence using a bow and arrow",
-      "Drill: Practice the interaction between bear movement and hunter aiming"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -584,8 +576,7 @@
      "duration_s": 150,
      "narration": [
       "Bear Rhythm Step: The bear steps to the rhythm of the music in the courtyard.",
-      "The Hunter's Shot: The hunter shoots the bear down using a bow and arrow or a wooden gun, causing the bear to 'die' in the courtyard.",
-      "Drill: Execute the final simulated takedown sequence"
+      "The Hunter's Shot: The hunter shoots the bear down using a bow and arrow or a wooden gun, causing the bear to 'die' in the courtyard."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -644,7 +635,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Recreate the narrative sequence of the hunt..",
+      "You can now: the dancing it fully of Karadikali.",
       "It is noted as a counterpart of Pulikali, the 'dance of the tigers'.",
       "You know the dance. Go and dance it with people."
      ],
@@ -825,6 +816,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "647769141c0eaa16336888c7b1e87173df312f0b975051c5ccd676220f29c206",
+ "input_fingerprint": "ca95ad30357d9eddc668f6fca2da964a032471d96d043bc3ef59c4b36b758e29",
  "hero_checked": "pass"
 }

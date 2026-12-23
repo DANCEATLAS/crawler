@@ -2,7 +2,7 @@
  "slug": "jaipongan-west-java",
  "name": "Jaipongan",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-17T16:31:58Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -185,17 +185,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Dynamic pencak silat martial stance with broad low base",
-     "Rhythmic hip isolation swaying matching drum tempo",
-     "Count it: count the Cyclic time cycles (gamelan structure) bar out loud, then in pairs of bars.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -217,16 +215,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the grounded stance and basic hip sway",
-   "level": "Beginner",
+   "goal": "the first steps of Jaipongan",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the grounded stance and basic hip sway.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Jaipongan.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: An energetic, deeply knowledgeable Sundanese dance master emphasizing rhythm, physical grounding, and expressive cultural pride."
      ],
      "on_screen": [
@@ -270,34 +268,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Dynamic pencak silat martial stance with broad low base",
-      "Step 2: Rhythmic hip isolation swaying matching drum tempo",
-      "Drill: Practice holding a low pencak silat stance with bent knees"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the Cyclic time cycles (gamelan structure) bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Sharp shoulder and head isolations on accent beats",
-      "Step 4: Improvised call-and-response footwork keyed to kendang cues",
-      "Drill: Isolate rhythmic hip sways side-to-side to kendang drum beats"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "count the Cyclic time cycles (gamelan structure) bar out loud, then in pairs of bars",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -347,7 +343,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the grounded stance and basic hip sway.",
+      "You can now: the first steps of Jaipongan.",
       "Performed widely at West Javanese weddings, social events, and cultural showcases.",
       "Next: Chapter 2."
      ],
@@ -362,16 +358,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Integrate shoulder isolations and arm gestures",
-   "level": "Intermediate",
+   "goal": "the building the dance of Jaipongan",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Integrate shoulder isolations and arm gestures.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Jaipongan.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: An energetic, deeply knowledgeable Sundanese dance master emphasizing rhythm, physical grounding, and expressive cultural pride."
      ],
      "on_screen": [
@@ -415,166 +411,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Dynamic pencak silat martial stance with broad low base",
-      "Step 2: Rhythmic hip isolation swaying matching drum tempo",
-      "Drill: Execute sharp shoulder drops on drum accent beats"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "count the Cyclic time cycles (gamelan structure) bar out loud, then in pairs of bars",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Sharp shoulder and head isolations on accent beats",
-      "Step 4: Improvised call-and-response footwork keyed to kendang cues",
-      "Pencak Silat Stance: Low grounded martial stance serving as a foundation for sudden sharp shifts.",
-      "Ketuk Tilu Hip Sway: Rhythmic, sensual hip movement derived from village festival dances.",
-      "Drill: Combine broad martial arm extensions with fluid torso shifts"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "count the Cyclic time cycles (gamelan structure) bar out loud, then in pairs of bars",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Avoid stiff, static torsos or overly rigid classical court postures lacking hip fluidity."
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction"
-     ],
-     "music": "silence",
-     "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: count the Cyclic time cycles (gamelan structure) bar out loud, then in pairs of bars.",
-      "Full tempo, the whole sequence, twice. Formation: Solo performance space, paired interaction, or open group floor coverage"
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Integrate shoulder isolations and arm gestures.",
-      "Gugum Gumbira (creator, choreographer, Jugala studio founder), Euis Komariah (vocalist and dancer), Idjah Hadidjah (vocalist on the internationally acclaimed album Tonggeret), Detty Kurnia, Yayah Ratnasari, and Dutch-Indonesian choreographer Gerard Mosterd.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "Perform interactive call-and-response with live drumming",
-   "level": "Advanced",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: Perform interactive call-and-response with live drumming.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic, deeply knowledgeable Sundanese dance master emphasizing rhythm, physical grounding, and expressive cultural pride."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Low, flexible martial-arts-influenced base with open chest and mobile spine",
-      "Expansive arm gestures adapted from martial arts blocks and sash handling",
-      "Pronounced hip swings, fluid spinal ripples, and fast shoulder isolations"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: count the Cyclic time cycles (gamelan structure) bar out loud, then in pairs of bars. The meter is Cyclic time cycles (gamelan structure).",
-      "Rhythm pattern: Syncopated polyphonic drum accents over cyclic gong intervals.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
+     "repetitions": 3,
      "needs": [
-      "tempo"
+      "teaching steps"
      ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Sharp shoulder and head isolations on accent beats",
-      "Step 2: Improvised call-and-response footwork keyed to kendang cues",
-      "Drill: Improvise rapid head and hip accents reacting directly to kendang cues"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "count the Cyclic time cycles (gamelan structure) bar out loud, then in pairs of bars",
-     "repetitions": 3
     },
     {
      "code": "step_b",
@@ -640,7 +487,151 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform interactive call-and-response with live drumming.",
+      "You can now: the building the dance of Jaipongan.",
+      "Gugum Gumbira (creator, choreographer, Jugala studio founder), Euis Komariah (vocalist and dancer), Idjah Hadidjah (vocalist on the internationally acclaimed album Tonggeret), Detty Kurnia, Yayah Ratnasari, and Dutch-Indonesian choreographer Gerard Mosterd.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Jaipongan",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Jaipongan.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic, deeply knowledgeable Sundanese dance master emphasizing rhythm, physical grounding, and expressive cultural pride."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low, flexible martial-arts-influenced base with open chest and mobile spine",
+      "Expansive arm gestures adapted from martial arts blocks and sash handling",
+      "Pronounced hip swings, fluid spinal ripples, and fast shoulder isolations"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Cyclic time cycles (gamelan structure) bar out loud, then in pairs of bars. The meter is Cyclic time cycles (gamelan structure).",
+      "Rhythm pattern: Syncopated polyphonic drum accents over cyclic gong intervals.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Cyclic time cycles (gamelan structure) bar out loud, then in pairs of bars",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Pencak Silat Stance: Low grounded martial stance serving as a foundation for sudden sharp shifts.",
+      "Ketuk Tilu Hip Sway: Rhythmic, sensual hip movement derived from village festival dances."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Cyclic time cycles (gamelan structure) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff, static torsos or overly rigid classical court postures lacking hip fluidity."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Cyclic time cycles (gamelan structure) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Solo performance space, paired interaction, or open group floor coverage"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Jaipongan.",
       "Derived from rural ketuk tilu social dance, pencak silat martial arts movement, and traditional gamelan/gong-chime ensemble music; evolved into modern Sundanese social and stage performance arts.",
       "You know the dance. Go and dance it with people."
      ],
@@ -863,7 +854,8 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "licensed reference footage"
+  "licensed reference footage",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Jaipongan",
@@ -873,6 +865,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "2cad8bc521394e3a499ad5a45c6d9c76a021791f5f9abd14ca665ff6732d0e91",
+ "input_fingerprint": "cafa327728c63a19d4e68ad667bed34259da3fc6a10dec3be3f6c309fc5ecb56",
  "hero_checked": "pass"
 }

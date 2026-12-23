@@ -1,14 +1,14 @@
 # Yowlah — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 7.75 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 7.75 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced Yowlah practitioner or heritage educator.
 **Say it:** Yowlah, yowla, al-yawlah, al-ayyala, al-iyyalah
 
-## Episode 1 · Meet Yowlah · 8 min
+## Episode 1 · Meet Yowlah · 9 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Rhythm of the Blade: The Yowlah.
@@ -74,10 +74,14 @@ NARRATION: Yowlah is variant of Razfah: A variation of the standard Yowlah.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. A respectful note (30 s) · `first_step`
-NARRATION: Yowlah is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
-ON SCREEN: Calm wide shot, no demonstration
-MUSIC: underscore
+### 9. Try one step (60 s) · `first_step`
+NARRATION: Before we go, one step. Stand in a row facing another row of performers.
+NARRATION: Hop from one foot to the other in time with the drum rhythm.
+NARRATION: Count it: .
+NARRATION: Chapter 1 takes it slowly from here.
+ON SCREEN: Instructor, front view, slow
+ON SCREEN: Count on screen
+MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore the Yowlah, a martial dance of the UAE that turns battle into a celebration of unity.
@@ -85,7 +89,210 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapters — withheld: sacred or restricted dance — Episode 1 only
+## Chapter 1 · First steps — Master the basic hop and row synchronization. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 1 — First steps. Today: Master the basic hop and row synchronization..
+NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: An experienced Yowlah practitioner or heritage educator.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Holding sticks, swords, or dummy rifles; spinning and throwing weapons.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Seven-tone irregular repeated pattern..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Stand in a row facing another row of performers.
+NARRATION: Step 2: Hop from one foot to the other in time with the drum rhythm.
+NARRATION: Footwork from the sources: Hopping from one foot to the other.
+NARRATION: Drill: Rhythmic hopping in place.
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Move head and stick/weapon in synchronization with the row.
+NARRATION: Step 4: Spin or throw the weapon (for advanced performers).
+NARRATION: Drill: Synchronizing head movement with a partner.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+ON SCREEN: Options card: Seated or supported option: Seated rhythmic hopping and arm movements with sticks. · For children: Simplified stick-passing game in a circle.
+MUSIC: silence
+OPTIONS: Seated or supported option: Seated rhythmic hopping and arm movements with sticks. · For children: Simplified stick-passing game in a circle. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Master the basic hop and row synchronization..
+NARRATION: Performed for weddings, national celebrations, state visits, and football matches.
+NARRATION: Next: Chapter 2.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 2 · Building the dance — Incorporate stick handling. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 2 — Building the dance. Today: Incorporate stick handling..
+NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: An experienced Yowlah practitioner or heritage educator.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Holding sticks, swords, or dummy rifles; spinning and throwing weapons.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Seven-tone irregular repeated pattern..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Stand in a row facing another row of performers.
+NARRATION: Step 2: Hop from one foot to the other in time with the drum rhythm.
+NARRATION: Drill: Basic stick manipulation.
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Move head and stick/weapon in synchronization with the row.
+NARRATION: Step 4: Spin or throw the weapon (for advanced performers).
+NARRATION: Naash: Women tossing their long hair from side to side.
+NARRATION: Drill: Maintaining rhythm while moving in a row.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+ON SCREEN: Options card: Seated or supported option: Seated rhythmic hopping and arm movements with sticks. · For children: Simplified stick-passing game in a circle.
+MUSIC: silence
+OPTIONS: Seated or supported option: Seated rhythmic hopping and arm movements with sticks. · For children: Simplified stick-passing game in a circle. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Two rows of men facing each other; women stand at the front.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Incorporate stick handling..
+NARRATION: The lead performer is usually an inherited role responsible for training others.
+NARRATION: Next: Chapter 3.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 3 · Dancing it fully — the dancing it fully of Yowlah · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Yowlah.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: An experienced Yowlah practitioner or heritage educator.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Holding sticks, swords, or dummy rifles; spinning and throwing weapons.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Seven-tone irregular repeated pattern..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Move head and stick/weapon in synchronization with the row.
+NARRATION: Step 2: Spin or throw the weapon (for advanced performers).
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Naash: Women tossing their long hair from side to side.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+ON SCREEN: Options card: Seated or supported option: Seated rhythmic hopping and arm movements with sticks. · For children: Simplified stick-passing game in a circle.
+MUSIC: silence
+OPTIONS: Seated or supported option: Seated rhythmic hopping and arm movements with sticks. · For children: Simplified stick-passing game in a circle. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Two rows of men facing each other; women stand at the front.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: the dancing it fully of Yowlah.
+NARRATION: Rooted in Bedouin martial traditions and tribal war rituals.
+NARRATION: You know the dance. Go and dance it with people.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 

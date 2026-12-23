@@ -1,8 +1,8 @@
 # Chumak — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; notable figures; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned ensemble leader who emphasizes the historical weight of the chumak trade.
@@ -74,13 +74,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Mimic the heavy striking and lifting motions of mining salt from a cave
-NARRATION: Perform rhythmic movements representing the desalination of salt
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Follow the rhythmic journey of Ukraine's historic salt traders from the depths of the mines to the celebration of the village square.
@@ -88,11 +85,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the labor mime · 13 min
+## Chapter 1 · First steps — the first steps of Chumak · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the labor mime.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Chumak.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A seasoned ensemble leader who emphasizes the historical weight of the chumak trade.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -112,19 +109,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Mimic the heavy striking and lifting motions of mining salt from a cave
-NARRATION: Step 2: Perform rhythmic movements representing the desalination of salt
-NARRATION: Drill: Practice the heavy 'mining' strike with the arms
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute a symbolic gesture of sprinkling salt onto food
-NARRATION: Step 4: Transition into a traveling step representing the walk home
-NARRATION: Drill: Coordinate the 'lifting' motion with a grounded stance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -137,9 +130,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: When performing the fall, ensure proper impact distribution to avoid actual injury.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the mining and salt-sprinkling gestures with the arms while seated, focusing on rhythmic upper-body movement. · For children: A 'follow the leader' journey where children must mine salt and then 'carry' it home without dropping it.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the mining and salt-sprinkling gestures with the arms while seated, focusing on rhythmic upper-body movement. · For children: A 'follow the leader' journey where children must mine salt and then 'carry' it home without dropping it. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -149,18 +140,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the labor mime.
+NARRATION: You can now: the first steps of Chumak.
 NARRATION: Chumak is performed to celebrate Ukrainian heritage and the history of the salt trade.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Salt Merchant's Walk · 13 min
+## Chapter 2 · Building the dance — the building the dance of Chumak · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Salt Merchant's Walk.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Chumak.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A seasoned ensemble leader who emphasizes the historical weight of the chumak trade.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -180,16 +171,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: For the solo version: perform a controlled fall to the ground, pause, and rise quickly
-NARRATION: Drill: Practice the traveling step while maintaining an upright posture
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Salt Mine Mime: Dancers interpret the physical act of extracting salt from a cave.
 NARRATION: The Dramatic Fall: A solo dancer falls to the ground as if injured before rising to continue.
-NARRATION: Drill: Incorporate the 'sprinkling' hand gesture into the walk
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -205,9 +194,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: When performing the fall, ensure proper impact distribution to avoid actual injury.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the mining and salt-sprinkling gestures with the arms while seated, focusing on rhythmic upper-body movement. · For children: A 'follow the leader' journey where children must mine salt and then 'carry' it home without dropping it.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the mining and salt-sprinkling gestures with the arms while seated, focusing on rhythmic upper-body movement. · For children: A 'follow the leader' journey where children must mine salt and then 'carry' it home without dropping it. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -217,17 +204,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Salt Merchant's Walk.
+NARRATION: You can now: the building the dance of Chumak.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Recovery · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Chumak · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Recovery.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Chumak.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A seasoned ensemble leader who emphasizes the historical weight of the chumak trade.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -247,17 +234,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Transition into a traveling step representing the walk home
-NARRATION: Step 2: For the solo version: perform a controlled fall to the ground, pause, and rise quickly
-NARRATION: Drill: Learn the safe mechanics of the choreographed fall
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Salt Mine Mime: Dancers interpret the physical act of extracting salt from a cave.
 NARRATION: The Dramatic Fall: A solo dancer falls to the ground as if injured before rising to continue.
-NARRATION: Drill: Practice the 'shrug-off' transition back into high-energy steps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -273,9 +257,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: When performing the fall, ensure proper impact distribution to avoid actual injury.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the mining and salt-sprinkling gestures with the arms while seated, focusing on rhythmic upper-body movement. · For children: A 'follow the leader' journey where children must mine salt and then 'carry' it home without dropping it.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the mining and salt-sprinkling gestures with the arms while seated, focusing on rhythmic upper-body movement. · For children: A 'follow the leader' journey where children must mine salt and then 'carry' it home without dropping it. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -285,7 +267,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Recovery.
+NARRATION: You can now: the dancing it fully of Chumak.
 NARRATION: Chumak is a subclass of Ukrainian folk dance, sharing the athletic and narrative characteristics of the broader regional tradition.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

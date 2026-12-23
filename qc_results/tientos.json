@@ -1,6 +1,6 @@
 {
  "slug": "tientos",
- "qc_at": "2026-11-11T18:40:13Z",
+ "qc_at": "2026-12-23T03:52:03Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=[]"
+   "detail": "sacred=False cues=[] read=open"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "An excellent, well-researched profile. It accurately captures the historical context and musical structure of the Tientos. The distinction between Tientos and Tangos is handled with nuance. The lack of specific movement descriptions is noted honestly rather than filled with conjecture, which maintains high integrity."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "sections_filled",
   "banned_phrasing",

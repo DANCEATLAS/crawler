@@ -1,8 +1,8 @@
 # Atsiagbekor — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A master drummer or lead dancer from the Ghana Dance Ensemble
@@ -79,13 +79,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Slow section: Stealthy, deliberate movements representing reconnaissance
-NARRATION: Fast section: High-intensity movements representing combat
-NARRATION: Count it: count the Polyrhythmic bar out loud, then in pairs of bars.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how the Ewe people of Ghana transformed ancient battlefield tactics into a sophisticated display of rhythmic precision and communal bravery.
@@ -93,11 +90,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understanding the Drum Cue · 13 min
+## Chapter 1 · First steps — the first steps of Atsiagbekor · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understanding the Drum Cue.
-NARRATION: Level: 1. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Atsiagbekor.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: A master drummer or lead dancer from the Ghana Dance Ensemble
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -117,36 +114,29 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Slow section: Stealthy, deliberate movements representing reconnaissance
-NARRATION: Step 2: Fast section: High-intensity movements representing combat
-NARRATION: Drill: Listen to the Atimavu call
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Drum response: Executing specific gestures in response to Atimavu cues
-NARRATION: Step 4: Call-and-response: Participating in vocal chants with the leader
-NARRATION: Drill: Identify the change in tempo between slow and fast sections
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic call-and-response vocal practice
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on the upper body gestures of the slow section and the call-and-response chanting. · For children: A 'follow the leader' game where children must change their movement based on different drum signals.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the upper body gestures of the slow section and the call-and-response chanting. · For children: A 'follow the leader' game where children must change their movement based on different drum signals. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -157,7 +147,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understanding the Drum Cue.
+NARRATION: You can now: the first steps of Atsiagbekor.
 NARRATION: Atsiagbekor functions as a living archive of Ewe values, specifically bravery, strategic unity, and communal solidarity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -188,16 +178,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Slow section: Stealthy, deliberate movements representing reconnaissance
-NARRATION: Step 2: Fast section: High-intensity movements representing combat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Drum response: Executing specific gestures in response to Atimavu cues
-NARRATION: Step 4: Call-and-response: Participating in vocal chants with the leader
 NARRATION: Reconnaissance: Slow, stealthy movements symbolizing preparation for battle
 NARRATION: Combat Maneuvers: Fast, intense movements representing active fighting
 ON SCREEN: Instructor front and back view; slow, then half tempo
@@ -215,9 +202,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on the upper body gestures of the slow section and the call-and-response chanting. · For children: A 'follow the leader' game where children must change their movement based on different drum signals.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the upper body gestures of the slow section and the call-and-response chanting. · For children: A 'follow the leader' game where children must change their movement based on different drum signals. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -259,12 +244,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Drum response: Executing specific gestures in response to Atimavu cues
-NARRATION: Step 2: Call-and-response: Participating in vocal chants with the leader
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Reconnaissance: Slow, stealthy movements symbolizing preparation for battle
@@ -284,9 +268,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on the upper body gestures of the slow section and the call-and-response chanting. · For children: A 'follow the leader' game where children must change their movement based on different drum signals.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the upper body gestures of the slow section and the call-and-response chanting. · For children: A 'follow the leader' game where children must change their movement based on different drum signals. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

@@ -1,8 +1,8 @@
 # Sadi Moma — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; the music & instruments section; the costume & setting section; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Warm and precise folk dance pedagogue focusing on Balkan metric structures and group connection
@@ -67,13 +67,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Form an open circle facing inward or along the line of direction.
-NARRATION: Join hands with neighboring dancers and raise arms into a W-position at shoulder height.
-NARRATION: Count it: count the 7/8 bar out loud, then in pairs of bars.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore how a Bulgarian folk song in 7/8 time brings communities into open-circle dances and inspired an iconic piece of tech culture.
@@ -81,11 +78,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the W-position hand hold and internalize the 7/8 meter · 13 min
+## Chapter 1 · First steps — the first steps of Sadi Moma · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the W-position hand hold and internalize the 7/8 meter.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Sadi Moma.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: Warm and precise folk dance pedagogue focusing on Balkan metric structures and group connection
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -106,20 +103,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form an open circle facing inward or along the line of direction.
-NARRATION: Step 2: Join hands with neighboring dancers and raise arms into a W-position at shoulder height.
-NARRATION: Drill: Clap the slow-quick-quick (SQQ) 7/8 rhythm along with the vocal melody.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 7/8 bar out loud, then in pairs of bars · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Step according to the 7/8 meter following the slow-quick-quick (SQQ) rhythmic pulse.
-NARRATION: Drill: Practice holding the W-position with partners while stepping on the spot to the SQQ count.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 7/8 bar out loud, then in pairs of bars · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,7 +136,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the W-position hand hold and internalize the 7/8 meter.
+NARRATION: You can now: the first steps of Sadi Moma.
 NARRATION: The song's narrative reflects village life, agriculture, and folk humor, detailing the regret and reward of agricultural work (planting vines) followed by a cautionary tale of a soldier's binge drinking.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -174,18 +168,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form an open circle facing inward or along the line of direction.
-NARRATION: Step 2: Join hands with neighboring dancers and raise arms into a W-position at shoulder height.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 7/8 bar out loud, then in pairs of bars · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Step according to the 7/8 meter following the slow-quick-quick (SQQ) rhythmic pulse.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 7/8 bar out loud, then in pairs of bars · repetitions: 3
+NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -240,12 +233,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Join hands with neighboring dancers and raise arms into a W-position at shoulder height.
-NARRATION: Step 2: Step according to the 7/8 meter following the slow-quick-quick (SQQ) rhythmic pulse.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 7/8 bar out loud, then in pairs of bars · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo

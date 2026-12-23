@@ -1,8 +1,8 @@
 # Mbalax — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic Dakar-born dancer and percussion enthusiast who balances deep cultural respect for griot oral traditions with playful nightclub swagger.
@@ -79,13 +79,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Pelvic gyration: rotate and isolate hips in sync with mbeng-mbeng rhythm patterns.
-NARRATION: Knee articulation: alternate knee lifts and bends matching the tempo of the tama and sabar.
-NARRATION: Count it: 5-6-7-8.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how Senegalese youth turned centuries of sabar drum patterns into mbalax, a dizzying urban social dance driven by lightning-fast pelvic breaks and electric grooves.
@@ -93,11 +90,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic pelvic pulse and soft-knee bounce over mbalax tempo. · 13 min
+## Chapter 1 · First steps — the first steps of Mbalax · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic pelvic pulse and soft-knee bounce over mbalax tempo..
-NARRATION: Level: Level 1: Foundations. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Mbalax.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An energetic Dakar-born dancer and percussion enthusiast who balances deep cultural respect for griot oral traditions with playful nightclub swagger.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -119,27 +116,22 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Pelvic gyration: rotate and isolate hips in sync with mbeng-mbeng rhythm patterns.
-NARRATION: Step 2: Knee articulation: alternate knee lifts and bends matching the tempo of the tama and sabar.
-NARRATION: Drill: Practice rhythmic knee bouncing while maintaining an upright, relaxed spine.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Moulaye chigin: coordinate rapid pelvic thrusts and knee pumps directly onto the drum break.
-NARRATION: Step 4: Jelkati arm swing: bend both arms at the elbows and sweep forearms in parallel from left to right.
-NARRATION: Drill: Execute continuous circular pelvic pulses in time with basic percussion.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate parallel jelkati arm sweeps from left to right with bent elbows.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, static hip posture and detached timing that ignores the lead sabar and tama drum breaks.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts. · For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts. · For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -159,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic pelvic pulse and soft-knee bounce over mbalax tempo..
+NARRATION: You can now: the first steps of Mbalax.
 NARRATION: The dance functions as both widespread recreational social dance and an integral element of rites of passage.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate signature urban moves into steady rhythmic walking. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Mbalax · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate signature urban moves into steady rhythmic walking..
-NARRATION: Level: Level 2: Dance Crazes. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Mbalax.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An energetic Dakar-born dancer and percussion enthusiast who balances deep cultural respect for griot oral traditions with playful nightclub swagger.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -192,17 +182,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Xaj bi: lift one bent leg outward from the hip in imitation of a dog during accentuated breaks.
-NARRATION: Drill: Drill the ventilateur hip gyration while shifting weight between feet.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: ventilateur: Swirling pelvic and buttocks motion suggestive of an electric fan.
 NARRATION: xaj bi: Lifting a bent leg outward in direct imitation of a dog.
-NARRATION: Drill: Execute the xaj bi leg lift on dynamic rhythmic accents.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +200,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine jelkati arm motions with synchronized side steps.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +207,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, static hip posture and detached timing that ignores the lead sabar and tama drum breaks.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts. · For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts. · For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -232,18 +217,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate signature urban moves into steady rhythmic walking..
+NARRATION: You can now: the building the dance of Mbalax.
 NARRATION: Key figures who defined mbalax include Youssou N'Dour, who modernized sabar by introducing electric guitars, keyboards, and rock-pop elements; Habib Faye; Thione Seck and his band Raam Daan; Omar Pène and Super Diamono; El Hadji Faye; Alioune Mbaye Nder; Ismaël Lô; Coumba Gawlo Seck; Kiné Lam; Viviane N'Dour; Titi; Pape Diouf; and Yusupha Ngum.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Hit sudden percussion stops and breaks using moulaye chigin isolations. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Mbalax · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Hit sudden percussion stops and breaks using moulaye chigin isolations..
-NARRATION: Level: Level 3: Sabar Breaks. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Mbalax.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An energetic Dakar-born dancer and percussion enthusiast who balances deep cultural respect for griot oral traditions with playful nightclub swagger.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -265,19 +250,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Jelkati arm swing: bend both arms at the elbows and sweep forearms in parallel from left to right.
-NARRATION: Step 2: Xaj bi: lift one bent leg outward from the hip in imitation of a dog during accentuated breaks.
-NARRATION: Drill: Listen to spoken sabar mnemonics (tawran tej) and match foot taps to syllables.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: moulaye chigin: Pelvic and knee isolations matching the explosive breaks of sabar drums.
 NARRATION: jelkati: Parallel side-to-side sweeping of the forearms with upper arms bent at the elbows.
 NARRATION: tawran tej: Dance rhythm named after and matching the vocal mnemonics of sabar drumming.
-NARRATION: Drill: Isolate sharp pelvic and knee accents into simulated drum breaks.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,7 +269,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Chain three signature moves seamlessly inside an open circle format.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -295,9 +276,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, static hip posture and detached timing that ignores the lead sabar and tama drum breaks.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts. · For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts. · For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -307,7 +286,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Hit sudden percussion stops and breaks using moulaye chigin isolations..
+NARRATION: You can now: the dancing it fully of Mbalax.
 NARRATION: Mbalax descends directly from Wolof sabar dance and drumming traditions and Serer Njuup sacred music linked to the ndut rite.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

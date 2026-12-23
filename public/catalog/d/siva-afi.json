@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "siva-afi",
  "name": "Siva Afi",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "WS"
@@ -60,15 +60,36 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-03T18:25:01Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "oS7eTbgaG74",
+    "title": "How to: Fire Dance (Ailao Afi)",
+    "channel": "TheCoconetTV",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "pv84Uq8jy6Q",
+    "title": "HOW TO SPIN A FIREKNIFE . Samoan siva afi tutorial( Vili Lima Lua and Vili Lima Tasi)",
+    "channel": "MAUGA MU",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "AmbGxIbG_ok",
+    "title": "HOW TO FIRE DANCE. Samoa fireknife dancing Tutorials (Vili Kua)",
+    "channel": "MAUGA MU",
+    "level": "general",
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "taualuga",
    "hula",
@@ -86,6 +107,12 @@
    "notable_figures": "Tavita Vaoifi, who revived the tradition in 1946; Malietoa Tanumafili II, who bestowed a High Chief title upon Vaoifi.",
    "regional_variants": "The dance has been implemented in Tahiti, Hawaii, Cook Islands, Fiji, and Tonga, often becoming homogenized with local cultural shows.",
    "lineage": "Directly descended from the ancient 'ailao' battle exhibition."
+  },
+  "teaching": {
+   "rhythm": "not described in sources",
+   "formation": "not described in sources",
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -149,6 +176,24 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "not described in sources",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Ailao",
+     "description": "Flashy demonstration of a Samoan warrior's battle prowess through artful twirling, throwing and catching."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "advanced",
+   "what_to_avoid": "Sharpened blades are dangerous; commercial performers often use dulled or non-bladed implements."
+  },
   "episode_brief": {
    "title_hook": "The Fire of the Toa",
    "logline": "Discover the ancient Samoan warrior art of Siva Afi, where battle training meets the modern stage.",
@@ -165,6 +210,7 @@
     "Palm fronds",
     "Fire trails in the dark"
    ],
+   "instructor_persona": "A practitioner of the traditional ailao style.",
    "music_cue": "not described in sources"
   },
   "connections": [
@@ -177,13 +223,23 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "researched_at": "2026-11-20T19:23:47Z",
   "qc_score": 8.5
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
   "via": {
    "posture": "performance",
    "arms": "performance",
@@ -195,16 +251,378 @@
    "study_video": "lesson"
   }
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "AmbGxIbG_ok",
+   "url": "https://www.youtube.com/watch?v=AmbGxIbG_ok",
+   "title": "HOW TO FIRE DANCE. Samoa fireknife dancing Tutorials (Vili Kua)",
+   "channel": "MAUGA MU",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces himself and the dance style."
+    },
+    {
+     "t": "0:11",
+     "seconds": 11,
+     "segment": "full_demo",
+     "note": "A short clip of a fire knife performance is shown."
+    },
+    {
+     "t": "0:27",
+     "seconds": 27,
+     "segment": "breakdown",
+     "note": "Teacher explains the move 'Vili Kua' and demonstrates the two variations."
+    },
+    {
+     "t": "1:33",
+     "seconds": 93,
+     "segment": "slow_practice",
+     "note": "Teacher breaks down the move into 5 counts and practices it slowly."
+    },
+    {
+     "t": "2:34",
+     "seconds": 154,
+     "segment": "slow_practice",
+     "note": "Teacher repeats the 5-count sequence at a slower tempo."
+    },
+    {
+     "t": "3:00",
+     "seconds": 180,
+     "segment": "other",
+     "note": "Teacher demonstrates the move from a back view."
+    },
+    {
+     "t": "3:17",
+     "seconds": 197,
+     "segment": "breakdown",
+     "note": "Teacher explains the second variation of the move."
+    },
+    {
+     "t": "4:31",
+     "seconds": 271,
+     "segment": "recap",
+     "note": "Teacher concludes the lesson and encourages viewers to practice."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Vili Kua",
+     "counts": "1-2-3-4-5",
+     "description": "A spinning move around the back with the fire knife."
+    }
+   ],
+   "cues": [
+    "Every time the blade faces down, count"
+   ],
+   "safety": [
+    "The teacher advises to hold the knife at the end of the handle for better control."
+   ],
+   "teacher_style": "The teacher is encouraging and emphasizes the importance of repetition for mastery. He breaks down complex movements into simple, manageable counts for the student.",
+   "distinctive_method": "The teacher uses a specific 5-count system tied to the orientation of the blade to teach the spin.",
+   "what_works": [
+    "The teacher breaks down the movement into clear, numbered counts.",
+    "The teacher provides both front and back views for better understanding."
+   ],
+   "what_hinders": [
+    "The video lacks a slow-motion breakdown of the hand movements, which are fast and difficult to follow."
+   ],
+   "evidence": [
+    {
+     "start_s": 133,
+     "end_s": 140,
+     "topic": "teaching",
+     "observation": "Teacher holds the knife and explains the hand placement.",
+     "viewpoint": "front, not mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 157,
+     "end_s": 165,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the 5-count sequence slowly.",
+     "viewpoint": "front, not mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 234,
+     "end_s": 240,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the sequence at a slower tempo.",
+     "viewpoint": "front, not mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 300,
+     "end_s": 305,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the move from a back view.",
+     "viewpoint": "back, not mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 324,
+     "end_s": 330,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the second variation of the move.",
+     "viewpoint": "front, not mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 408,
+     "end_s": 415,
+     "topic": "movement",
+     "observation": "Teacher performs the move at a faster tempo.",
+     "viewpoint": "front, not mirrored",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "oS7eTbgaG74",
+   "url": "https://www.youtube.com/watch?v=oS7eTbgaG74",
+   "title": "How to: Fire Dance (Ailao Afi)",
+   "channel": "TheCoconetTV",
+   "analysed_on": "2026-12-01",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Teacher introduces himself as a four-time world fire knife champion"
+    },
+    {
+     "t": "0:18",
+     "seconds": 18,
+     "segment": "full_demo",
+     "note": "Demonstration of fire dance"
+    },
+    {
+     "t": "0:36",
+     "seconds": 36,
+     "segment": "breakdown",
+     "note": "Introduction to the two-hand move"
+    },
+    {
+     "t": "2:24",
+     "seconds": 144,
+     "segment": "breakdown",
+     "note": "Introduction to the one-hand move"
+    },
+    {
+     "t": "3:24",
+     "seconds": 204,
+     "segment": "recap",
+     "note": "Putting together two-hand and one-hand moves"
+    }
+   ],
+   "steps": [
+    {
+     "name": "The Two Hand",
+     "description": "Twirling the staff with both hands while bending knees"
+    },
+    {
+     "name": "The One Hand",
+     "description": "Twirling the staff with one hand while keeping wrist smooth"
+    }
+   ],
+   "cues": [
+    "bend your knee",
+    "left and right",
+    "keep practice"
+   ],
+   "teacher_style": "The teacher is encouraging and demonstrates movements clearly while speaking to the camera and coaching students. He uses repetition and practical tips to guide learners through basic twirling techniques.",
+   "distinctive_method": "Using multiple students practicing simultaneously in the background while the instructor explains steps",
+   "what_works": [
+    "Clear demonstrations with students practicing alongside"
+   ],
+   "what_hinders": [
+    "Lack of detailed verbal breakdowns for hand positions"
+   ],
+   "evidence": [
+    {
+     "start_s": 46,
+     "end_s": 56,
+     "topic": "teaching",
+     "observation": "Teacher stands in front of students demonstrating knee bend and staff hold",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot placement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "pv84Uq8jy6Q",
+   "url": "https://www.youtube.com/watch?v=pv84Uq8jy6Q",
+   "title": "HOW TO SPIN A FIREKNIFE . Samoan siva afi tutorial( Vili Lima Lua and Vili Lima Tasi)",
+   "channel": "MAUGA MU",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "Introduction and greeting to viewers"
+    },
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "context",
+     "note": "Overview of what will be taught and vocabulary"
+    },
+    {
+     "t": "1:31",
+     "seconds": 91,
+     "segment": "breakdown",
+     "note": "Breaking down Vili Lima Lua (two-handed spin)"
+    },
+    {
+     "t": "2:22",
+     "seconds": 142,
+     "segment": "breakdown",
+     "note": "Breaking down Vili Lima Tasi (one-handed spin)"
+    },
+    {
+     "t": "3:11",
+     "seconds": 191,
+     "segment": "full_demo",
+     "note": "Demonstration of both spins in practice"
+    },
+    {
+     "t": "3:30",
+     "seconds": 210,
+     "segment": "recap",
+     "note": "Closing remarks and call to action"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Vili Lima Lua (Vili Lua)",
+     "description": "Two-handed spin starting with blade on top, hitting the bottom and popping up."
+    },
+    {
+     "name": "Vili Lima Tasi (Vili Tasi)",
+     "description": "One-handed spin making a full rotation and grabbing."
+    }
+   ],
+   "cues": [
+    "hold your hands out",
+    "hit the bottom and pop it up",
+    "keep your nice stance"
+   ],
+   "common_mistakes": [
+    "Catching with blade facing down instead of up"
+   ],
+   "safety": [
+    "Always catch with the blade facing up"
+   ],
+   "teacher_style": "The instructor explains foundational moves in a friendly, conversational manner directly to the camera outdoors. He breaks down spins step-by-step with clear verbal translations of terminology.",
+   "distinctive_method": "Breaking down movement names by their literal translations in the native language to aid understanding.",
+   "what_works": [
+    "Clear translation of Samoan terms",
+    "Repetition of slow mechanics before increasing speed"
+   ],
+   "what_hinders": [
+    "Only a front-facing camera angle is used"
+   ],
+   "evidence": [
+    {
+     "start_s": 131,
+     "end_s": 150,
+     "topic": "teaching",
+     "observation": "The teacher holds the knife horizontally and demonstrates the two-handed rotation motion slowly.",
+     "viewpoint": "front",
+     "cannot_infer": "exact hand pressure on the staff",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "hlqSonapHtk",
+   "url": "https://www.youtube.com/watch?v=hlqSonapHtk",
+   "analysed_on": "2026-11-19",
+   "observation": {
+    "setting": "outdoor nighttime performance space on grass",
+    "dancers": "solo male",
+    "formation_and_space": "single performer moving across the open ground",
+    "posture": "upright with bent knees and wide athletic stance, shifting to kneeling or squatting",
+    "footwork": "low stepping and stamping, squatting movements on the beat; exact foot contact and weight transfer are obscured by darkness",
+    "arms_and_hands": "manipulating and twirling a fire knife with both hands, swinging it in circular motions around the body",
+    "hips_and_torso": "torso remains upright or slightly bent, rotating with the movement of the fire knife",
+    "partnering": "none",
+    "levels_jumps_turns": "frequent level changes between standing, kneeling on one knee, and crouching; occasional spins and turns",
+    "costume_and_props": "light-colored wrap around the waist, dark leg wraps or cuffs, headband, and a lighted fire knife (a staff with burning flames at both ends)",
+    "cannot_infer": "exact footwork details, precise weight transfer, and facial expressions are obscured by low lighting and fast motion",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "drums"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 24,
+      "end_s": 32,
+      "what": "spinning the blazing fire knife rapidly in circles around the body while stepping in a low athletic stance"
+     },
+     {
+      "start_s": 140,
+      "end_s": 145,
+      "what": "kneeling on the ground with the fire knife resting across the thigh while clapping hands"
+     },
+     {
+      "start_s": 244,
+      "end_s": 250,
+      "what": "holding the fire knife vertically with both hands in front of the chest while crouching"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 8,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 10,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/siva-afi.json"
  },
- "fingerprint": "ac109b936c87a98d",
- "updated": "2026-12-22"
+ "fingerprint": "36741eb71beb66cf",
+ "updated": "2026-12-23"
 }

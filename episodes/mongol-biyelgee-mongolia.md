@@ -1,6 +1,6 @@
 # Mongol Biyelgee — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
 
@@ -8,7 +8,7 @@
 **Instructor:** An authoritative, respectful cultural practitioner focused on precise posture, historic context, and authentic regional upper-body isolations.
 **Say it:** Mongol Biyelgee, Biyelgee, Bii, Bii biyelgee, Mongolian body dance
 
-## Episode 1 · Meet Mongol Biyelgee · 8 min
+## Episode 1 · Meet Mongol Biyelgee · 9 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Gestures of the Steppe: The Seated Dance of the Nomadic Ger
@@ -76,10 +76,14 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
-### 9. A respectful note (30 s) · `first_step`
-NARRATION: Mongol Biyelgee is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
-ON SCREEN: Calm wide shot, no demonstration
-MUSIC: underscore
+### 9. Try one step (60 s) · `first_step`
+NARRATION: Before we go, one step. Assume a cross-legged, half-seated, or deep squatting position before the central floor area.
+NARRATION: Incline upper torso slightly forward while maintaining a stable seated base.
+NARRATION: Count it: .
+NARRATION: Chapter 1 takes it slowly from here.
+ON SCREEN: Instructor, front view, slow
+ON SCREEN: Count on screen
+MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how Western Mongolian herders transformed the tight space around a hearth into an expressive upper-body dance art.
@@ -87,7 +91,220 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapters — withheld: sacred or restricted dance — Episode 1 only
+## Chapter 1 · First steps — Master the seated posture and upper-body shoulder isolation. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 1 — First steps. Today: Master the seated posture and upper-body shoulder isolation..
+NARRATION: Level: Foundation. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: An authoritative, respectful cultural practitioner focused on precise posture, historic context, and authentic regional upper-body isolations.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Seated cross-legged, half-sitting, or squatting low to the floor, often with the torso inclined slightly forward.
+NARRATION: Expressive arm extensions, hand articulation, and wrist flicks depicting work tasks like milking cows, cooking, sewing, and hunting.
+NARRATION: Isolated shoulder rolls, chest movements, and torso inclines while maintaining a firm seated foundation.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Rhythmic accompaniment matched to upper-body isolations and vocal couplets..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Assume a cross-legged, half-seated, or deep squatting position before the central floor area.
+NARRATION: Step 2: Incline upper torso slightly forward while maintaining a stable seated base.
+NARRATION: Footwork from the sources: Feet remain stationary on the ground without traveling steps due to restricted ger hearth space.
+NARRATION: Drill: Practice sitting cross-legged while keeping the spine neutral and head steady.
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Execute rhythmic shoulder isolations (rolling forward and backward to the musical beat).
+NARRATION: Step 4: Extend arms outward, using wrist flicking and finger articulation to mimic household gestures such as milking or sewing.
+NARRATION: Drill: Perform alternating forward and backward shoulder rolls to rhythmic counts.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Combine chest flexes with steady breathing while grounded.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Avoid moving feet across the floor or using room-wide traveling steps, as traditional execution is spatially restricted.
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Perform cross-legged or in a standard chair, focusing strictly on shoulder rolls, chest movements, and hand gestures. · For children: Pantomime nomadic daily tasks (milking, cooking, sewing) in a seated circle to the rhythm of string music.
+MUSIC: silence
+OPTIONS: Seated or supported option: Perform cross-legged or in a standard chair, focusing strictly on shoulder rolls, chest movements, and hand gestures. · For children: Pantomime nomadic daily tasks (milking, cooking, sewing) in a seated circle to the rhythm of string music. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Master the seated posture and upper-body shoulder isolation..
+NARRATION: Biyelgee is performed during major family and community events, including weddings, seasonal feasts, labor celebrations, and ethnic gatherings.
+NARRATION: Next: Chapter 2.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 2 · Building the dance — Integrate hand and arm gestures representing nomadic daily tasks. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 2 — Building the dance. Today: Integrate hand and arm gestures representing nomadic daily tasks..
+NARRATION: Level: Expression. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: An authoritative, respectful cultural practitioner focused on precise posture, historic context, and authentic regional upper-body isolations.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Seated cross-legged, half-sitting, or squatting low to the floor, often with the torso inclined slightly forward.
+NARRATION: Expressive arm extensions, hand articulation, and wrist flicks depicting work tasks like milking cows, cooking, sewing, and hunting.
+NARRATION: Isolated shoulder rolls, chest movements, and torso inclines while maintaining a firm seated foundation.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Rhythmic accompaniment matched to upper-body isolations and vocal couplets..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Assume a cross-legged, half-seated, or deep squatting position before the central floor area.
+NARRATION: Step 2: Incline upper torso slightly forward while maintaining a stable seated base.
+NARRATION: Drill: Practice wrist turns mimicking hand-milking motions.
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Execute rhythmic shoulder isolations (rolling forward and backward to the musical beat).
+NARRATION: Step 4: Extend arms outward, using wrist flicking and finger articulation to mimic household gestures such as milking or sewing.
+NARRATION: Airag Cup Balance: Balancing cups filled with airag on the head, hands, or bent knees while performing upper-body shoulder isolations.
+NARRATION: Zakhchin Squat: Dancing while maintaining a low squat posture with the upper body inclined forward.
+NARRATION: Drill: Execute fluid arm sweeps representing sewing and weaving movements.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Avoid moving feet across the floor or using room-wide traveling steps, as traditional execution is spatially restricted.
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Perform cross-legged or in a standard chair, focusing strictly on shoulder rolls, chest movements, and hand gestures. · For children: Pantomime nomadic daily tasks (milking, cooking, sewing) in a seated circle to the rhythm of string music.
+MUSIC: silence
+OPTIONS: Seated or supported option: Perform cross-legged or in a standard chair, focusing strictly on shoulder rolls, chest movements, and hand gestures. · For children: Pantomime nomadic daily tasks (milking, cooking, sewing) in a seated circle to the rhythm of string music. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Confined stationary spot in front of the ger hearth, or sunwise circle formation for circle variant.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Integrate hand and arm gestures representing nomadic daily tasks..
+NARRATION: Next: Chapter 3.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 3 · Dancing it fully — Perform regional prop-balancing techniques. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 3 — Dancing it fully. Today: Perform regional prop-balancing techniques..
+NARRATION: Level: Balance. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: An authoritative, respectful cultural practitioner focused on precise posture, historic context, and authentic regional upper-body isolations.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Seated cross-legged, half-sitting, or squatting low to the floor, often with the torso inclined slightly forward.
+NARRATION: Expressive arm extensions, hand articulation, and wrist flicks depicting work tasks like milking cows, cooking, sewing, and hunting.
+NARRATION: Isolated shoulder rolls, chest movements, and torso inclines while maintaining a firm seated foundation.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Rhythmic accompaniment matched to upper-body isolations and vocal couplets..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Execute rhythmic shoulder isolations (rolling forward and backward to the musical beat).
+NARRATION: Step 2: Extend arms outward, using wrist flicking and finger articulation to mimic household gestures such as milking or sewing.
+NARRATION: Drill: Maintain a stable head position while balancing a flat prop while isolating shoulders.
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Airag Cup Balance: Balancing cups filled with airag on the head, hands, or bent knees while performing upper-body shoulder isolations.
+NARRATION: Zakhchin Squat: Dancing while maintaining a low squat posture with the upper body inclined forward.
+NARRATION: Drill: Practice bent-knee outward positioning while maintaining steady upper-body rhythm.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Avoid moving feet across the floor or using room-wide traveling steps, as traditional execution is spatially restricted.
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Perform cross-legged or in a standard chair, focusing strictly on shoulder rolls, chest movements, and hand gestures. · For children: Pantomime nomadic daily tasks (milking, cooking, sewing) in a seated circle to the rhythm of string music.
+MUSIC: silence
+OPTIONS: Seated or supported option: Perform cross-legged or in a standard chair, focusing strictly on shoulder rolls, chest movements, and hand gestures. · For children: Pantomime nomadic daily tasks (milking, cooking, sewing) in a seated circle to the rhythm of string music. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Confined stationary spot in front of the ger hearth, or sunwise circle formation for circle variant.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Perform regional prop-balancing techniques..
+NARRATION: Biyelgee represents the core historical lineage of Mongolian body dance, nurtured primarily by the Western Mongolian Oirat groups in Khovd and Uvs provinces.
+NARRATION: You know the dance. Go and dance it with people.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
@@ -99,7 +316,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
+Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The traditional setting for Biyelgee is inside the ger dwelling near the central hearth. Dancers wear elaborate ethnic costumes featuring community-specific color schemes, embroidery, leather crafting, quilting, and metallic embellishments. Outfits are completed with silver and gold jewelry. Performers from the Bayid and Dörvöd groups often incorporate props, balancing cups of airag (fermented mare's milk) on their head, hands, or bent knees during the dance.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'gzN8J9lJtv4', 'checked_by_vision_model': True, 'title': None}

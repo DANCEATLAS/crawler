@@ -2,7 +2,7 @@
  "slug": "agbekor",
  "name": "Agbekor",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:31Z",
+ "built_at": "2026-12-23T03:53:27Z",
  "researched_at": "2026-12-13T01:58:28Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -189,17 +189,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Listen for the lead drummer's initial call",
-     "Execute the 'call to turn' transition",
-     "Count it: the teacher uses verbal cues and rhythmic vocalizations rath.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -221,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Recognize the Call",
-   "level": "1",
+   "goal": "the first steps of Agbekor",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Recognize the Call.",
-      "Level: 1. Difficulty of the dance overall: advanced.",
+      "Chapter 1 — First steps. Today: the first steps of Agbekor.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: A master drummer from Dzogadze who emphasizes discipline and the history of the 'oath'."
      ],
      "on_screen": [
@@ -273,34 +271,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Listen for the lead drummer's initial call",
-      "Step 2: Execute the 'call to turn' transition",
-      "Drill: Identify the specific rhythm of the 'call to turn'"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "the teacher uses verbal cues and rhythmic vocalizations rath",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Perform the specific movement sequence dictated by the drum call",
-      "Step 4: Execute the closing 'call to turn' to finish the sequence",
-      "Drill: Practice the basic stance while listening to the polyrhythms"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "the teacher uses verbal cues and rhythmic vocalizations rath",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -350,7 +346,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Recognize the Call.",
+      "You can now: the first steps of Agbekor.",
       "Historically a war dance, its primary meaning is tied to the 'great oath' taken by ancestors before battle.",
       "Next: Chapter 2."
      ],
@@ -365,16 +361,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "The Turn",
-   "level": "2",
+   "goal": "the building the dance of Agbekor",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: The Turn.",
-      "Level: 2. Difficulty of the dance overall: advanced.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Agbekor.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
       "Your instructor: A master drummer from Dzogadze who emphasizes discipline and the history of the 'oath'."
      ],
      "on_screen": [
@@ -417,25 +413,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Transition between slow and fast sections as signaled",
-      "Drill: Execute the 'call to turn' movement in isolation"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "the teacher uses verbal cues and rhythmic vocalizations rath",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Call to turn: A specific movement sequence that precedes and follows every drum-called dance variation",
-      "Drill: Sync the turn with a partner to ensure timing"
+      "Call to turn: A specific movement sequence that precedes and follows every drum-called dance variation"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -493,7 +488,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Turn.",
+      "You can now: the building the dance of Agbekor.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -507,16 +502,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Sectional Transition",
-   "level": "3",
+   "goal": "the dancing it fully of Agbekor",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Sectional Transition.",
-      "Level: 3. Difficulty of the dance overall: advanced.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Agbekor.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
       "Your instructor: A master drummer from Dzogadze who emphasizes discipline and the history of the 'oath'."
      ],
      "on_screen": [
@@ -559,26 +554,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Execute the closing 'call to turn' to finish the sequence",
-      "Step 2: Transition between slow and fast sections as signaled",
-      "Drill: Transition from slow-tempo movement to the 'call to turn'"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "the teacher uses verbal cues and rhythmic vocalizations rath",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Call to turn: A specific movement sequence that precedes and follows every drum-called dance variation",
-      "Drill: Respond to a surprise drum call for a new movement"
+      "Call to turn: A specific movement sequence that precedes and follows every drum-called dance variation"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -636,7 +629,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Sectional Transition.",
+      "You can now: the dancing it fully of Agbekor.",
       "Agbekor is a subclass of Ewe music and African dance, descending from the ancient Atamga tradition.",
       "You know the dance. Go and dance it with people."
      ],
@@ -791,7 +784,8 @@
   "licensed images (3 needed)",
   "posture, arms and hands",
   "the costume & setting section",
-  "notable figures"
+  "notable figures",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Agbekor",
@@ -800,6 +794,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "954e47f82564591393ec7dca3abdb8d19d6a258f239ff3485142f71080e5daf0",
+ "input_fingerprint": "23b96e3e00540cd6cd1f9d081347c7e2c82f8a873190f521ef9cd0c86f7e5627",
  "hero_checked": null
 }

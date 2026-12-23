@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "uzicko-kolo",
  "name": "Uzicko Kolo",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "RS"
@@ -118,10 +118,6 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "same_dance",
-   "with": "cacak"
-  },
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -129,7 +125,23 @@
    "soft_fail": [
     "hd"
    ]
-  }
+  },
+  "tutorials": [
+   {
+    "youtube_id": "NPUky7t8yE8",
+    "title": "Uzicko kolo koraci za pocetnike - NAUCI KOLO",
+    "channel": "Nauči Kolo",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "zHcutlTy5EA",
+    "title": "TUTORIAL: Uzicko Kolo, Western, Serbia",
+    "channel": "Folklor Wonder",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -141,6 +153,17 @@
    "notable_figures": "Milija Spasojević, the accordionist who composed the melody in 1962.",
    "regional_variants": "Part of the 'Kolo in three or six steps' family, which includes Moravac, Kukunjest, and Žikino kolo.",
    "lineage": "Descended from the broader Slavic Kolo tradition."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Move to the right in 3 or 6 steps.",
+    "Perform a hopping motion in the same spot.",
+    "Move to the left in 3 or 6 steps.",
+    "Perform a hopping motion in the same spot."
+   ],
+   "rhythm": "2/4 or 3/4 time signature",
+   "formation": "Closed or open circle, hands connected in V or W formation.",
+   "level_notes": "The dance is laterally symmetrical; whatever is performed to the right is repeated to the left."
   },
   "claims": [
    {
@@ -276,6 +299,28 @@
    "reference_recordings": [],
    "sound_description": "A lively, major-scale melody, typically driven by the accordion, structured in 8-measure phrases that align with the dance's lateral movement."
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "3 or 6 steps to the right, followed by 3 or 6 steps to the left, including hopping and bouncing.",
+   "arms_and_hands": "Hands connected in V or W formation, hanging by the body or under the arms.",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Closed or open circle, moving laterally.",
+   "partnering": "Collective dance in a chain or union.",
+   "tempo_feel": "Lively and energetic.",
+   "signature_moves": [
+    {
+     "name": "Triple step",
+     "description": "A basic step motif used within the Kolo structure."
+    },
+    {
+     "name": "Cross step",
+     "description": "A step motif involving crossing the feet."
+    }
+   ],
+   "levels_and_jumps": "Includes hopping and a constant bouncing motion.",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Pulse of Uzice",
    "logline": "Discover the energetic circle dance that defines modern Serbian celebrations.",
@@ -288,11 +333,23 @@
     "Connecting the dance to the 1962 melody by Milija Spasojević.",
     "Final group performance."
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the 8-measure lateral step pattern.",
+     "drills": [
+      "Side-stepping to the right for 4 counts.",
+      "Side-stepping to the left for 4 counts.",
+      "Adding the bounce to the side-step."
+     ]
+    }
+   ],
    "visual_motifs": [
     "The chain of dancers holding hands.",
     "The accordionist playing the melody.",
     "Close-up of footwork showing the bounce."
    ],
+   "instructor_persona": "A member of a local Serbian Cultural Artistic Society (KUD).",
    "music_cue": "The 1962 Uzicko Kolo melody."
   },
   "connections": [
@@ -305,29 +362,298 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the lateral arm movements and torso swaying while seated, focusing on the 8-measure rhythm.",
+    "standing_version": "Perform the side-steps with a support chair, removing the hops and jumps.",
+    "tempo_and_range": "Reduced tempo to allow for steady movement.",
+    "counts": "Maintain the 8-measure count structure.",
+    "avoid": [
+     "Jumps",
+     "Hopping",
+     "Rapid changes in direction"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' circle game where children mimic the kolovodja's steps.",
+    "duration_minutes": "2-3 minutes.",
+    "counts": "Simplified 4-count side-step pattern.",
+    "avoid": [
+     "Complex cross-steps"
+    ]
+   },
+   "derived": true
+  },
   "researched_at": "2026-11-22T19:58:17Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
    "study_video": "lesson"
   }
  },
- "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Cacak): the story is told, the dance is not taught under any of its entries.",
+ "lessons": [
+  {
+   "youtube_id": "NPUky7t8yE8",
+   "url": "https://www.youtube.com/watch?v=NPUky7t8yE8",
+   "title": "Uzicko kolo koraci za pocetnike - NAUCI KOLO",
+   "channel": "Nauči Kolo",
+   "analysed_on": "2026-12-01",
+   "level": "beginner",
+   "language": "Serbian",
+   "counting_scheme": "1-2-3 / 1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title card displaying dance name and website"
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "full_demo",
+     "note": "Demonstration of the basic step from behind"
+    },
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "context",
+     "note": "Teacher introduces the lesson and mentions the website"
+    },
+    {
+     "t": "0:28",
+     "seconds": 28,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the basic step and variations step by step"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Osnovni korak",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Basic steps moving to the right and left with bouncing motion"
+    },
+    {
+     "name": "Trokorak",
+     "counts": "1-2-3",
+     "description": "Three step variation with emphasis on the first count"
+    }
+   ],
+   "cues": [
+    "Hajmo zajedno",
+    "Desna je slobodna",
+    "Leva je slobodna"
+   ],
+   "teacher_style": "The teacher demonstrates the steps clearly in a studio setting, speaking calmly in Serbian while wearing headphones. He breaks down the variations step-by-step and counts along with the movements.",
+   "distinctive_method": "Progressive addition of stylistic variations onto the basic step structure",
+   "what_works": [
+    "Clear verbal counting synchronized with movements",
+    "Repetition of each variation"
+   ],
+   "what_hinders": [
+    "Only shown from the back angle"
+   ],
+   "evidence": [
+    {
+     "start_s": 10,
+     "end_s": 19,
+     "topic": "movement",
+     "observation": "Dancer demonstrates the basic step moving side to side with a bouncing motion",
+     "viewpoint": "back, unknown if mirrored",
+     "cannot_infer": "exact foot placement details due to distance",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 20,
+     "end_s": 27,
+     "topic": "teaching",
+     "observation": "Teacher stands facing the camera and talks to the viewer",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "instruction details without translation",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "zHcutlTy5EA",
+   "url": "https://www.youtube.com/watch?v=zHcutlTy5EA",
+   "title": "TUTORIAL: Uzicko Kolo, Western, Serbia",
+   "channel": "Folklor Wonder",
+   "analysed_on": "2026-11-24",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-2-2-3-3-2-3-4-2-3",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Instructor introduces himself and the dance name"
+    },
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "context",
+     "note": "Instructor points to a map showing Uzice in western Serbia"
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "context",
+     "note": "Instructor explains the 2/4 time signature"
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "breakdown",
+     "note": "Instructor demonstrates the main step facing away from the camera"
+    },
+    {
+     "t": "6:16",
+     "seconds": 376,
+     "segment": "breakdown",
+     "note": "Instructor demonstrates a simplified version of the step"
+    },
+    {
+     "t": "6:44",
+     "seconds": 404,
+     "segment": "full_demo",
+     "note": "Instructor performs the full dance in traditional costume with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "counts": "1-2-3 / 2-2-3 / 3-2-3 / 4-2-3",
+     "description": "Right foot steps to the right, left foot crosses behind, right foot steps to the right, left foot lifts in front; Hands on hips, body facing forward, traveling to the right",
+     "t": "0:44",
+     "seconds": 44
+    },
+    {
+     "name": "Uzicko Kolo basic step",
+     "counts": "1-2-3-2-2-3-3-2-3-4-2-3",
+     "description": "Traveling step starting on the right foot moving sideways"
+    }
+   ],
+   "cues": [
+    "Three and one two three two two three three two three four two three"
+   ],
+   "teacher_style": "The instructor explains background history and geographical location of the dance before breaking down footwork step-by-step from behind. He uses repetition with counts and verbal modifications to contrast regional dance styles.",
+   "distinctive_method": "Explaining regional style variations by comparing western rougher footwork to central lighter dancing.",
+   "what_works": [
+    "Clear breakdown of footwork counts",
+    "Demonstrating from the back helps mirror the movement"
+   ],
+   "what_hinders": [
+    "Long verbal explanations without moving"
+   ],
+   "evidence": [
+    {
+     "start_s": 31,
+     "end_s": 62,
+     "topic": "movement",
+     "observation": "Instructor demonstrates footwork facing away with hands on hips",
+     "viewpoint": "back, unknown if mirrored",
+     "cannot_infer": "exact weight distribution on soft shoes",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.5,
+    "from_s": 10,
+    "to_s": 490,
+    "asked_on": "2026-11-30",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "Ieg8zCOmIp4",
+   "url": "https://www.youtube.com/watch?v=Ieg8zCOmIp4",
+   "analysed_on": "2026-11-22",
+   "observation": {
+    "setting": "indoor hall with tile floor and neon lighting",
+    "dancers": "one male solo dancer",
+    "formation_and_space": "solo dancer practicing steps facing forward in the center of the room",
+    "posture": "upright torso, relaxed knees",
+    "footwork": "quick side-to-side and crossing steps, stepping rhythmically on the beat with hops and weight shifts",
+    "arms_and_hands": "hands resting on hips",
+    "hips_and_torso": "minimal torso movement, upright and stable",
+    "partnering": "none",
+    "levels_jumps_turns": "low hops on the beat, no turns or floor work",
+    "costume_and_props": "white t-shirt, dark trousers with red accents, athletic shoes",
+    "cannot_infer": "exact acoustic music details and precise foot contact cannot be fully verified due to low audio and video resolution",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "synthesizer"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 1,
+      "end_s": 10,
+      "what": "rhythmic side stepping with hands on hips"
+     },
+     {
+      "start_s": 28,
+      "end_s": 38,
+      "what": "hopping steps traveling slightly to the side and back"
+     },
+     {
+      "start_s": 112,
+      "end_s": 122,
+      "what": "lifting and lowering knees with rapid foot taps on the beat"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 4,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/uzicko-kolo.json"
  },
- "fingerprint": "e10c37ff1e34be71",
- "updated": "2026-12-22"
+ "fingerprint": "971f3d634c70d16b",
+ "updated": "2026-12-23"
 }

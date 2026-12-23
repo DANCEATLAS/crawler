@@ -2,7 +2,7 @@
  "slug": "berd",
  "name": "Berd",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:27Z",
  "researched_at": "2026-12-16T20:15:40Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -189,17 +189,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Form a ground circle of dancers linking arms tightly",
-     "Mount upper-tier dancers onto the shoulders of the ground circle",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -221,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master ground circle stability and tight arm interlocking",
-   "level": "Foundation",
+   "goal": "the first steps of Berd",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master ground circle stability and tight arm interlocking.",
-      "Level: Foundation. Difficulty of the dance overall: advanced.",
+      "Chapter 1 — First steps. Today: the first steps of Berd.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: An experienced ensemble director from Yerevan emphasizing strength, group unity, and safety precision."
      ],
      "on_screen": [
@@ -275,34 +273,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a ground circle of dancers linking arms tightly",
-      "Step 2: Mount upper-tier dancers onto the shoulders of the ground circle",
-      "Drill: Practice locking arms tightly in a single circle"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Link upper-tier dancers tightly by arms to complete the second story",
-      "Step 4: Rotate the entire double-layer circle steadily in synchronization",
-      "Drill: Step in synchronized rotation while maintaining circle rigidity"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -352,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master ground circle stability and tight arm interlocking.",
+      "You can now: the first steps of Berd.",
       "In village contexts, Berd was performed at weddings and community festivals as a demonstration of collective strength and stamina.",
       "Next: Chapter 2."
      ],
@@ -367,16 +363,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Develop shoulder support and mounting coordination",
-   "level": "Weight Bearing",
+   "goal": "the building the dance of Berd",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Develop shoulder support and mounting coordination.",
-      "Level: Weight Bearing. Difficulty of the dance overall: advanced.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Berd.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
       "Your instructor: An experienced ensemble director from Yerevan emphasizing strength, group unity, and safety precision."
      ],
      "on_screen": [
@@ -421,28 +417,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a ground circle of dancers linking arms tightly",
-      "Step 2: Mount upper-tier dancers onto the shoulders of the ground circle",
-      "Drill: Practice shoulder-loading balance drills with safety partners"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Link upper-tier dancers tightly by arms to complete the second story",
-      "Step 4: Rotate the entire double-layer circle steadily in synchronization",
-      "Two-storey human wall: A secondary ring of dancers stands on the shoulders of the base circle with tightly linked arms.",
-      "Drill: Practice stepping in place under static shoulder weight"
+      "Two-storey human wall: A secondary ring of dancers stands on the shoulders of the base circle with tightly linked arms."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -500,7 +492,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Develop shoulder support and mounting coordination.",
+      "You can now: the building the dance of Berd.",
       "Boris Gevorgyan founded the Berd Dance Ensemble in Yerevan in 1963, making the fortress dance the signature piece of the ensemble.",
       "Next: Chapter 3."
      ],
@@ -515,16 +507,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute the rotating two-story human structure",
-   "level": "Full Tower",
+   "goal": "the dancing it fully of Berd",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute the rotating two-story human structure.",
-      "Level: Full Tower. Difficulty of the dance overall: advanced.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Berd.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
       "Your instructor: An experienced ensemble director from Yerevan emphasizing strength, group unity, and safety precision."
      ],
      "on_screen": [
@@ -569,26 +561,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Link upper-tier dancers tightly by arms to complete the second story",
-      "Step 2: Rotate the entire double-layer circle steadily in synchronization",
-      "Drill: Mount the full upper level onto the base circle"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Two-storey human wall: A secondary ring of dancers stands on the shoulders of the base circle with tightly linked arms.",
-      "Drill: Rotate the double circle steadily to martial drum cadence"
+      "Two-storey human wall: A secondary ring of dancers stands on the shoulders of the base circle with tightly linked arms."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -646,7 +636,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute the rotating two-story human structure.",
+      "You can now: the dancing it fully of Berd.",
       "Berd evolved from the historical Armenian game Gmbetakhagh in Vaspurakan.",
       "You know the dance. Go and dance it with people."
      ],
@@ -813,7 +803,8 @@
   "meter",
   "a verified recording to listen to",
   "licensed images (3 needed)",
-  "licensed reference footage"
+  "licensed reference footage",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Berd_(dance)",
@@ -822,6 +813,6 @@
  "claims_verified": 9,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "5d3d05f236355b22493ec67c342d3dc95754cd062e9bbfe81e6a39d3732eb3f7",
+ "input_fingerprint": "9c49d482bacb31c9ee47fd956601b6dd8ad18e88493109aad6b68e7ba1eae5ce",
  "hero_checked": "pass"
 }

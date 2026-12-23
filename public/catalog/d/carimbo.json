@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "carimbo",
  "name": "Carimbó",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -80,9 +80,7 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -91,6 +89,22 @@
     "not_vertical"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "OEAMiPeW9DE",
+    "title": "APRENDA DANÇAR CARIMBÓ PASSO A PASSO • DESBLOGADA",
+    "channel": "kaká cordovil",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "sd2ci6UoMLk",
+    "title": "Passo a passo Carimbó",
+    "channel": "Arte em pedra marmoraria pedra nobre",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "lambada",
    "lundu-brazil"
@@ -106,6 +120,16 @@
    "notable_figures": "Pinduca (known as the 'King of Carimbó'), Dona Onete, and Fafá de Belém.",
    "regional_variants": "Praieiro (coastal region), Pastoril (Marajó ranching fields), and Agrícola (agricultural and Amazonas region).",
    "lineage": "Carimbó is considered a precursor to the Lambada, Sirimbó, Lari Lari, and Tecno-brega."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Side-to-side swaying movement",
+    "Spinning while wearing a rounded skirt",
+    "Handkerchief retrieval game"
+   ],
+   "rhythm": "Syncopated rhythm",
+   "formation": "Circular formation",
+   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -180,6 +204,24 @@
    "reference_recordings": [],
    "sound_description": "A blend of African syncopated percussion, Indigenous maraca rhythms, and melodic guitar or flute lines."
   },
+  "movement_profile": {
+   "posture": "Loose and swaying",
+   "footwork": "Side-to-side movements",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "Frequent hip movements",
+   "formation_and_space": "Circular formation",
+   "partnering": "Flirtatious interaction involving a handkerchief",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Handkerchief retrieval",
+     "description": "The male partner attempts to pick up a handkerchief from the floor using only his mouth."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Drum of the Amazon",
    "logline": "Discover the history and movement of Carimbó, the heartbeat of Pará.",
@@ -192,11 +234,13 @@
     "The legacy of Pinduca and the birth of the Lambada.",
     "Carimbó today: activism and community identity."
    ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Rounded skirts spinning",
     "The curimbó drum being struck",
     "Maracas shaking"
    ],
+   "instructor_persona": "A local practitioner from Pará",
    "music_cue": "Traditional Carimbó percussion"
   },
   "connections": [
@@ -214,13 +258,35 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
   "researched_at": "2026-12-08T22:20:57Z",
   "qc_score": 9.85
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
@@ -231,16 +297,305 @@
    "study_video": "lesson"
   }
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "OEAMiPeW9DE",
+   "url": "https://www.youtube.com/watch?v=OEAMiPeW9DE",
+   "title": "APRENDA DANÇAR CARIMBÓ PASSO A PASSO • DESBLOGADA",
+   "channel": "kaká cordovil",
+   "analysed_on": "2026-12-10",
+   "level": "beginner",
+   "language": "Portuguese",
+   "counting_scheme": "1-2",
+   "parts": [
+    {
+     "t": "0:24",
+     "seconds": 24,
+     "segment": "intro",
+     "note": "Introduction to the Carimbó dance video"
+    },
+    {
+     "t": "0:42",
+     "seconds": 42,
+     "segment": "context",
+     "note": "Explaining outfit and skirt choices for the dance look"
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "breakdown",
+     "note": "Breaking down basic footwork step-by-step"
+    },
+    {
+     "t": "3:23",
+     "seconds": 203,
+     "segment": "breakdown",
+     "note": "Teaching hip movements and torso rhythm"
+    },
+    {
+     "t": "4:22",
+     "seconds": 262,
+     "segment": "breakdown",
+     "note": "Discussing styling differences for men and women"
+    },
+    {
+     "t": "6:27",
+     "seconds": 387,
+     "segment": "music_practice",
+     "note": "Practicing the steps and movements with music and dog partner"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Passo básico de pé",
+     "counts": "1-2"
+    },
+    {
+     "name": "Movimento de quadril",
+     "counts": "1-2"
+    }
+   ],
+   "cues": [
+    "Pé para frente e pé para trás",
+    "Mexe o quadril"
+   ],
+   "images": [
+    "É tipo ralar na boca da garrafa"
+   ],
+   "teacher_style": "The teacher uses a casual, humorous tone with personal anecdotes and self-deprecating jokes while demonstrating steps. She explains styling, clothing choices, and breaks down footwork and hip movements step-by-step.",
+   "distinctive_method": "Combining informal humor and pet interactions directly into a traditional dance tutorial.",
+   "what_works": [
+    "Clear visual demonstration of foot and hip placement",
+    "Humorous and engaging presentation style"
+   ],
+   "what_hinders": [
+    "Frequent tangents and loose structuring",
+    "Distractions from the pet dog in the room"
+   ],
+   "evidence": [
+    {
+     "start_s": 216,
+     "end_s": 230,
+     "topic": "movement",
+     "observation": "Teacher demonstrates stepping forward and back with hands on waist while standing in a room facing front",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight transfer technique",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 334,
+     "end_s": 355,
+     "topic": "movement",
+     "observation": "Teacher shifts hips side to side while holding skirt waistline",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "subtle pelvic articulation",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "sd2ci6UoMLk",
+   "url": "https://www.youtube.com/watch?v=sd2ci6UoMLk",
+   "title": "Passo a passo Carimbó",
+   "channel": "Arte em pedra marmoraria pedra nobre",
+   "analysed_on": "2026-12-11",
+   "level": "beginner",
+   "language": "Portuguese",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title screen with music intro"
+    },
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "breakdown",
+     "note": "Step 1 breakdown"
+    },
+    {
+     "t": "0:27",
+     "seconds": 27,
+     "segment": "breakdown",
+     "note": "Step 2 breakdown"
+    },
+    {
+     "t": "0:59",
+     "seconds": 59,
+     "segment": "breakdown",
+     "note": "Step 3 breakdown"
+    },
+    {
+     "t": "1:27",
+     "seconds": 87,
+     "segment": "breakdown",
+     "note": "Step 4 breakdown"
+    },
+    {
+     "t": "1:54",
+     "seconds": 114,
+     "segment": "breakdown",
+     "note": "Step 5 breakdown"
+    },
+    {
+     "t": "2:21",
+     "seconds": 141,
+     "segment": "music_practice",
+     "note": "Practice with music"
+    },
+    {
+     "t": "3:28",
+     "seconds": 208,
+     "segment": "full_demo",
+     "note": "Full choreography demonstration with traditional skirt"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Passo 1",
+     "counts": "4 counts",
+     "description": "Hip movement with feet on the ground and one foot on half-pointe"
+    },
+    {
+     "name": "Passo 2",
+     "counts": "4 counts",
+     "description": "Foot marking with diagonal arm and leg crossing"
+    },
+    {
+     "name": "Passo 3",
+     "counts": "4 counts",
+     "description": "Three steps and feet together with clap"
+    },
+    {
+     "name": "Passo 4",
+     "counts": "4 counts",
+     "description": "Side walking steps and turns"
+    },
+    {
+     "name": "Passo 5",
+     "counts": "4 counts",
+     "description": "Step and weight transfer with final turn"
+    }
+   ],
+   "cues": [
+    "Mexa o quadril",
+    "Dois pés no chão",
+    "Um pé na meia ponta",
+    "Marque 4 vezes com o pé",
+    "Gire 2 vezes"
+   ],
+   "teacher_style": "The instructor demonstrates step-by-step choreography using text captions and onscreen numbering for each movement. She provides verbal cues while dancing to the rhythm of the music.",
+   "distinctive_method": "Using on-screen text overlays for each step number and instruction instead of spoken commentary.",
+   "what_works": [
+    "Clear onscreen step numbers and text captions",
+    "Repetition of steps with music"
+   ],
+   "what_hinders": [
+    "Lack of verbal explanation beyond text captions"
+   ],
+   "evidence": [
+    {
+     "start_s": 5,
+     "end_s": 27,
+     "topic": "teaching",
+     "observation": "Instructor stands facing front with hands on hips demonstrating step 1 with text overlay",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "exact foot weight distribution due to static camera angle",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 28,
+     "end_s": 59,
+     "topic": "movement",
+     "observation": "Instructor demonstrates step 2 with side step and arm extension",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "fast movement blur on foot placement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 100,
+     "end_s": 126,
+     "topic": "movement",
+     "observation": "Instructor performs three steps and turns with clap",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "occlusion of feet during turn",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "79CaS6OTz4I",
+   "url": "https://www.youtube.com/watch?v=79CaS6OTz4I",
+   "analysed_on": "2026-11-25",
+   "observation": {
+    "setting": "Outdoor public boardwalk or plaza near water, with large colorful lettering 'ALTAAM' in the background.",
+    "dancers": "One solo dancer, appearing as a man in feminine traditional-style dress.",
+    "formation_and_space": "Solo performer staying in one general area, spinning and moving in place.",
+    "posture": "Upright torso, relaxed knees, weight shifting as the dancer spins.",
+    "footwork": "Quick shifting steps while turning, stepping side to side, partially obscured by the voluminous skirt.",
+    "arms_and_hands": "Arms held wide or raised above the head, holding and manipulating the large ruffled hem of the skirt to create sweeping circles.",
+    "hips_and_torso": "Hips and torso swaying and rotating naturally with the turns and hip movements.",
+    "partnering": "None, solo performance.",
+    "levels_jumps_turns": "Continuous rapid spins and turns on the spot, staying at ground level.",
+    "costume_and_props": "Elaborate multi-layered ruffled skirt with white, floral, green, and pink colors; decorative crop top; ornate headband or hair ornament.",
+    "cannot_infer": "Precise footwork details are obscured by the voluminous skirt layers.",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "strings"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 4,
+      "what": "Rapid continuous spinning while holding out the wide circular skirt to form a large wave-like shape."
+     },
+     {
+      "start_s": 8,
+      "end_s": 13,
+      "what": "Bending torso downward while continuing to spin with the skirt fully extended overhead."
+     },
+     {
+      "start_s": 20,
+      "end_s": 25,
+      "what": "Swinging arms upward and outward into a high frame while executing a fast full-body turn."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 5,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 6,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/carimbo.json"
  },
- "fingerprint": "927d3a4695809cab",
- "updated": "2026-12-22"
+ "fingerprint": "07c50403e2ed3e72",
+ "updated": "2026-12-23"
 }

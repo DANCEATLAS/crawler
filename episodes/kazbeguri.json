@@ -2,13 +2,13 @@
  "slug": "kazbeguri",
  "name": "Kazbeguri",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-13T01:30:50Z",
  "qc_score": 9.85,
- "status": "withheld-chapters",
+ "status": "draft",
  "release_status": "not_validated",
- "sacred": true,
- "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "sacred": false,
+ "chapters_note": null,
  "formula": {
   "episode_1": [
    "hook",
@@ -182,15 +182,19 @@
    },
    {
     "code": "first_step",
-    "title": "A respectful note",
-    "duration_s": 30,
+    "title": "Try one step",
+    "duration_s": 60,
     "narration": [
-     "Kazbeguri is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
+     "Before we go, one step. Upright, strict postural setup with shoulders set and core braced",
+     "Rhythmic, percussive downward foot stomps onto the flat or ball of the foot",
+     "Count it: 1-2-3-4.",
+     "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
-     "Calm wide shot, no demonstration"
+     "Instructor, front view, slow",
+     "Count on screen"
     ],
-    "music": "underscore"
+    "music": "lesson_slow"
    },
    {
     "code": "close",
@@ -206,9 +210,464 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 525
+  "runtime_s": 555
  },
- "chapters": [],
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the strict, upright mountain posture and basic downward stomp.",
+   "level": "Foundations",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the strict, upright mountain posture and basic downward stomp..",
+      "Level: Foundations. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Georgian dancer and repetiteur who teaches with focused discipline, emphasizing physical dignity, grounded weight, and the stark spirit of the northern mountains."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Strict, disciplined upper body with firm alignment, communicating physical strength and severity.",
+      "Controlled, upright, and held with strict discipline."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Upright, strict postural setup with shoulders set and core braced",
+      "Step 2: Rhythmic, percussive downward foot stomps onto the flat or ball of the foot",
+      "Footwork from the sources: Vigorous, percussive foot stomping executed in black boots.",
+      "Drill: Stand in neutral mountain stance with rigid spine and level eye line"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Dynamic directional changes driven by vigorous, synchronized pacing",
+      "Drill: Single-count heavy downward foot stomps alternating right and left"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Sustained 8-count marching drill maintaining strict upper-body stillness"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid loose, casual posture, soft unaccented stepping, or modern theatrical hip movements inconsistent with mountain discipline.",
+      "Teachers of this dance warn against: yumşaq olmamalıdır",
+      "Teachers of this dance warn against: əllər bu qaydada olmamalıdır"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture.",
+      "For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the strict, upright mountain posture and basic downward stomp..",
+      "Kazbeguri carries the symbolic and aesthetic meaning of endurance against a rough mountain environment.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Synchronize vigorous stomping sequences with drum cadences.",
+   "level": "Rhythm and Impact",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Synchronize vigorous stomping sequences with drum cadences..",
+      "Level: Rhythm and Impact. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Georgian dancer and repetiteur who teaches with focused discipline, emphasizing physical dignity, grounded weight, and the stark spirit of the northern mountains."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Strict, disciplined upper body with firm alignment, communicating physical strength and severity.",
+      "Controlled, upright, and held with strict discipline."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Upright, strict postural setup with shoulders set and core braced",
+      "Step 2: Rhythmic, percussive downward foot stomps onto the flat or ball of the foot",
+      "Drill: Double stomp cadence on alternating feet"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Dynamic directional changes driven by vigorous, synchronized pacing",
+      "Foot Stomping: Forceful, percussive strikes into the floor imitating the rugged, cold alpine terrain.",
+      "Drill: Forward traveling stomp sequence across four counts"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Abrupt halt and freeze drill on the eighth count"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid loose, casual posture, soft unaccented stepping, or modern theatrical hip movements inconsistent with mountain discipline.",
+      "Teachers of this dance warn against: yumşaq olmamalıdır",
+      "Teachers of this dance warn against: əllər bu qaydada olmamalıdır"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture.",
+      "For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Synchronize vigorous stomping sequences with drum cadences..",
+      "The broad staging and international projection of Georgian folk dances, including the mountain repertoire, were popularized by Iliko Sukhishvili and Nino Ramishvili, founders of the Sukhishvili Georgian National Ballet in 1945.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute continuous high-vigor stepping while preserving strict physical uniformity.",
+   "level": "Ensemble Drive",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute continuous high-vigor stepping while preserving strict physical uniformity..",
+      "Level: Ensemble Drive. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Georgian dancer and repetiteur who teaches with focused discipline, emphasizing physical dignity, grounded weight, and the stark spirit of the northern mountains."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Strict, disciplined upper body with firm alignment, communicating physical strength and severity.",
+      "Controlled, upright, and held with strict discipline."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Rhythmic, percussive downward foot stomps onto the flat or ball of the foot",
+      "Step 2: Dynamic directional changes driven by vigorous, synchronized pacing",
+      "Drill: Continuous rhythmic stomping combinations across 16 counts"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Foot Stomping: Forceful, percussive strikes into the floor imitating the rugged, cold alpine terrain.",
+      "Drill: Synchronized line transitions maintaining strict spacing"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Full-speed rehearsal with live percussion and bagpipe drone simulation"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid loose, casual posture, soft unaccented stepping, or modern theatrical hip movements inconsistent with mountain discipline.",
+      "Teachers of this dance warn against: yumşaq olmamalıdır",
+      "Teachers of this dance warn against: əllər bu qaydada olmamalıdır"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture.",
+      "For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute continuous high-vigor stepping while preserving strict physical uniformity..",
+      "Part of the ancient lineage of Georgian folk dancing, which traces to pre-Christian ritual practices documented in archaeological finds like those of Trialeti and Armatsikhe, later refined through medieval court patronage and 20th-century national stage choreographies.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -272,9 +731,9 @@
    "title": "Kazbeguri - georgian dance of shepherds on Kazbegi mountain"
   },
   "wardrobe": {
-   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
-   "dress_the_narrator": false,
-   "restricted_attire": true,
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
    "from_sources": "Performers wear an all-black ensemble consisting of long black-coloured shirts, black trousers, black headgear, and pairs of black boots. The austere, dark visual presentation emphasizes the severe alpine character of the dance.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3AGeorgian_dance_7.jpg",
@@ -425,6 +884,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "f4f0c79a1d3015eb84905086bc6206aa2dada40b985ee81dda2650fd38e9a386",
+ "input_fingerprint": "016db55c9a2a192eb711f99e09493c1c8a8714bdc8e8c2b43c63a3285bf7305a",
  "hero_checked": "pass"
 }

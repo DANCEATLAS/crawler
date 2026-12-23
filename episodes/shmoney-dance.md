@@ -1,8 +1,8 @@
 # Shmoney dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; two or more connections
+**Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A Brooklyn street dance historian with a deep connection to the 2010s NYC rap scene.
@@ -77,13 +77,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Stand with feet shoulder-width apart
-NARRATION: Sway the upper body rhythmically from side to side
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: How a spontaneous moment in a Brooklyn street video became a billion-view global phenomenon and a staple of pop culture.
@@ -91,11 +88,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic upper body sway · 13 min
+## Chapter 1 · First steps — the first steps of Shmoney dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic upper body sway.
-NARRATION: Level: The Groove. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Shmoney dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A Brooklyn street dance historian with a deep connection to the 2010s NYC rap scene.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -116,27 +113,22 @@ ON SCREEN: Metronome at 58 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stand with feet shoulder-width apart
-NARRATION: Step 2: Sway the upper body rhythmically from side to side
-NARRATION: Drill: Side-to-side torso shifts on the beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Swing arms loosely in coordination with the body sway
-NARRATION: Step 4: Optional: Toss a hat into the air as a signature finish
-NARRATION: Drill: Relaxing the shoulders to find the 'bounce'
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating arm swings with the torso movement
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +136,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Overly rigid movements; the dance requires a fluid, relaxed upper body
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic upper body sway while seated in a sturdy chair, focusing on shoulder and arm movement. · For children: A 'freeze dance' version where children must toss a soft hat and catch it while maintaining the rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic upper body sway while seated in a sturdy chair, focusing on shoulder and arm movement. · For children: A 'freeze dance' version where children must toss a soft hat and catch it while maintaining the rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -156,18 +146,18 @@ ON SCREEN: Track: lesson_full at 84 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic upper body sway.
+NARRATION: You can now: the first steps of Shmoney dance.
 NARRATION: Originally a spontaneous street dance, it became a celebratory gesture used in various public arenas.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Sync the movement to the 'About a week ago' lyric · 13 min
+## Chapter 2 · Building the dance — the building the dance of Shmoney dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Sync the movement to the 'About a week ago' lyric.
-NARRATION: Level: The Timing. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Shmoney dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A Brooklyn street dance historian with a deep connection to the 2010s NYC rap scene.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -188,19 +178,14 @@ ON SCREEN: Metronome at 58 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stand with feet shoulder-width apart
-NARRATION: Step 2: Sway the upper body rhythmically from side to side
-NARRATION: Drill: Identifying the rhythmic pocket of the Jahlil Beats production
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Swing arms loosely in coordination with the body sway
-NARRATION: Step 4: Optional: Toss a hat into the air as a signature finish
 NARRATION: The Hat Toss: Tossing a baseball cap into the air while continuing the rhythmic sway
-NARRATION: Drill: Practicing the sway at half-time and full-time
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +195,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Adding the signature head nod
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +202,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Overly rigid movements; the dance requires a fluid, relaxed upper body
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic upper body sway while seated in a sturdy chair, focusing on shoulder and arm movement. · For children: A 'freeze dance' version where children must toss a soft hat and catch it while maintaining the rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic upper body sway while seated in a sturdy chair, focusing on shoulder and arm movement. · For children: A 'freeze dance' version where children must toss a soft hat and catch it while maintaining the rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -230,18 +212,18 @@ ON SCREEN: Track: lesson_full at 84 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Sync the movement to the 'About a week ago' lyric.
+NARRATION: You can now: the building the dance of Shmoney dance.
 NARRATION: Bobby Shmurda is the central figure and creator of the dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Incorporate the hat toss · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Shmoney dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate the hat toss.
-NARRATION: Level: The Signature. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Shmoney dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: A Brooklyn street dance historian with a deep connection to the 2010s NYC rap scene.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -262,17 +244,14 @@ ON SCREEN: Metronome at 58 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Swing arms loosely in coordination with the body sway
-NARRATION: Step 2: Optional: Toss a hat into the air as a signature finish
-NARRATION: Drill: Simulating the hat toss without losing the rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Hat Toss: Tossing a baseball cap into the air while continuing the rhythmic sway
-NARRATION: Drill: Practicing the 'look away' during the toss
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +261,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combining all elements for a full 8-count sequence
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -290,9 +268,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Overly rigid movements; the dance requires a fluid, relaxed upper body
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic upper body sway while seated in a sturdy chair, focusing on shoulder and arm movement. · For children: A 'freeze dance' version where children must toss a soft hat and catch it while maintaining the rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic upper body sway while seated in a sturdy chair, focusing on shoulder and arm movement. · For children: A 'freeze dance' version where children must toss a soft hat and catch it while maintaining the rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -302,7 +278,7 @@ ON SCREEN: Track: lesson_full at 84 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate the hat toss.
+NARRATION: You can now: the dancing it fully of Shmoney dance.
 NARRATION: The Shmoney dance is a descendant of Brooklyn's street dance traditions and broader hip-hop culture.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,13 +2,13 @@
  "slug": "mongol-biyelgee-mongolia",
  "name": "Mongol Biyelgee",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-17T16:37:41Z",
  "qc_score": 10.0,
- "status": "withheld-chapters",
+ "status": "draft",
  "release_status": "not_validated",
- "sacred": true,
- "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "sacred": false,
+ "chapters_note": null,
  "formula": {
   "episode_1": [
    "hook",
@@ -192,15 +192,19 @@
    },
    {
     "code": "first_step",
-    "title": "A respectful note",
-    "duration_s": 30,
+    "title": "Try one step",
+    "duration_s": 60,
     "narration": [
-     "Mongol Biyelgee is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
+     "Before we go, one step. Assume a cross-legged, half-seated, or deep squatting position before the central floor area.",
+     "Incline upper torso slightly forward while maintaining a stable seated base.",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
-     "Calm wide shot, no demonstration"
+     "Instructor, front view, slow",
+     "Count on screen"
     ],
-    "music": "underscore"
+    "music": "lesson_slow"
    },
    {
     "code": "close",
@@ -216,9 +220,465 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 525
+  "runtime_s": 555
  },
- "chapters": [],
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the seated posture and upper-body shoulder isolation.",
+   "level": "Foundation",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the seated posture and upper-body shoulder isolation..",
+      "Level: Foundation. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative, respectful cultural practitioner focused on precise posture, historic context, and authentic regional upper-body isolations."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Seated cross-legged, half-sitting, or squatting low to the floor, often with the torso inclined slightly forward.",
+      "Expressive arm extensions, hand articulation, and wrist flicks depicting work tasks like milking cows, cooking, sewing, and hunting.",
+      "Isolated shoulder rolls, chest movements, and torso inclines while maintaining a firm seated foundation."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Rhythmic accompaniment matched to upper-body isolations and vocal couplets..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Assume a cross-legged, half-seated, or deep squatting position before the central floor area.",
+      "Step 2: Incline upper torso slightly forward while maintaining a stable seated base.",
+      "Footwork from the sources: Feet remain stationary on the ground without traveling steps due to restricted ger hearth space.",
+      "Drill: Practice sitting cross-legged while keeping the spine neutral and head steady."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute rhythmic shoulder isolations (rolling forward and backward to the musical beat).",
+      "Step 4: Extend arms outward, using wrist flicking and finger articulation to mimic household gestures such as milking or sewing.",
+      "Drill: Perform alternating forward and backward shoulder rolls to rhythmic counts."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combine chest flexes with steady breathing while grounded."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid moving feet across the floor or using room-wide traveling steps, as traditional execution is spatially restricted."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform cross-legged or in a standard chair, focusing strictly on shoulder rolls, chest movements, and hand gestures. · For children: Pantomime nomadic daily tasks (milking, cooking, sewing) in a seated circle to the rhythm of string music."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform cross-legged or in a standard chair, focusing strictly on shoulder rolls, chest movements, and hand gestures.",
+      "For children: Pantomime nomadic daily tasks (milking, cooking, sewing) in a seated circle to the rhythm of string music."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the seated posture and upper-body shoulder isolation..",
+      "Biyelgee is performed during major family and community events, including weddings, seasonal feasts, labor celebrations, and ethnic gatherings.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Integrate hand and arm gestures representing nomadic daily tasks.",
+   "level": "Expression",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Integrate hand and arm gestures representing nomadic daily tasks..",
+      "Level: Expression. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative, respectful cultural practitioner focused on precise posture, historic context, and authentic regional upper-body isolations."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Seated cross-legged, half-sitting, or squatting low to the floor, often with the torso inclined slightly forward.",
+      "Expressive arm extensions, hand articulation, and wrist flicks depicting work tasks like milking cows, cooking, sewing, and hunting.",
+      "Isolated shoulder rolls, chest movements, and torso inclines while maintaining a firm seated foundation."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Rhythmic accompaniment matched to upper-body isolations and vocal couplets..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Assume a cross-legged, half-seated, or deep squatting position before the central floor area.",
+      "Step 2: Incline upper torso slightly forward while maintaining a stable seated base.",
+      "Drill: Practice wrist turns mimicking hand-milking motions."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute rhythmic shoulder isolations (rolling forward and backward to the musical beat).",
+      "Step 4: Extend arms outward, using wrist flicking and finger articulation to mimic household gestures such as milking or sewing.",
+      "Airag Cup Balance: Balancing cups filled with airag on the head, hands, or bent knees while performing upper-body shoulder isolations.",
+      "Zakhchin Squat: Dancing while maintaining a low squat posture with the upper body inclined forward.",
+      "Drill: Execute fluid arm sweeps representing sewing and weaving movements."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid moving feet across the floor or using room-wide traveling steps, as traditional execution is spatially restricted."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform cross-legged or in a standard chair, focusing strictly on shoulder rolls, chest movements, and hand gestures. · For children: Pantomime nomadic daily tasks (milking, cooking, sewing) in a seated circle to the rhythm of string music."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform cross-legged or in a standard chair, focusing strictly on shoulder rolls, chest movements, and hand gestures.",
+      "For children: Pantomime nomadic daily tasks (milking, cooking, sewing) in a seated circle to the rhythm of string music."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Confined stationary spot in front of the ger hearth, or sunwise circle formation for circle variant."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate hand and arm gestures representing nomadic daily tasks..",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Perform regional prop-balancing techniques.",
+   "level": "Balance",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Perform regional prop-balancing techniques..",
+      "Level: Balance. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative, respectful cultural practitioner focused on precise posture, historic context, and authentic regional upper-body isolations."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Seated cross-legged, half-sitting, or squatting low to the floor, often with the torso inclined slightly forward.",
+      "Expressive arm extensions, hand articulation, and wrist flicks depicting work tasks like milking cows, cooking, sewing, and hunting.",
+      "Isolated shoulder rolls, chest movements, and torso inclines while maintaining a firm seated foundation."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Rhythmic accompaniment matched to upper-body isolations and vocal couplets..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Execute rhythmic shoulder isolations (rolling forward and backward to the musical beat).",
+      "Step 2: Extend arms outward, using wrist flicking and finger articulation to mimic household gestures such as milking or sewing.",
+      "Drill: Maintain a stable head position while balancing a flat prop while isolating shoulders."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Airag Cup Balance: Balancing cups filled with airag on the head, hands, or bent knees while performing upper-body shoulder isolations.",
+      "Zakhchin Squat: Dancing while maintaining a low squat posture with the upper body inclined forward.",
+      "Drill: Practice bent-knee outward positioning while maintaining steady upper-body rhythm."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid moving feet across the floor or using room-wide traveling steps, as traditional execution is spatially restricted."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform cross-legged or in a standard chair, focusing strictly on shoulder rolls, chest movements, and hand gestures. · For children: Pantomime nomadic daily tasks (milking, cooking, sewing) in a seated circle to the rhythm of string music."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform cross-legged or in a standard chair, focusing strictly on shoulder rolls, chest movements, and hand gestures.",
+      "For children: Pantomime nomadic daily tasks (milking, cooking, sewing) in a seated circle to the rhythm of string music."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Confined stationary spot in front of the ger hearth, or sunwise circle formation for circle variant."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Perform regional prop-balancing techniques..",
+      "Biyelgee represents the core historical lineage of Mongolian body dance, nurtured primarily by the Western Mongolian Oirat groups in Khovd and Uvs provinces.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -280,9 +740,9 @@
    "title": null
   },
   "wardrobe": {
-   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
-   "dress_the_narrator": false,
-   "restricted_attire": true,
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
    "from_sources": "The traditional setting for Biyelgee is inside the ger dwelling near the central hearth. Dancers wear elaborate ethnic costumes featuring community-specific color schemes, embroidery, leather crafting, quilting, and metallic embellishments. Outfits are completed with silver and gold jewelry. Performers from the Bayid and Dörvöd groups often incorporate props, balancing cups of airag (fermented mare's milk) on their head, hands, or bent knees during the dance.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
@@ -389,6 +849,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9ac4a00ac3551a158283cc5d8acb465674c8a362a12bf0f09c1d629a95c115b2",
+ "input_fingerprint": "7d2470748921f74f9c78a2e90c636b440fcc7213ade8a4b22d71a3d09d10717d",
  "hero_checked": "pass"
 }

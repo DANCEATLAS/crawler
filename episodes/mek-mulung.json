@@ -2,7 +2,7 @@
  "slug": "mek-mulung",
  "name": "Mek Mulung",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-04T18:56:58Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -188,17 +188,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Bertabuh: Stand in the performance space as the instruments play simultaneously",
-     "Bertabik: Perform the opening group song with arm movements",
-     "Count it: 5-6-7-8 and 1-2-3-4-5-6-7-8.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -220,15 +218,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic arm swing",
-   "level": "beginner",
+   "goal": "the first steps of Mek Mulung",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic arm swing.",
+      "Chapter 1 — First steps. Today: the first steps of Mek Mulung.",
       "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A village elder from Wang Tepus who emphasizes community spirit over technical perfection"
      ],
@@ -272,34 +270,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Bertabuh: Stand in the performance space as the instruments play simultaneously",
-      "Step 2: Bertabik: Perform the opening group song with arm movements",
-      "Drill: Rhythmic to-and-fro swinging in time with a drum beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8 and 1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: To-and-fro arm swing: Swing arms rhythmically in front of the body",
-      "Step 4: Up-and-down arm swing: Abbreviated vertical arm movements",
-      "Drill: Abbreviated up-and-down arm movements"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8 and 1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -308,8 +304,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinating arm swings with syllabic chanting"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -325,14 +320,10 @@
       "Avoid overly refined or fluid movements; the style is historically 'crude' and abbreviated"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: The arm-centric nature of the dance makes it ideal for a seated version focusing on the to-and-fro swings. · For children: A storytelling game where children take turns being the 'King' or 'Princess' using the arm swings."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: The arm-centric nature of the dance makes it ideal for a seated version focusing on the to-and-fro swings.",
-      "For children: A storytelling game where children take turns being the 'King' or 'Princess' using the arm swings."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -354,7 +345,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic arm swing.",
+      "You can now: the first steps of Mek Mulung.",
       "Originally a post-harvest celebration, Mek Mulung serves as a means of promoting social interaction and dialogue.",
       "Next: Chapter 2."
      ],
@@ -421,16 +412,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Tarian Sembah: Execute the salutation dance to the audience and musicians"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8 and 1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -471,14 +463,10 @@
       "Avoid overly refined or fluid movements; the style is historically 'crude' and abbreviated"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: The arm-centric nature of the dance makes it ideal for a seated version focusing on the to-and-fro swings. · For children: A storytelling game where children take turns being the 'King' or 'Princess' using the arm swings."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: The arm-centric nature of the dance makes it ideal for a seated version focusing on the to-and-fro swings.",
-      "For children: A storytelling game where children take turns being the 'King' or 'Princess' using the arm swings."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -567,17 +555,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Up-and-down arm swing: Abbreviated vertical arm movements",
-      "Step 2: Tarian Sembah: Execute the salutation dance to the audience and musicians"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8 and 1-2-3-4-5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -618,14 +606,10 @@
       "Avoid overly refined or fluid movements; the style is historically 'crude' and abbreviated"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: The arm-centric nature of the dance makes it ideal for a seated version focusing on the to-and-fro swings. · For children: A storytelling game where children take turns being the 'King' or 'Princess' using the arm swings."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: The arm-centric nature of the dance makes it ideal for a seated version focusing on the to-and-fro swings.",
-      "For children: A storytelling game where children take turns being the 'King' or 'Princess' using the arm swings."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -842,7 +826,8 @@
   "meter",
   "a verified recording to listen to",
   "licensed images (3 needed)",
-  "licensed reference footage"
+  "licensed reference footage",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Mek_Mulung",
@@ -852,6 +837,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "5dc2fdbb652938586e1d2ba20ae6a7ccf74a14a5196ef4b363c2e7ede2da787b",
+ "input_fingerprint": "5db87e15196dcc5ccf3e41b11b7df8a4fd1f62e3d45cea7200a5029231a2a423",
  "hero_checked": "pass"
 }

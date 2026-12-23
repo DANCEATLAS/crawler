@@ -1,8 +1,8 @@
 # Lebang Boomani — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An encouraging cultural practitioner focused on Tripuri heritage and rhythmic narrative expression.
@@ -75,13 +75,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Men handle bamboo tokkas (clappers) in rhythmic cadence to set the tempo.
-NARRATION: Women hold colorful scarves in hand and wave them rhythmically across body levels.
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: On the hill slopes of northeastern India, Tripuri dancers use bamboo clappers and bright scarves to lure seasonal insects, turning an ancient harvest prophecy into rhythm.
@@ -89,11 +86,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic steady strike of the bamboo tokka clapper pattern. · 13 min
+## Chapter 1 · First steps — the first steps of Lebang Boomani · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic steady strike of the bamboo tokka clapper pattern..
-NARRATION: Level: Level 1: Rhythm and Clappers. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Lebang Boomani.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: An encouraging cultural practitioner focused on Tripuri heritage and rhythmic narrative expression.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -113,18 +110,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Men handle bamboo tokkas (clappers) in rhythmic cadence to set the tempo.
-NARRATION: Step 2: Women hold colorful scarves in hand and wave them rhythmically across body levels.
-NARRATION: Drill: Practice single-strike timing on the tokka.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Women move across the space mimicking the gathering and catching of lebang insects.
-NARRATION: Drill: Maintain a steady rhythmic tempo in unison with group members.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -147,18 +141,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic steady strike of the bamboo tokka clapper pattern..
+NARRATION: You can now: the first steps of Lebang Boomani.
 NARRATION: Lebang Boomani is performed at harvest time, specifically during the lull in agricultural work after the Garia sowing festival when swarms of lebang insects visit hill slopes to eat freshly sown seeds.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Learn the sweeping hand and arm movements using colorful scarves. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Lebang Boomani · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Learn the sweeping hand and arm movements using colorful scarves..
-NARRATION: Level: Level 2: Scarf Trajectory. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Lebang Boomani.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor: An encouraging cultural practitioner focused on Tripuri heritage and rhythmic narrative expression.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -178,18 +172,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Men handle bamboo tokkas (clappers) in rhythmic cadence to set the tempo.
-NARRATION: Step 2: Women hold colorful scarves in hand and wave them rhythmically across body levels.
-NARRATION: Drill: Practice wide figure-eight scarf sweeps across the chest.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Women move across the space mimicking the gathering and catching of lebang insects.
 NARRATION: Tokka clapping: Men manipulate bamboo clappers to generate rhythmic sounds attracting insects.
 NARRATION: Scarf wave capture: Women manipulate colorful scarves in sweeping motions to represent capturing lebang insects.
-NARRATION: Drill: Coordinate spatial movement with the strike of the tokka.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,7 +205,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the sweeping hand and arm movements using colorful scarves..
+NARRATION: You can now: the building the dance of Lebang Boomani.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -245,11 +235,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Women hold colorful scarves in hand and wave them rhythmically across body levels.
-NARRATION: Step 2: Women move across the space mimicking the gathering and catching of lebang insects.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tokka clapping: Men manipulate bamboo clappers to generate rhythmic sounds attracting insects.

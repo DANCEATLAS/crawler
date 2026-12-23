@@ -2,7 +2,7 @@
  "slug": "dhan-nach",
  "name": "Dhan Nach",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-14T16:21:48Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -189,17 +189,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Hold hands with partners or group members",
-     "Form a straight line or circle",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -221,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn basic hand-holding and stepping",
-   "level": "Beginner",
+   "goal": "the first steps of Dhan Nach",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn basic hand-holding and stepping.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Dhan Nach.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: Limbu cultural elder with deep knowledge of Dhan Nach and Palam songs"
      ],
      "on_screen": [
@@ -274,34 +272,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Hold hands with partners or group members",
-      "Step 2: Form a straight line or circle",
-      "Drill: Practice holding hands in a circle"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Step rhythmically in time with Palam song",
-      "Step 4: Perform hand-holding movements over paddy",
-      "Drill: Step in rhythm with a simple 'Ha... Ha... Ha...' chant"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -310,8 +306,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Move hands rhythmically over an imaginary paddy"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -353,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn basic hand-holding and stepping.",
+      "You can now: the first steps of Dhan Nach.",
       "Dhan Nach is performed during marriages, festivals such as Udhauli, carnivals, and celebrations.",
       "Next: Chapter 2."
      ],
@@ -368,16 +363,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Perform in pairs and lines",
-   "level": "Intermediate",
+   "goal": "the building the dance of Dhan Nach",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Perform in pairs and lines.",
-      "Level: Intermediate. Difficulty of the dance overall: beginner.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Dhan Nach.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
       "Your instructor: Limbu cultural elder with deep knowledge of Dhan Nach and Palam songs"
      ],
      "on_screen": [
@@ -421,25 +416,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Repeat call 'Ha... Ha... Ha...' to mimic scaring birds",
-      "Drill: Form straight lines and circles"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Hand-holding over paddy: Dancers hold hands and move rhythmically over the paddy to symbolically separate husks",
-      "Drill: Coordinate stepping with partner"
+      "Hand-holding over paddy: Dancers hold hands and move rhythmically over the paddy to symbolically separate husks"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -456,8 +450,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Sing basic Palam calls while dancing"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -499,7 +492,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform in pairs and lines.",
+      "You can now: the building the dance of Dhan Nach.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -513,16 +506,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Sustain dance for extended time",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Dhan Nach",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Sustain dance for extended time.",
-      "Level: Advanced. Difficulty of the dance overall: beginner.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Dhan Nach.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
       "Your instructor: Limbu cultural elder with deep knowledge of Dhan Nach and Palam songs"
      ],
      "on_screen": [
@@ -566,26 +559,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Perform hand-holding movements over paddy",
-      "Step 2: Repeat call 'Ha... Ha... Ha...' to mimic scaring birds",
-      "Drill: Practice endurance stepping for longer periods"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Hand-holding over paddy: Dancers hold hands and move rhythmically over the paddy to symbolically separate husks",
-      "Drill: Lead Palam singing in groups"
+      "Hand-holding over paddy: Dancers hold hands and move rhythmically over the paddy to symbolically separate husks"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -602,8 +593,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Explore variations in hand movements"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -645,7 +635,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Sustain dance for extended time.",
+      "You can now: the dancing it fully of Dhan Nach.",
       "Dhan Nach is a Limbu folk dance rooted in agricultural rituals and local mythology, passed down through generations in Limbuwan and neighboring regions.",
       "You know the dance. Go and dance it with people."
      ],
@@ -797,6 +787,7 @@
   "the costume & setting section",
   "notable figures",
   "two or more connections",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -806,6 +797,6 @@
  "claims_verified": 11,
  "claims": 11,
  "polished": false,
- "input_fingerprint": "e35f1708840ed1550474090c9f9406d143297746b71076d3fcc2832b4dcbc37b",
+ "input_fingerprint": "331185d16798a8016ee3b50412be85a2e347800c3956583cc317165b4cf7bb05",
  "hero_checked": "pass"
 }

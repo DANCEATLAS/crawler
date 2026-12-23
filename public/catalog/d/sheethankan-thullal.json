@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sheethankan-thullal",
  "name": "Sheethankan Thullal",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -95,9 +95,7 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -119,6 +117,12 @@
    "notable_figures": "The form was discovered by the famous Malayalam poet Kunchan Nambiar.",
    "regional_variants": "The other two major Thullal forms are Ottan Thullal and Parayan Thullal.",
    "lineage": "The dance belongs to the Thullal family of performance arts in Kerala."
+  },
+  "teaching": {
+   "rhythm": "Kakali meter",
+   "formation": "Minimum of three persons: one performer and two musicians",
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -219,6 +223,19 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "Emphasis on gestures",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Staged performance with at least one performer and two musicians",
+   "partnering": "not described in sources",
+   "tempo_feel": "Very slow",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "not described in sources",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Slow Poetry of Ambalappuzha",
    "logline": "An exploration of Sheethankan Thullal, the deliberate and gesture-heavy dance form of Kerala.",
@@ -235,6 +252,7 @@
     "Coconut leaf costumes",
     "Midnight stage lighting"
    ],
+   "instructor_persona": "not described in sources",
    "music_cue": "not described in sources"
   },
   "connections": [
@@ -252,13 +270,35 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "researched_at": "2026-11-13T17:37:09Z",
   "qc_score": 8.65
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
   "via": {
    "posture": "performance",
    "arms": "performance",
@@ -266,16 +306,81 @@
    "sound": "performance"
   }
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "performances": [
+  {
+   "youtube_id": "SCSENIqvQS4",
+   "url": "https://www.youtube.com/watch?v=SCSENIqvQS4",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "A simple, indoor, white-walled room with a concrete floor, with three musicians sitting on the floor to the left of the dancer.",
+    "dancers": "One solo male dancer.",
+    "formation_and_space": "The dancer moves within a small, central area, occasionally moving forward and backward.",
+    "posture": "The dancer maintains a deep, wide-legged squat (ardhamandala) for much of the performance, with the torso held upright.",
+    "footwork": "The dancer performs rhythmic, percussive steps, often lifting the feet and striking the floor with the heels or balls of the feet in time with the music. The exact weight transfer is difficult to see due to the camera angle and the dancer's costume.",
+    "arms_and_hands": "The arms are held in various positions, often extended or bent at the elbows, with the hands performing intricate mudras (gestures). The dancer also holds small, decorative, fan-like objects in each hand.",
+    "hips_and_torso": "The torso remains relatively stable, while the hips and legs are used to maintain the deep squat and facilitate the rhythmic movements.",
+    "partnering": "None.",
+    "levels_jumps_turns": "The dancer stays primarily at a low level due to the deep squat, but occasionally performs small jumps and turns.",
+    "costume_and_props": "The dancer wears a traditional, brightly colored costume with a layered skirt, a decorated chest piece, and a headpiece. The dancer's face is painted with makeup. The dancer holds two small, fan-like props.",
+    "cannot_infer": "The low-resolution video and the dancer's elaborate costume make it difficult to see the exact footwork and weight transfer.",
+    "music_heard": {
+     "instruments": [
+      "drum",
+      "cymbals"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "The dancer performs a deep, wide-legged squat while rhythmically striking the floor with their feet."
+     },
+     {
+      "start_s": 13,
+      "end_s": 18,
+      "what": "The dancer performs a series of rhythmic, percussive steps while maintaining a deep squat."
+     },
+     {
+      "start_s": 25,
+      "end_s": 30,
+      "what": "The dancer performs intricate hand gestures while moving their arms in a fluid, rhythmic motion."
+     },
+     {
+      "start_s": 42,
+      "end_s": 47,
+      "what": "The dancer performs a series of rhythmic, percussive steps while maintaining a deep squat."
+     },
+     {
+      "start_s": 50,
+      "end_s": 55,
+      "what": "The dancer performs intricate hand gestures while moving their arms in a fluid, rhythmic motion."
+     },
+     {
+      "start_s": 103,
+      "end_s": 108,
+      "what": "The dancer performs a series of rhythmic, percussive steps while maintaining a deep squat."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 5,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/sheethankan-thullal.json"
  },
- "fingerprint": "51a4f3b81f1e1f16",
- "updated": "2026-12-22"
+ "fingerprint": "7a590e2afdeaddfb",
+ "updated": "2026-12-23"
 }

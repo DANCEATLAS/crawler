@@ -2,7 +2,7 @@
  "slug": "contact-improvisation",
  "name": "Contact Improvisation",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-22T17:34:09Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -182,17 +182,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Small Dance: Stand upright in stillness, observing internal micro-adjustments of balance and weight.",
-     "Rolling Point of Contact: Maintain continuous physical touch with a partner while moving, allowing the touchpoint to roll smoothly over body surfaces.",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -214,16 +212,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Develop somatic awareness of posture and micro-weight adjustments.",
-   "level": "Sensing Weight",
+   "goal": "the first steps of Contact Improvisation",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Develop somatic awareness of posture and micro-weight adjustments..",
-      "Level: Sensing Weight. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Contact Improvisation.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: Calm, observational, somatic, and deeply grounded in physical mechanics and weight sharing."
      ],
      "on_screen": [
@@ -267,34 +265,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Small Dance: Stand upright in stillness, observing internal micro-adjustments of balance and weight.",
-      "Step 2: Rolling Point of Contact: Maintain continuous physical touch with a partner while moving, allowing the touchpoint to roll smoothly over body surfaces.",
-      "Drill: Practice the Small Dance standing still for 5 minutes."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Table-Top Position: Support a partner's weight on all fours with a stable flat back.",
-      "Step 4: Aikido Roll: Roll shoulder-to-hip across the floor to absorb weight and transition smoothly into or out of contact.",
-      "Drill: Floor rolling focusing on full body relaxation."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -303,8 +299,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Partner leaning to give and take light shoulder weight."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,14 +316,10 @@
       "Teachers of this dance warn against: being too perpendicular like two logs"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the Small Dance seated in a chair, focusing on spinal micro-adjustments and gentle touch contact through palms or arms with a partner. · For children: Play 'Sticky Points' where partners must keep a soft ball or palm touching while moving together across the room without dropping contact."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the Small Dance seated in a chair, focusing on spinal micro-adjustments and gentle touch contact through palms or arms with a partner.",
-      "For children: Play 'Sticky Points' where partners must keep a soft ball or palm touching while moving together across the room without dropping contact."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -350,7 +341,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Develop somatic awareness of posture and micro-weight adjustments..",
+      "You can now: the first steps of Contact Improvisation.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -364,16 +355,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Maintain continuous contact without losing tactile focus.",
-   "level": "The Rolling Contact",
+   "goal": "the building the dance of Contact Improvisation",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Maintain continuous contact without losing tactile focus..",
-      "Level: The Rolling Contact. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Contact Improvisation.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: Calm, observational, somatic, and deeply grounded in physical mechanics and weight sharing."
      ],
      "on_screen": [
@@ -417,17 +408,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Surfing: Pass fluidly over a partner's rolling or kneeling body using shared momentum.",
-      "Drill: Palm-to-palm touch tracking around the room."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -435,8 +426,7 @@
      "duration_s": 150,
      "narration": [
       "Small Dance: Standing solo meditation observing tiny involuntary postural adjustments that maintain balance.",
-      "Rolling Point: Continuous, smooth movement maintaining a single shifting point of tactile contact between partners.",
-      "Drill: Back-to-back rolling while maintaining single contact point."
+      "Rolling Point: Continuous, smooth movement maintaining a single shifting point of tactile contact between partners."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -453,8 +443,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Table-top support entry and exit."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -471,14 +460,10 @@
       "Teachers of this dance warn against: being too perpendicular like two logs"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the Small Dance seated in a chair, focusing on spinal micro-adjustments and gentle touch contact through palms or arms with a partner. · For children: Play 'Sticky Points' where partners must keep a soft ball or palm touching while moving together across the room without dropping contact."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the Small Dance seated in a chair, focusing on spinal micro-adjustments and gentle touch contact through palms or arms with a partner.",
-      "For children: Play 'Sticky Points' where partners must keep a soft ball or palm touching while moving together across the room without dropping contact."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -500,7 +485,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Maintain continuous contact without losing tactile focus..",
+      "You can now: the building the dance of Contact Improvisation.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -514,16 +499,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Integrate momentum, lifts, and falling into fluid improvisation.",
-   "level": "Dynamic Momentum",
+   "goal": "the dancing it fully of Contact Improvisation",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Integrate momentum, lifts, and falling into fluid improvisation..",
-      "Level: Dynamic Momentum. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Contact Improvisation.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: Calm, observational, somatic, and deeply grounded in physical mechanics and weight sharing."
      ],
      "on_screen": [
@@ -567,18 +552,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Aikido Roll: Roll shoulder-to-hip across the floor to absorb weight and transition smoothly into or out of contact.",
-      "Step 2: Surfing: Pass fluidly over a partner's rolling or kneeling body using shared momentum.",
-      "Drill: Surfing rolls over a low partner."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -586,8 +570,7 @@
      "duration_s": 150,
      "narration": [
       "Table-Top Position: On all fours on the floor, providing a stable platform to support a partner's body weight.",
-      "Surfing: Rolling over the floor or across a partner's back while maintaining continuous rolling contact.",
-      "Drill: Aikido shoulder rolls from standing to floor."
+      "Surfing: Rolling over the floor or across a partner's back while maintaining continuous rolling contact."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -604,8 +587,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Round-robin continuous jam entry and exit."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -622,14 +604,10 @@
       "Teachers of this dance warn against: being too perpendicular like two logs"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the Small Dance seated in a chair, focusing on spinal micro-adjustments and gentle touch contact through palms or arms with a partner. · For children: Play 'Sticky Points' where partners must keep a soft ball or palm touching while moving together across the room without dropping contact."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the Small Dance seated in a chair, focusing on spinal micro-adjustments and gentle touch contact through palms or arms with a partner.",
-      "For children: Play 'Sticky Points' where partners must keep a soft ball or palm touching while moving together across the room without dropping contact."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -651,7 +629,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Integrate momentum, lifts, and falling into fluid improvisation..",
+      "You can now: the dancing it fully of Contact Improvisation.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -877,7 +855,8 @@
   "the music & instruments section",
   "the costume & setting section",
   "notable figures",
-  "lineage"
+  "lineage",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Contact_improvisation",
@@ -890,6 +869,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "974b4ff1243d6ca0a988d445657747db3af2ef849ad27fac6879d9cc67f60187",
+ "input_fingerprint": "b92572053f2c2b6c7ce4840a7553612c8e20e421014adc164b879867ed76e967",
  "hero_checked": "pass"
 }

@@ -1,8 +1,8 @@
 # Mek Mulung — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A village elder from Wang Tepus who emphasizes community spirit over technical perfection
@@ -79,13 +79,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Bertabuh: Stand in the performance space as the instruments play simultaneously
-NARRATION: Bertabik: Perform the opening group song with arm movements
-NARRATION: Count it: 5-6-7-8 and 1-2-3-4-5-6-7-8.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: In the village of Wang Tepus, a three-night marathon of dance and drama keeps the ancient legends of Kedah alive.
@@ -93,10 +90,10 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic arm swing · 13 min
+## Chapter 1 · First steps — the first steps of Mek Mulung · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic arm swing.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Mek Mulung.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A village elder from Wang Tepus who emphasizes community spirit over technical perfection
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -117,27 +114,22 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Bertabuh: Stand in the performance space as the instruments play simultaneously
-NARRATION: Step 2: Bertabik: Perform the opening group song with arm movements
-NARRATION: Drill: Rhythmic to-and-fro swinging in time with a drum beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: To-and-fro arm swing: Swing arms rhythmically in front of the body
-NARRATION: Step 4: Up-and-down arm swing: Abbreviated vertical arm movements
-NARRATION: Drill: Abbreviated up-and-down arm movements
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating arm swings with syllabic chanting
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +137,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid overly refined or fluid movements; the style is historically 'crude' and abbreviated
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: The arm-centric nature of the dance makes it ideal for a seated version focusing on the to-and-fro swings. · For children: A storytelling game where children take turns being the 'King' or 'Princess' using the arm swings.
 MUSIC: silence
-OPTIONS: Seated or supported option: The arm-centric nature of the dance makes it ideal for a seated version focusing on the to-and-fro swings. · For children: A storytelling game where children take turns being the 'King' or 'Princess' using the arm swings. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 and 1-2-3-4-5-6-7-8.
@@ -157,7 +147,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic arm swing.
+NARRATION: You can now: the first steps of Mek Mulung.
 NARRATION: Originally a post-harvest celebration, Mek Mulung serves as a means of promoting social interaction and dialogue.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -188,11 +178,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Tarian Sembah: Execute the salutation dance to the audience and musicians
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tarian Sembah: The salutation dance performed at the beginning
@@ -213,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid overly refined or fluid movements; the style is historically 'crude' and abbreviated
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: The arm-centric nature of the dance makes it ideal for a seated version focusing on the to-and-fro swings. · For children: A storytelling game where children take turns being the 'King' or 'Princess' using the arm swings.
 MUSIC: silence
-OPTIONS: Seated or supported option: The arm-centric nature of the dance makes it ideal for a seated version focusing on the to-and-fro swings. · For children: A storytelling game where children take turns being the 'King' or 'Princess' using the arm swings. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 and 1-2-3-4-5-6-7-8.
@@ -256,12 +244,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Up-and-down arm swing: Abbreviated vertical arm movements
-NARRATION: Step 2: Tarian Sembah: Execute the salutation dance to the audience and musicians
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tarian Sembah: The salutation dance performed at the beginning
@@ -282,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid overly refined or fluid movements; the style is historically 'crude' and abbreviated
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: The arm-centric nature of the dance makes it ideal for a seated version focusing on the to-and-fro swings. · For children: A storytelling game where children take turns being the 'King' or 'Princess' using the arm swings.
 MUSIC: silence
-OPTIONS: Seated or supported option: The arm-centric nature of the dance makes it ideal for a seated version focusing on the to-and-fro swings. · For children: A storytelling game where children take turns being the 'King' or 'Princess' using the arm swings. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 and 1-2-3-4-5-6-7-8.

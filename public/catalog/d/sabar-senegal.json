@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "sabar-senegal",
  "name": "Sabar",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "sabar",
  "countries": [
   "SN"
  ],
@@ -87,9 +88,7 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -98,6 +97,15 @@
     "named"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "blcxNBbNlYI",
+    "title": "15m SENEGAL SABAR DANCE CLASS = Learn Kaolack, Tcheboudiene etc",
+    "channel": "DanscooL",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "sabar"
   ]
@@ -112,6 +120,12 @@
    "notable_figures": "Doudou N'Diaye Rose is recognized as a master percussionist who brought international fame to the instrument. Youssou N'Dour is credited with integrating Sabar rhythms into modern pop music.",
    "regional_variants": "In The Gambia, the Mandinka people use a similar ensemble called tantango, with the largest drum known as the sabaro.",
    "lineage": "The Sabar is the rhythmic foundation of the mbalax musical genre."
+  },
+  "teaching": {
+   "rhythm": "Complex polyrhythms played on goatskin drums",
+   "formation": "Circle",
+   "level_notes": "Requires high physical intensity and ability to improvise to drum cues.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -204,6 +218,24 @@
    ],
    "sound_description": "A high-energy percussion ensemble featuring sharp, rapid strikes on goatskin membranes using one hand and a tamarind stick, creating a complex, layered rhythmic texture."
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Circle formation",
+   "partnering": "not described in sources",
+   "tempo_feel": "High-energy and fast",
+   "signature_moves": [
+    {
+     "name": "Improvisational entry",
+     "description": "Dancer enters the circle to perform explosive, athletic steps in response to the lead drummer."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "advanced",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Drum That Speaks: The Sabar of Senegal",
    "logline": "Discover how the Sabar drum evolved from a long-distance communication tool into the heartbeat of Senegalese dance.",
@@ -221,6 +253,7 @@
     "The circle of dancers at a wedding",
     "Wood carving of the dimb tree"
    ],
+   "instructor_persona": "A griot percussionist or a professional Sabar dancer",
    "music_cue": "High-tempo mbalax-style percussion"
   },
   "connections": [
@@ -238,24 +271,66 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "researched_at": "2026-12-18T17:24:43Z",
   "qc_score": 8.95
  },
  "readiness": {
   "standard": "AR-2",
   "have": 6,
-  "of": 6
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "formation",
+    "label": "formation and use of space"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 5,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 8,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/sabar-senegal.json"
  },
- "fingerprint": "cc30b2e91624c11f",
- "updated": "2026-12-22"
+ "fingerprint": "5a3fba07ce056ec8",
+ "updated": "2026-12-23"
 }

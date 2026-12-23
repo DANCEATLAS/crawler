@@ -2,7 +2,7 @@
  "slug": "janger-dance",
  "name": "Janger dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-03T18:00:34Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -182,17 +182,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Begin with a tableau vivant and welcoming song",
-     "Male group performs an elaborate kecak routine",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -214,16 +212,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn basic formation and welcoming song",
-   "level": "Beginner",
+   "goal": "the first steps of Janger dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn basic formation and welcoming song.",
-      "Level: Beginner. ",
+      "Chapter 1 — First steps. Today: the first steps of Janger dance.",
+      "Level: beginner. ",
       "Your instructor: A Balinese cultural expert and dance practitioner familiar with traditional youth dances and kecak chanting."
      ],
      "on_screen": [
@@ -265,34 +263,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Begin with a tableau vivant and welcoming song",
-      "Step 2: Male group performs an elaborate kecak routine",
-      "Drill: Practice sitting in two rows of six"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Male dancers sit in two rows of six facing each other",
-      "Step 4: Female group enters singing traditional folk songs",
-      "Drill: Learn simple arm undulations"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -301,8 +297,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Sing or listen to the welcoming song"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -344,7 +339,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn basic formation and welcoming song.",
+      "You can now: the first steps of Janger dance.",
       "Janger is a social dance performed by youth groups, emphasizing flirtation and community interaction.",
       "Next: Chapter 2."
      ],
@@ -359,16 +354,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Perform male kecak routine and female fluid dance",
-   "level": "Intermediate",
+   "goal": "the building the dance of Janger dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Perform male kecak routine and female fluid dance.",
-      "Level: Intermediate. ",
+      "Chapter 2 — Building the dance. Today: the building the dance of Janger dance.",
+      "Level: intermediate. ",
       "Your instructor: A Balinese cultural expert and dance practitioner familiar with traditional youth dances and kecak chanting."
      ],
      "on_screen": [
@@ -410,28 +405,25 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Female group performs slower dance with fluid arm movements",
-      "Step 2: Female dancers form two lines of six",
-      "Drill: Rehearse basic kecak chanting rhythm"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Male dancers form a boundary around the playing area",
       "Kecak routine: Elaborate vocal and movement routine performed by 12 male dancers",
-      "Fluid arm movements: Slower dance by female group emphasizing undulating arm gestures",
-      "Drill: Coordinate fluid arm movements with music"
+      "Fluid arm movements: Slower dance by female group emphasizing undulating arm gestures"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -448,8 +440,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Practice formation transitions"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -491,7 +482,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform male kecak routine and female fluid dance.",
+      "You can now: the building the dance of Janger dance.",
       "I Madé Kredek is noted for claiming the dance originated in Menyali village and for linking the songs to horse drivers in the area.",
       "Next: Chapter 3."
      ],
@@ -506,16 +497,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Combine dance with dramatic storytelling",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Janger dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Combine dance with dramatic storytelling.",
-      "Level: Advanced. ",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Janger dance.",
+      "Level: advanced. ",
       "Your instructor: A Balinese cultural expert and dance practitioner familiar with traditional youth dances and kecak chanting."
      ],
      "on_screen": [
@@ -557,18 +548,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Female dancers form two lines of six",
-      "Step 2: Male dancers form a boundary around the playing area",
-      "Drill: Integrate facial expressions and gestures"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -576,8 +566,7 @@
      "duration_s": 150,
      "narration": [
       "Kecak routine: Elaborate vocal and movement routine performed by 12 male dancers",
-      "Fluid arm movements: Slower dance by female group emphasizing undulating arm gestures",
-      "Drill: Perform full dance with drama"
+      "Fluid arm movements: Slower dance by female group emphasizing undulating arm gestures"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -594,8 +583,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Refine timing and group coordination"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -637,7 +625,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Combine dance with dramatic storytelling.",
+      "You can now: the dancing it fully of Janger dance.",
       "Janger is related to Balinese dance traditions and incorporates the kecak chant routine.",
       "You know the dance. Go and dance it with people."
      ],
@@ -856,6 +844,7 @@
   "licensed reference footage",
   "the how-it-is-danced section",
   "the costume & setting section",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -865,6 +854,6 @@
  "claims_verified": 10,
  "claims": 10,
  "polished": false,
- "input_fingerprint": "f707e3cfc89e6ea265cf92b14034d0cc51e67b6f5af42bdec8c11198172d1808",
+ "input_fingerprint": "4455af26acfe5ad96dd4f31c755bc6b2c6aff607423eed5334d8c4e820e2d3c0",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kazbeguri",
  "name": "Kazbeguri",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GE"
@@ -165,16 +165,21 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "same_dance",
-   "with": "khanjluri"
-  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-12-14T01:54:28Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "nP-LUbKCJhw",
+    "title": "Обучение Грузинского танца-\"Казбегури\"/Gürcü rəqsi olan-\"Kazbeguri\" nin öyrədilməsi.#tutorial#dance#",
+    "channel": "_safarov_ali",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "khorumi",
    "kartuli",
@@ -193,6 +198,16 @@
    "notable_figures": "The broad staging and international projection of Georgian folk dances, including the mountain repertoire, were popularized by Iliko Sukhishvili and Nino Ramishvili, founders of the Sukhishvili Georgian National Ballet in 1945.",
    "regional_variants": "Kazbeguri specifically represents the traditions of Kazbegi in the northern Caucasus region of Georgia, standing distinct from neighbouring highland dances like Khevsuruli and Mtiuluri or western lowland war dances like Khorumi.",
    "lineage": "Part of the ancient lineage of Georgian folk dancing, which traces to pre-Christian ritual practices documented in archaeological finds like those of Trialeti and Armatsikhe, later refined through medieval court patronage and 20th-century national stage choreographies."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Upright, strict postural setup with shoulders set and core braced",
+    "Rhythmic, percussive downward foot stomps onto the flat or ball of the foot",
+    "Dynamic directional changes driven by vigorous, synchronized pacing"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "not described in sources",
+   "level_notes": "Demands strong cardiovascular endurance, leg strength for heavy stomping, and firm postural discipline."
   },
   "claims": [
    {
@@ -362,6 +377,24 @@
    "reference_recordings": [],
    "sound_description": "A driving, acoustic mountain texture anchored by the percussive pulse of drums and the rhythmic strumming of the panduri lute and changi harp, underneath the piercing, continuous melodic drive of traditional bagpipes."
   },
+  "movement_profile": {
+   "posture": "Strict, disciplined upper body with firm alignment, communicating physical strength and severity.",
+   "footwork": "Vigorous, percussive foot stomping executed in black boots.",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "Controlled, upright, and held with strict discipline.",
+   "formation_and_space": "not described in sources",
+   "partnering": "Performed predominantly by groups of men; non-partnered communal male movement.",
+   "tempo_feel": "Vigorous, strict, and relentless.",
+   "signature_moves": [
+    {
+     "name": "Foot Stomping",
+     "description": "Forceful, percussive strikes into the floor imitating the rugged, cold alpine terrain."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid loose, casual posture, soft unaccented stepping, or modern theatrical hip movements inconsistent with mountain discipline."
+  },
   "episode_brief": {
    "title_hook": "Rhythms of the Caucasus Peak",
    "logline": "Step into the frozen heights of Kazbegi where Georgian male dancers translate the harsh Caucasus winter into strict, percussive footwork clad entirely in black.",
@@ -374,12 +407,42 @@
     "Ensemble crescendos into rapid rhythmic combinations.",
     "A closing line freeze reflecting mountain stoicism."
    ],
+   "lesson_ladder": [
+    {
+     "level": "Foundations",
+     "goal": "Master the strict, upright mountain posture and basic downward stomp.",
+     "drills": [
+      "Stand in neutral mountain stance with rigid spine and level eye line",
+      "Single-count heavy downward foot stomps alternating right and left",
+      "Sustained 8-count marching drill maintaining strict upper-body stillness"
+     ]
+    },
+    {
+     "level": "Rhythm and Impact",
+     "goal": "Synchronize vigorous stomping sequences with drum cadences.",
+     "drills": [
+      "Double stomp cadence on alternating feet",
+      "Forward traveling stomp sequence across four counts",
+      "Abrupt halt and freeze drill on the eighth count"
+     ]
+    },
+    {
+     "level": "Ensemble Drive",
+     "goal": "Execute continuous high-vigor stepping while preserving strict physical uniformity.",
+     "drills": [
+      "Continuous rhythmic stomping combinations across 16 counts",
+      "Synchronized line transitions maintaining strict spacing",
+      "Full-speed rehearsal with live percussion and bagpipe drone simulation"
+     ]
+    }
+   ],
    "visual_motifs": [
     "Black leather boots impacting the wooden floor",
     "Austere monochrome silhouette of all-black headgear and shirts",
     "Snow-covered Caucasus mountain backgrounds",
     "Rhythmic resonance of the skin of the doli drum"
    ],
+   "instructor_persona": "An experienced Georgian dancer and repetiteur who teaches with focused discipline, emphasizing physical dignity, grounded weight, and the stark spirit of the northern mountains.",
    "music_cue": "An energetic, driving piece led by highland bagpipes and crisp percussive doli rhythms, accompanied by panduri strumming."
   },
   "connections": [
@@ -407,6 +470,29 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture.",
+    "standing_version": "Hold onto a barre or chair back with one hand while executing controlled, low-impact foot stomps on alternate counts.",
+    "tempo_and_range": "Reduce tempo by 30 percent and avoid stamping with jarring force on the joints.",
+    "counts": "Simple 4-count or 8-count regular pulses.",
+    "avoid": [
+     "Jumping or leaping",
+     "Rapid unassisted balance shifts",
+     "Heavy percussive shock on the heel"
+    ]
+   },
+   "children": {
+    "game_version": "Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops.",
+    "duration_minutes": "20",
+    "counts": "4-count phrases with an accented stomp on count 1.",
+    "avoid": [
+     "Excessive repetition causing knee fatigue",
+     "Overly complex toe or demi-pointe mechanics"
+    ]
+   },
+   "derived": true
+  },
   "footage": [
    {
     "title": "Georgian Folk Dance | Kazbeguri [ WWW. ETOILE. APP]",
@@ -424,8 +510,14 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
   "via": {
    "arms": "performance",
    "formation": "performance",
@@ -434,16 +526,177 @@
    "study_video": "lesson"
   }
  },
- "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Khanjluri): the story is told, the dance is not taught under any of its entries.",
+ "lessons": [
+  {
+   "youtube_id": "nP-LUbKCJhw",
+   "url": "https://www.youtube.com/watch?v=nP-LUbKCJhw",
+   "title": "Обучение Грузинского танца-\"Казбегури\"/Gürcü rəqsi olan-\"Kazbeguri\" nin öyrədilməsi.#tutorial#dance#",
+   "channel": "_safarov_ali",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "Azerbaijani",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Greeting and introduction"
+    },
+    {
+     "t": "0:19",
+     "seconds": 19,
+     "segment": "full_demo",
+     "note": "Demonstration of the routine"
+    },
+    {
+     "t": "0:53",
+     "seconds": 53,
+     "segment": "breakdown",
+     "note": "Breakdown of the first part"
+    },
+    {
+     "t": "1:52",
+     "seconds": 112,
+     "segment": "breakdown",
+     "note": "Breakdown of the second part"
+    },
+    {
+     "t": "2:46",
+     "seconds": 166,
+     "segment": "breakdown",
+     "note": "Breakdown of the third part"
+    },
+    {
+     "t": "3:46",
+     "seconds": 226,
+     "segment": "breakdown",
+     "note": "Breakdown of the fourth part"
+    },
+    {
+     "t": "4:37",
+     "seconds": 277,
+     "segment": "full_demo",
+     "note": "Putting all four parts together"
+    },
+    {
+     "t": "5:37",
+     "seconds": 337,
+     "segment": "recap",
+     "note": "Closing remarks"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Kazbeguri basic element",
+     "counts": "1-2-3-4",
+     "description": "Four-part solo movement sequence"
+    }
+   ],
+   "cues": [
+    "1-2-3-4"
+   ],
+   "common_mistakes": [
+    "Yumşaq olmamalıdır",
+    "Əllər bu qaydada olmamalıdır"
+   ],
+   "teacher_style": "The instructor provides a structured demonstration and breakdown of traditional elements. He explains posture and hand positioning while guiding learners through repetitions.",
+   "distinctive_method": "Breaking down a four-part solo mountain dance sequence sequentially with verbal error corrections.",
+   "what_works": [
+    "Clear division into four parts",
+    "Demonstration before detailed explanation"
+   ],
+   "what_hinders": [
+    "Spoken explanations are brief"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Teacher standing in studio welcoming viewers",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 54,
+     "end_s": 104,
+     "topic": "movement",
+     "observation": "Demonstrating the first part counting 1 to 4 with footwork and arm positions",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight transfer details in fast footwork",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "Yr7ufAGsGEk",
+   "url": "https://www.youtube.com/watch?v=Yr7ufAGsGEk",
+   "analysed_on": "2026-12-14",
+   "observation": {
+    "setting": "stage with projection screen showing mountain backdrop and theatrical stage lighting",
+    "dancers": "mixed group of male and female dancers, including children and teenagers",
+    "formation_and_space": "group formations, lines, circles, and solo groupings moving across the stage",
+    "posture": "upright and rigid torso, firm carriage, knees bent during energetic steps and leaps",
+    "footwork": "fast, percussive stepping, heel clicks, leaps, and heavy stomping matching the music's beat",
+    "arms_and_hands": "arms held out to sides, bent at elbows, or extended; hands moving with choreography; holding hats or props at times",
+    "hips_and_torso": "torso kept upright and still with minimal hip movement",
+    "partnering": "group choreography with no close partnering holds, some overlapping movement",
+    "levels_jumps_turns": "high leaps, low knee drops, turns, and floor movements",
+    "costume_and_props": "traditional black chokha with cartridge loops for males, white fluffy papakha hats; females in colorful long dresses and headwear",
+    "cannot_infer": "exact footwork details obstructed by fast camera cuts and stage lighting effects",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "drums",
+      "wind instruments"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 38,
+      "end_s": 42,
+      "what": "male dancers executing rapid high kicks and leg extensions while traveling across the stage"
+     },
+     {
+      "start_s": 133,
+      "end_s": 145,
+      "what": "male dancers dropping to one knee while maintaining upright torso posture and arm gestures"
+     },
+     {
+      "start_s": 232,
+      "end_s": 242,
+      "what": "solo male dancer performing rapid turns and low kneeling steps"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
   "gaps": 3,
-  "runtime_min": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/kazbeguri.json"
  },
- "fingerprint": "efd30dca8791c517",
- "updated": "2026-12-22"
+ "fingerprint": "0c1ad348e461e502",
+ "updated": "2026-12-23"
 }

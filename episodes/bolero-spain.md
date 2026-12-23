@@ -1,8 +1,8 @@
 # Bolero (Spanish dance) — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a hero video; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
+**Gaps** (handed to the research queue): a hero video; licensed images (3 needed); licensed reference footage; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A professional dancer from the escuela bolera tradition in Seville.
@@ -76,13 +76,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Maintain upright, elegant posture.
-NARRATION: Execute the copla or mudanza sequence in 3/4 time.
-NARRATION: Count it: 1-2-3, 2-2-3 (three counts a bar).
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover the 18th-century Spanish dance that defined the theatrical escuela bolera.
@@ -90,11 +87,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the 3/4 rhythm and basic posture. · 13 min
+## Chapter 1 · First steps — the first steps of Bolero (Spanish dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the 3/4 rhythm and basic posture..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bolero (Spanish dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A professional dancer from the escuela bolera tradition in Seville.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -113,36 +110,29 @@ ON SCREEN: Metronome at 65 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Maintain upright, elegant posture.
-NARRATION: Step 2: Execute the copla or mudanza sequence in 3/4 time.
-NARRATION: Drill: Clapping the 3/4 ternary beat.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Incorporate castanet clicking on the beat.
-NARRATION: Step 4: Conclude the sequence with the bien parado static pose.
-NARRATION: Drill: Practicing upright carriage.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Learning the bien parado pose.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on castanet rhythm and arm movements while seated. · For children: A 'freeze' game based on the bien parado pose.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on castanet rhythm and arm movements while seated. · For children: A 'freeze' game based on the bien parado pose. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -153,7 +143,7 @@ ON SCREEN: Track: lesson_full at 94 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the 3/4 rhythm and basic posture..
+NARRATION: You can now: the first steps of Bolero (Spanish dance).
 NARRATION: Originally a social dance that transitioned into a theatrical performance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -183,16 +173,13 @@ ON SCREEN: Metronome at 65 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Maintain upright, elegant posture.
-NARRATION: Step 2: Execute the copla or mudanza sequence in 3/4 time.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Incorporate castanet clicking on the beat.
-NARRATION: Step 4: Conclude the sequence with the bien parado static pose.
 NARRATION: Bien parado: An interruption at the end of a sequence where the dancer remains static in a graceful pose.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
@@ -209,9 +196,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on castanet rhythm and arm movements while seated. · For children: A 'freeze' game based on the bien parado pose.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on castanet rhythm and arm movements while seated. · For children: A 'freeze' game based on the bien parado pose. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -252,12 +237,11 @@ ON SCREEN: Metronome at 65 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Incorporate castanet clicking on the beat.
-NARRATION: Step 2: Conclude the sequence with the bien parado static pose.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Bien parado: An interruption at the end of a sequence where the dancer remains static in a graceful pose.
@@ -276,9 +260,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on castanet rhythm and arm movements while seated. · For children: A 'freeze' game based on the bien parado pose.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on castanet rhythm and arm movements while seated. · For children: A 'freeze' game based on the bien parado pose. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

@@ -1,8 +1,8 @@
 # Chukchu — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.7 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.7 · 6/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; notable figures; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An Andean cultural historian and festival performer passionate about regional theatrical traditions.
@@ -70,13 +70,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Processional walk portraying weakness or sickness
-NARRATION: Character interaction steps between doctor, nurse, patient, and mosquito roles
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore how Andean communities in Peru transform the history of malaria into a theatrical festival dance complete with doctors, masks, and flour-throwing chaos.
@@ -84,11 +81,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master character postures and basic procession movements. · 13 min
+## Chapter 1 · First steps — the first steps of Chukchu · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master character postures and basic procession movements..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Chukchu.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An Andean cultural historian and festival performer passionate about regional theatrical traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -108,18 +105,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Processional walk portraying weakness or sickness
-NARRATION: Step 2: Character interaction steps between doctor, nurse, patient, and mosquito roles
-NARRATION: Drill: Practice the dramatic sick-patient posture walk.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Flour-throwing gesture directed toward the audience
-NARRATION: Drill: Roleplay basic mosquito and doctor interactions.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,7 +136,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master character postures and basic procession movements..
+NARRATION: You can now: the first steps of Chukchu.
 NARRATION: Chukchu is performed during fiestas patronales in the Peruvian provinces of Anta, Canchis, Chumbivilcas, La Convención, and Paucartambo, as well as during an annual festival on August 25 in Santo Tomás.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -173,14 +167,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Processional walk portraying weakness or sickness
-NARRATION: Step 2: Character interaction steps between doctor, nurse, patient, and mosquito roles
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Flour-throwing gesture directed toward the audience
 NARRATION: Flour throwing: Throwing flour into the audience to visually mimic the spread of malaria.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
@@ -237,11 +229,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Character interaction steps between doctor, nurse, patient, and mosquito roles
-NARRATION: Step 2: Flour-throwing gesture directed toward the audience
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Flour throwing: Throwing flour into the audience to visually mimic the spread of malaria.

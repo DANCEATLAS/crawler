@@ -2,7 +2,7 @@
  "slug": "tajaraste",
  "name": "tajaraste",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-11-25T19:44:01Z",
  "qc_score": 8.35,
  "status": "draft",
@@ -192,17 +192,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Establish the syncopated pulse with the feet",
-     "Form pairs within a collective group",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -224,16 +222,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the syncopated beat",
-   "level": "The Pulse",
+   "goal": "the first steps of tajaraste",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the syncopated beat.",
-      "Level: The Pulse. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of tajaraste.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A local 'parranda' leader who emphasizes the connection between the song's story and the feet's rhythm."
      ],
      "on_screen": [
@@ -276,34 +274,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Establish the syncopated pulse with the feet",
-      "Step 2: Form pairs within a collective group",
-      "Drill: Clap the syncopated rhythm without moving"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Coordinate hand movements with the rhythm of the chácaras",
-      "Step 4: Execute island-specific turns and partner changes",
-      "Drill: Step on the 'one' while maintaining the syncopation in the hands"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -312,8 +308,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Walk in a circle following the drum beat"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -327,14 +322,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Focus on the upper body and the playing of chácaras or clapping the syncopated rhythm while seated. · For children: A call-and-response game where children mimic the rhythm of the chácaras with their hands."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the upper body and the playing of chácaras or clapping the syncopated rhythm while seated.",
-      "For children: A call-and-response game where children mimic the rhythm of the chácaras with their hands."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -359,7 +350,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the syncopated beat.",
+      "You can now: the first steps of tajaraste.",
       "The Tajaraste is a celebratory dance used to tell stories through song.",
       "Next: Chapter 2."
      ],
@@ -426,32 +417,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Establish the syncopated pulse with the feet",
-      "Step 2: Form pairs within a collective group"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Coordinate hand movements with the rhythm of the chácaras",
-      "Step 4: Execute island-specific turns and partner changes"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
     },
     {
      "code": "combine",
@@ -474,14 +465,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Focus on the upper body and the playing of chácaras or clapping the syncopated rhythm while seated. · For children: A call-and-response game where children mimic the rhythm of the chácaras with their hands."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the upper body and the playing of chácaras or clapping the syncopated rhythm while seated.",
-      "For children: A call-and-response game where children mimic the rhythm of the chácaras with their hands."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -572,17 +559,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Coordinate hand movements with the rhythm of the chácaras",
-      "Step 2: Execute island-specific turns and partner changes"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -620,14 +607,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Focus on the upper body and the playing of chácaras or clapping the syncopated rhythm while seated. · For children: A call-and-response game where children mimic the rhythm of the chácaras with their hands."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the upper body and the playing of chácaras or clapping the syncopated rhythm while seated.",
-      "For children: A call-and-response game where children mimic the rhythm of the chácaras with their hands."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -816,6 +799,7 @@
   "signature moves",
   "notable figures",
   "two or more connections",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -826,6 +810,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "e19298f05232a9f1930b2f5f34d067350231affe80adedc84496383b1f962fc3",
+ "input_fingerprint": "ac3136ed3e8c3f1ab5f89dd6a67dfbe4b029f1ae41e60260df109b6025aa3d7d",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "picking-up-sticks",
  "name": "Picking Up Sticks",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-11-24T20:41:04Z",
  "qc_score": 8.95,
  "status": "draft",
@@ -180,17 +180,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Set in a line of three couples",
-     "Follow reconstructed 1651 figure patterns",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -212,16 +210,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Establish three-couple line formation",
-   "level": "Beginner",
+   "goal": "the first steps of Picking Up Sticks",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Establish three-couple line formation.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Picking Up Sticks.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A historical dance historian passionate about 17th-century English social sets."
      ],
      "on_screen": [
@@ -264,18 +262,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Set in a line of three couples",
-      "Step 2: Follow reconstructed 1651 figure patterns",
-      "Drill: Line up in three couples"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -341,7 +338,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Establish three-couple line formation.",
+      "You can now: the first steps of Picking Up Sticks.",
       "Originally performed as an English country social dance, it continues to be danced in historical and folk dance revivals.",
       "Next: Chapter 2."
      ],
@@ -408,17 +405,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Set in a line of three couples",
-      "Step 2: Follow reconstructed 1651 figure patterns"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -551,17 +548,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Set in a line of three couples",
-      "Step 2: Follow reconstructed 1651 figure patterns"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -788,6 +785,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "3c1dedb8cecc6934827498f06dba0489c04807c014654c2c648189767905e4f3",
+ "input_fingerprint": "4954e9f8ac09e9b16ab71b10c65fb4a8062a273a51309325f2b3fb0e903eadef",
  "hero_checked": "fail"
 }

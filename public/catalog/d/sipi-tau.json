@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sipi-tau",
  "name": "Sipi Tau",
- "state": "teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "TO"
@@ -104,15 +104,22 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-06T18:46:09Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "PNEntsH08Mg",
+    "title": "How To - SIPI TAU like Mate Ma'a Tonga",
+    "channel": "TheCoconetTV",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "hula",
    "haka",
@@ -130,6 +137,13 @@
    "notable_figures": "King Taufaʻahau Tupou IV composed the Sipi Tau chant in 1994. The 'Ikale Tahi (Sea Eagles) is the nickname of Tonga's national rugby union team that performs the Sipi Tau.",
    "regional_variants": "The Kailao originates from Wallis and Futuna and is also performed there. A similar dance called ka'loa exists in Rotuma. The Sipi Tau has two main versions: one for rugby union and one for rugby league, each with distinct lyrics.",
    "lineage": "The Sipi Tau descends from the Kailao war dance of Wallis and Futuna, which Tonga adopted in the 19th century. It was adapted into a chant form for rugby in 1994, blending traditional war dance elements with modern sporting contexts."
+  },
+  "teaching": {
+   "rhythm": "Call-and-response chant with a strong, steady tempo set by the leader",
+   "formation": "Group standing in rows facing opponents, led by a front leader",
+   "level_notes": "Beginners should learn the chant's words and call-and-response pattern, then practice coordinated gestures under a leader's guidance.",
+   "technique": "Technique not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -271,12 +285,16 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
-  "of": 6,
+  "have": 13,
+  "of": 15,
   "missing": [
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
@@ -287,18 +305,195 @@
    "rhythm": "lesson",
    "lesson_plan": "lesson",
    "study_video": "lesson"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "PNEntsH08Mg",
+   "url": "https://www.youtube.com/watch?v=PNEntsH08Mg",
+   "title": "How To - SIPI TAU like Mate Ma'a Tonga",
+   "channel": "TheCoconetTV",
+   "analysed_on": "2026-12-11",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5",
+   "parts": [
+    {
+     "t": "0:24",
+     "seconds": 24,
+     "segment": "intro",
+     "note": "Teacher introduces himself and tells viewers they will learn the Sipi Tau"
+    },
+    {
+     "t": "0:40",
+     "seconds": 40,
+     "segment": "breakdown",
+     "note": "Teacher breaks down step 1: elbow elbow punch"
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "breakdown",
+     "note": "Teacher breaks down step 2: repeat elbow elbow punch"
+    },
+    {
+     "t": "0:51",
+     "seconds": 51,
+     "segment": "breakdown",
+     "note": "Teacher breaks down step 3: going to battle"
+    },
+    {
+     "t": "1:01",
+     "seconds": 61,
+     "segment": "breakdown",
+     "note": "Teacher breaks down step 4: point, wrap it up, bring it down"
+    },
+    {
+     "t": "1:15",
+     "seconds": 75,
+     "segment": "breakdown",
+     "note": "Teacher breaks down step 5: punch, hit elbow, hit chest"
+    },
+    {
+     "t": "1:43",
+     "seconds": 103,
+     "segment": "other",
+     "note": "Group huddle and battle cry preparation"
+    },
+    {
+     "t": "1:55",
+     "seconds": 115,
+     "segment": "follow_along",
+     "note": "Full group performs the Sipi Tau together with music and chants"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Elbow Elbow Punch",
+     "counts": "1",
+     "description": "Strike with elbows and punch forward"
+    },
+    {
+     "name": "Going to battle",
+     "counts": "3",
+     "description": "Fierce stance and vocal call for battle"
+    },
+    {
+     "name": "Point and bring down",
+     "counts": "4",
+     "description": "Point forward, wrap it up and bring it down"
+    },
+    {
+     "name": "Punch and hit chest",
+     "counts": "5",
+     "description": "Punch, hit elbow, hit chest and touch floor"
+    }
+   ],
+   "cues": [
+    "No smiles",
+    "Be strong",
+    "You're a warrior"
+   ],
+   "teacher_style": "The young teacher explains the steps clearly and directly to the camera, breaking down each movement into numbered steps. He emphasizes serious attitude and warrior intensity throughout the lesson.",
+   "distinctive_method": "Teaching a cultural war cry with strict character instruction (no smiling, warrior mindset) integrated directly into the physical steps.",
+   "what_works": [
+    "Clear numbered steps with verbal names for each action",
+    "Demonstration with energy"
+   ],
+   "what_hinders": [
+    "Fast transitions between steps without repetition"
+   ],
+   "evidence": [
+    {
+     "start_s": 40,
+     "end_s": 44,
+     "topic": "teaching",
+     "observation": "Teacher stands in front of a decorated brick wall and demonstrates elbow strikes",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact footwork details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "7Ynl8_slWrs",
+   "url": "https://www.youtube.com/watch?v=7Ynl8_slWrs",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "Indoor, likely a military facility or hall, with a Tongan flag present.",
+    "dancers": "A group of men in military uniforms.",
+    "formation_and_space": "Initially in a loose group, then forming a line, and finally kneeling in rows.",
+    "posture": "Upright, then shifting to a wide, low stance with bent knees.",
+    "footwork": "Stomping, shifting weight between legs, and kneeling.",
+    "arms_and_hands": "Fierce, rhythmic gestures, including punching, slapping the chest, and extending arms.",
+    "hips_and_torso": "Torso is held upright, with some rhythmic swaying and bending.",
+    "partnering": "None.",
+    "levels_jumps_turns": "Transitions between standing and kneeling, with some lunging movements.",
+    "costume_and_props": "Military camouflage uniforms.",
+    "cannot_infer": "The exact footwork is partially obscured by the camera angle and the group's formation.",
+    "music_heard": {
+     "instruments": [],
+     "vocals": "Chorus",
+     "tempo_feel": "varied",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "The leader calls out, and the group responds with a synchronized, powerful shout and stomping."
+     },
+     {
+      "start_s": 23,
+      "end_s": 30,
+      "what": "The group performs a series of rhythmic, aggressive arm movements while in a wide, low stance."
+     },
+     {
+      "start_s": 37,
+      "end_s": 45,
+      "what": "The group performs a synchronized, powerful chest-slapping movement while in a wide, low stance."
+     },
+     {
+      "start_s": 54,
+      "end_s": 60,
+      "what": "The group performs a series of rhythmic, aggressive arm movements while in a wide, low stance."
+     },
+     {
+      "start_s": 124,
+      "end_s": 130,
+      "what": "The group performs a synchronized, powerful chest-slapping movement while in a wide, low stance."
+     },
+     {
+      "start_s": 145,
+      "end_s": 152,
+      "what": "The group performs a series of rhythmic, aggressive arm movements while in a wide, low stance."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 8,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 11,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/sipi-tau.json"
  },
- "fingerprint": "c8a1f04006f45689",
- "updated": "2026-12-22"
+ "fingerprint": "aca61368772742a4",
+ "updated": "2026-12-23"
 }

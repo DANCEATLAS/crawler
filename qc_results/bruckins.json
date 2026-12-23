@@ -1,6 +1,6 @@
 {
  "slug": "bruckins",
- "qc_at": "2026-12-15T07:27:35Z",
+ "qc_at": "2026-12-23T03:52:03Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['offering'] read=None"
+   "detail": "sacred=False cues=['offering'] read=open"
   }
  ],
  "judge": {
@@ -103,10 +103,10 @@
   "verdict": "publish",
   "notes": "The profile is highly accurate and respectful. It acknowledges the academic debate regarding origins well. The teaching value is low due to the lack of specific movement data in the source material, which is correctly identified as 'not described' rather than invented."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
- "restriction": null,
+ "restriction": "open",
  "reasons": [
   "profile_long_len",
   "sections_filled",

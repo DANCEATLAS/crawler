@@ -1,6 +1,6 @@
 # Wilt thou go to the barracks, Johnny? — episode pack
 
-*Status: draft · built 2026-12-22 · judge 8.25 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 8.25 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; teaching steps written out
 
@@ -84,10 +84,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the march rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Wilt thou go to the barracks, Johnny? · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the march rhythm.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Wilt thou go to the barracks, Johnny?.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A disciplined Highland dance adjudicator or examiner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -107,7 +107,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Marching in place to 'Scotland the Brave'
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -115,7 +114,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Maintaining upright Highland posture
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -125,7 +123,6 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic foot positioning
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,7 +140,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the march rhythm.
+NARRATION: You can now: the first steps of Wilt thou go to the barracks, Johnny?.
 NARRATION: The dance serves as a technical benchmark in the Scottish Highland dance system, used specifically for medal testing and competitive performance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

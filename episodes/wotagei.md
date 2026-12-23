@@ -1,8 +1,8 @@
 # Wotagei — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Experienced wotagei performer and fan, enthusiastic and clear in teaching moves
@@ -79,13 +79,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Learn chorus techniques: thundersnake, muramasa, romance
-NARRATION: Practice rhythmic clapping and calls like PPPH
-NARRATION: Count it: count the not explicitly described; follows J-pop song structure bar out loud, then in pairs of bars.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how Japanese idol fans transform cheering into a vibrant dance of light and rhythm.
@@ -93,11 +90,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic chorus techniques and clapping patterns · 13 min
+## Chapter 1 · First steps — the first steps of Wotagei · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic chorus techniques and clapping patterns.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner to advanced depending on choreography.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Wotagei.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner to advanced depending on choreography.
 NARRATION: Your instructor: Experienced wotagei performer and fan, enthusiastic and clear in teaching moves
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -119,27 +116,22 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Learn chorus techniques: thundersnake, muramasa, romance
-NARRATION: Step 2: Practice rhythmic clapping and calls like PPPH
-NARRATION: Drill: Practice thundersnake arm swings
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the not explicitly described; follows J-pop song structure bar out loud, then in pairs of bars · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Perform MIX calls during intros and breaks
-NARRATION: Step 4: Combine arm swings and body movements with claps
-NARRATION: Drill: Clap PPPH rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the not explicitly described; follows J-pop song structure bar out loud, then in pairs of bars · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform simple MIX calls
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -157,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic chorus techniques and clapping patterns.
+NARRATION: You can now: the first steps of Wotagei.
 NARRATION: Wotagei is performed to support Japanese female idol singers during concerts and public appearances.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Combine multiple techniques into a short routine · 13 min
+## Chapter 2 · Building the dance — the building the dance of Wotagei · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Combine multiple techniques into a short routine.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner to advanced depending on choreography.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Wotagei.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner to advanced depending on choreography.
 NARRATION: Your instructor: Experienced wotagei performer and fan, enthusiastic and clear in teaching moves
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -190,17 +182,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Use glow sticks to create light trails in choreography
-NARRATION: Drill: Sequence rosario and romance moves
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the not explicitly described; follows J-pop song structure bar out loud, then in pairs of bars · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Thundersnake: Chorus technique involving rapid arm movements
 NARRATION: Rosario: Crossing arms then swinging them down
-NARRATION: Drill: Add body swings (OAD)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +200,6 @@ COUNTS: count the not explicitly described; follows J-pop song structure bar out
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Use glow sticks for light trails
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -228,18 +217,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine multiple techniques into a short routine.
+NARRATION: You can now: the building the dance of Wotagei.
 NARRATION: Miki Fujimoto is notable for her song 'Romantic Ukare Mode,' closely associated with wotagei.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Choreograph full song wotagei routine · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Wotagei · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Choreograph full song wotagei routine.
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner to advanced depending on choreography.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Wotagei.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner to advanced depending on choreography.
 NARRATION: Your instructor: Experienced wotagei performer and fan, enthusiastic and clear in teaching moves
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -261,19 +250,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Combine arm swings and body movements with claps
-NARRATION: Step 2: Use glow sticks to create light trails in choreography
-NARRATION: Drill: Integrate sliding romeo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the not explicitly described; follows J-pop song structure bar out loud, then in pairs of bars · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Amaterasu: Chorus technique with specific arm and body movements
 NARRATION: Muramasa: Chorus technique involving sharp arm swings
 NARRATION: Romance: Swinging body side to side while pointing upward
-NARRATION: Drill: Synchronize calls with music sections
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +269,6 @@ COUNTS: count the not explicitly described; follows J-pop song structure bar out
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform group formations
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -301,7 +286,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Choreograph full song wotagei routine.
+NARRATION: You can now: the dancing it fully of Wotagei.
 NARRATION: Wotagei descends from 1970s ōendan cheering squads supporting idols, evolving through idol fan culture and the development of choreographed cheering and light-stick dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
  "slug": "tende-niger",
  "name": "Tende",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:30Z",
  "researched_at": "2026-12-20T16:04:04Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -192,17 +192,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Gather in a communal circle around the female tende players",
-     "Engage in rhythmic hand-clapping to match the mortar-drum beat",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -224,16 +222,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic rhythmic clap",
-   "level": "The Pulse",
+   "goal": "the first steps of Tende",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic rhythmic clap.",
-      "Level: The Pulse. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Tende.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A respected Tuareg woman elder who leads the singing and drum preparation."
      ],
      "on_screen": [
@@ -276,34 +274,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Gather in a communal circle around the female tende players",
-      "Step 2: Engage in rhythmic hand-clapping to match the mortar-drum beat",
-      "Drill: Listen to the tende beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Participate in call-and-response singing led by the lead woman",
-      "Step 4: For camel riders, guide the animal in a slow, rhythmic circle around the musicians",
-      "Drill: Syncopated hand-clapping with the group"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -312,8 +308,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintaining the rhythm during vocal responses"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -327,14 +322,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Participants can remain seated in the circle, focusing on the hand-clapping and call-and-response singing. · For children: A 'follow the leader' clapping game mimicking the call-and-response."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Participants can remain seated in the circle, focusing on the hand-clapping and call-and-response singing.",
-      "For children: A 'follow the leader' clapping game mimicking the call-and-response."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -359,7 +350,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic rhythmic clap.",
+      "You can now: the first steps of Tende.",
       "Tende is the music of 'ordinary people' and serves as a social glue for the community.",
       "Next: Chapter 2."
      ],
@@ -426,25 +417,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Gather in a communal circle around the female tende players",
-      "Step 2: Engage in rhythmic hand-clapping to match the mortar-drum beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Participate in call-and-response singing led by the lead woman",
-      "Step 4: For camel riders, guide the animal in a slow, rhythmic circle around the musicians",
       "Camel circling: Trained camels move in a rhythmic gait around the musicians in time with the drum."
      ],
      "on_screen": [
@@ -476,14 +465,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Participants can remain seated in the circle, focusing on the hand-clapping and call-and-response singing. · For children: A 'follow the leader' clapping game mimicking the call-and-response."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Participants can remain seated in the circle, focusing on the hand-clapping and call-and-response singing.",
-      "For children: A 'follow the leader' clapping game mimicking the call-and-response."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -575,17 +560,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Participate in call-and-response singing led by the lead woman",
-      "Step 2: For camel riders, guide the animal in a slow, rhythmic circle around the musicians"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -623,14 +608,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Participants can remain seated in the circle, focusing on the hand-clapping and call-and-response singing. · For children: A 'follow the leader' clapping game mimicking the call-and-response."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Participants can remain seated in the circle, focusing on the hand-clapping and call-and-response singing.",
-      "For children: A 'follow the leader' clapping game mimicking the call-and-response."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -808,6 +789,7 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "two or more connections",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -818,6 +800,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "12b220e29cc3a52e907e6119777b91e5ca800e3144b3d1db0016ba07499b708d",
+ "input_fingerprint": "5e624a0bb6b064f60a941aefcb2154ac31307dffcbb742e7c32a23676b0ed5af",
  "hero_checked": "pass"
 }

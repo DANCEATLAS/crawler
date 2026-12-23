@@ -2,7 +2,7 @@
  "slug": "innaby",
  "name": "Innaby",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-18T19:34:23Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -188,17 +188,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Maintain a slow and quiet upper body posture",
-     "Step in time with the 6/8 rhythm",
-     "Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -220,16 +218,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the 6/8 pulse",
-   "level": "1",
+   "goal": "the first steps of Innaby",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the 6/8 pulse.",
-      "Level: 1. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Innaby.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A respectful elder or cultural historian familiar with Azerbaijani folk traditions."
      ],
      "on_screen": [
@@ -272,33 +270,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Maintain a slow and quiet upper body posture",
-      "Step 2: Step in time with the 6/8 rhythm",
-      "Drill: Clap the 6/8 rhythm of the daf"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Coordinate hand movements with the moderately lively pace of the tar",
-      "Drill: Step on the 1 and 4 of the 6/8 count"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -323,14 +320,10 @@
       "Avoid aggressive or rapid jerky movements; the sources emphasize 'slow and quiet' motions."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'slow and quiet' arm and hand gestures while seated, focusing on the 6/8 rhythm. · For children: A 'statue' game where children move slowly and quietly while the music is lively, stopping when the daf stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'slow and quiet' arm and hand gestures while seated, focusing on the 6/8 rhythm.",
-      "For children: A 'statue' game where children move slowly and quietly while the music is lively, stopping when the daf stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -352,7 +345,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the 6/8 pulse.",
+      "You can now: the first steps of Innaby.",
       "It is a celebratory dance used to mark significant life events like weddings and communal holidays.",
       "Next: Chapter 2."
      ],
@@ -419,31 +412,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Maintain a slow and quiet upper body posture",
-      "Step 2: Step in time with the 6/8 rhythm"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Coordinate hand movements with the moderately lively pace of the tar"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
     },
     {
      "code": "combine",
@@ -468,14 +462,10 @@
       "Avoid aggressive or rapid jerky movements; the sources emphasize 'slow and quiet' motions."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'slow and quiet' arm and hand gestures while seated, focusing on the 6/8 rhythm. · For children: A 'statue' game where children move slowly and quietly while the music is lively, stopping when the daf stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'slow and quiet' arm and hand gestures while seated, focusing on the 6/8 rhythm.",
-      "For children: A 'statue' game where children move slowly and quietly while the music is lively, stopping when the daf stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -563,17 +553,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Step in time with the 6/8 rhythm",
-      "Step 2: Coordinate hand movements with the moderately lively pace of the tar"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -613,14 +603,10 @@
       "Avoid aggressive or rapid jerky movements; the sources emphasize 'slow and quiet' motions."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'slow and quiet' arm and hand gestures while seated, focusing on the 6/8 rhythm. · For children: A 'statue' game where children move slowly and quietly while the music is lively, stopping when the daf stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'slow and quiet' arm and hand gestures while seated, focusing on the 6/8 rhythm.",
-      "For children: A 'statue' game where children move slowly and quietly while the music is lively, stopping when the daf stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -793,7 +779,8 @@
   "posture, arms and hands",
   "signature moves",
   "notable figures",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Innaby",
@@ -802,6 +789,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "fb80542f81f861f4e93740ba3667984d15f574844dccf4573e5f8fd6b07fa12d",
+ "input_fingerprint": "b232282973bfe91841ee2fa8278d80a71d499e8a5c8ec263393a7ec00575d412",
  "hero_checked": "pass"
 }

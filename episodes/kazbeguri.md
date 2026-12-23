@@ -1,6 +1,6 @@
 # Kazbeguri — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
@@ -8,7 +8,7 @@
 **Instructor:** An experienced Georgian dancer and repetiteur who teaches with focused discipline, emphasizing physical dignity, grounded weight, and the stark spirit of the northern mountains.
 **Say it:** Kazbeguri, Kazbegouri, ყაზბეგური
 
-## Episode 1 · Meet Kazbeguri · 8 min
+## Episode 1 · Meet Kazbeguri · 9 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Rhythms of the Caucasus Peak
@@ -74,10 +74,14 @@ NARRATION: Kazbeguri is same region of Mtiuluri: A Caucasus mountain competition
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. A respectful note (30 s) · `first_step`
-NARRATION: Kazbeguri is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
-ON SCREEN: Calm wide shot, no demonstration
-MUSIC: underscore
+### 9. Try one step (60 s) · `first_step`
+NARRATION: Before we go, one step. Upright, strict postural setup with shoulders set and core braced
+NARRATION: Rhythmic, percussive downward foot stomps onto the flat or ball of the foot
+NARRATION: Count it: 1-2-3-4.
+NARRATION: Chapter 1 takes it slowly from here.
+ON SCREEN: Instructor, front view, slow
+ON SCREEN: Count on screen
+MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Step into the frozen heights of Kazbegi where Georgian male dancers translate the harsh Caucasus winter into strict, percussive footwork clad entirely in black.
@@ -85,7 +89,225 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapters — withheld: sacred or restricted dance — Episode 1 only
+## Chapter 1 · First steps — Master the strict, upright mountain posture and basic downward stomp. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 1 — First steps. Today: Master the strict, upright mountain posture and basic downward stomp..
+NARRATION: Level: Foundations. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: An experienced Georgian dancer and repetiteur who teaches with focused discipline, emphasizing physical dignity, grounded weight, and the stark spirit of the northern mountains.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Strict, disciplined upper body with firm alignment, communicating physical strength and severity.
+NARRATION: Controlled, upright, and held with strict discipline.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: 1-2-3-4.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Upright, strict postural setup with shoulders set and core braced
+NARRATION: Step 2: Rhythmic, percussive downward foot stomps onto the flat or ball of the foot
+NARRATION: Footwork from the sources: Vigorous, percussive foot stomping executed in black boots.
+NARRATION: Drill: Stand in neutral mountain stance with rigid spine and level eye line
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Dynamic directional changes driven by vigorous, synchronized pacing
+NARRATION: Drill: Single-count heavy downward foot stomps alternating right and left
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Sustained 8-count marching drill maintaining strict upper-body stillness
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Avoid loose, casual posture, soft unaccented stepping, or modern theatrical hip movements inconsistent with mountain discipline.
+NARRATION: Teachers of this dance warn against: yumşaq olmamalıdır
+NARRATION: Teachers of this dance warn against: əllər bu qaydada olmamalıdır
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops.
+MUSIC: silence
+OPTIONS: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: 1-2-3-4.
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Master the strict, upright mountain posture and basic downward stomp..
+NARRATION: Kazbeguri carries the symbolic and aesthetic meaning of endurance against a rough mountain environment.
+NARRATION: Next: Chapter 2.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 2 · Building the dance — Synchronize vigorous stomping sequences with drum cadences. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 2 — Building the dance. Today: Synchronize vigorous stomping sequences with drum cadences..
+NARRATION: Level: Rhythm and Impact. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: An experienced Georgian dancer and repetiteur who teaches with focused discipline, emphasizing physical dignity, grounded weight, and the stark spirit of the northern mountains.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Strict, disciplined upper body with firm alignment, communicating physical strength and severity.
+NARRATION: Controlled, upright, and held with strict discipline.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: 1-2-3-4.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Upright, strict postural setup with shoulders set and core braced
+NARRATION: Step 2: Rhythmic, percussive downward foot stomps onto the flat or ball of the foot
+NARRATION: Drill: Double stomp cadence on alternating feet
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Dynamic directional changes driven by vigorous, synchronized pacing
+NARRATION: Foot Stomping: Forceful, percussive strikes into the floor imitating the rugged, cold alpine terrain.
+NARRATION: Drill: Forward traveling stomp sequence across four counts
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Abrupt halt and freeze drill on the eighth count
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Avoid loose, casual posture, soft unaccented stepping, or modern theatrical hip movements inconsistent with mountain discipline.
+NARRATION: Teachers of this dance warn against: yumşaq olmamalıdır
+NARRATION: Teachers of this dance warn against: əllər bu qaydada olmamalıdır
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops.
+MUSIC: silence
+OPTIONS: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: 1-2-3-4.
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Synchronize vigorous stomping sequences with drum cadences..
+NARRATION: The broad staging and international projection of Georgian folk dances, including the mountain repertoire, were popularized by Iliko Sukhishvili and Nino Ramishvili, founders of the Sukhishvili Georgian National Ballet in 1945.
+NARRATION: Next: Chapter 3.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 3 · Dancing it fully — Execute continuous high-vigor stepping while preserving strict physical uniformity. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 3 — Dancing it fully. Today: Execute continuous high-vigor stepping while preserving strict physical uniformity..
+NARRATION: Level: Ensemble Drive. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: An experienced Georgian dancer and repetiteur who teaches with focused discipline, emphasizing physical dignity, grounded weight, and the stark spirit of the northern mountains.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Strict, disciplined upper body with firm alignment, communicating physical strength and severity.
+NARRATION: Controlled, upright, and held with strict discipline.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: 1-2-3-4.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Rhythmic, percussive downward foot stomps onto the flat or ball of the foot
+NARRATION: Step 2: Dynamic directional changes driven by vigorous, synchronized pacing
+NARRATION: Drill: Continuous rhythmic stomping combinations across 16 counts
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Foot Stomping: Forceful, percussive strikes into the floor imitating the rugged, cold alpine terrain.
+NARRATION: Drill: Synchronized line transitions maintaining strict spacing
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Full-speed rehearsal with live percussion and bagpipe drone simulation
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Avoid loose, casual posture, soft unaccented stepping, or modern theatrical hip movements inconsistent with mountain discipline.
+NARRATION: Teachers of this dance warn against: yumşaq olmamalıdır
+NARRATION: Teachers of this dance warn against: əllər bu qaydada olmamalıdır
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops.
+MUSIC: silence
+OPTIONS: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: 1-2-3-4.
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Execute continuous high-vigor stepping while preserving strict physical uniformity..
+NARRATION: Part of the ancient lineage of Georgian folk dancing, which traces to pre-Christian ritual practices documented in archaeological finds like those of Trialeti and Armatsikhe, later refined through medieval court patronage and 20th-century national stage choreographies.
+NARRATION: You know the dance. Go and dance it with people.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
@@ -97,7 +319,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
+Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performers wear an all-black ensemble consisting of long black-coloured shirts, black trousers, black headgear, and pairs of black boots. The austere, dark visual presentation emphasizes the severe alpine character of the dance.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'Yr7ufAGsGEk', 'checked_by_vision_model': True, 'title': 'Kazbeguri - georgian dance of shepherds on Kazbegi mountain'}

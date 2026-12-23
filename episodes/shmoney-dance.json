@@ -2,7 +2,7 @@
  "slug": "shmoney-dance",
  "name": "Shmoney dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-08T00:13:14Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -189,17 +189,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Stand with feet shoulder-width apart",
-     "Sway the upper body rhythmically from side to side",
-     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -221,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic upper body sway",
-   "level": "The Groove",
+   "goal": "the first steps of Shmoney dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic upper body sway.",
-      "Level: The Groove. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Shmoney dance.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A Brooklyn street dance historian with a deep connection to the 2010s NYC rap scene."
      ],
      "on_screen": [
@@ -271,34 +269,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stand with feet shoulder-width apart",
-      "Step 2: Sway the upper body rhythmically from side to side",
-      "Drill: Side-to-side torso shifts on the beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Swing arms loosely in coordination with the body sway",
-      "Step 4: Optional: Toss a hat into the air as a signature finish",
-      "Drill: Relaxing the shoulders to find the 'bounce'"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -307,8 +303,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinating arm swings with the torso movement"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -324,14 +319,10 @@
       "Overly rigid movements; the dance requires a fluid, relaxed upper body"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the rhythmic upper body sway while seated in a sturdy chair, focusing on shoulder and arm movement. · For children: A 'freeze dance' version where children must toss a soft hat and catch it while maintaining the rhythm."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic upper body sway while seated in a sturdy chair, focusing on shoulder and arm movement.",
-      "For children: A 'freeze dance' version where children must toss a soft hat and catch it while maintaining the rhythm."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -353,7 +344,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic upper body sway.",
+      "You can now: the first steps of Shmoney dance.",
       "Originally a spontaneous street dance, it became a celebratory gesture used in various public arenas.",
       "Next: Chapter 2."
      ],
@@ -368,16 +359,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Sync the movement to the 'About a week ago' lyric",
-   "level": "The Timing",
+   "goal": "the building the dance of Shmoney dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Sync the movement to the 'About a week ago' lyric.",
-      "Level: The Timing. Difficulty of the dance overall: beginner.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Shmoney dance.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
       "Your instructor: A Brooklyn street dance historian with a deep connection to the 2010s NYC rap scene."
      ],
      "on_screen": [
@@ -418,28 +409,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stand with feet shoulder-width apart",
-      "Step 2: Sway the upper body rhythmically from side to side",
-      "Drill: Identifying the rhythmic pocket of the Jahlil Beats production"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Swing arms loosely in coordination with the body sway",
-      "Step 4: Optional: Toss a hat into the air as a signature finish",
-      "The Hat Toss: Tossing a baseball cap into the air while continuing the rhythmic sway",
-      "Drill: Practicing the sway at half-time and full-time"
+      "The Hat Toss: Tossing a baseball cap into the air while continuing the rhythmic sway"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -456,8 +443,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Adding the signature head nod"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -473,14 +459,10 @@
       "Overly rigid movements; the dance requires a fluid, relaxed upper body"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the rhythmic upper body sway while seated in a sturdy chair, focusing on shoulder and arm movement. · For children: A 'freeze dance' version where children must toss a soft hat and catch it while maintaining the rhythm."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic upper body sway while seated in a sturdy chair, focusing on shoulder and arm movement.",
-      "For children: A 'freeze dance' version where children must toss a soft hat and catch it while maintaining the rhythm."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -502,7 +484,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Sync the movement to the 'About a week ago' lyric.",
+      "You can now: the building the dance of Shmoney dance.",
       "Bobby Shmurda is the central figure and creator of the dance.",
       "Next: Chapter 3."
      ],
@@ -517,16 +499,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Incorporate the hat toss",
-   "level": "The Signature",
+   "goal": "the dancing it fully of Shmoney dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Incorporate the hat toss.",
-      "Level: The Signature. Difficulty of the dance overall: beginner.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Shmoney dance.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
       "Your instructor: A Brooklyn street dance historian with a deep connection to the 2010s NYC rap scene."
      ],
      "on_screen": [
@@ -567,26 +549,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Swing arms loosely in coordination with the body sway",
-      "Step 2: Optional: Toss a hat into the air as a signature finish",
-      "Drill: Simulating the hat toss without losing the rhythm"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "The Hat Toss: Tossing a baseball cap into the air while continuing the rhythmic sway",
-      "Drill: Practicing the 'look away' during the toss"
+      "The Hat Toss: Tossing a baseball cap into the air while continuing the rhythmic sway"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -603,8 +583,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Combining all elements for a full 8-count sequence"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -620,14 +599,10 @@
       "Overly rigid movements; the dance requires a fluid, relaxed upper body"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the rhythmic upper body sway while seated in a sturdy chair, focusing on shoulder and arm movement. · For children: A 'freeze dance' version where children must toss a soft hat and catch it while maintaining the rhythm."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic upper body sway while seated in a sturdy chair, focusing on shoulder and arm movement.",
-      "For children: A 'freeze dance' version where children must toss a soft hat and catch it while maintaining the rhythm."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -649,7 +624,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Incorporate the hat toss.",
+      "You can now: the dancing it fully of Shmoney dance.",
       "The Shmoney dance is a descendant of Brooklyn's street dance traditions and broader hip-hop culture.",
       "You know the dance. Go and dance it with people."
      ],
@@ -802,7 +777,8 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "the how-it-is-danced section",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Hot_Nigga",
@@ -813,6 +789,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "ec904a4179a569bfb3594839226affce7d89d0bbfeb9705cf8ab3e45c6899c96",
+ "input_fingerprint": "f516075d30ec816481b4f6847a4a5bd1d78b14397c96061b80410d53d7f2ab55",
  "hero_checked": null
 }

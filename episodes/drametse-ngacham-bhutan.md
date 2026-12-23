@@ -1,11 +1,11 @@
 # Drametse Ngacham — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-23 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** Monastic master or traditional scholar from Bhutanese cultural preservation institutions
+**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 **Say it:** Drametse Ngacham, Mask dance of the drums from Drametse, Nga Cham, Drametse Nga Cham
 
 ## Episode 1 · Meet Drametse Ngacham · 8 min

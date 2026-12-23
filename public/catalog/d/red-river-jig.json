@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "red-river-jig",
  "name": "Red River Jig",
- "state": "teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CA"
@@ -60,9 +60,7 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -86,6 +84,17 @@
    "notable_figures": "Alexander Begg wrote the first published account of the dance and its tune in 1867.",
    "regional_variants": "not described in sources",
    "lineage": "Derived from traditional dances of First Nations, French, English, Scots, and Orcadian peoples, with similarities to traditional dances of Quebec and Canadian Maritime communities of British Isles heritage."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Stand perfectly erect on toes facing a partner six feet apart",
+    "Execute a single shuffle with the right foot",
+    "Follow with a single shuffle with the left foot",
+    "On every third shuffle or tap, raise the foot backward sufficiently to miss one beat of the music"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "Two dancers face one another six feet apart",
+   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -145,6 +154,24 @@
    "reference_recordings": [],
    "sound_description": "A fiddle tune that functions as a reel rather than a traditional jig, designed to accompany intricate foot tapping and shuffling."
   },
+  "movement_profile": {
+   "posture": "Standing perfectly erect on toes",
+   "footwork": "Single shuffle by the right foot, followed by one shuffle with the left; every third shuffle or tap, raise the foot backward sufficiently to miss one beat of the music",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Two dancers face one another six feet apart",
+   "partnering": "Facing partner in competitive or solo performance settings",
+   "tempo_feel": "Beating perfect time to the music",
+   "signature_moves": [
+    {
+     "name": "Third Shuffle Tap Rest",
+     "description": "Every third shuffle or tap, raise the foot backward sufficiently to miss one beat of the music."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Métis National Anthem in Steps",
    "logline": "Explore the history and footwork of the Red River Jig, a foundational Métis tradition born from fur trade interactions and diverse cultural roots.",
@@ -157,12 +184,42 @@
     "Execution of right and left foot shuffles with the third-beat foot raise.",
     "Transition from historical trading contexts to contemporary festival performances."
    ],
+   "lesson_ladder": [
+    {
+     "level": "Level 1",
+     "goal": "Establish posture and basic foot shuffles",
+     "drills": [
+      "Practice standing erect on toes",
+      "Alternate single shuffles right and left",
+      "Match footwork to a steady pulse"
+     ]
+    },
+    {
+     "level": "Level 2",
+     "goal": "Incorporate the rhythmic pause",
+     "drills": [
+      "Count through three shuffles",
+      "Lift the foot backward on the third count to miss a beat",
+      "Maintain posture while executing the third-beat raise"
+     ]
+    },
+    {
+     "level": "Level 3",
+     "goal": "Partner facing and timing",
+     "drills": [
+      "Position two dancers six feet apart",
+      "Sync shuffling steps with a partner",
+      "Maintain precise timing to the fiddle reel"
+     ]
+    }
+   ],
    "visual_motifs": [
     "Dancers facing each other six feet apart on their toes",
     "Archival pages of Alexander Begg's 1867 account",
     "Red River of the North landscape",
     "Fiddle performance in a community setting"
    ],
+   "instructor_persona": "A knowledgeable cultural educator grounded in Métis history and traditional dance practice.",
    "music_cue": "A lively fiddle reel starting briskly to cue the upright posture and shuffling steps."
   },
   "connections": [
@@ -190,14 +247,49 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform foot shuffles and alternating toe taps while seated upright in a chair.",
+    "standing_version": "Stand with chair support, maintaining an upright posture while reducing range of motion during shuffles.",
+    "tempo_and_range": "Reduced tempo and smaller foot movements with no elevation onto toes.",
+    "counts": "1-2 alternating shuffles, omitting the backward foot raise if balance is affected.",
+    "avoid": [
+     "balancing on toes",
+     "rapid foot shifts",
+     "jumps or abrupt movements"
+    ]
+   },
+   "children": {
+    "game_version": "A mirror-stepping game where two children face each other six feet apart and mimic alternating shuffles to a steady fiddle rhythm.",
+    "duration_minutes": "3",
+    "counts": "1-2-3 shuffle pattern with a playful pause on the third count.",
+    "avoid": [
+     "prolonged standing on toes",
+     "complex competitive stepping"
+    ]
+   },
+   "derived": true
+  },
   "researched_at": "2026-12-20T16:46:29Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
-  "of": 6,
+  "have": 11,
+  "of": 15,
   "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -209,16 +301,61 @@
    "rhythm": "performance"
   }
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "performances": [
+  {
+   "youtube_id": "5gKRVTub3ng",
+   "url": "https://www.youtube.com/watch?v=5gKRVTub3ng",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "studio with orange backdrop and floor",
+    "dancers": "one male solo dancer",
+    "formation_and_space": "solo dancer staying in place facing forward or slightly angled",
+    "posture": "upright torso, knees slightly bent to allow quick foot articulation and light hopping",
+    "footwork": "fast tapping and stepping using heel and toe taps, alternating feet, stomps, and hops on the beat",
+    "arms_and_hands": "arms held relaxed by the sides, bending at the elbows, moving naturally with the rhythm",
+    "hips_and_torso": "torso remains relatively still and upright while lower body articulates rapid footwork",
+    "partnering": "none",
+    "levels_jumps_turns": "low-level hopping and stomping, no floor work or high jumps",
+    "costume_and_props": "white shirt with pink and beaded yoke embellished with black fringe, dark trousers, and white tap shoes",
+    "cannot_infer": "exact weight transfer details and subtle ankle articulations due to camera framing and editing cuts",
+    "music_heard": {
+     "instruments": [
+      "fiddle",
+      "guitar"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 21,
+      "end_s": 29,
+      "what": "heel-toe tap pattern alternating feet while hopping slightly on the supporting leg"
+     },
+     {
+      "start_s": 113,
+      "end_s": 121,
+      "what": "backstep with repeated toe taps behind the standing leg"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 6,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/red-river-jig.json"
  },
- "fingerprint": "2b10d31a87380f9a",
- "updated": "2026-12-22"
+ "fingerprint": "2681a6ee8e4330a6",
+ "updated": "2026-12-23"
 }

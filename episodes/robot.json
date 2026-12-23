@@ -2,7 +2,7 @@
  "slug": "robot",
  "name": "robot",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-11-09T21:02:21Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -193,17 +193,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Stand upright with a rigid posture.",
-     "Isolate one arm and move it slowly in a segmented motion.",
-     "Count it: 1-2-3-4-5-6-7-8 / 1-and-2-and-3-and-4.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -225,16 +223,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master basic isolated limb movements and dimestops.",
-   "level": "Beginner",
+   "goal": "the first steps of robot",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master basic isolated limb movements and dimestops..",
-      "Level: Beginner. Difficulty of the dance overall: beginner to intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of robot.",
+      "Level: beginner. Difficulty of the dance overall: beginner to intermediate.",
       "Your instructor: A knowledgeable street dance artist with experience in mime and popping, patient and precise in teaching mechanical illusions."
      ],
      "on_screen": [
@@ -279,34 +277,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Stand upright with a rigid posture.",
-      "Step 2: Isolate one arm and move it slowly in a segmented motion.",
-      "Drill: Practice slow arm movements with abrupt stops."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8 / 1-and-2-and-3-and-4",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Perform a dimestop by abruptly halting the arm movement.",
-      "Step 4: Repeat with the other arm and legs, maintaining mechanical stiffness.",
-      "Drill: Isolate leg movements with clear starts and stops."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8 / 1-and-2-and-3-and-4",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -315,8 +311,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Combine arm and leg movements maintaining rigidity."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -335,14 +330,10 @@
       "Teachers of this dance warn against: moving everything below the elbow instead of including the elbow"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Practice isolated arm and hand movements with dimestops while seated. · For children: Robot freeze game where children move like robots and freeze on cue."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Practice isolated arm and hand movements with dimestops while seated.",
-      "For children: Robot freeze game where children move like robots and freeze on cue."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -364,7 +355,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master basic isolated limb movements and dimestops..",
+      "You can now: the first steps of robot.",
       "Originally part of theatrical mime and social dancing at funk and soul parties, the robot became a performance dance symbolizing mechanical and futuristic themes.",
       "Next: Chapter 2."
      ],
@@ -379,16 +370,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Integrate movements smoothly while maintaining mechanical illusion.",
-   "level": "Intermediate",
+   "goal": "the building the dance of robot",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Integrate movements smoothly while maintaining mechanical illusion..",
-      "Level: Intermediate. Difficulty of the dance overall: beginner to intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of robot.",
+      "Level: intermediate. Difficulty of the dance overall: beginner to intermediate.",
       "Your instructor: A knowledgeable street dance artist with experience in mime and popping, patient and precise in teaching mechanical illusions."
      ],
      "on_screen": [
@@ -433,25 +424,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Combine limb movements with stops to simulate robot motors.",
-      "Drill: Practice transitioning between limbs with dimestops."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8 / 1-and-2-and-3-and-4",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Dimestop: Abrupt halt of movement simulating a motor starting or stopping.",
-      "Drill: Add subtle torso isolation without losing stiffness."
+      "Dimestop: Abrupt halt of movement simulating a motor starting or stopping."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -468,8 +458,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Perform sequences to steady electrofunk beats."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -488,14 +477,10 @@
       "Teachers of this dance warn against: moving everything below the elbow instead of including the elbow"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Practice isolated arm and hand movements with dimestops while seated. · For children: Robot freeze game where children move like robots and freeze on cue."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Practice isolated arm and hand movements with dimestops while seated.",
-      "For children: Robot freeze game where children move like robots and freeze on cue."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -517,7 +502,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Integrate movements smoothly while maintaining mechanical illusion..",
+      "You can now: the building the dance of robot.",
       "Charles \"Robot\" Washington and \"Robot Ann\" pioneered social robot dancing to music.",
       "Next: Chapter 3."
      ],
@@ -532,16 +517,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Relax muscles subtly to enhance illusion while executing complex sequences.",
-   "level": "Advanced",
+   "goal": "the dancing it fully of robot",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Relax muscles subtly to enhance illusion while executing complex sequences..",
-      "Level: Advanced. Difficulty of the dance overall: beginner to intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of robot.",
+      "Level: advanced. Difficulty of the dance overall: beginner to intermediate.",
       "Your instructor: A knowledgeable street dance artist with experience in mime and popping, patient and precise in teaching mechanical illusions."
      ],
      "on_screen": [
@@ -586,26 +571,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Repeat with the other arm and legs, maintaining mechanical stiffness.",
-      "Step 2: Combine limb movements with stops to simulate robot motors.",
-      "Drill: Practice muscle control to simulate joints moving."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8 / 1-and-2-and-3-and-4",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Dimestop: Abrupt halt of movement simulating a motor starting or stopping.",
-      "Drill: Incorporate beatboxing or mechanical sound effects."
+      "Dimestop: Abrupt halt of movement simulating a motor starting or stopping."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -622,8 +605,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Perform robot dance routines with musicality and expression."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -642,14 +624,10 @@
       "Teachers of this dance warn against: moving everything below the elbow instead of including the elbow"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Practice isolated arm and hand movements with dimestops while seated. · For children: Robot freeze game where children move like robots and freeze on cue."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Practice isolated arm and hand movements with dimestops while seated.",
-      "For children: Robot freeze game where children move like robots and freeze on cue."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -671,7 +649,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Relax muscles subtly to enhance illusion while executing complex sequences..",
+      "You can now: the dancing it fully of robot.",
       "The robot descends from early 20th-century mime traditions and evolved through 1960s American funk social dance.",
       "You know the dance. Go and dance it with people."
      ],
@@ -886,7 +864,8 @@
   "tempo (bpm)",
   "meter",
   "licensed images (3 needed)",
-  "licensed reference footage"
+  "licensed reference footage",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Robot_(dance)",
@@ -898,6 +877,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "7f1bedb2401cfdeb5f52fb6e419f1e0208c784e1e57ea68a24bc3e220258b393",
+ "input_fingerprint": "159f9078a9a0216732e09c614d9e1d8d7d90776f8a15182afc150d74393025d4",
  "hero_checked": "pass"
 }

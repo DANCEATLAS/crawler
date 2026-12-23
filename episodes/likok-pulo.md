@@ -1,8 +1,8 @@
 # Likok Pulo — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 9/9 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the costume & setting section; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An Acehnese cultural tradition guide
@@ -70,13 +70,10 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Sitting cross-legged in a line shoulder to shoulder
-NARRATION: Functioning hands together forwards, to the left or right side, up
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: An exploration of Likok Pulo, a seated traditional Acehnese dance created in 1849 by a stranded cleric.
@@ -84,10 +81,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn the seated cross-legged formation and basic hand movements · 13 min
+## Chapter 1 · First steps — the first steps of Likok Pulo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn the seated cross-legged formation and basic hand movements.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Likok Pulo.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An Acehnese cultural tradition guide
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -109,26 +106,22 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Sitting cross-legged in a line shoulder to shoulder
-NARRATION: Step 2: Functioning hands together forwards, to the left or right side, up
-NARRATION: Drill: Sitting cross-legged in a straight line shoulder to shoulder
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Performing circular hand movements from front to back
-NARRATION: Drill: Practicing forward and backward hand extensions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Executing circular hand motions from front to back
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,7 +139,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the seated cross-legged formation and basic hand movements.
+NARRATION: You can now: the first steps of Likok Pulo.
 NARRATION: This dance is held after planting rice or after harvesting rice, usually the show is held at night even if the dance is contested can run all night until morning.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -178,15 +171,13 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Sitting cross-legged in a line shoulder to shoulder
-NARRATION: Step 2: Functioning hands together forwards, to the left or right side, up
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Performing circular hand movements from front to back
 NARRATION: Uniform Upper Body and Hand Movements: Moving hands together forwards, left or right side, up, and in a circular motion from front to back while sitting
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
@@ -246,12 +237,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Functioning hands together forwards, to the left or right side, up
-NARRATION: Step 2: Performing circular hand movements from front to back
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Uniform Upper Body and Hand Movements: Moving hands together forwards, left or right side, up, and in a circular motion from front to back while sitting

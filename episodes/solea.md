@@ -1,6 +1,6 @@
 # Soleá — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); the costume & setting section
 
@@ -8,7 +8,7 @@
 **Instructor:** A seasoned flamenco dancer with a focus on traditional technique.
 **Say it:** Soleá, Soleares
 
-## Episode 1 · Meet Soleá · 8 min
+## Episode 1 · Meet Soleá · 9 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Mother of Flamenco: Finding Solitude in Soleá
@@ -74,10 +74,14 @@ NARRATION: Soleá is sibling of Alegrías: Shares the 12-beat compás structure.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. A respectful note (30 s) · `first_step`
-NARRATION: Soleá is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
-ON SCREEN: Calm wide shot, no demonstration
-MUSIC: underscore
+### 9. Try one step (60 s) · `first_step`
+NARRATION: Before we go, one step. Zapateado: Rhythmic heel-striking to mark the compás.
+NARRATION: Braceo: Fluid, expressive arm and hand movements.
+NARRATION: Count it: 12-1-2-3-4-5-6-7-8-9-10.
+NARRATION: Chapter 1 takes it slowly from here.
+ON SCREEN: Instructor, front view, slow
+ON SCREEN: Count on screen
+MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover the heavy, rhythmic heart of Andalusian dance through the Soleá.
@@ -85,7 +89,225 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapters — withheld: sacred or restricted dance — Episode 1 only
+## Chapter 1 · First steps — Understand the 12-beat rhythm. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 1 — First steps. Today: Understand the 12-beat rhythm..
+NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Your instructor: A seasoned flamenco dancer with a focus on traditional technique.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Grounded, serious, and upright.
+NARRATION: Fluid, expressive movements that frame the body.
+NARRATION: Active hip movement used to convey character and intensity.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: 12-1-2-3-4-5-6-7-8-9-10. The meter is 12-beat compás.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Zapateado: Rhythmic heel-striking to mark the compás.
+NARRATION: Step 2: Braceo: Fluid, expressive arm and hand movements.
+NARRATION: Footwork from the sources: Zapateado (heel-striking) following the 12-beat compás.
+NARRATION: Drill: Clapping the 12-beat cycle.
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: 12-1-2-3-4-5-6-7-8-9-10 · repetitions: 3
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Desplante: A challenging, serious pose used to punctuate the dance.
+NARRATION: Drill: Walking to the compás.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+COUNTS: 12-1-2-3-4-5-6-7-8-9-10 · repetitions: 3
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Avoid superficial or overly festive movements; maintain emotional gravity.
+NARRATION: Teachers of this dance warn against: lifting shoulders while breathing
+NARRATION: Teachers of this dance warn against: bending over while opening the rib cage
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Seated zapateado using heels and toes, focusing on arm movements. · For children: Rhythm game using clapping to learn the 12-beat compás.
+MUSIC: silence
+OPTIONS: Seated or supported option: Seated zapateado using heels and toes, focusing on arm movements. · For children: Rhythm game using clapping to learn the 12-beat compás. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: 12-1-2-3-4-5-6-7-8-9-10.
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Understand the 12-beat rhythm..
+NARRATION: The Soleá is a serious, solemn form intended to convey intimate pain and sententious reflection.
+NARRATION: Next: Chapter 2.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 2 · Building the dance — Integrate arm movements with basic footwork. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 2 — Building the dance. Today: Integrate arm movements with basic footwork..
+NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Your instructor: A seasoned flamenco dancer with a focus on traditional technique.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Grounded, serious, and upright.
+NARRATION: Fluid, expressive movements that frame the body.
+NARRATION: Active hip movement used to convey character and intensity.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: 12-1-2-3-4-5-6-7-8-9-10. The meter is 12-beat compás.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Zapateado: Rhythmic heel-striking to mark the compás.
+NARRATION: Step 2: Braceo: Fluid, expressive arm and hand movements.
+NARRATION: Drill: Coordinating braceo with slow steps.
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: 12-1-2-3-4-5-6-7-8-9-10 · repetitions: 3
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Desplante: A challenging, serious pose used to punctuate the dance.
+NARRATION: Desplante: A challenging, serious pose used to punctuate the dance.
+NARRATION: Drill: Practicing the accent on beat 12.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+COUNTS: 12-1-2-3-4-5-6-7-8-9-10 · repetitions: 3
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Avoid superficial or overly festive movements; maintain emotional gravity.
+NARRATION: Teachers of this dance warn against: lifting shoulders while breathing
+NARRATION: Teachers of this dance warn against: bending over while opening the rib cage
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Seated zapateado using heels and toes, focusing on arm movements. · For children: Rhythm game using clapping to learn the 12-beat compás.
+MUSIC: silence
+OPTIONS: Seated or supported option: Seated zapateado using heels and toes, focusing on arm movements. · For children: Rhythm game using clapping to learn the 12-beat compás. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: 12-1-2-3-4-5-6-7-8-9-10.
+NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance, stationary or moving within a small area.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Integrate arm movements with basic footwork..
+NARRATION: Key figures include the singer María La Andonda, Merced La Serneta, Joaquín el de La Paula, and Enrique el Mellizo.
+NARRATION: Next: Chapter 3.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 3 · Dancing it fully — Expressing emotional gravity. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 3 — Dancing it fully. Today: Expressing emotional gravity..
+NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Your instructor: A seasoned flamenco dancer with a focus on traditional technique.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Grounded, serious, and upright.
+NARRATION: Fluid, expressive movements that frame the body.
+NARRATION: Active hip movement used to convey character and intensity.
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: 12-1-2-3-4-5-6-7-8-9-10. The meter is 12-beat compás.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Braceo: Fluid, expressive arm and hand movements.
+NARRATION: Step 2: Desplante: A challenging, serious pose used to punctuate the dance.
+NARRATION: Drill: Performing a short sequence with a focus on 'desplante'.
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: 12-1-2-3-4-5-6-7-8-9-10 · repetitions: 3
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Desplante: A challenging, serious pose used to punctuate the dance.
+NARRATION: Drill: Matching movement to the singer's phrasing.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+COUNTS: 12-1-2-3-4-5-6-7-8-9-10 · repetitions: 3
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Avoid superficial or overly festive movements; maintain emotional gravity.
+NARRATION: Teachers of this dance warn against: lifting shoulders while breathing
+NARRATION: Teachers of this dance warn against: bending over while opening the rib cage
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Seated zapateado using heels and toes, focusing on arm movements. · For children: Rhythm game using clapping to learn the 12-beat compás.
+MUSIC: silence
+OPTIONS: Seated or supported option: Seated zapateado using heels and toes, focusing on arm movements. · For children: Rhythm game using clapping to learn the 12-beat compás. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: 12-1-2-3-4-5-6-7-8-9-10.
+NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance, stationary or moving within a small area.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Expressing emotional gravity..
+NARRATION: Related to the Bulerías, Alegrías, and other Cantiñas, which share the 12-beat compás structure.
+NARRATION: You know the dance. Go and dance it with people.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
@@ -99,7 +321,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
+Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': '8LqbyPf5hU8', 'checked_by_vision_model': True, 'title': 'Flamenco - Solea - Sara baras 1997'}

@@ -1,6 +1,6 @@
 # Welsh dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; posture, arms and hands; teaching steps written out
 
@@ -88,10 +88,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the spatial geometry and group pacing of an eight-dancer set. · 13 min
+## Chapter 1 · First steps — the first steps of Welsh dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the spatial geometry and group pacing of an eight-dancer set..
+NARRATION: Chapter 1 — First steps. Today: the first steps of Welsh dance.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An energetic Eisteddfod champion and revivalist dance leader from the Valleys, blending historical passion with exacting athletic coaching.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -111,7 +111,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Walk the four-pair rectangular grid maintaining equal spacing across the set.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -119,7 +118,6 @@ COUNTS: count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Coordinate basic progression crossings with a partner.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars · repetitions: 3
@@ -129,7 +127,6 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Incorporate hand movements holding handkerchiefs on basic traveling steps.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -137,9 +134,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid careless stick handling or unregulated landings during deep squat kicks and candle leaps to prevent knee and ankle strain.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the eight-dancer partner interactions and stick or handkerchief patterns using torso turns and arm motions from a seated chair circle. · For children: Group stick-and-handkerchief tag game where four pairs must swap set positions without dropping rhythmic prop taps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the eight-dancer partner interactions and stick or handkerchief patterns using torso turns and arm motions from a seated chair circle. · For children: Group stick-and-handkerchief tag game where four pairs must swap set positions without dropping rhythmic prop taps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars.
@@ -149,17 +144,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the spatial geometry and group pacing of an eight-dancer set..
+NARRATION: You can now: the first steps of Welsh dance.
 NARRATION: Once integrated into everyday festive life, fairs, and seasonal outdoor taplasau, Welsh dancing became heavily stigmatized throughout the eighteenth and nineteenth centuries as Nonconformist religious fervor framed social dancing as immoral and sinful.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate stick rhythmic strikes and sharper turns into set choreography. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Welsh dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate stick rhythmic strikes and sharper turns into set choreography..
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Welsh dance.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An energetic Eisteddfod champion and revivalist dance leader from the Valleys, blending historical passion with exacting athletic coaching.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -179,7 +174,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Execute synchronized overhead stick taps with partner across the set.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -189,7 +183,6 @@ NEEDS: teaching steps
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Toby stepping: Kicking the legs out from a low squat position akin to Cossack dancing.
 NARRATION: Candle snuffing leap: An athletic trick step involving high aerial leaps to extinguish a candle flame with the shoes.
-NARRATION: Drill: Practice rapid two-beat changes of direction without losing team alignment.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -199,7 +192,6 @@ COUNTS: count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Drill hornpipe traveling footwork at increasing tempos.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -207,9 +199,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid careless stick handling or unregulated landings during deep squat kicks and candle leaps to prevent knee and ankle strain.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the eight-dancer partner interactions and stick or handkerchief patterns using torso turns and arm motions from a seated chair circle. · For children: Group stick-and-handkerchief tag game where four pairs must swap set positions without dropping rhythmic prop taps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the eight-dancer partner interactions and stick or handkerchief patterns using torso turns and arm motions from a seated chair circle. · For children: Group stick-and-handkerchief tag game where four pairs must swap set positions without dropping rhythmic prop taps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars.
@@ -219,17 +209,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate stick rhythmic strikes and sharper turns into set choreography..
+NARRATION: You can now: the building the dance of Welsh dance.
 NARRATION: Key historical figures include William Jones and his father William Sion Dafydd, who collected the Llangadfan dances; Edward Jones (Bardd y Brenin), who published Musical and Poetical Relicks of the Welsh Bards in 1784; Lady Llanover, patron of the Llanover estate revival; Llanover court harpists John Wood Jones, Thomas Gruffydd, and Susannah Berrington Gruffydd Richards; Catherine Margretta Thomas and her daughter Dr. Ceinwen Thomas, who preserved the Nantgarw dances; collector Lois Blake; and W.S. Gwynn Williams.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute traditional solo step tricks with control and agility. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Welsh dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute traditional solo step tricks with control and agility..
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Welsh dance.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An energetic Eisteddfod champion and revivalist dance leader from the Valleys, blending historical passion with exacting athletic coaching.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -249,7 +239,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Perform controlled squat balances to condition for low kicks.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -258,7 +247,6 @@ NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Nantgarw handkerchief and stick figures: Team figures executed in four-pair sets utilizing rhythmic clapping of sticks or waving of handkerchiefs.
-NARRATION: Drill: Drill toby stepping repetitions alternating kicking legs from a squat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -268,7 +256,6 @@ COUNTS: count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice vertical elevation leaps aiming for light, precise foot placements.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -276,9 +263,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid careless stick handling or unregulated landings during deep squat kicks and candle leaps to prevent knee and ankle strain.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the eight-dancer partner interactions and stick or handkerchief patterns using torso turns and arm motions from a seated chair circle. · For children: Group stick-and-handkerchief tag game where four pairs must swap set positions without dropping rhythmic prop taps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the eight-dancer partner interactions and stick or handkerchief patterns using torso turns and arm motions from a seated chair circle. · For children: Group stick-and-handkerchief tag game where four pairs must swap set positions without dropping rhythmic prop taps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars.
@@ -288,7 +273,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute traditional solo step tricks with control and agility..
+NARRATION: You can now: the dancing it fully of Welsh dance.
 NARRATION: Welsh dance shares regional stylistic roots with Cornish, English, and Irish traditional dancing, while retaining unique athletic characteristics.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

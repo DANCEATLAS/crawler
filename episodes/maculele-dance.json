@@ -1,0 +1,827 @@
+{
+ "slug": "maculele-dance",
+ "name": "Maculelê (dance)",
+ "pack_version": "e2",
+ "built_at": "2026-12-23T03:53:29Z",
+ "researched_at": "2026-12-08T22:00:50Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An expressive, charismatic Mestre with deep roots in Bahian folklore and capoeira, teaching with rhythmic clarity and high physical energy.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Maculelê (dance)",
+   "Maculele"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Maculelê (dance)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Sparks in the Roda: The Rebirth of Maculelê",
+     "This is Maculelê (dance). 18th-20th century."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Maculelê (dance) · Brazil · 18th-20th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The origins of Maculelê are grounded in Afro-indigenous-Brazilian history linked to colonial sugar cane plantations in Bahia.",
+     "In the 1820s, German painter Rugendas documented African slaves engaging in stick fighting in Brazil.",
+     "Multiple oral traditions explain its beginnings: one legend tells of an outcast or ill individual defending an indigenous village alone with two sticks while the hunters were away, while another attribute names it to rivalry between Macua and Malê groups."
+    ],
+    "on_screen": [
+     "Map: Brazil · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Maculelê historically served as a festive and cathartic expression for plantation workers, as well as a symbolic representation of heroic tribal combat and ancestral memory.",
+     "Modern performances occur during capoeira ceremonies (batizados), street festivals, cultural theater showcases, and generational heritage gatherings, such as those maintained by quilombola communities.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Maculelê is performed inside a circle called a roda.",
+     "Dancers operate in pairs or solo, each holding two wooden sticks (grimas) measuring 50 to 60 cm long and 3 cm thick.",
+     "Dancers execute athletic, expressive footwork similar to Brazilian frevo or moçambique.",
+     "Watch for Batida de Grima, Jogo de Facões."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Circular roda spatial arrangement; pair combat dancing in center circle."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music is driven by a percussion ensemble centered on three atabaque hand drums: the Rum (large, low-pitched drum providing base rhythm), the Rumpi (medium drum providing intermediate rhythm), and the Lê (small drum playing high-pitched improvisational accents).",
+     "Handclaps, rhythmic stick strikes, and historical instruments like agogô iron bells and ganzá shakers also accompany the ensemble.",
+     "Listen for the Atabaque (Rum), Atabaque (Rumpi), Atabaque (Lê), Agogô.",
+     "The pulse is 4/4 at about 115 beats a minute.",
+     "Resonant percussive hand-drumming from three tuned atabaque drums layered beneath wood-on-wood stick cracks, solo lead singing, chorused voice responses, and rhythmic handclapping."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Three accent beats of self-striking sticks followed by a prominent fourth-beat partner stick strike over continuous atabaque drum pattern."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers traditionally wear dried grass or sisal skirts (saia de sisal), remain shirtless, and decorate their bodies and faces with paint, historically utilizing red and white markings.",
+     "The performance setting is the circle (roda), typically set up outdoors, in community spaces, or on stage during capoeira gatherings and cultural festivals."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historic figures include Mestre Popó do Maculelê (Paulino Aluísio de Andrade), who resurrected the tradition in 1943; elder teachers João Oléa, Tia Jô, and Zé do Brinquinho; Emília Biancardi, founder of the Viva Bahia folk ensemble; and capoeira masters Mestre Bimba, Mestre Pastinha, and Mestre Canjiquinha, who integrated the dance into international capoeira culture.",
+     "Regional variants exist in Bahia (Santo Amaro da Purificação) and across Brazil, including quilombola communities such as Monte Alegre in Cachoeiro de Itapemirim, Espírito Santo.",
+     "Maculelê developed out of Afro-indigenous cultural synthesis on Bahian sugar plantations."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Maculelê (dance) is variant of Capoeira: Maculelê is widely preserved and performed within capoeira schools and events.",
+     "Maculelê (dance) is influence of Frevo: Shares expressive athletic step patterns."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Stand in open stance holding one grima stick in each hand.",
+     "Step laterally on beat 1 while striking your own sticks together in front of torso.",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a forgotten Afro-Brazilian plantation stick dance was restored in Santo Amaro da Purificação and swept into global capoeira tradition.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master 4-beat solo stick-striking rhythm and footwork",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master 4-beat solo stick-striking rhythm and footwork.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An expressive, charismatic Mestre with deep roots in Bahian folklore and capoeira, teaching with rhythmic clarity and high physical energy."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Athletic, wide-grounded stance with flexible knee bends and mobile upper torso.",
+      "Active arm movements brandishing 50-60 cm wooden grimas or facões, performing internal strikes on beats 1-3 and outward partner strikes on beat 4.",
+      "Highly responsive torso rotation aligning with stick strikes and athletic combat dodges."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Three accent beats of self-striking sticks followed by a prominent fourth-beat partner stick strike over continuous atabaque drum pattern..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 80 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Stand in open stance holding one grima stick in each hand.",
+      "Step 2: Step laterally on beat 1 while striking your own sticks together in front of torso.",
+      "Footwork from the sources: Dynamic lateral side-steps, backward steps, and athletic lunges similar to frevo and capoeira ginga movement.",
+      "Drill: Tap feet to 4/4 atabaque beat."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step opposite laterally on beat 2 while striking your own sticks together.",
+      "Step 4: Step back or drop low on beat 3 while striking your own sticks together.",
+      "Drill: Strike grimas together on beats 1, 2, and 3 in solo stance."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Perform 4-beat lateral footwork with self-strikes."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid striking partner's body or hands; control stick contact precisely on beat 4."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform seated in a chair holding light wooden dowels; tap dowels together on beats 1, 2, and 3, and reach gently toward a partner on beat 4. · For children: Rhythm game where children form a circle, tap foam sticks together on 1-2-3, and high-five a partner's stick on beat 4."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform seated in a chair holding light wooden dowels; tap dowels together on beats 1, 2, and 3, and reach gently toward a partner on beat 4.",
+      "For children: Rhythm game where children form a circle, tap foam sticks together on 1-2-3, and high-five a partner's stick on beat 4."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 115 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master 4-beat solo stick-striking rhythm and footwork.",
+      "Maculelê historically served as a festive and cathartic expression for plantation workers, as well as a symbolic representation of heroic tribal combat and ancestral memory.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute pair grima combat on beat 4",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute pair grima combat on beat 4.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An expressive, charismatic Mestre with deep roots in Bahian folklore and capoeira, teaching with rhythmic clarity and high physical energy."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Athletic, wide-grounded stance with flexible knee bends and mobile upper torso.",
+      "Active arm movements brandishing 50-60 cm wooden grimas or facões, performing internal strikes on beats 1-3 and outward partner strikes on beat 4.",
+      "Highly responsive torso rotation aligning with stick strikes and athletic combat dodges."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Three accent beats of self-striking sticks followed by a prominent fourth-beat partner stick strike over continuous atabaque drum pattern..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 80 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Lunge forward on beat 4, extending right hand to strike partner's right stick.",
+      "Drill: Partner distance calibration and safety positioning."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Batida de Grima: Striking one's own sticks on beats 1 to 3 and striking the partner's stick on beat 4.",
+      "Jogo de Facões: Advanced paired combat execution utilizing heavy plantation machetes to strike sparks on beat 4.",
+      "Drill: Execute beats 1-3 self-strikes and beat 4 right-stick partner clash."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Incorporate low lunge on beat 4."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid striking partner's body or hands; control stick contact precisely on beat 4."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform seated in a chair holding light wooden dowels; tap dowels together on beats 1, 2, and 3, and reach gently toward a partner on beat 4. · For children: Rhythm game where children form a circle, tap foam sticks together on 1-2-3, and high-five a partner's stick on beat 4."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform seated in a chair holding light wooden dowels; tap dowels together on beats 1, 2, and 3, and reach gently toward a partner on beat 4.",
+      "For children: Rhythm game where children form a circle, tap foam sticks together on 1-2-3, and high-five a partner's stick on beat 4."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Circular roda spatial arrangement; pair combat dancing in center circle."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 115 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute pair grima combat on beat 4.",
+      "Key historic figures include Mestre Popó do Maculelê (Paulino Aluísio de Andrade), who resurrected the tradition in 1943; elder teachers João Oléa, Tia Jô, and Zé do Brinquinho; Emília Biancardi, founder of the Viva Bahia folk ensemble; and capoeira masters Mestre Bimba, Mestre Pastinha, and Mestre Canjiquinha, who integrated the dance into international capoeira culture.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Full speed roda athletic improvisation",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Full speed roda athletic improvisation.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An expressive, charismatic Mestre with deep roots in Bahian folklore and capoeira, teaching with rhythmic clarity and high physical energy."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Athletic, wide-grounded stance with flexible knee bends and mobile upper torso.",
+      "Active arm movements brandishing 50-60 cm wooden grimas or facões, performing internal strikes on beats 1-3 and outward partner strikes on beat 4.",
+      "Highly responsive torso rotation aligning with stick strikes and athletic combat dodges."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Three accent beats of self-striking sticks followed by a prominent fourth-beat partner stick strike over continuous atabaque drum pattern..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 80 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step back or drop low on beat 3 while striking your own sticks together.",
+      "Step 2: Lunge forward on beat 4, extending right hand to strike partner's right stick.",
+      "Drill: Combine frevo-like footwork and dynamic combat maneuvers inside the circle."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Batida de Grima: Striking one's own sticks on beats 1 to 3 and striking the partner's stick on beat 4.",
+      "Jogo de Facões: Advanced paired combat execution utilizing heavy plantation machetes to strike sparks on beat 4.",
+      "Drill: Call-and-response singing while playing."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid striking partner's body or hands; control stick contact precisely on beat 4."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform seated in a chair holding light wooden dowels; tap dowels together on beats 1, 2, and 3, and reach gently toward a partner on beat 4. · For children: Rhythm game where children form a circle, tap foam sticks together on 1-2-3, and high-five a partner's stick on beat 4."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform seated in a chair holding light wooden dowels; tap dowels together on beats 1, 2, and 3, and reach gently toward a partner on beat 4.",
+      "For children: Rhythm game where children form a circle, tap foam sticks together on 1-2-3, and high-five a partner's stick on beat 4."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Circular roda spatial arrangement; pair combat dancing in center circle."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 115 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Full speed roda athletic improvisation.",
+      "Maculelê developed out of Afro-indigenous cultural synthesis on Bahian sugar plantations.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 115,
+  "meter": "4/4",
+  "rhythm_pattern": "Three accent beats of self-striking sticks followed by a prominent fourth-beat partner stick strike over continuous atabaque drum pattern.",
+  "instruments": [
+   "Atabaque (Rum)",
+   "Atabaque (Rumpi)",
+   "Atabaque (Lê)",
+   "Agogô",
+   "Ganzá"
+  ],
+  "vocal_style": "Solo call-and-response singing with group chorus response.",
+  "musical_form": "Continuous cyclic call-and-response strophic songs anchored by constant rhythmic drum base.",
+  "mood": [
+   "energetic",
+   "combat",
+   "rhythmic",
+   "percussive",
+   "festive"
+  ],
+  "sound_description": "Resonant percussive hand-drumming from three tuned atabaque drums layered beneath wood-on-wood stick cracks, solo lead singing, chorused voice responses, and rhythmic handclapping.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Maculelê (dance) (Brazil). Meter 4/4. Tempo about 115 bpm. Rhythm pattern: Three accent beats of self-striking sticks followed by a prominent fourth-beat partner stick strike over continuous atabaque drum pattern.. Instruments: Atabaque (Rum), Atabaque (Rumpi), Atabaque (Lê), Agogô, Ganzá. Vocal style: Solo call-and-response singing with group chorus response.. Form: Continuous cyclic call-and-response strophic songs anchored by constant rhythmic drum base.. Mood: energetic, combat, rhythmic, percussive, festive. It should sound like this: Resonant percussive hand-drumming from three tuned atabaque drums layered beneath wood-on-wood stick cracks, solo lead singing, chorused voice responses, and rhythmic handclapping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 80
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 115
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Dancers traditionally wear dried grass or sisal skirts (saia de sisal), remain shirtless, and decorate their bodies and faces with paint, historically utilizing red and white markings. The performance setting is the circle (roda), typically set up outdoors, in community spaces, or on stage during capoeira gatherings and cultural festivals.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMaculel%C3%A9_em_Arembepe_-_Foto_Tereza_Torres_%282%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ACapoeira_Liberdade_Performance_Cultureel_Centrum_TUDelft_-_520035162.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Maculel%C3%A9_em_Arembepe_-_Foto_Tereza_Torres_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Maculel%C3%A9_em_Arembepe_-_Foto_Tereza_Torres_%282%29.jpg/1280px-Maculel%C3%A9_em_Arembepe_-_Foto_Tereza_Torres_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Turismo Bahia / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMaculel%C3%A9_em_Arembepe_-_Foto_Tereza_Torres_%282%29.jpg",
+    "description": "Maculelé em Arembepe. Foto Tereza Torres."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Capoeira_Liberdade_Performance_Cultureel_Centrum_TUDelft_-_520035162.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Capoeira_Liberdade_Performance_Cultureel_Centrum_TUDelft_-_520035162.jpg/1280px-Capoeira_Liberdade_Performance_Cultureel_Centrum_TUDelft_-_520035162.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Alper Çuğun / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACapoeira_Liberdade_Performance_Cultureel_Centrum_TUDelft_-_520035162.jpg",
+    "description": "Maculelê"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Sisal grass skirts swaying in motion",
+   "Red and white body paint designs",
+   "Close-up of wooden grimas striking",
+   "Atabaque drum skin vibration"
+  ],
+  "costume_notes": "Dancers traditionally wear dried grass or sisal skirts (saia de sisal), remain shirtless, and decorate their bodies and faces with paint, historically utilizing red and white markings. The performance setting is the circle (roda), typically set up outdoors, in community spaces, or on stage during capoeira gatherings and cultural festivals.",
+  "setting_notes": "Maculelê historically served as a festive and cathartic expression for plantation workers, as well as a symbolic representation of heroic tribal combat and ancestral memory. Modern performances occur during capoeira ceremonies (batizados), street festivals, cultural theater showcases, and generational heritage gatherings, such as those maintained by quilombola communities.",
+  "map": {
+   "country": "Brazil",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "111 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 111,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Maculel%C3%AA_(stick_dance)",
+  "https://www.wikidata.org/wiki/Q476719",
+  "https://pt.wikipedia.org/wiki/Maculelê",
+  "https://es.wikipedia.org/wiki/Maculelé",
+  "https://fr.wikipedia.org/wiki/Maculelê",
+  "https://de.wikipedia.org/wiki/Maculelê"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "545a70e64d263788095af258da9c416be86a0eab15c098ca349240a129fa4ceb",
+ "hero_checked": null
+}

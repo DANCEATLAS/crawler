@@ -2,7 +2,7 @@
  "slug": "sasa-samoa",
  "name": "Sasa",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-20T16:38:42Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -190,17 +190,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Tulolo: Bow the head forward in response to the leader's call",
-     "Nofo: Sit up straight to begin the rhythmic sequence",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -222,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the start and stop cues",
-   "level": "The Command",
+   "goal": "the first steps of Sasa",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the start and stop cues.",
-      "Level: The Command. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Sasa.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: An authoritative but encouraging village elder or cultural leader"
      ],
      "on_screen": [
@@ -276,34 +274,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Tulolo: Bow the head forward in response to the leader's call",
-      "Step 2: Nofo: Sit up straight to begin the rhythmic sequence",
-      "Drill: Practice the 'tulolo' bow on command"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Rhythmic Clapping: Execute precise strikes of the palms in time with the group",
-      "Step 4: Mimetic Gestures: Perform hand movements representing tasks like cooking or paddling",
-      "Drill: Practice the 'nofo' upright transition"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -312,8 +308,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Sync the 'Talofa' greeting with the first movement"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -329,14 +324,10 @@
       "Individual improvisation; movements must be perfectly synchronized with the group"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader style where children mimic the fa'aluma's daily task gestures."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: The dance is naturally performed seated, making it highly accessible.",
-      "For children: Follow-the-leader style where children mimic the fa'aluma's daily task gestures."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -358,7 +349,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the start and stop cues.",
+      "You can now: the first steps of Sasa.",
       "The sasa is a communal dance used to depict Samoan history and daily life.",
       "Next: Chapter 2."
      ],
@@ -373,16 +364,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Develop rhythmic hand precision",
-   "level": "The Strike",
+   "goal": "the building the dance of Sasa",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Develop rhythmic hand precision.",
-      "Level: The Strike. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Sasa.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: An authoritative but encouraging village elder or cultural leader"
      ],
      "on_screen": [
@@ -427,17 +418,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Tofa: Conclude the dance with a farewell gesture or chant",
-      "Drill: Basic 4-count synchronized clapping"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -445,8 +436,7 @@
      "duration_s": 150,
      "narration": [
       "Tulolo: A collective bowing of the heads to signal the start",
-      "Canoe Mimicry: Arms on the outside of the group move in a paddling motion",
-      "Drill: Alternating palm and thigh strikes"
+      "Canoe Mimicry: Arms on the outside of the group move in a paddling motion"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -463,8 +453,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Increasing tempo while maintaining group unison"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -480,14 +469,10 @@
       "Individual improvisation; movements must be perfectly synchronized with the group"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader style where children mimic the fa'aluma's daily task gestures."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: The dance is naturally performed seated, making it highly accessible.",
-      "For children: Follow-the-leader style where children mimic the fa'aluma's daily task gestures."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -509,7 +494,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Develop rhythmic hand precision.",
+      "You can now: the building the dance of Sasa.",
       "The fa'aluma is the central figure of any sasa, acting as the conductor and caller who directs the group's movements and sets the rhythm.",
       "Next: Chapter 3."
      ],
@@ -524,16 +509,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute mimetic gestures",
-   "level": "The Story",
+   "goal": "the dancing it fully of Sasa",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute mimetic gestures.",
-      "Level: The Story. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Sasa.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: An authoritative but encouraging village elder or cultural leader"
      ],
      "on_screen": [
@@ -578,26 +563,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Mimetic Gestures: Perform hand movements representing tasks like cooking or paddling",
-      "Step 2: Tofa: Conclude the dance with a farewell gesture or chant",
-      "Drill: The 'paddling' arm motion"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "'Ava Ceremony Mimicry: Hand gestures depicting the preparation of the 'ava drink",
-      "Drill: The 'cooking' hand rotation"
+      "'Ava Ceremony Mimicry: Hand gestures depicting the preparation of the 'ava drink"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -614,8 +597,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: The 'ava' ceremony hand sequence"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -631,14 +613,10 @@
       "Individual improvisation; movements must be perfectly synchronized with the group"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader style where children mimic the fa'aluma's daily task gestures."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: The dance is naturally performed seated, making it highly accessible.",
-      "For children: Follow-the-leader style where children mimic the fa'aluma's daily task gestures."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -660,7 +638,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute mimetic gestures.",
+      "You can now: the dancing it fully of Sasa.",
       "The sasa is a subclass of Samoan dance and is linguistically linked to the broader family of Polynesian dances including the haka and ha'a.",
       "You know the dance. Go and dance it with people."
      ],
@@ -827,7 +805,8 @@
   "meter",
   "a verified recording to listen to",
   "licensed images (3 needed)",
-  "licensed reference footage"
+  "licensed reference footage",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Sasa_(dance)",
@@ -837,6 +816,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "348f9ab72352c9cca7e04d868ab20f50a3c43f86de1b959fa15a92b87d56f05f",
+ "input_fingerprint": "6996e0e8529046ab914e32424fa86c5c8dab47539a2f3bb77bbd7679b3c26ba1",
  "hero_checked": "pass"
 }

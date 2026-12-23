@@ -1,6 +1,6 @@
 {
  "slug": "diablada-pillarena",
- "qc_at": "2026-11-17T20:50:28Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['liturg']"
+   "detail": "sacred=False cues=['liturg'] read=None"
   }
  ],
  "judge": {
@@ -104,9 +104,10 @@
   "notes": "While accurate to the limited evidence claims provided, the profile lacks nearly all practical dance, music, and cultural details due to missing sources, resulting in a very low teaching value and high emptiness in its structural sections.",
   "verdict": "review"
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": null,
  "reasons": [
   "citations",
   "sections_filled",

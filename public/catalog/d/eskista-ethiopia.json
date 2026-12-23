@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "eskista-ethiopia",
  "name": "Eskista",
- "state": "teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "eskista",
  "countries": [
@@ -64,9 +64,7 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -74,7 +72,16 @@
    "soft_fail": [
     "named"
    ]
-  }
+  },
+  "tutorials": [
+   {
+    "youtube_id": "SUxnATzP9o4",
+    "title": "How to Eskista: Basic Moves",
+    "channel": "Keduse Abuhay",
+    "level": "general",
+    "lesson_status": "in_review"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -86,6 +93,16 @@
    "notable_figures": "Performance groups and artists incorporating Eskista include Ethiopiawinet, Ethiocolor, and Ethiopian rapper Kassmasse.",
    "regional_variants": "Various rhythmic, regional, and stylistic varieties exist throughout Ethiopia, including resemblances to the shimshim dance of the Tigrayan-Tigrinya people and the Beja Hadendoa traditional dance.",
    "lineage": "Linked culturally and historically to upper-body and shoulder dances across East Africa and regions influenced by historical Semitic migrations, with stylistic parallels found in dances like the Luhya 'amabegha khu mabekha'."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Simple foot steps with bent knees",
+    "Vertical shoulder and chest rolls/waves",
+    "Isolated neck and head movements"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "Solo or group formation",
+   "level_notes": "Described as arguably one of the most technical forms of African traditional dance due to the complexity of upper-body isolations."
   },
   "claims": [
    {
@@ -159,6 +176,24 @@
    ],
    "sound_description": "Traditional Amhara music or modern Ethiopian tracks featuring energetic rhythms that support rapid upper-body isolations."
   },
+  "movement_profile": {
+   "posture": "Standing with bent knees and vertical upper body orientation.",
+   "footwork": "Relatively small foot movements, often reduced to simple steps.",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "Rapid, rhythmic isolations and vertical rolling waves of the shoulders, chest, head, and neck.",
+   "formation_and_space": "Performed in almost every corner of the country, individually or in groups, from village celebrations to modern stages.",
+   "partnering": "not described in sources",
+   "tempo_feel": "Rapid and rhythmic",
+   "signature_moves": [
+    {
+     "name": "Shoulder and chest wave",
+     "description": "Rapid, rhythmic rolling and vertical shaking of the shoulders, chest, head, and neck."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "advanced",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "Dancing Shoulders",
    "logline": "Explore Eskista, Ethiopia's high-tech upper-body dance where shoulders roll and money adorns foreheads.",
@@ -169,11 +204,38 @@
     "The tradition of shilimat and sticking money on the dancer's forehead.",
     "Modern adaptation in music videos and stage performances like Kassmasse's 'Maleda'."
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master basic simple steps with bent knees.",
+     "drills": [
+      "Gentle knee flexion and extension",
+      "Basic weight shifts"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Isolate shoulder rolls.",
+     "drills": [
+      "Single shoulder lifts",
+      "Alternating shoulder rolls"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Combine upper-body waves with chest and neck movement.",
+     "drills": [
+      "Continuous vertical chest waves",
+      "Synchronized head and shoulder isolation"
+     ]
+    }
+   ],
    "visual_motifs": [
     "Rapid shoulder rolls",
     "Forehead money affixing",
     "Traditional and modern Ethiopian performance spaces"
    ],
+   "instructor_persona": "A knowledgeable Ethiopian dance practitioner grounded in traditional and modern forms.",
    "music_cue": "Traditional Amhara rhythm transitioning into modern beat from Kassmasse's 'Maleda'."
   },
   "connections": [
@@ -191,17 +253,46 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated upright in a stable chair, focusing exclusively on upper body shoulder rolls and chest movements.",
+    "standing_version": "Standing upright without deep knee bends, focusing on gentle shoulder isolations.",
+    "tempo_and_range": "Reduced tempo and smaller range of motion for neck and shoulders.",
+    "counts": "not described in sources",
+    "avoid": [
+     "rapid jerking of the neck",
+     "deep knee bends"
+    ]
+   },
+   "children": {
+    "game_version": "A short mirroring game focusing on shoulder shakes and simple steps.",
+    "duration_minutes": "3",
+    "counts": "not described in sources",
+    "avoid": [
+     "overstraining the neck muscles"
+    ]
+   },
+   "derived": true
+  },
   "researched_at": "2026-12-22T18:21:51Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 4,
-  "of": 6,
+  "have": 11,
+  "of": 15,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
+   },
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
    },
    {
     "key": "sound",
@@ -215,16 +306,178 @@
    "study_video": "lesson"
   }
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "SUxnATzP9o4",
+   "url": "https://www.youtube.com/watch?v=SUxnATzP9o4",
+   "title": "How to Eskista: Basic Moves",
+   "channel": "Keduse Abuhay",
+   "analysed_on": "2026-11-24",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "the teacher uses verbal descriptions of the movement rather ",
+   "parts": [
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "intro",
+     "note": "The teacher introduces himself and the dance style."
+    },
+    {
+     "t": "0:22",
+     "seconds": 22,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the basic shoulder and knee movements."
+    },
+    {
+     "t": "1:25",
+     "seconds": 85,
+     "segment": "music_practice",
+     "note": "The teacher practices the basic moves with music."
+    },
+    {
+     "t": "2:06",
+     "seconds": 126,
+     "segment": "breakdown",
+     "note": "The teacher introduces a variation of the basic move."
+    },
+    {
+     "t": "2:28",
+     "seconds": 148,
+     "segment": "music_practice",
+     "note": "The teacher practices the variation with music."
+    },
+    {
+     "t": "2:45",
+     "seconds": 165,
+     "segment": "breakdown",
+     "note": "The teacher introduces another variation involving shoulder isolation."
+    },
+    {
+     "t": "3:29",
+     "seconds": 209,
+     "segment": "music_practice",
+     "note": "The teacher practices the second variation with music."
+    },
+    {
+     "t": "4:12",
+     "seconds": 252,
+     "segment": "breakdown",
+     "note": "The teacher introduces a double-count variation."
+    },
+    {
+     "t": "5:00",
+     "seconds": 300,
+     "segment": "music_practice",
+     "note": "The teacher practices the double-count variation with music."
+    },
+    {
+     "t": "5:36",
+     "seconds": 336,
+     "segment": "recap",
+     "note": "The teacher summarizes the learning process and offers advice."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Eskista",
+     "description": "Up and down shoulder movement combined with knee bends."
+    },
+    {
+     "name": "Side-to-side variation",
+     "description": "Moving the shoulders and knees in a side-to-side motion."
+    },
+    {
+     "name": "Double-count variation",
+     "description": "Performing the shoulder and knee movement twice."
+    }
+   ],
+   "cues": [
+    "move your shoulders up and down",
+    "bend your knees",
+    "go back",
+    "go forward",
+    "go to one side"
+   ],
+   "common_mistakes": [
+    "moving the neck too much"
+   ],
+   "safety": [
+    "do not move your neck too much"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions for basic movements. He demonstrates the moves himself and encourages viewers to practice along with music.",
+   "distinctive_method": "The teacher emphasizes the importance of personal expression and suggests watching music videos to learn the dance.",
+   "what_works": [
+    "The teacher breaks down the movements into simple, manageable parts.",
+    "The teacher demonstrates each move with music, which helps in understanding the rhythm."
+   ],
+   "what_hinders": [
+    "The lack of a formal counting scheme might make it difficult for some learners to keep track of the rhythm.",
+    "The teacher does not provide different camera angles, which could make it harder to see the movements clearly."
+   ],
+   "evidence": [
+    {
+     "start_s": 33,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic shoulder movement while standing in front of the camera.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 52,
+     "end_s": 58,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the knee bend while performing the shoulder movement.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 218,
+     "end_s": 225,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the side-to-side movement.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 257,
+     "end_s": 265,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the shoulder isolation movement.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 415,
+     "end_s": 425,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the double-count variation.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
   "gaps": 8,
-  "runtime_min": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/eskista-ethiopia.json"
  },
- "fingerprint": "723ca2f1e89a1901",
- "updated": "2026-12-22"
+ "fingerprint": "3c517847d5d04fee",
+ "updated": "2026-12-23"
 }

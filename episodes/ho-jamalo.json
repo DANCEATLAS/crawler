@@ -2,7 +2,7 @@
  "slug": "ho-jamalo",
  "name": "Ho Jamalo",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-19T19:38:08Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -182,16 +182,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Clap hands rhythmically in time with the chorus refrain",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -213,16 +212,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the rhythmic handclaps to the chorus refrain",
-   "level": "Beginner",
+   "goal": "the first steps of Ho Jamalo",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the rhythmic handclaps to the chorus refrain.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Ho Jamalo.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: An engaging cultural presenter highlighting regional oral histories and folk rhythms."
      ],
      "on_screen": [
@@ -265,17 +264,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Clap hands rhythmically in time with the chorus refrain",
-      "Drill: Practice matching handclaps to the basic chorus count"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -341,7 +340,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the rhythmic handclaps to the chorus refrain.",
+      "You can now: the first steps of Ho Jamalo.",
       "Ho Jamalo is performed to mark victory and communal celebration.",
       "Next: Chapter 2."
      ],
@@ -408,16 +407,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Clap hands rhythmically in time with the chorus refrain"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -550,16 +550,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Clap hands rhythmically in time with the chorus refrain"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -798,6 +799,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "a4128063f3fad9c4cb7c72f7c3f435dd0a5489fb61728db52ef68feabbf0351e",
+ "input_fingerprint": "45965092277dabf0e95a7b4fe87505d24decce87a99544a429d7e31757e45f76",
  "hero_checked": "pass"
 }

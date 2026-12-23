@@ -2,7 +2,7 @@
  "slug": "lahasua",
  "name": "Lahasua",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-08T21:54:38Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -187,17 +187,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Form a linear line holding hands with adjacent dancers",
-     "Step together while maintaining hand locks to move in a circle",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -219,16 +217,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Establish linear hand-held line formation",
-   "level": "Level 1",
+   "goal": "the first steps of Lahasua",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Establish linear hand-held line formation.",
-      "Level: Level 1. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Lahasua.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: An encouraging cultural guide rooted in Nagpuri folk traditions who emphasizes group harmony and smooth movement."
      ],
      "on_screen": [
@@ -271,26 +269,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a linear line holding hands with adjacent dancers",
-      "Step 2: Step together while maintaining hand locks to move in a circle",
-      "Drill: Join hands in a single line"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Practice lateral steps maintaining line tension"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -350,7 +345,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Establish linear hand-held line formation.",
+      "You can now: the first steps of Lahasua.",
       "The dance is performed during the Karam and Jitiya festivals.",
       "Next: Chapter 2."
      ],
@@ -365,16 +360,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute circular spatial pattern",
-   "level": "Level 2",
+   "goal": "the building the dance of Lahasua",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute circular spatial pattern.",
-      "Level: Level 2. Difficulty of the dance overall: beginner.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Lahasua.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
       "Your instructor: An encouraging cultural guide rooted in Nagpuri folk traditions who emphasizes group harmony and smooth movement."
      ],
      "on_screen": [
@@ -417,26 +412,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a linear line holding hands with adjacent dancers",
-      "Step 2: Step together while maintaining hand locks to move in a circle",
-      "Drill: Curving the line into a continuous circular motion"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Synchronizing stepping with percussion steady beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -496,7 +488,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute circular spatial pattern.",
+      "You can now: the building the dance of Lahasua.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -510,16 +502,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Integrate vocal singing while stepping",
-   "level": "Level 3",
+   "goal": "the dancing it fully of Lahasua",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Integrate vocal singing while stepping.",
-      "Level: Level 3. Difficulty of the dance overall: beginner.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Lahasua.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
       "Your instructor: An encouraging cultural guide rooted in Nagpuri folk traditions who emphasizes group harmony and smooth movement."
      ],
      "on_screen": [
@@ -562,18 +554,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a linear line holding hands with adjacent dancers",
-      "Step 2: Step together while maintaining hand locks to move in a circle",
-      "Drill: Singing call-and-response phrases while maintaining circular group movement"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -639,7 +630,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Integrate vocal singing while stepping.",
+      "You can now: the dancing it fully of Lahasua.",
       "Lahasua is a sub-type of Angnai and Janani Jhumar folk dance of the Nagpuri tradition.",
       "You know the dance. Go and dance it with people."
      ],
@@ -810,6 +801,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "23d5d345e003ef2def47fd7d7d15c05c07e9968c8940c1d6b4fe891c9c3e322c",
+ "input_fingerprint": "5e8b2b522e36552eb90f14908cb8baa94f2cbad4c637d43ce20e9fe53717849d",
  "hero_checked": "pass"
 }

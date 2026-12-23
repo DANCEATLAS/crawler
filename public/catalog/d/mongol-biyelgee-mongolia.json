@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "mongol-biyelgee-mongolia",
  "name": "Mongol Biyelgee",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "biyelgee",
  "countries": [
@@ -77,10 +77,6 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "same_dance",
-   "with": "mongol-biyelgee"
-  },
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -88,7 +84,16 @@
    "soft_fail": [
     "named"
    ]
-  }
+  },
+  "tutorials": [
+   {
+    "youtube_id": "JgK_DFYyEBo",
+    "title": "Mongolian Traditional Dance - Bayad Biyelgee (Beginner Lesson)",
+    "channel": "Hachapuri",
+    "level": "beginner",
+    "lesson_status": "candidate"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -100,6 +105,17 @@
    "notable_figures": "not described in sources",
    "regional_variants": "Distinct regional and ethnic variants exist throughout Mongolia: Dörvöd and Torguud groups accompany their Biyelgee with vocal songs; Dörvöd dancers perform balancing acts with airag cups on their head and hands; Bayid dancers flex their knees outwards and balance airag cups on them; Zakhchin dancers dance in a deep squat with their torso leaning forward; Buryat dancers perform the sunwise circle dance Yohor with vocal improvisations.",
    "lineage": "Biyelgee represents the core historical lineage of Mongolian body dance, nurtured primarily by the Western Mongolian Oirat groups in Khovd and Uvs provinces. It is formally recognized as the foundational precursor to modern Mongolian national folk dance."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Assume a cross-legged, half-seated, or deep squatting position before the central floor area.",
+    "Incline upper torso slightly forward while maintaining a stable seated base.",
+    "Execute rhythmic shoulder isolations (rolling forward and backward to the musical beat).",
+    "Extend arms outward, using wrist flicking and finger articulation to mimic household gestures such as milking or sewing."
+   ],
+   "rhythm": "Rhythmic pulse driven by stringed instruments (tovshuur, morin khuur, ikhel) or vocal refrains.",
+   "formation": "Stationary seated individual or small group arrangement around the interior ger hearth; sunwise circular formation in the Buryat Yohor variant.",
+   "level_notes": "Beginners focus on seated balance, upper-body posture, torso stability, and fluid shoulder isolations before attempting prop balancing."
   },
   "claims": [
    {
@@ -185,6 +201,28 @@
    "reference_recordings": [],
    "sound_description": "A melodic string texture created by bowed horse-headed fiddles (morin khuur), ikhel, and plucked tovshuur lutes, alternating with or supported by call-and-response vocal refrains."
   },
+  "movement_profile": {
+   "posture": "Seated cross-legged, half-sitting, or squatting low to the floor, often with the torso inclined slightly forward.",
+   "footwork": "Feet remain stationary on the ground without traveling steps due to restricted ger hearth space.",
+   "arms_and_hands": "Expressive arm extensions, hand articulation, and wrist flicks depicting work tasks like milking cows, cooking, sewing, and hunting.",
+   "hips_and_torso": "Isolated shoulder rolls, chest movements, and torso inclines while maintaining a firm seated foundation.",
+   "formation_and_space": "Confined stationary spot in front of the ger hearth, or sunwise circle formation for circle variant.",
+   "partnering": "Solo or concurrent group execution without partner contact.",
+   "tempo_feel": "Rhythmic upper-body pulses synchronized with stringed instrument beats.",
+   "signature_moves": [
+    {
+     "name": "Airag Cup Balance",
+     "description": "Balancing cups filled with airag on the head, hands, or bent knees while performing upper-body shoulder isolations."
+    },
+    {
+     "name": "Zakhchin Squat",
+     "description": "Dancing while maintaining a low squat posture with the upper body inclined forward."
+    }
+   ],
+   "levels_and_jumps": "Low level (seated or squatting ground level); no jumps described in sources.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid moving feet across the floor or using room-wide traveling steps, as traditional execution is spatially restricted."
+  },
   "episode_brief": {
    "title_hook": "Gestures of the Steppe: The Seated Dance of the Nomadic Ger",
    "logline": "Discover how Western Mongolian herders transformed the tight space around a hearth into an expressive upper-body dance art.",
@@ -196,12 +234,40 @@
     "Demonstration of ethnic variations, including Bayid knee-balancing and Zakhchin forward-inclined squats.",
     "Community members join in a celebratory gathering inside the ger."
    ],
+   "lesson_ladder": [
+    {
+     "level": "Foundation",
+     "goal": "Master the seated posture and upper-body shoulder isolation.",
+     "drills": [
+      "Practice sitting cross-legged while keeping the spine neutral and head steady.",
+      "Perform alternating forward and backward shoulder rolls to rhythmic counts.",
+      "Combine chest flexes with steady breathing while grounded."
+     ]
+    },
+    {
+     "level": "Expression",
+     "goal": "Integrate hand and arm gestures representing nomadic daily tasks.",
+     "drills": [
+      "Practice wrist turns mimicking hand-milking motions.",
+      "Execute fluid arm sweeps representing sewing and weaving movements."
+     ]
+    },
+    {
+     "level": "Balance",
+     "goal": "Perform regional prop-balancing techniques.",
+     "drills": [
+      "Maintain a stable head position while balancing a flat prop while isolating shoulders.",
+      "Practice bent-knee outward positioning while maintaining steady upper-body rhythm."
+     ]
+    }
+   ],
    "visual_motifs": [
     "Central hearth fire inside a wooden-framed ger",
     "Silver jewelry and hand-embroidered silk attire",
     "Curving necks of the morin khuur and tovshuur instruments",
     "Balanced cups of airag held perfectly still amidst shoulder movement"
    ],
+   "instructor_persona": "An authoritative, respectful cultural practitioner focused on precise posture, historic context, and authentic regional upper-body isolations.",
    "music_cue": "Plucked tovshuur string patterns transitioning into rhythmic morin khuur bowing."
   },
   "connections": [
@@ -214,27 +280,116 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform cross-legged or in a standard chair, focusing strictly on shoulder rolls, chest movements, and hand gestures.",
+    "standing_version": "Maintain a comfortable standing wide stance without low squatting, executing upper-body isolations.",
+    "tempo_and_range": "Reduce upper-body movement amplitude and keep tempo slow to moderate.",
+    "counts": "4-count shoulder rolls alternating left and right.",
+    "avoid": [
+     "Deep squatting postures",
+     "Extreme forward inclination of the torso",
+     "Heavy knee bending"
+    ]
+   },
+   "children": {
+    "game_version": "Pantomime nomadic daily tasks (milking, cooking, sewing) in a seated circle to the rhythm of string music.",
+    "duration_minutes": "10",
+    "counts": "Simple 2-count shoulder isolation beats.",
+    "avoid": [
+     "Balancing liquid cups on head or knees",
+     "Prolonged static squatting positions"
+    ]
+   },
+   "derived": true
+  },
   "researched_at": "2026-12-17T16:37:41Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
   "via": {
    "rhythm": "performance"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Mongol Biyelgee): the story is told, the dance is not taught under any of its entries.",
+ "performances": [
+  {
+   "youtube_id": "gzN8J9lJtv4",
+   "url": "https://www.youtube.com/watch?v=gzN8J9lJtv4",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "A stage with a white curtain backdrop and a tent-like prop, likely a performance in a theater or hall.",
+    "dancers": "A group of 8 dancers, mixed gender, wearing traditional Mongolian clothing.",
+    "formation_and_space": "The dancers move in various formations, including lines, circles, and small groups, utilizing the entire stage space.",
+    "posture": "The dancers maintain a slightly crouched posture with bent knees and a flexible torso, often shifting weight from side to side.",
+    "footwork": "The footwork is varied, including small, rhythmic steps, stomps, and occasional jumps, often synchronized with the music's beat.",
+    "arms_and_hands": "The arms and hands are highly expressive, with fluid, sweeping movements, often held at shoulder height or above, sometimes mimicking daily tasks or animal movements.",
+    "hips_and_torso": "The dancers exhibit subtle hip and torso isolations, including gentle swaying and rhythmic pulses, which are characteristic of the Biyelgee style.",
+    "partnering": "There is minimal physical contact between dancers, with most movements performed independently or in synchronized group patterns.",
+    "levels_jumps_turns": "The dance incorporates various levels, including standing, kneeling, and sitting on the floor, as well as occasional jumps and turns.",
+    "costume_and_props": "The dancers wear traditional Mongolian robes (deel), headbands, and some hold small bowls or other props, which are used in the dance.",
+    "cannot_infer": "The video quality is somewhat low, making it difficult to see the precise footwork and weight transfer in some segments.",
+    "music_heard": {
+     "instruments": [
+      "stringed instrument",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "Dancers perform fluid arm movements while in a crouched position, mimicking the motion of milking or other daily tasks."
+     },
+     {
+      "start_s": 30,
+      "end_s": 40,
+      "what": "The group performs synchronized, rhythmic arm and torso movements while shifting weight from side to side."
+     },
+     {
+      "start_s": 130,
+      "end_s": 140,
+      "what": "Dancers perform a series of turns and jumps, maintaining the characteristic crouched posture."
+     },
+     {
+      "start_s": 200,
+      "end_s": 210,
+      "what": "The dancers move in a circle, performing synchronized arm and torso movements."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
   "gaps": 7,
-  "runtime_min": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/mongol-biyelgee-mongolia.json"
  },
- "fingerprint": "5d6b17c099e43857",
- "updated": "2026-12-22"
+ "fingerprint": "a28c507a2dda1019",
+ "updated": "2026-12-23"
 }

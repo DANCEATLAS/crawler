@@ -2,7 +2,7 @@
  "slug": "zonaradiko",
  "name": "Zonaradiko",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:44Z",
+ "built_at": "2026-12-23T03:53:30Z",
  "researched_at": "2026-10-29T01:44:14Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -184,17 +184,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Maintain a constant bend in both knees throughout all steps.",
-     "Grasp the cloth belt (zonari) of the dancer on your left and right.",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -267,32 +265,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Maintain a constant bend in both knees throughout all steps.",
-      "Step 2: Grasp the cloth belt (zonari) of the dancer on your left and right."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Execute the basic 8-step sequence spread over 12 counts while moving in an open circle.",
-      "Step 4: When transitioning to tsestos, maintain the belt grip while accelerating footwork or stepping into an inner circle."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -410,32 +408,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Maintain a constant bend in both knees throughout all steps.",
-      "Step 2: Grasp the cloth belt (zonari) of the dancer on your left and right."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Execute the basic 8-step sequence spread over 12 counts while moving in an open circle.",
-      "Step 4: When transitioning to tsestos, maintain the belt grip while accelerating footwork or stepping into an inner circle."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
     },
     {
      "code": "combine",
@@ -553,17 +551,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Execute the basic 8-step sequence spread over 12 counts while moving in an open circle.",
-      "Step 2: When transitioning to tsestos, maintain the belt grip while accelerating footwork or stepping into an inner circle."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -769,6 +767,7 @@
   "posture, arms and hands",
   "signature moves",
   "two or more connections",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -779,6 +778,6 @@
  "claims_verified": 9,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "9df741062c8c518d3cb484288da7460f8ab1beee2b415b477b0a9ed4a0240f9f",
+ "input_fingerprint": "ed4e84b6370b6bfd019d3751cc2923f83942025d202af9643b0b823edd843877",
  "hero_checked": "pass"
 }

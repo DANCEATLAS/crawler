@@ -1,8 +1,8 @@
 # Swange — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned member of the Benue State Council for Arts and Culture, emphasizing both the satirical wit and the physical fluidity of the dance.
@@ -75,13 +75,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Form a circle with both men and women
-NARRATION: Initiate undulating, flowing movements through the torso
-NARRATION: Count it: 1-2.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how Tiv migrants in Nigerian cities transformed village circles into a fluid, satirical dance of urban protest and celebration.
@@ -89,11 +86,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Flow · 13 min
+## Chapter 1 · First steps — the first steps of Swange · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Flow.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Swange.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A seasoned member of the Benue State Council for Arts and Culture, emphasizing both the satirical wit and the physical fluidity of the dance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -113,27 +110,22 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form a circle with both men and women
-NARRATION: Step 2: Initiate undulating, flowing movements through the torso
-NARRATION: Drill: Isolate the torso for side-to-side undulations
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Alternate body rhythm between slow and fast tempos
-NARRATION: Step 4: Step in time with the gbande drum pulse
-NARRATION: Drill: Practice the basic circle walk to a highlife beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2 · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate arm movements with the flowing torso
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +134,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid overly rigid posture; the dance requires fluid, water-like movement.
 NARRATION: Teachers of this dance warn against: some people say it's a snake dance
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms. · For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms. · For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2.
@@ -154,18 +144,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Flow.
+NARRATION: You can now: the first steps of Swange.
 NARRATION: Swange is used for social commentary, funerals, marriages, and political rallies.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Tempo Shifting · 13 min
+## Chapter 2 · Building the dance — the building the dance of Swange · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Tempo Shifting.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Swange.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A seasoned member of the Benue State Council for Arts and Culture, emphasizing both the satirical wit and the physical fluidity of the dance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -185,16 +175,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Perform solo improvisation in dialogue with the lead drummer
-NARRATION: Drill: Transition from slow-motion undulation to rapid-fire steps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Rhythmic Dialogue: A solo dancer improvises movements in direct response to the lead drummer's patterns.
-NARRATION: Drill: Maintain the circle formation while changing speed
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -204,7 +192,6 @@ COUNTS: 1-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Incorporate the kwen gong pulse into footwork
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -213,9 +200,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid overly rigid posture; the dance requires fluid, water-like movement.
 NARRATION: Teachers of this dance warn against: some people say it's a snake dance
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms. · For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms. · For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2.
@@ -225,18 +210,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Tempo Shifting.
+NARRATION: You can now: the building the dance of Swange.
 NARRATION: Key figures include Tyô Ulaga, who popularized Mtswen Gbande in 1934, and Yamuel Yashi, who developed the Gbanyi style in the 1940s.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Drummer's Dialogue · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Swange · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Drummer's Dialogue.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Swange.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A seasoned member of the Benue State Council for Arts and Culture, emphasizing both the satirical wit and the physical fluidity of the dance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -256,17 +241,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step in time with the gbande drum pulse
-NARRATION: Step 2: Perform solo improvisation in dialogue with the lead drummer
-NARRATION: Drill: Listen for specific drum cues to trigger a solo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Rhythmic Dialogue: A solo dancer improvises movements in direct response to the lead drummer's patterns.
-NARRATION: Drill: Improvise a 4-bar movement phrase in response to a rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,7 +258,6 @@ COUNTS: 1-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute a 'call and response' with a partner
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -285,9 +266,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid overly rigid posture; the dance requires fluid, water-like movement.
 NARRATION: Teachers of this dance warn against: some people say it's a snake dance
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms. · For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms. · For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2.
@@ -297,7 +276,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Drummer's Dialogue.
+NARRATION: You can now: the dancing it fully of Swange.
 NARRATION: Swange is a hybrid form descending from Ange (satirical song/dance) and Mtswen Gbande (solo drumming), influenced by the 'basin launching' gatherings of Tiv women.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

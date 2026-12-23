@@ -2,7 +2,7 @@
  "slug": "mbalax",
  "name": "Mbalax",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-08T21:27:30Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -188,17 +188,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Pelvic gyration: rotate and isolate hips in sync with mbeng-mbeng rhythm patterns.",
-     "Knee articulation: alternate knee lifts and bends matching the tempo of the tama and sabar.",
-     "Count it: 5-6-7-8.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -220,16 +218,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic pelvic pulse and soft-knee bounce over mbalax tempo.",
-   "level": "Level 1: Foundations",
+   "goal": "the first steps of Mbalax",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic pelvic pulse and soft-knee bounce over mbalax tempo..",
-      "Level: Level 1: Foundations. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Mbalax.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: An energetic Dakar-born dancer and percussion enthusiast who balances deep cultural respect for griot oral traditions with playful nightclub swagger."
      ],
      "on_screen": [
@@ -273,34 +271,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Pelvic gyration: rotate and isolate hips in sync with mbeng-mbeng rhythm patterns.",
-      "Step 2: Knee articulation: alternate knee lifts and bends matching the tempo of the tama and sabar.",
-      "Drill: Practice rhythmic knee bouncing while maintaining an upright, relaxed spine."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Moulaye chigin: coordinate rapid pelvic thrusts and knee pumps directly onto the drum break.",
-      "Step 4: Jelkati arm swing: bend both arms at the elbows and sweep forearms in parallel from left to right.",
-      "Drill: Execute continuous circular pelvic pulses in time with basic percussion."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -309,8 +305,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinate parallel jelkati arm sweeps from left to right with bent elbows."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -326,14 +321,10 @@
       "Avoid stiff, static hip posture and detached timing that ignores the lead sabar and tama drum breaks."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts. · For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts.",
-      "For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -355,7 +346,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic pelvic pulse and soft-knee bounce over mbalax tempo..",
+      "You can now: the first steps of Mbalax.",
       "The dance functions as both widespread recreational social dance and an integral element of rites of passage.",
       "Next: Chapter 2."
      ],
@@ -370,16 +361,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Incorporate signature urban moves into steady rhythmic walking.",
-   "level": "Level 2: Dance Crazes",
+   "goal": "the building the dance of Mbalax",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Incorporate signature urban moves into steady rhythmic walking..",
-      "Level: Level 2: Dance Crazes. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Mbalax.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: An energetic Dakar-born dancer and percussion enthusiast who balances deep cultural respect for griot oral traditions with playful nightclub swagger."
      ],
      "on_screen": [
@@ -423,17 +414,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Xaj bi: lift one bent leg outward from the hip in imitation of a dog during accentuated breaks.",
-      "Drill: Drill the ventilateur hip gyration while shifting weight between feet."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -441,8 +432,7 @@
      "duration_s": 150,
      "narration": [
       "ventilateur: Swirling pelvic and buttocks motion suggestive of an electric fan.",
-      "xaj bi: Lifting a bent leg outward in direct imitation of a dog.",
-      "Drill: Execute the xaj bi leg lift on dynamic rhythmic accents."
+      "xaj bi: Lifting a bent leg outward in direct imitation of a dog."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -459,8 +449,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Combine jelkati arm motions with synchronized side steps."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -476,14 +465,10 @@
       "Avoid stiff, static hip posture and detached timing that ignores the lead sabar and tama drum breaks."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts. · For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts.",
-      "For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -505,7 +490,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Incorporate signature urban moves into steady rhythmic walking..",
+      "You can now: the building the dance of Mbalax.",
       "Key figures who defined mbalax include Youssou N'Dour, who modernized sabar by introducing electric guitars, keyboards, and rock-pop elements; Habib Faye; Thione Seck and his band Raam Daan; Omar Pène and Super Diamono; El Hadji Faye; Alioune Mbaye Nder; Ismaël Lô; Coumba Gawlo Seck; Kiné Lam; Viviane N'Dour; Titi; Pape Diouf; and Yusupha Ngum.",
       "Next: Chapter 3."
      ],
@@ -520,16 +505,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Hit sudden percussion stops and breaks using moulaye chigin isolations.",
-   "level": "Level 3: Sabar Breaks",
+   "goal": "the dancing it fully of Mbalax",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Hit sudden percussion stops and breaks using moulaye chigin isolations..",
-      "Level: Level 3: Sabar Breaks. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Mbalax.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: An energetic Dakar-born dancer and percussion enthusiast who balances deep cultural respect for griot oral traditions with playful nightclub swagger."
      ],
      "on_screen": [
@@ -573,18 +558,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Jelkati arm swing: bend both arms at the elbows and sweep forearms in parallel from left to right.",
-      "Step 2: Xaj bi: lift one bent leg outward from the hip in imitation of a dog during accentuated breaks.",
-      "Drill: Listen to spoken sabar mnemonics (tawran tej) and match foot taps to syllables."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -593,8 +577,7 @@
      "narration": [
       "moulaye chigin: Pelvic and knee isolations matching the explosive breaks of sabar drums.",
       "jelkati: Parallel side-to-side sweeping of the forearms with upper arms bent at the elbows.",
-      "tawran tej: Dance rhythm named after and matching the vocal mnemonics of sabar drumming.",
-      "Drill: Isolate sharp pelvic and knee accents into simulated drum breaks."
+      "tawran tej: Dance rhythm named after and matching the vocal mnemonics of sabar drumming."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -611,8 +594,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Chain three signature moves seamlessly inside an open circle format."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -628,14 +610,10 @@
       "Avoid stiff, static hip posture and detached timing that ignores the lead sabar and tama drum breaks."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts. · For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts.",
-      "For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -657,7 +635,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Hit sudden percussion stops and breaks using moulaye chigin isolations..",
+      "You can now: the dancing it fully of Mbalax.",
       "Mbalax descends directly from Wolof sabar dance and drumming traditions and Serer Njuup sacred music linked to the ndut rite.",
       "You know the dance. Go and dance it with people."
      ],
@@ -823,7 +801,8 @@
   "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
-  "licensed reference footage"
+  "licensed reference footage",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Mbalax",
@@ -836,6 +815,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "58a9ab244141e55bfb61c534ca7fa80cfc966b26c0d4e704d108cfd0010799ef",
+ "input_fingerprint": "494c63d5cfcbe1c3922d991cb6c3965113e0f4e4eb50512cdbdf7151dcc3aea2",
  "hero_checked": "pass"
 }

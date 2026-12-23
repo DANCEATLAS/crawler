@@ -2,7 +2,7 @@
  "slug": "perkhuli",
  "name": "Perkhuli",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-21T20:13:46Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -192,17 +192,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Form a closed circle with other male dancers",
-     "Link arms or shoulders to establish a communal frame",
-     "Count it: 1-2-3, 2-2-3 (three counts a bar).",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -224,16 +222,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic circle rotation",
-   "level": "Beginner",
+   "goal": "the first steps of Perkhuli",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic circle rotation.",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Chapter 1 — First steps. Today: the first steps of Perkhuli.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: A village elder from Svaneti, emphasizing strength, unity, and the weight of tradition"
      ],
      "on_screen": [
@@ -277,34 +275,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Form a closed circle with other male dancers",
-      "Step 2: Link arms or shoulders to establish a communal frame",
-      "Drill: Walking in a synchronized circle to a 4/4 beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3, 2-2-3 (three counts a bar)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Execute slow walking steps in a circular path for the 4/4 slow round",
-      "Step 4: Increase tempo for the fast round while maintaining the circle integrity",
-      "Drill: Maintaining arm linkage while changing tempo"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3, 2-2-3 (three counts a bar)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -313,8 +309,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Practicing the transition from slow to fast rounds"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -330,14 +325,10 @@
       "Loss of synchronization in the circle which can destabilize the multi-level tower"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Participants sit in a circle and perform synchronized arm movements and rhythmic clapping to the 4/4 time. · For children: A 'follow the leader' circle dance where children try to match the speed of the 'elder' in the center."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Participants sit in a circle and perform synchronized arm movements and rhythmic clapping to the 4/4 time.",
-      "For children: A 'follow the leader' circle dance where children try to match the speed of the 'elder' in the center."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -359,7 +350,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic circle rotation.",
+      "You can now: the first steps of Perkhuli.",
       "As a round dance, it serves as a communal expression of unity.",
       "Next: Chapter 2."
      ],
@@ -374,16 +365,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Develop the strength for the base",
-   "level": "Intermediate",
+   "goal": "the building the dance of Perkhuli",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Develop the strength for the base.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Perkhuli.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
       "Your instructor: A village elder from Svaneti, emphasizing strength, unity, and the weight of tradition"
      ],
      "on_screen": [
@@ -427,25 +418,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: For advanced levels, ascend to the shoulders of the base dancers to form the second tier",
-      "Drill: Weight-bearing stance practice"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3, 2-2-3 (three counts a bar)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Multi-level tower: Dancers stand on the shoulders of the base circle to create a two-tiered rotating structure",
-      "Drill: Synchronized circular movement while carrying static weight"
+      "Multi-level tower: Dancers stand on the shoulders of the base circle to create a two-tiered rotating structure"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -462,8 +452,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Communication cues for the circle"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -479,14 +468,10 @@
       "Loss of synchronization in the circle which can destabilize the multi-level tower"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Participants sit in a circle and perform synchronized arm movements and rhythmic clapping to the 4/4 time. · For children: A 'follow the leader' circle dance where children try to match the speed of the 'elder' in the center."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Participants sit in a circle and perform synchronized arm movements and rhythmic clapping to the 4/4 time.",
-      "For children: A 'follow the leader' circle dance where children try to match the speed of the 'elder' in the center."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -508,7 +493,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Develop the strength for the base.",
+      "You can now: the building the dance of Perkhuli.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -522,16 +507,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute the multi-level tower",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Perkhuli",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute the multi-level tower.",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Perkhuli.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
       "Your instructor: A village elder from Svaneti, emphasizing strength, unity, and the weight of tradition"
      ],
      "on_screen": [
@@ -575,26 +560,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Increase tempo for the fast round while maintaining the circle integrity",
-      "Step 2: For advanced levels, ascend to the shoulders of the base dancers to form the second tier",
-      "Drill: Safe mounting techniques for the upper tier"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3, 2-2-3 (three counts a bar)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Multi-level tower: Dancers stand on the shoulders of the base circle to create a two-tiered rotating structure",
-      "Drill: Balancing on moving shoulders"
+      "Multi-level tower: Dancers stand on the shoulders of the base circle to create a two-tiered rotating structure"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -611,8 +594,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Rotating the full two-level structure in 3/4 time"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -628,14 +610,10 @@
       "Loss of synchronization in the circle which can destabilize the multi-level tower"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Participants sit in a circle and perform synchronized arm movements and rhythmic clapping to the 4/4 time. · For children: A 'follow the leader' circle dance where children try to match the speed of the 'elder' in the center."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Participants sit in a circle and perform synchronized arm movements and rhythmic clapping to the 4/4 time.",
-      "For children: A 'follow the leader' circle dance where children try to match the speed of the 'elder' in the center."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -657,7 +635,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute the multi-level tower.",
+      "You can now: the dancing it fully of Perkhuli.",
       "Perkhuli is a 'predominantly male folk round dance' that has evolved into at least 20 distinct versions across Georgia.",
       "You know the dance. Go and dance it with people."
      ],
@@ -815,7 +793,8 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "notable figures",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Perkhuli",
@@ -824,6 +803,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "8b38d4093bd95dcf33ac56a4ae228652b5b7a90497e6320dcc0ee11b5a05b70c",
+ "input_fingerprint": "884b1b56e03e0adf98584467a9e720db2b8ff7f9d8cbcb10ec667151d62d3e65",
  "hero_checked": "pass"
 }

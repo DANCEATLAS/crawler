@@ -1,8 +1,8 @@
 # Finger Tutting — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A technical 'architect' of movement who emphasizes precision and geometry.
@@ -78,13 +78,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. The Box: Create a square shape using the index fingers and thumbs of both hands.
-NARRATION: The Staircase: Stack fingers horizontally one above the other in a stepped pattern.
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how street dancers turned the ancient geometry of Egypt into a modern digital illusion using only their fingers.
@@ -92,11 +89,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic 90-degree box. · 13 min
+## Chapter 1 · First steps — the first steps of Finger Tutting · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic 90-degree box..
-NARRATION: Level: The Square. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Finger Tutting.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: A technical 'architect' of movement who emphasizes precision and geometry.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -117,27 +114,22 @@ ON SCREEN: Metronome at 70 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: The Box: Create a square shape using the index fingers and thumbs of both hands.
-NARRATION: Step 2: The Staircase: Stack fingers horizontally one above the other in a stepped pattern.
-NARRATION: Drill: Thumb-to-thumb connection
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: The Pivot: Rotate one hand 90 degrees while keeping a finger joint connected to the other hand.
-NARRATION: Step 4: Finger Isolation: Lift or fold one finger at a time while keeping the others perfectly still.
-NARRATION: Drill: Index-to-index connection
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Rotating the box 90 degrees
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +139,7 @@ NARRATION: Avoid rounded or soft angles; the style requires 'hard' 90-degree cor
 NARRATION: Teachers of this dance warn against: trying to do finger tutting with tense or stiff hands
 NARRATION: Teachers of this dance warn against: tech vomit
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Inherently performed seated; excellent for fine motor skill maintenance. · For children: Shadow puppets: create shapes and have others guess the object.
 MUSIC: silence
-OPTIONS: Seated or supported option: Inherently performed seated; excellent for fine motor skill maintenance. · For children: Shadow puppets: create shapes and have others guess the object. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -159,18 +149,18 @@ ON SCREEN: Track: lesson_full at 100 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic 90-degree box..
+NARRATION: You can now: the first steps of Finger Tutting.
 NARRATION: Originally a form of self-expression within street dance culture, finger tutting has become a staple of digital performance art.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Move fingers independently. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Finger Tutting · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Move fingers independently..
-NARRATION: Level: The Isolation. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Finger Tutting.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: A technical 'architect' of movement who emphasizes precision and geometry.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -191,20 +181,15 @@ ON SCREEN: Metronome at 70 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: The Box: Create a square shape using the index fingers and thumbs of both hands.
-NARRATION: Step 2: The Staircase: Stack fingers horizontally one above the other in a stepped pattern.
-NARRATION: Drill: The 'Finger Walk' across a flat palm
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: The Pivot: Rotate one hand 90 degrees while keeping a finger joint connected to the other hand.
-NARRATION: Step 4: Finger Isolation: Lift or fold one finger at a time while keeping the others perfectly still.
 NARRATION: The King Tut Box: Creating a perfect square using the thumbs and index fingers.
 NARRATION: Digital Waves: A sequential rippling movement through the fingers from pinky to thumb.
-NARRATION: Drill: Folding individual fingers while keeping others extended
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,7 +199,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The pinky-to-thumb wave
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -224,9 +208,7 @@ NARRATION: Avoid rounded or soft angles; the style requires 'hard' 90-degree cor
 NARRATION: Teachers of this dance warn against: trying to do finger tutting with tense or stiff hands
 NARRATION: Teachers of this dance warn against: tech vomit
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Inherently performed seated; excellent for fine motor skill maintenance. · For children: Shadow puppets: create shapes and have others guess the object.
 MUSIC: silence
-OPTIONS: Seated or supported option: Inherently performed seated; excellent for fine motor skill maintenance. · For children: Shadow puppets: create shapes and have others guess the object. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -236,18 +218,18 @@ ON SCREEN: Track: lesson_full at 100 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Move fingers independently..
+NARRATION: You can now: the building the dance of Finger Tutting.
 NARRATION: Key practitioners include Jay 'Jsmooth' Gutierrez, who showcased the style in Step Up 3D; Julian 'JayFunk' Daniels, known for the 'Unleash Your Fingers' campaign; and John 'Pnut' Hunt, whose 'Greasy Fingers' video and appearance in Taylor Swift's 'Shake It Off' brought the style to a mass audience.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Connect shapes into a continuous sequence. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Finger Tutting · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Connect shapes into a continuous sequence..
-NARRATION: Level: The Flow. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Finger Tutting.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: A technical 'architect' of movement who emphasizes precision and geometry.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -268,18 +250,15 @@ ON SCREEN: Metronome at 70 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: The Pivot: Rotate one hand 90 degrees while keeping a finger joint connected to the other hand.
-NARRATION: Step 2: Finger Isolation: Lift or fold one finger at a time while keeping the others perfectly still.
-NARRATION: Drill: Transitioning from a box to a staircase
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The King Tut Box: Creating a perfect square using the thumbs and index fingers.
 NARRATION: Digital Waves: A sequential rippling movement through the fingers from pinky to thumb.
-NARRATION: Drill: The 'Mirror' drill (both hands mimicking each other)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -289,7 +268,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Hitting the beat with a finger snap
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -299,9 +277,7 @@ NARRATION: Avoid rounded or soft angles; the style requires 'hard' 90-degree cor
 NARRATION: Teachers of this dance warn against: trying to do finger tutting with tense or stiff hands
 NARRATION: Teachers of this dance warn against: tech vomit
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Inherently performed seated; excellent for fine motor skill maintenance. · For children: Shadow puppets: create shapes and have others guess the object.
 MUSIC: silence
-OPTIONS: Seated or supported option: Inherently performed seated; excellent for fine motor skill maintenance. · For children: Shadow puppets: create shapes and have others guess the object. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -311,7 +287,7 @@ ON SCREEN: Track: lesson_full at 100 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Connect shapes into a continuous sequence..
+NARRATION: You can now: the dancing it fully of Finger Tutting.
 NARRATION: Finger tutting is a direct descendant of 'tutting' (King Tut), which itself is a branch of the 'popping' and 'funk styles' family of street dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

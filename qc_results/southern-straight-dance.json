@@ -1,6 +1,6 @@
 {
  "slug": "southern-straight-dance",
- "qc_at": "2026-11-12T18:37:13Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=[]"
+   "detail": "sacred=False cues=[] read=open"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "The profile is well-supported by evidence, respectful, and specific with clear teaching points. It accurately presents the Southern Straight Dance as a dignified Southern Plains pow wow dance with detailed regalia and movement. Teaching notes are basic but useful for beginners. No disrespect or factual errors detected."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "insight_concrete",
   "sections_filled",

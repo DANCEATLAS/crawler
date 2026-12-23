@@ -1,6 +1,6 @@
 {
  "slug": "loyalty-dance",
- "qc_at": "2026-11-26T20:37:27Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['worship']"
+   "detail": "sacred=False cues=['worship'] read=None"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "Extremely well-documented historical dance profile with strong adherence to evidence claims."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": null,
  "reasons": [
   "judge_score=9.7"
  ],

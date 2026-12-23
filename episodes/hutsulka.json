@@ -2,7 +2,7 @@
  "slug": "hutsulka",
  "name": "Hutsulka",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-12-19T15:18:16Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -190,17 +190,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Begin in a circle or couple holding position during the slow lyrical intro (6/8 or 3/4 meter).",
-     "Transition into the 'Rivna' phase with a steady two-step travelling movement in a circle to a 2/4 kolomyika rhythm.",
-     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -222,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the circle formation and basic 2/4 rhythm sync.",
-   "level": "Beginner",
+   "goal": "the first steps of Hutsulka",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the circle formation and basic 2/4 rhythm sync..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Hutsulka.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: Warm, spirited folk dancer passionate about Carpathian mountain traditions."
      ],
      "on_screen": [
@@ -270,34 +268,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Begin in a circle or couple holding position during the slow lyrical intro (6/8 or 3/4 meter).",
-      "Step 2: Transition into the 'Rivna' phase with a steady two-step travelling movement in a circle to a 2/4 kolomyika rhythm.",
-      "Drill: Side-stepping in circle formation to a steady 2/4 pulse."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Accelerate speed and energy upon reaching the 'Do hory' section, executing energetic foot insertions (bătută style or kozachok steps).",
-      "Step 4: Conclude during the fast 'Pivtorak' coda with rapid circular turns.",
-      "Drill: Recognizing the transition from slow 6/8 intro to 2/4 Rivna."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -347,7 +343,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the circle formation and basic 2/4 rhythm sync..",
+      "You can now: the first steps of Hutsulka.",
       "The hutsulka serves as a major festive highlight during weddings and village celebrations in the Ukrainian Carpathians and Bukovina.",
       "Next: Chapter 2."
      ],
@@ -362,16 +358,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute the tempo acceleration during the Do hory section.",
-   "level": "Intermediate",
+   "goal": "the building the dance of Hutsulka",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute the tempo acceleration during the Do hory section..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Hutsulka.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: Warm, spirited folk dancer passionate about Carpathian mountain traditions."
      ],
      "on_screen": [
@@ -410,29 +406,25 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Begin in a circle or couple holding position during the slow lyrical intro (6/8 or 3/4 meter).",
-      "Step 2: Transition into the 'Rivna' phase with a steady two-step travelling movement in a circle to a 2/4 kolomyika rhythm.",
-      "Drill: Increasing step speed seamlessly as tempo rises."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Accelerate speed and energy upon reaching the 'Do hory' section, executing energetic foot insertions (bătută style or kozachok steps).",
-      "Step 4: Conclude during the fast 'Pivtorak' coda with rapid circular turns.",
       "Rivna section: Steady travelling phase set to a kolomyika-style melody.",
-      "Do hory section: Accelerated, high-energy phase featuring kozachok-style energetic movements.",
-      "Drill: Dancing the basic progression in partner couples."
+      "Do hory section: Accelerated, high-energy phase featuring kozachok-style energetic movements."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -490,7 +482,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute the tempo acceleration during the Do hory section..",
+      "You can now: the building the dance of Hutsulka.",
       "Folklorists and researchers such as Roman Harasymchuk documented the structure of Hutsul dances in his 1939 work 'Tańce huculskie', outlining the distinct 'Rivna', 'Do hory', and 'Pivtorak' musical divisions.",
       "Next: Chapter 3."
      ],
@@ -553,17 +545,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Accelerate speed and energy upon reaching the 'Do hory' section, executing energetic foot insertions (bătută style or kozachok steps).",
-      "Step 2: Conclude during the fast 'Pivtorak' coda with rapid circular turns."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -793,7 +785,8 @@
  "gaps": [
   "a verified recording to listen to",
   "licensed images (3 needed)",
-  "licensed reference footage"
+  "licensed reference footage",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Kolomyika",
@@ -803,6 +796,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "6df862607232806763b2383aee6cdca7f85bc5f8322520fafb5dedb04ef50960",
+ "input_fingerprint": "9bc976e0fea1bff97f7aa81b450a5445758fab4b7abc24eb9724c68c9fbae375",
  "hero_checked": "pass"
 }

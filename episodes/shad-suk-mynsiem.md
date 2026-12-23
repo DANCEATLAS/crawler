@@ -1,11 +1,11 @@
 # Shad Suk Mynsiem — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 8.55 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-23 · judge 8.55 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); the how-it-is-danced section; signature moves; the music & instruments section; the costume & setting section; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An elder or cultural custodian from the Seng Khasi movement explaining the history and sacred role of Niam Khasi traditions.
+**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 **Say it:** Shad Suk Mynsiem, Dance of Peaceful Hearts
 
 ## Episode 1 · Meet Shad Suk Mynsiem · 8 min

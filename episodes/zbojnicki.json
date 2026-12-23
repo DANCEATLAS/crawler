@@ -2,7 +2,7 @@
  "slug": "zbojnicki",
  "name": "Zbojnicki",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:44Z",
+ "built_at": "2026-12-23T03:53:30Z",
  "researched_at": "2026-11-07T17:24:23Z",
  "qc_score": 8.55,
  "status": "draft",
@@ -181,17 +181,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. ozwodnom",
-     "zwyrtanom",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -213,15 +211,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "understand the rhythm",
-   "level": "beginner",
+   "goal": "the first steps of Zbojnicki",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: understand the rhythm.",
+      "Chapter 1 — First steps. Today: the first steps of Zbojnicki.",
       "Level: beginner. Difficulty of the dance overall: advanced.",
       "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
      ],
@@ -265,34 +263,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: ozwodnom",
-      "Step 2: zwyrtanom",
-      "Drill: listening to Goral music"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: obijanom",
-      "Step 4: grzybowom",
-      "Drill: clapping the distinct rhythm"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -343,7 +339,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: understand the rhythm.",
+      "You can now: the first steps of Zbojnicki.",
       "Zbojnicki is performed during major events, holidays, or in tourist-oriented public spaces as part of the living tradition of the Podhale region.",
       "Next: Chapter 2."
      ],
@@ -410,17 +406,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: po razie",
-      "Step 2: po śtyry"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -553,17 +549,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: po razie",
-      "Step 2: po śtyry"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -842,6 +838,7 @@
   "posture, arms and hands",
   "the costume & setting section",
   "notable figures",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -852,6 +849,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "e4ca43f0e149b99cf8b57d1b3f3c0e6ea485adb8d80333874e6e07eded939723",
+ "input_fingerprint": "2b2bb74bed9d7465f5c6b39da3a79c264bd80eb586c03b2be1741cf3492e05d7",
  "hero_checked": null
 }

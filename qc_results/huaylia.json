@@ -1,6 +1,6 @@
 {
  "slug": "huaylia",
- "qc_at": "2026-11-09T21:23:58Z",
+ "qc_at": "2026-12-23T03:52:03Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=[]"
+   "detail": "sacred=False cues=[] read=None"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "review",
   "notes": "Profile is factual and fully supported by evidence, but lacks movement and instructional detail (how it is danced) due to source limitations. Useful geographic and cultural context is present."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": null,
  "reasons": [
   "profile_long_len",
   "judge_score=8.45"

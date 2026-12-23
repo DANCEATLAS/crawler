@@ -2,7 +2,7 @@
  "slug": "reel-of-the-51st-highlanders",
  "name": "Reel of the 51st Highlanders",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-13T01:39:31Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -193,17 +193,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Formation of set",
-     "Traversing the Saint Andrew's Cross pattern",
-     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -225,16 +223,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Understand set geometry",
-   "level": "Beginner",
+   "goal": "the first steps of Reel of the 51st Highlanders",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Understand set geometry.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Reel of the 51st Highlanders.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: An engaging military dance historian explaining the ingenuity and morale-building power of dance in extreme conditions."
      ],
      "on_screen": [
@@ -276,26 +274,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Formation of set",
-      "Step 2: Traversing the Saint Andrew's Cross pattern",
-      "Drill: Walk through the ten-person set placement"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Identify diagonal pathways forming the Saltire"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -355,7 +350,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Understand set geometry.",
+      "You can now: the first steps of Reel of the 51st Highlanders.",
       "The dance was created specifically to symbolize Scotland and the 51st Highland Division enduring adversity.",
       "Next: Chapter 2."
      ],
@@ -421,17 +416,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Formation of set",
-      "Step 2: Traversing the Saint Andrew's Cross pattern"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -563,17 +558,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Formation of set",
-      "Step 2: Traversing the Saint Andrew's Cross pattern"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -803,6 +798,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "ef9fd885bb24da465390caac5009fabf3ad5e0af0e630a0d115691b4aad9150e",
+ "input_fingerprint": "f3ba3a63d98d0d840ac7c2e918a7c2e8b75805200bdcc2e001a69dd4dd81d93a",
  "hero_checked": "pass"
 }

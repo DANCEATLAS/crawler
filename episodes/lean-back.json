@@ -2,7 +2,7 @@
  "slug": "lean-back",
  "name": "Lean Back",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-03T12:11:18Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -181,16 +181,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. {'movement': 'Shoulder Lean', 'description': 'Isolate the right shoulder and throw it backward in exact timing with the heavy club beat.'}",
-     "Count it: 1-1-2 / 1-2-3.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -212,15 +211,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Isolate and execute the shoulder lean to the beat",
-   "level": "beginner",
+   "goal": "the first steps of Lean Back",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Isolate and execute the shoulder lean to the beat.",
+      "Chapter 1 — First steps. Today: the first steps of Lean Back.",
       "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: An urban dance historian with a deep knowledge of 2000s hip-hop club culture"
      ],
@@ -265,25 +264,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: {'movement': 'Shoulder Lean', 'description': 'Isolate the right shoulder and throw it backward in exact timing with the heavy club beat.'}",
-      "Drill: Stand in a relaxed urban posture with feet shoulder-width apart"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-1-2 / 1-2-3",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Listen to the percussion and isolate the right shoulder"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -301,8 +298,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Throw the right shoulder backward precisely on the heavy beat"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -320,14 +316,10 @@
       "Teachers of this dance warn against: not bending the knees enough"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Sit upright in a stable chair with feet flat on the floor, maintaining a relaxed posture. · For children: A rhythm game where children freeze or lean their shoulder back whenever the main hook plays."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Sit upright in a stable chair with feet flat on the floor, maintaining a relaxed posture.",
-      "For children: A rhythm game where children freeze or lean their shoulder back whenever the main hook plays."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -349,7 +341,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Isolate and execute the shoulder lean to the beat.",
+      "You can now: the first steps of Lean Back.",
       "The song reflects gangsta-rap themes of wealth, status symbols, and rising out of hardship, becoming a fixture in nightclubs, video game soundtracks, and sports advertisements.",
       "Next: Chapter 2."
      ],
@@ -417,16 +409,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: {'movement': 'Shoulder Lean', 'description': 'Isolate the right shoulder and throw it backward in exact timing with the heavy club beat.'}"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-1-2 / 1-2-3",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -468,14 +461,10 @@
       "Teachers of this dance warn against: not bending the knees enough"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Sit upright in a stable chair with feet flat on the floor, maintaining a relaxed posture. · For children: A rhythm game where children freeze or lean their shoulder back whenever the main hook plays."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Sit upright in a stable chair with feet flat on the floor, maintaining a relaxed posture.",
-      "For children: A rhythm game where children freeze or lean their shoulder back whenever the main hook plays."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -565,16 +554,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: {'movement': 'Shoulder Lean', 'description': 'Isolate the right shoulder and throw it backward in exact timing with the heavy club beat.'}"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-1-2 / 1-2-3",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -616,14 +606,10 @@
       "Teachers of this dance warn against: not bending the knees enough"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Sit upright in a stable chair with feet flat on the floor, maintaining a relaxed posture. · For children: A rhythm game where children freeze or lean their shoulder back whenever the main hook plays."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Sit upright in a stable chair with feet flat on the floor, maintaining a relaxed posture.",
-      "For children: A rhythm game where children freeze or lean their shoulder back whenever the main hook plays."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -822,6 +808,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "f81c4e9d0a463205f970a7e65916a146cc613f58eae402fe333f6f3638683557",
+ "input_fingerprint": "02e3c69d0cdc6b2187140683ce2c7f73b728c14cb2ca542ee8a972b2dae98cea",
  "hero_checked": "pass"
 }

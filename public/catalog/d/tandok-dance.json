@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tandok-dance",
  "name": "Tandok dance",
- "state": "story_ready_teaching_withheld",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -132,15 +132,29 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-12-16T06:04:28Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "SIGO_2_imp4",
+    "title": "TARI TANDOK (Sumatera Utara) | TUTORIAL TARI TRADISIONAL",
+    "channel": "Kamubisatari",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "MHUlkPUJhmk",
+    "title": "Belajar Tari Tandok utk anak2 sanggar Zhenna.",
+    "channel": "Sanggar Zhenna",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "sigalegale"
   ]
@@ -155,6 +169,12 @@
    "notable_figures": "not described in sources",
    "regional_variants": "not described in sources",
    "lineage": "The dance shares movement characteristics with the Tor Tor dance."
+  },
+  "teaching": {
+   "rhythm": "not described in sources",
+   "formation": "Usually four dancers, but can be any even number",
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -310,6 +330,28 @@
    "reference_recordings": [],
    "sound_description": "The music is an ensemble performance featuring the Sarune and Taganing, similar to Javanese gamelan, with variations driven by the instrumentalists."
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "Dominant hand movements mimicking the gathering of rice.",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Dancers form a formation with the tandok in the middle.",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Rice gathering gesture",
+     "description": "Hand movements that illustrate the atmosphere of gathering rice into a container."
+    },
+    {
+     "name": "Tor Tor movement",
+     "description": "Movements derived from the traditional Tor Tor dance performed during celebrations."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Harvest Rhythm of the Batak",
    "logline": "Discover the Tandok dance, a traditional Batak performance that turns the labor of the rice harvest into a celebration of family and community.",
@@ -327,6 +369,7 @@
     "The wooden tandok container",
     "Rice fields in North Sumatra"
    ],
+   "instructor_persona": "A local Batak cultural practitioner or dance educator.",
    "music_cue": "Gondang ensemble music featuring prominent Sarune and Taganing."
   },
   "connections": [
@@ -339,13 +382,17 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
   "researched_at": "2026-11-11T17:42:07Z",
   "qc_score": 9.45
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 15,
+  "of": 15,
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
@@ -353,18 +400,279 @@
    "lesson_plan": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "MHUlkPUJhmk",
+   "url": "https://www.youtube.com/watch?v=MHUlkPUJhmk",
+   "title": "Belajar Tari Tandok utk anak2 sanggar Zhenna.",
+   "channel": "Sanggar Zhenna",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "follow_along",
+     "note": "The teacher and students perform the dance together."
+    },
+    {
+     "t": "1:19",
+     "seconds": 79,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates a specific hand movement while counting."
+    },
+    {
+     "t": "2:19",
+     "seconds": 139,
+     "segment": "follow_along",
+     "note": "The group practices a sequence of steps while holding the tandok."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Hand movement",
+     "counts": "1-2-3-4",
+     "description": "A rhythmic hand gesture mimicking the gathering of rice."
+    },
+    {
+     "name": "Walking with tandok",
+     "counts": "1-2-3-4",
+     "description": "Walking while balancing or holding the tandok container."
+    }
+   ],
+   "cues": [
+    "Tangan dikuatkan",
+    "Tangan diayun",
+    "Tangan diayun ke depan"
+   ],
+   "common_mistakes": [
+    "The teacher corrects the students' hand movements to be stronger."
+   ],
+   "teacher_style": "The teacher leads the group by demonstrating the movements while counting aloud. She provides verbal corrections and encouragement to the students throughout the session.",
+   "distinctive_method": "The teacher uses a repetitive counting method combined with constant verbal encouragement to keep the students in rhythm.",
+   "what_works": [
+    "The teacher demonstrates the movements clearly while counting."
+   ],
+   "what_hinders": [
+    "The video is a continuous performance without a clear breakdown of individual steps."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher and students are performing a dance with hand gestures while holding a tandok container.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 119,
+     "end_s": 129,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates a hand movement while counting aloud to guide the students.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 219,
+     "end_s": 229,
+     "topic": "movement",
+     "observation": "The group performs a sequence of steps while holding the tandok.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "SIGO_2_imp4",
+   "url": "https://www.youtube.com/watch?v=SIGO_2_imp4",
+   "title": "TARI TANDOK (Sumatera Utara) | TUTORIAL TARI TRADISIONAL",
+   "channel": "Kamubisatari",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "the teacher does not use a verbal counting scheme, relying i",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the dance with a traditional greeting."
+    },
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the hand and arm movements."
+    },
+    {
+     "t": "0:38",
+     "seconds": 38,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the footwork."
+    },
+    {
+     "t": "0:49",
+     "seconds": 49,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates how to handle the tandok."
+    },
+    {
+     "t": "1:26",
+     "seconds": 86,
+     "segment": "full_demo",
+     "note": "The teacher performs the full dance routine."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Hand and arm movements",
+     "description": "Graceful, fluid movements of the hands and arms."
+    },
+    {
+     "name": "Footwork",
+     "description": "Small, rhythmic steps that emphasize the connection to the ground."
+    },
+    {
+     "name": "Tandok handling",
+     "description": "Using the tandok as a prop, moving it from the head to the hands and back."
+    }
+   ],
+   "teacher_style": "The teacher demonstrates the dance movements clearly and silently, allowing the viewer to focus on the choreography. She uses on-screen text to guide the viewer through the different sections of the dance.",
+   "distinctive_method": "The teacher uses a completely silent, demonstration-based approach, relying on visual cues and on-screen text rather than verbal instruction.",
+   "what_works": [
+    "The teacher's clear, repetitive movements make the choreography easy to follow.",
+    "The use of on-screen text helps to organize the lesson."
+   ],
+   "what_hinders": [
+    "The lack of verbal instruction or counting may make it difficult for some learners to grasp the rhythm."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher performs a traditional greeting with hands pressed together.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 14,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "The teacher demonstrates fluid hand and arm movements.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 38,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "The teacher demonstrates rhythmic footwork.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 49,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "The teacher demonstrates how to lift and hold the tandok.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 126,
+     "end_s": 135,
+     "topic": "movement",
+     "observation": "The teacher performs a sequence of the dance.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "oMcdDmmYzb4",
+   "url": "https://www.youtube.com/watch?v=oMcdDmmYzb4",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "A stage in a shopping mall, decorated with traditional Indonesian elements, during a public event.",
+    "dancers": "Five women, performing as a group.",
+    "formation_and_space": "The dancers move in a circle, lines, and occasionally change positions, utilizing the entire stage space.",
+    "posture": "Upright torso, knees slightly bent, with a grounded, stable stance.",
+    "footwork": "Small, rhythmic steps, often involving a slight lift of the heel or a gentle shift of weight, keeping time with the music.",
+    "arms_and_hands": "Arms are extended, often with hands in specific mudra-like gestures, mimicking the act of gathering rice; sometimes hands are held together in a prayer-like position.",
+    "hips_and_torso": "The torso remains relatively stable, with subtle, fluid movements and occasional gentle swaying.",
+    "partnering": "None; the dancers perform in unison as a group.",
+    "levels_jumps_turns": "The dancers perform at a standing level, occasionally lowering into a squatting position, and execute slow, controlled turns.",
+    "costume_and_props": "Traditional black and red clothing, including sarongs and ulos; each dancer wears a tall, cylindrical headpiece and carries a tandok (rice-gathering container) on their head or in their hands.",
+    "cannot_infer": "The exact nature of the footwork is partially obscured by the long skirts of the costumes and the camera angle.",
+    "music_heard": {
+     "instruments": [
+      "Gondang ensemble (drums, gongs)"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "Dancers move in a circle with arms extended, mimicking the gathering of rice."
+     },
+     {
+      "start_s": 27,
+      "end_s": 30,
+      "what": "Dancers lower into a squatting position while maintaining the arm gestures."
+     },
+     {
+      "start_s": 113,
+      "end_s": 116,
+      "what": "Dancers balance the tandok on their heads while performing fluid arm movements."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 6,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/tandok-dance.json"
  },
- "fingerprint": "579de2a1d7ccaede",
- "updated": "2026-12-22"
+ "fingerprint": "02ad95d38fa6e321",
+ "updated": "2026-12-23"
 }

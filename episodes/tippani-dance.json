@@ -2,7 +2,7 @@
  "slug": "tippani-dance",
  "name": "Tippani Dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:30Z",
  "researched_at": "2026-11-23T21:51:15Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -187,17 +187,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Grip the 175cm wooden pole with both hands",
-     "Stand in one of two facing rows",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -219,16 +217,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the grip and lift",
-   "level": "1",
+   "goal": "the first steps of Tippani Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the grip and lift.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Tippani Dance.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A senior woman from the Koli community who emphasizes the strength and history of the laboring ancestors."
      ],
      "on_screen": [
@@ -273,34 +271,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Grip the 175cm wooden pole with both hands",
-      "Step 2: Stand in one of two facing rows",
-      "Drill: Practice the two-handed grip on a long pole"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Lift the tippani mallet off the floor on the upbeat",
-      "Step 4: Strike the floor firmly with the garbo block on the downbeat",
-      "Drill: Lift the pole vertically without tilting"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -309,8 +305,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Controlled downward drop to tap the floor"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -326,14 +321,10 @@
       "Losing grip on the 175cm pole or falling out of sync with the row, which disrupts the percussive rhythm"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Use shorter, lighter sticks while seated to tap the floor in front of the chair. · For children: A 'follow the leader' rhythm game using pool noodles or light bamboo sticks."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Use shorter, lighter sticks while seated to tap the floor in front of the chair.",
-      "For children: A 'follow the leader' rhythm game using pool noodles or light bamboo sticks."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -355,7 +346,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the grip and lift.",
+      "You can now: the first steps of Tippani Dance.",
       "Originally a labor-saving rhythmic exercise to avoid monotony, it is now performed for cultural celebration.",
       "Next: Chapter 2."
      ],
@@ -370,16 +361,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Rhythmic synchronization",
-   "level": "2",
+   "goal": "the building the dance of Tippani Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Rhythmic synchronization.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Tippani Dance.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A senior woman from the Koli community who emphasizes the strength and history of the laboring ancestors."
      ],
      "on_screen": [
@@ -424,25 +415,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Coordinate the strike with the person directly opposite in the other row",
-      "Drill: Strike the floor on a 4-count beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Tippani Strike: The simultaneous pounding of the wooden mallet onto the floor by all dancers",
-      "Drill: Coordinate strikes with a partner facing you"
+      "Tippani Strike: The simultaneous pounding of the wooden mallet onto the floor by all dancers"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -459,8 +449,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Incorporate the 'thali' beat into the strike timing"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -476,14 +465,10 @@
       "Losing grip on the 175cm pole or falling out of sync with the row, which disrupts the percussive rhythm"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Use shorter, lighter sticks while seated to tap the floor in front of the chair. · For children: A 'follow the leader' rhythm game using pool noodles or light bamboo sticks."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Use shorter, lighter sticks while seated to tap the floor in front of the chair.",
-      "For children: A 'follow the leader' rhythm game using pool noodles or light bamboo sticks."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -505,7 +490,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Rhythmic synchronization.",
+      "You can now: the building the dance of Tippani Dance.",
       "Specific individual performers are not named in the sources; the dance is identified with the Koli and Halpati laboring communities.",
       "Next: Chapter 3."
      ],
@@ -520,16 +505,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Performance stamina",
-   "level": "3",
+   "goal": "the dancing it fully of Tippani Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Performance stamina.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Tippani Dance.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: A senior woman from the Koli community who emphasizes the strength and history of the laboring ancestors."
      ],
      "on_screen": [
@@ -574,26 +559,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Strike the floor firmly with the garbo block on the downbeat",
-      "Step 2: Coordinate the strike with the person directly opposite in the other row",
-      "Drill: Maintain the strike rhythm while singing a folk melody"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Tippani Strike: The simultaneous pounding of the wooden mallet onto the floor by all dancers",
-      "Drill: Execute the two-row formation movement"
+      "Tippani Strike: The simultaneous pounding of the wooden mallet onto the floor by all dancers"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -610,8 +593,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Increase tempo gradually over a 2-minute cycle"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -627,14 +609,10 @@
       "Losing grip on the 175cm pole or falling out of sync with the row, which disrupts the percussive rhythm"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Use shorter, lighter sticks while seated to tap the floor in front of the chair. · For children: A 'follow the leader' rhythm game using pool noodles or light bamboo sticks."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Use shorter, lighter sticks while seated to tap the floor in front of the chair.",
-      "For children: A 'follow the leader' rhythm game using pool noodles or light bamboo sticks."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -656,7 +634,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Performance stamina.",
+      "You can now: the dancing it fully of Tippani Dance.",
       "Tippani is a subclass of Indian folk dance and is closely tied to the occupational traditions of the Koli community.",
       "You know the dance. Go and dance it with people."
      ],
@@ -821,7 +799,8 @@
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
-  "two or more connections"
+  "two or more connections",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Tippani",
@@ -830,6 +809,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "4fb7196d820c5c6a51a27107e5ecaab5aca1ca8c07e4a35dfe1fae3f196a8b3a",
+ "input_fingerprint": "ee9ca52a7e2806acb57d50b27d33d71f22b8d0e7f26a2defaf82e47ed00a7324",
  "hero_checked": "pass"
 }

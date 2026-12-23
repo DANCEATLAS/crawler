@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tobas",
  "name": "Tobas",
- "state": "story_ready_teaching_withheld",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BO"
@@ -91,15 +91,29 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-16T21:54:42Z",
    "soft_fail": []
-  }
+  },
+  "tutorials": [
+   {
+    "youtube_id": "7T4EJHETnHw",
+    "title": "LOS TOBAS, pasos básicos (Secundaria) - Recreado y adecuado para la edad.",
+    "channel": "Kherwuyn Vega Chuco",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "nSzyR6XQQ-c",
+    "title": "TEMA: DANZA TOBAS PASOS BÁSICOS 1, 2 Y 3",
+    "channel": "alex chuquivilca",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -111,6 +125,17 @@
    "notable_figures": "Tomás Cáceres Nava, Donato Cáceres Véliz, Juan Manuel Cuellar Carpio, Cristóbal Franco, Mateo Escalera Bravo, Carlos Feliciano Lenis.",
    "regional_variants": "not described in sources",
    "lineage": "Derived from the Chunchos dance of Tarija."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Bolivar: Fast regular jumps.",
+    "Camba: High jumps reaching up to one meter.",
+    "Chucu-chucu: Rapid rhythm performed on tiptoes.",
+    "Paso de la flecha: War-themed step representing courage."
+   ],
+   "rhythm": "not described in sources",
+   "formation": "not described in sources",
+   "level_notes": "Requires high physical strength, stamina, and coordination."
   },
   "claims": [
    {
@@ -184,6 +209,28 @@
    "reference_recordings": [],
    "sound_description": "Originally flute-based (pinquillos and quenas), the modern sound is defined by agile brass instrumentation."
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "Includes jumps and tiptoe movements; ankle hooves provide percussive sound.",
+   "arms_and_hands": "Gestures emulate throwing spears or hunting.",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "not described in sources",
+   "partnering": "not described in sources",
+   "tempo_feel": "High energy and agile.",
+   "signature_moves": [
+    {
+     "name": "Cambá",
+     "description": "High jumps reaching up to one meter."
+    },
+    {
+     "name": "Bolivar",
+     "description": "Fast regular jumps."
+    }
+   ],
+   "levels_and_jumps": "High-energy acrobatic jumps.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Warrior Dance of the Mines",
    "logline": "Discover how a 1905 mining town creation became Bolivia's most iconic warrior dance.",
@@ -196,11 +243,22 @@
     "The significance of the feathered costume and hooves.",
     "National heritage status and modern performance."
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Learn basic rhythmic footwork.",
+     "drills": [
+      "Tiptoe rhythm practice",
+      "Basic jump coordination"
+     ]
+    }
+   ],
    "visual_motifs": [
     "Feathered headwear",
     "Cow hooves on ankles",
     "Spears and hatchets"
    ],
+   "instructor_persona": "A local Oruro dancer or researcher of the Cáceres family history.",
    "music_cue": "Brass-led folk march."
   },
   "connections": [
@@ -213,13 +271,29 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Not derivable yet",
+    "standing_version": "Not derivable yet",
+    "tempo_and_range": "Not derivable yet",
+    "counts": "Not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "Not derivable yet",
+    "duration_minutes": "",
+    "counts": "Not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
   "researched_at": "2026-11-21T18:44:41Z",
   "qc_score": 9.7
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 15,
+  "of": 15,
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
@@ -227,18 +301,312 @@
    "rhythm": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "7T4EJHETnHw",
+   "url": "https://www.youtube.com/watch?v=7T4EJHETnHw",
+   "title": "LOS TOBAS, pasos básicos (Secundaria) - Recreado y adecuado para la edad.",
+   "channel": "Kherwuyn Vega Chuco",
+   "analysed_on": "2026-11-20",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2 / 3-2-1",
+   "parts": [
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "warmup",
+     "note": "Warming up with full body movement, stretching, jumping, and jogging"
+    },
+    {
+     "t": "1:12",
+     "seconds": 72,
+     "segment": "intro",
+     "note": "Introduction to the class and dance background"
+    },
+    {
+     "t": "2:15",
+     "seconds": 135,
+     "segment": "breakdown",
+     "note": "Breakdown of the entrance step"
+    },
+    {
+     "t": "3:32",
+     "seconds": 212,
+     "segment": "context",
+     "note": "Explaining the prop (broomstick as spear)"
+    },
+    {
+     "t": "4:28",
+     "seconds": 268,
+     "segment": "breakdown",
+     "note": "Breakdown of double skip step"
+    },
+    {
+     "t": "5:50",
+     "seconds": 350,
+     "segment": "breakdown",
+     "note": "Breakdown of basic marking step"
+    },
+    {
+     "t": "7:25",
+     "seconds": 445,
+     "segment": "breakdown",
+     "note": "Breakdown of step one"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso de entrada",
+     "counts": "1-2",
+     "description": "Basic stepping alternating feet with upper body posture"
+    },
+    {
+     "name": "Salticado doble",
+     "counts": "1-2",
+     "description": "Double skip step with slight torso and shoulder movements"
+    },
+    {
+     "name": "Marcación básica",
+     "counts": "1-2-3",
+     "description": "Three touches with the foot to one side then the other"
+    },
+    {
+     "name": "Paso uno",
+     "counts": "1-2-3-4",
+     "description": "Sequence combining skips and turns with a spear prop"
+    }
+   ],
+   "cues": [
+    "Uno, dos",
+    "Tres, dos, uno",
+    "Sigamos",
+    "Vamos chicos"
+   ],
+   "images": [
+    "Palo de escoba como lanza",
+    "Símbolo de guerra, símbolo de lucha"
+   ],
+   "safety": [
+    "El calentamiento es importante para no tener problemas musculares"
+   ],
+   "teacher_style": "The teacher guides students through structured steps with an energetic tone, frequently using props like a broomstick to represent dance spears. He breaks down movements systematically for beginners, emphasizing posture and rhythm.",
+   "distinctive_method": "Using a household broomstick as a prop to simulate traditional warrior spears during practice.",
+   "what_works": [
+    "Clear verbal counting and repetition",
+    "Demonstrating differences between men and women's postures"
+   ],
+   "what_hinders": [
+    "Video angle switches between front and back views during instruction"
+   ],
+   "evidence": [
+    {
+     "start_s": 226,
+     "end_s": 235,
+     "topic": "movement",
+     "observation": "Teacher demonstrates basic weight transfer from right to left foot in place.",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot pressure due to footwear and flooring",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 387,
+     "end_s": 416,
+     "topic": "movement",
+     "observation": "Teacher demonstrates shoulder and arm movements holding a prop broomstick.",
+     "viewpoint": "front",
+     "cannot_infer": "exact muscular tension",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "nSzyR6XQQ-c",
+   "url": "https://www.youtube.com/watch?v=nSzyR6XQQ-c",
+   "title": "TEMA: DANZA TOBAS PASOS BÁSICOS 1, 2 Y 3",
+   "channel": "alex chuquivilca",
+   "analysed_on": "2026-11-21",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:53",
+     "seconds": 53,
+     "segment": "intro",
+     "note": "Teacher greets students and introduces the three basic steps of Tobas."
+    },
+    {
+     "t": "1:10",
+     "seconds": 70,
+     "segment": "warmup",
+     "note": "Teacher reminds students about pre-exercise warmups."
+    },
+    {
+     "t": "1:44",
+     "seconds": 104,
+     "segment": "breakdown",
+     "note": "Step 1 breakdown and practice."
+    },
+    {
+     "t": "5:25",
+     "seconds": 325,
+     "segment": "breakdown",
+     "note": "Step 2 breakdown and practice."
+    },
+    {
+     "t": "7:33",
+     "seconds": 453,
+     "segment": "breakdown",
+     "note": "Step 3 breakdown and practice."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso 1",
+     "counts": "8-8-1",
+     "description": "Salts and leg lifts with a stick representing a spear."
+    },
+    {
+     "name": "Paso 2",
+     "counts": "8",
+     "description": "Kicks and turns holding a stick."
+    },
+    {
+     "name": "Paso 3",
+     "counts": "16",
+     "description": "Jumps and turns resembling a traditional dance variant."
+    }
+   ],
+   "cues": [
+    "Uno, dos",
+    "Paso uno",
+    "Paso dos",
+    "Paso tres",
+    "Saltos",
+    "Repito"
+   ],
+   "images": [
+    "El palo representa a la lanza"
+   ],
+   "safety": [
+    "Primero tengo que hacer un calentamiento previo de 5 a 10 minutos"
+   ],
+   "teacher_style": "The teacher stands in a home studio and enthusiastically guides students through basic steps using a prop stick. He breaks down movements slowly and repeats counts while demonstrating.",
+   "distinctive_method": "Using a household broom handle as a prop representing a traditional spear during a basic dance tutorial.",
+   "what_works": [
+    "Clear numbering of steps",
+    "Repetition of sequences at different speeds"
+   ],
+   "what_hinders": [
+    "Limited camera angles",
+    "Demonstration is entirely from the front"
+   ],
+   "evidence": [
+    {
+     "start_s": 53,
+     "end_s": 70,
+     "topic": "teaching",
+     "observation": "Teacher stands holding a stick and talking to the camera.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "exact foot placement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 148,
+     "end_s": 222,
+     "topic": "movement",
+     "observation": "Teacher demonstrates leg lifts and hopping with a prop stick.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 430,
+     "end_s": 448,
+     "topic": "movement",
+     "observation": "Teacher demonstrates jumping steps while counting aloud.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "floor grip",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "-LGqf8TMNrU",
+   "url": "https://www.youtube.com/watch?v=-LGqf8TMNrU",
+   "analysed_on": "2026-11-20",
+   "observation": {
+    "setting": "Indoor stage with a decorated backdrop featuring indigenous patterns and large masks, bright stage lighting, smoke effects, and an audience seated at tables.",
+    "dancers": "Group of mixed adult male and female dancers, plus a central lead figure in elaborate costume and a toddler held during a scene.",
+    "formation_and_space": "Dynamic group formations including lines, staggered rows, and circular movement across the stage floor.",
+    "posture": "Upright torso with energetic posture, knees frequently bent for leaps and low stances.",
+    "footwork": "High-energy jumping, high kicks, quick marching, and leaping on the beat; exact contact points obscured by fast movement and camera work.",
+    "arms_and_hands": "Arms swing, raise, and hold props such as spears, sticks, and drums.",
+    "hips_and_torso": "Torso leans and twists dynamically with leaps and turns; hips move naturally with the vigorous stepping.",
+    "partnering": "Mostly solo and group unison dancing, with brief moments of individual interaction and holding a child.",
+    "levels_jumps_turns": "Frequent high leaps, jumps, drops to one knee on the floor, and spinning turns.",
+    "costume_and_props": "Elaborate feathered headdresses, animal print trims, bright colorful fringe, headwear with large feathers, skirts, boots with fuzzy cuffs; holding spears and drums.",
+    "cannot_infer": "Exact foot placement and weight transfer cannot be determined due to rapid movement and stage smoke effects.",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "brass",
+      "wind instruments"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 17,
+      "end_s": 24,
+      "what": "Dancers enter the stage from the sides in a fast, leaping sprint while holding spears."
+     },
+     {
+      "start_s": 207,
+      "end_s": 211,
+      "what": "Dancers execute high vertical leaps with legs tucked, landing sharply on the beat."
+     },
+     {
+      "start_s": 232,
+      "end_s": 236,
+      "what": "Dancers drop simultaneously to one knee on the floor holding spears upward."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 6,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/tobas.json"
  },
- "fingerprint": "d5174a75f8912ef7",
- "updated": "2026-12-22"
+ "fingerprint": "6d5048ba3502c679",
+ "updated": "2026-12-23"
 }

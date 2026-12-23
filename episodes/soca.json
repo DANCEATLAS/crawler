@@ -2,7 +2,7 @@
  "slug": "soca",
  "name": "Soca",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-02T07:49:15Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -184,16 +184,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Wining: A rhythmic, circular rotation of the hips and waist.",
-     "Count it: 5-6-7-8.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -215,16 +214,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Mastering the basic hip rotation.",
-   "level": "Beginner",
+   "goal": "the first steps of Soca",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Mastering the basic hip rotation..",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Soca.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: Energetic, knowledgeable, and rhythm-focused."
      ],
      "on_screen": [
@@ -263,25 +262,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Wining: A rhythmic, circular rotation of the hips and waist.",
-      "Drill: Hip isolation exercises."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Circular hip rotation to a 4/4 beat."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -299,8 +296,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintaining posture while moving hips."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -316,14 +312,10 @@
       "Teachers of this dance warn against: start out too fast"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated hip circles and torso rotations. · For children: Rhythmic hip-movement dance game."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated hip circles and torso rotations.",
-      "For children: Rhythmic hip-movement dance game."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -345,7 +337,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Mastering the basic hip rotation..",
+      "You can now: the first steps of Soca.",
       "Soca is a central component of Carnival celebrations, serving as a medium for social commentary, humor, and sexual expression.",
       "Next: Chapter 2."
      ],
@@ -408,16 +400,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Wining: A rhythmic, circular rotation of the hips and waist."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -457,14 +450,10 @@
       "Teachers of this dance warn against: start out too fast"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated hip circles and torso rotations. · For children: Rhythmic hip-movement dance game."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated hip circles and torso rotations.",
-      "For children: Rhythmic hip-movement dance game."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -549,16 +538,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Wining: A rhythmic, circular rotation of the hips and waist."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "5-6-7-8",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -598,14 +588,10 @@
       "Teachers of this dance warn against: start out too fast"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated hip circles and torso rotations. · For children: Rhythmic hip-movement dance game."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated hip circles and torso rotations.",
-      "For children: Rhythmic hip-movement dance game."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -853,6 +839,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "76dcac32de1f68f16463f34a4a7b04ef79c57c062c1df88d788aab6d54b6cb62",
+ "input_fingerprint": "43d9b054d5d6334c00916a4f1db49db0a7f7628d7208a0cd591a72ed25d0eb3d",
  "hero_checked": "pass"
 }

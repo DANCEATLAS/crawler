@@ -1,8 +1,8 @@
 # Oleg — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the music & instruments section
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the music & instruments section; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An expressive, precise Balinese master dancer emphasizing posture agility, dramatic eye gaze, and playful storytelling.
@@ -74,13 +74,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Oscillating torso tilt with sheer scarf lift simulating bee flight
-NARRATION: Agile female garden nectar gathering movement sequence
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how master choreographer I Mario blended Balinese gamelan kebyar with Western ballet concepts to create Oleg Tamulilingan, the vivacious bumblebee dance.
@@ -88,11 +85,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the core Balinese swaying posture (oleg). · 13 min
+## Chapter 1 · First steps — the first steps of Oleg · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the core Balinese swaying posture (oleg)..
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Oleg.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: An expressive, precise Balinese master dancer emphasizing posture agility, dramatic eye gaze, and playful storytelling.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -114,18 +111,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Oscillating torso tilt with sheer scarf lift simulating bee flight
-NARRATION: Step 2: Agile female garden nectar gathering movement sequence
-NARRATION: Drill: Practice rhythmic side-to-side torso swaying in a low Balinese stance.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Flirtatious male pursuit step with hand-fan gestures
-NARRATION: Drill: Hold arms at shoulder height while keeping shoulders grounded.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -138,9 +132,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff upper body posture or static arm positions, as continuous swaying ('oleg') and fluid wing motion are vital.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the upper-body 'oleg' torso swaying and arm scarf movements while seated securely on a chair. · For children: Play the 'Bumblebee Garden' game where one child flutters scarf wings while another plays the fan-bearing pursuer.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the upper-body 'oleg' torso swaying and arm scarf movements while seated securely on a chair. · For children: Play the 'Bumblebee Garden' game where one child flutters scarf wings while another plays the fan-bearing pursuer. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -150,18 +142,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the core Balinese swaying posture (oleg)..
+NARRATION: You can now: the first steps of Oleg.
 NARRATION: Oleg is a balih-balihan (secular entertainment) dance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate wing scarf motion and head turns. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Oleg · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate wing scarf motion and head turns..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Oleg.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: An expressive, precise Balinese master dancer emphasizing posture agility, dramatic eye gaze, and playful storytelling.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -183,18 +175,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Oscillating torso tilt with sheer scarf lift simulating bee flight
-NARRATION: Step 2: Agile female garden nectar gathering movement sequence
-NARRATION: Drill: Flick wrists to wave a lightweight scarf rhythmically.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Flirtatious male pursuit step with hand-fan gestures
 NARRATION: Wing Flight Scarf Motion: Female dancer raises arms high to expand a sheer scarf, creating a buzzing flight illusion.
 NARRATION: Fan Pursuit: Male dancer pursues the female across the floor using rhythmic fan movements.
-NARRATION: Drill: Coordinate fast eye-gaze shifts with torso oscillations.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,9 +198,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff upper body posture or static arm positions, as continuous swaying ('oleg') and fluid wing motion are vital.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the upper-body 'oleg' torso swaying and arm scarf movements while seated securely on a chair. · For children: Play the 'Bumblebee Garden' game where one child flutters scarf wings while another plays the fan-bearing pursuer.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the upper-body 'oleg' torso swaying and arm scarf movements while seated securely on a chair. · For children: Play the 'Bumblebee Garden' game where one child flutters scarf wings while another plays the fan-bearing pursuer. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -222,18 +208,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate wing scarf motion and head turns..
+NARRATION: You can now: the building the dance of Oleg.
 NARRATION: Choreographer I Ketut Marya (I Mario); presenter John Coast; original dancers I Gusti Rasmin Raka, I Wayan Sampih (1926–1954), and Raka Rasmi; ethnomusicologist Andrew McGraw.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform the full duet pursuit narrative with partner coordination. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Oleg · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform the full duet pursuit narrative with partner coordination..
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Oleg.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: An expressive, precise Balinese master dancer emphasizing posture agility, dramatic eye gaze, and playful storytelling.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -255,17 +241,14 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Agile female garden nectar gathering movement sequence
-NARRATION: Step 2: Flirtatious male pursuit step with hand-fan gestures
-NARRATION: Drill: Practice female coy avoidance footwork paired with male fan chase patterns.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Wing Flight Scarf Motion: Female dancer raises arms high to expand a sheer scarf, creating a buzzing flight illusion.
 NARRATION: Fan Pursuit: Male dancer pursues the female across the floor using rhythmic fan movements.
-NARRATION: Drill: Execute dynamic gamelan kebyar tempo transitions in sync.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -281,9 +264,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff upper body posture or static arm positions, as continuous swaying ('oleg') and fluid wing motion are vital.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the upper-body 'oleg' torso swaying and arm scarf movements while seated securely on a chair. · For children: Play the 'Bumblebee Garden' game where one child flutters scarf wings while another plays the fan-bearing pursuer.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the upper-body 'oleg' torso swaying and arm scarf movements while seated securely on a chair. · For children: Play the 'Bumblebee Garden' game where one child flutters scarf wings while another plays the fan-bearing pursuer. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -293,7 +274,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform the full duet pursuit narrative with partner coordination..
+NARRATION: You can now: the dancing it fully of Oleg.
 NARRATION: Evolved from 1920s gamelan gong kebyar dance developments (kebyar duduk) and 1950s cross-cultural dialogue between Balinese masters and Western presenters.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

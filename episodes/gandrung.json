@@ -2,7 +2,7 @@
  "slug": "gandrung",
  "name": "Gandrung",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-23T03:53:28Z",
  "researched_at": "2026-11-03T18:00:21Z",
  "qc_score": 8.7,
  "status": "draft",
@@ -181,17 +181,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Start at the side of the stage.",
-     "Move to the center stage using hip thrusts.",
-     "Count it: 1-2-3-4-5-6-7-8 and tu-wa-ga-pat-ma-nam-ju-pan.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -213,16 +211,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn the basic movement and interaction.",
-   "level": "Beginner",
+   "goal": "the first steps of Gandrung",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn the basic movement and interaction..",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Chapter 1 — First steps. Today: the first steps of Gandrung.",
+      "Level: beginner. Difficulty of the dance overall: beginner.",
       "Your instructor: A local practitioner from Banyuwangi."
      ],
      "on_screen": [
@@ -265,33 +263,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Start at the side of the stage.",
-      "Step 2: Move to the center stage using hip thrusts.",
-      "Drill: Practice rhythmic hip movements."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8 and tu-wa-ga-pat-ma-nam-ju-pan",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Throw a shawl to an audience member to invite them to dance.",
-      "Drill: Practice the gesture of throwing a shawl."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8 and tu-wa-ga-pat-ma-nam-ju-pan",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -300,8 +297,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Learn to move from the side to the center of the space."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -315,14 +311,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform hip movements while seated. · For children: Use a scarf to invite friends to dance in a circle."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hip movements while seated.",
-      "For children: Use a scarf to invite friends to dance in a circle."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -347,7 +339,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn the basic movement and interaction..",
+      "You can now: the first steps of Gandrung.",
       "It is performed as a social dance at communal and social events such as circumcisions or weddings, and as a tourist attraction.",
       "Next: Chapter 2."
      ],
@@ -414,24 +406,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Start at the side of the stage.",
-      "Step 2: Move to the center stage using hip thrusts."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8 and tu-wa-ga-pat-ma-nam-ju-pan",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Throw a shawl to an audience member to invite them to dance.",
       "Shawl Invitation: The dancer throws her shawl to an audience member to bring him to the stage."
      ],
      "on_screen": [
@@ -463,14 +454,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform hip movements while seated. · For children: Use a scarf to invite friends to dance in a circle."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hip movements while seated.",
-      "For children: Use a scarf to invite friends to dance in a circle."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -561,17 +548,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Move to the center stage using hip thrusts.",
-      "Step 2: Throw a shawl to an audience member to invite them to dance."
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8 and tu-wa-ga-pat-ma-nam-ju-pan",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -609,14 +596,10 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform hip movements while seated. · For children: Use a scarf to invite friends to dance in a circle."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hip movements while seated.",
-      "For children: Use a scarf to invite friends to dance in a circle."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -869,6 +852,7 @@
   "licensed reference footage",
   "notable figures",
   "lineage",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -878,6 +862,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "248f992f115d12c7781e83b437db5d1bb44edd7afeaca9a40f7b0df6e03816dc",
+ "input_fingerprint": "426681c3d40cf023503ed0cddf99fb461479ba2309a706e4eee434ec7c15ac8d",
  "hero_checked": "pass"
 }

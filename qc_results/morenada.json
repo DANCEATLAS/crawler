@@ -1,6 +1,6 @@
 {
  "slug": "morenada",
- "qc_at": "2026-12-13T02:05:31Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['religious'] read=None"
+   "detail": "sacred=False cues=['religious'] read=open"
   }
  ],
  "judge": {
@@ -103,10 +103,10 @@
   "verdict": "publish",
   "notes": "Extremely well-researched, highly detailed, and fully verified profile of the Morenada."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
- "restriction": null,
+ "restriction": "open",
  "reasons": [
   "sections_filled",
   "judge_score=10.0"

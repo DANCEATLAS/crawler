@@ -2,7 +2,7 @@
  "slug": "nihon-buyo-japan",
  "name": "Nihon Buyo",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-12-15T07:26:05Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -183,17 +183,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Mai: static, ritualistic circling movements",
-     "Odori: dynamic, rhythmic footwork",
-     "Count it: none used.",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -215,16 +213,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Basic fan handling",
-   "level": "Beginner",
+   "goal": "the first steps of Nihon Buyo",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Basic fan handling.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Nihon Buyo.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A practitioner from one of the five major schools"
      ],
      "on_screen": [
@@ -267,33 +265,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Mai: static, ritualistic circling movements",
-      "Step 2: Odori: dynamic, rhythmic footwork",
-      "Drill: Opening and closing the fan"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "none used",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Furi: figurative gestures representing daily actions",
-      "Drill: Using the fan to gesture"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "none used",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -302,8 +299,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Simple walking with a fan"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,14 +317,10 @@
       "Teachers of this dance warn against: ハイヒールになる (becoming like a high heel)"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on upper body gestures using the fan while seated on a chair.",
-      "For children: Fan-handling games focusing on mimicry of daily actions."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -350,7 +342,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Basic fan handling.",
+      "You can now: the first steps of Nihon Buyo.",
       "Plays cover legends, historical events, and Edo-period customs.",
       "Next: Chapter 2."
      ],
@@ -417,24 +409,23 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Mai: static, ritualistic circling movements",
-      "Step 2: Odori: dynamic, rhythmic footwork"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "none used",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Furi: figurative gestures representing daily actions",
       "Ningyō-buri: A style of acting imitating the movements of puppets"
      ],
      "on_screen": [
@@ -470,14 +461,10 @@
       "Teachers of this dance warn against: ハイヒールになる (becoming like a high heel)"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on upper body gestures using the fan while seated on a chair.",
-      "For children: Fan-handling games focusing on mimicry of daily actions."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -566,17 +553,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Odori: dynamic, rhythmic footwork",
-      "Step 2: Furi: figurative gestures representing daily actions"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "none used",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -618,14 +605,10 @@
       "Teachers of this dance warn against: ハイヒールになる (becoming like a high heel)"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on upper body gestures using the fan while seated on a chair.",
-      "For children: Fan-handling games focusing on mimicry of daily actions."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -943,7 +926,8 @@
  "gaps": [
   "tempo (bpm)",
   "meter",
-  "a verified recording to listen to"
+  "a verified recording to listen to",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Nihon-buy%C5%8D",
@@ -954,6 +938,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "71aa80ae062f5e588e86135ba7e90bea9b39bc4d150f3d3cf6bd306ff3f360ee",
+ "input_fingerprint": "fb979813fe7fe17d49202b5f657ea03c685a8beee0741f079221012fdaed3f60",
  "hero_checked": "pass"
 }

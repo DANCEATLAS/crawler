@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "didong",
  "name": "Didong",
- "state": "teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -141,15 +141,29 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-30T23:53:24Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "-ZMzeABH4EM",
+    "title": "Orang japan,belajar(DIDONG.)seni gayo.",
+    "channel": "DEGAYO REGGAE",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "ZW4viijfh70",
+    "title": "Failllllll!!! Belajar Didong",
+    "channel": "Sahid Ungels",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "saman"
   ]
@@ -164,6 +178,17 @@
    "notable_figures": "The performers and poets are known as 'ceh-ceh didong'.",
    "regional_variants": "not described in sources",
    "lineage": "not described in sources"
+  },
+  "teaching": {
+   "basic_steps": [
+    "Sitting cross-legged while maintaining rhythmic upper body movement.",
+    "Standing while stomping feet to a rhythmic count.",
+    "Clapping hands in various patterns to accompany vocal poetry.",
+    "Striking percussion objects such as drums, pillows, or pots."
+   ],
+   "rhythm": "not described in sources",
+   "formation": "Groups of approximately fifteen men.",
+   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -303,6 +328,19 @@
    "reference_recordings": [],
    "sound_description": "A combination of melodious vocal poetry in the Gayo language accompanied by the percussive sounds of drums, pillows, pots, and rhythmic hand clapping."
   },
+  "movement_profile": {
+   "posture": "Sitting cross-legged or standing.",
+   "footwork": "Stomping feet.",
+   "arms_and_hands": "Clapping hands in various ways.",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Group performance, usually fifteen men.",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "not described in sources",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The Rhythmic Poetry of the Gayo People",
    "logline": "Discover how fifteen men use their voices and everyday objects to turn poetry into a powerful social mirror.",
@@ -314,11 +352,13 @@
     "Analysis of the social and religious themes in the poetry.",
     "The collective synchronization of the group."
    ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Cross-legged performers",
     "Rhythmic hand clapping",
     "Percussive striking of pots and pillows"
    ],
+   "instructor_persona": "A Gayo cultural practitioner or researcher.",
    "music_cue": "Melodious Gayo vocal poetry with percussive accompaniment."
   },
   "connections": [
@@ -331,17 +371,41 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
   "researched_at": "2026-11-17T20:28:26Z",
   "qc_score": 9.3
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
-  "of": 6,
+  "have": 12,
+  "of": 15,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
+   },
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
@@ -350,16 +414,237 @@
    "study_video": "lesson"
   }
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "-ZMzeABH4EM",
+   "url": "https://www.youtube.com/watch?v=-ZMzeABH4EM",
+   "title": "Orang japan,belajar(DIDONG.)seni gayo.",
+   "channel": "DEGAYO REGGAE",
+   "analysed_on": "2026-11-25",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "the teacher does not use a formal counting scheme, instead r",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the lesson on Didong."
+    },
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the hand clapping and sitting posture."
+    },
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "follow_along",
+     "note": "The student practices the clapping pattern while the teacher guides him."
+    },
+    {
+     "t": "1:03",
+     "seconds": 63,
+     "segment": "music_practice",
+     "note": "The teacher and student perform the clapping pattern while singing."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Didong clapping pattern",
+     "description": "A rhythmic clapping pattern performed while sitting."
+    }
+   ],
+   "cues": [
+    "kamu juga ikuti seperti ini",
+    "duduknya kaki seperti ini",
+    "seperti ini caranya tepukan tangannya",
+    "kamu tetap seperti itu tepukannya"
+   ],
+   "teacher_style": "The teacher uses a direct, hands-on approach, demonstrating the movements while the student mimics them. He provides immediate feedback and encouragement to ensure the student understands the rhythm and technique.",
+   "distinctive_method": "The teacher uses a call-and-response style of teaching, where he demonstrates a movement and the student immediately repeats it, often while singing.",
+   "what_works": [
+    "The teacher demonstrates the movement clearly and slowly.",
+    "The teacher provides immediate feedback to the student."
+   ],
+   "what_hinders": [
+    "The lack of a formal counting scheme might make it difficult for some learners to follow the rhythm."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the hand clapping and sitting posture to the student.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 12,
+     "end_s": 20,
+     "topic": "movement",
+     "observation": "The student attempts to mimic the teacher's clapping pattern.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "ZW4viijfh70",
+   "url": "https://www.youtube.com/watch?v=ZW4viijfh70",
+   "title": "Failllllll!!! Belajar Didong",
+   "channel": "Sahid Ungels",
+   "analysed_on": "2026-11-26",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Students sit in a circle outdoors in school uniforms, practicing rhythmic hand claps and vocalizations."
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "slow_practice",
+     "note": "Group practices chanting and synchronized hand gestures in a circle."
+    },
+    {
+     "t": "1:00",
+     "seconds": 60,
+     "segment": "music_practice",
+     "note": "Group continues practicing vocal chants with rhythmic clapping."
+    },
+    {
+     "t": "2:00",
+     "seconds": 120,
+     "segment": "other",
+     "note": "Students continue group vocal and hand practice, occasionally breaking into laughter and restarting."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Didong rhythmic clapping and chanting",
+     "counts": "1-2-3-4",
+     "description": "Seated rhythmic vocalization and synchronized hand claps in a circle."
+    }
+   ],
+   "cues": [
+    "Satu",
+    "Dua",
+    "Tiga",
+    "Empat"
+   ],
+   "teacher_style": "The instructor guides a group of students sitting in a circle in an outdoor courtyard while practicing traditional rhythmic chants and hand movements. The teaching style is informal and collaborative, with students laughing, correcting each other, and coordinating timing together.",
+   "distinctive_method": "Group circle practice where participants sit on the ground outdoors, combining vocal chants and hand percussion without a raised instructor.",
+   "what_works": [
+    "Sitting in a circle allows all participants to see and hear each other clearly."
+   ],
+   "what_hinders": [
+    "Background noise and student chatter make it difficult to hear specific instructions."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Students sitting in a circle clapping hands rhythmically together.",
+     "viewpoint": "front",
+     "cannot_infer": "exact teacher-student hierarchy",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 30,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "Participants extending hands forward and clapping in rhythm while chanting.",
+     "viewpoint": "front",
+     "cannot_infer": "full body stance",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "GEmUbMrMbqY",
+   "url": "https://www.youtube.com/watch?v=GEmUbMrMbqY",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "A television studio stage with a large screen in the background, during a performance competition.",
+    "dancers": "A group of about 15 men, all dressed in matching traditional attire.",
+    "formation_and_space": "The dancers are seated in a large semi-circle on the stage floor, facing the audience.",
+    "posture": "The dancers are seated cross-legged on the floor, with their torsos upright.",
+    "footwork": "The dancers do not use footwork as they are seated throughout the performance.",
+    "arms_and_hands": "The dancers use their hands to clap in rhythmic patterns, sometimes raising their arms above their heads or moving them in unison.",
+    "hips_and_torso": "The dancers move their torsos and shoulders in time with the rhythm, sometimes swaying or leaning forward and backward.",
+    "partnering": "There is no physical contact between the dancers; they perform as a synchronized group.",
+    "levels_jumps_turns": "The dancers remain seated on the floor throughout the performance, so there are no jumps or turns.",
+    "costume_and_props": "The dancers wear matching traditional Gayo attire, including patterned shirts, trousers, and headgear. They do not use any props.",
+    "cannot_infer": "The video is a low-resolution recording of a television broadcast, which may obscure some of the finer details of the dancers' movements.",
+    "music_heard": {
+     "instruments": [
+      "clapping",
+      "vocal percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "varied",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 13,
+      "end_s": 22,
+      "what": "The dancers raise their arms in unison while seated, creating a rhythmic visual effect."
+     },
+     {
+      "start_s": 114,
+      "end_s": 120,
+      "what": "The dancers perform a synchronized clapping pattern while seated."
+     },
+     {
+      "start_s": 151,
+      "end_s": 155,
+      "what": "The dancers raise their arms and clap in a rhythmic sequence."
+     },
+     {
+      "start_s": 212,
+      "end_s": 216,
+      "what": "The dancers perform a synchronized hand movement while seated."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 9,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 10,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/didong.json"
  },
- "fingerprint": "5720e4252212c57d",
- "updated": "2026-12-22"
+ "fingerprint": "59393396a75008b9",
+ "updated": "2026-12-23"
 }

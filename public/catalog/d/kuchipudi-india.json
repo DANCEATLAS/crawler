@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kuchipudi-india",
  "name": "Kuchipudi",
- "state": "story_ready_teaching_withheld",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -147,9 +147,7 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -158,6 +156,29 @@
     "named"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "ZNkSd8Q8S9o",
+    "title": "How to Learn Kuchipudi Dance in Correct Way Step by Step | Complete Guidelines to Learn Kuchipudi||",
+    "channel": "Learn Kuchipudi Dance with Chakri",
+    "level": "general",
+    "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "X5to1XYHrxk",
+    "title": "Kuchipudi Adavu||Kuchipudi First Half Adavus 1-27||Kuchipudi||Kuchipudi Basic Steps||",
+    "channel": "Sreya n Swetha Vlogs",
+    "level": "general",
+    "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "4nI935oX7oo",
+    "title": "Kuchipudi dance steps | Step 1 Tutorial | Learn Kuchipudi with Abhinaya",
+    "channel": "Abhinaya Kosuru",
+    "level": "general",
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "bharatanatyam",
    "yakshagana",
@@ -176,6 +197,18 @@
    "notable_figures": "Key figures include Siddhendra Yogi, Tirtha Narayanayati, Vedantam Lakshminarayana Sastri, Vempati Venkatanarayana Sastri, Chinta Venkataramayya, Vempati Chinna Satyam, Indrani Rahman, Yamini Krishnamurthi, and Vedantam Satyanarayana Sharma.",
    "regional_variants": "Related regional dance-drama traditions include Bhagavata Mela in Thanjavur (Tamil Nadu) and Yakshagana in Karnataka, which share Carnatic musical foundations but differ in costumes, structure, and local styles.",
    "lineage": "Derived from ancient temple and traveling bardic dance-dramas of Andhra Pradesh, linked structurally to the Natya Shastra, and sharing stylistic similarities with Bharatanatyam."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Ardhamandali half-sitting posture setup",
+    "Chaukam basic stepping pattern",
+    "Katteranatu footwork unit",
+    "Kuppi Adugu movement",
+    "Tarangam brass plate balance progression"
+   ],
+   "rhythm": "Carnatic rhythmic cycles (talas) accompanied by mridangam and vocal solfa syllables (jatis).",
+   "formation": "Solo performance, duos, or group theatrical formations on stage.",
+   "level_notes": "Formal training typically requires extensive rigorous practice over several years, progressing from pure rhythm drills to expressive mime and balancing feats."
   },
   "claims": [
    {
@@ -343,6 +376,24 @@
    "reference_recordings": [],
    "sound_description": "Vibrant Carnatic vocal melodies in Telugu supported by resonant mridangam drumbeats, soaring flute notes, plucked strings of the veena and tambura, and crisp rhythmic cueing."
   },
+  "movement_profile": {
+   "posture": "Ardhamandali (aramadi), a half-sitting partial squat with knees flexed outward.",
+   "footwork": "Dynamic adavus including Chaukam, Katteranatu, Kuppi Adugu, Ontaduvu, Jaraduvu, and Pakkanatu.",
+   "arms_and_hands": "Intricate hand gestures (mudras) combined with expressive arm lines to convey narrative meaning.",
+   "hips_and_torso": "Supple, flexible torso movements with fluid upper-body flexibility distinguishing it from more geometric styles.",
+   "formation_and_space": "Expansive stage movements with dynamic spatial patterns ranging from solo positioning to large theatrical ensembles.",
+   "partnering": "Solo, duo, or ensemble character interactions based on dramatic roles.",
+   "tempo_feel": "Shifts dynamically from fast, brilliant pure rhythm (nritta) to slow, lyrical expressive mime (nritya).",
+   "signature_moves": [
+    {
+     "name": "Tarangam",
+     "description": "Dancing while balancing atop the raised rim of a brass plate, often while carrying a pot of water on the head."
+    }
+   ],
+   "levels_and_jumps": "Utilizes floor levels, half-squats, and upright standing postures with agile turns and footwork strikes.",
+   "difficulty": "advanced",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "Dancing on the Edge: The Fiery Art of Kuchipudi",
    "logline": "Discover how a 17th-century village drama of rapid footwork, copper plates, and divine storytelling conquered global stages.",
@@ -353,12 +404,39 @@
     "The Carnatic musical ensemble and Telugu vocal poetry.",
     "Mastering the intricate adavus and the iconic Tarangam brass plate balancing act."
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the foundational posture and basic footwork.",
+     "drills": [
+      "Hold the ardhamandali half-squat stance",
+      "Practice basic rhythm steps (Chaukam)"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Integrate hand gestures and expressive facial mime.",
+     "drills": [
+      "Execute basic mudras with eye movements",
+      "Perform a short daru character introduction sequence"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Execute balancing feats and complex rhythm patterns.",
+     "drills": [
+      "Step securely onto a brass plate balance setup",
+      "Combine plate footwork with sustained upper body fluidity"
+     ]
+    }
+   ],
    "visual_motifs": [
     "Brilliant silk costumes with single-pleat front fans",
     "Dancers balancing on gleaming brass plates",
     "Intricate hand mudras and expressive facial glances",
     "Traditional Carnatic ensemble with mridangam and flute"
    ],
+   "instructor_persona": "A rigorous, expressive classical master focused on precision, rhythm, and storytelling depth.",
    "music_cue": "A brisk Carnatic instrumental opening featuring crisp mridangam beats and a bright flute melody."
   },
   "connections": [
@@ -381,6 +459,31 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated upper-body mudra and facial expression practice performed in a stable chair.",
+    "standing_version": "Supported standing practice using a barre or stable surface, omitting deep squats and plate balancing.",
+    "tempo_and_range": "Reduced tempo and shortened range of motion focusing on gentle arm and hand coordination.",
+    "counts": "Simplified 4-count or 8-count slow pacing.",
+    "avoid": [
+     "balance",
+     "knees",
+     "spine",
+     "jumps"
+    ]
+   },
+   "children": {
+    "game_version": "A rhythm-clapping and storytelling gesture game mimicking character introductions.",
+    "duration_minutes": "15",
+    "counts": "Basic 4-count rhythm patterns.",
+    "avoid": [
+     "balance",
+     "knees",
+     "deep squats"
+    ]
+   },
+   "derived": true
+  },
   "footage": [
    {
     "title": "File:Kuchipudi Revisited.webm",
@@ -448,25 +551,503 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 15,
+  "of": 15,
   "via": {
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "4nI935oX7oo",
+   "url": "https://www.youtube.com/watch?v=4nI935oX7oo",
+   "title": "Kuchipudi dance steps | Step 1 Tutorial | Learn Kuchipudi with Abhinaya",
+   "channel": "Abhinaya Kosuru",
+   "analysed_on": "2026-12-03",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Greeting and introduction to the first step in Kuchipudi dance."
+    },
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "breakdown",
+     "note": "Explaining footwork and half-seated posture."
+    },
+    {
+     "t": "0:22",
+     "seconds": 22,
+     "segment": "slow_practice",
+     "note": "Practicing footwork at three different speeds with counts."
+    },
+    {
+     "t": "1:10",
+     "seconds": 70,
+     "segment": "breakdown",
+     "note": "Explaining hand movements (hastas) and coordination."
+    },
+    {
+     "t": "1:35",
+     "seconds": 95,
+     "segment": "music_practice",
+     "note": "Combining hands and feet with traditional syllables."
+    }
+   ],
+   "steps": [
+    {
+     "name": "First Step Footwork",
+     "counts": "1 to 8",
+     "description": "Alternating foot taps with a half-seated posture and straight back."
+    }
+   ],
+   "cues": [
+    "Take a half-seated posture",
+    "Keep your back straight",
+    "Point your toe tip"
+   ],
+   "common_mistakes": [
+    "Standing and lifting instead of maintaining the half-seated posture"
+   ],
+   "teacher_style": "The teacher explains steps methodically with demonstrations at multiple speeds and detailed posture correction. She breaks down footwork, hand gestures, and body coordination step-by-step.",
+   "distinctive_method": "Progressive speed breakdown from slow to fast with separate focus on toe pointing.",
+   "what_works": [
+    "Clear progression through three different speeds",
+    "Isolating footwork before adding hand movements"
+   ],
+   "evidence": [
+    {
+     "start_s": 5,
+     "end_s": 12,
+     "topic": "movement",
+     "observation": "Teacher demonstrates half-seated posture and alternating foot taps.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 27,
+     "end_s": 42,
+     "topic": "teaching",
+     "observation": "Teacher counts aloud from 1 to 8 while demonstrating slow speed footwork.",
+     "viewpoint": "front",
+     "cannot_infer": "audio sync precision",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "X5to1XYHrxk",
+   "url": "https://www.youtube.com/watch?v=X5to1XYHrxk",
+   "title": "Kuchipudi Adavu||Kuchipudi First Half Adavus 1-27||Kuchipudi||Kuchipudi Basic Steps||",
+   "channel": "Sreya n Swetha Vlogs",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "en",
+   "counting_scheme": "taka tina tam taka tina tam taka tina tam tatai tei hi tatta",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title card showing Kuchipudi Adavu first half 1-27"
+    },
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "follow_along",
+     "note": "Demonstration of Adavu 1"
+    },
+    {
+     "t": "0:34",
+     "seconds": 34,
+     "segment": "follow_along",
+     "note": "Demonstration of Adavu 2"
+    },
+    {
+     "t": "1:04",
+     "seconds": 64,
+     "segment": "follow_along",
+     "note": "Demonstration of Adavu 3"
+    },
+    {
+     "t": "1:36",
+     "seconds": 96,
+     "segment": "follow_along",
+     "note": "Demonstration of Adavu 4"
+    },
+    {
+     "t": "2:03",
+     "seconds": 123,
+     "segment": "follow_along",
+     "note": "Demonstration of Adavu 5"
+    },
+    {
+     "t": "2:31",
+     "seconds": 151,
+     "segment": "follow_along",
+     "note": "Demonstration of Adavu 6"
+    },
+    {
+     "t": "2:59",
+     "seconds": 179,
+     "segment": "follow_along",
+     "note": "Demonstration of Adavu 7"
+    },
+    {
+     "t": "3:26",
+     "seconds": 206,
+     "segment": "follow_along",
+     "note": "Demonstration of Adavu 8"
+    },
+    {
+     "t": "3:55",
+     "seconds": 235,
+     "segment": "follow_along",
+     "note": "Demonstration of Adavu 9"
+    },
+    {
+     "t": "4:23",
+     "seconds": 263,
+     "segment": "follow_along",
+     "note": "Demonstration of Adavu 10"
+    },
+    {
+     "t": "4:51",
+     "seconds": 291,
+     "segment": "follow_along",
+     "note": "Demonstration of Adavu 11"
+    },
+    {
+     "t": "5:19",
+     "seconds": 319,
+     "segment": "follow_along",
+     "note": "Demonstration of Adavu 12"
+    },
+    {
+     "t": "5:47",
+     "seconds": 347,
+     "segment": "follow_along",
+     "note": "Demonstration of Adavu 13"
+    },
+    {
+     "t": "6:17",
+     "seconds": 377,
+     "segment": "follow_along",
+     "note": "Demonstration of Adavu 14"
+    },
+    {
+     "t": "6:45",
+     "seconds": 405,
+     "segment": "follow_along",
+     "note": "Demonstration of Adavu 15"
+    },
+    {
+     "t": "7:13",
+     "seconds": 433,
+     "segment": "follow_along",
+     "note": "Demonstration of Adavu 16"
+    },
+    {
+     "t": "7:41",
+     "seconds": 461,
+     "segment": "follow_along",
+     "note": "Demonstration of Adavu 17"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Adavu-1",
+     "counts": "taka tina tam",
+     "description": "First basic adavu performed in ardhamandali position with footwork and hand gestures."
+    },
+    {
+     "name": "Adavu-2",
+     "counts": "taka tina tam",
+     "description": "Second basic adavu featuring side arm and leg movements."
+    },
+    {
+     "name": "Adavu-3",
+     "counts": "taka tina tam",
+     "description": "Third basic adavu involving side extensions."
+    },
+    {
+     "name": "Adavu-4",
+     "counts": "taka tina tam",
+     "description": "Fourth basic adavu."
+    },
+    {
+     "name": "Adavu-5",
+     "counts": "taka tina tam",
+     "description": "Fifth basic adavu with overhead arm positions."
+    },
+    {
+     "name": "Adavu-6",
+     "counts": "taka tina tam",
+     "description": "Sixth basic adavu."
+    },
+    {
+     "name": "Adavu-7",
+     "counts": "taka tina tam",
+     "description": "Seventh basic adavu."
+    },
+    {
+     "name": "Adavu-8",
+     "counts": "taka tina tam",
+     "description": "Eighth basic adavu."
+    },
+    {
+     "name": "Adavu-9",
+     "counts": "taka tina tam",
+     "description": "Ninth basic adavu."
+    },
+    {
+     "name": "Adavu-10",
+     "counts": "taka tina tam",
+     "description": "Tenth basic adavu."
+    },
+    {
+     "name": "Adavu-11",
+     "counts": "taka tina tam",
+     "description": "Eleventh basic adavu."
+    },
+    {
+     "name": "Adavu-12",
+     "counts": "taka tina tam",
+     "description": "Twelfth basic adavu."
+    }
+   ],
+   "cues": [
+    "taka tina tam",
+    "tatta tam tei hi"
+   ],
+   "teacher_style": "The instructor performs Kuchipudi basic adavus sequentially while vocalizing the rhythm and rhythmic syllables (nattuvangam). There is no verbal explanation or spoken instruction during the demonstration.",
+   "distinctive_method": "A silent demonstration format where the practitioner relies entirely on vocalized nattuvangam syllables to guide the execution of a numbered sequence of 27 adavus.",
+   "what_works": [
+    "Clear title cards for each step number",
+    "Consistent vocal rhythm accompaniment"
+   ],
+   "what_hinders": [
+    "No verbal breakdown or instruction",
+    "No alternate angles shown"
+   ],
+   "evidence": [
+    {
+     "start_s": 6,
+     "end_s": 34,
+     "topic": "movement",
+     "observation": "Performer demonstrates Adavu-1 in half-sitting posture with mudras while chanting syllables.",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "exact weight distribution on feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 35,
+     "end_s": 104,
+     "topic": "movement",
+     "observation": "Performer transitions through Adavu-2 and Adavu-3 with arm extensions and foot taps.",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "exact muscle engagement in legs",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 105,
+     "end_s": 203,
+     "topic": "movement",
+     "observation": "Performer executes Adavu-4 featuring continuous rhythmic stamping.",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "audible pitch of ankle bells relative to voice",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 204,
+     "end_s": 326,
+     "topic": "movement",
+     "observation": "Performer demonstrates Adavu-5, 6, and 7 with varied arm placements.",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "precise balance mechanics",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 327,
+     "end_s": 423,
+     "topic": "movement",
+     "observation": "Performer executes Adavu-8 and Adavu-9 with rhythmic foot striking.",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "floor grip of footwear",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "ZNkSd8Q8S9o",
+   "url": "https://www.youtube.com/watch?v=ZNkSd8Q8S9o",
+   "title": "How to Learn Kuchipudi Dance in Correct Way Step by Step | Complete Guidelines to Learn Kuchipudi||",
+   "channel": "Learn Kuchipudi Dance with Chakri",
+   "analysed_on": "2026-11-24",
+   "level": "beginner",
+   "language": "Telugu",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to learning Kuchipudi dance correctly"
+    },
+    {
+     "t": "1:28",
+     "seconds": 88,
+     "segment": "context",
+     "note": "Stage 1: Basics overview"
+    },
+    {
+     "t": "2:32",
+     "seconds": 152,
+     "segment": "context",
+     "note": "Stage 2: Basic steps overview including Aramandi"
+    },
+    {
+     "t": "2:59",
+     "seconds": 179,
+     "segment": "context",
+     "note": "Stage 3: Steps and Adhavulu"
+    },
+    {
+     "t": "3:29",
+     "seconds": 209,
+     "segment": "context",
+     "note": "Stage 4: Jathis"
+    },
+    {
+     "t": "4:13",
+     "seconds": 253,
+     "segment": "context",
+     "note": "Stage 5: Dance items and songs"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Namaskaram",
+     "description": "Greeting/salutation performed before and after dance practice"
+    },
+    {
+     "name": "Aramandi",
+     "description": "Half-sitting posture forming the base of Kuchipudi dance"
+    }
+   ],
+   "images": [
+    "Basics are like alphabets",
+    "Steps are like words",
+    "Jathis are like sentences",
+    "Dance items are like paragraphs"
+   ],
+   "teacher_style": "The teacher outlines a structured, step-by-step curriculum for learning Kuchipudi dance from beginner to advanced stages. The instruction uses analogies of learning language components to explain dance progression.",
+   "distinctive_method": "Explains dance curriculum progression using an explicit analogy to language acquisition (alphabet -> words -> sentences -> paragraphs).",
+   "what_works": [
+    "Breaks down the learning process into clear, sequential stages",
+    "Compares dance learning to language learning for intuitive understanding"
+   ],
+   "what_hinders": [
+    "The video provides conceptual guidance rather than active step-by-step tutorials"
+   ],
+   "evidence": [
+    {
+     "start_s": 50,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "Young children demonstrating basic Kuchipudi arm and leg positions indoors and outdoors",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact weight transfer or hand mudra accuracy",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "YbRX_cdTap8",
+   "url": "https://www.youtube.com/watch?v=YbRX_cdTap8",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "stage with dark background and blue/green floor lighting",
+    "dancers": "solo female dancer",
+    "formation_and_space": "soloist moving across the center stage area",
+    "posture": "upright torso with frequent half-sitting and deep knee bend postures, knees turned outward",
+    "footwork": "rhythmic stamping of feet corresponding to percussion beats, tapping with heels and toes, quick foot repositioning",
+    "arms_and_hands": "expressive hand gestures (mudras), arms held in graceful curves, extending outward and framing the body",
+    "hips_and_torso": "fluid torso movements with gentle bends and turns, upper body responding to hand and foot coordination",
+    "partnering": "none",
+    "levels_jumps_turns": "transitions between standing, half-squatting, and low floor levels; spinning turns and pivots",
+    "costume_and_props": "traditional cream and gold-accented saree-style dance costume, elaborate jewelry including necklaces, bangles, head ornament, ankle bells (ghungroo)",
+    "cannot_infer": "exact percussion instrument identification beyond general categories and subtle footwork articulation due to video lighting and resolution",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "strings",
+      "flute"
+     ],
+     "vocals": "solo and chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "compound"
+    },
+    "signature_moments": [
+     {
+      "start_s": 7,
+      "end_s": 14,
+      "what": "dancer executes rhythmic steps in a half-sitting posture with extended arms, transitioning into a deep squat while moving hands expressively"
+     },
+     {
+      "start_s": 44,
+      "end_s": 51,
+      "what": "dancer holds a crossed-leg stance with expressive hand mudras near the chest, spinning and shifting weight dynamically"
+     },
+     {
+      "start_s": 142,
+      "end_s": 150,
+      "what": "dancer performs rapid foot stamps while turning with arms raised in a graceful overhead curve"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
   "gaps": 2,
-  "runtime_min": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/kuchipudi-india.json"
  },
- "fingerprint": "765cf738af6581af",
- "updated": "2026-12-22"
+ "fingerprint": "d14f33261df993c0",
+ "updated": "2026-12-23"
 }

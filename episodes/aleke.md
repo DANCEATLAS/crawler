@@ -1,8 +1,8 @@
 # Aleke — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic Maroon youth leader who bridges traditional knowledge with modern style.
@@ -78,13 +78,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Step in time with the primary drum beat
-NARRATION: Engage in call-and-response vocalizing if part of the ensemble
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how the Maroon communities of Suriname turned ancient drum traditions into a high-speed modern dance revolution.
@@ -92,10 +89,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Find the pulse · 13 min
+## Chapter 1 · First steps — the first steps of Aleke · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Find the pulse.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Aleke.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An energetic Maroon youth leader who bridges traditional knowledge with modern style.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -116,26 +113,22 @@ ON SCREEN: Metronome at 84 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step in time with the primary drum beat
-NARRATION: Step 2: Engage in call-and-response vocalizing if part of the ensemble
-NARRATION: Drill: Clapping the basic 4/4 beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Maintain a rhythmic bounce in the knees to match the fast tempo
-NARRATION: Drill: Walking in place to a fast tempo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic knee bounce on every beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +136,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiffness; the dance requires fluid response to rapid percussion.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body rhythmic pulsing and hand clapping to the beat. · For children: A call-and-response game where children mimic the leader's movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body rhythmic pulsing and hand clapping to the beat. · For children: A call-and-response game where children mimic the leader's movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -155,17 +146,17 @@ ON SCREEN: Track: lesson_full at 120 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Find the pulse.
+NARRATION: You can now: the first steps of Aleke.
 NARRATION: Aleke is primarily a genre of entertainment and social expression.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Syncopation · 13 min
+## Chapter 2 · Building the dance — the building the dance of Aleke · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Syncopation.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Aleke.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: An energetic Maroon youth leader who bridges traditional knowledge with modern style.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -186,26 +177,22 @@ ON SCREEN: Metronome at 84 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step in time with the primary drum beat
-NARRATION: Step 2: Engage in call-and-response vocalizing if part of the ensemble
-NARRATION: Drill: Shifting weight on the off-beats
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Maintain a rhythmic bounce in the knees to match the fast tempo
-NARRATION: Drill: Coordinating torso pulses with drum accents
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic call-and-response vocalizing while moving
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -213,9 +200,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiffness; the dance requires fluid response to rapid percussion.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body rhythmic pulsing and hand clapping to the beat. · For children: A call-and-response game where children mimic the leader's movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body rhythmic pulsing and hand clapping to the beat. · For children: A call-and-response game where children mimic the leader's movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -225,7 +210,7 @@ ON SCREEN: Track: lesson_full at 120 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Syncopation.
+NARRATION: You can now: the building the dance of Aleke.
 NARRATION: The genre is associated with the Ndjuka (Aukan) people of eastern Suriname.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -256,12 +241,11 @@ ON SCREEN: Metronome at 84 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Engage in call-and-response vocalizing if part of the ensemble
-NARRATION: Step 2: Maintain a rhythmic bounce in the knees to match the fast tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
@@ -280,9 +264,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiffness; the dance requires fluid response to rapid percussion.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body rhythmic pulsing and hand clapping to the beat. · For children: A call-and-response game where children mimic the leader's movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body rhythmic pulsing and hand clapping to the beat. · For children: A call-and-response game where children mimic the leader's movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).

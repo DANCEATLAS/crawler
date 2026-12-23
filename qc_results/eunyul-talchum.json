@@ -1,6 +1,6 @@
 {
  "slug": "eunyul-talchum",
- "qc_at": "2026-11-13T18:16:13Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['monk']"
+   "detail": "sacred=False cues=['monk'] read=open"
   }
  ],
  "judge": {
@@ -106,9 +106,10 @@
   "verdict": "review",
   "notes": "The profile is well-researched but contains a structural error: it claims six acts exist but only lists five. Additionally, the classification as 'sandaenori' is contentious in dance history; it is safer to describe it as a regional Hwanghae-do mask dance. Teaching value is low due to lack of movement descriptions."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "judge_score=7.6",
   "doubts=2"

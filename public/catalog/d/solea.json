@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "solea",
  "name": "Soleá",
- "state": "story_ready_teaching_withheld",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ES"
@@ -107,9 +107,7 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -118,6 +116,15 @@
     "hd"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "LQcX7FgRvyM",
+    "title": "Flamenco Dance Solea Upper Body Technique",
+    "channel": "Rina Orellana Flamenco",
+    "level": "general",
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "bulerias",
    "alegras",
@@ -134,6 +141,16 @@
    "notable_figures": "Key figures include the singer María La Andonda, Merced La Serneta, Joaquín el de La Paula, and Enrique el Mellizo.",
    "regional_variants": "Styles are classified by geography: Triana (Seville), Cádiz, Jerez, Alcalá de Guadaíra, Utrera, and Córdoba. Each region possesses distinct melodic variations attributed to historical singers.",
    "lineage": "Related to the Bulerías, Alegrías, and other Cantiñas, which share the 12-beat compás structure."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Zapateado: Rhythmic heel-striking to mark the compás.",
+    "Braceo: Fluid, expressive arm and hand movements.",
+    "Desplante: A challenging, serious pose used to punctuate the dance."
+   ],
+   "rhythm": "12-beat compás with accents on 3, 6, 8, 10, 12.",
+   "formation": "Solo dancer.",
+   "level_notes": "Advanced: Requires high level of emotional maturity and rhythmic precision."
   },
   "claims": [
    {
@@ -223,6 +240,24 @@
    ],
    "sound_description": "A slow, heavy, and solemn sound characterized by a guitar in Phrygian mode and a voice that balances passion with restraint. The rhythm is a complex 12-beat cycle that feels both grounded and emotionally heavy."
   },
+  "movement_profile": {
+   "posture": "Grounded, serious, and upright.",
+   "footwork": "Zapateado (heel-striking) following the 12-beat compás.",
+   "arms_and_hands": "Fluid, expressive movements that frame the body.",
+   "hips_and_torso": "Active hip movement used to convey character and intensity.",
+   "formation_and_space": "Solo performance, stationary or moving within a small area.",
+   "partnering": "not described in sources",
+   "tempo_feel": "Slow and heavy.",
+   "signature_moves": [
+    {
+     "name": "Desplante",
+     "description": "A challenging, serious pose used to punctuate the dance."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "advanced",
+   "what_to_avoid": "Avoid superficial or overly festive movements; maintain emotional gravity."
+  },
   "episode_brief": {
    "title_hook": "The Mother of Flamenco: Finding Solitude in Soleá",
    "logline": "Discover the heavy, rhythmic heart of Andalusian dance through the Soleá.",
@@ -234,11 +269,38 @@
     "The arc of intensity: From preparation to the 'cante valiente'.",
     "Closing with a traditional remate."
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Understand the 12-beat rhythm.",
+     "drills": [
+      "Clapping the 12-beat cycle.",
+      "Walking to the compás."
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Integrate arm movements with basic footwork.",
+     "drills": [
+      "Coordinating braceo with slow steps.",
+      "Practicing the accent on beat 12."
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Expressing emotional gravity.",
+     "drills": [
+      "Performing a short sequence with a focus on 'desplante'.",
+      "Matching movement to the singer's phrasing."
+     ]
+    }
+   ],
    "visual_motifs": [
     "Close-up of hands in motion.",
     "The dancer's serious, focused expression.",
     "The guitarist's hands on the fretboard."
    ],
+   "instructor_persona": "A seasoned flamenco dancer with a focus on traditional technique.",
    "music_cue": "Soleá in E Phrygian mode."
   },
   "connections": [
@@ -256,6 +318,29 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated zapateado using heels and toes, focusing on arm movements.",
+    "standing_version": "Supported standing version with focus on braceo and rhythmic torso movement.",
+    "tempo_and_range": "Reduced tempo, limited range of motion.",
+    "counts": "Simplified 12-beat cycle.",
+    "avoid": [
+     "Balance-heavy movements",
+     "Knee strain",
+     "Jumps"
+    ]
+   },
+   "children": {
+    "game_version": "Rhythm game using clapping to learn the 12-beat compás.",
+    "duration_minutes": "3 minutes",
+    "counts": "Simplified 12-beat cycle.",
+    "avoid": [
+     "Complex footwork",
+     "Overly serious emotional requirements"
+    ]
+   },
+   "derived": true
+  },
   "footage": [
    {
     "title": "Anzonini del Puerto (S 131— S 133)",
@@ -283,24 +368,228 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 15,
+  "of": 15,
   "via": {
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "study_video": "lesson"
   }
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "LQcX7FgRvyM",
+   "url": "https://www.youtube.com/watch?v=LQcX7FgRvyM",
+   "title": "Flamenco Dance Solea Upper Body Technique",
+   "channel": "Rina Orellana Flamenco",
+   "analysed_on": "2026-12-16",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "12-1-2-3-4-5-6-7-8-9-10",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the class and emphasis on core engagement."
+    },
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "context",
+     "note": "Explanation of upper body mobility and expression in Soleá."
+    },
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "breakdown",
+     "note": "Breakdown of rib cage movement and upper body technique."
+    },
+    {
+     "t": "1:30",
+     "seconds": 90,
+     "segment": "slow_practice",
+     "note": "Slow practice of the upper body movements."
+    },
+    {
+     "t": "2:37",
+     "seconds": 157,
+     "segment": "breakdown",
+     "note": "Breakdown of the 'goddess' poses and arm movements."
+    },
+    {
+     "t": "4:27",
+     "seconds": 267,
+     "segment": "full_demo",
+     "note": "Demonstration of the full sequence with music."
+    },
+    {
+     "t": "6:45",
+     "seconds": 405,
+     "segment": "music_practice",
+     "note": "Practice of the sequence with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Rib cage lift",
+     "counts": "12-1-2-3",
+     "description": "Lifting the rib cage without lifting the shoulders."
+    },
+    {
+     "name": "Goddess pose",
+     "counts": "12-1-2-3",
+     "description": "A series of arm and body movements that emphasize the rib cage and hip movement."
+    }
+   ],
+   "cues": [
+    "Keep those shoulders down",
+    "Keep those abs pulled in",
+    "Make it count",
+    "Engage all the muscles"
+   ],
+   "images": [
+    "Pulling a bra strap in the front up",
+    "Pulling a bra strap in the back down",
+    "Dancing through syrup",
+    "Indian statues"
+   ],
+   "common_mistakes": [
+    "Lifting shoulders while breathing",
+    "Bending over while opening the rib cage"
+   ],
+   "safety": [
+    "If your body starts to hurt, especially your lower back, stop and work on stretching your back and engaging your abs."
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on body mechanics and emotional expression. She frequently emphasizes the importance of core engagement and proper posture to prevent injury.",
+   "distinctive_method": "The teacher uses the metaphor of 'dancing through syrup' to explain the resistance and engagement required in Soleá.",
+   "what_works": [
+    "Clear verbal explanations of body mechanics",
+    "Repetitive practice of movements",
+    "Focus on specific body parts"
+   ],
+   "what_hinders": [
+    "The complexity of the movements might be difficult for beginners"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of a mirror and explains the importance of core engagement.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 43,
+     "end_s": 53,
+     "topic": "movement",
+     "observation": "The teacher demonstrates how to lift the rib cage without lifting the shoulders.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 130,
+     "end_s": 140,
+     "topic": "movement",
+     "observation": "The teacher practices the rib cage lift with arm movements.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 237,
+     "end_s": 247,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'goddess' pose with arm movements.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 427,
+     "end_s": 437,
+     "topic": "teaching",
+     "observation": "The teacher explains the importance of being engaged in the body while dancing.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "8LqbyPf5hU8",
+   "url": "https://www.youtube.com/watch?v=8LqbyPf5hU8",
+   "analysed_on": "2026-11-18",
+   "observation": {
+    "setting": "A stage with a dark background, blue lighting, and a crescent moon prop, suggesting a theatrical or television studio performance.",
+    "dancers": "One female solo dancer.",
+    "formation_and_space": "The dancer performs in the center of the stage, moving within a limited area in front of the musicians.",
+    "posture": "The dancer maintains an upright, proud torso with a slight arch in the back, often keeping the head held high and the gaze intense.",
+    "footwork": "The dancer performs intricate, rhythmic percussive footwork (zapateado) that is synchronized with the music's beat, though the exact timing is difficult to discern due to the video's frame rate.",
+    "arms_and_hands": "The arms are expressive, often raised above the head or extended to the sides, with fluid, circular movements of the wrists and fingers (floreo).",
+    "hips_and_torso": "The torso is used for subtle, controlled movements, including slight leans and turns, while the hips remain relatively still.",
+    "partnering": "None; this is a solo performance.",
+    "levels_jumps_turns": "The dancer performs turns and maintains a grounded stance, with no jumps or floor work visible.",
+    "costume_and_props": "The dancer wears a long, black dress with large white polka dots and a ruffled skirt, with flowers in her hair.",
+    "cannot_infer": "The exact synchronization of the footwork with the music is difficult to determine due to the video's frame rate and potential audio-visual desynchronization.",
+    "music_heard": {
+     "instruments": [
+      "guitar",
+      "handclaps (palmas)"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "slow",
+     "meter_feel": "compas of 12 beats"
+    },
+    "signature_moments": [
+     {
+      "start_s": 1,
+      "end_s": 10,
+      "what": "The dancer stands still, listening to the music, before beginning with a slow, deliberate movement of the arms."
+     },
+     {
+      "start_s": 35,
+      "end_s": 45,
+      "what": "The dancer executes a series of turns while maintaining a graceful arm position."
+     },
+     {
+      "start_s": 109,
+      "end_s": 118,
+      "what": "The dancer performs a sequence of arm movements, raising them above her head and then slowly lowering them."
+     },
+     {
+      "start_s": 222,
+      "end_s": 230,
+      "what": "The dancer performs a section of rapid, rhythmic footwork."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
   "gaps": 3,
-  "runtime_min": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/solea.json"
  },
- "fingerprint": "48d5f3504c808dd1",
- "updated": "2026-12-22"
+ "fingerprint": "debfd99183a48fca",
+ "updated": "2026-12-23"
 }

@@ -1,6 +1,6 @@
 {
  "slug": "te-buki",
- "qc_at": "2026-11-24T22:11:08Z",
+ "qc_at": "2026-12-23T03:52:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['religious']"
+   "detail": "sacred=False cues=['religious'] read=None"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "The profile is well-researched and accurately cites Gerd Koch's ethnographic work. While the teaching section is sparse, this is due to a lack of available technical documentation, which the profile honestly acknowledges. It maintains a respectful tone and avoids exoticism."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": null,
  "reasons": [
   "insight_concrete",
   "judge_score=8.5"

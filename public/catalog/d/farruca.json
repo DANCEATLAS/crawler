@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "farruca",
  "name": "Farruca",
- "state": "teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ES"
@@ -92,17 +92,25 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "family"
-  },
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-17T20:55:27Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "n8-SMQYL2Ro",
+    "title": "La Farruca - Masterclass Escuela de Flamenco Manolete",
+    "channel": "Escuela Internacional de Flamenco Manolete",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
-   "garrotin"
+   "garrotin",
+   "rumba-flamenca"
   ]
  },
  "profile": {
@@ -115,6 +123,17 @@
    "notable_figures": "Faíco, Ramón Montoya, Carmen Amaya, Sara Baras, Antonio Gades, El Güito, Mario Maya, Manolete, Sabicas, Paco Peña.",
    "regional_variants": "not described in sources",
    "lineage": "Related to garrotín, tangos, and tientos due to shared binary meter and historical development in early 20th-century staged flamenco."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Upright, proud posture with contained arm movements.",
+    "Marking the compás with a strong, rhythmic step on the 1st, 3rd, 5th, and 7th beats.",
+    "Executing sharp, percussive zapateado (footwork) sequences.",
+    "Incorporating sudden, dramatic pauses to contrast with the footwork."
+   ],
+   "rhythm": "Binary 4/4 meter, counted as two measures of 4/4, with accents on 1, 3, 5, 7.",
+   "formation": "Typically a solo dance.",
+   "level_notes": "Intermediate to advanced due to the requirement for precise, high-speed footwork and dramatic control."
   },
   "claims": [
    {
@@ -176,6 +195,28 @@
    ],
    "sound_description": "A sober, minor-key sound dominated by the guitar, characterized by a steady, driving rhythmic pulse and sharp, percussive accents that emphasize the dancer's footwork."
   },
+  "movement_profile": {
+   "posture": "Upright, proud, and contained.",
+   "footwork": "Sharp zapateado with accents on 1, 3, 5, 7.",
+   "arms_and_hands": "Contained, controlled movements.",
+   "hips_and_torso": "Stable, supporting the upright posture.",
+   "formation_and_space": "Solo performance, utilizing stage space for dramatic entrances and exits.",
+   "partnering": "not described in sources",
+   "tempo_feel": "Controlled, rhythmic drive with sudden stops.",
+   "signature_moves": [
+    {
+     "name": "Zapateado",
+     "description": "Forceful, percussive footwork."
+    },
+    {
+     "name": "Llamada",
+     "description": "A signal or cadence used to cue transitions between sections."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid lack of rhythmic precision; maintain the sober, dramatic character."
+  },
   "episode_brief": {
    "title_hook": "The Sound of Silence in Flamenco",
    "logline": "Explore the austere power of the farruca, a dance defined by its sharp footwork and dramatic pauses.",
@@ -188,11 +229,38 @@
     "How female dancers transformed the form's gendered history.",
     "Final performance showcasing the dramatic contrast of the farruca."
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the 8-beat compás pulse.",
+     "drills": [
+      "Clapping the 1, 3, 5, 7 accents.",
+      "Walking in time to the pulse."
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute basic zapateado.",
+     "drills": [
+      "Practicing heel strikes on the beat.",
+      "Combining footwork with a static, proud posture."
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Integrate dramatic pauses.",
+     "drills": [
+      "Stopping abruptly on the final beat of a phrase.",
+      "Transitioning from fast footwork to a held pose."
+     ]
+    }
+   ],
    "visual_motifs": [
     "Close-up of feet striking the floor.",
     "The silhouette of a dancer in a dramatic pause.",
     "Guitarist's hands on the fretboard."
    ],
+   "instructor_persona": "A professional flamenco dancer with a focus on stage presence and rhythmic precision.",
    "music_cue": "A minor guitar falseta with a steady, driving rhythm."
   },
   "connections": [
@@ -210,13 +278,35 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the arm movements and rhythmic clapping while seated.",
+    "standing_version": "Focus on rhythmic marking without high-impact footwork.",
+    "tempo_and_range": "Reduced tempo to ensure stability.",
+    "counts": "Use the standard 8-count pulse.",
+    "avoid": [
+     "High-impact jumps",
+     "Rapid turns",
+     "Complex footwork"
+    ]
+   },
+   "children": {
+    "game_version": "A rhythm game focusing on the 'stop and go' nature of the dance.",
+    "duration_minutes": "3",
+    "counts": "Simplified 4-count pulse.",
+    "avoid": [
+     "Complex zapateado technique"
+    ]
+   },
+   "derived": true
+  },
   "researched_at": "2026-11-15T17:28:36Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
-  "of": 6,
+  "have": 14,
+  "of": 15,
   "missing": [
    {
     "key": "picture",
@@ -227,16 +317,166 @@
    "study_video": "lesson"
   }
  },
- "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "lessons": [
+  {
+   "youtube_id": "n8-SMQYL2Ro",
+   "url": "https://www.youtube.com/watch?v=n8-SMQYL2Ro",
+   "title": "La Farruca - Masterclass Escuela de Flamenco Manolete",
+   "channel": "Escuela Internacional de Flamenco Manolete",
+   "analysed_on": "2026-11-20",
+   "level": "mixed",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4 / y-tac-tac",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "follow_along",
+     "note": "Teacher and students practicing footwork together in studio"
+    },
+    {
+     "t": "0:11",
+     "seconds": 11,
+     "segment": "breakdown",
+     "note": "Teacher explaining the accent on the second beat"
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "music_practice",
+     "note": "Group dancing with clapping and guitar accompaniment"
+    },
+    {
+     "t": "1:25",
+     "seconds": 85,
+     "segment": "full_demo",
+     "note": "Solo demonstration by the teacher"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Farruca footwork sequence",
+     "counts": "1-2-3-4"
+    }
+   ],
+   "cues": [
+    "Y tac tac",
+    "El segundo"
+   ],
+   "teacher_style": "The teacher leads a group masterclass with energetic vocal counts and active demonstration at the front of the studio. She corrects rhythm and accents directly while students follow along.",
+   "distinctive_method": "Combining live guitar accompaniment and hand-clapping circle with the teacher dancing alongside students at full performance speed.",
+   "what_works": [
+    "Clear vocal counting and rhythmic clapping by instructor"
+   ],
+   "what_hinders": [
+    "Rapid pacing and multiple dancers in frame make individual foot placement hard to see"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 8,
+     "topic": "movement",
+     "observation": "Instructor and students performing rapid flamenco footwork on a studio stage facing forward",
+     "viewpoint": "front view, unmirrored",
+     "cannot_infer": "exact weight distribution due to fast movement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 11,
+     "end_s": 19,
+     "topic": "teaching",
+     "observation": "Instructor facing the class, giving verbal count and gesturing with her arm before moving",
+     "viewpoint": "front view, unmirrored",
+     "cannot_infer": "complete breakdown of footwork mechanics",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 28,
+     "end_s": 34,
+     "topic": "movement",
+     "observation": "Close-up of instructor's legs and shoes demonstrating fast tacandeo/heel work",
+     "viewpoint": "side view, unmirrored",
+     "cannot_infer": "full body posture and arm placement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 56,
+     "end_s": 62,
+     "topic": "movement",
+     "observation": "Group dancing in a circle with arms raised while people clap along on the sides",
+     "viewpoint": "angled view, unmirrored",
+     "cannot_infer": "individual instruction details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "3j5IRvgQAS8",
+   "url": "https://www.youtube.com/watch?v=3j5IRvgQAS8",
+   "analysed_on": "2026-11-17",
+   "observation": {
+    "setting": "stage in a theater performance with musicians accompanying",
+    "dancers": "one male solo dancer",
+    "formation_and_space": "soloist moving across the center stage",
+    "posture": "upright, chest lifted, strong and proud torso with slight arched back during turns",
+    "footwork": "fast and rhythmic zapateado (foot-stamping) synchronized with the guitar and percussion, hard-heeled shoes striking the floor",
+    "arms_and_hands": "expressive arm movements, hands circling gracefully (floreo), arms extending outward or raised high",
+    "hips_and_torso": "torso remains generally stable with dramatic turns and angled poses; hips move naturally with weight shifts",
+    "partnering": "none",
+    "levels_jumps_turns": "frequent fast spins, turns on one leg, sharp stops, and high leg extensions",
+    "costume_and_props": "fitted grey long-sleeve shirt, light grey trousers, and dark flamenco shoes",
+    "cannot_infer": "exact foot-striking details due to wide camera angle",
+    "music_heard": {
+     "instruments": [
+      "guitar",
+      "percussion",
+      "cajon"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "compas"
+    },
+    "signature_moments": [
+     {
+      "start_s": 25,
+      "end_s": 38,
+      "what": "a sharp turn followed by a high leg extension and dramatic arm placement"
+     },
+     {
+      "start_s": 122,
+      "end_s": 133,
+      "what": "rapid footwork culminating in a spinning leap on one leg"
+     },
+     {
+      "start_s": 203,
+      "end_s": 211,
+      "what": "a traveling turn with arms extended and pointed gesture"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
   "gaps": 4,
-  "runtime_min": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/farruca.json"
  },
- "fingerprint": "02c5e8ab0cdba388",
- "updated": "2026-12-22"
+ "fingerprint": "3dfb5b8551f3b4a5",
+ "updated": "2026-12-23"
 }

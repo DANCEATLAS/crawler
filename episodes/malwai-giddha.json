@@ -2,7 +2,7 @@
  "slug": "malwai-giddha",
  "name": "Malwai Giddha",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-23T03:53:29Z",
  "researched_at": "2026-11-26T19:11:52Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -187,17 +187,15 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Hold the instrument (Chimta or Kato) in the prescribed traditional manner",
-     "Recite the opening line of a Boli (couplet) while standing in the circle",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
@@ -219,16 +217,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Mastering the Kato",
-   "level": "1",
+   "goal": "the first steps of Malwai Giddha",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Mastering the Kato.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Chapter 1 — First steps. Today: the first steps of Malwai Giddha.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
       "Your instructor: A respected village elder with a sharp wit and a deep, resonant voice."
      ],
      "on_screen": [
@@ -272,34 +270,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Hold the instrument (Chimta or Kato) in the prescribed traditional manner",
-      "Step 2: Recite the opening line of a Boli (couplet) while standing in the circle",
-      "Drill: Holding the Kato stick vertically with a stable grip"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Step forward and strike the instrument in rhythm with the vocal delivery",
-      "Step 4: Execute a rhythmic clap or instrument strike as the group joins the chorus",
-      "Drill: Rhythmic pulling of the string to snap the squirrel head"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -308,8 +304,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Walking in a circle while maintaining a steady snap"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -325,14 +320,10 @@
       "Avoid playing the instruments out of sync with the Boliaan; do not neglect the traditional 'way to carry' the instrument."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Performers can remain seated in a circle, focusing entirely on the Boliaan recitation and the handheld instruments like the Tumbi or Kartara. · For children: A 'call and response' game where children take turns inventing funny rhymes (Boliaan) and the group responds with a clap."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Performers can remain seated in a circle, focusing entirely on the Boliaan recitation and the handheld instruments like the Tumbi or Kartara.",
-      "For children: A 'call and response' game where children take turns inventing funny rhymes (Boliaan) and the group responds with a clap."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -354,7 +345,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Mastering the Kato.",
+      "You can now: the first steps of Malwai Giddha.",
       "Malwai Giddha is a social dance used for celebration and the expression of folk wit.",
       "Next: Chapter 2."
      ],
@@ -369,16 +360,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Boliaan Delivery",
-   "level": "2",
+   "goal": "the building the dance of Malwai Giddha",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Boliaan Delivery.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Malwai Giddha.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
       "Your instructor: A respected village elder with a sharp wit and a deep, resonant voice."
      ],
      "on_screen": [
@@ -422,25 +413,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Return to the circle formation while maintaining the beat",
-      "Drill: Chanting a simple two-line folk verse"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Kato manipulation: Pulling the strings of the wooden Kato to make the squirrel figure 'dance' on the stick in time with the beat",
-      "Drill: Coordinating the final syllable of the verse with a loud instrument strike"
+      "Kato manipulation: Pulling the strings of the wooden Kato to make the squirrel figure 'dance' on the stick in time with the beat"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -457,8 +447,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Projecting the voice while moving toward the center of the circle"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -474,14 +463,10 @@
       "Avoid playing the instruments out of sync with the Boliaan; do not neglect the traditional 'way to carry' the instrument."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Performers can remain seated in a circle, focusing entirely on the Boliaan recitation and the handheld instruments like the Tumbi or Kartara. · For children: A 'call and response' game where children take turns inventing funny rhymes (Boliaan) and the group responds with a clap."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Performers can remain seated in a circle, focusing entirely on the Boliaan recitation and the handheld instruments like the Tumbi or Kartara.",
-      "For children: A 'call and response' game where children take turns inventing funny rhymes (Boliaan) and the group responds with a clap."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -503,7 +488,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Boliaan Delivery.",
+      "You can now: the building the dance of Malwai Giddha.",
       "The sources do not name specific individual historical figures, referring instead to the 'Babey' (old men) as the collective originators of the style.",
       "Next: Chapter 3."
      ],
@@ -518,16 +503,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Ensemble Playing",
-   "level": "3",
+   "goal": "the dancing it fully of Malwai Giddha",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Ensemble Playing.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Malwai Giddha.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
       "Your instructor: A respected village elder with a sharp wit and a deep, resonant voice."
      ],
      "on_screen": [
@@ -571,26 +556,24 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Execute a rhythmic clap or instrument strike as the group joins the chorus",
-      "Step 2: Return to the circle formation while maintaining the beat",
-      "Drill: Switching between the Tumbi and Chimta rhythms"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Kato manipulation: Pulling the strings of the wooden Kato to make the squirrel figure 'dance' on the stick in time with the beat",
-      "Drill: Responding to a lead dancer's Boli with the collective 'clack' of the Sapp"
+      "Kato manipulation: Pulling the strings of the wooden Kato to make the squirrel figure 'dance' on the stick in time with the beat"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -607,8 +590,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintaining the circle formation during high-tempo sections"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -624,14 +606,10 @@
       "Avoid playing the instruments out of sync with the Boliaan; do not neglect the traditional 'way to carry' the instrument."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Performers can remain seated in a circle, focusing entirely on the Boliaan recitation and the handheld instruments like the Tumbi or Kartara. · For children: A 'call and response' game where children take turns inventing funny rhymes (Boliaan) and the group responds with a clap."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Performers can remain seated in a circle, focusing entirely on the Boliaan recitation and the handheld instruments like the Tumbi or Kartara.",
-      "For children: A 'call and response' game where children take turns inventing funny rhymes (Boliaan) and the group responds with a clap."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -653,7 +631,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Ensemble Playing.",
+      "You can now: the dancing it fully of Malwai Giddha.",
       "Malwai Giddha is a male counterpart to the female Giddha, though it possesses a distinct instrumental and poetic character.",
       "You know the dance. Go and dance it with people."
      ],
@@ -804,7 +782,8 @@
   "meter",
   "a verified recording to listen to",
   "licensed images (3 needed)",
-  "licensed reference footage"
+  "licensed reference footage",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Malwai_Giddha",
@@ -813,6 +792,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "29e6e76ff57bfe63b293db0ef19e32e77d24a1152855183f9d15a20280176a1e",
+ "input_fingerprint": "d0d5bbf808ed0f7ea338777f69c1d4ecece73e203f66f866f991d98a951b482f",
  "hero_checked": "pass"
 }
