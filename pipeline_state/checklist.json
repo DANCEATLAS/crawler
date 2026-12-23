@@ -3679,7 +3679,8 @@
    "text": "The learner's voice without the video service's comments: what teachers say on film, studies, our own learners",
    "not_understood": [
     "22 December: the three sources are named and none is built as a replacement. The lesson reader already keeps 'common mistakes' as the teacher says them; the shelf of studies exists; the product has no learners yet. Until the owner answers Q11 the themes written from comments stand in the research, and nothing is added to them.",
-    "23 December: built for what is hard, from the films and (asked, not yet answered) from studies that asked learners. Nothing takes the place of 'what a lesson meant to learners', of 'what made a step fall into place', of the order of teachers, or of 7 answers known from comments alone. Whether a moment marked 'before a hard part' is one was read by eye on a handful. The product's own learners: none yet."
+    "23 December: built for what is hard, from the films and (asked, not yet answered) from studies that asked learners. Nothing takes the place of 'what a lesson meant to learners', of 'what made a step fall into place', of the order of teachers, or of 7 answers known from comments alone. Whether a moment marked 'before a hard part' is one was read by eye on a handful. The product's own learners: none yet.",
+    "23 December, after the run: the film witness is published. The studies: 'what learners find hard' did not stand on its first reading, its search was wrong and was corrected the same day; its second reading is not read."
    ],
    "added": "2026-12-22",
    "shown_by": "pipeline/teaching.py (fuse: what the films show of a difficulty, FILM_MIN, HARD_MOMENTS; eric, ERIC, LEARNER_SCIENCE); pipeline/test_learners_side.py, 8 tests. Rehearsed on the library of 23 December (427 lessons studied for method): 18 of 25 answers to a difficulty stand on film, each met there by three teachers or more; with everything from comments taken away 18 remain where none did, and 38 of 39 default rules stand.",
@@ -3689,10 +3690,10 @@
    "id": "T1.2",
    "parent": "T1",
    "text": "When it is hard: the difficulty as teachers name it on film, what they do at the hard moment, what they offer; three teachers or more",
-   "state": "partial",
-   "shown_by": "pipeline/teaching.py (fuse, adjustments: teachers, teachers_name, at_the_hard_moment, stands_on); the door's brief (when_it_is_hard: teachers_on_film, teachers_name). Rehearsed 23 December on the real files; every answer read by name.",
+   "state": "nightly",
+   "shown_by": "pipeline/teaching.py (fuse, adjustments: teachers, teachers_name, at_the_hard_moment, stands_on); the door's brief (when_it_is_hard: teachers_on_film, teachers_name). Rehearsed 23 December on the real files; every answer read by name. Published by atlas_daily 152 (23 December): 439 lessons of 405 teachers, 406 difficulties named, 598 hard moments, 25 answers, 18 on film; the door's brief carries them.",
    "not_understood": [
-    "23 December: the published research carries it from the night of 23 December; that night is not read. A hard moment is what one cheap reader marked as one; no second reader looks at it."
+    "23 December: a hard moment is what one cheap reader marked as one; no second reader looks at it, and no learner has been met with any of these answers."
    ],
    "with": [
     "T8",
@@ -5274,8 +5275,8 @@
    "id": "C7.3",
    "parent": "C7",
    "text": "No page calls sacred a dance it teaches: a dance filed under ritual and sacred and read as open shows no family in the open files",
-   "state": "partial",
-   "shown_by": "pipeline/door.py (shown_family; the count taught_and_shown_as_sacred fails the run); pipeline/test_one_ruling.py, two tests. Rehearsed 23 December on a copy of the published files: 100 files rewritten, the count zero.",
+   "state": "nightly",
+   "shown_by": "pipeline/door.py (shown_family; the count taught_and_shown_as_sacred fails the run); pipeline/test_one_ruling.py, two tests. Rehearsed 23 December on a copy of the published files: 100 files rewritten, the count zero. Read after atlas_daily 152: the door's count is zero on the published files, a second run of the door on a copy changed no file, and the pages of the Polonaise and Capoeira, opened as a visitor, no longer carry the word.",
    "not_understood": [
     "23 December (J54): found by opening the Polonaise's page as a visitor. The filing itself is still wrong for such dances: eight families have no place for a martial game or a dance of war. 100 entries show no family; a second filing by the writer is not built."
    ],
@@ -5495,8 +5496,8 @@
    "id": "N1.9",
    "parent": "N1",
    "text": "The night's first step reaches no network: a test that would is refused there and named, and the step fails on the name",
-   "state": "partial",
-   "shown_by": "pipeline/common.py (refuse_in_selftest, in http and get_bytes); pipeline/selftest.py (the check after the tests); pipeline/test_learners_side.py, two tests. 23 December: 642 tests in two time zones, no host named.",
+   "state": "nightly",
+   "shown_by": "pipeline/common.py (refuse_in_selftest, in http and get_bytes); pipeline/selftest.py (the check after the tests); pipeline/test_learners_side.py, two tests. 23 December: 642 tests in two time zones, no host named. Its first run on the night's machine (atlas_daily 152): the self-test passed with the guard and named no host.",
    "not_understood": [
     "23 December (J56): built on the day two tests were found reaching an index. Its first night is not read. The old crawler's own connections are outside it. What else differs between this machine and the night's (the clock beyond two zones, keys in its surroundings) is guarded only where somebody thought of it."
    ],
@@ -12868,7 +12869,8 @@
    "text": "What BDF gives that a filmed lesson cannot: 'the student beats his teacher'",
    "state": "nothing",
    "not_understood": [
-    "He said on 2 December that people do not really learn to dance from a filmed lesson. Everything the mentor knows is drawn from filmed lessons. What is the part a film cannot give, and where is the evidence for it?"
+    "He said on 2 December that people do not really learn to dance from a filmed lesson. Everything the mentor knows is drawn from filmed lessons. What is the part a film cannot give, and where is the evidence for it?",
+    "23 December, a lead from the index of education, read by one cheap model from an abstract (eric.ed.gov, EJ1138167, a study of Greek traditional dance, 2016): a person with little or no relation to dance is likely to learn a dance from the video service, 'yet it is questionable what kind of dance'. The paper itself was not read. It is the first source on this line that speaks to what a film can and cannot give."
    ],
    "with": [
     "T15",
@@ -12876,7 +12878,7 @@
     "E3"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-23"
   },
   {
    "id": "T17",
@@ -16378,7 +16380,8 @@
    "state": "partial",
    "shown_by": "pipeline/teaching.py (eric, ERIC, science_sources, read_from, pick_science); pipeline/test_learners_side.py. Each of the seven searches tried by hand on 23 December: records with abstracts for every one.",
    "not_understood": [
-    "23 December: its first night is not read. Whether a peer-reviewed abstract says what learners said, or only that they were asked, is not known. The directory of open journals and the French archive are still asked nothing about teaching (J55)."
+    "23 December: its first night is not read. Whether a peer-reviewed abstract says what learners said, or only that they were asked, is not known. The directory of open journals and the French archive are still asked nothing about teaching (J55).",
+    "23 December, the first run against the index (atlas_daily 152): it answered for all six subjects asked; three that stood on nothing stand. The three searches of the learner's side brought records that were not about them: they had been tried by hand and their records counted, not read (J55). Corrected to the index's own descriptor for dance education; what stands on the corrected searches is not known. For mentoring the findings that stood came from the encyclopedia and a paper on medicine, not from the index's papers on mentoring in dance: nothing tells the reader which sources are the subject's own."
    ],
    "with": [
     "T1.1",
