@@ -588,17 +588,36 @@ ARXIV = {
 ARXIV_PAPERS, ARXIV_EVERY = 3, 3.2      # papers taken for a subject; seconds between two requests (its terms: one request every three seconds)
 # The third index (23 December 2026): ERIC, the index of education research. How dancing is taught, and what learners say of being
 # taught, is written in journals of education and of dance education. The index of medicine does not hold them: of the listed subjects
-# on which nothing stood, six had been read from it and found "not about it" or too thin. Each search below was tried by hand that day
-# and answered with records that carry an abstract (records found, peer-reviewed or not: 8, 10, 35, 13, 163, 41, 74).
+# on which nothing stood, six had been read from it and found "not about it" or too thin.
+# The searches were tried by hand that day and each brought records with abstracts. THAT WAS A COUNT, NOT A READING. The first run
+# against the index (atlas_daily 152, the same day) read them: three subjects that had stood on nothing stood (teaching dance at a
+# distance, mentoring, learners teaching each other), and the three of the learner's own side were asked with words that match any
+# abstract in which a dance is mentioned: the four records brought for "what learners find hard" were about choreographing a
+# musical, grading, a trombone and a computer tutor, and the reader said so. They are now held to the index's own descriptor for
+# dance education, and the first records each brings were read by title before the search was kept (mirrors and the difficulty of a
+# phrase; barriers to training; feedback in the technique class; why students take part and why they leave).
 ERIC = {
-    "what_learners_find_hard_in_a_dance_class": 'dance AND (beginners OR novice OR "adult learners") AND (difficulties OR challenges OR struggle)',
-    "what_learners_say_helped_them_learn_to_dance": 'dance AND students AND (perceptions OR experiences) AND (feedback OR "teaching methods") AND (qualitative OR interviews)',
-    "why_learners_stop_coming_to_dance_classes": 'dance AND (dropout OR attrition OR persistence OR retention) AND (classes OR students)',
-    "what_keeps_people_from_dancing": 'dance AND (barriers OR reluctance OR embarrassment OR "self-conscious") AND (adults OR participation)',
-    "online_dance_learning": 'dance AND (online OR video OR "distance education") AND (teaching OR learning)',
-    "mentoring": 'dance AND (mentoring OR mentor)',
-    "peer_tutoring_of_movement": '("peer teaching" OR "peer tutoring" OR "reciprocal teaching") AND (dance OR "physical education")',
+    "what_learners_find_hard_in_a_dance_class": 'subject:"Dance Education" AND subject:("Student Attitudes" OR "Barriers" OR "Difficulty Level") AND description:(difficult OR difficulties OR challenging OR struggle OR barriers)',
+    "what_learners_say_helped_them_learn_to_dance": 'subject:"Dance Education" AND subject:("Student Attitudes" OR "Student Experience" OR "Learner Engagement") AND description:(helped OR helpful OR feedback OR enjoyed OR "teaching methods")',
+    "why_learners_stop_coming_to_dance_classes": 'subject:("Dance Education" OR "Dance") AND subject:("Persistence" OR "Dropouts" OR "Student Attrition" OR "Student Motivation") AND description:(continue OR persistence OR dropout OR quit OR motivation)',
+    "what_keeps_people_from_dancing": 'description:(dance AND (barriers OR reluctance OR embarrassment OR "self-conscious") AND (adults OR participation))',
+    "online_dance_learning": 'description:(dance AND (online OR video OR "distance education") AND (teaching OR learning))',
+    "mentoring": 'description:(dance AND (mentoring OR mentor))',
+    "peer_tutoring_of_movement": 'description:(("peer teaching" OR "peer tutoring" OR "reciprocal teaching") AND (dance OR "physical education"))',
 }
+
+
+def eric_search_stands(key, rec):
+    """Whether nothing about the index of education asks for this note to be read again now. A note says which search it was read with;
+    a subject on which nothing stood and that was never asked of that index is read now; and so are the three subjects of the learner's
+    own side as first read on 23 December 2026, before a note said its search and before their searches were corrected."""
+    if key not in ERIC:
+        return True
+    if "eric_search" in rec:
+        return rec["eric_search"] == ERIC[key]
+    if "ERIC" not in (rec.get("read_from") or []):
+        return rec.get("status") == "ok"
+    return key not in {k for k, _, _, _ in LEARNER_SCIENCE}
 PAPER_QUERIES += FIRST_QUERIES
 FIRST_TOPICS = ("psychological_safety", "learning_by_teaching", "awe_and_transcendence", "learning_climate", "peer_teaching", "spirituality_and_dance",
                 "mindful_movement", "peer_mentoring", "meaning_and_staying", "embodied_learning", "life_skills_that_transfer", "ritual_and_belonging",
@@ -1220,13 +1239,14 @@ def europe_pmc(query, n=4):
     return out
 
 def eric(query, n=4):
-    """Peer-reviewed records of ERIC whose abstract matches, the closest first; abstracts are open to read. No key, no cost.
+    """Peer-reviewed records of ERIC that match the search as it is written (description: the abstract; subject: the index's own
+    descriptors), the closest first; abstracts are open to read. No key, no cost.
     ERIC is the index of education research kept by the Institute of Education Sciences of the United States."""
     if not query:
         return []
     import html
     clean = lambda v: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(str(v or "")))).strip()
-    u = "https://api.ies.ed.gov/eric/?" + urllib.parse.urlencode({"search": "description:(%s) AND peerreviewed:T" % query, "format": "json", "rows": str(max(12, 3 * n)),
+    u = "https://api.ies.ed.gov/eric/?" + urllib.parse.urlencode({"search": "(%s) AND peerreviewed:T" % query, "format": "json", "rows": str(max(12, 3 * n)),
                                                                    "fields": "id,title,author,publicationdateyear,source,description"})
     out = []
     for r in ((get_json(u, timeout=60, retries=2) or {}).get("response") or {}).get("docs") or []:
@@ -1345,6 +1365,8 @@ def science_note(item, llm, sources=None, topic=None, away_tonight=None):
            "sources": [{k: s[k] for k in ("url", "kind", "title", "authors", "year", "journal", "cited_by")} for s in src]}
     if sources is None:                             # which indexes answered for this subject (23 December 2026): a subject given a new index is known not to have been asked of it
         rec["read_from"] = [name for name, on in (("arXiv", key in ARXIV), ("ERIC", key in ERIC), ("Europe PMC", bool(item[2]))) if on and name not in away]
+        if "ERIC" in rec["read_from"]:
+            rec["eric_search"] = ERIC[key]          # a search that is changed later is known not to be the one this note was read with
     if away:
         rec["indexes_that_did_not_answer"] = away
         if sum(1 for s in src if s.get("kind") != "encyclopedia") < 2:     # nothing to stand on tonight, and not the subject's fault: no question is spent
@@ -1391,8 +1413,9 @@ def pick_science(notes, n, today=None):
             # Asked an older question and nothing stood: it was never really read. The subjects about the person take their place in the
             # order they are read in ("the most important thing in this product"); the older strands follow them.
             due.append(((0, last or (first[item[0]] if item[0] in PERSON_TOPICS else len(first) + 1), pos), item))
-        elif rec.get("status") != "ok" and item[0] in ERIC and "ERIC" not in (rec.get("read_from") or []):
-            # 23 December 2026: nothing stood on it, and it was never asked of the index that holds its field. It is read now, not in a month.
+        elif not eric_search_stands(item[0], rec):
+            # 23 December 2026: nothing stood on it and it was never asked of the index that holds its field, or it was asked of that index
+            # with a search that has been changed since. It is read now, not in a month.
             due.append(((0, last or len(first) + 1, pos), item))
         elif _days_since(rec.get("written_at"), today) >= (7 if rec.get("indexes_that_did_not_answer") else
                                                              {"ok": SCIENCE_REFRESH_DAYS, "no_sources": 7, "failed": 2}.get(rec.get("status"), RETRY_DAYS)):
