@@ -22,7 +22,7 @@ from collections import Counter
 from .common import log, warn, norm, now_iso, jload, jsave, load_state, Report, PIPELINE_VERSION
 from .catalog import load_app_catalog, NameIndex
 from .taxonomy import country_lookup, FAMILIES
-from .research import RESULTS_DIR
+from .research import RESULTS_DIR, keep_to_the_sources
 from .qc import QC_DIR
 from .sync import build_payload
 from .footage import confirmed as footage_confirmed
@@ -41,10 +41,10 @@ def honest_steps(deep):
     if not _said_not(mv.get("footwork")):
         return False
     changed = False
-    if isinstance(teach, dict) and teach.get("basic_steps"):
+    if isinstance(teach, dict) and "basic_steps" in teach:          # a list, or the empty list the stored record now holds: the reader is told why there is none
         deep["teaching"] = dict({k: v for k, v in teach.items() if k != "basic_steps"}, steps_not_shown=NOT_SHOWN)
         changed = True
-    if isinstance(eb, dict) and eb.get("lesson_ladder"):
+    if isinstance(eb, dict) and "lesson_ladder" in eb:
         deep["episode_brief"] = {k: v for k, v in eb.items() if k != "lesson_ladder"}
         changed = True
     return changed
@@ -133,12 +133,18 @@ def run(include_review=False):
         styles[slug] = st
     # 2. researched profiles (existing or new)
     own, readings = {}, load_state(restriction.STATE, {}) or {}       # what each entry earns alone about its teaching, and the readings it rests on
+    read_open = set()                                                 # entries whose profile, as it stands, two readers read as open: the family's hold ends for these
     for slug, q in qindex.items():
         gate = q.get("publish_gate")
         rec = jload(os.path.join(RESULTS_DIR, slug + ".json"))
         qc = jload(os.path.join(QC_DIR, slug + ".json"))
         if not rec or not qc:
             continue
+        # a profile written before 22 December 2026 is held to what the writer may not fill (pipeline/research.py, rule 13):
+        # no steps, drills, seated version or game where its sources do not describe the footwork, none at all for a dance it calls sacred
+        if isinstance(rec.get("profile"), dict) and keep_to_the_sources(rec["profile"]):
+            jsave(os.path.join(RESULTS_DIR, slug + ".json"), rec)
+            counters["research_records_held_to_their_sources"] += 1
         p = rec.get("profile") or {}
         existing = styles.get(slug)
         if slug in gone:
@@ -201,6 +207,8 @@ def run(include_review=False):
                 st["tradition_status"] = p.get("tradition_status")
         styles[slug] = st
         own[slug] = restriction.own_ruling(st, rec, q, readings.get(slug))
+        if restriction.verdict(readings.get(slug), rec) == "open":
+            read_open.add(slug)
     # One dance, one ruling (22 December 2026, pipeline/restriction.py). Whether teaching is withheld is decided here,
     # for the whole catalogue at once, and written on the entry: every later stage reads it there. Until this day each
     # entry was ruled on alone, so one dance could be withheld under one entry and taught under another, and the older
@@ -208,12 +216,17 @@ def run(include_review=False):
     for slug, st in styles.items():
         if slug not in own:
             own[slug] = restriction.own_ruling(st, None, None, readings.get(slug))
-    held = restriction.holds(styles, own, readings)
+    held = restriction.holds(styles, own, readings, read_open)
     for slug, st in styles.items():
         if slug in held:
             st[restriction.HELD] = held[slug]
         else:
             st.pop(restriction.HELD, None)
+        if st.get("family") == restriction.FAMILY and slug in read_open and slug not in held:
+            st["read_open"] = True                                    # filed under ritual and sacred, read as open: the door's own count does not take it for a slip
+            counters["ritual_and_sacred_read_as_open"] += 1
+        else:
+            st.pop("read_open", None)
         if slug in v2 and restriction.withheld(st):
             for k in HELD_BACK:
                 v2[slug].pop(k, None)

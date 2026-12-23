@@ -27,8 +27,11 @@ them. holds() does, for the whole catalogue at once, and every later stage reads
 (the field "teaching_held", written when the catalogue is built):
   own        - the entry earned it alone: the writer, the original catalogue, a reading, or a person said so.
   unread     - marked by keywords and not yet read as open: held back until it is read, as the module always said.
-  family     - filed under "ritual and sacred": not taught until the dance has been read against what its own
-               community has published. No reading of that kind exists yet, so today only a person's verdict opens it.
+  family     - filed under "ritual and sacred" and not yet read as open. The filing is one word the writer chose from
+               eight; on the day the rule was made it held Capoeira and the Polonaise beside the dances it was meant
+               for. So the filing is a mark to be read, like a keyword: the two readers above read the profile, and the
+               hold ends when both find, each quoting the profile, that the dance is danced in public and nothing
+               restricts it. "Restricted" makes it the dance's own mark; "unclear" leaves it held.
   same_dance - another entry of the same dance (one Wikidata item, or one name) is held: the withholding wins.
 Careful side: this holds back dances that are in truth open (a social dance a classifier filed under "ritual and
 sacred"). A dance held back keeps its story; a dance taught against its community's wish cannot be taken back.
@@ -51,7 +54,7 @@ HELD = "teaching_held"            # the field an entry of the catalogue carries 
 ORDER = ("own", "unread", "family", "same_dance")
 NOTES = {"own": "Sacred or restricted: the story is told, the dance is not taught.",
          "unread": "Marked as possibly sacred or restricted and not yet read: the story is told, the dance is not taught until it has been read.",
-         "family": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+         "family": "Filed under ritual and sacred dances and not yet read as open to all: the story is told, the dance is not taught until its profile has been read for that.",
          "same_dance": "Another entry of this dance in the atlas is withheld as sacred or restricted ({other}): the story is told, the dance is not taught under any of its entries."}
 SYSTEM = (
     "You read one researched profile of a dance for a library that teaches dances to the general public. Answer one "
@@ -251,15 +254,16 @@ def own_ruling(style, rec, q, reading):
     return "own" if (style.get("is_sacred") or style.get("_is_sacred")) else None
 
 
-def holds(styles, own, readings=None):
+def holds(styles, own, readings=None, read_open=()):
     """Every entry whose teaching is withheld, and why: {slug: {"why": one of ORDER, "with": the entry that carries it,
-    for same_dance}}. `own` is {slug: own_ruling(...)}. A person's verdict "open" on an entry frees that entry from the
-    family's hold and from another entry's: a person read it. Nothing else does."""
+    for same_dance}}. `own` is {slug: own_ruling(...)}. `read_open` are the entries whose profile, as it stands, two
+    readers read as open (verdict(reading, rec) == "open"): that ends the family's hold on the entry and nothing else.
+    A person's verdict "open" on an entry frees that entry from the family's hold and from another entry's: a person read it."""
     readings = readings or {}
     held = {s: {"why": w} for s, w in own.items() if w in ("own", "unread") and s in styles}
     freed = {s for s in styles if person_says(readings.get(s)) == "open"}
     for slug, st in styles.items():
-        if slug not in held and slug not in freed and (st or {}).get("family") == FAMILY:
+        if slug not in held and slug not in freed and slug not in read_open and (st or {}).get("family") == FAMILY:
             held[slug] = {"why": "family"}
     mark = one_dance(styles)
     carrier = {}
@@ -293,7 +297,7 @@ def note(hold, names=None):
 def contradictions(index, freed=()):
     """What must never be true of the published list, counted on the list itself (index = {slug: {state, is_sacred,
     family, wikidata_qid, name}}): entries of one dance of which one is withheld and another is not, and entries filed
-    under ritual and sacred that are not withheld. `freed` are the entries a person read as open. The night looks at
+    under ritual and sacred that are neither withheld nor read as open (read_open). `freed` are the entries a person read as open. The night looks at
     what it has just published with this (pipeline/door.py), so a slip in any stage before the door is seen the same
     night and not by a reader of the library months later."""
     def held(e):
@@ -303,16 +307,17 @@ def contradictions(index, freed=()):
         if slug not in freed:
             groups.setdefault(mark[slug], []).append(slug)
     split = sorted(sorted(g) for g in groups.values() if any(held(index[s]) for s in g) and not all(held(index[s]) for s in g))
-    family = sorted(s for s, e in index.items() if s not in freed and (e or {}).get("family") == FAMILY and not held(e))
+    family = sorted(s for s, e in index.items() if s not in freed and (e or {}).get("family") == FAMILY and not held(e) and not (e or {}).get("read_open"))
     return {"one_dance_two_rulings": split, "ritual_and_sacred_not_withheld": family}
 
 
 def targets(budget, only=None, results_dir="research_results"):
-    """Profiles marked by keywords alone and not yet read: published ones first, those at or nearest the starting line
-    before the others. Returns [(slug, research record)]."""
+    """Profiles marked by keywords alone, or filed under ritual and sacred (since 22 December 2026), and not yet read:
+    published ones first, those at or nearest the starting line before the others. Returns [(slug, research record)]."""
     if budget <= 0:
         return []
     readings = load_state(STATE, {}) or {}
+    filed = {s for s, st in ((jload(os.path.join("public", "catalog", "dances.app.json"), {}) or {}).get("styles") or {}).items() if (st or {}).get("family") == FAMILY}
     qidx = load_state("qc_index.json", {}) or {}
     line = (load_state("active_ready.json", {}) or {}).get("profiles") or {}
     now, cands = time.time(), []
@@ -321,7 +326,7 @@ def targets(budget, only=None, results_dir="research_results"):
         if meta.get("status") != "researched" or (only and slug not in only) or gate == "reject":
             continue
         rec = jload(os.path.join(results_dir, slug + ".json")) or {}
-        if not rec.get("sacred_cue_flag") or (rec.get("profile") or {}).get("is_sacred"):
+        if not (rec.get("sacred_cue_flag") or rec.get("family") == FAMILY or slug in filed) or (rec.get("profile") or {}).get("is_sacred"):
             continue
         e = readings.get(slug) or {}
         if isinstance(e.get("person"), dict) and e["person"].get("verdict") in ("restricted", "open"):
@@ -344,7 +349,7 @@ def run_block(llm, rep, budget, only=None):
     """The part of the judging stage that reads keyword-marked profiles for a restriction."""
     deadline = time.time() + 60 * int(os.environ.get("RESTRICTION_MAX_MINUTES", "30"))
     todo = targets(budget, only)
-    rep.note(f"profiles marked by keywords alone, to read for a restriction: {len(todo)}")
+    rep.note(f"profiles marked by keywords alone or filed under ritual and sacred, to read for a restriction: {len(todo)}")
     readings = load_state(STATE, {}) or {}
     misses, found = 0, []
     for slug, rec in todo:

@@ -2,6 +2,12 @@
 
 **Current direction — 16 November 2026: read `LEDGER.md` first.** The 14 November pause was lifted on the owner's direction the day it went live: the writing engine runs on Google Gemini's free tier only (`pipeline_state/spending_policy.json`), OpenAI stays off, and budgets are sized to the free limits (`.github/workflows/atlas_daily.yml`). The mission is the starting line: many thousands of active-ready profiles (`ACTIVE_READY.md`, `pipeline/readiness.py`). Where older text below disagrees about spending, budgets or models, `LEDGER.md` and the workflow file govern. All of V01–V18 remain in force. Mark a verified owner-only request **ACTION NEEDED** and necessary awareness **PLEASE NOTE**. No purchases, paid models or launch; Lovable builds only as the prepared batches of `LOVABLE_BATCHES.md` (owner, 21 November).
 
+## Owner update — 23 December 2026, 10:31: recommend to me; learn what I want
+
+**His words, as he wrote them (English).** "i am not certain what i should do - please reccomend to me - you understand my needs better becasue you hold all my breifs in memory -- learn what i want"
+
+(He answers the question put to him the day before: whether what the mentor's research holds from learners' comments on the video service is taken out. He could not weigh it and asks to be told. What follows from it for how he is asked: `LEDGER.md`, rule 7 as amended that day; `VULNERABILITIES.md`, J53. What was decided: the replacement is built first; nothing is removed that day.)
+
 ## Owner update — 22 December 2026, 08:59: solve them
 
 **His words, as he wrote them (English).** "open chrome" and, in the same minute: "i need you to solve all the issues of these critical matters".

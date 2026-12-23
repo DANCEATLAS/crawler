@@ -36,6 +36,7 @@ RULES
 10. LIVING OR HISTORICAL. tradition_status = "living" (practised today by a community), "revived" (reconstructed or kept alive by folklore groups after a break), "historical" (documented but no longer practised) or "unknown" — from the sources, with the deciding sentence quoted in claims.
 11. ADAPTATIONS FOR SENIORS AND CHILDREN (the owner's long-term audiences). These are teaching material you DERIVE from the movement_profile and teaching fields, not facts about the dance, so they are allowed to go beyond the sources — but only as cautious, generic, physically safe adjustments of what the sources describe: for seniors a seated or supported version, reduced tempo and range, what to avoid (balance, knees, spine, jumps); for children a game version, a shorter duration, simplified counts, what to avoid. Be concrete (counts, body parts), never medical. If movement_profile.footwork is "not described in sources", write "not derivable yet" for every adaptation field. Never adapt a sacred or restricted dance: write "withheld (sacred or restricted dance)".
 12. INTERACTION PREPARATION. Also return interaction_profile with learning_units[], prerequisites[], feedback_rules[], social_formats[]. Each item is {{description, source}} using an exact URL from the supplied evidence. Learning units identify a movement, objective, counts and source-supported correction; prerequisites name physical/technical demands; feedback rules distinguish visible error from expressive variation and state what a camera cannot establish; social_formats describe supported solo/pair/group roles, spatial formation and shared rhythm. Empty arrays if unsupported. Never invent an optimal method, sensor tolerances, an adaptation, music rights or human validation. These are unreviewed candidates, not activation approval.
+13. WHAT YOU MAY NOT FILL. Where the sources do not describe the footwork (movement_profile.footwork is "not described in sources"), teaching.basic_steps is an empty list, episode_brief.lesson_ladder is an empty list, and adaptations holds no version for seniors or children: a step, a drill, a seated version or a game that no source describes is an invention, and this encyclopedia publishes none. Rules 9 and 11 ask for these only when the sources carry them. Where the dance is sacred or restricted (is_sacred true), the same holds whatever the sources describe, and episode_brief.instructor_persona is an empty string: a dance that is not taught gets no step list, no drill, no game and no instructor. An empty list here is the right answer, not a gap to close.
 Output JSON with keys: name, tagline (<=90 chars), insight (<=220 chars), profile (3-5 sentences), profile_long (600-1200 words of continuous prose using the sections), sections{{origins_and_history, how_it_is_danced, music_and_instruments, costume_and_setting, occasions_and_meaning, notable_figures, regional_variants, lineage}}, era (short, e.g. "19th century"), country, region, family, aliases[], related[] (names of other dances), is_sacred (bool), sacred_note, unesco (bool), teaching{{basic_steps[] (ordered, each one movement), rhythm, formation, level_notes}}, music_profile{{tempo_bpm, meter, rhythm_pattern, instruments[], vocal_style, musical_form, mood_keywords[], reference_recordings[] ({{title, artist}}), sound_description}}, movement_profile{{posture, footwork, arms_and_hands, hips_and_torso, formation_and_space, partnering, tempo_feel, signature_moves[] ({{name, description}}), levels_and_jumps, difficulty (beginner|intermediate|advanced), what_to_avoid}}, episode_brief{{title_hook, logline, beats[], lesson_ladder[] ({{level, goal, drills[]}}), visual_motifs[], instructor_persona, music_cue}}, connections[] ({{name, relation, note}}), tradition_status (living|revived|historical|unknown), adaptations{{seniors{{seated_version, standing_version, tempo_and_range, counts, avoid[]}}, children{{game_version, duration_minutes, counts, avoid[]}}}}, albums[] ({{title, artist, source}}), claims[] ({{text, source, quote}}), confidence (0-1), gaps[]."""
 
 def _trim(txt, n):
@@ -388,7 +389,43 @@ def normalize(comp):
     if c["is_sacred"]:
         out_ad = {"withheld": "sacred or restricted dance: no teaching adaptations", "derived": True}
     c["adaptations"] = out_ad
+    keep_to_the_sources(c)
     return c
+
+
+SILENT = "the sources do not describe the footwork: no version for older people or for children is derived"
+
+
+def keep_to_the_sources(c):
+    """What the writer may not fill, taken out of a profile in place (22 December 2026; VULNERABILITIES.md, J45 and J51).
+
+    A second reader of the library found 203 profiles that list "basic steps" while their own movement section says the
+    footwork is "not described in sources", and found steps, drills, a seated version, a children's game and an instructor
+    written for dances the writer itself called sacred. The contract asked for a ladder of lessons with drills and a
+    credible instructor for every dance, and a model asked for a thing writes it. The contract now says what may not be
+    filled (rule 13), and this function holds every profile to it, new or stored, because a contract a model is given is
+    not a rule that is kept. Returns the names of what it took out; an empty list when the profile already keeps the rule."""
+    if not isinstance(c, dict):
+        return []
+    mv = c.get("movement_profile") if isinstance(c.get("movement_profile"), dict) else {}
+    teach, eb, ad = c.get("teaching"), c.get("episode_brief"), c.get("adaptations")
+    sacred, silent = bool(c.get("is_sacred")), _said_not(mv.get("footwork"))
+    if not (sacred or silent):
+        return []
+    took = []
+    if isinstance(teach, dict) and teach.get("basic_steps"):
+        teach["basic_steps"] = []
+        took.append("basic_steps")
+    if isinstance(eb, dict) and eb.get("lesson_ladder"):
+        eb["lesson_ladder"] = []
+        took.append("lesson_ladder")
+    if sacred and isinstance(eb, dict) and str(eb.get("instructor_persona") or "").strip() and not _said_not(eb.get("instructor_persona")):
+        eb["instructor_persona"] = ""
+        took.append("instructor_persona")
+    if isinstance(ad, dict) and not ad.get("withheld") and any(isinstance(ad.get(who), dict) and any(v for v in ad[who].values()) for who in ("seniors", "children")):
+        c["adaptations"] = {"withheld": "sacred or restricted dance: no teaching adaptations" if sacred else SILENT, "derived": True}
+        took.append("adaptations")
+    return took
 
 def compose(d, ev, llm, prev_gaps=None):
     """Ask the model for the structured profile. Returns dict or None."""

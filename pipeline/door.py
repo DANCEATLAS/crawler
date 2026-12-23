@@ -38,7 +38,7 @@ RENAMED = {"how_is_danced": "how_it_is_danced"}                    # a key the w
 NOTE = "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json."
 RULES = [
     "Everything here was gathered and written by a machine from public sources and checked against them: quotes, links, timestamps. It has not been reviewed by a person, cleared for rights or tested on learners. Say so when you use it.",
-    "A dance with teaching_withheld is sacred or restricted, or is held back until that has been read: the field says which (its own mark, an entry of the same dance that is withheld, the family it is filed under, a mark nobody has read yet). Tell its story with care. Never teach it, and never rebuild its steps from other sources. One dance has one ruling: when one entry of it is withheld, all are.",
+    "A dance with teaching_withheld is sacred or restricted, or is held back until that has been read: the field says which (its own mark, an entry of the same dance that is withheld, a filing under ritual and sacred or a keyword mark that has not been read as open yet). Tell its story with care. Never teach it, and never rebuild its steps from other sources. One dance has one ruling: when one entry of it is withheld, all are.",
     "An entry with same_as repeats a dance the list already holds under another entry: read the entry it names, and count the dance once (index.json, counted_once).",
     "Never invent steps, counts, origins, credits or rankings. What is missing is missing: readiness.missing names it.",
     "What a machine saw in a video is a candidate, not a verified fact (verification: model_candidate). A performance never supplies counts.",
@@ -622,7 +622,7 @@ def run(root=".", today=None):
     # The night looks at what it has just published (22 December 2026): no dance withheld under one entry and open under
     # another, nothing filed under ritual and sacred left open. Counted on the list itself, whatever the stages before did.
     readings = _load(P("pipeline_state", restriction.STATE), {}) or {}
-    seen = restriction.contradictions({s: {"state": e["state"], "is_sacred": e.get("is_sacred"), "family": styles[s].get("family"),
+    seen = restriction.contradictions({s: {"state": e["state"], "is_sacred": e.get("is_sacred"), "family": styles[s].get("family"), "read_open": styles[s].get("read_open"),
                                            "wikidata_qid": styles[s].get("wikidata_qid"), "name": styles[s].get("name")} for s, e in index.items()},
                                       freed={s for s in index if restriction.person_says(readings.get(s)) == "open"})
     once = Counter(e["state"] for e in index.values() if not e.get("same_as"))
