@@ -113,8 +113,24 @@ def quota_said(text):
     wait = re.sub(r"[^\d.s]", "", wait)[:8]
     return ", ".join(dict.fromkeys(names))[:200] + (f"{', ' if names else ''}retry in {wait}" if wait else "")
 
+SELFTEST_REACHED = []   # the hosts a test reached with no stand-in (23 December 2026); the self-test fails when this is not empty
+_URLOPEN = urllib.request.urlopen
+
+
+def refuse_in_selftest(url):
+    """The night's first step reaches no network. A test that forgot a stand-in passes where there is no network and can fail on the
+    night's machine, where the service answers; a failing self-test stops the whole night. Found on 23 December 2026, the day an index
+    of studies was added: two older tests reached for it. Under the self-test a request that would really leave the machine (the
+    opener is the real one, not a test's stand-in) is refused here and its host is named; pipeline/selftest.py fails on the name."""
+    if os.environ.get("DA_SELFTEST") and urllib.request.urlopen is _URLOPEN:
+        host = urllib.parse.urlsplit(url).netloc
+        SELFTEST_REACHED.append(host)
+        raise OSError("the self-test reached %s with no stand-in" % host)
+
+
 def http(url, method="GET", data=None, headers=None, timeout=60, retries=3, json_body=None, ok=(200, 201, 202, 204, 206)):
     """Minimal HTTP client with retries on 429/5xx. Returns (status, body_text, headers)."""
+    refuse_in_selftest(url)
     h = {"User-Agent": UA, "Accept": "application/json"}
     if headers:
         h.update(headers)
@@ -161,6 +177,7 @@ def get_json(url, headers=None, timeout=60, retries=3):
     return json.loads(txt) if txt else None
 
 def get_bytes(url, headers=None, timeout=60):
+    refuse_in_selftest(url)
     h = {"User-Agent": UA}
     if headers:
         h.update(headers)

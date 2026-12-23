@@ -163,6 +163,8 @@ TAG_LIST = "\n".join(f"- {k}: {v}" for k, v in PRACTICES.items())
 # The mentor look: the moments that decide whether a learner stays, and what a teacher believes, sorted.
 MOMENTS = {"opening": "How they open", "before_hard_part": "Before a hard part", "after_mistake": "After a mistake",
            "after_success": "After a success", "check_in": "Checking in", "closing": "How they close"}
+HARD_MOMENTS = ("before_hard_part", "after_mistake")   # the moments of a lesson at which a film shows what a teacher does when it is hard (23 December 2026)
+FILM_MIN = 3                                           # an answer to a difficulty stands on film when at least three teachers meet it there, as a practice does
 ABOUT = {"who_can_dance": "Who can dance", "what_dancing_is_for": "What dancing is for", "how_people_learn": "How people learn", "what_a_teacher_is_for": "What a teacher is for"}
 MENTOR_TAGS = [k for name, keys in THEMES if name in ("Stay with it", "Fit the person", "Be a mentor", "Pass it on") for k in keys] + ["recap_and_practice_plan", "moment_of_presence"]
 
@@ -509,6 +511,16 @@ LEANS_ON_THE_FIELD = ("finding_what_a_person_likes_by_showing", "signs_of_intere
                       "reading_a_feeling_from_a_voice", "rapport_with_a_figure_on_a_screen", "how_a_figure_moves_when_it_talks", "a_figure_almost_human",
                       "how_a_talk_with_a_machine_is_begun", "a_machine_that_speaks_first", "taking_turns_with_a_machine", "a_figure_that_stays_with_a_person_for_months")
 assert all(key in PERSON_READ_IN for key in LEANS_ON_THE_FIELD)
+# The learner's own side, from published studies (23 December 2026). Until 22 December what learners find hard was taken from what they
+# wrote under lessons on the video service, which its rules for developers do not allow (VULNERABILITIES.md, J52). Studies of dance
+# classes ask the learners themselves: interviews, journals, surveys. Asked of the index of medicine that day, the three questions
+# brought no record, 22 about patients in rehabilitation, and 6 off the subject; they are asked of the index of education (ERIC).
+LEARNER_SCIENCE = [
+    ("what_learners_find_hard_in_a_dance_class", "", "", ["regression", "normalise_mistakes"]),
+    ("what_learners_say_helped_them_learn_to_dance", "", "", ["error_correction", "praise_and_expectancy"]),
+    ("why_learners_stop_coming_to_dance_classes", "", "", ["reason_to_return", "long_road"]),
+]
+SCIENCE += LEARNER_SCIENCE
 SCIENCE += PERSON_SCIENCE
 PERSON_TOPICS = tuple(key for key, _, _, _ in PERSON_SCIENCE)
 LISTED = frozenset(key for key, _, _, _ in SCIENCE)        # the subjects somebody chose; a paper of the open search is not one of them
@@ -574,6 +586,19 @@ ARXIV = {
     "human_tutoring": 'abs:"human tutoring" AND abs:"intelligent tutoring systems"',
 }
 ARXIV_PAPERS, ARXIV_EVERY = 3, 3.2      # papers taken for a subject; seconds between two requests (its terms: one request every three seconds)
+# The third index (23 December 2026): ERIC, the index of education research. How dancing is taught, and what learners say of being
+# taught, is written in journals of education and of dance education. The index of medicine does not hold them: of the listed subjects
+# on which nothing stood, six had been read from it and found "not about it" or too thin. Each search below was tried by hand that day
+# and answered with records that carry an abstract (records found, peer-reviewed or not: 8, 10, 35, 13, 163, 41, 74).
+ERIC = {
+    "what_learners_find_hard_in_a_dance_class": 'dance AND (beginners OR novice OR "adult learners") AND (difficulties OR challenges OR struggle)',
+    "what_learners_say_helped_them_learn_to_dance": 'dance AND students AND (perceptions OR experiences) AND (feedback OR "teaching methods") AND (qualitative OR interviews)',
+    "why_learners_stop_coming_to_dance_classes": 'dance AND (dropout OR attrition OR persistence OR retention) AND (classes OR students)',
+    "what_keeps_people_from_dancing": 'dance AND (barriers OR reluctance OR embarrassment OR "self-conscious") AND (adults OR participation)',
+    "online_dance_learning": 'dance AND (online OR video OR "distance education") AND (teaching OR learning)',
+    "mentoring": 'dance AND (mentoring OR mentor)',
+    "peer_tutoring_of_movement": '("peer teaching" OR "peer tutoring" OR "reciprocal teaching") AND (dance OR "physical education")',
+}
 PAPER_QUERIES += FIRST_QUERIES
 FIRST_TOPICS = ("psychological_safety", "learning_by_teaching", "awe_and_transcendence", "learning_climate", "peer_teaching", "spirituality_and_dance",
                 "mindful_movement", "peer_mentoring", "meaning_and_staying", "embodied_learning", "life_skills_that_transfer", "ritual_and_belonging",
@@ -1194,6 +1219,28 @@ def europe_pmc(query, n=4):
             break
     return out
 
+def eric(query, n=4):
+    """Peer-reviewed records of ERIC whose abstract matches, the closest first; abstracts are open to read. No key, no cost.
+    ERIC is the index of education research kept by the Institute of Education Sciences of the United States."""
+    if not query:
+        return []
+    import html
+    clean = lambda v: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(str(v or "")))).strip()
+    u = "https://api.ies.ed.gov/eric/?" + urllib.parse.urlencode({"search": "description:(%s) AND peerreviewed:T" % query, "format": "json", "rows": str(max(12, 3 * n)),
+                                                                   "fields": "id,title,author,publicationdateyear,source,description"})
+    out = []
+    for r in ((get_json(u, timeout=60, retries=2) or {}).get("response") or {}).get("docs") or []:
+        ab = clean(r.get("description"))
+        if len(ab) < 400 or not r.get("id"):
+            continue
+        who = r.get("author") if isinstance(r.get("author"), list) else [r.get("author")]
+        out.append({"url": "https://eric.ed.gov/?id=" + str(r["id"]), "kind": "paper", "title": clean(r.get("title")).rstrip("."),
+                    "authors": "; ".join(str(a) for a in who if a)[:160], "year": str(r.get("publicationdateyear") or ""),
+                    "journal": clean(r.get("source")) or "ERIC", "cited_by": 0, "text": ab[:4000]})
+        if len(out) >= n:
+            break
+    return out
+
 _arxiv_asked = [0.0]
 
 def arxiv(query, n=ARXIV_PAPERS, newest=False):
@@ -1248,7 +1295,7 @@ def science_sources(item, away_tonight=None):
         if index_away(e):
             skip.add(name)
         warn("science " + name, key, type(e).__name__)
-    reads = (["arXiv"] if key in ARXIV else []) + (["Europe PMC"] if query else [])
+    reads = (["arXiv"] if key in ARXIV else []) + (["ERIC"] if key in ERIC else []) + (["Europe PMC"] if query else [])
     if reads and all(name in skip for name in reads):      # every index this subject is read from was found away tonight: it is left, and its page is not fetched for nothing
         return Found([], reads)
     if wiki:
@@ -1267,6 +1314,14 @@ def science_sources(item, away_tonight=None):
                 src += arxiv(ARXIV[key])
             except Exception as e:
                 lost("arXiv", e)
+    if key in ERIC:                                 # a subject of teaching and of learners: what is written about it is in the third index
+        if "ERIC" in skip:
+            away.append("ERIC")
+        else:
+            try:
+                src += eric(ERIC[key])
+            except Exception as e:
+                lost("ERIC", e)
     if query and "Europe PMC" in skip:
         away.append("Europe PMC")
     else:
@@ -1288,6 +1343,8 @@ def science_note(item, llm, sources=None, topic=None, away_tonight=None):
     away = list(getattr(src, "unanswered", None) or [])
     rec = {"key": key, "topic": topic or key.replace("_", " "), "tags": [t for t in tags if t in PRACTICES], "written_at": now_iso(), "question": QUESTION,
            "sources": [{k: s[k] for k in ("url", "kind", "title", "authors", "year", "journal", "cited_by")} for s in src]}
+    if sources is None:                             # which indexes answered for this subject (23 December 2026): a subject given a new index is known not to have been asked of it
+        rec["read_from"] = [name for name, on in (("arXiv", key in ARXIV), ("ERIC", key in ERIC), ("Europe PMC", bool(item[2]))) if on and name not in away]
     if away:
         rec["indexes_that_did_not_answer"] = away
         if sum(1 for s in src if s.get("kind") != "encyclopedia") < 2:     # nothing to stand on tonight, and not the subject's fault: no question is spent
@@ -1334,6 +1391,9 @@ def pick_science(notes, n, today=None):
             # Asked an older question and nothing stood: it was never really read. The subjects about the person take their place in the
             # order they are read in ("the most important thing in this product"); the older strands follow them.
             due.append(((0, last or (first[item[0]] if item[0] in PERSON_TOPICS else len(first) + 1), pos), item))
+        elif rec.get("status") != "ok" and item[0] in ERIC and "ERIC" not in (rec.get("read_from") or []):
+            # 23 December 2026: nothing stood on it, and it was never asked of the index that holds its field. It is read now, not in a month.
+            due.append(((0, last or len(first) + 1, pos), item))
         elif _days_since(rec.get("written_at"), today) >= (7 if rec.get("indexes_that_did_not_answer") else
                                                              {"ok": SCIENCE_REFRESH_DAYS, "no_sources": 7, "failed": 2}.get(rec.get("status"), RETRY_DAYS)):
             due.append(((1, 0, pos), item))        # no source found cost no question: searched again after a week, not a month;
@@ -1433,7 +1493,9 @@ def fuse(teachers, methods, notes, family_of=None, today=None):
                                        "sources": [s["url"] for s in n.get("sources") or []][:4]} for n in ns[:4]],
                           "science_notes": len(ns), "examples": examples[:4],
                           # three kinds of evidence: several teachers do it, learners talk about it, research supports it
-                          "evidence_kinds": int(len(who) >= 3) + int(sum(voice.values()) >= 3) + int(bool(ns))})
+                          "evidence_kinds": int(len(who) >= 3) + int(sum(voice.values()) >= 3) + int(bool(ns)),
+                          # the same count with nothing taken from learners' comments (23 December 2026): what will stand when that body goes
+                          "evidence_without_comments": int(len(who) >= 3) + int(bool(ns))})
     by_tag = {p["tag"]: p for p in practices}
     practices.sort(key=lambda p: (-p["evidence_kinds"], -p["teachers"], -sum(p["learner_voice"].values()), p["tag"]))
     adapt = []
@@ -1485,24 +1547,52 @@ def fuse(teachers, methods, notes, family_of=None, today=None):
         if tag in PRACTICES:
             hard[tag] += c
     limits = Counter(a["kind"] for a in adapt if a["kind"] in ("different_body", "no_partner", "small_space"))
+    # What is hard, as the films themselves show it (23 December 2026). Until this day "when it is hard" was keyed on what learners wrote
+    # under lessons, and nothing of that kind is asked for any more (pipeline/closed.py; VULNERABILITIES.md, J52). Measured that day on the
+    # library: with the comments taken away 38 of 39 default rules still stood and none of the 14 answers to a difficulty did. A film holds
+    # two things about a difficulty: the one a teacher names when offering another way (an adaptation), and what a teacher does at a hard
+    # moment (before a hard part, after a mistake), each given a practice by the reader of the lesson. The count is of teachers, not moments.
+    film = {}
+    on_film = lambda tag, m: film.setdefault(tag, {"teachers": set(), "names": [], "moments": []})
+    for m in oks:   # best-ranked teachers first
+        who = m.get("teacher_key") or m["teacher"]
+        for a in m["method"]["adaptations"]:
+            tag = ADAPT_KINDS.get(a["kind"])
+            if tag in PRACTICES and _described(a.get("difficulty")):
+                f = on_film(tag, m); f["teachers"].add(who)
+                f["names"].append({"difficulty": a["difficulty"], "teacher": m["teacher"], "dance": m.get("dance"), "url": _link(m, a["t"])})
+        for x in block(m).get("moments") or []:
+            if x.get("moment") in HARD_MOMENTS and x.get("tag") in PRACTICES and _described(x.get("says")):
+                f = on_film(x["tag"], m); f["teachers"].add(who)
+                f["moments"].append({"moment": x["moment"], "says": x["says"], "teacher": m["teacher"], "dance": m.get("dance"), "url": _link(m, x["t"])})
+    met = lambda tag: len(film[tag]["teachers"]) if tag in film else 0
     # what a teacher who stays with one learner for years would keep in mind about them; the numbers say how often the evidence shows it
     learner_model = [
-        {"remember": "what this learner finds hard", "seen_most": hard.most_common(5)},
+        {"remember": "what this learner finds hard", "seen_most": hard.most_common(5), "met_on_film": sorted(([t, met(t)] for t in film if met(t) >= FILM_MIN), key=lambda r: (-r[1], r[0]))[:5]},
         {"remember": "what made a step click for them", "seen_most": clicked.most_common(5)},
         {"remember": "which feeling comes up, and what answered it", "seen_most": [[f["feeling"], f["seen"]] for f in felt[:5]]},
         {"remember": "the way into a dance that works for them", "seen_most": Counter(x for m in oks for x in m["method"]["entry_points"]).most_common(4)},
         {"remember": "how much talk and how much movement they like", "seen_most": Counter(m["method"]["pace"]["talk_vs_move"] for m in oks if m["method"]["pace"]["talk_vs_move"]).most_common(3)},
         {"remember": "their body, their room and whether they have a partner", "seen_most": limits.most_common(3)}]
-    # how BDF adjusts: what learners say is hard → what the teachers offer for it → what the research adds
+    # how BDF adjusts: what is hard (as teachers meet it on film, and as learners wrote it until 21 December) → what the teachers offer → what the research adds
     adjust = []
     weight = lambda tag: sum(c for (x, _), c in struggles.items() if x == tag)
-    for tag in sorted({t for t, _ in struggles if t in by_tag}, key=lambda t: (-weight(t), t)):
-        offers = [a for a in adapt if a["tag"] == tag][:3] or [{"difficulty": "", "adjustment": e["what"], "teacher": e["teacher"], "dance": e["dance"], "url": e["url"]} for e in by_tag[tag]["examples"][:2]]
-        adjust.append({"tag": tag, "comments": weight(tag), "learners_say": [th for (x, th), _ in struggles.most_common() if x == tag][:3],
+    for tag in sorted({t for t, _ in struggles if t in by_tag} | {t for t in film if t in by_tag and met(t) >= FILM_MIN}, key=lambda t: (-met(t), -weight(t), t)):
+        f = film.get(tag) or {"names": [], "moments": []}
+        # what is offered: another way a teacher gives for a named difficulty; where none was named, what a teacher does at the hard moment itself;
+        # and only then (a difficulty known from learners' comments alone) an example of the practice
+        offers = ([a for a in adapt if a["tag"] == tag][:3]
+                  or [{"difficulty": "", "adjustment": x["says"], "teacher": x["teacher"], "dance": x["dance"], "url": x["url"]} for x in _spread(f["moments"], 2)]
+                  or [{"difficulty": "", "adjustment": e["what"], "teacher": e["teacher"], "dance": e["dance"], "url": e["url"]} for e in by_tag[tag]["examples"][:2]])
+        named = list({re.sub(r"\W+", " ", x["difficulty"].lower()).strip(): x["difficulty"] for x in reversed(_spread(f["names"], len(f["names"])))}.values())[::-1]   # each difficulty once, the best-ranked teacher's wording first
+        adjust.append({"tag": tag, "teachers": met(tag), "teachers_name": named[:3], "at_the_hard_moment": _spread(f["moments"], 3),
+                       "comments": weight(tag), "learners_say": [th for (x, th), _ in struggles.most_common() if x == tag][:3],
                        "teachers_offer": [{k: o[k] for k in ("difficulty", "adjustment", "teacher", "dance", "url")} for o in offers],
-                       "research": [x for n in by_tag[tag]["science"][:2] for x in n["for_the_teacher"][:1]]})
+                       "research": [x for n in by_tag[tag]["science"][:2] for x in n["for_the_teacher"][:1]],
+                       "stands_on": [w for w, has in (("film", met(tag) >= FILM_MIN), ("comments", weight(tag))) if has]})
     dna = [{"theme": theme, "tag": t, "do": PRACTICE[t][1], "evidence_kinds": by_tag[t]["evidence_kinds"], "teachers": by_tag[t]["teachers"], "families": by_tag[t]["families"],
-            "learner_comments": sum(by_tag[t]["learner_voice"].values()), "research_notes": by_tag[t]["science_notes"]}
+            "learner_comments": sum(by_tag[t]["learner_voice"].values()), "research_notes": by_tag[t]["science_notes"],
+            "stands_without_comments": by_tag[t]["evidence_without_comments"] >= 2}
            for theme, tags in THEMES for t in tags if by_tag[t]["evidence_kinds"] >= 2]
     count = lambda field, allowed: [[k, c] for k, c in Counter(x for m in oks for x in (m["method"]["screen"][field] if field in ("views", "on_screen", "editing") else m["method"][field])).most_common() if k in allowed]
     waits = sorted(m["method"]["pace"]["seconds_before_first_movement"] for m in oks if m["method"]["pace"]["seconds_before_first_movement"] is not None)
@@ -1526,11 +1616,18 @@ def fuse(teachers, methods, notes, family_of=None, today=None):
                        "science_notes": len(topics), "science_topics_total": len(SCIENCE), "paper_notes": len(papers),
                        "science_findings_checked": sum(len(n.get("findings") or []) for n in sci),
                        "practices_total": len(PRACTICES), "practices_with_two_or_more_kinds": sum(1 for p in practices if p["evidence_kinds"] >= 2),
-                       "practices_with_all_three": sum(1 for p in practices if p["evidence_kinds"] == 3)},
+                       "practices_with_all_three": sum(1 for p in practices if p["evidence_kinds"] == 3),
+                       # 23 December 2026: what stands on the films and the studies alone, counted beside what still leans on learners' comments
+                       "default_rules": len(dna), "default_rules_standing_without_comments": sum(1 for d in dna if d["stands_without_comments"]),
+                       "difficulties_named_on_film": sum(len(f["names"]) for f in film.values()), "hard_moments_on_film": sum(len(f["moments"]) for f in film.values()),
+                       "answers_to_a_difficulty": len(adjust), "answers_standing_on_film": sum(1 for a in adjust if "film" in a["stands_on"]),
+                       "answers_standing_on_comments_alone": sum(1 for a in adjust if a["stands_on"] == ["comments"])},
             "new_in_7_days": {"lessons": len(week), "teachers": sorted({m["teacher"] for m in week})[:12],
                               "research_notes": sum(1 for n in sci if _days_since(n.get("written_at"), today) < 7)},
             "how_to_use": ["dna: what the teacher does by default; a rule appears only where two or more kinds of evidence agree, and evidence_kinds says how strong it is",
-                           "adjustments: when a learner says something is hard, what teachers offer for it and what the research adds",
+                           "adjustments: when something is hard: how many teachers meet that difficulty on film (teachers), the difficulty as they name it (teachers_name), what they do "
+                           "before a hard part and after a mistake (at_the_hard_moment), what they offer and what the research adds. learners_say and comments are what "
+                           "learners wrote under lessons until 21 December 2026: nothing is added to them, and stands_on says which of the two an answer rests on",
                            "mentor.moments: what teachers say at the moments that decide whether a learner stays; mentor.creed: what they believe, sorted; "
                            "mentor.feelings: when a learner shows a feeling, how teachers have answered it; mentor.voice: how they sound",
                            "learner_model: what to keep in mind about one learner over time, so that the teaching fits them better the longer they stay",
@@ -1560,7 +1657,10 @@ def render(s):
           f"| Learner comments read (kept as themes, no names) | {c['comments_read']:,} |",
           f"| Moments where a teacher adapts to a difficulty | {c['adaptations_seen']:,} |",
           f"| Research notes with checked quotes | {c['science_notes']} of {c['science_topics_total']} topics, and {pl(c['paper_notes'], 'paper')} from the open search ({c['science_findings_checked']:,} findings) |",
-          f"| Teaching practices backed by two or more kinds of evidence | {c['practices_with_two_or_more_kinds']} of {c['practices_total']} ({c['practices_with_all_three']} by all three) |", "",
+          f"| Teaching practices backed by two or more kinds of evidence | {c['practices_with_two_or_more_kinds']} of {c['practices_total']} ({c['practices_with_all_three']} by all three) |",
+          f"| Default rules that stand on teachers and studies alone, with nothing from learners' comments | {c['default_rules_standing_without_comments']} of {c['default_rules']} |",
+          f"| Answers to a difficulty that stand on what the films show | {c['answers_standing_on_film']} of {c['answers_to_a_difficulty']} ({c['answers_standing_on_comments_alone']} on learners' comments alone) |",
+          f"| On film: difficulties a teacher names when offering another way; moments before a hard part and after a mistake | {c['difficulties_named_on_film']:,}; {c['hard_moments_on_film']:,} |", "",
           "Three kinds of evidence are joined for every practice: **teachers** (at least three ranked teachers do it), **learners** (their comments speak of it) and **research** (a note with checked quotes). ●●● means all three.", ""]
     n7 = s["new_in_7_days"]
     L += [f"New in the last seven days: {n7['lessons']} lessons studied" + (f" ({', '.join(n7['teachers'][:8])})" if n7["teachers"] else "") + f", {n7['research_notes']} research notes.", ""]
@@ -1573,12 +1673,19 @@ def render(s):
             L.append(f"**{theme}**")
             L += [f"- {d['do']} {stars[d['evidence_kinds']]} ({pl(d['teachers'], 'teacher')} in {pl(d['families'], 'dance family', 'dance families')}; {pl(d['learner_comments'], 'learner comment')}; {pl(d['research_notes'], 'research note')})" for d in rows]
             L.append("")
-    L += ["## How the Best Dance Friend adjusts", "", "What learners say is hard, what the teachers offer for it, and what the research adds. Built only from the evidence below.", ""]
+    L += ["## How the Best Dance Friend adjusts", "",
+          "What is hard, what the teachers offer for it, and what the research adds. Built only from the evidence below. A difficulty is first what the films show: "
+          "the one a teacher names when offering another way, and what a teacher does before a hard part and after a mistake. What learners wrote under lessons was "
+          "read until 21 December 2026 and is not added to.", ""]
     if not s["adjustments"]:
-        L += ["No learner difficulty has been matched to a teacher's answer yet.", ""]
-    for a in s["adjustments"][:14]:
-        L.append(f"**{name(a['tag'])}** ({pl(a['comments'], 'comment')})")
-        L.append("- Learners say: " + "; ".join(a["learners_say"]))
+        L += ["No difficulty has been matched to a teacher's answer yet.", ""]
+    for a in s["adjustments"][:20]:
+        L.append(f"**{name(a['tag'])}** ({pl(a['teachers'], 'teacher')} on film" + (f"; {pl(a['comments'], 'comment')}" if a["comments"] else "") + ")")
+        if a["teachers_name"]:
+            L.append("- Teachers name it: " + "; ".join(a["teachers_name"]))
+        L += [f"- {MOMENTS[x['moment']]}: {x['says']} ([{x['teacher']}, {x['dance']}]({x['url']}))" for x in a["at_the_hard_moment"][:2]]
+        if a["learners_say"]:
+            L.append("- Learners wrote: " + "; ".join(a["learners_say"]))
         L += [f"- A teacher's answer: {(o['difficulty'] + ' → ') if o['difficulty'] else ''}{o['adjustment']} ([{o['teacher']}, {o['dance']}]({o['url']}))" for o in a["teachers_offer"][:2]]
         L += [f"- Research: {x}" for x in a["research"][:1]]
         L.append("")
