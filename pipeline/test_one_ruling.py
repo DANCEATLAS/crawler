@@ -114,6 +114,19 @@ class TheWholeCatalogueAtOnce(unittest.TestCase):
         self.assertIn("kathak", h)                      # the entry that earned it keeps it
         self.assertIn("marked", h)                      # what the entry earned alone is settled by own_ruling, not here
 
+    def test_a_reading_ends_the_familys_hold_and_no_other(self):
+        # Capoeira and the Polonaise were filed under ritual and sacred: the filing is a mark to be read, like a keyword
+        styles = dict(self.STYLES, capoeira=style("capoeira", "Capoeira", "Q10", "ritual-sacred"), **{"capoeira-brazil": style("capoeira-brazil", "Capoeira", "Q10", "latin-caribbean")})
+        held = restriction.holds(styles, self.OWN)
+        self.assertEqual((held["capoeira"], held["capoeira-brazil"]), ({"why": "family"}, {"why": "same_dance", "with": "capoeira"}))
+        opened = restriction.holds(styles, self.OWN, read_open={"capoeira", "kathak", "kathak-india", "marked"})
+        self.assertNotIn("capoeira", opened)
+        self.assertNotIn("capoeira-brazil", opened)             # nothing carries to its twin any more
+        self.assertEqual(opened["kathak"], {"why": "own"})      # the writer's own mark is not opened by a reading
+        self.assertEqual(opened["kathak-india"], {"why": "same_dance", "with": "kathak"})
+        self.assertEqual(opened["marked"], {"why": "unread"})   # what the entry earned alone is settled by own_ruling
+        self.assertEqual(opened["straight"], {"why": "family"})  # filed there and not read as open: held
+
     def test_the_carrier_is_the_entry_that_earned_it(self):
         styles = {"a": style("a", "Pendet", "Q1", "ritual-sacred"), "b": style("b", "Pendet", "Q1"), "c": style("c", "Pendet", "Q1")}
         h = restriction.holds(styles, {"c": "own"})
@@ -122,7 +135,7 @@ class TheWholeCatalogueAtOnce(unittest.TestCase):
 
     def test_the_sentence_a_reader_is_given(self):
         self.assertIn("Kathak", restriction.note({"why": "same_dance", "with": "kathak"}, {"kathak": "Kathak"}))
-        self.assertIn("its own community has published", restriction.note({"why": "family"}))
+        self.assertIn("not yet read as open", restriction.note({"why": "family"}))
         self.assertIn("not yet read", restriction.note({"why": "unread"}))
         self.assertEqual(restriction.note(None), restriction.NOTES["own"])
         self.assertIn("another entry", restriction.note({"why": "same_dance"}))
@@ -147,6 +160,11 @@ class WhatMustNeverBeTrueOfTheList(unittest.TestCase):
         self.assertEqual(seen["one_dance_two_rulings"], [["kathak", "kathak-india"]])
         self.assertEqual(seen["ritual_and_sacred_not_withheld"], ["listed", "rite"])
         self.assertEqual(restriction.contradictions(index, freed={"kathak-india", "rite", "listed"}), {"one_dance_two_rulings": [], "ritual_and_sacred_not_withheld": []})
+
+    def test_an_entry_filed_under_ritual_and_sacred_and_read_as_open_is_not_a_slip(self):
+        index = {"capoeira": {"state": "active_ready", "family": "ritual-sacred", "read_open": True, "name": "Capoeira"},
+                 "rite": {"state": "building", "family": "ritual-sacred", "name": "Rite of spring"}}
+        self.assertEqual(restriction.contradictions(index)["ritual_and_sacred_not_withheld"], ["rite"])
 
     def test_a_list_that_keeps_the_rule(self):
         index = {"kathak": {"state": "teaching_withheld", "is_sacred": True, "wikidata_qid": "Q1", "name": "Kathak"},
@@ -300,6 +318,35 @@ class TheCatalogueIsBuiltWithTheRuling(TemporaryProject):
         self.assertEqual(deep["salsa"]["teaching"]["basic_steps"], ["Step to the side on count one"])
         self.assertIn("lesson_ladder", deep["salsa"]["episode_brief"])
         self.assertNotIn("Step to the side", json.dumps({s: deep[s] for s in ("kathak", "kathak-india", "rite")}))
+
+    def test_a_profile_filed_under_ritual_and_sacred_and_read_as_open_is_taught_again(self):
+        self.build()
+        rec = jload("research_results/rite.json")
+        styles = self.build({"rite": {"version": restriction.VERSION, "verdict": "open", "fingerprint": restriction.fingerprint(rec)}})
+        self.assertNotIn(HELD, styles["rite"])
+        self.assertTrue(styles["rite"]["read_open"])
+        self.assertIn("tutorials", styles["rite"])
+        self.assertEqual(jload("public/catalog/stats.json")["counters"]["ritual_and_sacred_read_as_open"], 1)
+        readiness.run(".", DAY)
+        activation.run(".", DAY)
+        out = door.run(".", DAY)
+        self.assertNotIn("error", out)                                      # read as open: the door's own count does not take it for a slip
+        self.assertEqual(jload("public/catalog/index.json")["dances"]["rite"]["state"], "building")
+        # a reading of an older text opens nothing: the profile was written again since
+        styles = self.build({"rite": {"version": restriction.VERSION, "verdict": "open", "fingerprint": "of an older text"}})
+        self.assertEqual(styles["rite"][HELD], {"why": "family"})
+        self.assertNotIn("read_open", styles["rite"])
+        # and a reading that found a restriction makes it the dance's own mark
+        styles = self.build({"rite": {"version": restriction.VERSION, "verdict": "restricted", "fingerprint": restriction.fingerprint(rec)}})
+        self.assertEqual(styles["rite"][HELD], {"why": "own"})
+
+    def test_the_profiles_filed_under_ritual_and_sacred_are_read(self):
+        self.build()
+        todo = [slug for slug, _ in restriction.targets(10)]
+        self.assertEqual(todo, ["rite"])                                    # kathak is the writer's own mark: not read again; the others are not filed there and carry no keyword mark
+        rec = jload("research_results/rite.json")
+        self.save("pipeline_state/" + restriction.STATE, {"rite": {"version": restriction.VERSION, "verdict": "open", "fingerprint": restriction.fingerprint(rec)}})
+        self.assertEqual(restriction.targets(10), [])                       # read: not read again while the profile stands
 
     def test_a_hold_that_ends_leaves_no_mark_behind(self):
         self.build()
