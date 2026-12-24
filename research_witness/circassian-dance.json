@@ -1,0 +1,87 @@
+{
+ "slug": "circassian-dance",
+ "version": 4,
+ "fingerprint": "f06c18ed252cfa70",
+ "asked_at": "2026-12-24T19:53:14Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Circassian_dance",
+   "kind": "encyclopedia",
+   "chars": 12818
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Circassian_music",
+   "kind": "encyclopedia",
+   "chars": 8000
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "no sentence that stands was offered for any statement"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Circassian dance is an important and defining part of the culture of Circassian people.",
+   "stands_on": "https://en.wikipedia.org/wiki/Circassian_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Children living in Adyghe communities in Israel receive dance instruction from a young school age.",
+   "stands_on": "https://en.wikipedia.org/wiki/Circassian_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Circassian men wear a black military-style stage outfit called a cherkes.",
+   "stands_on": "https://en.wikipedia.org/wiki/Circassian_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The term Wuj translates to mean moving forward or advancing in Circassian.",
+   "stands_on": "https://en.wikipedia.org/wiki/Circassian_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Pshine is a traditional Circassian accordion instrument and playing style.",
+   "stands_on": "https://en.wikipedia.org/wiki/Circassian_music",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Qaashuo is a musical piece composed in 4/4 time.",
+   "stands_on": "https://en.wikipedia.org/wiki/Circassian_music",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 1
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Circassian_dance",
+   "quote": "Pshine (Adyghe: Пшынэ), a type of Circassian accordion (related to the Georgian accordion) and its associated playing style.",
+   "why": "not in the source word for word"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

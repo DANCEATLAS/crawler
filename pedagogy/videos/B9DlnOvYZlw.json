@@ -1,0 +1,161 @@
+{
+ "youtube_id": "B9DlnOvYZlw",
+ "slug": "meringue-haiti",
+ "dance": "Haitian Meringue",
+ "title": "StepFlix Kompa Merengue, Level 1, class 5: music interpretation",
+ "channel": "StepFlix",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-24T18:39:56Z",
+ "url": "https://www.youtube.com/watch?v=B9DlnOvYZlw",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor explains musical concepts and theory extensively before having students dance. He presents instructional segments with calm delivery and clear categorization.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:09",
+    "segment": "intro",
+    "note": "Instructor introduces himself and partner"
+   },
+   {
+    "t": "0:14",
+    "segment": "context",
+    "note": "Explains purpose of the DVD and defines dancing"
+   },
+   {
+    "t": "0:44",
+    "segment": "breakdown",
+    "note": "Explains five elements of music construction"
+   },
+   {
+    "t": "2:13",
+    "segment": "context",
+    "note": "Defines kompa and its characteristics"
+   },
+   {
+    "t": "3:19",
+    "segment": "music_practice",
+    "note": "Demonstration to music with partner"
+   }
+  ],
+  "counting_scheme": "and-1-and-2-and-3-and-4",
+  "cues": [
+   "quick quick quick quick quick quick",
+   "hips action"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "structured breakdown of musical elements"
+   ],
+   "what_hinders": [
+    "long theoretical lectures without physical practice early on"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:29",
+    "text": "Dancing as we all know is the interpretation of music."
+   },
+   {
+    "t": "1:13",
+    "text": "First, the rhythm of the music."
+   },
+   {
+    "t": "2:13",
+    "text": "Kompa is the Haitian social dance."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 9,
+    "end_s": 14,
+    "topic": "teaching",
+    "observation": "Instructor standing facing camera with partner standing beside him in dance posture",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 319,
+    "end_s": 335,
+    "topic": "movement",
+    "observation": "Instructor and partner demonstrate basic weight shift and hip movement in place to music",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact weight transfer details",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Focuses heavily on musical structure and theory before introducing movement."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-24T18:48:40Z",
+  "window": {
+   "start_s": 24,
+   "end_s": 504,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": true,
+    "counting": "1-and-2-and-3-and-4",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a theoretical lecture on musical interpretation in kompa merengue with no step-by-step dance instructions or breakdown.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "and-1-and-2-and-3-and-4",
+    "steps": [
+     {
+      "t": "3:20",
+      "name": "Basic step",
+      "counts": "and-1-and-2-and-3-and-4",
+      "feet": "The weight shifts from one foot to the other, with a small step to the side, then back to center.",
+      "body": "The hips move in a circular motion, following the rhythm of the music."
+     },
+     {
+      "t": "4:18",
+      "name": "Turn",
+      "counts": "and-1-and-2-and-3-and-4",
+      "feet": "The dancers step and pivot, turning in place.",
+      "body": "The dancers hold hands and turn together, maintaining the hip movement."
+     }
+    ],
+    "pattern": "The basic step is repeated, with turns incorporated into the pattern.",
+    "cannot_tell": "The exact speed of the music and the specific footwork details are sometimes obscured by the camera angle.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

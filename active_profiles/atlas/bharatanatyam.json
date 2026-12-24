@@ -1,13 +1,69 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Extensive use of mudras (hand gestures) such as Pataka and Alapadma; arms often held in wide, geometric lines.",
+      "difficulty": "advanced",
+      "footwork": "Rhythmic striking (Kuttanam), heel-strikes (Udghattita), and sliding (Skhalita).",
+      "formation_and_space": "Solo dancer occupies the center; musicians are seated at the back or side.",
+      "hips_and_torso": "Torso remains upright; bends occur only from the hips.",
+      "levels_and_jumps": "Includes jumps (utplavana) and floor-level movements in muzhumandi.",
+      "partnering": "Traditionally solo; modern troupe formations use geometric spacing.",
+      "posture": "Fixed upper torso, straight back, with legs in aramandi (semi-seated diamond shape).",
+      "signature_moves": [
+        {
+          "description": "The foundational semi-seated posture with knees turned out 180 degrees.",
+          "name": "Aramandi"
+        },
+        {
+          "description": "A full squatting position with knees wide apart.",
+          "name": "Muzhumandi"
+        }
+      ],
+      "tempo_feel": "Shifts between slow, expressive abhinaya and extremely fast, rhythmic nritta.",
+      "what_to_avoid": "Avoid slouching the back or allowing the knees to collapse inward from the turned-out position."
+    },
+    "music_profile": {
+      "instruments": [
+        "Mridangam",
+        "Cymbals (Citalam)",
+        "Flute",
+        "Violin",
+        "Veena",
+        "Tambura"
+      ],
+      "meter": "Varies by tala (e.g., Adi Tala 8 beats, Rupaka Tala 3 beats)",
+      "mood_keywords": [
+        "devotional",
+        "rhythmic",
+        "intense",
+        "graceful"
+      ],
+      "musical_form": "Margam (Alarippu, Jathiswaram, Shabdam, Varnam, Padam, Thillana)",
+      "reference_recordings": [],
+      "rhythm_pattern": "Complex syncopated patterns called Jatis",
+      "sound_description": "A lead vocalist sings melodic ragas while a nattuvanar recites rhythmic syllables (sollukattu) punctuated by sharp cymbal strikes. The mridangam provides a deep, resonant percussive base that mirrors the dancer's ankle bells.",
+      "tempo_bpm": "",
+      "vocal_style": "Carnatic classical vocalization"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Primarily solo; the dancer remains center stage, facing the audience.",
+      "level_notes": "Training typically takes 10-12 years before a solo debut (Arangetram).",
+      "rhythm": "Complex talas (rhythmic cycles) dictated by the nattuvanar's cymbals."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2cb1971480e1bf438ccd9dcb8250859465e487237757666911367634e0ca8a53",
+  "fingerprint": "bbea837c5529e7cf46f89551b843ae0ba037045ca4f1d1b370c9dc3efc5e8527",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +71,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific biomechanical differences between the Pandanallur and Kalakshetra banis? Evidence needed: https://en.wikipedia.org/wiki/Bharatanatyam"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +99,18 @@
   ],
   "music_options": [],
   "name": "Bharatanatyam",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "fddb0c831adcebe9",
+      "next_evidence": "https://en.wikipedia.org/wiki/Bharatanatyam",
+      "question": "What are the specific biomechanical differences between the Pandanallur and Kalakshetra banis?",
+      "source": "https://en.wikipedia.org/wiki/Bharatanatyam",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide precise technical instruction for different stylistic variants."
+    }
+  ],
+  "research_file": "research_results/bharatanatyam.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +122,11 @@
   "slug": "bharatanatyam",
   "sources": [
     "https://en.wikipedia.org/wiki/Bharatanatyam",
-    "https://www.britannica.com/list/6-classical-dances-of-india"
+    "https://www.wikidata.org/wiki/Q334156",
+    "https://es.wikipedia.org/wiki/Bharatanatyam",
+    "https://fr.wikipedia.org/wiki/Bharata_natyam",
+    "https://pt.wikipedia.org/wiki/Bharatanatyam",
+    "https://de.wikipedia.org/wiki/Bharatanatyam"
   ],
   "state": "teaching_withheld",
   "video_evidence": []

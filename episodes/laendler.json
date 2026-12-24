@@ -1,0 +1,806 @@
+{
+ "slug": "laendler",
+ "name": "Landler",
+ "pack_version": "e2",
+ "built_at": "2026-12-24T19:37:24Z",
+ "researched_at": "2026-12-24T18:11:45Z",
+ "qc_score": 9.7,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An Alpine folk dance historian with deep knowledge of regional Austrian and Swiss traditions.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Landler",
+   "Landler",
+   "Landlertanz",
+   "German Dance",
+   "Ländlertanz"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Landler",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Rustic Roots of the Waltz",
+     "This is Landler. Late 18th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (G4Yd-Ru3RRQ)",
+     "Title card: Landler · Austria · Late 18th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Ländler originated in rural Alpine regions, with the name appearing around 1800 as a shortening of 'ländlicher Tanz' or referencing the 'Landl' district of Upper Austria.",
+     "It gained widespread popularity across Austria, southern Germany, and Switzerland during the late eighteenth and early nineteenth centuries.",
+     "Over time, its transition into urban dance halls influenced the development of the waltz."
+    ],
+    "on_screen": [
+     "Map: Austria · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The Ländler functioned historically as a crucial social and courtship dance in Alpine communities, allowing young men to demonstrate physical skill and agility.",
+     "It also served as a communal group presentation for male associations known as a Rud or Pass.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: SAFDF 2016 HIFD performs German dances (https://archive.org/details/safdf-2016)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The Ländler is danced as a couple or group dance featuring hopping, stamping, and intricate arm figures.",
+     "Participants execute complex turns beneath arms and improvise steps while incorporating yodeling, clapping, and foot-stamping.",
+     "Historically, men wore heavy hobnail boots to emphasize the stamping rhythm before the dance was refined for urban ballrooms.",
+     "Watch for Arm turns."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (G4Yd-Ru3RRQ)",
+     "Captions name each signature move as it appears",
+     "Formation: couple dance and group dance where participants move in a shared space"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Ländler music is predominantly in three-four time, though rare variants exist in two-four or seven-eight time.",
+     "Tempo varies from sixty to one hundred eighty beats per minute.",
+     "Listen for the Styrian harmonica, fiddle, zither.",
+     "The pulse is 3/4 time (rarely 2/4 or 7/8) at about 60 beats a minute.",
+     "A moderate triple-meter acoustic sound driven by the bright, reedy tones of a Styrian harmonica or zither, underscored by rhythmic stamping and vocal yodeling."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Dornbacher Ländler — Josef Lanner; Seventeen Ländler — Franz Schubert",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Originally performed in rural settings and village halls, dancers wore traditional regional attire, with men specifically wearing heavy hobnail boots for stamping.",
+     "In nineteenth-century urban dance halls, the attire and footwear became more refined and elegant."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Classical composers who wrote or incorporated Ländler music include Wolfgang Amadeus Mozart, Ludwig van Beethoven, Franz Schubert, Joseph Haydn, Anton Bruckner, Gustav Mahler, Alban Berg, and Josef Lanner.",
+     "Regional variants include the Schleunige in the Salzkammergut, the Steirischer Tanz, the Salzkammergut-Landler, the Mühlviertel variant, the Innviertler Landler, and the Innerschweiz Ländler.",
+     "The Ländler is a direct ancestor of the Viennese waltz and shares historical ties with the allemande, the Zwiefacher, and the Schuhplattler."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Landler is parent of waltz: The Ländler is widely considered the direct rustic predecessor of the Viennese waltz.",
+     "Landler is sibling of Schuhplattler: Shares common Alpine roots, physical stamping, and regional overlap in Bavaria and Austria.",
+     "Landler is sibling of allemande: Frequently grouped together under the generic term German Dance in late 18th-century publications."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how the rugged Alpine Ländler evolved from booted mountain stomps into the elegant waltzes of Vienna.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "the first steps of Landler",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: the first steps of Landler.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An Alpine folk dance historian with deep knowledge of regional Austrian and Swiss traditions."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "complex arm figures and hand-holds under which partners turn"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3 2-2-3 3-2-3 4-2-3. The meter is 3/4 time (rarely 2/4 or 7/8).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 42 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Footwork from the sources: hopping and stamping"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 2-2-3 3-2-3 4-2-3",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 2-2-3 3-2-3 4-2-3",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3 2-2-3 3-2-3 4-2-3.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 60 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the first steps of Landler.",
+      "The Ländler functioned historically as a crucial social and courtship dance in Alpine communities, allowing young men to demonstrate physical skill and agility.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Landler",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Landler.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An Alpine folk dance historian with deep knowledge of regional Austrian and Swiss traditions."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "complex arm figures and hand-holds under which partners turn"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3 2-2-3 3-2-3 4-2-3. The meter is 3/4 time (rarely 2/4 or 7/8).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 42 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 2-2-3 3-2-3 4-2-3",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Arm turns: Couples rotate and weave underneath each other's arms using intricate hand-holds."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 2-2-3 3-2-3 4-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3 2-2-3 3-2-3 4-2-3.",
+      "Full tempo, the whole sequence, twice. Formation: couple dance and group dance where participants move in a shared space"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 60 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Landler.",
+      "Classical composers who wrote or incorporated Ländler music include Wolfgang Amadeus Mozart, Ludwig van Beethoven, Franz Schubert, Joseph Haydn, Anton Bruckner, Gustav Mahler, Alban Berg, and Josef Lanner.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Landler",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Landler.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An Alpine folk dance historian with deep knowledge of regional Austrian and Swiss traditions."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "complex arm figures and hand-holds under which partners turn"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3 2-2-3 3-2-3 4-2-3. The meter is 3/4 time (rarely 2/4 or 7/8).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 42 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 2-2-3 3-2-3 4-2-3",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Arm turns: Couples rotate and weave underneath each other's arms using intricate hand-holds."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 2-2-3 3-2-3 4-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3 2-2-3 3-2-3 4-2-3.",
+      "Full tempo, the whole sequence, twice. Formation: couple dance and group dance where participants move in a shared space"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 60 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Landler.",
+      "The Ländler is a direct ancestor of the Viennese waltz and shares historical ties with the allemande, the Zwiefacher, and the Schuhplattler.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 60,
+  "meter": "3/4 time (rarely 2/4 or 7/8)",
+  "rhythm_pattern": null,
+  "instruments": [
+   "Styrian harmonica",
+   "fiddle",
+   "zither"
+  ],
+  "vocal_style": "yodeling, Gstanzl singing, lumpeliedli",
+  "musical_form": "8-bar or 16-bar repeating melodic sections",
+  "mood": [
+   "cheerful",
+   "moderate",
+   "lively",
+   "rustic"
+  ],
+  "sound_description": "A moderate triple-meter acoustic sound driven by the bright, reedy tones of a Styrian harmonica or zither, underscored by rhythmic stamping and vocal yodeling.",
+  "listen_before_composing": [
+   "Dornbacher Ländler — Josef Lanner",
+   "Seventeen Ländler — Franz Schubert"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Landler (Austria). Meter 3/4 time (rarely 2/4 or 7/8). Tempo about 60 bpm. Instruments: Styrian harmonica, fiddle, zither. Vocal style: yodeling, Gstanzl singing, lumpeliedli. Form: 8-bar or 16-bar repeating melodic sections. Mood: cheerful, moderate, lively, rustic. It should sound like this: A moderate triple-meter acoustic sound driven by the bright, reedy tones of a Styrian harmonica or zither, underscored by rhythmic stamping and vocal yodeling. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 42
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 60
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "G4Yd-Ru3RRQ",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Originally performed in rural settings and village halls, dancers wore traditional regional attire, with men specifically wearing heavy hobnail boots for stamping. In nineteenth-century urban dance halls, the attire and footwear became more refined and elegant.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AGlaspalast_M%C3%BCnchen_1897_081.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Glaspalast_M%C3%BCnchen_1897_081.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Glaspalast_M%C3%BCnchen_1897_081.jpg/1280px-Glaspalast_M%C3%BCnchen_1897_081.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Emil Rau / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGlaspalast_M%C3%BCnchen_1897_081.jpg",
+    "description": "Ein Landler"
+   }
+  ],
+  "footage": [
+   {
+    "title": "SAFDF 2016 HIFD performs German dances",
+    "url": "https://archive.org/details/safdf-2016",
+    "year": null,
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Traditional Alpine wooden dance floors",
+   "Styrian harmonica and zither instruments",
+   "Intricate partner arm turns and hand-holds",
+   "Historical ballroom illustrations from nineteenth-century Vienna"
+  ],
+  "costume_notes": "Originally performed in rural settings and village halls, dancers wore traditional regional attire, with men specifically wearing heavy hobnail boots for stamping. In nineteenth-century urban dance halls, the attire and footwear became more refined and elegant.",
+  "setting_notes": "The Ländler functioned historically as a crucial social and courtship dance in Alpine communities, allowing young men to demonstrate physical skill and agility. It also served as a communal group presentation for male associations known as a Rud or Pass.",
+  "map": {
+   "country": "Austria",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3 2-2-3 3-2-3 4-2-3",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "1-2-3 2-2-3 3-2-3 4-2-3",
+   "one two three"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "music_practice"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Basic Steps",
+    "counts": "1-2-3 2-2-3 3-2-3 4-2-3",
+    "description": "Following steps moving from right to left in 3/4 count"
+   },
+   {
+    "name": "Second Figure",
+    "counts": "1-2-3 2-2-3 3-2-3 4-2-3",
+    "description": "Weight on left foot, raising right foot to kick and hop simultaneously"
+   },
+   {
+    "name": "Petal Flick",
+    "counts": "1-2-3 2-2-3 3-2-3 4-2-3",
+    "description": "Facing partner and moving directly backwards"
+   }
+  ]
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "teaching steps written out",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/L%C3%A4ndler",
+  "https://www.wikidata.org/wiki/Q166705",
+  "https://de.wikipedia.org/wiki/Ländler",
+  "https://es.wikipedia.org/wiki/Landler",
+  "https://fr.wikipedia.org/wiki/Ländler"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "4aa25bc675c57f21652698c8d913d5212a47ce8d3bf8e670b2eb3d61c701a8db",
+ "hero_checked": "pass"
+}

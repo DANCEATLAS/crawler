@@ -1,13 +1,52 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Solo, couple, quartet, or chain dance forms",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Jumping movements (danses sautées / ugrós)",
+      "partnering": "Can be performed solo, in couples, in quartets, or in open chains by men, women, or mixed groups",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "Energetic jumping character",
+      "what_to_avoid": "Avoid dancing with implements such as sticks, crooks, or axes, which define the related kanásztánc and botoló rather than the ugrós"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "joyful",
+        "improvisational"
+      ],
+      "musical_form": "Played as part of a suite-like dance cycle (táncciklus)",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Dance rhymes (táncszó) shouted in two to four lines to the rhythm of the music rather than sung"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Solo, couple, quartet, or chain formation",
+      "level_notes": "Characterized by energetic jumping movements and an absence of strict choreographic rules, relying on individual improvisation.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "8a41b9c18ca8e3bcf3e7254e47baefbad8e97fb85c686fc622bb9090ad3d6a05",
+  "fingerprint": "05bed41785118da46d2621e61b31038596356ac67390d420cd8423a71c497c20",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +54,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: footwork, posture",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What musical meters and tempo ranges characterize the regional subtypes cinege, mars, dus, and oláhos? Evidence needed: Review Ernő Pesovár's 1965 study 'Les types de la danse folklorique hongroise' in Studia Musicologica."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +73,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact basic jumping motifs, foot strikes, and arm coordinations for Transdanubian ugrós (Dunántúli ugrós)? Evidence needed: Consult György Martin's foundational 1974 text 'Les danses populaires hongroises' or ethnographic film records from the Institute for Musicology."
     ]
   },
   "id": "atlas:ugros",
@@ -45,7 +85,26 @@
   ],
   "music_options": [],
   "name": "Ugros",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "4010f122d349fdf3",
+      "next_evidence": "Consult György Martin's foundational 1974 text 'Les danses populaires hongroises' or ethnographic film records from the Institute for Musicology.",
+      "question": "What are the exact basic jumping motifs, foot strikes, and arm coordinations for Transdanubian ugrós (Dunántúli ugrós)?",
+      "source": "https://fr.wikipedia.org/wiki/Danse_hongroise",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profiles, lesson ladders, and adaptations cannot be created without precise source-verified descriptions or demonstrations of basic footwork."
+    },
+    {
+      "domain": "research",
+      "id": "f5ff520ef3e8d723",
+      "next_evidence": "Review Ernő Pesovár's 1965 study 'Les types de la danse folklorique hongroise' in Studia Musicologica.",
+      "question": "What musical meters and tempo ranges characterize the regional subtypes cinege, mars, dus, and oláhos?",
+      "source": "https://fr.wikipedia.org/wiki/Danse_hongroise",
+      "status": "candidate_unreviewed",
+      "why_needed": "To program accurate audio tracks and interactive rhythm detection for each distinct subtype."
+    }
+  ],
   "research_file": "research_results/ugros.json",
   "runtime_active": false,
   "scope": {
@@ -56,7 +115,11 @@
     "session_modes": []
   },
   "slug": "ugros",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
+    "https://www.wikidata.org/wiki/Q1162469",
+    "https://fr.wikipedia.org/wiki/Danse_hongroise"
+  ],
   "state": "researching",
   "video_evidence": []
 }

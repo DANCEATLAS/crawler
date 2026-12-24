@@ -278,29 +278,19 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    }
   ],
   "via": {
+   "arms": "performance",
    "signature_moves": "lesson",
    "rhythm": "lesson",
+   "sound": "performance",
    "mistakes": "lesson",
    "study_video": "lesson"
   }
@@ -468,6 +458,63 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "UR__Z16AuLY",
+   "url": "https://www.youtube.com/watch?v=UR__Z16AuLY",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "various outdoor and indoor settings including parks, beaches, stages, and home rooms",
+    "dancers": "mixed group of soloists and small groups of men and women",
+    "formation_and_space": "individual dancers or pairs facing the camera or side by side",
+    "posture": "upright torso with soft knees, weight shifting between feet",
+    "footwork": "small steps, foot taps, and weight shifts keeping time with the beat",
+    "arms_and_hands": "arms held near hips or akimbo, with rapid shoulder rolls, shimmies, and isolations",
+    "hips_and_torso": "torso relatively upright with intense shoulder shimmies and chest isolations",
+    "partnering": "none or side-by-side dancing without physical contact",
+    "levels_jumps_turns": "occasional turns and low squatting positions",
+    "costume_and_props": "casual western clothing (t-shirts, hoodies, leggings) and traditional Ethiopian white dresses with patterned borders",
+    "cannot_infer": "exact footwork details are obscured in some clips due to framing and camera movement",
+    "music_heard": {
+     "instruments": [
+      "keyboard",
+      "drums",
+      "electronic synth"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 3,
+      "end_s": 5,
+      "what": "rapid shoulder rolling and shaking while facing a partner"
+     },
+     {
+      "start_s": 36,
+      "end_s": 42,
+      "what": "intense shoulder shimmies with hands on hips outdoors on a wooden deck"
+     },
+     {
+      "start_s": 105,
+      "end_s": 110,
+      "what": "deep squat while executing rapid shoulder shimmies on stage"
+     },
+     {
+      "start_s": 142,
+      "end_s": 147,
+      "what": "side-by-side synchronized shoulder shaking and torso movement indoors"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -477,6 +524,6 @@
   "polished": false,
   "file": "episodes/eskista-ethiopia.json"
  },
- "fingerprint": "21d7a73f7a2eeb54",
- "updated": "2026-12-23"
+ "fingerprint": "5c994581e6d59f47",
+ "updated": "2026-12-24"
 }

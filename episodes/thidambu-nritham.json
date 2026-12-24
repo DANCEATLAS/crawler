@@ -1,0 +1,387 @@
+{
+ "slug": "thidambu-nritham",
+ "name": "Thidambu Nritham",
+ "pack_version": "e2",
+ "built_at": "2026-12-24T19:37:25Z",
+ "researched_at": "2026-12-24T17:58:09Z",
+ "qc_score": 9.55,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Thidambu Nritham",
+   "Thidambu Nritham",
+   "Thidambu Nritham temple dance",
+   "Thidambunritham"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Thidambu Nritham",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Carrying a ten-kilogram bamboo replica of the deity on his head, a priestly dancer steps out of the sanctuary into the festival grounds to perform a ritual art six centuries old.",
+     "This is Thidambu Nritham. Traditional (estimated 600-700 years old)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (CtFO5mF2QQQ)",
+     "Title card: Thidambu Nritham · India · Traditional (estimated 600-700 years old)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Thidambu Nritham is believed to be over 600 to 700 years old and follows the principles of dance laid down in the Natyashastra.",
+     "The origin cannot be easily traced, but Tulu Brahmins migrating to North Malabar during Kolathiri might have introduced it from Karnataka where a form of Nritham called Darsana Bali was in vogue.",
+     "Legends connect the practice to sites like Trichambaram, where deities Lord Krishna and Balarama are said to have danced before an aging devotee."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Performed as a Hindu ritual art in temples, often during annual festivals such as the major event at Trichambaram running from 22nd Kumbham to 6th Meenam.",
+     "The dancer acts as a living vehicle of the divine by carrying the decorated image of the deity on his head.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The performance begins with Kotti Urayikkal, a drumming session in different rhythms that prepares the performer and viewer.",
+     "The dancer carries the thidambu replica weighing about 10 kg on his head while executing precise footwork to the rhythms of the drums.",
+     "The performance unfolds in stages like Urayal, Thakiladi adantha, Chembada, and Pamchan."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (CtFO5mF2QQQ)",
+     "Signature moves — MISSING"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "signature_moves"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical accompaniment is driven by percussion.",
+     "Five of the seven musicians play percussions to direct the rhythm of the footwork, while the drumming style transitions through structured beats such as Kotti Urayikkal, Thakiladi adantha, Chembada, and Pamchan.",
+     "Listen for the drums."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dancer wears a skirt of pleated cloth, a silk vest, earrings, bangles, necklaces, and a decorated turban called ushnipeetam.",
+     "The staging takes place both inside and outside temples in North Malabar and Kasaragod districts, accompanied by two lamp-bearers holding lamps aloft."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Puthumana Govindan Namboothiri from Kanhangad is noted as a major temple dancer who dedicated his life to rejuvenating and organizing Thidambu Nritham into a famous temple dance.",
+     "Performed in temples across the North Malabar and Kasaragod regions of Kerala, with specific local variations associated with temple legends such as the Trichambaram festival.",
+     "Linked historically and stylistically to classical principles of the Natyashastra, with possible historical roots connected to Karnataka's Darsana Bali."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [],
+    "on_screen": [
+     "Connections — MISSING"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Thidambu Nritham is a sacred Hindu temple ritual dance involving the carrying of a deity replica and performance by designated priestly communities."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Witness the sacred temple ritual of Thidambu Nritham where a priest balances a heavy deity image on his head.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "drums"
+  ],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "devotional",
+   "ritualistic"
+  ],
+  "sound_description": null,
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Thidambu Nritham (India). Instruments: drums. Mood: devotional, ritualistic. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "CtFO5mF2QQQ",
+   "checked_by_vision_model": false,
+   "title": "thidambu nritham interviews 4"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The dancer wears a skirt of pleated cloth, a silk vest, earrings, bangles, necklaces, and a decorated turban called ushnipeetam. The staging takes place both inside and outside temples in North Malabar and Kasaragod districts, accompanied by two lamp-bearers holding lamps aloft.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AThitambu_Nritham%284%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AThidambunruththam.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AThidambu_nritham_-_900.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Thitambu_Nritham%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Thitambu_Nritham%284%29.jpg/1280px-Thitambu_Nritham%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Vaikoovery / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThitambu_Nritham%284%29.jpg",
+    "description": "Thitambu Nritham"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Thidambunruththam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Thidambunruththam.jpg/1280px-Thidambunruththam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Vinayaraj / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThidambunruththam.jpg",
+    "description": "Thidambunruththam - തിടമ്പുനൃത്തം - വയത്തൂർ കാലിയാർ ശിവക്ഷേത്രത്തിൽ നിന്നും"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Thidambu_nritham_-_900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/45/Thidambu_nritham_-_900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Skala.anand / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThidambu_nritham_-_900.jpg",
+    "description": "Thidambu Nritham"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "ushnipeetam turban",
+   "pleated skirt",
+   "bamboo deity replica",
+   "temple lamps"
+  ],
+  "costume_notes": "The dancer wears a skirt of pleated cloth, a silk vest, earrings, bangles, necklaces, and a decorated turban called ushnipeetam. The staging takes place both inside and outside temples in North Malabar and Kasaragod districts, accompanied by two lamp-bearers holding lamps aloft.",
+  "setting_notes": "Performed as a Hindu ritual art in temples, often during annual festivals such as the major event at Trichambaram running from 22nd Kumbham to 6th Meenam. The dancer acts as a living vehicle of the divine by carrying the decorated image of the deity on his head.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "120 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 120,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "one two three",
+   "uno dos",
+   "paso uno",
+   "deong-ttakki-deongtta-eolssu",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed reference footage",
+  "signature moves",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Thidambu_Nritham",
+  "https://www.wikidata.org/wiki/Q3525251"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "c86dbc7b1ce1ab9a38f3806461a84309c7aca886bf5f9f28905db55a699590f3",
+ "hero_checked": null
+}

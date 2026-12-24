@@ -1,13 +1,81 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Four couples arranged in a square set.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Couples interact within the square figures and transition to closed-hold couple dances.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "The initial structured figures of the set before transitioning to couple dances.",
+          "name": "Proper Quadrille Figures"
+        },
+        {
+          "description": "The shift from square formation to creolized 19th-century couple dancing.",
+          "name": "Biguine/Mazouk transition"
+        }
+      ],
+      "tempo_feel": "Varies by figure, from formal quadrille pacing to the lilt of the mazouk.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Accordion",
+        "Violin",
+        "Guitar",
+        "Tanbou dibas",
+        "Chacha",
+        "Malakach",
+        "Triangle",
+        "Tibwa",
+        "Syak"
+      ],
+      "meter": "Variable (includes 2/4 for biguine and 3/4 for valse/mazurka)",
+      "mood_keywords": [
+        "social",
+        "rhythmic",
+        "festive",
+        "structured"
+      ],
+      "musical_form": "Sets consisting of proper quadrille figures followed by couple dances.",
+      "reference_recordings": [
+        {
+          "artist": "Ariste Ramier",
+          "title": "Early vinyl recordings"
+        },
+        {
+          "artist": "Abel Marcille Commandeur",
+          "title": "Early vinyl recordings"
+        }
+      ],
+      "rhythm_pattern": "African-influenced syncopation applied to European ballroom meters.",
+      "sound_description": "A blend of melodic accordion and violin lines punctuated by the sharp, metallic scraping of the syak rasp and the steady pulse of the tanbou dibas frame drum.",
+      "tempo_bpm": "",
+      "vocal_style": "Spoken commands and rhythmic calls by the konmandé."
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Sets of four couples in a square.",
+      "level_notes": "Requires a caller (konmandé) to direct the sequence of figures.",
+      "rhythm": "Creolized 19th-century rhythms including biguine and mazurka syncopation."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ba1a2b54546a777c589595cc0451190716baa55578868fc02203dd006dc335f2",
+  "fingerprint": "ad2764caa0dbff4ea131f51917467337225669040a4cf4ab16a71129c399bc17",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +83,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What is the standard order of figures in a Guadeloupean balakadri? Evidence needed: https://en.wikipedia.org/wiki/Kwadril"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +101,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns for the 'proper' quadrille figures in the Guadeloupean style? Evidence needed: https://en.wikipedia.org/wiki/Kwadril"
     ]
   },
   "id": "atlas:kwadril-gwadloup",
@@ -45,8 +113,27 @@
   ],
   "music_options": [],
   "name": "Quadrille (Guadeloupean)",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "c10f71d457a440bf",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kwadril",
+      "question": "What are the specific footwork patterns for the 'proper' quadrille figures in the Guadeloupean style?",
+      "source": "https://en.wikipedia.org/wiki/Kwadril",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a usable teaching guide for the movement_profile.footwork field."
+    },
+    {
+      "domain": "research",
+      "id": "e0f562e9c50e5b3c",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kwadril",
+      "question": "What is the standard order of figures in a Guadeloupean balakadri?",
+      "source": "https://en.wikipedia.org/wiki/Kwadril",
+      "status": "candidate_unreviewed",
+      "why_needed": "To complete the musical_form and teaching.basic_steps fields."
+    }
+  ],
+  "research_file": "research_results/kwadril-gwadloup.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +145,8 @@
   "slug": "kwadril-gwadloup",
   "sources": [
     "https://en.wikipedia.org/wiki/Kwadril",
-    "https://www.lesilesdeguadeloupe.com/en/explore/culture-and-heritage/music-dance-of-guadeloupe/quadrille/"
+    "https://www.wikidata.org/wiki/Q3412607",
+    "https://fr.wikipedia.org/wiki/Quadrille_créole"
   ],
   "state": "researching",
   "video_evidence": []

@@ -1,13 +1,65 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Holding ornate wooden sticks upright or pointing to the ground as props; carrying a sword and flag",
+      "difficulty": "advanced",
+      "footwork": "Walking steps in counter-clockwise circles (plimbări), high jumps, pirouettes, and leg swinging",
+      "formation_and_space": "Circular formation moving counter-clockwise, with complex figures performed in place",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "High jumps creating the visual impression of flying, combined with pirouettes",
+      "partnering": "Group ensemble dancing in unison or responsive formations under the vătaf; no partner holds",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Counter-clockwise walking steps in a circle to establish tempo and rhythm.",
+          "name": "Plimbări"
+        },
+        {
+          "description": "Complex acrobatic figures performed in place between promenades, featuring high jumps and leg swings.",
+          "name": "Mișcare"
+        }
+      ],
+      "tempo_feel": "Energetic and acrobatic",
+      "what_to_avoid": "Breaking the ritual oath of secrecy, violating chastity during the nine-day ritual period, or irreverence toward the sacred flag."
+    },
+    "music_profile": {
+      "instruments": [
+        "Violin",
+        "Accordion"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "ritualistic",
+        "acrobatic",
+        "driving"
+      ],
+      "musical_form": "Sectional dance accompaniment matching plimbări walks and stationary mișcare figures",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Fiddle melodies supported by accordion harmonies, punctuated continuously by the sharp jingle of ankle bells and ritual shouts of dancers.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Ceremonial shouts (strigături) such as 'war, dear ones, war!'"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Counter-clockwise circle transitioning to stationary lines or circle spots",
+      "level_notes": "Due to its sacred, oath-bound nature and ritual brotherhood restrictions, teaching steps are withheld.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ccea0527faa297b307324ccf761acf6b4fee0dabe6e43ccd78c9c718e99287a6",
+  "fingerprint": "4a1f232b5b2d353d3489456882794ff6f81eaf08f642ea4b0b41be01e8bf5a7b",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +67,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: posture",
+      "music_structure: meter, rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -27,7 +78,8 @@
       "language: current human review with evidence and scope",
       "rights: current human review with evidence and scope",
       "social_accessibility: current human review with evidence and scope",
-      "Declare languages, audiences, session modes and territories covered by review"
+      "Declare languages, audiences, session modes and territories covered by review",
+      "Investigate: What parts of the Căluș ritual and choreographic repertoire are strictly restricted to initiated brotherhood members versus permissible for public educational display? Evidence needed: Ethnographic studies of Romanian folklore pedagogy or UNESCO safeguarding documentation on community consent."
     ],
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
@@ -45,8 +97,18 @@
   ],
   "music_options": [],
   "name": "Calusari",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "review",
+      "id": "0b64233bc2afbfd6",
+      "next_evidence": "Ethnographic studies of Romanian folklore pedagogy or UNESCO safeguarding documentation on community consent.",
+      "question": "What parts of the Căluș ritual and choreographic repertoire are strictly restricted to initiated brotherhood members versus permissible for public educational display?",
+      "source": "https://en.wikipedia.org/wiki/C%C4%83lu%C8%99ari",
+      "status": "candidate_unreviewed",
+      "why_needed": "Because the ritual involves sacred oaths, fairy healing beliefs, and traditional secrecy, guidance is needed on whether any basic steps can be taught outside the fraternal community."
+    }
+  ],
+  "research_file": "research_results/calusari.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +120,12 @@
   "slug": "calusari",
   "sources": [
     "https://en.wikipedia.org/wiki/C%C4%83lu%C8%99ari",
-    "https://ich.unesco.org/en/RL/clu-ritual-00090"
+    "https://www.wikidata.org/wiki/Q369261",
+    "https://es.wikipedia.org/wiki/Căluș",
+    "https://fr.wikipedia.org/wiki/Căluș",
+    "https://pt.wikipedia.org/wiki/Căluşari",
+    "https://de.wikipedia.org/wiki/Călușari"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

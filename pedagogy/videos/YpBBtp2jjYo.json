@@ -150,5 +150,74 @@
   ],
   "distinctive_method": "The teacher uses a combination of demonstration and rhythmic counting to teach the dance, with a focus on timing and coordination."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-24T18:42:18Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:05",
+      "name": "Basic step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "stepping in and out of the bamboo poles, shifting weight side to side",
+      "body": "arms relaxed at sides, body upright"
+     },
+     {
+      "t": "0:32",
+      "name": "Basic step slow",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "stepping in and out of the bamboo poles slowly",
+      "body": "arms relaxed at sides, body upright"
+     },
+     {
+      "t": "0:55",
+      "name": "Basic step dancing and heating the bamboo",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "stepping in and out of the bamboo poles while rhythmically tapping poles",
+      "body": "arms relaxed at sides, body upright"
+     }
+    ],
+    "pattern": "The basic steps repeat in a continuous sequence as dancers step between and over the moving bamboo poles.",
+    "cannot_tell": "exact weight transfer details due to camera angle and distance",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "1:02",
+      "name": "Basic step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step in and out of the bamboo poles, alternating feet",
+      "body": "Arms are held out to the sides for balance"
+     },
+     {
+      "t": "1:43",
+      "name": "Basic step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step in and out of the bamboo poles, alternating feet",
+      "body": "Arms are held out to the sides for balance"
+     }
+    ],
+    "pattern": "The dancers step in and out of the bamboo poles in a rhythmic pattern, while the people on the sides move the poles in and out to the beat.",
+    "cannot_tell": "The exact speed of the dance and the specific names of the steps beyond the basic step.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.8
+ }
 }

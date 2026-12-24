@@ -1,0 +1,76 @@
+{
+ "youtube_id": "NHI_7CySZK4",
+ "slug": "verbunkos",
+ "dance": "Verbunkos",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T18:59:33Z",
+ "url": "https://www.youtube.com/watch?v=NHI_7CySZK4",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoors on a grassy lawn in front of a traditional whitewashed building with a thatched roof, daytime",
+  "dancers": "group of nine men",
+  "formation_and_space": "a loose semi-circle and line formation facing forward or towards each other, dancing on the spot and moving around the space",
+  "posture": "upright and erect torso, knees bending dynamically with springy leg action and weight shifts",
+  "footwork": "complex stepping patterns including heel-clicks, alternating taps, high knee lifts, and stamping on the beat; exact foot placement details occluded by boots and camera angles",
+  "arms_and_hands": "arms held out to the sides, hands resting on hips, gesturing, or touching hat brims; some dancers hold wide sleeves of white shirts",
+  "hips_and_torso": "torso remains upright with occasional slight leans and turns; hips move naturally with leg lifts and foot strikes",
+  "partnering": "none, solo dancing within a group formation",
+  "levels_jumps_turns": "frequent jumps with leg extensions or heel clicks in the air, single turns, upright standing level",
+  "costume_and_props": "traditional male attire including dark trousers, white shirts with billowy sleeves, dark vests or jackets, black boots, and brimmed hats",
+  "cannot_infer": "rapid boot strikes and exact weight-transfer mechanics are difficult to observe due to camera distance and video resolution",
+  "music_heard": {
+   "instruments": [
+    "violins",
+    "double bass"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 17,
+    "end_s": 22,
+    "what": "a dancer steps forward, extends one leg out with heel touching the ground, and performs a sharp heel-click turn"
+   },
+   {
+    "start_s": 46,
+    "end_s": 51,
+    "what": "dancers lift high knee steps while holding arms wide and turning on the spot"
+   },
+   {
+    "start_s": 116,
+    "end_s": 123,
+    "what": "group synchronized high kicks with straight legs extending forward while stepping on the beat"
+   },
+   {
+    "start_s": 141,
+    "end_s": 146,
+    "what": "dancers leap into the air with bent knees and feet tucked beneath them, landing in rhythm"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:09:44Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Szatmári verbunk, a regional Hungarian male recruitment dance",
+    "why": "The video features traditional male attire, boot-slapping, heel-clicks, and high jumps performed to violin music, consistent with the regional Hungarian verbunkos tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

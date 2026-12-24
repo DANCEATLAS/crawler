@@ -2,18 +2,18 @@
  "contract": "da_music_card_v1",
  "slug": "kullawada",
  "name": "Kullawada",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 9,
-  "missing": 20
+  "one_witness": 12,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
    "state": "missing",
-   "the_catalogues_were_asked": false
+   "the_catalogues_were_asked": true
   },
   "tradition": {
    "state": "one witness",
@@ -59,7 +59,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Entre Gente Huancayo, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -72,7 +78,30 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Primer paso",
+     "counts": "derecha - izquierda",
+     "teacher": "Entre Gente Huancayo",
+     "lesson": "N6lXoe_MZkk"
+    },
+    {
+     "step": "Segundo paso",
+     "counts": "1-2, 1-2-3",
+     "teacher": "Entre Gente Huancayo",
+     "lesson": "N6lXoe_MZkk"
+    },
+    {
+     "step": "Tercer paso",
+     "counts": "derecha - izquierda",
+     "teacher": "Entre Gente Huancayo",
+     "lesson": "N6lXoe_MZkk"
+    }
+   ],
+   "witnesses": [
+    "the teacher Entre Gente Huancayo, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -143,7 +172,28 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Adelante y atrás",
+     "teachers": 1
+    },
+    {
+     "call": "Derecha",
+     "teachers": 1
+    },
+    {
+     "call": "Derecha izquierda",
+     "teachers": 1
+    },
+    {
+     "call": "Izquierda",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -167,5 +217,5 @@
   "the_tradition_is_named": "Bolivia, Altiplano (Aymara)",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }

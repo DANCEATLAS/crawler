@@ -1,0 +1,843 @@
+{
+ "slug": "ugros",
+ "name": "Ugros",
+ "pack_version": "e2",
+ "built_at": "2026-12-24T19:37:25Z",
+ "researched_at": "2026-12-24T17:06:00Z",
+ "qc_score": 9.7,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced Táncház instructor and Hungarian dance researcher fluent in regional variations of Transdanubia",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Ugros",
+   "ugros",
+   "dunántúli ugrós",
+   "danses sautées"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Ugros",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Jump Without the Weapon",
+     "This is Ugros. Old stratum (pre-18th century)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (z4436LbnHgY)",
+     "Title card: Ugros · Hungary · Old stratum (pre-18th century)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The ugrós belongs to the old stratum of Hungarian folk dances, which encompasses dance types documented before the 18th century and tracing back to the Middle Ages.",
+     "Ethnologist György Martin categorized Hungarian dance into this medieval old layer and an 18th-to-19th-century new layer.",
+     "The ugrós developed in close parallel to herdsmen's and weapon dances such as the hajdútánc and kanásztánc."
+    ],
+    "on_screen": [
+     "Map: Hungary · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The ugrós formed part of the small village repertoire of four or five core dance types maintained by rural communities.",
+     "It was integrated into dance suites during communal gatherings, allowing personal expression through spontaneous physical improvisation and shouted dance rhymes.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The ugrós is performed as an energetic jumping dance without implements.",
+     "It can be danced solo, in couples, in quartets, or in chain formations by men, women, or mixed groups.",
+     "Unlike codified modern styles, there is an almost total absence of strict choreographic rules, allowing dancers wide latitude for personal improvisation and motif construction."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (z4436LbnHgY)",
+     "Signature moves — MISSING",
+     "Formation: Solo, couple, quartet, or chain dance forms"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "signature_moves"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "music_and_instruments",
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Image gallery: 6 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "György Martin established the foundational historical taxonomy dividing Hungarian dance into old and new strata and documenting the ugrós.",
+     "László Lajtha and Sándor Gönyey were early 1920s pioneers who recorded village traditions on film and phonograph.",
+     "Regional subtypes of ugrós are distinguished by the complexity of their motif repertoires and local designations, including cinege, mars, dus, oláhos, and féloláhos.",
+     "The ugrós descends from medieval European dance forms and shares structural, formal, and motif traits with the herdsmen's kanásztánc, differing only by dispensing with weapons or sticks."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Ugros is sibling of kanásztánc: Closely related in structure, form, and motifs, but kanásztánc uses implements like sticks or axes while ugrós is danced without them.",
+     "Ugros is sibling of legényes: Both belong to the old stratum; legényes superseded ugrós in central Transylvania with more complex eight-measure structures.",
+     "Ugros is variant of féloláhos: A regional Gyimes variant representing a transition between the freer ugrós and the regulated legényes.",
+     "Ugros is sibling of karikázó: A fellow old-stratum dance of medieval origin, performed as a sung circle dance by women."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover Hungary's oldest jumping dance, an improvised medieval tradition that discarded the herdsman's stick to leap free.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "the first steps of Ugros",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: the first steps of Ugros.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Táncház instructor and Hungarian dance researcher fluent in regional variations of Transdanubia"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid dancing with implements such as sticks, crooks, or axes, which define the related kanásztánc and botoló rather than the ugrós"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the first steps of Ugros.",
+      "The ugrós formed part of the small village repertoire of four or five core dance types maintained by rural communities.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Ugros",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Ugros.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Táncház instructor and Hungarian dance researcher fluent in regional variations of Transdanubia"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid dancing with implements such as sticks, crooks, or axes, which define the related kanásztánc and botoló rather than the ugrós"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Solo, couple, quartet, or chain dance forms"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Ugros.",
+      "György Martin established the foundational historical taxonomy dividing Hungarian dance into old and new strata and documenting the ugrós.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Ugros",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Ugros.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Táncház instructor and Hungarian dance researcher fluent in regional variations of Transdanubia"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid dancing with implements such as sticks, crooks, or axes, which define the related kanásztánc and botoló rather than the ugrós"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Solo, couple, quartet, or chain dance forms"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Ugros.",
+      "The ugrós descends from medieval European dance forms and shares structural, formal, and motif traits with the herdsmen's kanásztánc, differing only by dispensing with weapons or sticks.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [],
+  "vocal_style": "Dance rhymes (táncszó) shouted in two to four lines to the rhythm of the music rather than sung",
+  "musical_form": "Played as part of a suite-like dance cycle (táncciklus)",
+  "mood": [
+   "energetic",
+   "joyful",
+   "improvisational"
+  ],
+  "sound_description": null,
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Ugros (Hungary). Vocal style: Dance rhymes (táncszó) shouted in two to four lines to the rhythm of the music rather than sung. Form: Played as part of a suite-like dance cycle (táncciklus). Mood: energetic, joyful, improvisational. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "z4436LbnHgY",
+   "checked_by_vision_model": true,
+   "title": "Dunantuli Ugros, Dunantul, Hungary"
+  },
+  "wardrobe": {
+   "policy": "neutral dress: the sources do not describe the costume yet",
+   "dress_the_narrator": false,
+   "restricted_attire": false,
+   "from_sources": null,
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABikkessy_Heinbucher_Verbunkos_dud%C3%A1s.jpg",
+    "https://commons.wikimedia.org/wiki/File%3APSM_V41_D775_Csardas_hungarian_folk_dance.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKass%C3%A1k_Klub%2C_a_Seb%C5%91-egy%C3%BCttes_t%C3%A1nch%C3%A1za._Fortepan_88685.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Bikkessy_Heinbucher_Verbunkos_dud%C3%A1s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bikkessy_Heinbucher_Verbunkos_dud%C3%A1s.jpg/1280px-Bikkessy_Heinbucher_Verbunkos_dud%C3%A1s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "József Bikkessy Heinbucher / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABikkessy_Heinbucher_Verbunkos_dud%C3%A1s.jpg",
+    "description": "Jozsef Dudas, az 32. Eszterházy hussar regiment verbunkos bagpipe player - Hungarian  Verbunkos Bagpiper"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/PSM_V41_D775_Csardas_hungarian_folk_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/PSM_V41_D775_Csardas_hungarian_folk_dance.jpg/1280px-PSM_V41_D775_Csardas_hungarian_folk_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APSM_V41_D775_Csardas_hungarian_folk_dance.jpg",
+    "description": "Csárdás - Hungarian folk dance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Kass%C3%A1k_Klub%2C_a_Seb%C5%91-egy%C3%BCttes_t%C3%A1nch%C3%A1za._Fortepan_88685.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Kass%C3%A1k_Klub%2C_a_Seb%C5%91-egy%C3%BCttes_t%C3%A1nch%C3%A1za._Fortepan_88685.jpg/1280px-Kass%C3%A1k_Klub%2C_a_Seb%C5%91-egy%C3%BCttes_t%C3%A1nch%C3%A1za._Fortepan_88685.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "FOTO:Fortepan — ID 88685: Adományozó/Donor: Urbán Tamás. archive copy at the Wayback Machine / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKass%C3%A1k_Klub%2C_a_Seb%C5%91-egy%C3%BCttes_t%C3%A1nch%C3%A1za._Fortepan_88685.jpg",
+    "description": "Kassák Klub, a Sebő-együttes táncháza."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Debreceni_Hajd%C3%BA_T%C3%A1ncegy%C3%BCttes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Debreceni_Hajd%C3%BA_T%C3%A1ncegy%C3%BCttes.jpg/1280px-Debreceni_Hajd%C3%BA_T%C3%A1ncegy%C3%BCttes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Hajdugirl / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADebreceni_Hajd%C3%BA_T%C3%A1ncegy%C3%BCttes.jpg",
+    "description": "Tükörcserepek - Tiszai Zsuzsa és Lovas Bálint 20 éves jubileumi műsora a Debreceni Csokonai Nemzeti Színházban 2014"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/T%C3%A1ncegy%C3%BCttes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/T%C3%A1ncegy%C3%BCttes.jpg/1280px-T%C3%A1ncegy%C3%BCttes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Koós Ildikó / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AT%C3%A1ncegy%C3%BCttes.jpg",
+    "description": "Kecskemét Táncegyüttes"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ballo_Cluj_Kalotaszeg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Ballo_Cluj_Kalotaszeg.jpg/1280px-Ballo_Cluj_Kalotaszeg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Acquario51 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABallo_Cluj_Kalotaszeg.jpg",
+    "description": "This media has been taken in the country: Romania"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Transdanubian rural landscape",
+   "Vintage phonograph field recordings",
+   "Táncház community dance circle"
+  ],
+  "costume_notes": null,
+  "setting_notes": "The ugrós formed part of the small village repertoire of four or five core dance types maintained by rural communities. It was integrated into dance suites during communal gatherings, allowing personal expression through spontaneous physical improvisation and shouted dance rhymes.",
+  "map": {
+   "country": "Hungary",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "508 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 508,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "remate",
+   "right left right",
+   "hop back",
+   "un dos",
+   "let's go",
+   "putar"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "instruments",
+  "a verified recording to listen to",
+  "licensed reference footage",
+  "posture, arms and hands",
+  "signature moves",
+  "the music & instruments section",
+  "the costume & setting section",
+  "teaching steps written out"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
+  "https://www.wikidata.org/wiki/Q1162469",
+  "https://fr.wikipedia.org/wiki/Danse_hongroise"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "e93db5013dbca855bf854fd84b30de1b7d7ee147b55394d891125282fe03b2ec",
+ "hero_checked": "pass"
+}

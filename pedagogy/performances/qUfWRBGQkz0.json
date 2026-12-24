@@ -1,0 +1,67 @@
+{
+ "youtube_id": "qUfWRBGQkz0",
+ "slug": "landler",
+ "dance": "Landler",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T18:57:21Z",
+ "url": "https://www.youtube.com/watch?v=qUfWRBGQkz0",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Formal outdoor terrace or courtyard at night, bordered by hedges and classical statues, with a group of onlookers watching.",
+  "dancers": "One couple (one man and one woman) dancing as a solo pair.",
+  "formation_and_space": "A single couple moving across the paved floor in a circular path.",
+  "posture": "Upright and formal, with erect torso and light knee bend.",
+  "footwork": "Gliding and stepping steps moving to the musical beat; exact weight transfer cannot be seen due to camera distance.",
+  "arms_and_hands": "Partnered hand holds, with arms raised and woman turning under the man's arm.",
+  "hips_and_torso": "Torso remains upright and relatively still while turning and moving.",
+  "partnering": "Close partnered hold transitioning into turns under raised arms.",
+  "levels_jumps_turns": "Frequent graceful turns under the arm and circular spinning movements.",
+  "costume_and_props": "Man in a formal tuxedo with white gloves; woman in a light-colored calf-length dress with a full skirt.",
+  "cannot_infer": "Exact footwork details and weight shifts are obscured by wide shots and dark lighting.",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "strings",
+    "brass"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "triple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 12,
+    "end_s": 25,
+    "what": "The couple spins together in a closed dance hold while traveling in a circle."
+   },
+   {
+    "start_s": 35,
+    "end_s": 40,
+    "what": "The man raises one hand to guide the woman into an underarm turn."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:08:41Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A cinematic interpretation of the Ländler dance.",
+    "why": "The scene depicts a stylized version of the Ländler, featuring the characteristic underarm turns and circular partner movements associated with the traditional Alpine dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

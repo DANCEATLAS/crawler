@@ -2,7 +2,7 @@
  "slug": "xaxado",
  "name": "Xaxado",
  "pack_version": "e2",
- "built_at": "2026-12-23T18:45:04Z",
+ "built_at": "2026-12-24T19:37:25Z",
  "researched_at": "2026-12-19T15:35:27Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -777,8 +777,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -786,6 +786,8 @@
    "tempo progression: slow → full"
   ],
   "cues": [
+   "1-2-3",
+   "uma arrasta duas arrasta trs para",
    "1-2-3 e a terceira batida  a batida mais forte",
    "xaxado batido com p direito",
    "xaxado batido com p esquerdo",
@@ -798,10 +800,16 @@
   "common_mistakes": [],
   "segment_order": [
    "intro",
+   "warmup",
    "breakdown",
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Passo Base",
+    "counts": "1-2-3",
+    "description": "Basic dragging step moving the right foot forward and sliding with counts."
+   },
    {
     "name": "Ataque",
     "counts": "none",
@@ -846,11 +854,6 @@
     "name": "Meia-lua",
     "counts": "not specified",
     "description": "A step involving a semi-circular motion with the foot."
-   },
-   {
-    "name": "Miudinho",
-    "counts": "not specified",
-    "description": "A step involving small, quick movements."
    }
   ]
  },
@@ -868,6 +871,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "53b16cfdedc8cab6419a1353fa4e57738fbb9c5a746af466f967e1eda00ff7b7",
+ "input_fingerprint": "e42e4e0492a0738efd0cb9d1765d3ecdb7421a38c817ef7d04ec26cf675060ad",
  "hero_checked": "pass"
 }

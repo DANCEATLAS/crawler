@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "farandole",
  "name": "Farandole",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FR"
@@ -12,7 +12,9 @@
   "name": "Farandole",
   "country": "France",
   "country_code": "FR",
+  "flag_emoji": "🇫🇷",
   "region": "Provence",
+  "family": "folk-circle",
   "era": "Name attested from the 18th c.; practiced earlier",
   "tagline": "Open-chain community dance of Provence led by a leader.",
   "profile": "The farandole is an open-chain community dance of Provence in 6/8 time, in which dancers join hands (or link by handkerchief/ribbon) in a long line led by a leader who waves a flag and guides the chain through spirals, serpentines and arches (Wikipedia; Britannica). It is accompanied by the galoubet (a three-holed pipe) and the tambourin (a long Provencal tabor), both played by a single tambourinaire. Danced at major Provencal feasts (Corpus Christi; Tarascon's Tarasque festival) and embedded in the Provencal Christmas creche tradition. It resembles the gavotte, jig and tarantella; the Revolutionary carmagnole is a derivative.",
@@ -20,7 +22,9 @@
   "aliases": [
    "farandola",
    "faraudole",
-   "Provencal chain dance"
+   "Provencal chain dance",
+   "farandoulo",
+   "farandoule"
   ],
   "related": [
    "gavotte",
@@ -29,7 +33,13 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Farandole",
-   "https://www.britannica.com/art/farandole"
+   "https://www.britannica.com/art/farandole",
+   "https://www.wikidata.org/wiki/Q1396228",
+   "https://fr.wikipedia.org/wiki/Farandole",
+   "https://es.wikipedia.org/wiki/Farandola_(danza)",
+   "https://de.wikipedia.org/wiki/Farandole",
+   "https://it.wikipedia.org/wiki/Farandola",
+   "https://archive.org/details/31761122033863"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Farandole",
   "wikidata_qid": "Q1396228",
@@ -42,6 +52,48 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-24T17:21:16Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The farandole stands as the most iconic communal chain dance of Provence. While twentieth-century folklorists such as Violet Alford postulated ancient Greek roots tracing back to Theseus and the Crane Dance, modern dance historians note that the name itself is only attested in French print beginning in 1776, with no documented connection to medieval dance forms. The carmagnole of the French Revolution developed as a historical offshoot of the dance. In civic memory, the farandole possesses both festive and dark chapters, notably in 1815 when an angry crowd in Toulouse used the chain formation to encircle and murder General Jean-Pierre Ramel.\n\nTechnically, the farandole is danced by an open, wandering chain of men and women, sometimes numbering up to a hundred participants. In historical documentation recorded in the County of Nice, dancers hold hands and skip to every beat of the music. On strong beats, dancers land on one foot, alternating left and right while the other foot is raised in the air; on weak beats, both feet come together. Dancers also execute skipped side steps. A designated leader—traditionally an unmarried man or the village abbat-mage—guides the head of the chain through elaborate geometric courses, turning backward and forward, coiling the line into a tight spiral known as the snail or labyrinth, and pulling the string through the raised arms of dancers to form arches or serpentine vaults.\n\nMusic for the farandole is delivered by a solitary musician or a small ensemble of tambourinaires. The player simultaneously sounds the galoubet, a small wooden pipe, with one hand and beats the tambourin drum with the other. The tunes are set in an allegro 6/8 meter marked by strong, brisk rhythmic accents that maintain a moderate to fast tempo. Its energetic pulse inspired classical orchestrations by Georges Bizet in his L'Arlésienne suite, Charles Gounod in Mireille, Pyotr Ilyich Tchaikovsky in The Sleeping Beauty, Camille Saint-Saëns, and Veniamin Basner in his Three Musketeers ballet suite.\n\nThe dance is traditionally staged during major civic and church festivals across Provençal towns, such as Corpus Domini and the historic Corsos de la Tarasque in Tarascon, inaugurated by King René in 1474. In the village of Belvédère for the feast of Saint Blaise, the chain is ceremonially led by the most recently married couple. In folk dress, dancers and drummers traditionally wear white trousers belted with a red wool sash known as a taiole, paired with white shirts, while the drummer—often nicknamed Guillaume in nativity representations—wears a broad-brimmed felt hat, velvet jacket, and embroidered waistcoat. The farandole remains immortalized throughout Provence in Christmas crèche figurines known as santons.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Farandole_lors_de_la_f%C3%AAte_votive_de_Saint-Geni%C3%A8s-de-Comolas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Farandole_lors_de_la_f%C3%AAte_votive_de_Saint-Geni%C3%A8s-de-Comolas.jpg/1280px-Farandole_lors_de_la_f%C3%AAte_votive_de_Saint-Geni%C3%A8s-de-Comolas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3888,
+    "height": 2592,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "jean-louis zimmermann / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFarandole_lors_de_la_f%C3%AAte_votive_de_Saint-Geni%C3%A8s-de-Comolas.jpg",
+    "description": "Farandole à Saint-Geniès-de-Comolas"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Vaso_Fran%C3%A7ois%2C_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Vaso_Fran%C3%A7ois%2C_02.JPG/1280px-Vaso_Fran%C3%A7ois%2C_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1960,
+    "height": 1761,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "sailko / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVaso_Fran%C3%A7ois%2C_02.JPG",
+    "description": "Vaso François,"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Farandole_du_ballet_de_Marseille_Eduardo_Leon_Garrido.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/68/Farandole_du_ballet_de_Marseille_Eduardo_Leon_Garrido.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1538,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Eduardo Leon Garrido 1856 1906 / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFarandole_du_ballet_de_Marseille_Eduardo_Leon_Garrido.jpg",
+    "description": "Farandola del ballet de la ópera de Marsella"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -51,6 +103,275 @@
   "related_slugs": [
    "gavotte",
    "branle"
+  ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The farandole is celebrated as a quintessential folk dance of Provence. Although popular theories and 20th-century folklorists suggested deep roots tracing to ancient Greek chain dances like the geranos or labyrinth dances of Theseus, medieval dance scholar Robert Mullally found no documentation linking the modern folk dance to medieval caroles or branles. The specific word farandoule first appeared in French lexicography in 1776, deriving from Provençal farandoulo. The Revolutionary carmagnole emerged as a direct derivative. A tragic episode occurred in Toulouse in 1815, when a mob performed the farandole to trap and kill General Jean-Pierre Ramel.",
+   "how_it_is_danced": "The dance forms an open, wandering file of participants holding hands, handkerchiefs, or ribbons. Dancers skip on each beat. Violet Alford documented that dancers perform alternating skips on strong beats—landing on one foot while lifting the free foot into the air—and bring both feet together on weak beats, accompanied by skipped side steps. The chain is guided by a leader, traditionally a bachelor or an abbat-mage holding a ribboned halberd or handkerchief. The leader weaves the line through winding serpentine paths, spirals ('cacalaus' or snail), and under raised arches formed by uplifted arms.",
+   "music_and_instruments": "Farandole music is characterized by an allegro 6/8 meter with strongly accented rhythmic cadences played at moderate to fast speeds. The sonic hallmark is the tambourinaire, a musician who plays a small wooden three-holed pipe (galoubet) with one hand while beating a deep Provencal tabor drum (tambourin) with the other.",
+   "costume_and_setting": "Traditional attire consists of white trousers secured at the waist by a red woolen sash called a taiole, alongside a white shirt tied at the neck with a cord. Regional clothing variations reflect Arles, Provençal, or Comtadin heritage. The drummer wears a velvet jacket over an embroidered waistcoat with a wide-brimmed felt hat. Performances take place through town streets, public squares, and festivals, and are depicted in miniature clay figurines (santons) in Provençal Christmas cribs.",
+   "occasions_and_meaning": "The farandole is performed during patronal feast days and civic celebrations across Provence. Notable occasions include the feast of Corpus Domini and the annual Tarasque festival in Tarascon, founded by King René on April 14, 1474. In the village of Belvédère, it is danced for the patron saint Blaise. The labyrinthine winding and spiral patterns carry agrarian associations of emergence and sun symbolism.",
+   "notable_figures": "The leader of the chain, historically an unmarried youth or village abbat-mage, directs figures with a ribboned halberd or flag. In traditional nativity traditions, the emblematic drummer leading the line is nicknamed Guillaume.",
+   "regional_variants": "Variants in the County of Nice and neighboring areas include the brandi, mourisca (or mauresque), and passa-carriera (street-passing dances). Allegorical iconography also developed the Farandole of Death (danse macabre), where living figures and skeletons alternated in social rank.",
+   "lineage": "The farandole shares structural and rhythmic affinities with the gavotte, jig, and tarantella. While early folklorists claimed descent from Greek antiquity, documentary evidence connects it to early modern French chain dancing, giving rise to political dances like the carmagnole during the French Revolution."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Skip on one foot on the strong beat while holding the opposite foot in the air",
+    "Land with both feet together on the weak beat",
+    "Alternate feet on successive strong beats while travelling forward in chain formation",
+    "Execute skipped side steps while maintaining hand, ribbon, or handkerchief hold with adjacent dancers",
+    "Duck under uplifted partner arms during arched vault figures"
+   ],
+   "rhythm": "6/8 meter with strongly accentuated cadence, moderate to fast tempo",
+   "formation": "Open wandering chain or serpentine line led by a single leader holding hands, ribbons, or handkerchiefs",
+   "level_notes": "Accessible to beginners; demands steady cardiovascular stamina to sustain skipping in rapid serpentine paths and tight spirals."
+  },
+  "claims": [
+   {
+    "text": "The farandole is an open-chain community dance originating in Provence, France, with similarities to the gavotte, jig, and tarantella.",
+    "source": "https://en.wikipedia.org/wiki/Farandole"
+   },
+   {
+    "text": "The carmagnole of the French Revolution is a direct derivative of the farandole.",
+    "source": "https://en.wikipedia.org/wiki/Farandole"
+   },
+   {
+    "text": "The earliest documented appearance of the name in French occurs in 1776 as 'farandoule'.",
+    "source": "https://en.wikipedia.org/wiki/Farandole"
+   },
+   {
+    "text": "Dancers hold hands and skip at each beat, alternating single-foot landings on strong beats with both feet together on weak beats.",
+    "source": "https://en.wikipedia.org/wiki/Farandole"
+   },
+   {
+    "text": "In the village of Belvédère for the feast of Saint Blaise, the most recently married couple leads the farandole.",
+    "source": "https://en.wikipedia.org/wiki/Farandole"
+   },
+   {
+    "text": "The music of the dance is set in 6/8 time with an accentuated rhythm, played by a flute and drum.",
+    "source": "https://en.wikipedia.org/wiki/Farandole"
+   },
+   {
+    "text": "In 1815, an angry mob in Toulouse used the farandole to encircle and assassinate General Jean-Pierre Ramel.",
+    "source": "https://en.wikipedia.org/wiki/Farandole"
+   },
+   {
+    "text": "Dancers and drummers traditionally wear white trousers tightened by a red wool taiole belt and a white shirt tied by a cord.",
+    "source": "https://en.wikipedia.org/wiki/Farandole"
+   },
+   {
+    "text": "The dance is traditionally performed today to tunes played by drummers accompanied by galoubets and tambourines.",
+    "source": "https://fr.wikipedia.org/wiki/Farandole"
+   }
+  ],
+  "citation": {
+   "claims": 9,
+   "supported": 9,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Farandole lors de la fête votive de Saint-Geniès-de-Comolas.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Farandole_lors_de_la_f%C3%AAte_votive_de_Saint-Geni%C3%A8s-de-Comolas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Farandole_lors_de_la_f%C3%AAte_votive_de_Saint-Geni%C3%A8s-de-Comolas.jpg/1280px-Farandole_lors_de_la_f%C3%AAte_votive_de_Saint-Geni%C3%A8s-de-Comolas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3888,
+    "height": 2592,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "jean-louis zimmermann",
+    "description": "Farandole à Saint-Geniès-de-Comolas",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFarandole_lors_de_la_f%C3%AAte_votive_de_Saint-Geni%C3%A8s-de-Comolas.jpg",
+    "attribution": "jean-louis zimmermann / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Vaso François, 02.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Vaso_Fran%C3%A7ois%2C_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Vaso_Fran%C3%A7ois%2C_02.JPG/1280px-Vaso_Fran%C3%A7ois%2C_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1960,
+    "height": 1761,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "sailko",
+    "description": "Vaso François,",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVaso_Fran%C3%A7ois%2C_02.JPG",
+    "attribution": "sailko / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Farandole du ballet de Marseille Eduardo Leon Garrido.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Farandole_du_ballet_de_Marseille_Eduardo_Leon_Garrido.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/68/Farandole_du_ballet_de_Marseille_Eduardo_Leon_Garrido.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1538,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Eduardo Leon Garrido 1856 1906",
+    "description": "Farandola del ballet de la ópera de Marsella",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFarandole_du_ballet_de_Marseille_Eduardo_Leon_Garrido.jpg",
+    "attribution": "Eduardo Leon Garrido 1856 1906 / Wikimedia Commons / Public domain"
+   }
+  ],
+  "gaps": [
+   "Specific BPM tempo values not stated in sources (only indicated as allegro or moderate to fast).",
+   "Torso and hip mechanics not described in sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "6/8",
+   "rhythm_pattern": "Strongly accentuated 6/8 allegro rhythmic cadence marked by skipping pulses",
+   "instruments": [
+    "galoubet",
+    "tambourin"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "lively",
+    "spirited",
+    "accented",
+    "festive",
+    "allegro"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A bright, high-pitched wooden flute melody dancing over the persistent, deep rhythmic ostinato of a single tabor drum, driving an energetic compound duple meter."
+  },
+  "movement_profile": {
+   "posture": "Upright, dynamic travelling stance ready for continuous skipping",
+   "footwork": "Skips at every beat: strong beats land on one foot alternating left and right with the free foot in the air; weak beats land with both feet together; incorporates skipped side steps.",
+   "arms_and_hands": "Hands joined in an unbroken chain, or linked by handkerchiefs or ribbons; lead dancer holds a flag, handkerchief, or ribboned halberd with the free hand; dancers elevate arms to form vaults or arches.",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Open winding chain moving through outdoor streets or squares; traces serpentines, concentric inward-and-outward spirals ('snail'), rings, and passages through arches.",
+   "partnering": "Chain connection side by side with adjacent dancers via held hands, handkerchiefs, or ribbons; lead dancer coordinates direction.",
+   "tempo_feel": "Moderate to fast allegro with light, springy bounces on every beat.",
+   "signature_moves": [
+    {
+     "name": "Spiral (snail or cacalaus)",
+     "description": "The leader coils the continuous line inward into a tight circular labyrinth before winding back out."
+    },
+    {
+     "name": "Serpentine under the vault",
+     "description": "The chain passes rapidly underneath the uplifted arms of the last couple or intermediate dancers."
+    }
+   ],
+   "levels_and_jumps": "Continuous low skips and jumps marking each beat; passes ducking under raised arm arches.",
+   "difficulty": "beginner",
+   "what_to_avoid": "Breaking hand or ribbon connections while navigating rapid curves and narrow street turns."
+  },
+  "episode_brief": {
+   "title_hook": "The Serpent of Provence",
+   "logline": "Discover how a simple Provençal pipe, drum, and skipped step unite hundreds in a winding street chain.",
+   "beats": [
+    "Open on the streets of Tarascon with the Tarasque effigy and the crisp beat of a solitary tambourinaire.",
+    "A leader steps forward waving a ribboned halberd to draw festivalgoers into an expanding chain.",
+    "Close-up on footwork: demonstrating the strong-beat skip on one foot and the weak-beat landing on both.",
+    "The leader directs the human serpent into a tightening snail spiral in the central square.",
+    "The dancers lift their joined hands into vaults, threading the entire line under high arches.",
+    "Concluding overview of Provence's santon figurines dancing the farandole across Christmas nativity scenes."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Level 1: The Basic Farandole Skip",
+     "goal": "Master the rhythmic alternation of skips to a 6/8 compound pulse.",
+     "drills": [
+      "Practice hopping on the right foot on beat 1 with left knee raised, landing on both feet together on beat 2.",
+      "Repeat the pattern hopping on the left foot on beat 3, landing on both feet on beat 4.",
+      "Sustain the alternating skip traveling forward continuously in a straight line."
+     ]
+    },
+    {
+     "level": "Level 2: Chain Link and Side Steps",
+     "goal": "Maintain spacing and tempo while connected in a small group.",
+     "drills": [
+      "Form a three-person line holding hands or ribbons, maintaining the skip without breaking grip.",
+      "Integrate skipped side steps to the right and left while keeping line tension.",
+      "Practice following sudden changes of direction dictated by the front leader."
+     ]
+    },
+    {
+     "level": "Level 3: Serpentine Figures and Arches",
+     "goal": "Navigate group geometric figures at speed.",
+     "drills": [
+      "Coil the chain inward into a spiral formation and unravel without tangling feet.",
+      "Lead the file under the uplifted arms of the trailing couple without stopping the skip.",
+      "Weave through open street obstacles and curves smoothly at allegro tempo."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Galoubet and tambourin played simultaneously by a solo musician",
+    "Red woollen taiole sash contrasting against crisp white clothing",
+    "Carved wooden santon figurines positioned in serpentine lines",
+    "Ribboned halberd held aloft by the lead dancer"
+   ],
+   "instructor_persona": "A warm Provençal tambourinaire and dance leader fluent in regional festival traditions.",
+   "music_cue": "A bright galoubet and tambourin tune in 6/8 allegro meter with brisk, sharp drum accents."
+  },
+  "connections": [
+   {
+    "name": "Carmagnole",
+    "relation": "child",
+    "note": "The carmagnole of the French Revolution developed as a derivative of the farandole."
+   },
+   {
+    "name": "Gavotte",
+    "relation": "sibling",
+    "note": "Shares rhythmic and structural affinities with traditional French communal dances."
+   },
+   {
+    "name": "Brandi",
+    "relation": "variant",
+    "note": "A related Provencal dance practiced with freer footwork steps in the County of Nice."
+   },
+   {
+    "name": "Passa-carriera",
+    "relation": "variant",
+    "note": "A regional street-passing dance related to the farandole tradition."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform rhythmic heel taps on strong beats and double foot taps on weak beats to 6/8 music while waving handkerchiefs overhead.",
+    "standing_version": "Walk the serpentine and spiral pathway holding hands at a gentle walking pace without skipping or jumping.",
+    "tempo_and_range": "Moderate walking tempo; reduce sharp turns and omit ducking beneath low arm arches.",
+    "counts": "Step on count 1, step on count 2 in standard compound meter without high kicks.",
+    "avoid": [
+     "Jumping or hopping on single legs",
+     "Bending deeply under low arm arches",
+     "Abrupt directional changes in the chain"
+    ]
+   },
+   "children": {
+    "game_version": "'Follow the Snake': Children link hands behind a designated leader who navigates around cones, winding into a snail spiral and unrolling.",
+    "duration_minutes": "15",
+    "counts": "Hop-step on 1, feet together on 2; hop-step on 3, feet together on 4.",
+    "avoid": [
+     "Jerking or pulling linked arms violently",
+     "Running ahead of the chain leader"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-24T17:21:16Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
   ]
  },
  "performances": [
@@ -103,6 +424,15 @@
    }
   }
  ],
- "fingerprint": "3e332a3a6aaaa0ae",
- "updated": "2026-11-26"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/farandole.json"
+ },
+ "fingerprint": "7513012ead6dd632",
+ "updated": "2026-12-24"
 }

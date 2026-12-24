@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-23T19:13:59Z_
+_Generated 2026-12-24T20:01:17Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -452,10 +452,11 @@ _Generated 2026-12-23T19:13:59Z_
 | zimbabwe | retire |  | judge: country — This is a sovereign nation, not a dance. |
 | zuvedra | retire |  | judge: group_or_company — Lithuanian dancesport formation dance team. |
 
-## Screened out before research: dance moves, steps, figures (232) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
+## Screened out before research: dance moves, steps, figures (233) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
 
 | candidate | why |
 |---|---|
+| break-dance | not a dance: a 1984 rhythm game |
 | hide-painting-of-the-sun-dance | not a dance: a late 19th-century painting |
 | malwa-punjab | not a dance: geographical region in Punjab, India |
 | hide-painting-of-the-sun-dance-cotsiogo | not a dance: a painting of a ritual |
@@ -662,7 +663,6 @@ A step on |
 | gothic-belly-dance | dance move/step/figure: a modern variant of belly dance |
 | bogle-dance | dance move/step/figure: Jamaican dance |
 | mashed-potato | dance move/step/figure: dance |
-| zapin-api | dance move/step/figure: Indonesian traditional dance |
 
 ## Possible duplicates found in discovery
 
@@ -722,3 +722,4 @@ A step on |
 | semba-music-and-dance-in-angola | semba | 1.0 |
 | veerabhadra-dance | veerabhadra | 1.0 |
 | sattriya-dance | sattriya | 1.0 |
+| simd-dance | simdi | 1.0 |

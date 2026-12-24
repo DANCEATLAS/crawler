@@ -1,0 +1,163 @@
+{
+ "slug": "cha-cha-cha-dance",
+ "version": 4,
+ "fingerprint": "ba2d1d8052e17dd1",
+ "asked_at": "2026-12-24T19:52:46Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
+   "kind": "encyclopedia",
+   "chars": 8119
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Chachachá_(baile)",
+   "kind": "encyclopedia",
+   "chars": 7971
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Cha-cha-cha_(danse)",
+   "kind": "encyclopedia",
+   "chars": 5412
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Chá-chá-chá_(dança)",
+   "kind": "encyclopedia",
+   "chars": 4110
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Cha-Cha-Cha",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://doi.org/10.1016/j.conctc.2025.101436",
+   "kind": "study",
+   "chars": 1927,
+   "index": "doaj",
+   "title": "C.E.R.E.B.R.O.: A home-based physical activity study for older Latino adults"
+  },
+  {
+   "url": "https://doi.org/10.17309/tmfv.2023.2.10",
+   "kind": "study",
+   "chars": 1480,
+   "index": "doaj",
+   "title": "Aerobics approach in Teaching Social Dance"
+  },
+  {
+   "url": "https://doi.org/10.20310/1810-0201-2019-24-182-123-129",
+   "kind": "study",
+   "chars": 2484,
+   "index": "doaj",
+   "title": "Sports and ballroom dancing competitive infrastructure analysis in the context of international organizations on sports and ballroom dancing"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The cha-cha-chá is a dance of Cuban origin danced to music introduced by Enrique Jorrín.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name of the dance derives from the scraping sound of dancers' feet on the floor during the triple step.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Jorrín designed the music with reduced syncopation to assist dancers struggling with danzón-mambo.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1953 Orquesta América recorded the first cha-cha-chá pieces, La Engañadora and Silver Star, on Panart.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Chá-chá-chá_(dança)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Sua música “La Engañadora”, de 1951, é considerada o primeiro cha-cha-chá."
+    }
+   ]
+  },
+  {
+   "text": "The footwork pattern shares an identical structure with steps found in Santería dances for the orisha Ogun.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Competitive ballroom cha-cha-cha tempo is set between 30 and 32 bars per minute.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The foundation of modern competitive cha-cha was codified by Pierre and Lavelle and developed by Walter Laird.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Cuban form is danced small and earthy with feet sliding as if pushing paper.",
+   "stands_on": "https://de.wikipedia.org/wiki/Cha-Cha-Cha",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 0,
+  "otherwise": 1,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://pt.wikipedia.org/wiki/Chá-chá-chá_(dança)",
+   "quote": "Onomatopéico, derivado do som ritmado do güiro (reco-reco) e dos pés dos dançarinos ao arrastá-los no chão.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Cha-Cha-Cha",
+   "quote": "Der World Dance Council (WDC) schreibt für das Cha-Cha-Cha-Tempo auf Turnieren 30 Takte pro Minute vor, die World DanceSport Federation (WDSF) 30–32 Takte pro Minute.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://es.wikipedia.org/wiki/Chachachá_(baile)",
+   "quote": "Como se describió anteriormente, la base de la danza moderna fue establecida en la década de 1950 por Pierre & Lavelle y desarrollada en la década de 1960 por Walter Laird y otros importantes competidores de la época.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 3,
+  "hal": 0,
+  "eric": 0
+ }
+}

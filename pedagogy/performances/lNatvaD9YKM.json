@@ -1,0 +1,63 @@
+{
+ "youtube_id": "lNatvaD9YKM",
+ "slug": "contra-dance",
+ "dance": "Contra Dance",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T18:57:07Z",
+ "url": "https://www.youtube.com/watch?v=lNatvaD9YKM",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "indoor room with neutral-colored walls, animal wall decorations, and a potted plant",
+  "dancers": "one couple, a man and a woman, demonstrating dance basics",
+  "formation_and_space": "facing partner in an open indoor space, moving in circles around each other",
+  "posture": "upright torso with relaxed, natural standing posture",
+  "footwork": "walking steps in circles around partner; weight transfers cannot be clearly seen due to low resolution and stationary framing",
+  "arms_and_hands": "various holds demonstrated including holding hands, high fives, shoulder-to-shoulder and waist holds for swings and promenades",
+  "hips_and_torso": "minimal hip movement, torso remains upright and turns as partners circle each other",
+  "partnering": "frequent contact with partner including hand-holds, side-by-side promenades, and waist-shoulder holds for turns",
+  "levels_jumps_turns": "standing level throughout, no jumps, turning walks around partner",
+  "costume_and_props": "casual clothing: man in striped t-shirt and jeans; woman in dark patterned dress and leggings; both wearing headset microphones",
+  "cannot_infer": "exact footwork, weight transfer, and lower body mechanics are obscured by camera angle and low-resolution stationary recording",
+  "music_heard": {
+   "instruments": [],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": ""
+  },
+  "signature_moments": [
+   {
+    "start_s": 52,
+    "end_s": 57,
+    "what": "Do-Si-Do where partners pass right shoulders and circle around each other facing the same direction"
+   },
+   {
+    "start_s": 156,
+    "end_s": 160,
+    "what": "Allemande right with high-fived right hands held high while walking a full circle"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:06:34Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a demonstration of basic contra dance figures by a couple",
+    "why": "The video demonstrates standard contra dance figures like the Do-Si-Do and Allemande, which are fundamental components of the described social folk dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

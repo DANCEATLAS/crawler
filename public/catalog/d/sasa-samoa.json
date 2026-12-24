@@ -84,6 +84,15 @@
     "named"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "y5ghno2I3f8",
+    "title": "new SASA lesson",
+    "channel": "hirochaaa",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "haka"
   ]
@@ -262,7 +271,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -272,17 +281,98 @@
    {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "rhythm": "performance"
+   "rhythm": "performance",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "0L_-lB7-1X8",
+   "url": "https://www.youtube.com/watch?v=0L_-lB7-1X8",
+   "title": "How To Sasa: Learn a Traditional Samoan Dance | HIKI NŌ on PBS Hawaiʻi",
+   "channel": "PBS Hawaiʻi",
+   "analysed_on": "2026-12-24",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Demonstration of sasa hand movements by students"
+    },
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "context",
+     "note": "Explanation of sasa as a Samoan community dance"
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "breakdown",
+     "note": "Detailed instruction on posture and hand movements while sitting cross-legged"
+    },
+    {
+     "t": "1:50",
+     "seconds": 110,
+     "segment": "full_demo",
+     "note": "Students perform the completed sasa routine"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Sasa Hand Movement",
+     "description": "Clap hands together and move right hand forward while keeping left hand still by chest"
+    }
+   ],
+   "cues": [
+    "Clap your hands together",
+    "Move your right hand forward",
+    "Tap your thighs twice"
+   ],
+   "safety": [
+    "Sasa should be practiced on a flat smooth surface or carpet is best to use"
+   ],
+   "teacher_style": "The instructor uses a narrative-driven instructional video format with voiceover narration and student demonstrations. Step-by-step instructions are provided alongside cultural background information.",
+   "distinctive_method": "Combining a cultural documentary overview with instructional voiceover and student demonstration of traditional seated hand percussion.",
+   "what_works": [
+    "Clear voiceover instructions paired with overhead and front camera angles showing hand placements"
+   ],
+   "what_hinders": [
+    "Lack of rhythmic counts makes timing hard to follow purely from audio description"
+   ],
+   "evidence": [
+    {
+     "start_s": 56,
+     "end_s": 65,
+     "topic": "teaching",
+     "observation": "Three students sitting cross-legged on a carpeted floor demonstrating the starting posture.",
+     "viewpoint": "front view, unmirrored",
+     "cannot_infer": "exact pacing",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 106,
+     "end_s": 111,
+     "topic": "movement",
+     "observation": "Close-up of hands clapping and moving forward from an overhead perspective.",
+     "viewpoint": "overhead view, unmirrored",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "joAKDTan46o",
@@ -358,6 +448,6 @@
   "polished": false,
   "file": "episodes/sasa-samoa.json"
  },
- "fingerprint": "a8a29eb9cedb0509",
- "updated": "2026-12-23"
+ "fingerprint": "baf18f39dc89ad7d",
+ "updated": "2026-12-24"
 }

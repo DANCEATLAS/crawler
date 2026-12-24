@@ -1,0 +1,78 @@
+{
+ "youtube_id": "e-HKfb9M6Us",
+ "slug": "ngoma-tanzania",
+ "dance": "Ngoma",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T18:59:10Z",
+ "url": "https://www.youtube.com/watch?v=e-HKfb9M6Us",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "not_the_dance",
+ "observation": {
+  "setting": "Indoors in a large decorated hall with wooden floor and dining tables, at a wedding or celebratory occasion",
+  "dancers": "Group of mixed adults in couples and line formations; men in suits/blazers and women in long formal dresses",
+  "formation_and_space": "Couples marching and dancing in a line across the wooden floor, moving in procession and turning",
+  "posture": "Upright torso, slight knee bounce, weight shifting side to side on feet",
+  "footwork": "Stepping side to side, rhythmic stepping matching the beat, cannot see precise heel/toe action due to long dresses and camera distance",
+  "arms_and_hands": "Arms bent at elbows moving rhythmically, holding hands with partners, linking arms, or swinging loosely by the sides",
+  "hips_and_torso": "Subtle hip movement and shoulder shaking responding to the rhythm",
+  "partnering": "Couples holding hands, arm-in-arm links, and brief turns",
+  "levels_jumps_turns": "Standing level, occasional turns and spins with partner",
+  "costume_and_props": "Men in grey or white suits with bowties; women in long pink or white gowns",
+  "cannot_infer": "Precise footwork details are obscured by long dresses and wide camera angles.",
+  "music_heard": {
+   "instruments": [
+    "synthesized percussion",
+    "keyboard"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 2,
+    "end_s": 10,
+    "what": "Couples linked arm-in-arm walking forward in step while shaking shoulders and torso to the beat"
+   },
+   {
+    "start_s": 27,
+    "end_s": 35,
+    "what": "Women holding dresses and swaying hips while men step alongside in matched rhythm"
+   },
+   {
+    "start_s": 50,
+    "end_s": 58,
+    "what": "Partner turn under raised arms followed by synchronized side-stepping in line"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:09:32Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A wedding reception dance to a song by Oliver Ngoma",
+    "why": "The video features a social wedding dance to a pop song by the artist Oliver Ngoma, not the traditional East African Ngoma dance complex.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Congolese wedding dance and music by artist Oliver Ngoma",
+    "why": "The video features Congolese wedding dance and music by artist Oliver Ngoma, unrelated to the traditional Tanzanian Ngoma drum-dance complex.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
+}

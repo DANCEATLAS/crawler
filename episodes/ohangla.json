@@ -1,0 +1,803 @@
+{
+ "slug": "ohangla",
+ "name": "Ohangla",
+ "pack_version": "e2",
+ "built_at": "2026-12-24T19:37:24Z",
+ "researched_at": "2026-12-24T17:36:09Z",
+ "qc_score": 9.55,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A knowledgeable Luo culture bearer and musician who bridges customary ritual drum practice with contemporary stage performance.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Ohangla",
+   "Ohangla dance",
+   "Luo Ohangla",
+   "Ohangla music"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Ohangla",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Rhythms That Outlawed a Chief",
+     "This is Ohangla. Traditional roots; modernized in late 20th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (Galyl5uDWOw)",
+     "Title card: Ohangla · Kenya · Traditional roots; modernized in late 20th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Ohangla arose within the Luo community of western Kenya, named after the primary cylindrical drum that drives its rhythm.",
+     "In its original form, it served community gatherings where adults gathered for communal celebration and funerary rites.",
+     "The music carried frank, often vulgar lyrics intended solely for mature audiences, prompting local elders in the early 1980s to impose restrictions."
+    ],
+    "on_screen": [
+     "Map: Kenya · Africa",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally, Ohangla was played during beer parties, Yawo rut (celebrations marking the birth of twins), and adult funerals as part of Tero Buru ('taking the ashes'), which marks the transition to death and expels negative energy from the family homestead.",
+     "Attending an in-law's funeral without Ohangla was considered unacceptable in customary life.",
+     "An old adage, 'Ohangla ok budhgo miaha', held that it was inappropriate to entertain brides with Ohangla due to its bawdy nature.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is characterized by energetic twists of the hips, vigorous gyrations, and provocative, suggestive body movements executed at a very fast tempo.",
+     "Performers coordinate these pelvic rotations to rapid, syncopated drumming.",
+     "During funerary ceremonies, women dance through the homestead to cast out malevolent spirits, culminating inside the residence of the deceased.",
+     "Watch for Hip gyration."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (Galyl5uDWOw)",
+     "Captions name each signature move as it appears",
+     "Formation: Processional into home during funerals; informal group spacing in clubs and gatherings"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Ohangla music relies on a drum battery consisting of more than eight drums played with sticks, anchored by a shoulder-slung cylindrical drum.",
+     "Traditional accompaniment features the orutu (a single-string fiddle), the oporo (horn), ajauw or ajao (shakers), traditional flutes, and the nyatiti (an eight-stringed lyre used particularly during marriages and twin births).",
+     "Listen for the more than eight stick-beaten drums, cylindrical shoulder-slung drum, orutu, nyatiti.",
+     "The pulse is Polyrhythmic.",
+     "A dense, driving percussion ensemble where rapid stick work across eight or more tuned drums interlocks with a shoulder-slung bass drum, punctuated by wailing orutu, piercing harmonica or flute, and resonant call-and-response singing in Dholuo."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Rapid, interlocking stick patterns over a steady bass beat from the cylindrical drum"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "During traditional Tero Buru funeral ceremonies, women dancers cover their bodies with ashes from a campfire, dancing through the village and into the deceased's home.",
+     "In these rituals, men appear in traditional warrior dress, mounted on bulls and enacting symbolic combat.",
+     "Modern social performances take place in night clubs, community halls, outdoor campaign rallies, and wedding venues, where participants wear contemporary casual or festive clothing."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historic and contemporary practitioners include veteran performers 'Dr' Oduor Odhialo and Jack Nyadundo, alongside Tony Nyadundo, who popularized the use of the harmonica.",
+     "Other prominent bandleaders and recording musicians include Prince Indah, Emma Jalamo, Otieno Aloka, Freddy Jakadongo, Osogo Winyo, Onyi Papa Jey, Odongo Mayaka, and band vocalist Juma Oketch.",
+     "The genre developed primarily in western Kenya, including Siaya District (now Siaya County), with notable historical events tied to Alego/Usonga.",
+     "Ohangla forms part of the broader continuum of Luo expressive arts, alongside the nyatiti lyre tradition and orutu fiddle music, and shares cultural kinship with western Kenyan Benga music."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Ohangla is context of Tero Buru: A traditional Luo funerary rite where Ohangla music and dancing guide spirits and accompany mourning.",
+     "Ohangla is same region of Benga: A popular Kenyan musical style sharing roots in Luo traditional plucked and bowed string traditions."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From banned beer-hall gatherings in Siaya to the pulsating night clubs of Nairobi, discover how Ohangla's rapid drum beats and provocative hip movements conquered modern Kenya.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "the first steps of Ohangla",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: the first steps of Ohangla.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A knowledgeable Luo culture bearer and musician who bridges customary ritual drum practice with contemporary stage performance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Vigorous hip gyrations and energetic twisting of the hips"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Polyrhythmic bar out loud, then in pairs of bars. The meter is Polyrhythmic.",
+      "Rhythm pattern: Rapid, interlocking stick patterns over a steady bass beat from the cylindrical drum.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Polyrhythmic bar out loud, then in pairs of bars",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Polyrhythmic bar out loud, then in pairs of bars",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Polyrhythmic bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the first steps of Ohangla.",
+      "Traditionally, Ohangla was played during beer parties, Yawo rut (celebrations marking the birth of twins), and adult funerals as part of Tero Buru ('taking the ashes'), which marks the transition to death and expels negative energy from the family homestead.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Ohangla",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Ohangla.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A knowledgeable Luo culture bearer and musician who bridges customary ritual drum practice with contemporary stage performance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Vigorous hip gyrations and energetic twisting of the hips"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Polyrhythmic bar out loud, then in pairs of bars. The meter is Polyrhythmic.",
+      "Rhythm pattern: Rapid, interlocking stick patterns over a steady bass beat from the cylindrical drum.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Polyrhythmic bar out loud, then in pairs of bars",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Hip gyration: Energetic, rapid twisting and rotation of the hips and pelvis"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Polyrhythmic bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Polyrhythmic bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Processional into home during funerals; informal group spacing in clubs and gatherings"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Ohangla.",
+      "Key historic and contemporary practitioners include veteran performers 'Dr' Oduor Odhialo and Jack Nyadundo, alongside Tony Nyadundo, who popularized the use of the harmonica.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Ohangla",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Ohangla.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A knowledgeable Luo culture bearer and musician who bridges customary ritual drum practice with contemporary stage performance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Vigorous hip gyrations and energetic twisting of the hips"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Polyrhythmic bar out loud, then in pairs of bars. The meter is Polyrhythmic.",
+      "Rhythm pattern: Rapid, interlocking stick patterns over a steady bass beat from the cylindrical drum.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Polyrhythmic bar out loud, then in pairs of bars",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Hip gyration: Energetic, rapid twisting and rotation of the hips and pelvis"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Polyrhythmic bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Polyrhythmic bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Processional into home during funerals; informal group spacing in clubs and gatherings"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Ohangla.",
+      "Ohangla forms part of the broader continuum of Luo expressive arts, alongside the nyatiti lyre tradition and orutu fiddle music, and shares cultural kinship with western Kenyan Benga music.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "Polyrhythmic",
+  "rhythm_pattern": "Rapid, interlocking stick patterns over a steady bass beat from the cylindrical drum",
+  "instruments": [
+   "more than eight stick-beaten drums",
+   "cylindrical shoulder-slung drum",
+   "orutu",
+   "nyatiti",
+   "oporo",
+   "ajauw",
+   "flute",
+   "harmonica"
+  ],
+  "vocal_style": "Dholuo vocals, traditionally with explicit or satirical adult lyrics and call-and-response vocal harmonies",
+  "musical_form": "Cyclic, extended drum-driven vamps with layered instrumental solos and vocal refrains",
+  "mood": [
+   "energetic",
+   "provocative",
+   "driving",
+   "festive",
+   "boisterous"
+  ],
+  "sound_description": "A dense, driving percussion ensemble where rapid stick work across eight or more tuned drums interlocks with a shoulder-slung bass drum, punctuated by wailing orutu, piercing harmonica or flute, and resonant call-and-response singing in Dholuo.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Ohangla (Kenya). Meter Polyrhythmic. Rhythm pattern: Rapid, interlocking stick patterns over a steady bass beat from the cylindrical drum. Instruments: more than eight stick-beaten drums, cylindrical shoulder-slung drum, orutu, nyatiti, oporo, ajauw, flute, harmonica. Vocal style: Dholuo vocals, traditionally with explicit or satirical adult lyrics and call-and-response vocal harmonies. Form: Cyclic, extended drum-driven vamps with layered instrumental solos and vocal refrains. Mood: energetic, provocative, driving, festive, boisterous. It should sound like this: A dense, driving percussion ensemble where rapid stick work across eight or more tuned drums interlocks with a shoulder-slung bass drum, punctuated by wailing orutu, piercing harmonica or flute, and resonant call-and-response singing in Dholuo. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "Galyl5uDWOw",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "During traditional Tero Buru funeral ceremonies, women dancers cover their bodies with ashes from a campfire, dancing through the village and into the deceased's home. In these rituals, men appear in traditional warrior dress, mounted on bulls and enacting symbolic combat. Modern social performances take place in night clubs, community halls, outdoor campaign rallies, and wedding venues, where participants wear contemporary casual or festive clothing.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Cylindrical drum slung over the shoulder",
+   "Ensemble of eight or more stick-played drums",
+   "Campfire ashes used during Tero Buru",
+   "Rapid hip rotations in social dance halls"
+  ],
+  "costume_notes": "During traditional Tero Buru funeral ceremonies, women dancers cover their bodies with ashes from a campfire, dancing through the village and into the deceased's home. In these rituals, men appear in traditional warrior dress, mounted on bulls and enacting symbolic combat. Modern social performances take place in night clubs, community halls, outdoor campaign rallies, and wedding venues, where participants wear contemporary casual or festive clothing.",
+  "setting_notes": "Traditionally, Ohangla was played during beer parties, Yawo rut (celebrations marking the birth of twins), and adult funerals as part of Tero Buru ('taking the ashes'), which marks the transition to death and expels negative energy from the family homestead. Attending an in-law's funeral without Ohangla was considered unacceptable in customary life. An old adage, 'Ohangla ok budhgo miaha', held that it was inappropriate to entertain brides with Ohangla due to its bawdy nature. Today, that taboo has faded, and the dance is performed widely at weddings, campaign rallies, and public festivals.",
+  "map": {
+   "country": "Kenya",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "87 tutorial(s) of the african-diaspora family studied",
+  "videos_studied": 87,
+  "counting": "count the Polyrhythmic bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "bend your knees",
+   "rock step",
+   "1-2-3-4",
+   "1 2 3 4 5 6 7 8",
+   "un dos tres",
+   "triple step",
+   "have fun",
+   "1-2-3-4-5-6-7-8",
+   "flexin de rodillas",
+   "movimiento de cadera",
+   "lado lado"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "music_practice",
+   "follow_along",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "teaching steps written out",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ohangla",
+  "https://www.wikidata.org/wiki/Q3349878",
+  "https://fr.wikipedia.org/wiki/Ohangla"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "9ac55b0fc6c63bf178de0a5ca2850ae899ea7454077f52da30dec321c2d4847e",
+ "hero_checked": "pass"
+}

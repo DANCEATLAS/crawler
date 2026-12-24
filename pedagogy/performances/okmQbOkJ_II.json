@@ -1,0 +1,72 @@
+{
+ "youtube_id": "okmQbOkJ_II",
+ "slug": "adowa-ghana",
+ "dance": "Adowa",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T19:01:47Z",
+ "url": "https://www.youtube.com/watch?v=okmQbOkJ_II",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Outdoor public square or paved street in Ghana during an event, surrounded by a crowd of onlookers, seated musicians, and drummers.",
+  "dancers": "A small child initially solos, later joined by a group of women and older children in traditional attire forming a line.",
+  "formation_and_space": "Dancers form a line facing the musicians and audience, occasionally stepping side-to-side or shifting weight in place.",
+  "posture": "Torso upright with a slight forward lean at the hips; knees soft and bent with continuous bouncing motion.",
+  "footwork": "Rhythmic stepping and weight shifts on the beat, stamping lightly with heels or whole foot, lifting feet slightly.",
+  "arms_and_hands": "Arms held close to the body or crossed in front of the chest, hands gesturing or holding small pieces of cloth (kerchiefs).",
+  "hips_and_torso": "Subtle hip shifts and bouncing torso action coordinated with knee bends.",
+  "partnering": "None, solo and individual dancing within a group formation.",
+  "levels_jumps_turns": "Low level maintained through bent knees; occasional slight squatting motion and gentle turns.",
+  "costume_and_props": "Traditional Kente-patterned wrap skirts and dresses, beaded necklaces, bracelets, anklets, and headbands or crowns; dancers hold small cloths.",
+  "cannot_infer": "Exact foot placement and rapid ankle work are partially obscured by long garments and low camera angles.",
+  "music_heard": {
+   "instruments": [
+    "drums",
+    "rattles",
+    "gong/bell"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 2,
+    "end_s": 12,
+    "what": "Child dancer stands with arms crossed over chest while bouncing knees to the drumbeat"
+   },
+   {
+    "start_s": 47,
+    "end_s": 58,
+    "what": "Dancer turns smoothly while keeping arms crossed and knees bent in continuous bounce"
+   },
+   {
+    "start_s": 252,
+    "end_s": 265,
+    "what": "Line of women dancers step synchronously with knees bent, holding cloths and gesturing to the rhythm"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:16:41Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Adowa dance performed by a child and women in Ghana",
+    "why": "The video features traditional Kente attire, Ghanaian drumming, and characteristic Adowa hand gestures and cloth movements.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

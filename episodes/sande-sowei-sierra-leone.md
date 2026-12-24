@@ -1,6 +1,6 @@
 # Sande (Sowei) masked dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-23 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-24 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; the how-it-is-danced section; the music & instruments section
 
@@ -107,9 +107,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 117 tutorial(s) of the ritual-sacred family studied · videos studied: 117
+Source: 120 tutorial(s) of the ritual-sacred family studied · videos studied: 120
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; uno dos; deong-ttakki-deongtta-eolssu; one two three; satu dua tiga empat; patia; lua pati; le manu; turn to your right side; you have to smile; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
+Cues: 1-2-3; 1-2-3-4; one two three; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side; you have to smile
 
 Sources (2): https://en.wikipedia.org/wiki/Masquerade_in_Mende_culture; https://www.wikidata.org/wiki/Q17110044

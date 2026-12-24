@@ -1,0 +1,196 @@
+{
+ "slug": "gato",
+ "version": 4,
+ "fingerprint": "1454b95c59724f91",
+ "asked_at": "2026-12-24T19:45:30Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Gato_(artform)",
+   "kind": "encyclopedia",
+   "chars": 499
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Gato_(danza)",
+   "kind": "encyclopedia",
+   "chars": 2701
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Gato_(danse)",
+   "kind": "encyclopedia",
+   "chars": 3065
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Gato_(dança)",
+   "kind": "encyclopedia",
+   "chars": 806
+  },
+  {
+   "url": "https://archive.org/details/musiciansintrans00karu",
+   "kind": "book",
+   "chars": 4365
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED383520",
+   "kind": "study",
+   "chars": 2000,
+   "index": "eric",
+   "title": "Aplauso! Hispanic Children's Theater."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The gato is a style of Argentine music and an associated folk dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gato_(artform)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Gato_(danza)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El gato es un estilo musical y danza folklórica típica de Argentina"
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Gato_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le gato est un style musical et une danse folklorique typique de l'Argentine"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Usually, the lyrics of gatos are picaresque or humorous.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gato_(artform)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "El gato es un estilo musical y danza folklórica típica de Argentina.",
+   "stands_on": "https://es.wikipedia.org/wiki/Gato_(danza)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Gato_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le gato est un style musical et une danse folklorique typique de l'Argentine"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Se trata de un baile alegre y ágil, de pareja suelta, ritmo vivo y picaresca expresividad.",
+   "stands_on": "https://es.wikipedia.org/wiki/Gato_(danza)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "La pareja describe un juego amoroso, en el que el hombre persigue a la dama con elegancia y prudencia.",
+   "stands_on": "https://es.wikipedia.org/wiki/Gato_(danza)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Gato_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le couple décrit un jeu affectueux où l'homme tente de séduire la dame avec élégance et prudence"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Se extendió rápidamente en Argentina, Bolivia, Chile, Paraguay y Uruguay.",
+   "stands_on": "https://es.wikipedia.org/wiki/Gato_(danza)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Gato_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Une fois mise en forme telle que nous la connaissons maintenant, cette danse s'est rapidement étendue en Argentine, Bolivie, Chili, Paraguay et Uruguay."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Suele utilizar los instrumentos del folklore argentino: bombo legüero, guitarra y violín.",
+   "stands_on": "https://es.wikipedia.org/wiki/Gato_(danza)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Gato_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "On utilise habituellement les instruments du folklore argentin: bombo legüero, guitare et violon."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "O gato é uma alegre dança crioula que se dança na Argentina antes de 1820.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Gato_(dança)",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Gato_(danza)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "fue considerado uno de los bailes en pareja más populares, desde la primera mitad del siglo XIX hasta principios del siglo XX."
+    }
+   ]
+  }
+ ],
+ "tally": {
+  "offered": 12,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 13,
+  "same": 6,
+  "otherwise": 1,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Gato_(danza)",
+   "quote": "Se trata de un baile alegre y ágil, de pareja suelta, ritmo vivo y picaresca expresividad.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://en.wikipedia.org/wiki/Gato_(artform)",
+   "quote": "The gato (Spanish for cat) is a style of Argentine music and an associated dance.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Gato_(danse)",
+   "quote": "Il s'agit d'une danse de séduction en couple gai et agile, au rythme vif .",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://pt.wikipedia.org/wiki/Gato_(dança)",
+   "quote": "Representa um discreto jogo amoroso onde o cavalheiro simula cortejar a dama e tratar de conquista-la, perseguindo-a",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 1
+ }
+}

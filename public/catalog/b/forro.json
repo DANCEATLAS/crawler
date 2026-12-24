@@ -185,7 +185,7 @@
     ]
    },
    {
-    "slug": "schottische-bohemia",
+    "slug": "schottische",
     "name": "Schottische",
     "ready": true,
     "why": [
@@ -205,11 +205,11 @@
     ]
    },
    {
-    "slug": "schottische",
+    "slug": "schottische-bohemia",
     "name": "Schottische",
-    "ready": false,
+    "ready": true,
     "why": [
-     "listed as related on its page",
+     "listed as related on Forro's page",
      "same family of dances",
      "both danced in a pair"
     ]
@@ -251,7 +251,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -267,40 +267,60 @@
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "closed partner embrace (or separated hand-hold)",
+     "second": "closed and open frame"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "close embrace or open position",
+     "second": "close embrace partner dance"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright",
+     "second": "upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "open holding hands",
+     "second": "single-hand holds"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "steps",
+     "second": "stepping"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -325,11 +345,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Accordion, Zabumba drum, Triangle",
+     "second": "accordion, triangle, percussion"
+    }
    },
    "songs": {
     "grade": "one",
@@ -349,14 +373,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 4,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 8,
+   "read": 1,
+   "not_compared": 1,
    "one": 5
   }
  },
  "more": "d/forro.json",
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }

@@ -42,11 +42,44 @@
    "outside_the_stretch": 0,
    "limits": "This stretch does not show any instruction or modification tailored specifically for the learners' characteristics mentioned in the rules.",
    "on": "2026-12-23"
+  },
+  {
+   "start": 1200,
+   "end": 1800,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 1,
+   "outside_the_stretch": 0,
+   "limits": "The stretch does not show any modifications for injuries or alternative equipment.",
+   "made_for": "похудение",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "said to anyone",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-24"
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "t": "21:34",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher reassures the learners that they are doing well and handling it easily.",
+   "cue": "Ты со всем справляешься",
+   "case": "These learners may feel they cannot keep up.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
+  }
+ ],
  "tries": {},
- "read_to": 1200,
+ "read_to": 1800,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "танцевальная тренировка для похудения"

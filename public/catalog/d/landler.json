@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "landler",
  "name": "Landler",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AT"
@@ -290,16 +290,11 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "posture",
-    "label": "posture"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
+   "posture": "performance",
    "signature_moves": "lesson",
    "study_video": "lesson"
   }
@@ -424,6 +419,53 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "qUfWRBGQkz0",
+   "url": "https://www.youtube.com/watch?v=qUfWRBGQkz0",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "Formal outdoor terrace or courtyard at night, bordered by hedges and classical statues, with a group of onlookers watching.",
+    "dancers": "One couple (one man and one woman) dancing as a solo pair.",
+    "formation_and_space": "A single couple moving across the paved floor in a circular path.",
+    "posture": "Upright and formal, with erect torso and light knee bend.",
+    "footwork": "Gliding and stepping steps moving to the musical beat; exact weight transfer cannot be seen due to camera distance.",
+    "arms_and_hands": "Partnered hand holds, with arms raised and woman turning under the man's arm.",
+    "hips_and_torso": "Torso remains upright and relatively still while turning and moving.",
+    "partnering": "Close partnered hold transitioning into turns under raised arms.",
+    "levels_jumps_turns": "Frequent graceful turns under the arm and circular spinning movements.",
+    "costume_and_props": "Man in a formal tuxedo with white gloves; woman in a light-colored calf-length dress with a full skirt.",
+    "cannot_infer": "Exact footwork details and weight shifts are obscured by wide shots and dark lighting.",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "strings",
+      "brass"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "triple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 12,
+      "end_s": 25,
+      "what": "The couple spins together in a closed dance hold while traveling in a circle."
+     },
+     {
+      "start_s": 35,
+      "end_s": 40,
+      "what": "The man raises one hand to guide the woman into an underarm turn."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -433,6 +475,6 @@
   "polished": false,
   "file": "episodes/landler.json"
  },
- "fingerprint": "b939a08158e6aa0a",
- "updated": "2026-12-23"
+ "fingerprint": "f32ef4684ce8386a",
+ "updated": "2026-12-24"
 }

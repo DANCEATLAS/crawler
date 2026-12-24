@@ -2,7 +2,7 @@
  "slug": "hora-romania",
  "version": 4,
  "fingerprint": "637ca175ebeed25a",
- "asked_at": "2026-12-23T18:47:53Z",
+ "asked_at": "2026-12-24T19:38:53Z",
  "human_verified": false,
  "read_against": [
   {
@@ -69,18 +69,129 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
- "readers": [],
- "statements": [],
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Hora is a traditional circle dance performed across Southeast Europe.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hora_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name hora derives from the Greek word khorós.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hora_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Romanian hora dancers hold hands in a circle moving forward three steps and back one step.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hora_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is accompanied by traditional folk instruments including cymbalom and accordion.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hora_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Hora_(baile)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El címbalo húngaro, el acordeón, el violín, la viola, el contrabajo, el saxofón, la trompeta y la flauta de pan son los instrumentos que acompañan tradicionalmente una hora."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Hora_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le cymbalum, l'accordéon, le violon, l'alto, la contrebasse, le saxophone, la trompette et la flûte de pan sont des instruments qui accompagnent traditionnellement une hora."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Hora Unirii became a Romanian patriotic song following the 1859 union of Wallachia and Moldavia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hora_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The hora remains living today at weddings and village festivals.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Hora_(danse)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Hora_(baile)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Se baila todavía esta danza en bodas o grandes festividades populares en los pueblos; a veces puede contemplarse también por televisión."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 0,
+  "offered": 11,
   "names_nothing": 0,
-  "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 11,
+  "same": 3,
+  "otherwise": 0,
+  "part": 5,
+  "no": 1,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "failed",
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Hora_(baile)",
+   "quote": "La hora u horo (en búlgaro: \"хоро\", en macedonio: \"oro\", en griego: \"χορός\", en rumano \"horă\", en turco \"hora\", en albanés \"valle\" y en hebreo הורה horah) es un tipo de baile tradicional colectivo originario del este de Europa y típico del ",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Hora_(danse)",
+   "quote": "La hora ou horo (en bulgare : хоро, en macédonien : oro, en grec moderne : χορός) est une danse traditionnelle collective, typique des folklores des Balkans, de Roumanie, de Moldavie mais aussi d'Israël, dont la spécificité est un grand cer",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Hora_(baile)",
+   "quote": "La hora u horo (en búlgaro: \"хоро\", en macedonio: \"oro\", en griego: \"χορός\", en rumano \"horă\", en turco \"hora\", en albanés \"valle\" y en hebreo הורה horah) es un tipo de baile tradicional colectivo originario del este de Europa y típico del ",
+   "why": "no"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Horo_(Tanz)",
+   "quote": "Der Name stammt von der chorea (χορεία), dem altgriechischen Reigentanz, der ursprünglich vom Gesang der Tänzer (vgl. Chor) begleitet wurde.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Hora_(baile)",
+   "quote": "Los bailarines y bailarinas se sostienen por la mano, caminando diagonalmente, hacia adelante o hacia atrás, mientras giran en círculo, en principio a la derecha.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Horo_(Tanz)",
+   "quote": "Die Tänzer und Tänzerinnen halten sich an den Händen, machen diagonale Schritte, vorwärts und rückwärts, und drehen den Kreis in der Regel gegen den Uhrzeigersinn.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Horo_(Tanz)",
+   "quote": "Eine der bekanntesten ist die Hora Unirii.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

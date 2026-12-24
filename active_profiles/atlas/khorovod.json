@@ -1,13 +1,82 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Holding hands or linking little fingers with neighbors.",
+      "difficulty": "beginner",
+      "footwork": "Walking or gliding in a circle; specific steps not detailed beyond 'evolutions'.",
+      "formation_and_space": "Large circular 'ronde' moving right to left (clockwise/sunwise); can involve hundreds of participants.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Group-based; holding hands in a chain.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "The entire group moves from right to left following the solar path.",
+          "name": "Sunwise Circle"
+        },
+        {
+          "description": "Performers in the center act out the literal meaning of the song's words.",
+          "name": "Miming the Lyric"
+        }
+      ],
+      "tempo_feel": "Steady and communal, following the song.",
+      "what_to_avoid": "Breaking the circle or moving against the established direction of the group."
+    },
+    "music_profile": {
+      "instruments": [
+        "Voice (Choral)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "communal",
+        "ritualistic",
+        "seasonal",
+        "joyous"
+      ],
+      "musical_form": "Strophic with refrain; call and response.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Vocal-driven; 4-line stanzas with repeating 2nd and 4th lines.",
+      "sound_description": "A dense, polyphonic or monophonic choral sound produced by a large group of singers, characterized by a soloist leading verses and a large ensemble repeating specific lines. No instrumental accompaniment is mentioned as primary.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Antiphonal; soloist followed by a full chorus."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a circle by holding hands or linking little fingers",
+        "Begin moving in a circular path from right to left (sunwise)",
+        "Maintain a steady walking or gliding step synchronized with the choral rhythm",
+        "Respond to the soloist's lines by repeating the chorus",
+        "Execute mimetic gestures in the center if designated as a performer"
+      ],
+      "formation": "Massive circle (ronde); can involve multiple circles merging.",
+      "level_notes": "Beginners focus on the communal walking pace and maintaining the circle shape.",
+      "rhythm": "Driven by the meter of the choral song, often with repeating 2nd and 4th lines."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "05f03800ee4cecf278475b415b4cb3ab30924f70a1f79131e385cf5849139ab1",
+  "fingerprint": "f8a557de6fce716f70e307069dd28d0b2756df5c3618c15a7c01b4069f6aac64",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +84,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic meters of the 'Khorovod songs' mentioned as distinct from other folk songs? Evidence needed: https://archive.org/details/BSG_8YSUP2001"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +102,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific 'evolutions' or geometric figures formed when two khorovods merge? Evidence needed: https://fr.wikipedia.org/wiki/Khorovod"
     ]
   },
   "id": "atlas:khorovod",
@@ -44,7 +114,26 @@
   ],
   "music_options": [],
   "name": "Khorovod",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "636de893653361bd",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Khorovod",
+      "question": "What are the specific 'evolutions' or geometric figures formed when two khorovods merge?",
+      "source": "https://fr.wikipedia.org/wiki/Khorovod",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate spatial instructions for choreography beyond a simple circle."
+    },
+    {
+      "domain": "research",
+      "id": "be0ce2145b7eccf3",
+      "next_evidence": "https://archive.org/details/BSG_8YSUP2001",
+      "question": "What are the specific rhythmic meters of the 'Khorovod songs' mentioned as distinct from other folk songs?",
+      "source": "https://archive.org/details/BSG_8YSUP2001",
+      "status": "candidate_unreviewed",
+      "why_needed": "To define the music_profile.meter and rhythm_pattern accurately."
+    }
+  ],
   "research_file": "research_results/khorovod.json",
   "runtime_active": false,
   "scope": {
@@ -57,7 +146,10 @@
   "slug": "khorovod",
   "sources": [
     "https://en.wikipedia.org/wiki/Khorovod",
-    "Source: Khorovod on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Khorovod"
+    "https://www.wikidata.org/wiki/Q1076569",
+    "https://es.wikipedia.org/wiki/Jorovod",
+    "https://fr.wikipedia.org/wiki/Khorovod",
+    "https://archive.org/details/BSG_8YSUP2001"
   ],
   "state": "researching",
   "video_evidence": [

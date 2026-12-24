@@ -1,6 +1,6 @@
 # Bossa Nova (dance) — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-24 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); licensed reference footage; the costume & setting section
 
@@ -337,6 +337,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 61 tutorial(s) of the ballroom-partner family studied · videos studied: 61
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: side close side; 1-2-3; side together side; side step; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; schritt schrg zurck; doppel vorwrts
+Cues: side close side; 1-2-3; side together side; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; schritt schrg zurck; doppel vorwrts; schritt links
 
 Sources (6): https://en.wikipedia.org/wiki/Bossa_nova; https://www.wikidata.org/wiki/Q486263; https://pt.wikipedia.org/wiki/Bossa_nova; https://es.wikipedia.org/wiki/Bossa_nova; https://fr.wikipedia.org/wiki/Bossa_nova; https://de.wikipedia.org/wiki/Bossa_Nova

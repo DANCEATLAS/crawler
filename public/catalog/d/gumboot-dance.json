@@ -284,12 +284,20 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 11,
+  "have": 9,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -303,67 +311,8 @@
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ],
-  "via": {
-   "posture": "performance",
-   "rhythm": "performance"
-  }
+  ]
  },
- "performances": [
-  {
-   "youtube_id": "fYYYymWvhAI",
-   "url": "https://www.youtube.com/watch?v=fYYYymWvhAI",
-   "analysed_on": "2026-11-17",
-   "observation": {
-    "setting": "outdoor stage at a school or public event",
-    "dancers": "8 dancers, mixed gender, group",
-    "formation_and_space": "initially a line, then moving in unison, maintaining a line formation",
-    "posture": "torso upright or slightly bent forward, knees bent, weight shifted between feet",
-    "footwork": "rhythmic stomping and slapping of boots, synchronized with the beat",
-    "arms_and_hands": "arms swing, clap, or salute; hands strike the boots",
-    "hips_and_torso": "minimal hip movement, torso remains relatively stable while legs and arms are active",
-    "partnering": "none",
-    "levels_jumps_turns": "jumps, squats, and high kicks",
-    "costume_and_props": "matching blue jumpsuits and black rubber boots",
-    "cannot_infer": "low resolution makes it difficult to see the exact point of contact between hands and boots, and the speed of the footwork is hard to track precisely",
-    "music_heard": {
-     "instruments": [
-      "percussion (stomping and slapping)"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 0,
-      "end_s": 10,
-      "what": "synchronized stomping and slapping of boots while in a line formation"
-     },
-     {
-      "start_s": 26,
-      "end_s": 30,
-      "what": "saluting while standing in a line, followed by a rhythmic sequence of stomps and kicks"
-     },
-     {
-      "start_s": 116,
-      "end_s": 120,
-      "what": "saluting in unison, followed by a rhythmic sequence of stomps and kicks"
-     },
-     {
-      "start_s": 147,
-      "end_s": 150,
-      "what": "saluting in unison, followed by a rhythmic sequence of stomps and kicks"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -373,6 +322,6 @@
   "polished": false,
   "file": "episodes/gumboot-dance.json"
  },
- "fingerprint": "1dbcf034ea2dd638",
- "updated": "2026-12-23"
+ "fingerprint": "e08ee0f1c367c00e",
+ "updated": "2026-12-24"
 }

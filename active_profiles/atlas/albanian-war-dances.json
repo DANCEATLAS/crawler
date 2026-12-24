@@ -1,13 +1,69 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Mock duel between two male dancers competing in front of a community gathering.",
+          "source": "https://en.wikipedia.org/wiki/Albanian_war_dances"
+        },
+        {
+          "description": "Group circle dance surrounding a central fire.",
+          "source": "https://en.wikipedia.org/wiki/Albanian_war_dances"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "sword-wielding hand movements in Rugova and northern variants",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "circle surrounding a central fire in southern variants; two male dancers in direct pantomimic duel in Rugova",
+      "hips_and_torso": "free-flowing improvised body movements",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "mock combat duel between two male dancers competing for a maiden in Rugova",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Two male dancers engage in pantomimic blade combat competing for a maiden.",
+          "name": "Mock sword duel"
+        }
+      ],
+      "tempo_feel": "relentless multi-hour endurance in fire dances; sharp competitive duel tempo in Rugova",
+      "what_to_avoid": "uncontrolled sword contact during mock duels."
+    },
+    "music_profile": {
+      "instruments": [
+        "war drums"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "martial",
+        "energetic",
+        "ritualistic",
+        "intense"
+      ],
+      "musical_form": "continuous vocal chant changing rhythm or stanza only once or twice over hours",
+      "reference_recordings": [],
+      "rhythm_pattern": "vocal battle chants invoking war drums; silent improvised rhythm in northern highland forms",
+      "sound_description": "Southern forms build on intense vocal chants opening with a battle cry that evokes war drums, driving continuous dancing around fire. Northern highland forms are executed in complete silence, driven solely by the physical cadence of the dancers.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "battle cries and repetitive war chants starting the dance performance"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Circular formation around a central fire in southern variants; paired dual formation for sword duels in Rugova.",
+      "level_notes": "Requires physical stamina for extended multi-hour performances or controlled blade coordination for sword duels.",
+      "rhythm": "Vocal battle chants or instrumental accompaniment varying by region; primordial highland forms are unmetered and silent."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "847256a06757732118ed898048ad404059862b843fce7ecd7ce6ca440030518c",
+  "fingerprint": "a80eec2963ac35b0c7cb0283cfec55e27113b921282b38d339d57c2b6bd3dd3e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +71,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +89,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific footwork patterns, spatial trajectories, and blade movements distinguish the Rugova sword dance during modern festival performances? Evidence needed: Video documentation and notation of authentic Rugova sword dance performances from ethnographic archives."
     ]
   },
   "id": "atlas:albanian-war-dances",
@@ -45,8 +101,18 @@
   ],
   "music_options": [],
   "name": "Albanian war dances",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "b6abd9a475a5095e",
+      "next_evidence": "Video documentation and notation of authentic Rugova sword dance performances from ethnographic archives.",
+      "question": "What specific footwork patterns, spatial trajectories, and blade movements distinguish the Rugova sword dance during modern festival performances?",
+      "source": "https://en.wikipedia.org/wiki/Albanian_war_dances",
+      "status": "candidate_unreviewed",
+      "why_needed": "Source notes pantomimic dueling and improvised highland movement but lacks specific footwork counts or mechanics required for interactive step analysis."
+    }
+  ],
+  "research_file": "research_results/albanian-war-dances.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +123,7 @@
   },
   "slug": "albanian-war-dances",
   "sources": [
-    "https://en.wikipedia.org/wiki/Albanian_war_dances",
-    "https://sfdh.us/encyclopedia/introduction_to_albanian_dance_forms_in_kosovo_reineck.html"
+    "https://en.wikipedia.org/wiki/Albanian_war_dances"
   ],
   "state": "researching",
   "video_evidence": []

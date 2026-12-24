@@ -1,6 +1,6 @@
 # Haitian Meringue — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.15 · 9/11 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-24 · judge 9.15 · 9/11 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -83,7 +83,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Begin with feet in a relaxed parallel stance, maintaining upright spine and soft knees
 NARRATION: Shift body weight gracefully from the right foot to the left foot, keeping movement continuous and light
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: and-1-and-2-and-3-and-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -112,7 +112,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: and-1-and-2-and-3-and-4. The meter is 2/4.
 NARRATION: Rhythm pattern: Quintolet (cinquillo) five-beat figure (dak-ta-dak-ta-dak) alternating with steady underlying pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -124,10 +124,10 @@ NARRATION: Step 1: Begin with feet in a relaxed parallel stance, maintaining upr
 NARRATION: Step 2: Shift body weight gracefully from the right foot to the left foot, keeping movement continuous and light
 NARRATION: Footwork from the sources: Graceful, fluid shifts of body weight between feet, stepping lightly across the floor in synchronization with the five-pulse rhythm.
 NARRATION: Drill: Stand parallel with soft knees, swaying side to side to count 1-2
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: and-1-and-2-and-3-and-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Engage a gentle, continuous rolling motion through the hips and pelvis (gouyad)
@@ -135,7 +135,7 @@ NARRATION: Step 4: Step laterally to the beat, matching the 'long-short-long-sho
 NARRATION: Drill: Practice transferring 100% weight smoothly without bobbing the head
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: and-1-and-2-and-3-and-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -154,7 +154,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the gentle gouyad pelvic rocking and ribcage shifts while seated upright in a sturdy chair, tapping toes to the five-beat quintolet count. · For children: 'The Mabouya Lizard Glide': children imagine moving like the graceful mabouya lizard, transferring weight without making a sound on the floor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: and-1-and-2-and-3-and-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 98 bpm
@@ -185,7 +185,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: and-1-and-2-and-3-and-4. The meter is 2/4.
 NARRATION: Rhythm pattern: Quintolet (cinquillo) five-beat figure (dak-ta-dak-ta-dak) alternating with steady underlying pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -195,10 +195,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Coordinate foot placement with subtle weight transfer to maintain uninterrupted gliding flow
 NARRATION: Drill: Clap the 'dak-ta-dak-ta-dak' pattern (long-short-long-short-long)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: and-1-and-2-and-3-and-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Gouyad: A continuous, gentle rolling rotation of the pelvis and hips performed during weight shifts.
@@ -207,7 +207,7 @@ NARRATION: Drill: Step through the five-pulse subdivison within a single measure
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: and-1-and-2-and-3-and-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -226,7 +226,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the gentle gouyad pelvic rocking and ribcage shifts while seated upright in a sturdy chair, tapping toes to the five-beat quintolet count. · For children: 'The Mabouya Lizard Glide': children imagine moving like the graceful mabouya lizard, transferring weight without making a sound on the floor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: and-1-and-2-and-3-and-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partner couple dancing travelling counter-clockwise around the room in salons, or processional mass movement in carnival spaces.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 98 bpm
@@ -257,7 +257,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: and-1-and-2-and-3-and-4. The meter is 2/4.
 NARRATION: Rhythm pattern: Quintolet (cinquillo) five-beat figure (dak-ta-dak-ta-dak) alternating with steady underlying pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -268,10 +268,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step laterally to the beat, matching the 'long-short-long-short-long' pattern of the quintolet
 NARRATION: Step 2: Coordinate foot placement with subtle weight transfer to maintain uninterrupted gliding flow
 NARRATION: Drill: Isolate pelvic circles (gouyad / mabouya) while holding stationary balance
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: and-1-and-2-and-3-and-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Gouyad: A continuous, gentle rolling rotation of the pelvis and hips performed during weight shifts.
@@ -280,7 +280,7 @@ NARRATION: Drill: Execute the gouyad while shifting weight from right to left fo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: and-1-and-2-and-3-and-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -299,7 +299,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the gentle gouyad pelvic rocking and ribcage shifts while seated upright in a sturdy chair, tapping toes to the five-beat quintolet count. · For children: 'The Mabouya Lizard Glide': children imagine moving like the graceful mabouya lizard, transferring weight without making a sound on the floor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: and-1-and-2-and-3-and-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partner couple dancing travelling counter-clockwise around the room in salons, or processional mass movement in carnival spaces.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 98 bpm
@@ -338,9 +338,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 42 tutorial(s) of the latin-caribbean family studied · videos studied: 42
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 2
-Cues: let it go; open lunge; simple turn; illusion; keep the connection with the foot; transfer the weight; lead with upper body; left right left; right left right; shift your weight; hands above the waist; one two three tap five six seven tap
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: and-1-and-2-and-3-and-4
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: quick quick quick quick quick quick; hips action
 
 Sources (4): https://en.wikipedia.org/wiki/M%C3%A9ringue; https://www.wikidata.org/wiki/Q3333303; https://fr.wikipedia.org/wiki/Méringue; https://es.wikipedia.org/wiki/Méringue

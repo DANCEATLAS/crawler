@@ -299,7 +299,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -307,15 +307,65 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "_w9v21ndnm4",
+   "url": "https://www.youtube.com/watch?v=_w9v21ndnm4",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "open grassy outdoor space during daytime, with spectators seated under white canopy tents and inflatable play structures in the background",
+    "dancers": "group of male dancers and musicians, including adult and younger male performers",
+    "formation_and_space": "group shifts between a semi-circle of seated musicians with dancers performing solos across the open ground and coordinated small group formations",
+    "posture": "upright torso with deep knee bends and athletic leaps, weight shifting dynamically",
+    "footwork": "fast-paced stepping, leaping, hopping, and running on the beat; exact individual foot contacts obscured by speed and distance",
+    "arms_and_hands": "arms swing and gesture dynamically, holding white whisks (horsehair switches) in hands",
+    "hips_and_torso": "energetic torso movements, twisting and bending during acrobatic sequences",
+    "partnering": "acrobatic partnering including lifting dancers onto shoulders and forming multi-tier human pyramids",
+    "levels_jumps_turns": "frequent high leaps, deep squats, cartwheels, backflips, floor rolls, and multi-tier human pyramids",
+    "costume_and_props": "matching red, yellow, and blue patterned sleeveless tops and shorts, white fur-trimmed waist wraps and anklets, red and white striped beanies or headwear; holding white whisks (horsehair switches)",
+    "cannot_infer": "exact footwork details are obscured by rapid camera motion, distance, and low video resolution",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "metal gong or bell"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 15,
+      "end_s": 20,
+      "what": "a dancer executes a rapid series of backflips across the open ground"
+     },
+     {
+      "start_s": 47,
+      "end_s": 53,
+      "what": "a dancer performs repeated tumbling flips forward across the turf"
+     },
+     {
+      "start_s": 149,
+      "end_s": 158,
+      "what": "dancers in a group drop low into synchronized deep squat hops while waving whisks"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -325,6 +375,6 @@
   "polished": false,
   "file": "episodes/atilogwu-nigeria.json"
  },
- "fingerprint": "62169d2f65aff8e1",
- "updated": "2026-12-23"
+ "fingerprint": "161ec6127b10c0e6",
+ "updated": "2026-12-24"
 }

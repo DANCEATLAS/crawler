@@ -1,0 +1,61 @@
+{
+ "youtube_id": "P6goMQGA60w",
+ "slug": "sandungueo",
+ "dance": "Sandungueo",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T18:59:24Z",
+ "url": "https://www.youtube.com/watch?v=P6goMQGA60w",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor nightlife setting or party with colorful lighting and tents",
+  "dancers": "mixed group of dancers, featuring a solo male dancer in the foreground and other couples/group in the background",
+  "formation_and_space": "loose crowd/group standing and dancing in an open space under colored lights",
+  "posture": "crouched, deeply bent knees, leaning forward from the torso",
+  "footwork": "fast stepping and weight shifts close to the ground, partially obscured by darkness and fast movement",
+  "arms_and_hands": "arms moving freely and dynamically, balancing the low posture",
+  "hips_and_torso": "rapid hip gyrations, shaking, and pelvic thrusts synchronized with the fast tempo",
+  "partnering": "solo dancing in the foreground while others dance in couples in the background",
+  "levels_jumps_turns": "low level maintained with deep knee bends and crouching movements",
+  "costume_and_props": "dark jacket and light trousers on the foreground dancer; casual party wear",
+  "cannot_infer": "exact footwork details and weight transfers are obscured by rapid movement, low lighting, and video compression.",
+  "music_heard": {
+   "instruments": [
+    "synthesizers",
+    "electronic percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 19,
+    "what": "The foreground dancer maintains a deep crouch while rapidly shaking and rotating hips in time with the electronic beat."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:09:39Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group dancing reggaeton with hip movements and low-posture steps.",
+    "why": "The description of the foreground dancer's deep crouch and vigorous hip rotation matches the core movement characteristics of Sandungueo/perreo.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

@@ -200,6 +200,16 @@
      "same region",
      "same family of dances"
     ]
+   },
+   {
+    "slug": "paso-doble",
+    "name": "Paso Doble",
+    "ready": true,
+    "why": [
+     "same region",
+     "same family of dances",
+     "same meter"
+    ]
    }
   ]
  },
@@ -238,7 +248,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -248,47 +258,63 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Closed position",
+     "second": "Closed ballroom hold"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright",
+     "second": "Upright"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Closed position",
+     "second": "closed ballroom position"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "glissade (a sliding step)",
+     "second": "rapid, sliding step"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -313,11 +339,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Piano",
+     "second": "piano"
+    }
    },
    "songs": {
     "grade": "not_compared",
@@ -338,14 +368,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 2,
+   "general": 3,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 10,
+   "read": 3,
+   "not_compared": 2,
    "one": 3
   }
  },
  "more": "d/galop.json",
- "updated": "2026-12-21"
+ "updated": "2026-12-24"
 }

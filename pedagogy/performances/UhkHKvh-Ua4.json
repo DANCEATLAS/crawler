@@ -1,0 +1,76 @@
+{
+ "youtube_id": "UhkHKvh-Ua4",
+ "slug": "troika-dance",
+ "dance": "Troika (dance)",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T19:01:37Z",
+ "url": "https://www.youtube.com/watch?v=UhkHKvh-Ua4",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor paved ground with grassy fields and mountains in the background",
+  "dancers": "six dancers, mixed group of men and women",
+  "formation_and_space": "trios of dancers forming circles and lines, moving in circle formations",
+  "posture": "upright torso, relaxed knees with active stepping",
+  "footwork": "bouncing steps, fast running and stepping in circle rotations on beat",
+  "arms_and_hands": "holding hands in circles, arms raised or held at sides",
+  "hips_and_torso": "minimal torso movement, upright and stable",
+  "partnering": "trios holding hands and rotating in circles",
+  "levels_jumps_turns": "circular turns, group formation shifts, final lift of one dancer",
+  "costume_and_props": "white shirts, blue and white skirts/dresses with sashes for women, dark trousers for men",
+  "cannot_infer": "exact footwork details due to wide camera angles and low-resolution video",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "electronic accordion"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 46,
+    "end_s": 48,
+    "what": "trio of dancers holding hands and running in a fast circle"
+   },
+   {
+    "start_s": 123,
+    "end_s": 127,
+    "what": "dancers holding hands and weaving under arched arms while stepping"
+   },
+   {
+    "start_s": 240,
+    "end_s": 246,
+    "what": "trios circling rapidly holding hands"
+   },
+   {
+    "start_s": 251,
+    "end_s": 255,
+    "what": "final pose where one dancer is lifted overhead by the trio"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:16:35Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Russian folk dance Troika performed by trios outdoors.",
+    "why": "The video shows trios performing characteristic steps, under-arm arch figures, and circle rotations matching the Troika dance description.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

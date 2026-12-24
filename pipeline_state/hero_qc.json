@@ -2177,10 +2177,11 @@
   "history": []
  },
  "tambourin": {
-  "checked_at": "2026-12-23T18:04:38Z",
-  "hero": "sIzqZfeBbZ4",
+  "checked_at": "2026-12-24T18:22:20Z",
+  "hero": "gRvpNR5vU1s",
   "verdict": "fail",
   "hard_fail": [
+   "not_poster",
    "looks_like_dance"
   ],
   "soft_fail": [
@@ -2197,26 +2198,26 @@
    "named": true,
    "dance_visible": true,
    "not_talking_head": true,
-   "not_poster": true,
+   "not_poster": false,
    "not_vertical": false,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 6
+   "vision_quality": 5
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 10,
+   "people_count": 2,
    "talking_head": false,
-   "text_poster_or_graphic": false,
+   "text_poster_or_graphic": true,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": true,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 6,
-   "reason": "Modern K-pop style choreography in a dance studio, not traditional French Tambourin."
+   "quality": 5,
+   "reason": "Shows modern church praise dancing with tambourines rather than the traditional French Provençal Tambourin dance."
   },
   "history": [],
   "remove_from_db": false
@@ -20015,12 +20016,10 @@
   "history": []
  },
  "zella": {
-  "checked_at": "2026-12-23T18:07:31Z",
-  "hero": "AYkm9wpXFdM",
+  "checked_at": "2026-12-24T18:25:33Z",
+  "hero": "Wb2RG8ym9b8",
   "verdict": "fail",
   "hard_fail": [
-   "dance_visible",
-   "not_poster",
    "looks_like_dance"
   ],
   "soft_fail": [],
@@ -20033,28 +20032,28 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
+   "dance_visible": true,
    "not_talking_head": true,
-   "not_poster": false,
+   "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 2
+   "vision_quality": 7
   },
   "vision": {
-   "dance_visible": false,
-   "people_count": 4,
+   "dance_visible": true,
+   "people_count": 5,
    "talking_head": false,
-   "text_poster_or_graphic": true,
+   "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "steady_amateur",
+   "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 2,
-   "reason": "The thumbnail is a news-style graphic about criminal suspects, not a dance video."
+   "quality": 7,
+   "reason": "Pop song choreography video, shares name with the traditional Jamaican wake-dance."
   },
   "history": [],
   "remove_from_db": false
@@ -28347,15 +28346,13 @@
   "history": []
  },
  "estampie-france": {
-  "checked_at": "2026-12-23T18:04:48Z",
-  "hero": "kwqAMcn7J4c",
+  "checked_at": "2026-12-24T18:22:24Z",
+  "hero": "0BXstP5v6mU",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
   ],
-  "soft_fail": [
-   "not_vertical"
-  ],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -28368,7 +28365,7 @@
    "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
-   "not_vertical": false,
+   "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
@@ -28376,17 +28373,17 @@
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 30,
+   "people_count": 100,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": true,
+   "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
    "quality": 5,
-   "reason": "Modern dance competition at a college fest sharing the name Estampie, not medieval French dance."
+   "reason": "Modern dance performance at a festival, unrelated to medieval Estampie."
   },
   "history": [],
   "remove_from_db": false
@@ -29572,8 +29569,8 @@
   "history": []
  },
  "habanera": {
-  "checked_at": "2026-12-23T18:04:53Z",
-  "hero": "aFLeRIbZ1gU",
+  "checked_at": "2026-12-24T18:22:28Z",
+  "hero": "xkjwgWfhO4Y",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
@@ -29599,7 +29596,7 @@
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 9,
+   "people_count": 2,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
@@ -29609,7 +29606,7 @@
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
    "quality": 8,
-   "reason": "Philippine folk dance sharing the name Habanera, not the Cuban original."
+   "reason": "Dancers in traditional Filipino costumes, but the title indicates a Philippine folk dance, not Cuban Habanera."
   },
   "history": [],
   "remove_from_db": false
@@ -30035,15 +30032,14 @@
   "history": []
  },
  "hora-romania": {
-  "checked_at": "2026-11-08T17:22:21Z",
-  "hero": "kU11n-JbIgQ",
-  "verdict": "fail",
+  "checked_at": "2026-12-24T18:22:32Z",
+  "hero": "27jABq105j4",
+  "verdict": "pass",
   "hard_fail": [
+   "not_poster",
    "looks_like_dance"
   ],
-  "soft_fail": [
-   "named"
-  ],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -30052,32 +30048,42 @@
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
-   "named": false,
+   "named": true,
    "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
-   "looks_like_dance": false,
-   "vision_quality": 9
+   "looks_like_dance": true,
+   "vision_quality": 7
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 25,
+   "people_count": 50,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "professional",
-   "traditional_or_authentic_context": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
-   "quality": 9,
-   "reason": "Clear dance pose in formal setting, professional quality, no text or vertical framing."
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "Traditional Romanian folk dance performance on stage with musicians and dancers."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": [
+   {
+    "replaced": "dU3YgNln8ho",
+    "with": "27jABq105j4",
+    "at": "2026-12-24T18:22:41Z",
+    "reason": [
+     "not_poster",
+     "looks_like_dance"
+    ]
+   }
+  ],
+  "replaced_from": "dU3YgNln8ho"
  },
  "hornpipe-britain": {
   "checked_at": "2026-11-08T17:22:27Z",
@@ -30612,30 +30618,15 @@
   "history": []
  },
  "jenkka": {
-  "checked_at": "2026-12-23T18:04:58Z",
+  "checked_at": "2026-12-24T19:08:58Z",
   "hero": "5SsYz5wZs-E",
-  "verdict": "pass",
+  "verdict": "fail",
   "hard_fail": [
-   "not_poster"
+   "another_dance"
   ],
   "soft_fail": [],
   "checks": {
-   "exists": true,
-   "embeddable": true,
-   "duration_ok": true,
-   "hd": true,
-   "not_music_video": true,
-   "not_movie": true,
-   "not_live": true,
-   "named": true,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": false,
-   "camera_ok": true,
-   "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 7
+   "another_dance": "A solo line-dance style performance of the Letkis (Letkajenkka) craze.; Letkiss line-dance craze version of the Jenkka"
   },
   "vision": {
    "dance_visible": true,
@@ -30661,7 +30652,8 @@
     ]
    }
   ],
-  "replaced_from": "2UgHFFYC3RQ"
+  "remove_from_db": true,
+  "namesake": true
  },
  "jhumar-pakistan": {
   "checked_at": "2026-11-09T21:40:53Z",
@@ -32410,15 +32402,13 @@
   "history": []
  },
  "kuduro-angola": {
-  "checked_at": "2026-12-23T18:05:19Z",
-  "hero": "rhN2AP3dsg4",
+  "checked_at": "2026-12-24T18:22:45Z",
+  "hero": "HYhaQ5MGRZY",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
   ],
-  "soft_fail": [
-   "not_vertical"
-  ],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -32431,25 +32421,25 @@
    "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
-   "not_vertical": false,
+   "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 7
+   "vision_quality": 5
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 3,
+   "people_count": 5,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": true,
+   "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 7,
-   "reason": "This is a choreographed social media dance routine to a pop song, not authentic Angolan Kuduro."
+   "quality": 5,
+   "reason": "Shows a dance fitness class practicing choreography, not authentic Kuduro."
   },
   "history": [],
   "remove_from_db": false
@@ -35161,30 +35151,15 @@
   "replaced_from": "nD7cUCWynAE"
  },
  "ngoma-tanzania": {
-  "checked_at": "2026-11-10T19:15:44Z",
+  "checked_at": "2026-12-24T19:09:37Z",
   "hero": "e-HKfb9M6Us",
-  "verdict": "pass",
-  "hard_fail": [],
-  "soft_fail": [
-   "named"
+  "verdict": "fail",
+  "hard_fail": [
+   "another_dance"
   ],
+  "soft_fail": [],
   "checks": {
-   "exists": true,
-   "embeddable": true,
-   "duration_ok": true,
-   "hd": true,
-   "not_music_video": true,
-   "not_movie": true,
-   "not_live": true,
-   "named": false,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": true,
-   "camera_ok": true,
-   "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 8
+   "another_dance": "A wedding reception dance to a song by Oliver Ngoma; Congolese wedding dance and music by artist Oliver Ngoma"
   },
   "vision": {
    "dance_visible": true,
@@ -35200,7 +35175,9 @@
    "quality": 8,
    "reason": "Clear dance pose in formal setting, professional quality, traditional wedding context."
   },
-  "history": []
+  "history": [],
+  "remove_from_db": true,
+  "namesake": true
  },
  "nihon-buyo-japan": {
   "checked_at": "2026-11-10T19:15:46Z",
@@ -37324,8 +37301,8 @@
   "history": []
  },
  "sanam-uyghur": {
-  "checked_at": "2026-12-23T18:05:36Z",
-  "hero": "Xu8h0CR3C4M",
+  "checked_at": "2026-12-24T18:23:03Z",
+  "hero": "ZzU8on4_xwY",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
@@ -37353,17 +37330,17 @@
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 1,
+   "people_count": 2,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": false,
+   "music_video_or_concert_crowd": true,
    "vertical_phone_video": true,
-   "camera_quality": "steady_amateur",
+   "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
    "quality": 8,
-   "reason": "The video shows a Bollywood-style dance performance, not the traditional Uyghur Sanam dance."
+   "reason": "The video is a music video clip featuring Bollywood-style dancing, not the traditional Uyghur Sanam dance."
   },
   "history": [],
   "remove_from_db": false
@@ -73524,15 +73501,13 @@
   "history": []
  },
  "saang": {
-  "checked_at": "2026-12-23T18:06:57Z",
-  "hero": "EhJWDoap3PM",
+  "checked_at": "2026-12-24T18:25:16Z",
+  "hero": "Gf-s89L3CAA",
   "verdict": "fail",
   "hard_fail": [
-   "looks_like_dance"
+   "not_another_dance"
   ],
-  "soft_fail": [
-   "not_vertical"
-  ],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -73542,29 +73517,10 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": false,
-   "camera_ok": true,
-   "safe": true,
-   "looks_like_dance": false,
-   "vision_quality": 7
+   "not_another_dance": false,
+   "another_thing_of_the_name": "A Bollywood fitness dance workout to the song Nagada Sang Dhol."
   },
-  "vision": {
-   "dance_visible": true,
-   "people_count": 1,
-   "talking_head": false,
-   "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": false,
-   "vertical_phone_video": true,
-   "camera_quality": "steady_amateur",
-   "traditional_or_authentic_context": false,
-   "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
-   "quality": 7,
-   "reason": "The video shows a Garba dance performance, not the traditional North Indian folk dance-theatre known as Saang."
-  },
+  "vision": null,
   "history": [],
   "remove_from_db": false
  },
@@ -77960,13 +77916,13 @@
   "history": []
  },
  "maculele-dance": {
-  "checked_at": "2026-12-23T18:07:10Z",
-  "hero": "3ea5lVezHjo",
-  "verdict": "fail",
-  "hard_fail": [
-   "looks_like_dance"
+  "checked_at": "2026-12-24T18:25:28Z",
+  "hero": "DAqz7Ui6kr8",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [
+   "not_vertical"
   ],
-  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -77979,28 +77935,27 @@
    "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
-   "not_vertical": true,
+   "not_vertical": false,
    "camera_ok": true,
    "safe": true,
-   "looks_like_dance": false,
-   "vision_quality": 8
+   "looks_like_dance": true,
+   "vision_quality": 7
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 4,
+   "people_count": 6,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": false,
-   "camera_quality": "professional",
-   "traditional_or_authentic_context": false,
+   "vertical_phone_video": true,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
-   "quality": 8,
-   "reason": "This is a fitness workout video using Maculelê elements, not a traditional cultural performance."
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "Dancers performing Maculele outdoors in traditional white capoeira uniforms holding sticks."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": []
  },
  "rumba-flamenca": {
   "checked_at": "2026-12-23T18:07:17Z",

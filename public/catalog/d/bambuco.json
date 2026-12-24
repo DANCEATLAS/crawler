@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bambuco",
  "name": "Bambuco",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CO"
@@ -12,6 +12,7 @@
   "name": "Bambuco",
   "country": "Colombia",
   "country_code": "CO",
+  "flag_emoji": "🇨🇴",
   "region": "South America",
   "era": "19th century to present",
   "tagline": "Andean Colombia's courtly string-led national air.",
@@ -21,7 +22,8 @@
    "bambuco fiestero",
    "aire nacional",
    "sanjuanero",
-   "rajalena"
+   "rajalena",
+   "bambuco viejo"
   ],
   "related": [
    "sanjuanero",
@@ -31,7 +33,13 @@
   ],
   "sources": [
    "https://www.britannica.com/art/bambuco",
-   "https://en.wikipedia.org/wiki/Bambuco"
+   "https://en.wikipedia.org/wiki/Bambuco",
+   "https://www.wikidata.org/wiki/Q527675",
+   "https://es.wikipedia.org/wiki/Bambuco",
+   "https://fr.wikipedia.org/wiki/Bambuco",
+   "https://pt.wikipedia.org/wiki/Bambuco",
+   "https://de.wikipedia.org/wiki/Bambuco",
+   "https://archive.org/details/honoringafrocol1226beta"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bambuco",
   "wikidata_qid": "Q527675",
@@ -96,6 +104,22 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-24T18:06:25Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Bambuco stands as one of the most prominent traditional musical and choreographic expressions of the Andean region of Colombia, with roots extending into the Venezuelan Andes. Historically, the genre's nomenclature has generated multiple academic theories: folklorist Guillermo Abadía Morales suggested a derivation from 'bambuk', an African river region, while other researchers point toward indigenous Quechua origins, linking the term to 'wampu' (canoe or raft) and 'puku' (vessel), eventually forming 'wampuku' or 'bambuco' to describe canoeists or vessel shapes. During the 19th and 20th centuries, intellectuals and writers championed bambuco as the quintessential national, patriotic, and popular air of Colombia. It even accompanied the liberation troops led by Simón Bolívar across the five Andean nations. By the mid-20th century, however, urbanisation and the rise of tropical musical styles like cumbia and vallenato gradually displaced it from its central position in popular media, though it retained a strong foothold in rural Andean festivities and national folklore pageants.\n\nMusically, bambuco is defined by a distinct sesquialtera structure written in a 6/8 meter that frequently shifts or aligns with a 3/4 waltz-like meter. Traditional instrumentation relies on plucked string instruments, specifically the guitar, the tiple, and the bandola, often accompanied by vocal performances delivered in traditional duets singing octosyllabic verses. The melodies balance romantic, nostalgic countryside moods with expressions of regional pride. In performance, the music is inseparable from its choreography. The dance is structured as an intimate courtship between a single pair of dancers while spectators watch from the surrounding space, deploying a handkerchief known as a raboegallo to enhance the visual grace of the interaction.\n\nThe physical execution of the dance combines smooth, elegant displacements with specific steps and striking accents. Dancers alternate steps where one foot is placed forward with the toe lightly touching the floor, sliding back with a small jump, accompanied by the characteristic zapateo footwork. The narrative arc of the choreography clearly delineates episodes of seduction, pursuit, and polite deference between partners. While traditionally preserved in rural Andean villages during patriotic celebrations and fairs, bambuco has also received scholarly arrangements by classical composers and remains the focal point of major cultural gatherings, most notably the Festival Folclórico y Reinado Nacional del Bambuco held annually in Neiva.",
+  "album_candidates": [
+   {
+    "title": "Las canciones más bellas de Colombia",
+    "artist": "Various Artists",
+    "source": "https://es.wikipedia.org/wiki/Bambuco",
+    "verified": false
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -114,6 +138,242 @@
   "related_slugs": [
    "pasillo"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Bambuco originated in the Andean region of Colombia and was later popularised in the Venezuelan Andes following the colonial era. Etymological hypotheses link the name to the Quechua words 'wampu' and 'puku' or to indigenous canoeists, while 20th-century folklorists also debated African influences. Throughout the 19th and 20th centuries, writers and public figures championed it as Colombia's national air, and it accompanied Simón Bolívar's liberation troops across the Andean countries.",
+   "how_it_is_danced": "The dance is performed exclusively by couples engaged in a theatrical courtship narrative featuring seduction, pursuit, and courtesy, while onlookers watch. Dancers utilise a handkerchief called a raboegallo to add grace to their movements. The basic footwork involves placing one foot before the other supported on the toe, sliding it backward with a small jump, interspersed with characteristic zapateo footwork.",
+   "music_and_instruments": "Bambuco is written in a 6/8 meter or a 3/4 meter similar to a European waltz or polska. Traditional instrumentation features plucked string instruments including the guitar, tiple, requinto, and bandola, alongside transverse flutes and percussion. Vocal interpretations are traditionally executed by duets singing in two voices with lyrics composed in octosyllabic verses.",
+   "costume_and_setting": "Traditional costumes reflect the rural Andean heritage of Colombia. The dance is performed during patriotic celebrations, local fairs, public plazas, and popular festivals such as the Festival Folclórico y Reinado Nacional del Bambuco in Neiva.",
+   "occasions_and_meaning": "The dance centres entirely around the theme of love and courtship between a man and a woman. It serves as an enduring symbol of Colombian cultural identity, deeply anchored in national holidays, regional fairs, and folkloric competitions.",
+   "notable_figures": "Prominent composers and performers include Jorge Villamil, Jose Macias, Dario Garzon, Pedro Cardona, Rafael Godoy, José Alejandro Morales, Luis Uribe Bueno, Jorge Veloza, and the vocal duets Silva y Villalba and Garzon y Collazos.",
+   "regional_variants": "The genre adapts to different regions and styles across the Colombian Andes, including the bambuco fiestero linked to the Tolima Grande festivities of San Juan and San Pedro, and the Pacific coast variant known as 'bambuco viejo' or currulao.",
+   "lineage": "Bambuco shares historical and musical roots with other Andean and Colombian genres, maintaining close stylistic ties to the pasillo, guabina, torbellino, and the Pacific currulao."
+  },
+  "teaching": {
+   "basic_steps": [
+    "{'description': 'Placing one foot before the other with the back foot supported on the toe, then sliding it backward with a small jump.'}",
+    "{'description': 'Executing the characteristic zapateo footwork while alternating steps with the partner.'}"
+   ],
+   "rhythm": "6/8 or 3/4 meter sesquialtera",
+   "formation": "Couples dance individually while spectators watch and accompany from the surroundings.",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Bambuco is a traditional music genre from Colombia with a metric structure similar to the European waltz or polska.",
+    "source": "https://en.wikipedia.org/wiki/Bambuco"
+   },
+   {
+    "text": "The Festival Folclórico y Reinado Nacional del Bambuco in Neiva celebrates bambuco music.",
+    "source": "https://en.wikipedia.org/wiki/Bambuco"
+   },
+   {
+    "text": "El bambuco se caracteriza por su ritmo binario y su melodía suave y sentimental, interpretado con guitarra, tiple, requinto y flauta.",
+    "source": "https://es.wikipedia.org/wiki/Bambuco"
+   },
+   {
+    "text": "En ocasiones, se utiliza un raboegallo pañuelo manipulado por los bailarines para agregar gracia.",
+    "source": "https://es.wikipedia.org/wiki/Bambuco"
+   },
+   {
+    "text": "El bambuco se escribe en una métrica de compás en 6/8, aunque se puede interpretar en compás de 3/4.",
+    "source": "https://es.wikipedia.org/wiki/Bambuco"
+   },
+   {
+    "text": "Le pas de danse consiste à placer un pied devant l'autre, puis, sur la pointe de l'orteil, le faire glisser en reculant d'un petit saut.",
+    "source": "https://fr.wikipedia.org/wiki/Bambuco"
+   },
+   {
+    "text": "A nova espécie de rã é nomeada em homenagem ao gênero musical currulao ou bambuco viejo.",
+    "source": "https://archive.org/details/honoringafrocol1226beta"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Exact numerical tempo in BPM is not specified in the sources.",
+   "Detailed descriptions of arm postures and torso movements beyond handkerchief use are limited in the sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "6/8 or 3/4",
+   "rhythm_pattern": "Sesquialtera alternating between 6/8 and 3/4 meters",
+   "instruments": [
+    "guitar",
+    "tiple",
+    "requinto",
+    "bandola",
+    "transverse flute",
+    "percussion"
+   ],
+   "vocal_style": "Traditional duets singing in two voices with octosyllabic verses",
+   "musical_form": "Melodies composed of one to three parts according to the poem",
+   "mood_keywords": [
+    "romantic",
+    "nostalgic",
+    "descriptive",
+    "proud",
+    "smooth",
+    "sentimental"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Cuatro Preguntas",
+     "artist": "Traditional"
+    },
+    {
+     "title": "Soy colombiano",
+     "artist": "Rafael Godoy"
+    },
+    {
+     "title": "Colombia es amor",
+     "artist": "José Jacinto Monroy Franco"
+    }
+   ],
+   "sound_description": "A smooth, sentimental, and rhythmically shifting Andean string texture driven by the interlocking plucked patterns of the tiple, bandola, and guitar, accompanied by two-part vocal harmonies."
+  },
+  "movement_profile": {
+   "posture": "Smooth and elegant carriage appropriate for a polite courtship",
+   "footwork": "Placing one foot in front of the other, supported on the tip of the toe, sliding it backward in a small jump, combined with zapateo",
+   "arms_and_hands": "Graceful manipulation of a handkerchief (raboegallo)",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "A single dancing couple on the floor while spectators watch and accompany from the sides",
+   "partnering": "A theatrical courtship enactment featuring seduction, pursuit, and courtesy with brief delicate contact",
+   "tempo_feel": "Moderate and highly rhythmic",
+   "signature_moves": [
+    {
+     "name": "Raboegallo Flourish",
+     "description": "Graceful manipulation of the handkerchief by the partners to add elegance to the courtship interaction."
+    },
+    {
+     "name": "Zapateo and Slide",
+     "description": "Stepping forward onto a toe-supported foot, sliding backward with a small jump, and incorporating traditional foot-tapping."
+    }
+   ],
+   "levels_and_jumps": "Small jumps accompanying the backward foot slide",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Secret Rhythm of the Andes",
+   "logline": "Discover bambuco, the historic string-led courtship dance that captured the soul of Colombia's mountains.",
+   "beats": [
+    "Introduce the Andean landscape of Colombia and the historical roots of the genre.",
+    "Demonstrate the sesquialtera 6/8-3/4 rhythm on the tiple, bandola, and guitar.",
+    "Showcase the traditional vocal duet singing octosyllabic poetry.",
+    "Unveil the choreography of courtship, highlighting the raboegallo handkerchief.",
+    "Break down the basic toe-slide and zapateo footwork.",
+    "Explore the festival culture of Neiva and modern community participation."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Foundation",
+     "goal": "Master the basic weight shift and toe-slide step.",
+     "drills": [
+      "Practice placing one foot forward on the toe to alternate weight.",
+      "Execute the small backward slide step to the 6/8 meter."
+     ]
+    },
+    {
+     "level": "Development",
+     "goal": "Integrate the raboegallo handkerchief into partner framing.",
+     "drills": [
+      "Practice graceful arm extensions holding the handkerchief.",
+      "Simulate the courtship pursuit and courteous turns with a partner."
+     ]
+    },
+    {
+     "level": "Mastery",
+     "goal": "Combine footwork with zapateo accents and musical phrasing.",
+     "drills": [
+      "Sync the foot slide and zapateo taps with the sesquialtera beat changes."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The polished wooden soundboard of a Colombian tiple",
+    "A white raboegallo handkerchief fluttering in motion",
+    "Traditional Andean embroidered garments",
+    "A sunlit public plaza during the Neiva festival"
+   ],
+   "instructor_persona": "An experienced Colombian folkloric dance instructor who emphasises respectful partnering, graceful posture, and rhythmic precision.",
+   "music_cue": "An opening strum of a tiple in 6/8 meter shifting smoothly into a gentle string melody."
+  },
+  "connections": [
+   {
+    "name": "sanjuanero",
+    "relation": "variant",
+    "note": "A festive regional variant of the bambuco celebrated in Tolima Grande."
+   },
+   {
+    "name": "currulao",
+    "relation": "variant",
+    "note": "Also known as bambuco viejo, practiced in the Pacific rainforest region."
+   },
+   {
+    "name": "pasillo",
+    "relation": "sibling",
+    "note": "A fellow traditional Colombian Andean string genre and dance."
+   },
+   {
+    "name": "guabina",
+    "relation": "sibling",
+    "note": "Another primary traditional song-dance form of the Colombian Andes."
+   },
+   {
+    "name": "torbellino",
+    "relation": "sibling",
+    "note": "A traditional rural round and couples dance of the Andean highlands."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform upper-body handkerchief flourishes and alternating heel taps while seated.",
+    "standing_version": "Execute modified weight shifts and arm flourishes holding onto a stable support.",
+    "tempo_and_range": "Reduced tempo with smaller range of motion for foot slides.",
+    "counts": "Counted steadily to a simplified 3/4 meter.",
+    "avoid": [
+     "small jumps",
+     "rapid turns",
+     "deep zapateo stomping"
+    ]
+   },
+   "children": {
+    "game_version": "A playful mirroring game where children practice the handkerchief flourish in pairs.",
+    "duration_minutes": "3",
+    "counts": "Basic 4-count or slow 6/8 step adaptation.",
+    "avoid": [
+     "complex theatrical pursuit steps",
+     "intricate footwork combinations"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-24T18:06:25Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -257,6 +517,15 @@
    }
   }
  ],
- "fingerprint": "e0684100f714a774",
- "updated": "2026-12-22"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 6,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/bambuco.json"
+ },
+ "fingerprint": "6727b8177a278b63",
+ "updated": "2026-12-24"
 }

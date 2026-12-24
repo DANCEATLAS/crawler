@@ -1,7 +1,7 @@
 {
  "contract": "da_music_card_v1",
- "slug": "omal",
- "name": "Omal",
+ "slug": "zouk",
+ "name": "Zouk",
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
@@ -13,7 +13,7 @@
  "the_music": {
   "danced_to": {
    "state": "missing",
-   "the_catalogues_were_asked": true
+   "the_catalogues_were_asked": false
   },
   "tradition": {
    "state": "one witness",
@@ -24,14 +24,14 @@
   },
   "belongs_to": {
    "state": "one witness",
-   "value": "Greece, Europe",
+   "value": "Guadeloupe, Caribbean",
    "witnesses": [
     "the dance's research"
    ]
   },
   "described": {
    "state": "one witness",
-   "value": "A melodic line driven by the bowing of the Pontic lyra or reed tones of the zurna and dankiyo, underpinned by the resonant, steady cadence of the daouli drum.",
+   "value": "A fusion of Caribbean percussion and modern electronic textures, characterized by a driving, danceable beat and melodic horn lines.",
    "witnesses": [
     "the dance's research"
    ]
@@ -40,20 +40,20 @@
  "time": {
   "tempo": {
    "state": "one witness",
-   "value": "its music runs at 104-120 bpm depending on regional variant (104 bpm for Kars omal garasaris; 120 ",
+   "value": "its music runs at 120-145 (zouk béton)",
    "witnesses": [
     "the dance's research"
    ],
    "beats_a_minute": [
-    104,
-    120
+    120,
+    145
    ],
    "measured": [],
    "say_otherwise": 0
   },
   "meter": {
    "state": "one witness",
-   "value": "2/4 or 9/8 depending on regional variant",
+   "value": "4/4",
    "witnesses": [
     "the dance's research"
    ]
@@ -63,7 +63,7 @@
   },
   "rhythm_cell": {
    "state": "one witness",
-   "value": "Even, unhurried pulse without abrupt tempo drops",
+   "value": "Percussion-driven with heavy bass and synth accents",
    "witnesses": [
     "the dance's research"
    ]
@@ -82,12 +82,10 @@
   "instruments": {
    "state": "one witness",
    "value": [
-    "Pontic lyra",
-    "Daouli",
-    "Zurna",
-    "Dankiyo",
-    "Tulum",
-    "Oud"
+    "Synthesizers",
+    "Drum machines",
+    "Horns",
+    "Percussion (Ka drums)"
    ],
    "witnesses": [
     "the dance's research"
@@ -96,7 +94,7 @@
   },
   "voice": {
    "state": "one witness",
-   "value": "May be played purely instrumentally or accompanied by traditional Pontian singing",
+   "value": "Creole lyrics, often romantic or social themes",
    "witnesses": [
     "the dance's research"
    ]
@@ -114,7 +112,7 @@
  "form": {
   "form": {
    "state": "one witness",
-   "value": "Continuous cyclical folk phrasing accompanying repeating communal step cycles",
+   "value": "Verse-chorus structure common in pop/dance music",
    "witnesses": [
     "the dance's research"
    ]
@@ -138,7 +136,7 @@
   },
   "free_recordings": {
    "state": "missing",
-   "candidates_not_read": 1
+   "candidates_not_read": 0
   }
  },
  "teaching": {
@@ -164,8 +162,8 @@
   }
  },
  "care": {
-  "the_tradition_is_named": "Greece, Europe",
+  "the_tradition_is_named": "Guadeloupe, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-24"
 }

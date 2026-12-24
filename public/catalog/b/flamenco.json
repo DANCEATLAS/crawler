@@ -386,7 +386,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -396,18 +396,26 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "shawl (mantón) and a flower in the hair",
+     "second": "shawls (mantones) draped over shoulders or arms, flowers in hair"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "wooden 'tablao'",
+     "second": "wooden board"
+    }
    },
    "partnering": {
     "grade": "not_compared",
@@ -417,26 +425,38 @@
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "upright torso",
+     "second": "upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Floreos",
+     "second": "floreo"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "heel (tacón)",
+     "second": "heel strikes"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -462,11 +482,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "guitar",
+     "second": "guitars"
+    }
    },
    "songs": {
     "grade": "not_compared",
@@ -476,7 +500,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -488,14 +512,14 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 6,
+   "general": 1,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 11,
+   "read": 2,
+   "not_compared": 3,
    "one": 1
   }
  },
  "more": "d/flamenco.json",
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }

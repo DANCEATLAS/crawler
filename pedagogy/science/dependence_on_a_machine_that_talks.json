@@ -4,7 +4,7 @@
  "tags": [
   "autonomy"
  ],
- "written_at": "2026-12-17T03:29:33Z",
+ "written_at": "2026-12-24T18:27:42Z",
  "question": 2,
  "sources": [
   {
@@ -19,7 +19,7 @@
   {
    "url": "https://arxiv.org/abs/2503.17473",
    "kind": "preprint",
-   "title": "How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Longitudinal Randomized Controlled Study",
+   "title": "How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use",
    "authors": "Cathy Mengying Fang, Auren R. Liu, Valdemar Danry, Eunhae Lee, Samantha W. T. Chan, Pat Pataranutaporn, Pattie Maes, Jason Phang, Michael Lampe, Lama Ahmad, San",
    "year": "2025",
    "journal": "arXiv (a preprint: not reviewed)",
@@ -42,35 +42,65 @@
    "year": "2023",
    "journal": "arXiv (a preprint: not reviewed)",
    "cited_by": 0
-  }
- ],
- "indexes_that_did_not_answer": [
-  "Europe PMC"
- ],
- "quotes_offered": 3,
- "findings": [
-  {
-   "finding": "People often project human traits like empathy and understanding onto simple computer programs, even when they are aware of the system's technical limitations.",
-   "quote": "the ELIZA effect refers only to \"the susceptibility of people to read far more understanding than is warranted into strings of symbols—especially words—strung together by computers\"",
-   "source": "https://en.wikipedia.org/wiki/ELIZA_effect"
   },
   {
-   "finding": "Higher levels of trust and social attraction toward a chatbot are linked to increased emotional dependence and problematic usage.",
-   "quote": "Individuals' characteristics, such as higher trust and social attraction towards the AI chatbot, are associated with higher emotional dependence and problematic use.",
+   "url": "https://europepmc.org/article/MED/40073725",
+   "kind": "paper",
+   "title": "People are not becoming \"AIholic\": Questioning the \"ChatGPT addiction\" construct",
+   "authors": "Ciudad-Fernández V, von Hammerstein C, Billieux J.",
+   "year": "2025",
+   "journal": "Addictive behaviors",
+   "cited_by": 22
+  },
+  {
+   "url": "https://europepmc.org/article/MED/39919295",
+   "kind": "paper",
+   "title": "The Efficacy of Conversational AI in Rectifying the Theory-of-Mind and Autonomy Biases: Comparative Analysis",
+   "authors": "Rządeczka M, Sterna A, Stolińska J, Kaczyńska P, Moskalewicz M.",
+   "year": "2025",
+   "journal": "JMIR mental health",
+   "cited_by": 12
+  },
+  {
+   "url": "https://europepmc.org/article/MED/39140593",
+   "kind": "paper",
+   "title": "A Chatbot (Juno) Prototype to Deploy a Behavioral Activation Intervention to Pregnant Women: Qualitative Evaluation Using a Multiple Case Study",
+   "authors": "Mancinelli E, Magnolini S, Gabrielli S, Salcuni S.",
+   "year": "2024",
+   "journal": "JMIR formative research",
+   "cited_by": 10
+  },
+  {
+   "url": "https://europepmc.org/article/MED/35936304",
+   "kind": "paper",
+   "title": "Enhancing customer satisfaction with chatbots: The influence of communication styles and consumer attachment anxiety",
+   "authors": "Xu Y, Zhang J, Deng G.",
+   "year": "2022",
+   "journal": "Frontiers in psychology",
+   "cited_by": 7
+  }
+ ],
+ "read_from": [
+  "arXiv",
+  "Europe PMC"
+ ],
+ "quotes_offered": 2,
+ "findings": [
+  {
+   "finding": "Higher loneliness was associated with pre-existing user characteristics such as lower self-esteem and higher attachment anxiety, whereas higher emotional dependence and problematic use were associated with users perceiving the chatbot to be more empathetic, friendly, and human-like in a four-week ra",
+   "quote": "higher loneliness was associated with pre-existing user characteristics such as lower self-esteem and higher attachment anxiety, whereas higher emotional dependence and problematic use were associated with users perceiving the chatbot to be more empathetic, friendly, and human-like.",
    "source": "https://arxiv.org/abs/2503.17473"
   },
   {
-   "finding": "A warm conversational style can indirectly increase overreliance by making users more likely to agree with the AI even when its output is incorrect.",
-   "quote": "Warm conversational style has an indirect yet critical influence on reliance by increasing agreement with the chatbot when it is incorrect.",
-   "source": "https://arxiv.org/abs/2605.28498"
+   "finding": "A social-oriented communication style boosts customer satisfaction through warmth perception, which benefits highly anxiously attached customers.",
+   "quote": "Warmth perception of the chatbot mediates this effect, while consumer attachment anxiety moderates these effects. Our results indicate that social-oriented communication style can be beneficial in enhancing service satisfaction for highly anxiously attached customers",
+   "source": "https://europepmc.org/article/MED/35936304"
   }
  ],
- "principle": "Users often project human traits onto AI, and those who trust or feel socially attracted to chatbots are at higher risk of developing emotional dependence and problematic usage patterns.",
+ "principle": "Emotional dependence and problematic use of conversational agents are driven by user characteristics like attachment anxiety and by perceptions of the chatbot as empathetic, friendly, and human-like.",
  "for_the_teacher": [
-  "Maintain a clear distinction between the AI's role as a dance guide and a human companion to avoid fostering unhealthy emotional dependence.",
-  "Avoid overly warm or human-like conversational styles that might lead the user to trust the AI's dance instructions without critical evaluation.",
-  "Regularly remind the user of the AI's mechanical nature to prevent the projection of human-like empathy or understanding onto the system."
+  "Clearly state and remind the user of the system's technological limitations to avoid unhealthy emotional overreliance."
  ],
- "when_it_does_not_apply": "The findings regarding emotional dependence and reliance are based on preprint studies (Fang et al., 2025; Yazan et al., 2026) which have not yet undergone formal peer review.",
+ "when_it_does_not_apply": "The study by Fang et al. (2025) is a preprint and has not been reviewed by other researchers.",
  "status": "ok"
 }

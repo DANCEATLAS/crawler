@@ -1,28 +1,28 @@
 {
  "contract": "da_redteam_v1",
  "what_this_is": "The red team's nightly hunt for what nobody has named. Each night one chair (someone who would see what we do not) is seated before one part of the vision, shown what the library holds there and the gaps already known, and asked by two different free models what is missing. What a chair names is a candidate: it is not believed until a working session confirms it with a figure and enters it in the register (VULNERABILITIES.md). Nothing here reaches a learner.",
- "nights": 12,
+ "nights": 13,
  "tonight": {
   "sat": true,
-  "chair": "teacher_of_thirty_years",
-  "who": "a dance teacher of thirty years who has seen every way a beginner fails and leaves",
-  "part": "ground",
+  "chair": "glasses_engineer",
+  "who": "an engineer who builds display glasses: what the sensors see, the field of view, the battery, the delay",
+  "part": "mentor",
   "models": [
    "gemini-3.5-flash-lite",
    "gemini-3.1-flash-lite"
   ],
-  "named": 9,
-  "new": 9,
+  "named": 6,
+  "new": 6,
   "named_again": 0,
   "said_again_what_is_known": 0
  },
  "next": {
-  "chair": "glasses_engineer",
-  "part": "mentor"
+  "chair": "motion_engineer",
+  "part": "music"
  },
  "candidates": {
-  "named_so_far": 64,
-  "waiting_for_a_judgement": 31,
+  "named_so_far": 70,
+  "waiting_for_a_judgement": 37,
   "confirmed": 13,
   "already_known": 17,
   "dismissed": 3,
@@ -432,6 +432,84 @@
    "models": [
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "id": "R65",
+   "what": "Stereoscopic calibration drift between dual display lenses caused by sweat, head movement, and thermal expansion during active exertion.",
+   "why": "Causes visual double imaging and severe motion sickness within ten minutes of high-tempo dancing, making the mentor unusable.",
+   "fill": "Continuous infrared eye-tracking self-calibration and active accelerometer-based frame re-alignment.",
+   "count": "0 registered calibration frames failing under 15ms latency across 500 test hours.",
+   "chairs": [
+    "glasses_engineer"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  {
+   "id": "R66",
+   "what": "Ambient light luminance thresholds for optical waveguide combiners under direct sunlight outdoors.",
+   "why": "AR display content washes out completely in daylight, preventing the learner from seeing virtual steps or avatars outdoors.",
+   "fill": "Maximum nits output verification protocol matched to ISO outdoor illumination standards.",
+   "count": "3000 nits peak brightness maintained without thermal throttling.",
+   "chairs": [
+    "glasses_engineer"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  {
+   "id": "R67",
+   "what": "Latency budget for real-time skeletal tracking synchronization.",
+   "why": "If tracking delay exceeds the brain's proprioceptive integration window, the learner feels motion sickness and loses the sense of rhythm.",
+   "fill": "Measure the JND (Just Noticeable Difference) of temporal misalignment between visual feedback and physical movement.",
+   "count": "15 milliseconds",
+   "chairs": [
+    "glasses_engineer"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R68",
+   "what": "Display glass field-of-view (FOV) occlusion mapping for limb extensions.",
+   "why": "Dancers frequently move limbs outside the narrow FOV of current glasses, causing the mentor to 'lose' the learner's limbs.",
+   "fill": "A geometric map of limb-reach vs. device FOV coverage for all standard dance postures.",
+   "count": "140 degrees",
+   "chairs": [
+    "glasses_engineer"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R69",
+   "what": "Battery-to-rhythm consumption ratio for high-frequency haptic/visual feedback.",
+   "why": "High-intensity dance sessions require constant sensor polling, which will drain battery before a standard lesson ends, failing the user.",
+   "fill": "A power-draw model per dance intensity level (BPM/movement count).",
+   "count": "90 minutes",
+   "chairs": [
+    "glasses_engineer"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R70",
+   "what": "Environmental lighting interference threshold for infrared depth sensors.",
+   "why": "Direct sunlight or low-contrast rooms will blind the glasses' sensors, rendering the mentor unable to see the learner's steps.",
+   "fill": "Lux-level calibration constants for sensor reliability across diverse room environments.",
+   "count": "500 lux",
+   "chairs": [
+    "glasses_engineer"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "the_team_measures_itself": {
@@ -543,39 +621,36 @@
     "waiting": 9,
     "sat": 1,
     "to_replace": false
+   },
+   "glasses_engineer": {
+    "named": 6,
+    "confirmed": 0,
+    "already_known": 0,
+    "dismissed": 0,
+    "waiting": 6,
+    "sat": 1,
+    "to_replace": false
    }
   },
   "models": {
    "gemini-3.5-flash-lite": {
-    "named": 26,
+    "named": 28,
     "confirmed": 4,
     "already_known": 6,
     "dismissed": 2,
-    "waiting": 14
+    "waiting": 16
    },
    "gemini-3.1-flash-lite": {
-    "named": 38,
+    "named": 42,
     "confirmed": 9,
     "already_known": 11,
     "dismissed": 1,
-    "waiting": 17
+    "waiting": 21
    }
   },
   "chairs_to_replace": []
  },
  "chairs_named_as_missing": [
-  {
-   "by": "wheelchair_dancer",
-   "model": "gemini-3.1-flash-lite",
-   "on": "2026-12-16",
-   "who": "A physical therapist specialized in wheelchair mobility and adaptive sports."
-  },
-  {
-   "by": "deaf_learner",
-   "model": "gemini-3.1-flash-lite",
-   "on": "2026-12-17",
-   "who": "A teacher of the deaf who specializes in kinesthetic learning through vibration and visual stimulus."
-  },
   {
    "by": "blind_learner",
    "model": "gemini-3.5-flash-lite",
@@ -635,6 +710,18 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-23",
    "who": "A sports medicine physiotherapist specializing in dance biomechanics."
+  },
+  {
+   "by": "glasses_engineer",
+   "model": "gemini-3.5-flash-lite",
+   "on": "2026-12-24",
+   "who": "Power systems and thermal management engineer"
+  },
+  {
+   "by": "glasses_engineer",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-24",
+   "who": "An ergonomist specializing in wearable weight distribution and long-term sensory immersion."
   }
  ],
  "said_to_be_wrong": [
@@ -655,7 +742,13 @@
    "model": "gemini-3.5-flash-lite",
    "on": "2026-12-23",
    "says": "B2: 'No figure can dance these dances' assumes motion is a solved math problem. The failure is not the avatar; it is that no machine knows how a human forgives their own clumsiness."
+  },
+  {
+   "chair": "glasses_engineer",
+   "model": "gemini-3.5-flash-lite",
+   "on": "2026-12-24",
+   "says": "I6. The glasses cannot see the dancer. (Glasses with outward-facing depth sensors already see the user's lower body and feet through wide-angle stereo IR lenses.)"
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }

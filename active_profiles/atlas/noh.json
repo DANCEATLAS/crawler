@@ -1,13 +1,98 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex arcaic chanting",
+          "Heavy masks that obstruct vision"
+        ],
+        "counts": "Simple 1-2-3-4 walking counts.",
+        "duration_minutes": "15",
+        "game_version": "The 'Mask Mirror' game: children try to change their 'expression' by only tilting their heads."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Heavy stamps (ashi-byōshi)",
+          "Deep squats",
+          "Prolonged kneeling (seiza)"
+        ],
+        "counts": "Use 4-beat breathing cycles to coordinate with arm movements.",
+        "seated_version": "Focus on the 'utai' chanting and the 'shiori' hand gestures while seated in a firm chair.",
+        "standing_version": "Practice the suriashi walk with the support of a barre or wall to maintain balance.",
+        "tempo_and_range": "Maintain the slow tempo but reduce the depth of the knee bend."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms are held slightly away from the body in a curved, circular shape; hands are often tucked into sleeves or hold a fan (chūkei).",
+      "difficulty": "advanced",
+      "footwork": "Suriashi: Sliding steps where the feet maintain constant contact with the polished wood floor; the toes lift slightly at the end of a forward slide.",
+      "formation_and_space": "Linear and angular paths on a 6x6 meter square stage; use of the hashigakari bridge for entrances and exits.",
+      "hips_and_torso": "The torso remains a solid block; movement originates from the hips and core to maintain a steady level while walking.",
+      "levels_and_jumps": "Mostly low to medium levels; rare, heavy stamps (ashi-byōshi) used for emphasis or to signal spirits.",
+      "partnering": "None; actors perform in proximity but rarely touch, focusing on spatial relationship.",
+      "posture": "Kamae: Rigidly upright torso, chin tucked, knees slightly flexed, center of gravity lowered.",
+      "signature_moves": [
+        {
+          "description": "The foundational sliding walk of Noh.",
+          "name": "Suriashi"
+        },
+        {
+          "description": "Raising the hand to the eyes to indicate crying.",
+          "name": "Shiori"
+        }
+      ],
+      "tempo_feel": "Deliberate and heavy, emphasizing the weight of the body against the floor.",
+      "what_to_avoid": "Avoid bouncing or vertical bobbing while walking; the head should remain at a constant height."
+    },
+    "music_profile": {
+      "instruments": [
+        "Nōkan (transverse flute)",
+        "Kotsuzumi (shoulder drum)",
+        "Ōtsuzumi (hip drum)",
+        "Taiko (stick drum)"
+      ],
+      "meter": "Flexible/Free (governed by breath and drum calls rather than a fixed time signature)",
+      "mood_keywords": [
+        "austere",
+        "meditative",
+        "haunting",
+        "solemn",
+        "refined"
+      ],
+      "musical_form": "Sectional, following the narrative structure of the play (Jo-Ha-Kyū).",
+      "reference_recordings": [
+        {
+          "artist": "Kanze School",
+          "title": "Hagoromo"
+        }
+      ],
+      "rhythm_pattern": "Eight-beat framework (yatsubyōshi) punctuated by drum calls (kakegoe).",
+      "sound_description": "A sparse, atmospheric soundscape dominated by the piercing, non-melodic tone of the nōkan flute and the sharp, dry cracks of the hip drum, interspersed with deep, rhythmic vocal chants and the distinctive 'yo' and 'ho' calls of the drummers.",
+      "tempo_bpm": "Variable (starts very slow, approx 30-40 bpm, accelerating to 120+ bpm in kyū sections)",
+      "vocal_style": "Stylized guttural chanting (utai) performed by the chorus and actors."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Kamae: The basic standing posture with slightly bent knees and a lowered center of gravity.",
+        "Suriashi: The sliding walk where the heel and sole remain in contact with the floor.",
+        "Shiori: A stylized gesture of weeping where the hand is brought slowly toward the eyes.",
+        "Sayu: A sequence of three steps used to change direction or focus.",
+        "Chū-no-mai: A medium-tempo dance sequence often performed by female or deity characters."
+      ],
+      "formation": "Solo or small group on a square cypress stage, often utilizing the hashigakari (bridge).",
+      "level_notes": "Training traditionally begins at age three. Beginners focus on physical posture and the sliding walk before moving to chanting and mask work.",
+      "rhythm": "Jo-ha-kyū (gradual acceleration from a slow start to a rapid finish)."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7b495dd2f4c367669dee16f72e2cb14771a34d419c2579cb427c1ee6b23e3a57",
+  "fingerprint": "b85e4fea3453ebe6fa288a5bf942770f2a99431f52f3219acc4b09cfa1707312",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +100,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific breath-control techniques (kokyū) used to sustain the 'utai' chanting while maintaining the 'kamae' posture? Evidence needed: https://fr.wikipedia.org/wiki/Nô"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +117,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How exactly does the 'suriashi' footwork transition when moving from the main stage (honbutai) to the bridge (hashigakari)? Evidence needed: https://en.wikipedia.org/wiki/Noh"
     ]
   },
   "id": "atlas:noh",
@@ -45,7 +129,26 @@
   ],
   "music_options": [],
   "name": "Noh",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "5b9a9fa75542e6cd",
+      "next_evidence": "https://en.wikipedia.org/wiki/Noh",
+      "question": "How exactly does the 'suriashi' footwork transition when moving from the main stage (honbutai) to the bridge (hashigakari)?",
+      "source": "https://en.wikipedia.org/wiki/Noh",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention the bridge and the walk but not the specific mechanics of the transition between these two spatial zones."
+    },
+    {
+      "domain": "research",
+      "id": "8a9d40e26f9899d2",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Nô",
+      "question": "What are the specific breath-control techniques (kokyū) used to sustain the 'utai' chanting while maintaining the 'kamae' posture?",
+      "source": "https://fr.wikipedia.org/wiki/Nô",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources describe the posture and the chant separately but not the physiological integration required for performance."
+    }
+  ],
   "research_file": "research_results/noh.json",
   "runtime_active": false,
   "scope": {
@@ -58,7 +161,11 @@
   "slug": "noh",
   "sources": [
     "https://en.wikipedia.org/wiki/Noh",
-    "https://ich.unesco.org/en/RL/nogaku-theatre-00012"
+    "https://www.wikidata.org/wiki/Q226887",
+    "https://es.wikipedia.org/wiki/Nō",
+    "https://fr.wikipedia.org/wiki/Nô",
+    "https://pt.wikipedia.org/wiki/Noh",
+    "https://de.wikipedia.org/wiki/Nō"
   ],
   "state": "researching",
   "video_evidence": []

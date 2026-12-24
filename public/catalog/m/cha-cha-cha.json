@@ -1,0 +1,243 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "cha-cha-cha",
+ "name": "Cha Cha Cha",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 2,
+  "one_witness": 9,
+  "missing": 18
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": false
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Cuba, Caribbean",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Energetic and steady beat, characterized by the absence of complex syncopation found in mambo.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at 112-128",
+   "witnesses": [
+    "the dance's research"
+   ],
+   "beats_a_minute": [
+    112,
+    128
+   ],
+   "measured": [],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher izabeladancelondon, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 1
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Triple step on 4-and-1.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Cha Time Step",
+     "counts": "4&1 2 3",
+     "teacher": "Egils Smagris",
+     "lesson": "LcL29s6Ewic"
+    },
+    {
+     "step": "Cha Basic",
+     "counts": "4&1 2 3",
+     "teacher": "Egils Smagris",
+     "lesson": "LcL29s6Ewic"
+    },
+    {
+     "step": "Check",
+     "counts": "2 3 4&1",
+     "teacher": "Egils Smagris",
+     "lesson": "LcL29s6Ewic"
+    },
+    {
+     "step": "Spot Turn to Right",
+     "counts": "2 3 4&1",
+     "teacher": "Egils Smagris",
+     "lesson": "LcL29s6Ewic"
+    },
+    {
+     "step": "Under Arm Turn to Right",
+     "counts": "2 3 4&1",
+     "teacher": "Egils Smagris",
+     "lesson": "LcL29s6Ewic"
+    },
+    {
+     "step": "Basic Cha-Cha-Cha",
+     "counts": "2-3-4&1",
+     "teacher": "izabeladancelondon",
+     "lesson": "ujx83jzjwdQ"
+    }
+   ],
+   "witnesses": [
+    "the teacher Egils Smagris, in a filmed lesson",
+    "the teacher izabeladancelondon, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "flute",
+    "violin",
+    "piano",
+    "bass",
+    "percussion"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "missing"
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "4/4 time with a strong downbeat.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "missing"
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "held",
+   "value": [
+    {
+     "call": "side close side",
+     "teachers": 2
+    },
+    {
+     "call": "Back rock",
+     "teachers": 1
+    },
+    {
+     "call": "Forward rock",
+     "teachers": 1
+    },
+    {
+     "call": "Lady spot turn",
+     "teachers": 1
+    },
+    {
+     "call": "rock rock",
+     "teachers": 1
+    },
+    {
+     "call": "Step together",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Cuba, Caribbean",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-24"
+}

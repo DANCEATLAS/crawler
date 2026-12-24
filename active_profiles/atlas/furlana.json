@@ -1,13 +1,70 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Danced by one or more couples in a social setting.",
+          "source": "https://it.wikipedia.org/wiki/Furlana"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Jerked gestures (gestes heurtés).",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "One or more couples dancing in a shared space.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Courtship couple dance with dynamic interaction.",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "Fast, lively, highly energetic and physical.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "oboe",
+        "strings",
+        "bassoon",
+        "basso continuo",
+        "lute",
+        "theorbo",
+        "organ",
+        "flute",
+        "piano",
+        "guitar"
+      ],
+      "meter": "6/8 or 6/4",
+      "mood_keywords": [
+        "lively",
+        "fast",
+        "violent",
+        "plaintive",
+        "cheerful"
+      ],
+      "musical_form": "Instrumental dance movements in suites and opera-ballets, built on repeating melodic motifs.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Fast duple meter with anacrusis (upbeat) and melodic repetitions; structurally close to the gigue.",
+      "sound_description": "A rapid, driving compound duple movement (in 6/8 or 6/4) marked by upbeat entries, repetitive melodic lines, and syncopated running eighths, closely resembling a fast gigue.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "One or more couples.",
+      "level_notes": "High physical exertion; fast tempo and sharp jerked movements require high endurance.",
+      "rhythm": "Fast duple-time in 6/8 or 6/4 with anacrusis and melodic repetitions."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "d5293c35038fa2e09ee4ede1ba189ed0393c3ad9d0b02a85410a64832c46884d",
+  "fingerprint": "6b59421cfe055e737af6952575c2dfda1bb4b435111435dc97a78870129f8ddc",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +72,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "interaction: learning_units, feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +89,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific step patterns and footwork choreographies were recorded by 18th-century French dance masters like Louis Pécour? Evidence needed: Historical choreography prints and notation from Feuillet or Pécour's Recueil de danses (1700)."
     ]
   },
   "id": "atlas:furlana",
@@ -45,8 +101,18 @@
   ],
   "music_options": [],
   "name": "Furlana",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "d63660de3eb72d76",
+      "next_evidence": "Historical choreography prints and notation from Feuillet or Pécour's Recueil de danses (1700).",
+      "question": "What specific step patterns and footwork choreographies were recorded by 18th-century French dance masters like Louis Pécour?",
+      "source": "https://fr.wikipedia.org/wiki/Forlane",
+      "status": "candidate_unreviewed",
+      "why_needed": "Historical manual evidence is needed to build precise step instructions and lesson ladders."
+    }
+  ],
+  "research_file": "research_results/furlana.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +124,11 @@
   "slug": "furlana",
   "sources": [
     "https://en.wikipedia.org/wiki/Furlana",
-    "Source: Furlana on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Furlana"
+    "https://www.wikidata.org/wiki/Q1475008",
+    "https://it.wikipedia.org/wiki/Furlana",
+    "https://es.wikipedia.org/wiki/Forlane",
+    "https://fr.wikipedia.org/wiki/Forlane",
+    "https://de.wikipedia.org/wiki/Furlana"
   ],
   "state": "researching",
   "video_evidence": []

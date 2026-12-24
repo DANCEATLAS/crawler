@@ -1,13 +1,83 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Mayim step execution: four-count lateral crossover movement similar to a grapevine step.",
+          "source": "https://en.wikipedia.org/wiki/Mayim_Mayim"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Concentric circle formation facing center, holding hands during lateral travel and releasing hands to clap.",
+          "source": "https://de.wikipedia.org/wiki/Mayim_Mayim"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Holding hands during circle movement; releasing hands to clap during central exclamations",
+      "difficulty": "beginner",
+      "footwork": "Four-count crossing Mayim step (grapevine variation) laterally; inward steps to center; smooth walking steps without mandatory jumps in original version",
+      "formation_and_space": "Concentric circles facing center, moving laterally and collapsing/expanding radially",
+      "hips_and_torso": "Torso facing center of circle throughout primary phases",
+      "levels_and_jumps": "Original 1937 version contained no jumps; modern variations include jumping figures.",
+      "partnering": "Non-partnered circle dance with joined hands",
+      "posture": "Upright circle formation facing center",
+      "signature_moves": [
+        {
+          "description": "Four-count crossing step (grapevine step variation) moving laterally in the circle.",
+          "name": "Mayim step"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "joyful",
+        "celebratory",
+        "communal"
+      ],
+      "musical_form": "Strophic song setting of Isaiah 12:3",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A driving vocal tune setting biblical verse with structured rhythmic claps and shouted exclamations.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Singing interspersed with shouted exclamations ('Hey!')"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Mayim step: four-count crossing step (grapevine variation) traveling laterally in a circle",
+        "Advance to center: steps moving inward toward the middle of the circle to represent flowing water",
+        "Clap and retreat: releasing hands to clap on rhythmic exclamations before returning to circle formation"
+      ],
+      "formation": "Concentric circles facing center with held hands",
+      "level_notes": "Designed originally for untrained dancers using simple steps.",
+      "rhythm": "Regular pulse with vocal exclamations ('Hey!')"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "456a9877cc2b9f9283ede6b5db1aa63f4e0ca58b7e4d38d91217157885e3723f",
+  "fingerprint": "629f1fd55dbf01fe2471bfb2f6df58440eb8d8673123555df95c620745dc7aed",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +85,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +102,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What exact rhythmic timing and foot placement sequence defines the Mayim step across four counts? Evidence needed: Video analysis or dance notation scores of early Israeli folk dance manuals."
     ]
   },
   "id": "atlas:mayim-mayim",
@@ -44,8 +114,18 @@
   ],
   "music_options": [],
   "name": "Mayim Mayim",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "82f3fcd327d59c67",
+      "next_evidence": "Video analysis or dance notation scores of early Israeli folk dance manuals.",
+      "question": "What exact rhythmic timing and foot placement sequence defines the Mayim step across four counts?",
+      "source": "https://en.wikipedia.org/wiki/Mayim_Mayim",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources describe it as a four-count crossing step similar to a grapevine, but do not provide count-by-count directional instructions needed for digital teaching tools."
+    }
+  ],
+  "research_file": "research_results/mayim-mayim.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +137,11 @@
   "slug": "mayim-mayim",
   "sources": [
     "https://en.wikipedia.org/wiki/Mayim_Mayim",
-    "https://jwa.org/encyclopedia/article/folk-dance-israeli"
+    "https://www.wikidata.org/wiki/Q6797307",
+    "https://fr.wikipedia.org/wiki/Mayim_Mayim",
+    "https://de.wikipedia.org/wiki/Mayim_Mayim"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/PBhikgvqngA.json",

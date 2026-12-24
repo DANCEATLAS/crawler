@@ -1,0 +1,152 @@
+{
+ "slug": "cendrawasih",
+ "version": 4,
+ "fingerprint": "a419a96cc73e46cc",
+ "asked_at": "2026-12-24T19:52:32Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Cendrawasih_dance",
+   "kind": "encyclopedia",
+   "chars": 2539
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Cendrawasih",
+   "kind": "encyclopedia",
+   "chars": 4893
+  },
+  {
+   "url": "https://doi.org/10.31091/mudra.v33i2.336",
+   "kind": "study",
+   "chars": 3000,
+   "index": "doaj",
+   "title": "Inovasi Aplikasi Media Pembelajaran Tari Bali Berbasis Android"
+  },
+  {
+   "url": "https://doi.org/10.25126/jtiik.20231057012",
+   "kind": "study",
+   "chars": 3000,
+   "index": "doaj",
+   "title": "Deteksi Persamaan Pola Gerakan pada Koreografi Tari Bali"
+  },
+  {
+   "url": "http://ojs.unud.ac.id/index.php/sport/article/view/9619",
+   "kind": "study",
+   "chars": 1726,
+   "index": "doaj",
+   "title": "Karakteristik Denyut Nadi Kerja dan Jumlah Pemakaian Energy pada Tarian Tradisional Bali Memenuhi Kriteria Aktivitas Fisik Erobik Intensitas Ringan - Sedang yang Bermanfaat untuk Mahasiswa Fakultas Ke"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Cendrawasih dance is performed by two female dancers depicting the mating rituals of the bird of paradise.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cendrawasih_dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Cendrawasih",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Exécutée par deux danseuses, elle imite l'accouplement de l'oiseau de paradis (burung cendrawasih en indonésien)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "An early version of the dance was created by I Gde Manik in Buleleng Regency during the 1920s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cendrawasih_dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Cendrawasih",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Une danse nommée cendrawasih est conçue par I Gde Manik et est représentée pour la première fois dans le sous-district de Sawan de la régence de Buleleng dans les années 1920"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Modern Cendrawasih performances stem from choreography created by N. L. N. Swasthi Wijaya Bandem in 1988.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cendrawasih_dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Cendrawasih",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Les représentations contemporaines de la danse cendrawasih proviennent de la chorégraphie de N. L. N. Swasthi Wijaya Bandem, qui arrange la première représentation en 1988."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "A 2014 study determined a performance burns 40 calories at an average heart rate of 157 beats per minute.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cendrawasih_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers wear Pandji-style headdresses with feathers and long flowing skirts featuring a pink stripe.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cendrawasih_dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Cendrawasih",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Les danseurs sont vêtus de coiffes destyle Pandji couvertes de plumes, ainsi que de longues écharpes ou jupes fluides ayant une rayure rose."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers stand en pointe and use trailing costumes to symbolize wings.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cendrawasih_dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Cendrawasih",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Par exemple, les danseuses utilisent leurs costumes pour symboliser les ailes des oiseaux de paradis et peuvent se tenir en pointe."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 5,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Cendrawasih",
+   "quote": "Une étude de 2014 révèle qu'une représentation de la danse cendrawasih peut brûler 40 calories, soit cinq calories par minute de danse, la fréquence cardiaque des danseurs atteignant une moyenne de 157 battements par minute .",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 4,
+  "hal": 0,
+  "eric": 0
+ }
+}

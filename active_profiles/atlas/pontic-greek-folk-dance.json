@@ -1,13 +1,99 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Extreme shoulder isolation strain",
+          "Aggressive knife play miming"
+        ],
+        "counts": "1-2-3-4 step count patterns in standard meter.",
+        "duration_minutes": "15",
+        "game_version": "'Follow the Serra Leader': Children form a chain using the shoulder 'T' grip, mimicking the leader's cues to walk, bend, or freeze like statues on abrupt musical pauses."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid knee drops",
+          "High-bpm 7/16 sudden pauses",
+          "Jumping steps"
+        ],
+        "counts": "Simple 6-count linear walking cadence.",
+        "seated_version": "Perform seated upper-body movements: maintain 'W' grip arm frame, execute rhythmic torso shimmying, and practice shoulder tromachton tremors to 2/4 Omal music.",
+        "standing_version": "Perform Omal monon walking steps in a circle at a reduced tempo, maintaining gentle hand holds without sharp knee drops.",
+        "tempo_and_range": "Reduce tempo to 90-100 bpm; limit knee bends to comfortable shallow angles."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Mastering the 'W' grip arm frame while executing Tik diplon 10-step footwork with knee drops in 5/8 meter.",
+          "source": "https://en.wikipedia.org/wiki/Pontic_Greek_folk_dance"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Upper body grips including 'W' grip (elbows bent), 'T' grip (hands on shoulders), 'V' grip (arms down), or back-crossed arm holds.",
+      "difficulty": "intermediate",
+      "footwork": "Precise lateral steps, rhythmic knee bends, short jumps, foot stamps, and quick direction shifts.",
+      "formation_and_space": "Circle or chain formations moving counterclockwise or clockwise, expanding and contracting dynamically.",
+      "hips_and_torso": "Flexion and rotation of the torso (shimmying) synchronized with step pauses.",
+      "levels_and_jumps": "Ground-level knee bends and floor drops in Serra, interspersed with small energetic jumps in Tik lagefton.",
+      "partnering": "Chain-linked shoulder or hand holds; rare face-to-face improvisational knife duels in specialized partner dances.",
+      "posture": "Upright spine with flexed knees, dynamic torso shimmying, and rapid controlled shoulder tremors.",
+      "signature_moves": [
+        {
+          "description": "Rapid, controlled trembling or shaking of the shoulders performed during continuous footwork.",
+          "name": "Tromachton"
+        },
+        {
+          "description": "Rhythmic, pronounced sinking and flexing of the knee on specific metric counts.",
+          "name": "Tik so gonaton"
+        }
+      ],
+      "tempo_feel": "Varies from smooth, even cadence to hyper-fast driving pace with abrupt rhythmic pauses.",
+      "what_to_avoid": "Avoid loose upper body grips; maintain continuous tension in 'W' or 'T' arm holds to keep line synchronization."
+    },
+    "music_profile": {
+      "instruments": [
+        "Pontic lyra",
+        "daouli",
+        "zurna",
+        "dankiyo",
+        "tulum",
+        "oud"
+      ],
+      "meter": "5/8, 7/16, 9/8, 2/4, 7/8",
+      "mood_keywords": [
+        "driving",
+        "intense",
+        "resilient",
+        "festive",
+        "martial"
+      ],
+      "musical_form": "Sectional modal melodies with accelerating tempo phases",
+      "reference_recordings": [],
+      "rhythm_pattern": "Asymmetric quick-slow accents driving driving step-drop patterns",
+      "sound_description": "High-pitched bowed Pontic lyra melodies driven by rhythmic, heavy bass strikes from the daouli barrel drum and piercing zurna or tulum lines in asymmetric 5/8 or 7/16 meters.",
+      "tempo_bpm": "90-580 bpm depending on dance variant",
+      "vocal_style": "Call-and-response or unison verse singing, often accompanied by instrumental syncopation"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Tik diplon 10-step sequence: Form line or circle holding hands in 'W' grip with elbows bent.",
+        "Step laterally to the right while maintaining upper body frame.",
+        "Perform rhythmic bends of the knee (tik so gonaton) on designated counts in 5/8 meter.",
+        "Execute synchronized shoulder tremors (tromachton) during steady traveling steps."
+      ],
+      "formation": "Closed or open lines and circles moving counterclockwise or clockwise.",
+      "level_notes": "Beginners start with basic 6-step Omal monon; intermediate dancers learn 10-step Tik diplon and 8-step Kotsari; advanced dancers master rapid 7/16 Tik tromachton shoulder tremors and Serra knees-to-floor drops.",
+      "rhythm": "Asymmetric meters predominantly in 5/8, 7/16, 9/8, and 2/4 time signature."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7333cad4ed49b7235bc7d41a64830de331996165af930e46399f4c9215ca76a2",
+  "fingerprint": "510092def2f540a0f89c3ff20bba0aa61c5eca9ff7f75c28586b34399a777295",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +101,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, social_formats, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +117,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact hand-transition cues between the three phases of the Serra war dance? Evidence needed: Video archival recordings of Serra dance masterclasses."
     ]
   },
   "id": "atlas:pontic-greek-folk-dance",
@@ -45,7 +129,17 @@
   ],
   "music_options": [],
   "name": "Pontic Greek Folk Dance",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "37b4b159d197996e",
+      "next_evidence": "Video archival recordings of Serra dance masterclasses.",
+      "question": "What are the exact hand-transition cues between the three phases of the Serra war dance?",
+      "source": "https://en.wikipedia.org/wiki/Pontic_Greek_folk_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To correctly demonstrate and teach the transition from second phase trembling to third phase elevation."
+    }
+  ],
   "research_file": "research_results/pontic-greek-folk-dance.json",
   "runtime_active": false,
   "scope": {
@@ -58,8 +152,8 @@
   "slug": "pontic-greek-folk-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Pontic_Greek_folk_dance",
-    "Source: Pontic Greek folk dance on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Pontic_Greek_folk_dance"
+    "https://www.wikidata.org/wiki/Q120705787"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

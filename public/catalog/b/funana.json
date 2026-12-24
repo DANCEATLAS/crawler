@@ -207,7 +207,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -217,47 +217,67 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "casual wear",
+     "second": "black t-shirt and black jeans"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "close embrace",
+     "second": "close proximity"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Close embrace",
+     "second": "close embrace"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "holding hands together",
+     "second": "hands joined"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Step",
+     "second": "stepping"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -282,11 +302,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "accordion",
+     "second": "accordion"
+    }
    },
    "songs": {
     "grade": "one",
@@ -306,14 +330,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 3,
+   "general": 3,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 9,
+   "read": 2,
+   "not_compared": 1,
    "one": 4
   }
  },
  "more": "d/funana.json",
- "updated": "2026-12-21"
+ "updated": "2026-12-24"
 }

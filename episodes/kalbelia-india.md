@@ -1,6 +1,6 @@
 # Kalbelia — episode pack
 
-*Status: draft · built 2026-12-23 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-24 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -120,7 +120,7 @@ NARRATION: Step 1: Serpentine undulation of the torso and arms
 NARRATION: Step 2: Slow circular walking to establish the rhythm
 NARRATION: Footwork from the sources: Fast, rhythmic stepping that transitions into rapid pivots on the balls of the feet.
 NARRATION: Drill: Isolated wrist circles
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -192,7 +192,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Acrobatic floor work or backbends (advanced)
 NARRATION: Drill: Basic rhythmic stomping
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -266,7 +266,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Rapid stationary spinning (chakkars) to flare the skirt
 NARRATION: Step 2: Acrobatic floor work or backbends (advanced)
 NARRATION: Drill: Spotting technique for rotation
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -337,10 +337,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 2
-Cues: catch the downbeat on a song; mantn el tiempo; make strong arms; energa en todos tus deditos; open the hands; bring the palm in; scooping my hands; push the palms up; turn flower
+Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → full; repetitions per step: about 8
+Cues: catch the downbeat on a song; mantn el tiempo; make strong arms; energa en todos tus deditos; open the hands; bring the palm in; scooping my hands; push the palms up; turn flower; tap the right; your knees are soft; keep the rhythm of the right foot
 Common mistakes the studied teachers name: jumping up and down instead of keeping weight on the earth
 
 Sources (5): https://en.wikipedia.org/wiki/Kalbelia; https://www.wikidata.org/wiki/Q6351763; https://fr.wikipedia.org/wiki/Kalbelia; https://ich.unesco.org/en/RL/00340; https://archive.org/details/celebrationoflif0000pani

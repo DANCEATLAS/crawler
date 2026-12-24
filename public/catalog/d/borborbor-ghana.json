@@ -229,7 +229,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -237,24 +237,8 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -268,8 +252,55 @@
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "formation": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "wkaL7xpVR8c",
+   "url": "https://www.youtube.com/watch?v=wkaL7xpVR8c",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "outdoor paved courtyard under tents with tables, chairs, and spectators",
+    "dancers": "mixed group of women and men, varying from around 6 to 10 principal dancers in matching patterned outfits, plus occasional audience members joining in",
+    "formation_and_space": "line formation moving forward and backward together across an open space, accompanied by a seated circle of drummers",
+    "posture": "torso leaning forward from the hips with knees bent in a deep squat position",
+    "footwork": "quick stepping side-to-side or shifting weight while crouching, exact foot articulation obscured by long skirts and low resolution",
+    "arms_and_hands": "holding small white handkerchiefs in hands, arms bent and moving rhythmically up and down or waving",
+    "hips_and_torso": "torso flexed forward and dipping up and down with knee bounces",
+    "partnering": "none",
+    "levels_jumps_turns": "deep knee dips and low-level crouching throughout, with minimal upright standing during the dance",
+    "costume_and_props": "women in matching red and green patterned dresses, yellow headwraps, and black shoes; holding white handkerchiefs; some men in matching patterned shirts and trousers",
+    "cannot_infer": "exact foot placement and precise timing relative to specific drum beats due to camera distance and video resolution",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "rattles"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 37,
+      "end_s": 52,
+      "what": "dancers in a line holding white handkerchiefs while leaning forward with bent knees and bouncing rhythmically up and down"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -279,6 +310,6 @@
   "polished": false,
   "file": "episodes/borborbor-ghana.json"
  },
- "fingerprint": "975c48784e6c6c49",
- "updated": "2026-12-23"
+ "fingerprint": "8e5a75231d3b2f95",
+ "updated": "2026-12-24"
 }

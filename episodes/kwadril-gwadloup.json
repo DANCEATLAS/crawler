@@ -1,0 +1,823 @@
+{
+ "slug": "kwadril-gwadloup",
+ "name": "Quadrille (Guadeloupean)",
+ "pack_version": "e2",
+ "built_at": "2026-12-24T19:37:24Z",
+ "researched_at": "2026-12-24T17:55:37Z",
+ "qc_score": 9.55,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A respected elder or 'commandeur' who emphasizes the rhythmic timing and the historical weight of the figures.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Quadrille (Guadeloupean)",
+   "Kwadril",
+   "Quadrille creole",
+   "Balakadri",
+   "Balkadri"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Quadrille (Guadeloupean)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Rasp and the Square",
+     "This is Quadrille (Guadeloupean). 19th century (Creolized)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (5W72xie4DBk)",
+     "Title card: Quadrille (Guadeloupean) · Guadeloupe · 19th century (Creolized)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Kwadril emerged from the 18th-century French quadrille brought by colonists to the 'old colonies' of the Caribbean.",
+     "It was creolized by the African-descendant population who integrated African rhythmic structures into the European framework.",
+     "By the 19th century, it had evolved into a distinct Antillean form, later seeing a formal revival in the 1980s through regional federations."
+    ],
+    "on_screen": [
+     "Map: Guadeloupe · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The Kwadril is a symbol of Creole identity and heritage in the French West Indies.",
+     "It represents the synthesis of European and African cultures.",
+     "It is performed at traditional balls and cultural festivals organized by regional quadrille associations.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Watch for Proper Quadrille Figures, Biguine/Mazouk transition."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (5W72xie4DBk)",
+     "Captions name each signature move as it appears",
+     "Formation: Four couples arranged in a square set."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical ensemble is a mix of melodic and percussive instruments: accordion, violin, guitar, tanbou dibas, chacha (metal cylinder or calabash), malakach (maracas), triangle, and tibwa.",
+     "A signature instrument is the syak, a one-metre bamboo rasp grooved on both sides and scraped with both hands while braced against a wall or door.",
+     "Listen for the Accordion, Violin, Guitar, Tanbou dibas.",
+     "The pulse is Variable (includes 2/4 for biguine and 3/4 for valse/mazurka).",
+     "A blend of melodic accordion and violin lines punctuated by the sharp, metallic scraping of the syak rasp and the steady pulse of the tanbou dibas frame drum."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Early vinyl recordings — Ariste Ramier; Early vinyl recordings — Abel Marcille Commandeur",
+     "Waveform or rhythm-pattern graphic: African-influenced syncopation applied to European ballroom meters."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historically performed at social balls known as balakadri or balkadri.",
+     "While specific costume details are not provided in the sources, the setting is traditionally a community gathering or formal ball."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Early Guadeloupean quadrille musicians to record on vinyl include Ariste Ramier, Abel Marcille Commandeur, Iphano Salières, and Grévius Commandeur.",
+     "While Guadeloupe has the balakadri, neighboring islands have their own versions: Saint Lucia features five figures (including the gwan won) and the lakonmèt; Dominica uses a 'jing ping' band and figures like the pastouwèl and latrinitez.",
+     "Derived from the European Quadrille and Contredanse."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Quadrille (Guadeloupean) is shares music of Biguine: Biguines are integrated into the Guadeloupean quadrille sets.",
+     "Quadrille (Guadeloupean) is shares music of Mazurka creole: Creolized mazurkas (mazouks) form part of the balakadri sequence.",
+     "Quadrille (Guadeloupean) is influence of Séga: The creole quadrille influenced the birth of the Séga genre in La Réunion."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how Guadeloupean dancers transformed the rigid French quadrille into a rhythmic celebration of Creole identity using a meter-long bamboo rasp.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "the first steps of Quadrille (Guadeloupean)",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: the first steps of Quadrille (Guadeloupean).",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A respected elder or 'commandeur' who emphasizes the rhythmic timing and the historical weight of the figures."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Variable (includes 2/4 for biguine and 3/4 for valse/mazurka) bar out loud, then in pairs of bars. The meter is Variable (includes 2/4 for biguine and 3/4 for valse/mazurka).",
+      "Rhythm pattern: African-influenced syncopation applied to European ballroom meters..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Variable (includes 2/4 for biguine and 3/4 for valse/mazurka) bar out loud, then in pairs of bars",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Variable (includes 2/4 for biguine and 3/4 for valse/mazurka) bar out loud, then in pairs of bars",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Variable (includes 2/4 for biguine and 3/4 for valse/mazurka) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the first steps of Quadrille (Guadeloupean).",
+      "The Kwadril is a symbol of Creole identity and heritage in the French West Indies.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Quadrille (Guadeloupean)",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Quadrille (Guadeloupean).",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A respected elder or 'commandeur' who emphasizes the rhythmic timing and the historical weight of the figures."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Variable (includes 2/4 for biguine and 3/4 for valse/mazurka) bar out loud, then in pairs of bars. The meter is Variable (includes 2/4 for biguine and 3/4 for valse/mazurka).",
+      "Rhythm pattern: African-influenced syncopation applied to European ballroom meters..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Variable (includes 2/4 for biguine and 3/4 for valse/mazurka) bar out loud, then in pairs of bars",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Proper Quadrille Figures: The initial structured figures of the set before transitioning to couple dances.",
+      "Biguine/Mazouk transition: The shift from square formation to creolized 19th-century couple dancing."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Variable (includes 2/4 for biguine and 3/4 for valse/mazurka) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Variable (includes 2/4 for biguine and 3/4 for valse/mazurka) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Four couples arranged in a square set."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Quadrille (Guadeloupean).",
+      "Early Guadeloupean quadrille musicians to record on vinyl include Ariste Ramier, Abel Marcille Commandeur, Iphano Salières, and Grévius Commandeur.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Quadrille (Guadeloupean)",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Quadrille (Guadeloupean).",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A respected elder or 'commandeur' who emphasizes the rhythmic timing and the historical weight of the figures."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Variable (includes 2/4 for biguine and 3/4 for valse/mazurka) bar out loud, then in pairs of bars. The meter is Variable (includes 2/4 for biguine and 3/4 for valse/mazurka).",
+      "Rhythm pattern: African-influenced syncopation applied to European ballroom meters..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Variable (includes 2/4 for biguine and 3/4 for valse/mazurka) bar out loud, then in pairs of bars",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Proper Quadrille Figures: The initial structured figures of the set before transitioning to couple dances.",
+      "Biguine/Mazouk transition: The shift from square formation to creolized 19th-century couple dancing."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Variable (includes 2/4 for biguine and 3/4 for valse/mazurka) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Variable (includes 2/4 for biguine and 3/4 for valse/mazurka) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Four couples arranged in a square set."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Quadrille (Guadeloupean).",
+      "Derived from the European Quadrille and Contredanse.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "Variable (includes 2/4 for biguine and 3/4 for valse/mazurka)",
+  "rhythm_pattern": "African-influenced syncopation applied to European ballroom meters.",
+  "instruments": [
+   "Accordion",
+   "Violin",
+   "Guitar",
+   "Tanbou dibas",
+   "Chacha",
+   "Malakach",
+   "Triangle",
+   "Tibwa"
+  ],
+  "vocal_style": "Spoken commands and rhythmic calls by the konmandé.",
+  "musical_form": "Sets consisting of proper quadrille figures followed by couple dances.",
+  "mood": [
+   "social",
+   "rhythmic",
+   "festive",
+   "structured"
+  ],
+  "sound_description": "A blend of melodic accordion and violin lines punctuated by the sharp, metallic scraping of the syak rasp and the steady pulse of the tanbou dibas frame drum.",
+  "listen_before_composing": [
+   "Early vinyl recordings — Ariste Ramier",
+   "Early vinyl recordings — Abel Marcille Commandeur"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Quadrille (Guadeloupean) (Guadeloupe). Meter Variable (includes 2/4 for biguine and 3/4 for valse/mazurka). Rhythm pattern: African-influenced syncopation applied to European ballroom meters.. Instruments: Accordion, Violin, Guitar, Tanbou dibas, Chacha, Malakach, Triangle, Tibwa. Vocal style: Spoken commands and rhythmic calls by the konmandé.. Form: Sets consisting of proper quadrille figures followed by couple dances.. Mood: social, rhythmic, festive, structured. It should sound like this: A blend of melodic accordion and violin lines punctuated by the sharp, metallic scraping of the syak rasp and the steady pulse of the tanbou dibas frame drum. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "5W72xie4DBk",
+   "checked_by_vision_model": true,
+   "title": "Le quadrille créole"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Historically performed at social balls known as balakadri or balkadri. While specific costume details are not provided in the sources, the setting is traditionally a community gathering or formal ball.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AThe_First_Quadrille_at_Almack%27s.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/The_First_Quadrille_at_Almack%27s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f2/The_First_Quadrille_at_Almack%27s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThe_First_Quadrille_at_Almack%27s.jpg",
+    "description": ""
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The syak rasp braced against a wall",
+   "The square formation of four couples",
+   "The rhythmic gestures of the konmandé",
+   "The tanbou dibas frame drum"
+  ],
+  "costume_notes": "Historically performed at social balls known as balakadri or balkadri. While specific costume details are not provided in the sources, the setting is traditionally a community gathering or formal ball.",
+  "setting_notes": "The Kwadril is a symbol of Creole identity and heritage in the French West Indies. It represents the synthesis of European and African cultures. It is performed at traditional balls and cultural festivals organized by regional quadrille associations.",
+  "map": {
+   "country": "Guadeloupe",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "508 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 508,
+  "counting": "count the Variable (includes 2/4 for biguine and 3/4 for valse/mazurka) bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "remate",
+   "right left right",
+   "hop back",
+   "un dos",
+   "let's go",
+   "putar"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "posture, arms and hands",
+  "the how-it-is-danced section",
+  "teaching steps written out",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kwadril",
+  "https://www.wikidata.org/wiki/Q3412607",
+  "https://fr.wikipedia.org/wiki/Quadrille_créole"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "b6f8b818b8da378b749c624aa8fbb31e595dace3e3d0afb058afe865767cb082",
+ "hero_checked": "pass"
+}

@@ -2,9 +2,8 @@
  "contract": "da_dance_v1",
  "slug": "noh",
  "name": "Noh",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
- "same_as": "noh-japan",
  "countries": [
   "JP"
  ],
@@ -13,7 +12,9 @@
   "name": "Noh",
   "country": "Japan",
   "country_code": "JP",
+  "flag_emoji": "🇯🇵",
   "region": "Japan",
+  "family": "classical-court",
   "era": "Mid-14th century (developed by Kan'ami and Zeami)",
   "tagline": "Oldest surviving Japanese masked dance-drama theatre",
   "profile": "Noh is a major form of classical Japanese dance-drama performed since the 14th century, developed by Kan'ami and his son Zeami, and is the oldest major theatre art still regularly performed (Wikipedia). It integrates masks, costumes and props in a dance-based performance requiring highly trained actors and musicians; the dance element is the mai (Wikipedia). Often based on traditional literature, its hero is frequently a supernatural being in human form narrating a story (UNESCO). Together with the comic kyogen it forms nogaku, proclaimed a UNESCO Masterpiece in 2001 and inscribed on the Representative List in 2008 as 'Nogaku theatre' (UNESCO).",
@@ -22,7 +23,8 @@
    "No",
    "Nogaku",
    "Noh theatre",
-   "Noh"
+   "Noh",
+   "Sarugaku no nō"
   ],
   "related": [
    "Kyogen",
@@ -32,7 +34,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Noh",
-   "https://ich.unesco.org/en/RL/nogaku-theatre-00012"
+   "https://ich.unesco.org/en/RL/nogaku-theatre-00012",
+   "https://www.wikidata.org/wiki/Q226887",
+   "https://es.wikipedia.org/wiki/Nō",
+   "https://fr.wikipedia.org/wiki/Nô",
+   "https://pt.wikipedia.org/wiki/Noh",
+   "https://de.wikipedia.org/wiki/Nō"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Noh",
   "wikidata_qid": "Q226887",
@@ -124,11 +131,436 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-24T17:54:44Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Noh emerged in the 14th century during the Muromachi period as a synthesis of various performing arts, including the acrobatic sangaku, the rural rice-planting rituals of dengaku, and the popular mimetic entertainment known as sarugaku. It was refined into its current aristocratic form by the actor-playwrights Kan'ami Kiyotsugu and Zeami Motokiyo under the patronage of Shogun Ashikaga Yoshimitsu. This transition shifted the art from a popular, sometimes vulgar entertainment to a highly codified, elegant drama governed by the aesthetic of yūgen—a quiet, mysterious grace. During the Edo period, Noh became the official ceremonial art of the Tokugawa shogunate, reserved largely for the samurai class, which led to an increasingly slow and solemn performance tempo that persists today.\n\nThe performance is governed by the concept of jo-ha-kyū, which dictates a progression from a slow beginning to a rapid conclusion across a single play or a full program. The narrative typically centers on the shite (protagonist), often a supernatural being such as a ghost or demon appearing in human form to narrate their past sorrows or triumphs. The waki (foil) serves as a witness, often a traveling priest, who draws out the shite's story. The movement, known as mai, is characterized by a grounded, sliding step (suriashi) and a rigid, upright posture. Emotions are not expressed through facial mimicry but through controlled body language and the subtle manipulation of the mask's angle to catch the light.\n\nMusic is provided by the hayashi ensemble, consisting of a transverse flute (nōkan) and three types of drums: the shoulder-drum (kotsuzumi), hip-drum (ōtsuzumi), and stick-drum (taiko). A chorus of six to eight singers (jiutai) provides the vocal narrative and chant. The stage itself is a sacred space made of polished Japanese cypress (hinoki), featuring a permanent roof supported by four pillars and a bridge (hashigakari) that connects the stage to the dressing room, symbolizing the transition between the mundane and supernatural worlds. Despite the loss of state patronage during the Meiji Restoration, Noh was preserved through private schools and is now recognized as a UNESCO Intangible Cultural Heritage, maintained by five primary schools of shite actors: Kanze, Hōshō, Komparu, Kongō, and Kita.",
+  "album_candidates": [
+   {
+    "title": "Noh: Music of the Noh Theater",
+    "artist": "Various Artists",
+    "source": "https://en.wikipedia.org/wiki/Noh",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/KANZE_Sakon_Ataka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/KANZE_Sakon_Ataka.jpg/1280px-KANZE_Sakon_Ataka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2438,
+    "height": 2164,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "不明（スキャン：Sat666 (talk)） / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKANZE_Sakon_Ataka.jpg",
+    "description": "KANZE Sakon(1895 - 1939), Ataka"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Maschere_no%2C_giovane_donna_%28XVIII-XIX_sec%29_e_spirito_ubriaco_%28himi_muneda%2C_XIX_sec.%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Maschere_no%2C_giovane_donna_%28XVIII-XIX_sec%29_e_spirito_ubriaco_%28himi_muneda%2C_XIX_sec.%29.JPG/1280px-Maschere_no%2C_giovane_donna_%28XVIII-XIX_sec%29_e_spirito_ubriaco_%28himi_muneda%2C_XIX_sec.%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1700,
+    "height": 1508,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "sailko / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMaschere_no%2C_giovane_donna_%28XVIII-XIX_sec%29_e_spirito_ubriaco_%28himi_muneda%2C_XIX_sec.%29.JPG",
+    "description": "Nō masks. right: Drunken spirit (shōjō). Made of red, black lacquered wood, with red silk tying cord. Made by: Himi Munetada (氷見宗忠). Date 19th century. Materials: wood, silk, lacquer. Technique: lacquered, carved. British Museum number: 1945,1017.506.\n\n\nleft: Nakizo, representing a female deity or woman of high rank, associated with Nō plays such as Hagoromo and Ohara Miyuki. Made of lacquered and"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Karaori_Garment_%28Noh_costume%29%2C_Edo_period%2C_18th_century%2C_bamboo_and_chrysanthemum_design_on_red_and_white_checkered_ground_-_Tokyo_National_Museum_-_DSC06159.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Karaori_Garment_%28Noh_costume%29%2C_Edo_period%2C_18th_century%2C_bamboo_and_chrysanthemum_design_on_red_and_white_checkered_ground_-_Tokyo_National_Museum_-_DSC06159.JPG/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3620,
+    "height": 3886,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Daderot / Wikimedia Commons / CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKaraori_Garment_%28Noh_costume%29%2C_Edo_period%2C_18th_century%2C_bamboo_and_chrysanthemum_design_on_red_and_white_checkered_ground_-_Tokyo_National_Museum_-_DSC06159.JPG",
+    "description": "Exhibit in the Tokyo National Museum, Tokyo, Japan. This artwork is old enough so that it is in the public domain."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Ayakashi_%28Noh_mask%29%2C_Tokyo_National_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Ayakashi_%28Noh_mask%29%2C_Tokyo_National_Museum.jpg/1280px-Ayakashi_%28Noh_mask%29%2C_Tokyo_National_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2571,
+    "height": 3000,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "東京国立博物館 / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAyakashi_%28Noh_mask%29%2C_Tokyo_National_Museum.jpg",
+    "description": "能面「怪士」東京国立博物館蔵"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Akobuj%C5%8D_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1530.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Akobuj%C5%8D_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1530.jpg/1280px-Akobuj%C5%8D_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1530.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2362,
+    "height": 3000,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "東京国立博物館 / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAkobuj%C5%8D_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1530.jpg",
+    "description": "能面「阿古父尉」東京国立博物館蔵"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Hakushiki-j%C5%8D_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1528.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Hakushiki-j%C5%8D_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1528.jpg/1280px-Hakushiki-j%C5%8D_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1528.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2231,
+    "height": 3000,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "東京国立博物館 / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHakushiki-j%C5%8D_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1528.jpg",
+    "description": "式三番面「白式尉」東京国立博物館蔵"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Chorei-beshimi_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1560.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Chorei-beshimi_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1560.jpg/1280px-Chorei-beshimi_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1560.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2443,
+    "height": 3000,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "東京国立博物館 / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChorei-beshimi_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1560.jpg",
+    "description": "能面「長霊癋見」東京国立博物館蔵"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Nogaku-In-the_Noh-Theatre-by-Ogata-Gekko-1891.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Nogaku-In-the_Noh-Theatre-by-Ogata-Gekko-1891.png/1280px-Nogaku-In-the_Noh-Theatre-by-Ogata-Gekko-1891.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1787,
+    "height": 2634,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Ogata Gekkō / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANogaku-In-the_Noh-Theatre-by-Ogata-Gekko-1891.png",
+    "description": "Women are watching a Noh theatre performance. Title: Nogaku (In the Noh theatre) Series: Fujin fuzoku zukushi (The manners and customs of women) Signature: Gekko and seal Publisher: Sasaki Toyokichi Date: Meiji 24 (1891) Size: Oban, 32,7 x 22,2 cm."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "related_slugs": [
    "kabuki",
    "kagura"
   ]
  },
- "fingerprint": "a1dcdd6812900593",
- "updated": "2026-12-22"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Noh evolved from sangaku, an 8th-century import from China featuring acrobatics and pantomime, which became sarugaku in Japan. By the 14th century, Kan'ami and Zeami integrated these elements with dengaku (harvest dances) and gagaku (court music) to create a refined drama for the samurai elite. The Tokugawa shogunate later institutionalized Noh as a ritual art, establishing the iemoto system of hereditary schools that still governs the tradition today.",
+   "how_it_is_danced": "The dance, or mai, is characterized by a slow, grounded aesthetic. Actors maintain a rigid, upright posture with slightly bent knees to lower the center of gravity. The primary footwork is suriashi, a sliding walk where the soles of the feet never leave the cypress floor. Gestures are highly codified (kata), such as raising a hand to the eyes to signify weeping. Movement follows the jo-ha-kyū rhythm, starting with extreme stillness and gradually increasing in intensity and tempo.",
+   "music_and_instruments": "The music is performed by the hayashi ensemble. It includes the nōkan (transverse bamboo flute), kotsuzumi (shoulder drum), ōtsuzumi (hip drum), and taiko (stick drum). The drummers provide rhythmic punctuation and vocal calls (kakegoe), while the jiutai (chorus) chants the narrative in a stylized, guttural tone. The music provides rhythm and atmosphere rather than a melodic backing in the Western sense.",
+   "costume_and_setting": "Actors wear magnificent, multi-layered silk costumes (shōzoku) that often represent a synthesis of styles from the 14th to 18th centuries. The shite typically wears a mask (omote) carved from cypress. The stage is a square platform of polished hinoki wood, open on three sides, with a painted pine tree (kagami-ita) on the back wall and a roof that remains even in modern indoor theaters.",
+   "occasions_and_meaning": "Originally performed at shrines and for shogunal ceremonies, Noh explores themes of redemption, the impermanence of life, and the lingering attachments of the dead. Plays are categorized into five types: deity, warrior, woman, madness, and demon. It is a meditative art intended to evoke yūgen—a deep, subtle beauty that lies beyond words.",
+   "notable_figures": "Kan'ami Kiyotsugu (1333–1384) and Zeami Motokiyo (1363–1443) are the foundational figures who codified the art. Zeami’s theoretical treatise, 'Fushi Kaden' (The Transmission of the Flower), remains the essential text for performers. Later figures like Konparu Zenchiku expanded the philosophical depth of the repertoire.",
+   "regional_variants": "While Noh is highly standardized by the five main schools (Kanze, Hōshō, Komparu, Kongō, and Kita), subtle differences exist in chanting style and specific kata. Most professional activity is centered in Tokyo, Kyoto, and Osaka, though regional shrines may host traditional outdoor performances (Takigī Noh) by torchlight.",
+   "lineage": "Noh is the parent of Kyogen (its comic counterpart) and a primary influence on Kabuki and modern Butoh. It shares roots with Kagura (Shinto ritual dance) and Gagaku (Imperial court music)."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Kamae: The basic standing posture with slightly bent knees and a lowered center of gravity.",
+    "Suriashi: The sliding walk where the heel and sole remain in contact with the floor.",
+    "Shiori: A stylized gesture of weeping where the hand is brought slowly toward the eyes.",
+    "Sayu: A sequence of three steps used to change direction or focus.",
+    "Chū-no-mai: A medium-tempo dance sequence often performed by female or deity characters."
+   ],
+   "rhythm": "Jo-ha-kyū (gradual acceleration from a slow start to a rapid finish).",
+   "formation": "Solo or small group on a square cypress stage, often utilizing the hashigakari (bridge).",
+   "level_notes": "Training traditionally begins at age three. Beginners focus on physical posture and the sliding walk before moving to chanting and mask work."
+  },
+  "claims": [
+   {
+    "text": "Noh has been performed since the 14th century and is Japan's oldest major theater art still regularly performed.",
+    "source": "https://en.wikipedia.org/wiki/Noh"
+   },
+   {
+    "text": "The masks are carved from Japanese cypress and use light to convey different emotions.",
+    "source": "https://en.wikipedia.org/wiki/Noh"
+   },
+   {
+    "text": "The concept of jo-ha-kyū dictates the rhythm and structure of Noh performances.",
+    "source": "https://en.wikipedia.org/wiki/Noh"
+   },
+   {
+    "text": "The shite is the main protagonist and is usually the only one to wear a mask.",
+    "source": "https://pt.wikipedia.org/wiki/Noh"
+   },
+   {
+    "text": "The stage is made of polished cypress and features a painted pine tree.",
+    "source": "https://pt.wikipedia.org/wiki/Noh"
+   },
+   {
+    "text": "Noh was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity in 2008.",
+    "source": "https://en.wikipedia.org/wiki/Noh"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:KANZE Sakon Ataka.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/KANZE_Sakon_Ataka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/KANZE_Sakon_Ataka.jpg/1280px-KANZE_Sakon_Ataka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2438,
+    "height": 2164,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "不明（スキャン：Sat666 (talk)）",
+    "description": "KANZE Sakon(1895 - 1939), Ataka",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKANZE_Sakon_Ataka.jpg",
+    "attribution": "不明（スキャン：Sat666 (talk)） / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Maschere no, giovane donna (XVIII-XIX sec) e spirito ubriaco (himi muneda, XIX sec.).JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Maschere_no%2C_giovane_donna_%28XVIII-XIX_sec%29_e_spirito_ubriaco_%28himi_muneda%2C_XIX_sec.%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Maschere_no%2C_giovane_donna_%28XVIII-XIX_sec%29_e_spirito_ubriaco_%28himi_muneda%2C_XIX_sec.%29.JPG/1280px-Maschere_no%2C_giovane_donna_%28XVIII-XIX_sec%29_e_spirito_ubriaco_%28himi_muneda%2C_XIX_sec.%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1700,
+    "height": 1508,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "sailko",
+    "description": "Nō masks. right: Drunken spirit (shōjō). Made of red, black lacquered wood, with red silk tying cord. Made by: Himi Munetada (氷見宗忠). Date 19th century. Materials: wood, silk, lacquer. Technique: lacquered, carved. British Museum number: 1945,1017.506.\n\n\nleft: Nakizo, representing a female deity or woman of high rank, associated with Nō plays such as Hagoromo and Ohara Miyuki. Made of lacquered and",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMaschere_no%2C_giovane_donna_%28XVIII-XIX_sec%29_e_spirito_ubriaco_%28himi_muneda%2C_XIX_sec.%29.JPG",
+    "attribution": "sailko / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Karaori Garment (Noh costume), Edo period, 18th century, bamboo and chrysanthemum design on red and white checkered ground - Tokyo National Museum - DSC06159.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Karaori_Garment_%28Noh_costume%29%2C_Edo_period%2C_18th_century%2C_bamboo_and_chrysanthemum_design_on_red_and_white_checkered_ground_-_Tokyo_National_Museum_-_DSC06159.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Karaori_Garment_%28Noh_costume%29%2C_Edo_period%2C_18th_century%2C_bamboo_and_chrysanthemum_design_on_red_and_white_checkered_ground_-_Tokyo_National_Museum_-_DSC06159.JPG/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3620,
+    "height": 3886,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Daderot",
+    "description": "Exhibit in the Tokyo National Museum, Tokyo, Japan. This artwork is old enough so that it is in the public domain.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKaraori_Garment_%28Noh_costume%29%2C_Edo_period%2C_18th_century%2C_bamboo_and_chrysanthemum_design_on_red_and_white_checkered_ground_-_Tokyo_National_Museum_-_DSC06159.JPG",
+    "attribution": "Daderot / Wikimedia Commons / CC0"
+   },
+   {
+    "title": "File:Ayakashi (Noh mask), Tokyo National Museum.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Ayakashi_%28Noh_mask%29%2C_Tokyo_National_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Ayakashi_%28Noh_mask%29%2C_Tokyo_National_Museum.jpg/1280px-Ayakashi_%28Noh_mask%29%2C_Tokyo_National_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2571,
+    "height": 3000,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "東京国立博物館",
+    "description": "能面「怪士」東京国立博物館蔵",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAyakashi_%28Noh_mask%29%2C_Tokyo_National_Museum.jpg",
+    "attribution": "東京国立博物館 / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Akobujō (Noh mask), Tokyo National Museum C-1530.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Akobuj%C5%8D_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1530.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Akobuj%C5%8D_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1530.jpg/1280px-Akobuj%C5%8D_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1530.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2362,
+    "height": 3000,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "東京国立博物館",
+    "description": "能面「阿古父尉」東京国立博物館蔵",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAkobuj%C5%8D_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1530.jpg",
+    "attribution": "東京国立博物館 / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Hakushiki-jō (Noh mask), Tokyo National Museum C-1528.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Hakushiki-j%C5%8D_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1528.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Hakushiki-j%C5%8D_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1528.jpg/1280px-Hakushiki-j%C5%8D_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1528.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2231,
+    "height": 3000,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "東京国立博物館",
+    "description": "式三番面「白式尉」東京国立博物館蔵",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHakushiki-j%C5%8D_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1528.jpg",
+    "attribution": "東京国立博物館 / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Chorei-beshimi (Noh mask), Tokyo National Museum C-1560.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Chorei-beshimi_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1560.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Chorei-beshimi_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1560.jpg/1280px-Chorei-beshimi_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1560.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2443,
+    "height": 3000,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "東京国立博物館",
+    "description": "能面「長霊癋見」東京国立博物館蔵",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChorei-beshimi_%28Noh_mask%29%2C_Tokyo_National_Museum_C-1560.jpg",
+    "attribution": "東京国立博物館 / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Nogaku-In-the Noh-Theatre-by-Ogata-Gekko-1891.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Nogaku-In-the_Noh-Theatre-by-Ogata-Gekko-1891.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Nogaku-In-the_Noh-Theatre-by-Ogata-Gekko-1891.png/1280px-Nogaku-In-the_Noh-Theatre-by-Ogata-Gekko-1891.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1787,
+    "height": 2634,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Ogata Gekkō",
+    "description": "Women are watching a Noh theatre performance. Title: Nogaku (In the Noh theatre) Series: Fujin fuzoku zukushi (The manners and customs of women) Signature: Gekko and seal Publisher: Sasaki Toyokichi Date: Meiji 24 (1891) Size: Oban, 32,7 x 22,2 cm.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANogaku-In-the_Noh-Theatre-by-Ogata-Gekko-1891.png",
+    "attribution": "Ogata Gekkō / Wikimedia Commons / Public domain"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "Variable (starts very slow, approx 30-40 bpm, accelerating to 120+ bpm in kyū sections)",
+   "meter": "Flexible/Free (governed by breath and drum calls rather than a fixed time signature)",
+   "rhythm_pattern": "Eight-beat framework (yatsubyōshi) punctuated by drum calls (kakegoe).",
+   "instruments": [
+    "Nōkan (transverse flute)",
+    "Kotsuzumi (shoulder drum)",
+    "Ōtsuzumi (hip drum)",
+    "Taiko (stick drum)"
+   ],
+   "vocal_style": "Stylized guttural chanting (utai) performed by the chorus and actors.",
+   "musical_form": "Sectional, following the narrative structure of the play (Jo-Ha-Kyū).",
+   "mood_keywords": [
+    "austere",
+    "meditative",
+    "haunting",
+    "solemn",
+    "refined"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Hagoromo",
+     "artist": "Kanze School"
+    }
+   ],
+   "sound_description": "A sparse, atmospheric soundscape dominated by the piercing, non-melodic tone of the nōkan flute and the sharp, dry cracks of the hip drum, interspersed with deep, rhythmic vocal chants and the distinctive 'yo' and 'ho' calls of the drummers."
+  },
+  "movement_profile": {
+   "posture": "Kamae: Rigidly upright torso, chin tucked, knees slightly flexed, center of gravity lowered.",
+   "footwork": "Suriashi: Sliding steps where the feet maintain constant contact with the polished wood floor; the toes lift slightly at the end of a forward slide.",
+   "arms_and_hands": "Arms are held slightly away from the body in a curved, circular shape; hands are often tucked into sleeves or hold a fan (chūkei).",
+   "hips_and_torso": "The torso remains a solid block; movement originates from the hips and core to maintain a steady level while walking.",
+   "formation_and_space": "Linear and angular paths on a 6x6 meter square stage; use of the hashigakari bridge for entrances and exits.",
+   "partnering": "None; actors perform in proximity but rarely touch, focusing on spatial relationship.",
+   "tempo_feel": "Deliberate and heavy, emphasizing the weight of the body against the floor.",
+   "signature_moves": [
+    {
+     "name": "Suriashi",
+     "description": "The foundational sliding walk of Noh."
+    },
+    {
+     "name": "Shiori",
+     "description": "Raising the hand to the eyes to indicate crying."
+    }
+   ],
+   "levels_and_jumps": "Mostly low to medium levels; rare, heavy stamps (ashi-byōshi) used for emphasis or to signal spirits.",
+   "difficulty": "advanced",
+   "what_to_avoid": "Avoid bouncing or vertical bobbing while walking; the head should remain at a constant height."
+  },
+  "episode_brief": {
+   "title_hook": "The Mask of the Cypress Stage",
+   "logline": "Journey into the 600-year-old world of Noh, where a single tilt of a wooden mask reveals the depths of the human soul.",
+   "beats": [
+    "A master carver shapes a block of Japanese cypress into a 'Ko-omote' mask.",
+    "An actor practices the suriashi sliding walk on a polished stage in total silence.",
+    "The hayashi ensemble begins the haunting 'yo-ho' calls as the shite enters the bridge.",
+    "The mask 'brightens' as the actor looks up, showing a moment of ghostly joy.",
+    "The chorus reaches a crescendo as the shite performs a final, heavy stamp.",
+    "The actor removes the mask in the dressing room, returning to the modern world."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "The Kamae Posture",
+     "goal": "Establish the grounded center of gravity.",
+     "drills": [
+      "Standing with knees flexed and back straight for 3 minutes.",
+      "Shifting weight between legs without changing head height.",
+      "Holding the 'circular' arm position while breathing deeply."
+     ]
+    },
+    {
+     "level": "The Suriashi Walk",
+     "goal": "Master the sliding step.",
+     "drills": [
+      "Sliding one foot forward while keeping the heel down.",
+      "Walking across a 5-meter line without any vertical bobbing.",
+      "Executing a 90-degree turn using three precise steps."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The painted pine tree on the back wall.",
+    "The grain of the polished cypress floor.",
+    "Shadows moving across the features of a white mask.",
+    "The heavy, brocaded silk of the costumes."
+   ],
+   "instructor_persona": "A senior iemoto (headmaster) of the Kanze school, emphasizing precision and internal stillness.",
+   "music_cue": "The sharp crack of the ōtsuzumi drum followed by a long, fading flute note."
+  },
+  "connections": [
+   {
+    "name": "Kyogen",
+    "relation": "sibling",
+    "note": "The comic counterpart performed between Noh plays to form Nōgaku."
+   },
+   {
+    "name": "Kabuki",
+    "relation": "child",
+    "note": "Kabuki adopted many Noh themes and the hashigakari bridge (as the hanamichi)."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Focus on the 'utai' chanting and the 'shiori' hand gestures while seated in a firm chair.",
+    "standing_version": "Practice the suriashi walk with the support of a barre or wall to maintain balance.",
+    "tempo_and_range": "Maintain the slow tempo but reduce the depth of the knee bend.",
+    "counts": "Use 4-beat breathing cycles to coordinate with arm movements.",
+    "avoid": [
+     "Heavy stamps (ashi-byōshi)",
+     "Deep squats",
+     "Prolonged kneeling (seiza)"
+    ]
+   },
+   "children": {
+    "game_version": "The 'Mask Mirror' game: children try to change their 'expression' by only tilting their heads.",
+    "duration_minutes": "15",
+    "counts": "Simple 1-2-3-4 walking counts.",
+    "avoid": [
+     "Complex arcaic chanting",
+     "Heavy masks that obstruct vision"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-24T17:54:44Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
+  "ritual_context": true
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/noh.json"
+ },
+ "fingerprint": "d4e0b7148cb711a2",
+ "updated": "2026-12-24"
 }

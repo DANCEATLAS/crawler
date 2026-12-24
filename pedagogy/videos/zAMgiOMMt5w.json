@@ -90,9 +90,16 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "Tekirdağ Karşılaması Temel Adım",
+    "name": "Nokta Koş Koş At Koy (Bouncing / Sekmeli)",
+    "counts": "3-4",
+    "description": "Bouncing steps with right foot tap and runs ending with stamp; Arms relaxed at sides, facing away",
+    "t": "1:26"
+   },
+   {
+    "name": "Turning variation",
     "counts": "1-2-3-4-5",
-    "description": "Basic walking and hopping step pattern starting with the right foot."
+    "description": "Bouncing runs with a turn; Arms up, turning during the sequence",
+    "t": "3:50"
    }
   ],
   "absorbability": {
@@ -146,12 +153,19 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Breaking down traditional regional dance movements by separating footwork practice from arm placement and body posture instructions before combining them with music."
+  "distinctive_method": "Breaking down traditional regional dance movements by separating footwork practice from arm placement and body posture instructions before combining them with music.",
+  "steps_first_study": [
+   {
+    "name": "Tekirdağ Karşılaması Temel Adım",
+    "counts": "1-2-3-4-5",
+    "description": "Basic walking and hopping step pattern starting with the right foot."
+   }
+  ]
  },
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-22T19:08:04Z",
+  "asked_at": "2026-12-24T18:45:36Z",
   "window": {
    "start_s": 0,
    "end_s": 480,
@@ -159,6 +173,51 @@
   },
   "human_verified": false,
   "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5",
+    "steps": [
+     {
+      "t": "0:20",
+      "name": "Nokta Bas Bas At Koy (Right foot)",
+      "counts": "3-4",
+      "feet": "Right foot tap, step, step, stamp on left",
+      "body": "Arms relaxed at sides, facing away from camera"
+     },
+     {
+      "t": "0:40",
+      "name": "Nokta Bas Bas At Koy (Left foot)",
+      "counts": "3-4",
+      "feet": "Left foot tap, step, step, stamp on right",
+      "body": "Arms relaxed at sides, facing away from camera"
+     },
+     {
+      "t": "1:26",
+      "name": "Nokta Koş Koş At Koy (Bouncing / Sekmeli)",
+      "counts": "3-4",
+      "feet": "Bouncing steps with right foot tap and runs ending with stamp",
+      "body": "Arms relaxed at sides, facing away"
+     },
+     {
+      "t": "2:52",
+      "name": "Arms up Karşılama basic",
+      "counts": "1-2-3-4-5",
+      "feet": "Right foot lead, bouncing run steps with stamp",
+      "body": "Arms raised at shoulder height, fingers flicking to rhythm"
+     },
+     {
+      "t": "3:50",
+      "name": "Turning variation",
+      "counts": "1-2-3-4-5",
+      "feet": "Bouncing runs with a turn",
+      "body": "Arms up, turning during the sequence"
+     }
+    ],
+    "pattern": "A repeating sequence of bouncing foot taps and runs (Karşılama basic) with optional arm positions and turns, counted in 5-beat rhythm.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
    {
     "teaches_steps": true,
     "counts_aloud": true,
@@ -176,28 +235,30 @@
       "name": "bouncing step",
       "counts": "1-2-3-4-5",
       "feet": "bouncing on both feet",
-      "body": "arms raised at 45 degrees, fingers snapping"
+      "body": "arms raised and bent at elbows"
      },
      {
       "t": "1:26",
       "name": "bouncing with tap",
       "counts": "nokta-3-4-nokta",
-      "feet": "right foot taps, left foot bounces, right foot lifts and places",
+      "feet": "right foot taps, then left foot taps",
       "body": "arms at sides"
      },
      {
       "t": "3:36",
-      "name": "turn",
+      "name": "turning step",
       "counts": "1-2-3-4-5",
       "feet": "bouncing on both feet while turning",
-      "body": "arms raised at 45 degrees, fingers snapping"
+      "body": "arms raised and bent at elbows"
      }
     ],
-    "pattern": "The basic step is repeated with the right and left foot, followed by a bouncing step, and then a turn.",
-    "cannot_tell": "The video is in Turkish, which I cannot follow, but the steps are clearly demonstrated.",
+    "pattern": "The dance consists of a basic step, a bouncing step, and a turning step, which are repeated throughout the dance.",
+    "cannot_tell": "The video is in Turkish, which I cannot follow, but the counting is clear.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "ok",
+  "likeness": 0.67,
+  "agree": "same_moments"
  }
 }

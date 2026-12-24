@@ -1,18 +1,20 @@
 {
  "contract": "da_dance_v1",
  "slug": "khaleegy",
- "name": "Khaleegy (Khaliji)",
- "state": "listed",
+ "name": "Khaleegy",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "SA"
  ],
  "card": {
   "slug": "khaleegy",
-  "name": "Khaleegy (Khaliji)",
+  "name": "Khaleegy",
   "country": "Gulf states",
   "country_code": "SA",
+  "flag_emoji": "🇸🇦",
   "region": "Arabian Gulf",
+  "family": "folk-circle",
   "era": "Traditional; music traced to Umayyad/Islamic period",
   "tagline": "Gulf women's hair-and-thobe dance swaying to khaleeji rhythms",
   "profile": "Khaleegy is a women's social folk dance of the Arabian Gulf - Saudi Arabia, Kuwait, Bahrain, the UAE, Qatar and Oman - performed in groups at weddings, engagements and holidays (Wikipedia). It is danced in a loose, richly embroidered overdress called the thobe al-nashal worn without a hip belt, emphasizing gliding footwork, shoulder shimmies, hand gestures and the rhythmic side-to-side tossing of long, unbound hair to khaleeji rhythms (Belly Dance Geek). The floating dress and hair are often linked to the region's maritime, pearl-diving and Bedouin heritage.",
@@ -21,7 +23,9 @@
    "Khaliji",
    "Khaleeji",
    "Raqs Khaliji",
-   "Raks Al Nashaar"
+   "Raks Al Nashaar",
+   "Raks Al-Nashar",
+   "Hair Dance"
   ],
   "related": [
    "Khaliji music",
@@ -31,7 +35,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Khaleegy_(dance)",
-   "https://www.bellydancegeek.com/2013/03/the-big-5-khaleegy/"
+   "https://www.bellydancegeek.com/2013/03/the-big-5-khaleegy/",
+   "https://www.wikidata.org/wiki/Q17081998",
+   "https://es.wikipedia.org/wiki/Khaleegy_(danza)"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Khaleegy_(dance)",
   "wikidata_qid": "Q17081998",
@@ -44,6 +50,26 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-24T18:02:12Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Khaleegy, which literally translates to 'gulf' in Arabic, is a pre-Islamic folkloric tradition that remains a central feature of social life in Saudi Arabia, Kuwait, Oman, Bahrain, Qatar, and the United Arab Emirates. The dance is a communal expression of joy, typically performed by young girls and women during weddings and other festive gatherings. It is deeply rooted in the maritime history of the region, with its movements and symbolism reflecting the community's historical relationship with the sea. The dance often begins with a single performer on the floor, who is gradually joined by others to form rows of dancers in close proximity.\n\nHow it is danced involves a specific focus on the upper body, head, and the manipulation of the costume. Unlike many other Middle Eastern dance forms, the hips in Khaleegy remain largely stationary. The primary movement comes from a slow, shuffling footwork that carries the dancer across the floor while the head and hair are tossed rhythmically. The hair is a central element; dancers let their long hair loose and move it in circles, back and forth, or side to side in time with the music. The hands are equally expressive, performing delicate gestures that represent sea creatures such as fish or turtles, or conveying specific emotional states.\n\nMusic and instruments are fundamental to the Khaleegy experience, utilizing rhythms specific to the Arabian Peninsula such as Adani and Nagazy. These rhythms are often accompanied by synchronized hand clapping from both the dancers and the audience. The music itself has deep historical roots, with some elements tracing back over 1,000 years to the Umayyad period. The lyrics of the songs are significant, and a skilled dancer is expected to understand and interpret their meaning through her gestures and expressions, ensuring the performance remains grounded in the song's narrative.\n\nCostume and setting are vital to the visual identity of the dance. The performer wears a two-piece ensemble consisting of a fitted shift dress underneath a long, wide, rectangular tunic known as a thobe. This top layer is traditionally made of sheer, translucent fabric in bright solid tones, allowing the contrasting colors of the under-dress to show through. The thobe is heavily embroidered with beads, shiny threads, and ornaments around the neckline, shoulders, and wrists. Dancers perform barefoot and adorn themselves with large shiny earrings, bracelets, and necklaces, creating a shimmering effect as they move. The thobe itself is used as a prop, held and waved to create undulating patterns that mimic the motion of water.\n\nOccasions and meaning center on celebration and the display of the region's cultural richness. It is a gestural and delicate form that emphasizes femininity and collective happiness. By mimicking the waves and the life within the sea, the dance serves as a living link to the maritime heritage of the Gulf countries. While it has roots in ancient tradition, it has also gained popularity in modern contexts, being adapted by Middle Eastern dance practitioners globally while maintaining its core identity as a celebratory social ritual for women.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Arab_girls_dancing_Khaleegy_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Arab_girls_dancing_Khaleegy_dance.jpg/1280px-Arab_girls_dancing_Khaleegy_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2048,
+    "height": 1367,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Sarah Canbel / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AArab_girls_dancing_Khaleegy_dance.jpg",
+    "description": "Arab girls dancing Khaleegy dance"
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -71,6 +97,218 @@
   "related_slugs": [
    "raqs-sharqi"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Khaleegy is a pre-Islamic folkloric dance with roots in eastern Arabia. The accompanying music has origins tracing back more than 1,000 years to the Islamic period under the Umayyad Caliphate. It has historically served as a social dance for women in the coastal regions of the Persian Gulf.",
+   "how_it_is_danced": "Dancers move in rows in close proximity, using a slow, shuffling step. The hips remain stationary while the head and hair are swayed rhythmically in circles or side-to-side. The hands perform specific gestures representing sea life or emotions, and the wide sleeves of the thobe are lifted and waved to mimic sea waves.",
+   "music_and_instruments": "The dance is set to traditional Arabian Peninsula music, specifically utilizing the Adani and Nagazy rhythms. Hand clapping is a primary percussive accompaniment. The songs contain lyrics that the dancer interprets through her movements.",
+   "costume_and_setting": "The traditional attire is a wide, rectangular thobe made of sheer, brightly colored fabric, heavily embroidered with beads and shiny thread. Underneath, a sturdier shift dress of a contrasting color is worn. Dancers are barefoot and wear prominent jewelry including necklaces and large earrings.",
+   "occasions_and_meaning": "Khaleegy is performed at weddings and social events to express happiness and celebration. Its movements are symbolic of the sea and water, intended to showcase the beauty and richness of the Gulf region's heritage.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "While the dance is shared across Saudi Arabia, Kuwait, Oman, Bahrain, Qatar, and the UAE, many regional variations exist, particularly in the specific embroidery patterns and color combinations of the thobe.",
+   "lineage": "Khaleegy is a subclass of Middle Eastern folk dance. It has recently become popular among broader 'danza árabe' (belly dance) practitioners as a specific stylistic modality."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Slow shuffling step while moving in a row",
+    "Rhythmic hair sway (side to side or circular)",
+    "Thobe undulation (lifting the fabric to mimic waves)",
+    "Hand gestures (mimicking fish or turtles)"
+   ],
+   "rhythm": "2/4 (implied by Khaliji music context) with Adani or Nagazy patterns",
+   "formation": "Rows of dancers in close proximity",
+   "level_notes": "Focus on neck flexibility for hair tosses and wrist fluidity for gestures."
+  },
+  "claims": [
+   {
+    "text": "Khaleegy is a traditional pre-Islamic folkloric dance in eastern Arabia.",
+    "source": "https://en.wikipedia.org/wiki/Khaleegy_(dance)"
+   },
+   {
+    "text": "The dance involves rows of girls moving in a slow, shuffling fashion with swaying hair.",
+    "source": "https://en.wikipedia.org/wiki/Khaleegy_(dance)"
+   },
+   {
+    "text": "The hips remain mostly stationary during the performance.",
+    "source": "https://en.wikipedia.org/wiki/Khaleegy_(dance)"
+   },
+   {
+    "text": "The thobe is moved to create undulating figures resembling sea waves.",
+    "source": "https://en.wikipedia.org/wiki/Khaleegy_(dance)"
+   },
+   {
+    "text": "Hand gestures represent sea creatures like fish or turtles.",
+    "source": "https://en.wikipedia.org/wiki/Khaleegy_(dance)"
+   },
+   {
+    "text": "The dance is performed barefoot in a translucent tunic called a thobe.",
+    "source": "https://es.wikipedia.org/wiki/Khaleegy_(danza)"
+   },
+   {
+    "text": "The music uses Adani and Nagazy rhythms accompanied by hand clapping.",
+    "source": "https://en.wikipedia.org/wiki/Khaleegy_(dance)"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Arab girls dancing Khaleegy dance.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Arab_girls_dancing_Khaleegy_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Arab_girls_dancing_Khaleegy_dance.jpg/1280px-Arab_girls_dancing_Khaleegy_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2048,
+    "height": 1367,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Sarah Canbel",
+    "description": "Arab girls dancing Khaleegy dance",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AArab_girls_dancing_Khaleegy_dance.jpg",
+    "attribution": "Sarah Canbel / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Specific BPM ranges for Adani and Nagazy rhythms are not provided.",
+   "Detailed footwork counts beyond 'shuffling' are not specified."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Adani, Nagazy",
+   "instruments": [
+    "Hand clapping"
+   ],
+   "vocal_style": "Lyric-driven songs with specific meanings for interpretation",
+   "musical_form": "Traditional Arabian Peninsula folk songs",
+   "mood_keywords": [
+    "happy",
+    "celebratory",
+    "feminine",
+    "rhythmical"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The music is characterized by distinct Peninsula rhythms like Adani, heavily punctuated by rhythmic hand clapping and melodic vocals that dictate the dancer's expressive gestures."
+  },
+  "movement_profile": {
+   "posture": "Upright with stationary hips",
+   "footwork": "Slow, shuffling fashion",
+   "arms_and_hands": "Hands make figures representing sea creatures (fish, turtles) or feelings; arms manipulate the thobe fabric",
+   "hips_and_torso": "Hips mainly remain stationary",
+   "formation_and_space": "Rows of young girls in close proximity; often starts with one dancer alone before others join",
+   "partnering": "None; communal row formation",
+   "tempo_feel": "Slow and rhythmic",
+   "signature_moves": [
+    {
+     "name": "Hair Sway",
+     "description": "Moving long hair from side to side, back and forth, or in circles"
+    },
+    {
+     "name": "Wave Undulation",
+     "description": "Moving the thobe fabric to create figures resembling sea waves"
+    }
+   ],
+   "levels_and_jumps": "None; grounded shuffling",
+   "difficulty": "beginner",
+   "what_to_avoid": "Avoid excessive hip movement or modern 'sharqi' style hip isolations"
+  },
+  "episode_brief": {
+   "title_hook": "The Silk Waves of the Gulf",
+   "logline": "Discover how the women of the Arabian Peninsula transform their hair and embroidered robes into a rhythmic tribute to the sea.",
+   "beats": [
+    "A lone dancer enters a brightly lit wedding hall, her sheer thobe shimmering.",
+    "Close-up on the intricate embroidery of the thobe al-nashal.",
+    "The dancer begins the shuffling step as others join her in a row.",
+    "The rhythmic clapping starts, setting the pace for the hair tosses.",
+    "Demonstration of hand gestures representing a swimming turtle.",
+    "The group creates a collective 'wave' motion using their wide sleeves.",
+    "The dance concludes with a communal celebration of the song's lyrics."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "Master the shuffling step and posture",
+     "drills": [
+      "Stationary hip hold while shifting weight",
+      "Slow forward shuffle in a straight line",
+      "Coordinating the shuffle with a basic 2-count clap"
+     ]
+    },
+    {
+     "level": "2",
+     "goal": "Hair and head movement",
+     "drills": [
+      "Side-to-side neck tilts in rhythm",
+      "Controlled circular hair tosses",
+      "Combining hair sways with the shuffling step"
+     ]
+    },
+    {
+     "level": "3",
+     "goal": "Costume manipulation and gestures",
+     "drills": [
+      "Lifting the thobe edges to create wave motions",
+      "Executing the 'fish' and 'turtle' hand gestures",
+      "Interpreting song lyrics through facial expression and gesture"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Translucent silk fabric",
+    "Glittering gold embroidery",
+    "Long, flowing hair in motion",
+    "Bare feet on a polished floor"
+   ],
+   "instructor_persona": "A welcoming elder or experienced wedding dancer who emphasizes grace, femininity, and the storytelling power of the hands.",
+   "music_cue": "A traditional Adani rhythm featuring prominent hand clapping and a clear vocal melody."
+  },
+  "connections": [
+   {
+    "name": "Raqs Sharqi",
+    "relation": "influence",
+    "note": "Khaleegy has become a popular stylistic modality within modern belly dance."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the hair sways and hand gestures while seated, focusing on the upper body and thobe manipulation.",
+    "standing_version": "Maintain the shuffling step but reduce the intensity of hair tosses to protect the neck.",
+    "tempo_and_range": "Slower tempo; smaller range of motion for head tilts.",
+    "counts": "Simple 1-2 counts for hand gestures.",
+    "avoid": [
+     "Rapid circular hair tosses",
+     "Long periods of standing without support"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' game where children mimic different sea creatures using their hands.",
+    "duration_minutes": "10",
+    "counts": "Basic 4-count patterns",
+    "avoid": [
+     "Heavy jewelry that may fall off",
+     "Over-straining the neck during hair tosses"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-24T18:02:12Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -413,6 +651,15 @@
    }
   }
  ],
- "fingerprint": "148e149cb53ece31",
- "updated": "2026-12-23"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/khaleegy.json"
+ },
+ "fingerprint": "bb7d6372d0821feb",
+ "updated": "2026-12-24"
 }

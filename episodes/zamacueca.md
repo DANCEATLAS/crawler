@@ -1,6 +1,6 @@
 # Zamacueca — episode pack
 
-*Status: draft · built 2026-12-23 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-24 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Hold a white handkerchief in the right hand and wave it in open figures above head level.
 NARRATION: Execute single or double turns while maintaining body orientation toward your partner.
-NARRATION: Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count it: 1-2-3 / 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 1-2-3 / 1-2-3-4. The meter is 6/8.
 NARRATION: Rhythm pattern: Syncopated triple/compound meter driven by cajón beat, guitar strumming, and percussive accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,10 +122,10 @@ NARRATION: Step 1: Hold a white handkerchief in the right hand and wave it in op
 NARRATION: Step 2: Execute single or double turns while maintaining body orientation toward your partner.
 NARRATION: Footwork from the sources: Percussive heel-and-toe rhythmic tapping (zapateo) with quick bouncing steps.
 NARRATION: Drill: Practice waving the handkerchief overhead in figure-eight motions.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform percussive ground tapping (zapateo) inspired by Spanish jota footwork.
@@ -133,7 +133,7 @@ NARRATION: Step 4: Incorporate subtle pélvic rhythmic movements while maintaini
 NARRATION: Drill: Walk in circular paths facing a partner without physical contact.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,13 +145,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid physical touching with the partner and direct physical pelvic contact.
+NARRATION: Teachers of this dance warn against: not aligning sharp cajón beats with the right foot
+NARRATION: Teachers of this dance warn against: thinking only women move their hips
+NARRATION: Teachers of this dance warn against: treating handkerchief movement as an arm movement instead of wrist movement
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform overhead handkerchief flourishes and shoulder/torso rotations while seated comfortably. · For children: 'Rooster and Hen Pursuit': Dancers take turns mimicking evasive courtship pathways using handkerchiefs without touching.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform overhead handkerchief flourishes and shoulder/torso rotations while seated comfortably. · For children: 'Rooster and Hen Pursuit': Dancers take turns mimicking evasive courtship pathways using handkerchiefs without touching. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3 / 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -182,7 +185,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 1-2-3 / 1-2-3-4. The meter is 6/8.
 NARRATION: Rhythm pattern: Syncopated triple/compound meter driven by cajón beat, guitar strumming, and percussive accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,10 +196,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Hold a white handkerchief in the right hand and wave it in open figures above head level.
 NARRATION: Step 2: Execute single or double turns while maintaining body orientation toward your partner.
 NARRATION: Drill: Perform rhythmic ground tapping in syncopated 6/8 counts.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform percussive ground tapping (zapateo) inspired by Spanish jota footwork.
@@ -207,7 +210,7 @@ NARRATION: Drill: Combine single turns with continuous handkerchief waving.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -219,13 +222,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid physical touching with the partner and direct physical pelvic contact.
+NARRATION: Teachers of this dance warn against: not aligning sharp cajón beats with the right foot
+NARRATION: Teachers of this dance warn against: thinking only women move their hips
+NARRATION: Teachers of this dance warn against: treating handkerchief movement as an arm movement instead of wrist movement
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform overhead handkerchief flourishes and shoulder/torso rotations while seated comfortably. · For children: 'Rooster and Hen Pursuit': Dancers take turns mimicking evasive courtship pathways using handkerchiefs without touching.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform overhead handkerchief flourishes and shoulder/torso rotations while seated comfortably. · For children: 'Rooster and Hen Pursuit': Dancers take turns mimicking evasive courtship pathways using handkerchiefs without touching. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3 / 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open pair facing each other, navigating circular pathways around one another.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -256,7 +262,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 1-2-3 / 1-2-3-4. The meter is 6/8.
 NARRATION: Rhythm pattern: Syncopated triple/compound meter driven by cajón beat, guitar strumming, and percussive accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -267,10 +273,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Perform percussive ground tapping (zapateo) inspired by Spanish jota footwork.
 NARRATION: Step 2: Incorporate subtle pélvic rhythmic movements while maintaining partner distance.
 NARRATION: Drill: Perform fast turns while maintaining partner eye contact and footwork accents.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Vuelta simple: A complete single turn executed while facing the partner.
@@ -278,7 +284,7 @@ NARRATION: Drill: Transition into the accelerated resbalosa closing section.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -290,13 +296,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid physical touching with the partner and direct physical pelvic contact.
+NARRATION: Teachers of this dance warn against: not aligning sharp cajón beats with the right foot
+NARRATION: Teachers of this dance warn against: thinking only women move their hips
+NARRATION: Teachers of this dance warn against: treating handkerchief movement as an arm movement instead of wrist movement
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform overhead handkerchief flourishes and shoulder/torso rotations while seated comfortably. · For children: 'Rooster and Hen Pursuit': Dancers take turns mimicking evasive courtship pathways using handkerchiefs without touching.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform overhead handkerchief flourishes and shoulder/torso rotations while seated comfortably. · For children: 'Rooster and Hen Pursuit': Dancers take turns mimicking evasive courtship pathways using handkerchiefs without touching. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3 / 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open pair facing each other, navigating circular pathways around one another.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -335,9 +344,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 487 tutorial(s) of the folk-circle family studied · videos studied: 487
-Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; right left right; hop back; un dos; let's go; putar
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3 / 1-2-3-4
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full
+Cues: agudo; derecho en el agudo; un dos tres
+Common mistakes the studied teachers name: not aligning sharp cajón beats with the right foot; thinking only women move their hips; treating handkerchief movement as an arm movement instead of wrist movement
 
 Sources (5): https://en.wikipedia.org/wiki/Zamacueca; https://www.wikidata.org/wiki/Q2738178; https://es.wikipedia.org/wiki/Zamacueca; https://fr.wikipedia.org/wiki/Zamacueca; https://it.wikipedia.org/wiki/Zamacueca

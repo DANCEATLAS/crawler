@@ -1,0 +1,174 @@
+{
+ "slug": "cuban-rumba",
+ "version": 4,
+ "fingerprint": "f530f86ec7b6702c",
+ "asked_at": "2026-12-24T19:53:25Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Cuban_rumba",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Rumba",
+   "kind": "encyclopedia",
+   "chars": 5967
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Rumba",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Rumba_cubana",
+   "kind": "encyclopedia",
+   "chars": 2270
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Afrokubanische_Rumba",
+   "kind": "encyclopedia",
+   "chars": 4989
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Rumba originated in the northern regions of Cuba, mainly in urban Havana and Matanzas, during the late 19th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cuban_rumba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The rumba complex encompasses three traditional forms: yambú, guaguancó, and columbia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cuban_rumba",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Rumba",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Hay tres tipos de rumba: el yambú y la columbia, de Matanzas, y el guaguancó, de La Habana."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Rumba",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Ce genre musical se compose de différentes danses, chacune avec son rythme caractéristique : yambú, columbia et guaguancó."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Rumba is a secular Afro-Cuban genre involving dance, percussion, and song.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cuban_rumba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 2016, UNESCO inscribed Cuban rumba on the Representative List of the Intangible Cultural Heritage of Humanity.",
+   "stands_on": "https://es.wikipedia.org/wiki/Rumba",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Rumba",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le 30 novembre 2016, le Comité intergouvernemental de l'Unesco, réunie en Éthiopie, a décidé d'inclure la rumba cubaine sur la liste représentative du patrimoine culturel immatériel de l'humanité"
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Afrokubanische_Rumba",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Im November 2016 wurde der Rumba in die Liste des immateriellen Kulturerbes als UNESCO-Weltkulturerbe aufgenommen."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The core instruments of any rumba ensemble are the claves and the conga drums.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cuban_rumba",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Afrokubanische_Rumba",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Instrumente: in der Grundbesetzung drei Congas oder Cajones, Claves und ein weiteres schärfer klingendes Perkussionsinstrument"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The guaguancó is characterized by the vacunao, an erotic gesture performed by the man.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Rumba",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 14,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 14,
+  "same": 5,
+  "otherwise": 0,
+  "part": 5,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Rumba",
+   "quote": "Cette danse populaire cubaine est connue depuis le XVIe siècle et s'est développée au XIXe siècle dans les milieux afro-cubains de la capitale, La Havane, et de Matanzas.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Afrokubanische_Rumba",
+   "quote": "Als Komplex aus Tanz, Gesang und Perkussion entstand sie im 19. Jahrhundert in den Schwarzenvierteln der kubanischen Hafenstädte Havanna und Matanzas",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Rumba",
+   "quote": "La rumba cubana, mezcla festiva de baile y música, y todas las prácticas culturales inherentes",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Afrokubanische_Rumba",
+   "quote": "Als Komplex aus Tanz, Gesang und Perkussion entstand sie im 19. Jahrhundert",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Rumba",
+   "quote": "Los principales son tres tambores llamados tumbadoras. La melodía en la rumba cubana la llevan los cantantes. En Cuba se conoce como rumba tanto una familia de ritmos musicales como a un estilo de danza.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Afrokubanische_Rumba",
+   "quote": "Der Tanz gipfelt im „Impfen“ der Frau („vacunao“) mit entsprechenden Hüftbewegungen.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

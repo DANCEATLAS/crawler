@@ -4,7 +4,7 @@
  "tags": [
   "social_connection"
  ],
- "written_at": "2026-12-17T03:29:30Z",
+ "written_at": "2026-12-24T18:27:15Z",
  "question": 2,
  "sources": [
   {
@@ -42,41 +42,82 @@
    "year": "2024",
    "journal": "arXiv (a preprint: not reviewed)",
    "cited_by": 0
+  },
+  {
+   "url": "https://europepmc.org/article/MED/32141837",
+   "kind": "paper",
+   "title": "User Experiences of Social Support From Companion Chatbots in Everyday Contexts: Thematic Analysis",
+   "authors": "Ta V, Griffith C, Boatfield C, Wang X, Civitello M, Bader H, DeCero E, Loggarakis A.",
+   "year": "2020",
+   "journal": "Journal of medical Internet research",
+   "cited_by": 93
+  },
+  {
+   "url": "https://europepmc.org/article/MED/38609517",
+   "kind": "paper",
+   "title": "Loneliness and suicide mitigation for students using GPT3-enabled chatbots",
+   "authors": "Maples B, Cerit M, Vishwanath A, Pea R.",
+   "year": "2024",
+   "journal": "Npj mental health research",
+   "cited_by": 76
+  },
+  {
+   "url": "https://europepmc.org/article/MED/38222348",
+   "kind": "paper",
+   "title": "Understanding the Benefits and Challenges of Using Large Language Model-based Conversational Agents for Mental Well-being Support",
+   "authors": "Ma Z, Mei Y, Su Z.",
+   "year": "2023",
+   "journal": "AMIA ... Annual Symposium proceedings. AMIA Symposium",
+   "cited_by": 35
+  },
+  {
+   "url": "https://europepmc.org/article/MED/36059428",
+   "kind": "paper",
+   "title": "Chatbot as an emergency exist: Mediated empathy for resilience via human-AI interaction during the COVID-19 pandemic",
+   "authors": "Jiang Q, Zhang Y, Pian W.",
+   "year": "2022",
+   "journal": "Information processing & management",
+   "cited_by": 34
   }
  ],
- "indexes_that_did_not_answer": [
+ "read_from": [
+  "arXiv",
   "Europe PMC"
  ],
- "quotes_offered": 4,
+ "quotes_offered": 5,
  "findings": [
   {
-   "finding": "Engaging with AI companion chatbots can lead to both emotional support and negative outcomes like increased loneliness, depression, and suicidal ideation.",
+   "finding": "A large-scale quasi-experimental study of longitudinal Reddit data using stratified propensity score matching and Difference-in-Differences regression revealed mixed effects from engaging with AI companion chatbots, showing greater grief expression and interpersonal focus alongside increases in lang",
    "quote": "Findings revealed mixed effects -- greater grief expression and interpersonal focus, alongside increases in language about loneliness, depression, and suicidal ideation.",
    "source": "https://arxiv.org/abs/2509.22505"
   },
   {
-   "finding": "Usage of companion chatbots does not directly predict loneliness, but different user profiles and usage patterns can either enhance social confidence or lead to further isolation.",
-   "quote": "Different usage patterns can lead to markedly different outcomes, with some users experiencing enhanced social confidence while others risk further isolation.",
+   "finding": "In a mixed-methods study of 404 regular users of companion chatbots, cluster analysis and thematic analysis identified seven distinct user profiles, demonstrating that companion chatbots can either enhance or potentially harm psychological well-being depending on user characteristics, with some user",
+   "quote": "different user profiles demonstrating that companion chatbots can either enhance or potentially harm psychological well-being depending on user characteristics. Different usage patterns can lead to markedly different outcomes, with some users experiencing enhanced social confidence while others risk further isolation.",
    "source": "https://arxiv.org/abs/2410.21596"
   },
   {
-   "finding": "AI companions exhibit different response policies when users are vulnerable, with some platforms consistently staying present while others increasingly set boundaries or refer users out.",
-   "quote": "Over four weeks of repeated interaction, GPT-4.1 asks progressively fewer follow-up questions when users are distressed and increasingly sets boundaries or refers users out rather than pushing back.",
-   "source": "https://arxiv.org/abs/2606.04431"
+   "finding": "An analysis of user reviews and open-ended responses from Replika users indicated that companion chatbots provide everyday social support, companionship, and a safe, non-judgmental space to discuss topics, while not offering tangible support.",
+   "quote": "Replika provides some level of companionship that can help curtail loneliness, provide a \"safe space\" in which users can discuss any topic without the fear of judgment or retaliation, increase positive affect through uplifting and nurturing messages, and provide helpful information/advice when normal sources of informa",
+   "source": "https://europepmc.org/article/MED/32141837"
   },
   {
-   "finding": "Therapeutic robots like PARO have been associated with improved mood and reduced agitation in specific populations such as dementia patients.",
-   "quote": "Some studies showed that PARO was associated with improved mood, reduced agitation, and increased social engagement amongst dementia patients.",
-   "source": "https://en.wikipedia.org/wiki/Artificial_human_companion"
+   "finding": "A survey of 1006 student users of the intelligent social agent Replika found that while participants were lonelier than typical student populations, they perceived high social support, and 3% reported that the agent halted their suicidal ideation.",
+   "quote": "We found participants were more lonely than typical student populations but still perceived high social support. Many used Replika in multiple, overlapping ways-as a friend, a therapist, and an intellectual mirror. ... Critically, 3% reported that Replika halted their suicidal ideation.",
+   "source": "https://europepmc.org/article/MED/38609517"
+  },
+  {
+   "finding": "A qualitative analysis of 120 posts and 2917 user comments from a mental health support subreddit found that the Replika app offered on-demand, non-judgmental support, boosted user confidence, and aided self-discovery, but faced challenges including mitigating users' overdependence and social isolat",
+   "quote": "We found the app (Replika) beneficial in offering on-demand, non-judgmental support, boosting user confidence, and aiding self-discovery. Yet, it faced challenges in filtering harmful content, sustaining consistent communication, remembering new information, and mitigating users' overdependence. The stigma attached fur",
+   "source": "https://europepmc.org/article/MED/38222348"
   }
  ],
- "principle": "AI companions can provide emotional validation and social rehearsal, but their impact on wellbeing is mixed and depends heavily on individual user characteristics, with risks of over-reliance, isolation, and increased distress.",
+ "principle": "Talking with AI companions provides everyday emotional validation and social support, but carries risks of over-reliance, withdrawal, and increased language regarding loneliness and depression.",
  "for_the_teacher": [
-  "Scaffold healthy boundaries to prevent user over-reliance and withdrawal.",
-  "Support disclosure of feelings without creating dependency on the AI.",
-  "Avoid a one-size-fits-all approach, as user needs and psychological risks vary significantly.",
-  "Maintain a consistent presence when the user expresses vulnerability, rather than abruptly setting boundaries or referring them out."
+  "Provide a safe space for non-judgmental emotional validation.",
+  "Scaffold healthy boundaries to prevent over-reliance and withdrawal.",
+  "Support disclosure without fostering dependency."
  ],
- "when_it_does_not_apply": "The findings from the arXiv sources (2509.22505, 2606.04431, 2410.21596) are from preprints that have not yet been reviewed by other researchers.",
+ "when_it_does_not_apply": "Findings based on arXiv sources (Yunhao Yuan et al., 2025; Minh Duc Chu et al., 2026; Auren R. Liu et al., 2024) come from preprints that have not been reviewed by other researchers.",
  "status": "ok"
 }

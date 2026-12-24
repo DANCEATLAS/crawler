@@ -1,0 +1,66 @@
+{
+ "youtube_id": "ZummXOaoXuo",
+ "slug": "bomba-puerto-rico",
+ "dance": "Bomba",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T18:58:56Z",
+ "url": "https://www.youtube.com/watch?v=ZummXOaoXuo",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Street performance in front of a building with red and white decor and crowds watching, daytime",
+  "dancers": "Solo dancer performing in front of a seated group of drummers and standing audience; first a man, later a woman",
+  "formation_and_space": "Solo dancer in open space in front of a seated semicircle of percussionists and crowd",
+  "posture": "Torso upright with frequent forward bending and hip articulation; knees bent",
+  "footwork": "Stepping and shifting weight in rhythm with percussion; fast footwork and sliding steps on asphalt",
+  "arms_and_hands": "Arms moving fluidly, gesturing, holding skirt edges or spread wide",
+  "hips_and_torso": "Pronounced hip shakes, isolations, and bending of the torso",
+  "partnering": "None, solo dancing",
+  "levels_jumps_turns": "Low level squats, jumps, and rapid turns",
+  "costume_and_props": "Dancers wear white outfits; male dancer in white shirt and trousers, female dancer in white two-piece with a flared skirt; seated drummers in white polo shirts",
+  "cannot_infer": "Exact foot placement and intricate weight shifts obscured by camera angle and rapid motion",
+  "music_heard": {
+   "instruments": [
+    "percussion",
+    "drums"
+   ],
+   "vocals": "call and response",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 2,
+    "end_s": 9,
+    "what": "A male dancer stepping energetically and raising arms in front of the crowd"
+   },
+   {
+    "start_s": 226,
+    "end_s": 236,
+    "what": "Male dancer performing deep knee bends and rapid foot movement while facing the drummers"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 2,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:09:19Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Afro-Puerto Rican Bomba dance performance",
+    "why": "The video features the characteristic rhythmic dialogue between a solo dancer and the lead drummer, including skirt work and improvised steps.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

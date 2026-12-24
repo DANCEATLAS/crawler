@@ -903,6 +903,45 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-22"
+  },
+  {
+   "between": [
+    "B4",
+    "W3"
+   ],
+   "kind": "needs",
+   "why": "Cloth, color, and how clothing moves directly define what BDF wears in each world.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-24"
+  },
+  {
+   "between": [
+    "B4",
+    "B1"
+   ],
+   "kind": "needs",
+   "why": "A figure that dances any dance must also have a defined appearance and visual form.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-24"
+  },
+  {
+   "between": [
+    "B9",
+    "O3"
+   ],
+   "kind": "needs",
+   "why": "Drawing the figure forms a major part of the total cost of an hour of BDF.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-24"
   }
  ],
  "questions": [
@@ -1706,6 +1745,42 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-23"
+  },
+  {
+   "line": "B4",
+   "asks": "What determines whether a child sees a friendly animal, a peer, or an abstract guide?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-24"
+  },
+  {
+   "line": "B4",
+   "asks": "How does the figure maintain its recognizable identity when its clothing and proportions change completely between worlds?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-24"
+  },
+  {
+   "line": "M6.2",
+   "asks": "May a maker keep the reference file after the session ends?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-24"
+  },
+  {
+   "line": "M6.2",
+   "asks": "How is a maker's agreement verified before a reference is sent?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-24"
   }
  ],
  "refused": [
@@ -2508,6 +2583,56 @@
     "confirmed": "gemini-3.5-flash-lite"
    },
    "on": "2026-12-23"
+  },
+  {
+   "line": "B4",
+   "what": "A tie: B4 (What BDF looks like: one figure or many, its dress in each world, its form for a) cannot work without C1 (Children and machines that befriend: the law of each place, a parent's tools, th)",
+   "said": "B4 is a design element; C1 is a legal/safety constraint, not a functional dependency.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-24"
+  },
+  {
+   "line": "B9",
+   "what": "A tie: B9 (What drawing the figure costs the device and the bill) cannot work without D1 (The list of devices and what each can do today, kept current)",
+   "said": "D1 is a list of devices, not a functional dependency for B9's cost calculation.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-24"
+  },
+  {
+   "line": "B9",
+   "what": "What is the exact power draw of rendering the figure on mobile glasses?",
+   "said": "This is a technical task/research question, not a structural element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-24"
+  },
+  {
+   "line": "B9",
+   "what": "How does frame complexity scale the cost on low-end hardware?",
+   "said": "This is a technical task/research question, not a structural element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-24"
+  },
+  {
+   "line": "A2",
+   "what": "Dances without existing research records are prioritized by finding available lessons and running automated research enrichment.",
+   "said": "already on the list as A2. This is a task/solution for how to research dances, not a required element.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-24"
   }
  ],
  "nights": [
@@ -4115,6 +4240,122 @@
     "gemini-3.1-flash-lite",
     "gemini-3.5-flash-lite"
    ]
+  },
+  {
+   "day": "2026-12-24",
+   "visited": [
+    {
+     "line": "B4",
+     "how": "gone over",
+     "needed": [
+      "A clear choice of whether BDF appears as one constant figure or changes with every world.",
+      "A defined graphic style for the figure's clothing and form across all supported environments.",
+      "Specific visual adaptations for children so the figure does not look alien or intimidating.",
+      "Rules for how the figure's appearance shifts smoothly when moving between different dance worlds.",
+      "A test to confirm that the chosen visual form sustains a person's willingness to stay.",
+      "Rights and permissions for any proprietary clothing, characters, or cultural dress used on the figure."
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 5
+    },
+    {
+     "line": "B9",
+     "how": "gone over",
+     "needed": [
+      "Compute cost per frame on target hardware",
+      "Power consumption limits of rendering chips",
+      "Memory footprint of the figure's textures",
+      "Network bandwidth cost for remote rendering",
+      "Device thermal limits during continuous rendering",
+      "License cost of rendering software libraries"
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "M6.2",
+     "how": "gone over",
+     "needed": [
+      "The agreements signed with music makers for reference use",
+      "The rules for what a maker may hear",
+      "A clear line between a reference and a lesson",
+      "Records of what makers were given",
+      "The format of the given recording",
+      "The terms of access for each maker"
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 2
+    },
+    {
+     "line": "C7.2",
+     "how": "the checker failed the control",
+     "needed": [
+      "A registry of community-published rules for each dance",
+      "A mechanism to compare new content against these published rules",
+      "A person or group authorized to decide if a reading conflicts",
+      "A definitive list of all dances currently held back",
+      "A standard for what constitutes a valid community publication",
+      "A way to trigger the opening of a dance once cleared"
+     ],
+     "returned": {
+      "children": 3,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 7
+    }
+   ],
+   "documents": [
+    {
+     "document": "PACKAGE_PILOT.md",
+     "part": 1,
+     "of": 1,
+     "how": "read",
+     "depends_on": [
+      "Building five dance packages to the end by hand",
+      "Tracking particles, statements, and verdicts in package files",
+      "Measuring grade progression from repository alone to enrichment",
+      "Handling dances without research records by prioritizing lesson finds",
+      "Adding music and world parts to the built packages",
+      "Testing kalamatianos and te kaimatoa next",
+      "Building the lessons learned into machine pipelines",
+      "Determining who can confirm a dance as grade 4"
+     ],
+     "returned": 2,
+     "offered": 1
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R42",
+     "how": "known"
+    },
+    {
+     "candidate": "R43",
+     "how": "known"
+    }
+   ],
+   "proposed": 19,
+   "confirmed": 7,
+   "refused": 5,
+   "control_failed": 1,
+   "new_lines": 0,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "visited": {
@@ -4168,7 +4409,11 @@
   "X1.13.6": "2026-12-22",
   "X1.13.7": "2026-12-23",
   "X1.13.8": "2026-12-23",
-  "C2": "2026-12-23"
+  "C2": "2026-12-23",
+  "B4": "2026-12-24",
+  "B9": "2026-12-24",
+  "M6.2": "2026-12-24",
+  "C7.2": "2026-12-24"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
@@ -4239,6 +4484,13 @@
    "parts_read": 1,
    "of": 1,
    "on": "2026-12-22",
+   "by": "gemini-3.5-flash-lite"
+  },
+  "PACKAGE_PILOT.md": {
+   "mark": "2c73d0e23d83",
+   "parts_read": 1,
+   "of": 1,
+   "on": "2026-12-24",
    "by": "gemini-3.5-flash-lite"
   }
  },
@@ -4417,20 +4669,35 @@
    "on": "2026-12-22",
    "why": "already covered by V5 which includes styles inside one dance",
    "as": "V5"
+  },
+  "R42": {
+   "verdict": "known",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-24",
+   "why": "The index already includes M2 which governs time, speed, counting, and rhythm.",
+   "as": "M2"
+  },
+  "R43": {
+   "verdict": "known",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-24",
+   "why": "Already covered by line A15 under the library.",
+   "as": "A15"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 230,
-   "refused": 74,
-   "confirmed": 154,
+   "proposed": 242,
+   "refused": 79,
+   "confirmed": 161,
    "thrown_out_by_a_session": 14,
-   "checked": 13
+   "checked": 13,
+   "failed_the_control": 1
   },
   "gemini-3.1-flash-lite": {
-   "checked": 228,
+   "checked": 240,
    "failed_the_control": 1,
-   "proposed": 25,
+   "proposed": 32,
    "refused": 6,
    "confirmed": 7
   }

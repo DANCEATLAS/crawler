@@ -1,0 +1,164 @@
+{
+ "slug": "cumbia-colombia",
+ "version": 4,
+ "fingerprint": "e1943e492da80ef4",
+ "asked_at": "2026-12-24T19:53:40Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Cumbia_(Colombia)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Cumbia",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Cúmbia",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Cumbia",
+   "kind": "encyclopedia",
+   "chars": 6585
+  },
+  {
+   "url": "https://www.descentrada.fahce.unlp.edu.ar/article/view/8440",
+   "kind": "study",
+   "chars": 1221,
+   "index": "doaj",
+   "title": "Encontrar mi propia música: tensiones entre la gestión del cuidado y los espacios de autonomí­a en mujeres de sectores medios y populares"
+  },
+  {
+   "url": "https://dumas.ccsd.cnrs.fr/dumas-05265582v1",
+   "kind": "study",
+   "chars": 942,
+   "index": "hal",
+   "title": "Música, oralidad y comunicación no verbal : huellas de africanía en la estructura narrativa de <i>Changó, el gran putas</i> / Music, orality and non-verbal communication : traces of Africanity in the "
+  },
+  {
+   "url": "https://doi.org/10.5070/D86355327",
+   "kind": "study",
+   "chars": 743,
+   "index": "doaj",
+   "title": "Danzón-Cumbia: Audible Legacies of Cuban Music in Panamanian Popular Music"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.conctc.2025.101436",
+   "kind": "study",
+   "chars": 1927,
+   "index": "doaj",
+   "title": "C.E.R.E.B.R.O.: A home-based physical activity study for older Latino adults"
+  },
+  {
+   "url": "https://doi.org/10.12801/1947-5403.2018.10.01.11",
+   "kind": "study",
+   "chars": 838,
+   "index": "doaj",
+   "title": "Saborítmico: A Report From the Dance Floor in Mexico"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Cumbia is the most representative dance of Colombia's coastal region, performed in non-touching couples displaying courtship.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Admiral José Prudencio Padilla documented cumbiambas during the St. John Baptist festival at Arjona in June 1821.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1879, writer José María Samper described eight couples dancing around a central bonfire along the Magdalena River.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Cumbia incorporates cultural elements from Indigenous, African, and Spanish traditions.",
+   "stands_on": "https://es.wikipedia.org/wiki/Cumbia_(Colombia)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The first official cumbia ensemble, Cumbia Soledeña, was formed in 1877.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Cumbia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Cumbia music typically operates in 4/4 meter within a moderate tempo range of 80 to 110 bpm.",
+   "stands_on": "https://de.wikipedia.org/wiki/Cumbia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Cumbia is a living traditional dance genre from Colombia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 2,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
+   "quote": "Diversos estudios han registrado el origen de la cumbia en el encuentro entre las etnias indígenas, afrodescendientes y europeas en el proceso de colonización del continente americano.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Cumbia_(Colombia)",
+   "quote": "Es una forma muy tradicional y antigua que posee elementos de tres vertientes culturales: la caña de millo y las dos faitas, propias de la tradición indígena, los tambores cónicos de una sola o dos membranas, el guache y las maracas, y la f",
+   "why": "no"
+  },
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
+   "quote": "In his work Lecturas locales (Local Readings) (1953), the barranquillero historian Miguel Goenaga barranquillero describes the cumbia and its cumbiamba circles in Barranquilla around 1888",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 10,
+  "hal": 1,
+  "eric": 0
+ }
+}

@@ -1,6 +1,6 @@
 # Beguine — episode pack
 
-*Status: draft · built 2026-12-23 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-24 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; teaching steps written out; what to avoid / common mistakes
 
@@ -106,7 +106,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -170,7 +170,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -234,7 +234,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -299,9 +299,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 42 tutorial(s) of the latin-caribbean family studied · videos studied: 42
+Source: 46 tutorial(s) of the latin-caribbean family studied · videos studied: 46
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 2
-Cues: let it go; open lunge; simple turn; illusion; keep the connection with the foot; transfer the weight; lead with upper body; left right left; right left right; shift your weight; hands above the waist; one two three tap five six seven tap
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 3
+Cues: side close side; open out; keep your body up; let it go; open lunge; simple turn; illusion; keep the connection with the foot; transfer the weight; lead with upper body; left right left; right left right
 
 Sources (6): https://en.wikipedia.org/wiki/Beguine_(dance); https://www.wikidata.org/wiki/Q17080629; https://it.wikipedia.org/wiki/Beguine; https://es.wikipedia.org/wiki/Beguine; https://de.wikipedia.org/wiki/Beguine; https://archive.org/details/GAT_1987031701

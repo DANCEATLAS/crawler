@@ -117,7 +117,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-22T19:08:14Z",
+  "asked_at": "2026-12-24T18:42:05Z",
   "window": {
    "start_s": 0,
    "end_s": 480,
@@ -125,6 +125,15 @@
   },
   "human_verified": false,
   "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a choreography class where the teacher performs the dance with students rather than breaking it down step by step with counts.",
+    "model": "gemini-3.5-flash-lite"
+   },
    {
     "teaches_steps": true,
     "counts_aloud": true,
@@ -134,92 +143,58 @@
       "t": "0:04",
       "name": "Squat and jump",
       "counts": "1-2-3-4",
-      "feet": "Feet together, squat down and jump up",
-      "body": "Arms swing down and up with the movement"
+      "feet": "Feet together, squat down, then jump and land on one foot",
+      "body": "Arms swing down and up, torso leans forward"
      },
      {
-      "t": "0:09",
-      "name": "Side hop",
+      "t": "0:17",
+      "name": "Side-to-side hop",
       "counts": "1-2-3-4",
-      "feet": "Hop on one foot while the other kicks out to the side",
+      "feet": "Hop on one foot while extending the other leg to the side",
       "body": "Arms swing side to side"
-     },
-     {
-      "t": "0:16",
-      "name": "Low squat hop",
-      "counts": "1-2-3-4",
-      "feet": "Deep squat with small hops",
-      "body": "Arms swing low"
-     },
-     {
-      "t": "0:25",
-      "name": "Side-to-side step",
-      "counts": "1-2-3-4",
-      "feet": "Step side to side with a slight bend",
-      "body": "Arms swing side to side"
-     },
-     {
-      "t": "0:36",
-      "name": "High knee hop",
-      "counts": "1-2-3-4",
-      "feet": "Hop on one foot while lifting the other knee high",
-      "body": "Arms swing with the movement"
      },
      {
       "t": "0:48",
-      "name": "Backwards squat",
+      "name": "Hip sway",
       "counts": "1-2-3-4",
-      "feet": "Squat while facing away",
-      "body": "Arms swing behind"
+      "feet": "Feet planted, knees bent",
+      "body": "Hips sway side to side, arms hold props at waist level"
      },
      {
       "t": "1:04",
-      "name": "Backwards squat variation",
+      "name": "Back-facing hip sway",
       "counts": "1-2-3-4",
-      "feet": "Squat while facing away with a slight turn",
-      "body": "Arms swing behind"
+      "feet": "Feet planted, knees bent",
+      "body": "Facing away, hips sway side to side"
      },
      {
       "t": "1:15",
-      "name": "Squat and jump",
+      "name": "Low squat pulse",
       "counts": "1-2-3-4",
-      "feet": "Feet together, squat down and jump up",
-      "body": "Arms swing down and up"
-     },
-     {
-      "t": "1:29",
-      "name": "Side hop",
-      "counts": "1-2-3-4",
-      "feet": "Hop on one foot while the other kicks out to the side",
-      "body": "Arms swing side to side"
+      "feet": "Feet wide, deep squat",
+      "body": "Torso upright, arms move in small circles"
      },
      {
       "t": "1:45",
-      "name": "Low squat hop",
+      "name": "Jump and kick",
       "counts": "1-2-3-4",
-      "feet": "Deep squat with small hops",
-      "body": "Arms swing low"
+      "feet": "Jump and kick one leg forward",
+      "body": "Arms swing overhead"
      },
      {
       "t": "2:00",
-      "name": "High knee hop",
+      "name": "Leg extension hop",
       "counts": "1-2-3-4",
-      "feet": "Hop on one foot while lifting the other knee high",
-      "body": "Arms swing with the movement"
-     },
-     {
-      "t": "2:15",
-      "name": "Side-to-side step",
-      "counts": "1-2-3-4",
-      "feet": "Step side to side with a slight bend",
-      "body": "Arms swing side to side"
+      "feet": "Hop on one foot, extend the other leg forward",
+      "body": "Arms swing forward and back"
      }
     ],
-    "pattern": "The dance consists of a sequence of squatting, hopping, and side-stepping movements that repeat in a cycle.",
-    "cannot_tell": "The exact speed of the music and the specific names of the steps in the original language.",
+    "pattern": "The dance consists of a series of rhythmic jumps, squats, and hip sways that repeat in a sequence.",
+    "cannot_tell": "The exact tempo of the music is not provided, and the specific names of the steps are not given by the teacher.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "differ",
+  "likeness": 0.0
  }
 }

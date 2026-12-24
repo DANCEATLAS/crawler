@@ -240,24 +240,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 8,
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -271,8 +259,69 @@
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "wENXN_g4mtM",
+   "url": "https://www.youtube.com/watch?v=wENXN_g4mtM",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "outdoor public space, likely a street or parking lot, with a crowd of spectators seated on the ground and standing in the background",
+    "dancers": "multiple, mixed gender and age, including children and adults; solo and small group performances",
+    "formation_and_space": "informal, with dancers moving in the open space in front of the audience",
+    "posture": "torso is generally upright, with knees bent and weight shifted to facilitate hip movement",
+    "footwork": "rhythmic, repetitive stepping, often involving small hops or shifts in weight to drive the hip movement; precise footwork is difficult to discern due to camera movement and low resolution",
+    "arms_and_hands": "arms are often held out to the sides or used for balance, sometimes moving in coordination with the hip shaking",
+    "hips_and_torso": "the defining movement is a rapid, vigorous shaking of the hips, which causes the skirt to swing rhythmically",
+    "partnering": "none; dancers perform individually or in loose groups",
+    "levels_jumps_turns": "occasional small jumps and shifts in level, but the focus is on the hip movement",
+    "costume_and_props": "dancers wear traditional-style skirts (xibelani) made of many layers of fabric or yarn, which accentuate the hip movement; some wear hats or headbands",
+    "cannot_infer": "the exact nature of the footwork and weight transfer is difficult to determine due to the camera's movement and the low resolution of the video",
+    "music_heard": {
+     "instruments": [
+      "electronic percussion",
+      "synthesizer"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "a dancer shakes her hips vigorously, causing the xibelani skirt to swing in a wide arc"
+     },
+     {
+      "start_s": 10,
+      "end_s": 15,
+      "what": "a dancer bends forward slightly while continuing to shake her hips"
+     },
+     {
+      "start_s": 45,
+      "end_s": 50,
+      "what": "a young boy mimics the hip-shaking movement of the adult dancers"
+     },
+     {
+      "start_s": 125,
+      "end_s": 130,
+      "what": "a young girl performs the hip-shaking movement while moving across the space"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -282,6 +331,6 @@
   "polished": false,
   "file": "episodes/xibelani-south-africa.json"
  },
- "fingerprint": "5e265c2ea34bfd63",
- "updated": "2026-12-23"
+ "fingerprint": "6736697405311ac2",
+ "updated": "2026-12-24"
 }

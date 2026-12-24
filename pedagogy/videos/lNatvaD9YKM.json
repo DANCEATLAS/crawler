@@ -224,5 +224,129 @@
   ],
   "distinctive_method": "The teachers use a 'couple' terminology to explain the dance structure, which is helpful for understanding the roles and movements in a group setting."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-24T18:42:38Z",
+  "window": {
+   "start_s": 23,
+   "end_s": 503,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "2:25",
+      "name": "Balance",
+      "counts": "",
+      "feet": "take a step forward and then a step back into place",
+      "body": "take two hands and join them"
+     }
+    ],
+    "pattern": "Basic contra dance moves are combined into a sequence of partner and group figures.",
+    "cannot_tell": "feet out of frame",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:52",
+      "name": "Do-Si-Do",
+      "counts": "",
+      "feet": "walking in a circle around partner",
+      "body": "facing the same wall throughout"
+     },
+     {
+      "t": "1:30",
+      "name": "See-Saw",
+      "counts": "",
+      "feet": "walking in a circle around partner",
+      "body": "facing the same wall throughout, counter-clockwise"
+     },
+     {
+      "t": "1:50",
+      "name": "Allemande Right",
+      "counts": "",
+      "feet": "walking in a circle",
+      "body": "holding right hands with partner, one full turn"
+     },
+     {
+      "t": "2:03",
+      "name": "Allemande Left",
+      "counts": "",
+      "feet": "walking in a circle",
+      "body": "holding left hands with partner, one full turn"
+     },
+     {
+      "t": "2:20",
+      "name": "Balance",
+      "counts": "",
+      "feet": "step forward and back",
+      "body": "holding both hands with partner"
+     },
+     {
+      "t": "2:41",
+      "name": "Swing",
+      "counts": "",
+      "feet": "walking forward in a circle",
+      "body": "holding partner in a closed position, right hand on partner's left shoulder blade, left hand on partner's right shoulder"
+     },
+     {
+      "t": "4:03",
+      "name": "Gypsy",
+      "counts": "",
+      "feet": "walking in a circle around partner",
+      "body": "staring into partner's eyes"
+     },
+     {
+      "t": "4:30",
+      "name": "Promenade",
+      "counts": "",
+      "feet": "walking forward",
+      "body": "holding left hands, right hand on partner's shoulder"
+     },
+     {
+      "t": "7:41",
+      "name": "Circle Left",
+      "counts": "",
+      "feet": "walking in a circle",
+      "body": "holding hands in a group of four, palms facing up for men, down for women"
+     },
+     {
+      "t": "7:51",
+      "name": "Circle Right",
+      "counts": "",
+      "feet": "walking in a circle",
+      "body": "holding hands in a group of four, palms facing up for men, down for women"
+     }
+    ],
+    "pattern": "The steps are basic moves in a contra dance, often combined in a sequence.",
+    "cannot_tell": "The speed of the steps and the music are not provided.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ },
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:06:30Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Instructional video teaching basic figures used in Contra dancing.",
+    "why": "The video teaches standard Contra dance figures like the Do-Si-Do, Allemande, and Swing, which are fundamental components of the described social folk dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

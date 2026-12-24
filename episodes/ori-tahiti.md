@@ -1,6 +1,6 @@
 # Ori Tahiti — episode pack
 
-*Status: draft · built 2026-12-23 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-24 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); two or more connections
 

@@ -810,7 +810,7 @@
   "challengers": []
  },
  "tambourin": {
-  "status": "crowd_wisdom_confident",
+  "status": "qc_failed_pending_recrawl",
   "hero_video_youtube_id": "gRvpNR5vU1s",
   "title": "VCFGM | Tambourine Steps",
   "channel": "vcfgm.church",
@@ -830,7 +830,9 @@
    "プロヴァンス太鼓"
   ],
   "tried_at": "2026-12-24",
-  "rule": 2
+  "rule": 2,
+  "qc_at": "2026-12-24T18:22:20Z",
+  "failed_hero": "gRvpNR5vU1s"
  },
  "cabbage-patch": {
   "status": "crowd_wisdom_confident",
@@ -6235,7 +6237,7 @@
   ]
  },
  "zella": {
-  "status": "crowd_wisdom_small",
+  "status": "qc_failed_pending_recrawl",
   "hero_video_youtube_id": "Wb2RG8ym9b8",
   "title": "Zella Day - Hypnotic | Coreografia por Lili Bravo #danceeffect",
   "channel": "Dance Effect",
@@ -6251,7 +6253,9 @@
   ],
   "challengers": [],
   "tried_at": "2026-12-24",
-  "rule": 2
+  "rule": 2,
+  "qc_at": "2026-12-24T18:25:33Z",
+  "failed_hero": "Wb2RG8ym9b8"
  },
  "mayi": {
   "status": "crowd_wisdom_confident",
@@ -8929,7 +8933,7 @@
   ]
  },
  "estampie-france": {
-  "status": "crowd_wisdom_small",
+  "status": "qc_failed_pending_recrawl",
   "hero_video_youtube_id": "0BXstP5v6mU",
   "title": "Antaragni 14, Estampie Performance 3",
   "channel": "Antaragni, IIT Kanpur",
@@ -8952,7 +8956,9 @@
    "Эстампи"
   ],
   "tried_at": "2026-12-24",
-  "rule": 2
+  "rule": 2,
+  "qc_at": "2026-12-24T18:22:24Z",
+  "failed_hero": "0BXstP5v6mU"
  },
  "fa-ataupati-samoa": {
   "status": "crowd_wisdom_confident",
@@ -9286,7 +9292,7 @@
   ]
  },
  "habanera": {
-  "status": "crowd_wisdom_confident",
+  "status": "qc_failed_pending_recrawl",
   "hero_video_youtube_id": "xkjwgWfhO4Y",
   "title": "Habanera Botoleña",
   "channel": "EJP TV",
@@ -9307,7 +9313,9 @@
    "콘트라단사"
   ],
   "tried_at": "2026-12-24",
-  "rule": 2
+  "rule": 2,
+  "qc_at": "2026-12-24T18:22:28Z",
+  "failed_hero": "xkjwgWfhO4Y"
  },
  "haka": {
   "status": "crowd_wisdom_confident",
@@ -9416,22 +9424,15 @@
   ]
  },
  "hora-romania": {
-  "status": "crowd_wisdom_weak",
-  "hero_video_youtube_id": "dU3YgNln8ho",
-  "title": "5 Iconic Jewish Dances From Around The World",
-  "channel": "Unpacked",
+  "status": "qc_replaced",
+  "hero_video_youtube_id": "27jABq105j4",
+  "title": "Romanian traditional dance (Hora din Moldova)-1",
+  "channel": "Marian Gorban - Tour Guide",
   "crowd_score": 10046,
   "video_stack": [
    {
-    "youtube_id": "dU3YgNln8ho",
-    "role": "hero",
-    "title": "5 Iconic Jewish Dances From Around The World",
-    "channel": "Unpacked",
-    "hd": true
-   },
-   {
     "youtube_id": "27jABq105j4",
-    "role": "rendition",
+    "role": "hero",
     "title": "Romanian traditional dance (Hora din Moldova)-1",
     "channel": "Marian Gorban - Tour Guide",
     "hd": true
@@ -9441,7 +9442,8 @@
    "27jABq105j4"
   ],
   "tried_at": "2026-12-24",
-  "rule": 2
+  "rule": 2,
+  "qc_at": "2026-12-24T18:22:41Z"
  },
  "hornpipe-britain": {
   "status": "crowd_wisdom_confident",
@@ -9593,27 +9595,12 @@
   ]
  },
  "jenkka": {
-  "status": "qc_replaced",
-  "hero_video_youtube_id": "5SsYz5wZs-E",
+  "status": "qc_failed_pending_recrawl",
+  "hero_video_youtube_id": null,
   "title": "Letkis Jenka Dance 🇫🇮🇸🇪 #finland #swedish #danceshorts",
   "channel": "Beach Adventures with Kris ESC",
   "crowd_score": 820,
-  "video_stack": [
-   {
-    "youtube_id": "5SsYz5wZs-E",
-    "role": "hero",
-    "title": "Letkis Jenka Dance 🇫🇮🇸🇪 #finland #swedish #danceshorts",
-    "channel": "Beach Adventures with Kris ESC",
-    "hd": true
-   },
-   {
-    "youtube_id": "Vpyz61pwmhI",
-    "role": "rendition",
-    "title": "Flamingo letkajenkka",
-    "channel": "Natalia Bayir",
-    "hd": true
-   }
-  ],
+  "video_stack": [],
   "challengers": [
    "5SsYz5wZs-E",
    "Vpyz61pwmhI"
@@ -9626,7 +9613,8 @@
   ],
   "tried_at": "2026-12-23",
   "rule": 2,
-  "qc_at": "2026-12-23T18:05:05Z"
+  "qc_at": "2026-12-24T19:08:58Z",
+  "failed_hero": "5SsYz5wZs-E"
  },
  "jhumar-pakistan": {
   "status": "crowd_wisdom_confident",
@@ -10128,7 +10116,7 @@
   ]
  },
  "kuduro-angola": {
-  "status": "crowd_wisdom_confident",
+  "status": "qc_failed_pending_recrawl",
   "hero_video_youtube_id": "HYhaQ5MGRZY",
   "title": "Kuduro avec L'EVAZION ! FLASHMOB 2022",
   "channel": "L'Effet des Faits",
@@ -10175,7 +10163,9 @@
    "Кудуро"
   ],
   "tried_at": "2026-12-24",
-  "rule": 2
+  "rule": 2,
+  "qc_at": "2026-12-24T18:23:00Z",
+  "failed_hero": "HYhaQ5MGRZY"
  },
  "kumi-odori-japan": {
   "status": "crowd_wisdom_confident",
@@ -10969,15 +10959,18 @@
   "video_stack": []
  },
  "ngoma-tanzania": {
-  "status": "crowd_wisdom_confident",
-  "hero_video_youtube_id": "e-HKfb9M6Us",
+  "status": "qc_failed_pending_recrawl",
+  "hero_video_youtube_id": null,
   "title": "Oliver Ngoma - Adia Congolese Wedding Dance",
   "channel": "Sondasi Luundo",
   "crowd_score": 20784,
   "challengers": [
    "sfJl7uhgvf0",
    "z5Z3gJ6Gb78"
-  ]
+  ],
+  "qc_at": "2026-12-24T19:09:37Z",
+  "failed_hero": "e-HKfb9M6Us",
+  "video_stack": []
  },
  "nihon-buyo-japan": {
   "status": "crowd_wisdom_confident",
@@ -11556,7 +11549,7 @@
   ]
  },
  "sanam-uyghur": {
-  "status": "crowd_wisdom_confident",
+  "status": "qc_failed_pending_recrawl",
   "hero_video_youtube_id": "ZzU8on4_xwY",
   "title": "Tujhe Dekha Toh Yeh Jaana Sanam song 💗 kotha AV love song 🥰..",
   "channel": "Faruk cr",
@@ -11594,7 +11587,9 @@
    "Sainaimu"
   ],
   "tried_at": "2026-12-24",
-  "rule": 2
+  "rule": 2,
+  "qc_at": "2026-12-24T18:23:11Z",
+  "failed_hero": "ZzU8on4_xwY"
  },
  "sande-sowei-sierra-leone": {
   "status": "crowd_wisdom_confident",
@@ -34680,7 +34675,7 @@
   "rule": 2
  },
  "saang": {
-  "status": "crowd_wisdom_confident",
+  "status": "qc_failed_pending_recrawl",
   "hero_video_youtube_id": "Gf-s89L3CAA",
   "title": "Nagada Sang Dhol | Ramleela | Intermediate Level Fitness Dance | Akshay Jain Choreography | DGM",
   "channel": "AJ DanceFit ",
@@ -34713,7 +34708,9 @@
    "ਸਾਂਗ"
   ],
   "tried_at": "2026-12-24",
-  "rule": 2
+  "rule": 2,
+  "qc_at": "2026-12-24T18:25:20Z",
+  "failed_hero": "Gf-s89L3CAA"
  },
  "tippani": {
   "status": "qc_replaced",

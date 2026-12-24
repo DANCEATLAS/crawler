@@ -1,13 +1,127 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Overly complex pelvic isolations",
+          "Long strain on lower back joints"
+        ],
+        "counts": "Simple 1-2-3-4 count matching shoulder lifts and waist turns.",
+        "duration_minutes": "15",
+        "game_version": "Mopacho Freeze Game: Kids execute X-feet and shoulder lifts to the music, freezing when the track pauses."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid spine twisting",
+          "Extreme waist hyper-extension",
+          "Tight foot crossing"
+        ],
+        "counts": "4-count shoulder lift and waist rotation sequence.",
+        "seated_version": "Perform shoulder lifts and back-and-forth hand movements while seated in a chair, executing gentle pelvic tilts.",
+        "standing_version": "Perform shoulder lifts and front-to-back hand motions with wide parallel feet for stability instead of crossed X feet.",
+        "tempo_and_range": "Reduce tempo by 20% and keep waist rotations small and gentle."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Establish the initial 'Pieds en X' stance and body balance.",
+          "source": "https://fr.wikipedia.org/wiki/Mopacho"
+        },
+        {
+          "description": "Execute waist and lower back circular rotations ('rotation du rein').",
+          "source": "https://fr.wikipedia.org/wiki/Mopacho"
+        },
+        {
+          "description": "Synchronize upward shoulder elevation with front-to-back movement of hands and feet.",
+          "source": "https://fr.wikipedia.org/wiki/Mopacho"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands moving rhythmically back and forth in sync with foot motion and shoulder elevation.",
+      "difficulty": "intermediate",
+      "footwork": "Feet positioned in an X-shaped formation, shifting weight as feet move forward and backward in rhythm.",
+      "formation_and_space": "Flexible urban solo or group formation; static spot position or moving along short back-and-forth linear vectors.",
+      "hips_and_torso": "Continuous pelvic and lower back rotations ('rotation du rein') coupled with vertical shoulder lifts.",
+      "levels_and_jumps": "Grounded stance with subtle level shifts through knees; minimal high jumps.",
+      "partnering": "Non-contact solo or group unison performance.",
+      "posture": "Upright yet flexible spine with lifted shoulders and loose pelvic joints allowing full rotational motion.",
+      "signature_moves": [
+        {
+          "description": "Crossed or angled foot position creating the base stance for weight shifts.",
+          "name": "Pieds en X"
+        },
+        {
+          "description": "Fluid circular pelvic and lower-back rotation driving the central torso.",
+          "name": "Rotation du rein"
+        },
+        {
+          "description": "Rhythmic shoulder lift maintained during torso rotation.",
+          "name": "Épaules soulevées"
+        }
+      ],
+      "tempo_feel": "Bouncy, highly articulated full-body isolation.",
+      "what_to_avoid": "Avoid stiff lower back tension; do not isolate arms without engaging hips and shoulders."
+    },
+    "music_profile": {
+      "instruments": [
+        "electric guitar",
+        "bass guitar",
+        "drum kit",
+        "synthesizers",
+        "vocal chants"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "exuberant",
+        "energetic",
+        "festive",
+        "rhythmic",
+        "celebratory"
+      ],
+      "musical_form": "Intro melodic hook followed by driving rhythmic dance breakdown sections (seben).",
+      "reference_recordings": [
+        {
+          "artist": "Roga-Roga",
+          "title": "Bokoko"
+        },
+        {
+          "artist": "Afara Tsena",
+          "title": "Afro Mbokalisation"
+        },
+        {
+          "artist": "Extra Musica Nouvel Horizon & Dj Kedjevara",
+          "title": "Tia Lokolo"
+        },
+        {
+          "artist": "Tidiane Mario",
+          "title": "Give Freedom"
+        }
+      ],
+      "rhythm_pattern": "Syncopated Congolese rumba-subgenre beat driven by electric guitar leads, snare snaps, heavy kick drum, and percussive vocal chants.",
+      "sound_description": "Bright, interlocking clean electric guitar lines layered over fast, driving snare-and-kick dance beats, amplified by enthusiastic vocal hypemen calls that urge continuous body motion.",
+      "tempo_bpm": "115-130 BPM",
+      "vocal_style": "Energetic lead vocals with call-and-response group shouting and hypeman animateurs."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Place feet crossed or angled in an X stance.",
+        "Elevate shoulders upward in a sustained lift.",
+        "Initiate circular waist and lower back rotations.",
+        "Drive hands and feet rhythmically back and forth in sync with waist rotation."
+      ],
+      "formation": "Solo, informal street cipher, or line formation facing an audience/camera.",
+      "level_notes": "Beginners focus first on isolating waist rotations while keeping the feet in X stance, before layering shoulder lifts and hand arm movements.",
+      "rhythm": "Up-tempo urban Congolese pop and Afrobeats rhythm, typically structured in 4/4 meter with prominent percussion accents."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "a3d819ba5d17c7244bc39c78800355a0e8524658c79d7db69ea4b844b7630641",
+  "fingerprint": "3a2227c7e9b1111e2d17537bf166b5438674f9eb12c7b4a0dd8ec56d29cb178f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +129,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, social_formats, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +144,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the precise frame-by-frame footwork transitions between the 'X' foot placement and the forward-backward leg movements? Evidence needed: High-definition video recordings of the 2023 Mopacho Challenge National final."
     ]
   },
   "id": "atlas:mopacho",
@@ -44,8 +156,18 @@
   ],
   "music_options": [],
   "name": "Mopacho",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "a0376cc0ed6f6d9f",
+      "next_evidence": "High-definition video recordings of the 2023 Mopacho Challenge National final.",
+      "question": "What are the precise frame-by-frame footwork transitions between the 'X' foot placement and the forward-backward leg movements?",
+      "source": "https://fr.wikipedia.org/wiki/Mopacho",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to build precise computer vision motion-tracking models for interactive lesson feedback."
+    }
+  ],
+  "research_file": "research_results/mopacho.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,8 +178,8 @@
   },
   "slug": "mopacho",
   "sources": [
-    "https://en.wikipedia.org/wiki/Mopacho",
-    "https://afrocritik.com/music-and-dance-trends-francophone-africa-2024/"
+    "https://www.wikidata.org/wiki/Q118950878",
+    "https://fr.wikipedia.org/wiki/Mopacho"
   ],
   "state": "researching",
   "video_evidence": [

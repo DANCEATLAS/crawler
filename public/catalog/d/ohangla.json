@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "ohangla",
  "name": "Ohangla",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "KE"
@@ -12,11 +12,13 @@
   "name": "Ohangla",
   "country": "Kenya",
   "country_code": "KE",
+  "flag_emoji": "🇰🇪",
   "region": "Western Kenya (Luo)",
+  "family": "african-diaspora",
   "era": "Traditional; modern popular form since late 20th century",
-  "tagline": "Fast, drum-driven Luo dance and popular music",
-  "profile": "Ohangla is a traditional dance and musical style of the Luo community of western Kenya, built around a set of more than eight drums played with sticks plus a shoulder-slung cylindrical drum, often accompanied by a flute, nyatiti or orutu (Wikipedia). Historically performed at weddings and at funeral ceremonies (part of Tero Buru), it featured very fast tempos and frank lyrics; local elders banned it in the early 1980s as adult-only. It has since been revitalised into a hugely popular modern genre.",
-  "insight": "Modern Ohangla now cuts across age groups and ethnic lines - performers such as Tony Nyadundo and Prince Indah have made it a fixture at weddings, festivals and political rallies far beyond the Luo community (Wikipedia).",
+  "tagline": "Fast, percussive Luo dance driven by polyrhythmic drums and rapid hip movement",
+  "profile": "Ohangla is a high-energy traditional dance and musical genre originating among the Luo people of western Kenya. Named after its central drum, the music employs a set of more than eight stick-beaten drums alongside a cylindrical, shoulder-slung drum, layered with orutu, nyatiti, flute, or modern accordion and harmonica. Danced with vigorous, rapid hip gyrations and provocative movements, it historically featured explicit lyrics reserved strictly for mature adults. Traditionally performed at funerals during Tero Buru rites, twin births, and beer parties, modern Ohangla has expanded across Kenya into popular clubs, weddings, and political campaign rallies.",
+  "insight": "In the early 1980s, Chief Peter Osowo banned Ohangla in West Alego after an Ohangla musician eloped with one of his wives, decrying its adult lyrics and suggestive hip gyrations.",
   "aliases": [
    "Ohangla dance",
    "Luo Ohangla",
@@ -31,7 +33,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Ohangla",
-   "https://www.danceus.org/style/ohangla-dance-in-kenya/"
+   "https://www.danceus.org/style/ohangla-dance-in-kenya/",
+   "https://www.wikidata.org/wiki/Q3349878",
+   "https://fr.wikipedia.org/wiki/Ohangla"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ohangla",
   "wikidata_qid": "Q3349878",
@@ -39,10 +43,17 @@
   "hero_video_youtube_id": "Galyl5uDWOw",
   "lat": -0.0917,
   "lng": 34.768,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.55,
+  "last_researched_at": "2026-12-24T17:36:09Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Ohangla originated as an expressive traditional dance and musical form belonging to the Luo community in western Kenya, taking its name directly from the drum that anchors its percussion. In its earliest practice, Ohangla occupied an adult ceremonial space, defined by frank, risqué lyricism and an intense, driving tempo. Performances brought together complex drum batteries and string instruments, accompanying rituals where dancers engaged in vigorous hip rotations and suggestive physical expression. Because of its explicit messages, traditional society strictly restricted the music from younger listeners. An old Dholuo adage declared 'Ohangla ok budhgo miaha', advising that Ohangla was never suitable for entertaining a bride, and elders maintained strict boundaries around where and to whom it could be presented.\n\nThroughout its history, Ohangla's reputation for unrestrained revelry and explicit themes created friction with colonial and post-colonial authorities. During the early 1980s, local administrators sought to curtail its spread. In one celebrated confrontation in the Alego/Usonga area of Siaya District, Chief Peter Osowo of West Alego prohibited Ohangla performances entirely after his wife eloped with a local performer. Despite official resistance and bans targeting adult-only beer parties fueled by changaa, the music remained an indispensable element of community ritual life, particularly in events honoring family line and transitions.\n\nMovement in Ohangla is defined by rapid, energetic twisting and gyrating of the hips and torso, executed to urgent, syncopated rhythms. Dancers articulate fast pulses with their pelvis while maintaining ground-oriented stability. In ritual contexts such as Tero Buru, female dancers cover their bodies in ashes from a campfire and perform expressive movements intended to drive malevolent spirits out of the homestead, moving from village pathways directly into the house of the deceased. During these rites, warrior imagery intermingles with dance, as men ride bulls while brandishing spears to enact the defense of the community against symbolic adversaries.\n\nThe music rests on an intricate rhythmic architecture. The ensemble comprises more than eight individual drums played with sticks, joined by a distinct cylindrical, shoulder-slung drum. Traditional instrumentation also includes the one-stringed orutu fiddle, the eight-stringed nyatiti lyre, traditional flutes, the oporo horn, and ajauw or ajao gourds or rattles. In modern settings, keyboard synthesisers, accordions (kinanda), and harmonicas—popularised by bandleaders Tony Nyadundo and Jack Nyadundo—have expanded the sound while preserving the rapid percussive drive of Dholuo vocal arrangements.\n\nTraditionally staged during Yawo rut (twin birth celebrations), beer gatherings, and funeral observances, Ohangla has evolved from an exclusive adult ceremonial music into a national Kenyan phenomenon. Modern revivals have carried the genre into urban nightlife across Nairobi and major public platforms, where it is performed at high-profile weddings, cultural festivals, and political rallies. Today, Ohangla draws diverse participants beyond the Luo heartland, uniting listeners of all ages in shared celebration.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -51,6 +62,186 @@
     "not_vertical"
    ]
   }
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Ohangla arose within the Luo community of western Kenya, named after the primary cylindrical drum that drives its rhythm. In its original form, it served community gatherings where adults gathered for communal celebration and funerary rites. The music carried frank, often vulgar lyrics intended solely for mature audiences, prompting local elders in the early 1980s to impose restrictions. Around that time, Chief Peter Osowo of West Alego instituted an official ban in his jurisdiction after one of his wives eloped with an Ohangla musician. Despite local prohibitions, the style persisted through informal beer parties and traditional milestones before expanding into widespread national popularity.",
+   "how_it_is_danced": "The dance is characterized by energetic twists of the hips, vigorous gyrations, and provocative, suggestive body movements executed at a very fast tempo. Performers coordinate these pelvic rotations to rapid, syncopated drumming. During funerary ceremonies, women dance through the homestead to cast out malevolent spirits, culminating inside the residence of the deceased. In secular and modern performance settings, dancers gather in communal formations, night spots, or social celebrations, responding freely to the rapid rhythmic pace set by the drum battery.",
+   "music_and_instruments": "Ohangla music relies on a drum battery consisting of more than eight drums played with sticks, anchored by a shoulder-slung cylindrical drum. Traditional accompaniment features the orutu (a single-string fiddle), the oporo (horn), ajauw or ajao (shakers), traditional flutes, and the nyatiti (an eight-stringed lyre used particularly during marriages and twin births). Modern arrangements incorporate the kinanda, keyboards, and the harmonica, introduced to the genre by musicians Jack Nyadundo and Tony Nyadundo, layered under rapid Dholuo vocal lines.",
+   "costume_and_setting": "During traditional Tero Buru funeral ceremonies, women dancers cover their bodies with ashes from a campfire, dancing through the village and into the deceased's home. In these rituals, men appear in traditional warrior dress, mounted on bulls and enacting symbolic combat. Modern social performances take place in night clubs, community halls, outdoor campaign rallies, and wedding venues, where participants wear contemporary casual or festive clothing.",
+   "occasions_and_meaning": "Traditionally, Ohangla was played during beer parties, Yawo rut (celebrations marking the birth of twins), and adult funerals as part of Tero Buru ('taking the ashes'), which marks the transition to death and expels negative energy from the family homestead. Attending an in-law's funeral without Ohangla was considered unacceptable in customary life. An old adage, 'Ohangla ok budhgo miaha', held that it was inappropriate to entertain brides with Ohangla due to its bawdy nature. Today, that taboo has faded, and the dance is performed widely at weddings, campaign rallies, and public festivals.",
+   "notable_figures": "Key historic and contemporary practitioners include veteran performers 'Dr' Oduor Odhialo and Jack Nyadundo, alongside Tony Nyadundo, who popularized the use of the harmonica. Other prominent bandleaders and recording musicians include Prince Indah, Emma Jalamo, Otieno Aloka, Freddy Jakadongo, Osogo Winyo, Onyi Papa Jey, Odongo Mayaka, and band vocalist Juma Oketch.",
+   "regional_variants": "The genre developed primarily in western Kenya, including Siaya District (now Siaya County), with notable historical events tied to Alego/Usonga. While rooted in rural Luo homesteads and funeral grounds, it developed a prominent urban variant in Nairobi night spots, where modern electric instruments and brass or harmonicas complement the traditional drum batteries.",
+   "lineage": "Ohangla forms part of the broader continuum of Luo expressive arts, alongside the nyatiti lyre tradition and orutu fiddle music, and shares cultural kinship with western Kenyan Benga music. While initially separate from wedding entertainment due to its explicit lyrical codes, modern transformations have integrated it deeply into contemporary Kenyan national popular music."
+  },
+  "teaching": {
+   "rhythm": "Fast, driving polyrhythmic percussion played across multiple drums",
+   "formation": "Communal open social dance or ritual procession into the homestead",
+   "level_notes": "Focuses on rapid pelvic isolations and hip gyrations synced to high-tempo stick drumming",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
+  },
+  "claims": [
+   {
+    "text": "Ohangla is a traditional dance and musical style among the Luo community in western Kenya.",
+    "source": "https://en.wikipedia.org/wiki/Ohangla"
+   },
+   {
+    "text": "Ohangla music consists of more than eight drums played with sticks and a cylindrical drum worn across the shoulder.",
+    "source": "https://en.wikipedia.org/wiki/Ohangla"
+   },
+   {
+    "text": "The dance style is characterized by vigorous hip movements and suggestive choreography.",
+    "source": "https://en.wikipedia.org/wiki/Ohangla"
+   },
+   {
+    "text": "In the early 1980s, Chief Peter Osowo banned Ohangla after an Ohangla musician eloped with his wife.",
+    "source": "https://en.wikipedia.org/wiki/Ohangla"
+   },
+   {
+    "text": "In Luo tradition, Ohangla was performed at twin birth celebrations known as Yawo rut.",
+    "source": "https://en.wikipedia.org/wiki/Ohangla"
+   },
+   {
+    "text": "During Tero Buru funeral rites, women coat their bodies in ash and dance to expel evil spirits.",
+    "source": "https://fr.wikipedia.org/wiki/Ohangla"
+   },
+   {
+    "text": "Traditional instruments include bunde drums, orutu, oporo, ajauw, and nyatiti.",
+    "source": "https://fr.wikipedia.org/wiki/Ohangla"
+   },
+   {
+    "text": "Tony Nyadundo and Jack Nyadundo introduced the harmonica into the Ohangla musical style.",
+    "source": "https://fr.wikipedia.org/wiki/Ohangla"
+   }
+  ],
+  "citation": {
+   "claims": 8,
+   "supported": 8,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Footwork, posture, and arm techniques are not detailed in the sources.",
+   "Exact musical tempo numbers (BPM) are not specified beyond 'very fast tempo'."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "Fast tempo",
+   "meter": "Polyrhythmic",
+   "rhythm_pattern": "Rapid, interlocking stick patterns over a steady bass beat from the cylindrical drum",
+   "instruments": [
+    "more than eight stick-beaten drums",
+    "cylindrical shoulder-slung drum",
+    "orutu",
+    "nyatiti",
+    "oporo",
+    "ajauw",
+    "flute",
+    "harmonica",
+    "kinanda"
+   ],
+   "vocal_style": "Dholuo vocals, traditionally with explicit or satirical adult lyrics and call-and-response vocal harmonies",
+   "musical_form": "Cyclic, extended drum-driven vamps with layered instrumental solos and vocal refrains",
+   "mood_keywords": [
+    "energetic",
+    "provocative",
+    "driving",
+    "festive",
+    "boisterous"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A dense, driving percussion ensemble where rapid stick work across eight or more tuned drums interlocks with a shoulder-slung bass drum, punctuated by wailing orutu, piercing harmonica or flute, and resonant call-and-response singing in Dholuo."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "Vigorous hip gyrations and energetic twisting of the hips",
+   "formation_and_space": "Processional into home during funerals; informal group spacing in clubs and gatherings",
+   "partnering": "Solo and informal group dancing; historically suggestive and provocative movements",
+   "tempo_feel": "Very fast, driving, relentless",
+   "signature_moves": [
+    {
+     "name": "Hip gyration",
+     "description": "Energetic, rapid twisting and rotation of the hips and pelvis"
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Rhythms That Outlawed a Chief",
+   "logline": "From banned beer-hall gatherings in Siaya to the pulsating night clubs of Nairobi, discover how Ohangla's rapid drum beats and provocative hip movements conquered modern Kenya.",
+   "beats": [
+    "Introduction in Siaya County exploring the origin of the Ohangla drum battery.",
+    "The legend of Chief Peter Osowo's 1980s ban after his wife eloped with an Ohangla musician.",
+    "Archival exploration of Tero Buru funeral rites where ash-covered dancers guide souls.",
+    "Demonstration of the eight stick-played drums and the introduction of the harmonica by Tony Nyadundo.",
+    "A modern night club in Nairobi showing how people of all ages and ethnicities dance to the fast tempo."
+   ],
+   "visual_motifs": [
+    "Cylindrical drum slung over the shoulder",
+    "Ensemble of eight or more stick-played drums",
+    "Campfire ashes used during Tero Buru",
+    "Rapid hip rotations in social dance halls"
+   ],
+   "instructor_persona": "A knowledgeable Luo culture bearer and musician who bridges customary ritual drum practice with contemporary stage performance.",
+   "music_cue": "Fast, interlocking stick beats accelerating over a low shoulder-slung drum, giving way to Tony Nyadundo-style harmonica riffs."
+  },
+  "connections": [
+   {
+    "name": "Tero Buru",
+    "relation": "context",
+    "note": "A traditional Luo funerary rite where Ohangla music and dancing guide spirits and accompany mourning."
+   },
+   {
+    "name": "Benga",
+    "relation": "same_region",
+    "note": "A popular Kenyan musical style sharing roots in Luo traditional plucked and bowed string traditions."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
+   "derived": true
+  },
+  "researched_at": "2026-12-24T17:36:09Z",
+  "qc_score": 9.55
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 10,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance"
+  },
+  "ritual_context": true
  },
  "performances": [
   {
@@ -99,6 +290,15 @@
    }
   }
  ],
- "fingerprint": "c718eb96faf27eea",
- "updated": "2026-12-04"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 6,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/ohangla.json"
+ },
+ "fingerprint": "b591a090f34e0e7b",
+ "updated": "2026-12-24"
 }

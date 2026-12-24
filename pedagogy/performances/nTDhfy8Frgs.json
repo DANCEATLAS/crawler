@@ -1,0 +1,76 @@
+{
+ "youtube_id": "nTDhfy8Frgs",
+ "slug": "rapper-sword",
+ "dance": "Rapper Sword",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T18:59:21Z",
+ "url": "https://www.youtube.com/watch?v=nTDhfy8Frgs",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor public street performance at a folk festival, with onlookers gathered around",
+  "dancers": "group of five dancers, mixed men and women",
+  "formation_and_space": "circle formation and moving lines, travelling in a ring and facing inwards or outwards",
+  "posture": "upright torso, knees flexing on steps and jumps",
+  "footwork": "springy stepping and hopping on the beat, exact footwork obscured by dark shoes and speed",
+  "arms_and_hands": "holding short rigid sword-like props linked between dancers in a chain",
+  "hips_and_torso": "minimal hip movement, torso upright with upper body bending forward during specific figures",
+  "partnering": "linked via held swords in a closed ring",
+  "levels_jumps_turns": "frequent small jumps, stepping turns, and kneeling figures",
+  "costume_and_props": "white long-sleeved shirts, black trousers or shorts, yellow waist sashes, red socks, black shoes, and short rigid swords held in each hand",
+  "cannot_infer": "exact footwork details due to camera angles and low resolution",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "fiddle"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 27,
+    "end_s": 45,
+    "what": "dancers circle holding linked swords overhead and stepping in rhythm"
+   },
+   {
+    "start_s": 116,
+    "end_s": 123,
+    "what": "dancers form a line, kneeling and jumping over or under the linked swords"
+   },
+   {
+    "start_s": 131,
+    "end_s": 137,
+    "what": "dancers in a circle drop into a crouch while holding the locked sword structure"
+   },
+   {
+    "start_s": 207,
+    "end_s": 221,
+    "what": "tight circle weaving with fast stepping and sword linkage overhead"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:09:37Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a traditional Northumbrian rapper sword dance performance",
+    "why": "The video features five dancers using linked swords in a chain, performing characteristic weaving, stepping, and figures typical of the Northumbrian rapper sword tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

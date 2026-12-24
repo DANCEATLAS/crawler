@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "zamba",
  "name": "Zamba",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "zamba-music",
  "countries": [
@@ -13,11 +13,13 @@
   "name": "Zamba",
   "country": "Argentina",
   "country_code": "AR",
+  "flag_emoji": "🇦🇷",
   "region": "Salta",
+  "family": "folk-circle",
   "era": "19th century (derived from Peruvian zamacueca via Chilean cueca)",
-  "tagline": "Elegant northwestern courtship dance of waving white handkerchiefs.",
-  "profile": "Zamba is a slow, elegant couples folk dance and music genre of northwestern Argentina (Salta, Tucumán). In 6/8, couples circle each other without touching, waving white handkerchiefs (pañuelos) to enact a poetic courtship of invitation, acceptance, and gentle rejection; women also work their wide skirts. It is played on guitar and bombo legüero, sometimes with violin (English Wikipedia; Dale Folklore). It derives from the Peruvian zamacueca and shares elements with the cueca.",
-  "insight": "Often called the 'queen' of Argentine folk dances and once considered the national dance, zamba is a centerpiece of festivals like Cosquín; its name comes from the colonial term 'zambo' (mixed ancestry), distinct from Brazilian samba (English Wikipedia).",
+  "tagline": "Majestic Argentine courtship dance of waving white handkerchiefs.",
+  "profile": "Zamba is a traditional Argentine folk dance and music genre, primarily practiced in the northern and western provinces. Performed by independent couples, it is a slow, majestic courtship dance characterized by the use of white handkerchiefs and the rhythmic accompaniment of the bombo legüero drum. Its structure is typically binary, consisting of a 'first' and 'second' part, each featuring instrumental introductions and poetic verses.",
+  "insight": "Often called the 'queen' of Argentine folk dances, the zamba is a slow, elegant courtship dance where couples communicate through the rhythmic waving of white handkerchiefs.",
   "aliases": [
    "Zamba argentina",
    "Zamba carpera",
@@ -31,7 +33,11 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Zamba_(artform)",
-   "https://dalefolklore.com/what-is-zamba/"
+   "https://dalefolklore.com/what-is-zamba/",
+   "https://www.wikidata.org/wiki/Q3106448",
+   "https://es.wikipedia.org/wiki/Zamba",
+   "https://fr.wikipedia.org/wiki/Zamba",
+   "https://de.wikipedia.org/wiki/Zamba_(Tanz)"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Zamba_(artform)",
   "wikidata_qid": "Q3106448",
@@ -39,7 +45,7 @@
   "hero_video_youtube_id": "frZB0IM6q_U",
   "lat": -24.79,
   "lng": -65.41,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_albums": [
    {
@@ -65,6 +71,27 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-24T18:10:33Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The zamba is a traditional Argentine folk dance and music genre, deeply rooted in the culture of the country's northern and western provinces, including Salta, Tucumán, and Jujuy. It is a slow, majestic dance performed by independent couples who face one another, communicating through a poetic and elegant courtship ritual. The dance is defined by the use of white handkerchiefs, or pañuelos, which are waved by both partners to express invitation, acceptance, and gentle rejection. Unlike the faster, more percussive dances of the region, the zamba is characterized by its slow, flowing movements and its romantic, often dramatic, lyrical content.\n\nHistorically, the zamba is linked to the Peruvian zamacueca, which emerged in the late 18th or early 19th century. The name 'zamba' itself is derived from the colonial term 'zambo,' referring to individuals of mixed Amerindian and African ancestry. While some musicologists argue that the zamba is a descendant of the zamacueca, others suggest it may have existed earlier, with the zamacueca being a later development. The dance arrived in Argentina between 1825 and 1830, finding a home in the salons of the northern provinces. It has been proposed as a national dance of Argentina and remains a living tradition, widely practiced in festivals and social gatherings.\n\nThe structure of a zamba is strictly defined, typically following a binary form known as 'primera' (first) and 'segunda' (second). Each part begins with an instrumental introduction, usually of eight or nine bars, followed by two stanzas and a chorus, or 'estribillo.' The choreography is composed of three primary elements: the 'vuelta entera' (full turn), the 'media vuelta' (half turn), and the 'arresto' (or 'festejo'), where the partners move in the central space, often with the man using his handkerchief to 'crown' the woman. The footwork is precise, involving simple steps, oversteps, and pointed steps, all performed with a focus on grace and spatial awareness.\n\nMusically, the zamba is played primarily on the guitar and the bombo legüero, a deep-toned drum that provides the rhythmic pulse. The meter is a subject of debate among musicians, with some defining it as 6/8, others as 3/4, and some as a mixed rhythm. Regardless of the technical classification, the sound is recognizable for its slow, evocative quality, often featuring lyrics that celebrate regional beauty, historical events, or the complexities of rural life. The dance remains a vital part of Argentine folklore, cherished by new generations of musicians and dancers who continue to interpret its classic themes.",
+  "album_candidates": [
+   {
+    "title": "Zamba de mi esperanza",
+    "artist": "Amando Risueño",
+    "source": "https://fr.wikipedia.org/wiki/Zamba",
+    "verified": false
+   },
+   {
+    "title": "Las Golondrinas",
+    "artist": "Eduardo Falú",
+    "source": "https://fr.wikipedia.org/wiki/Zamba",
+    "verified": false
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -87,6 +114,212 @@
    "chacarera",
    "gato"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The zamba originated in the 18th or 19th century, with roots linked to the Peruvian zamacueca. It entered Argentina between 1825 and 1830, spreading through the northern provinces of Salta, Tucumán, and Jujuy.",
+   "how_it_is_danced": "Performed by independent couples, the dance involves circular movements and the use of white handkerchiefs. Key figures include the 'vuelta entera,' 'media vuelta,' and 'arresto,' where partners interact in the central space.",
+   "music_and_instruments": "The music is played on guitar and the bombo legüero drum. It is characterized by a slow tempo and a structure that includes an instrumental introduction followed by verses and a chorus.",
+   "costume_and_setting": "not described in sources",
+   "occasions_and_meaning": "The dance is a courtship ritual, with lyrics often evoking love, rural life, and regional beauty. It is widely performed in festivals and social settings across Argentina.",
+   "notable_figures": "Atahualpa Yupanqui, Eduardo Falú, Mercedes Sosa, Amando Risueño, Facundo Toro, and Raly Barrionuevo.",
+   "regional_variants": "Variants include the cueca cuyana and cueca norteña, which share common elements with the zamba.",
+   "lineage": "Derived from the Peruvian zamacueca; related to the cueca, chacarera, and gato."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Simple step: two movements within one bar.",
+    "Overstep: four movements within one and a half bars.",
+    "Pointed step: three movements within half a bar."
+   ],
+   "rhythm": "3/4 or 6/8 time.",
+   "formation": "Independent couple, facing each other.",
+   "level_notes": "Requires coordination of footwork and handkerchief manipulation."
+  },
+  "claims": [
+   {
+    "text": "The zamba is a traditional Argentine folk dance and music genre.",
+    "source": "https://en.wikipedia.org/wiki/Zamba_(artform)"
+   },
+   {
+    "text": "The dance originated in the Argentine province of Salta, derived from the Peruvian zamacueca.",
+    "source": "https://en.wikipedia.org/wiki/Zamba_(artform)"
+   },
+   {
+    "text": "The name 'zamba' refers to a colonial term for people of mixed Amerindian and African descent.",
+    "source": "https://de.wikipedia.org/wiki/Zamba_(Tanz)"
+   },
+   {
+    "text": "The zamba is a slow dance played on guitar and bombo legüero.",
+    "source": "https://en.wikipedia.org/wiki/Zamba_(artform)"
+   },
+   {
+    "text": "The dance structure is binary, consisting of a 'first' and 'second' part.",
+    "source": "https://es.wikipedia.org/wiki/Zamba"
+   },
+   {
+    "text": "The dance is a courtship ritual performed by independent couples using handkerchiefs.",
+    "source": "https://fr.wikipedia.org/wiki/Zamba"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific tempo in BPM is not provided in sources.",
+   "Detailed costume descriptions are absent from sources.",
+   "Specific levels and jump techniques are not described in sources.",
+   "Adaptations for seniors and children are not derivable from provided sources."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "3/4 or 6/8",
+   "rhythm_pattern": "croche pointée double, deux croches, noire",
+   "instruments": [
+    "guitar",
+    "bombo legüero"
+   ],
+   "vocal_style": "sung, often poetic",
+   "musical_form": "binary (primera and segunda), with instrumental introduction",
+   "mood_keywords": [
+    "majestic",
+    "slow",
+    "romantic",
+    "evocative"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Zamba de mi esperanza",
+     "artist": "Jorge Cafrune"
+    },
+    {
+     "title": "Las Golondrinas",
+     "artist": "Eduardo Falú"
+    }
+   ],
+   "sound_description": "A slow, melodic genre featuring guitar and the deep, resonant pulse of the bombo legüero drum."
+  },
+  "movement_profile": {
+   "posture": "upright, elegant",
+   "footwork": "simple steps, oversteps, and pointed steps",
+   "arms_and_hands": "waving white handkerchiefs",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "independent couple, circular paths",
+   "partnering": "courtship interaction without touching",
+   "tempo_feel": "slow",
+   "signature_moves": [
+    {
+     "name": "Vuelta entera",
+     "description": "A full circular path returning to the starting position."
+    },
+    {
+     "name": "Media vuelta",
+     "description": "A semi-circular path changing positions with the partner."
+    },
+    {
+     "name": "Arresto",
+     "description": "Movements in the central space, often involving the man crowning the woman with a handkerchief."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Queen of Argentine Folk",
+   "logline": "Discover the elegant courtship ritual of the zamba, where handkerchiefs speak louder than words.",
+   "beats": [
+    "Introduction to the history of the zamba in the Argentine north.",
+    "Explanation of the binary structure: Primera and Segunda.",
+    "Demonstration of the basic footwork: simple, overstep, and pointed.",
+    "The role of the pañuelo in courtship.",
+    "The rhythmic pulse of the bombo legüero.",
+    "A full performance of a classic zamba."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic walking step.",
+     "drills": [
+      "Practice simple lateral displacement.",
+      "Coordinate arm movement with the handkerchief."
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Learn the vuelta entera.",
+     "drills": [
+      "Practice circular pathing.",
+      "Maintain rhythm while turning."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "White handkerchiefs",
+    "Bombo legüero drum",
+    "Northern Argentine landscape"
+   ],
+   "instructor_persona": "An experienced Argentine folk dancer with a focus on traditional elegance.",
+   "music_cue": "Zamba de mi esperanza"
+  },
+  "connections": [
+   {
+    "name": "Zamacueca",
+    "relation": "parent",
+    "note": "The zamba is widely considered to have originated from this Peruvian genre."
+   },
+   {
+    "name": "Cueca",
+    "relation": "sibling",
+    "note": "Shares common elements and historical origins with the zamba."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-24T18:10:33Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
+  "via": {
+   "posture": "performance"
+  }
  },
  "performances": [
   {
@@ -144,6 +377,15 @@
    }
   }
  ],
- "fingerprint": "710aa12fc0b91dba",
- "updated": "2026-12-22"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/zamba.json"
+ },
+ "fingerprint": "9e753acae4cdf901",
+ "updated": "2026-12-24"
 }

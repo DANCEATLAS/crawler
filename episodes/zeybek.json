@@ -1,0 +1,868 @@
+{
+ "slug": "zeybek",
+ "name": "Zeybek",
+ "pack_version": "e2",
+ "built_at": "2026-12-24T19:37:25Z",
+ "researched_at": "2026-12-23T17:13:52Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A dignified Aegean folk dancer demonstrating calm authority, precision of balance, and historical respect for the Efe tradition.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Zeybek",
+   "Efe dance",
+   "Harmandalı",
+   "Zeibek",
+   "Ağır Zeybek"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Zeybek",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Danced to a distinctive 9-beat rhythm, the Zeybek traces back to 17th-century Aegean mountain outlaws and was adapted by Selim Sırrı Tarcan in 1916 so women could dance alongside men.",
+     "This is Zeybek. Ottoman period to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (ZD1y3FCa4gU)",
+     "Title card: Zeybek · Turkiye · Ottoman period to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Zeybek dance takes its name from the Zeybeks, irregular mountain warriors and outlaws who inhabited western Anatolia during the late Ottoman period.",
+     "Operating in the rugged terrain of the Aegean region, these bands formed a distinct social structure led by a commander called an efe, accompanied by armed companions known as kızan.",
+     "Positioned historically as local protectors against oppressive tax collectors and landlords, the Zeybeks established a reputation for bravery and independence."
+    ],
+    "on_screen": [
+     "Map: Turkiye · Middle East",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Historically associated with male warrior gatherings, band encampments, and martial celebration, the Zeybek carries explicit cultural meanings of heroism, honor, integrity, and self-reliance.",
+     "While originally tied to rural outlaws and freedom fighters, the dance evolved into a core element of national folklore after the founding of the Republic of Turkey.",
+     "Today, the dance is actively performed at weddings, circumcision ceremonies, regional festivals, and civic events throughout Turkey.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Zeybek performance centers on individual posture, spatial control, and deliberate pacing within an asymmetrical 9-beat rhythmic structure.",
+     "The performance begins either as a solo presentation or as a group positioned in a semi-circle or open circle, with each dancer moving independently without physical contact.",
+     "Watch for Gezinleme, Diz Çökme."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (ZD1y3FCa4gU)",
+     "Captions name each signature move as it appears",
+     "Formation: Solo or semi-circle facing inward; dancers move independently across open space without touching"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music for the Zeybek is built upon asymmetrical 9-beat rhythmic meters, organized most frequently in 9/4 or 9/8 time.",
+     "The primary rhythmic division follows patterns such as 2+2+2+3 or 3+2+2+2, giving the dance its signature cadenced suspension and drop.",
+     "Listen for the davul, zurna, bağlama, kabak kemane.",
+     "The pulse is 9/8 or 9/4 at about 100 beats a minute.",
+     "Resonant bass pulses from the davul drum driving an uneven 9-beat meter, overlaid by piercing melodic ornamentations from the zurna horn or expressive strumming on the long-necked bağlama lute."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Sarı Zeybek — Traditional Aegean; Harmandalı Zeybeği — Traditional Aegean",
+     "Waveform or rhythm-pattern graphic: 2+2+2+3 or 3+2+2+2 asymmetrical 9-beat count"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The traditional male Zeybek costume mirrors the attire of historical Aegean mountain fighters.",
+     "It features a small fez or a turban-like headpiece (akavuk) decorated with floral cloth or embroidery.",
+     "The upper body is layered with a loose white shirt (gömlek) beneath an intricately embroidered vest (yelek) or jacket (cepken)."
+    ],
+    "on_screen": [
+     "Image gallery: 6 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical figures in the lineage of Zeybek include legendary guerrilla commanders (*efe*) such as Yörük Ali Efe, Çerkes Ethem, Atçalı Kel Mehmet Efe, and Çakırcalı Mehmet Efe, who led mountain bands and Kuva-yi Milliye units.",
+     "Educator and sports official Selim Sırrı Tarcan played a pivotal role in researching, compiling, and standardizing the dance for public education and modern stage presentation starting in 1916.",
+     "With over 150 documented regional variations, the Zeybek tradition adapts across western and Mediterranean Turkey:\n- Ağır Zeybek (Slow Zeybek): Prominent in İzmir, Aydın, Kütahya, Muğla, Manisa, and Afyon.\n- Kıvrak Zeybek (Fast Zeybek): Predominant in Antalya, Burdur, Isparta, Mersin, Uşak, and Denizli.\n- Kaşıklı Zeybek (Spoon Zeybek): Common in Kütahya, Afyon, Bursa, Eskişehir, Bilecik, and Ankara.\n- Teke Zeybeği (Goat Zeybek): Fast-paced style found in Burdur, Isparta, Antalya, Muğla, and Denizli.\n- Named popular pieces: Aydın Zeybeği, Tavas Zeybeği, Muğla Zeybeği, Harmandalı, Kerimoğlu Zeybeği, İbrahim Usta, Avşar Zeybeği, and Sarı Zeybek.",
+     "The Zeybek evolved from the mountain outlaw bands (efe and kızan) of the Ottoman Aegean into a standardized folk genre during the early 20th century through the fieldwork and stagings of Selim Sırrı Tarcan."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Zeybek is variant of zeibekiko: Greek solo dance derived from the Turkish Zeybek following the 1923 population exchange."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Gezinleme (Promenade): Walk forward with slow, deliberate, proud strides holding arms extended at shoulder height",
+     "Kolları Açma: Raise arms to shoulder height with elbows slightly bent and open hands at head level",
+     "Count it: count the 9/8 or 9/4 bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how the slow, heroic steps of Ottoman mountain rebels became Turkey's most iconic symbol of pride and dignity.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the 9-beat pulse and high eagle arm posture",
+   "level": "Basic",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the 9-beat pulse and high eagle arm posture.",
+      "Level: Basic. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A dignified Aegean folk dancer demonstrating calm authority, precision of balance, and historical respect for the Efe tradition."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, tall torso conveying pride and heroism, with chest open",
+      "Arms extended broad at shoulder height with elbows flexible and open hands raised to head level, mimicking an eagle",
+      "Stable, held torso; subtle shoulder shakes in fast variants"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 9/8 or 9/4 bar out loud, then in pairs of bars. The meter is 9/8 or 9/4.",
+      "Rhythm pattern: 2+2+2+3 or 3+2+2+2 asymmetrical 9-beat count.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Gezinleme (Promenade): Walk forward with slow, deliberate, proud strides holding arms extended at shoulder height",
+      "Step 2: Kolları Açma: Raise arms to shoulder height with elbows slightly bent and open hands at head level",
+      "Footwork from the sources: Large grounded steps, deep single-knee drops to the ground, deliberate pauses, dynamic turns, and energetic leaps in fast variants",
+      "Drill: Count 1-2, 1-2, 1-2, 1-2-3 while clapping the main accents"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 9/8 or 9/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Diz Çökme: Drop deeply onto one knee while keeping upper torso tall and proud",
+      "Step 4: Dönüş (Turn): Pivot slowly on one foot maintaining wide arm extension",
+      "Drill: Practice holding arms broad at shoulder height with open hands for sustained periods"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 9/8 or 9/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rushing the 9-beat rhythm; do not collapse chest during knee drops; refrain from holding hands with other dancers"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the arm extensions and open hand gestures at shoulder level from a chair, swaying torso to the 9-beat count · For children: Eagle Stance Game: children walk proudly with eagle arms to the 9-beat rhythm and freeze like statues on the 9th beat pause"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the arm extensions and open hand gestures at shoulder level from a chair, swaying torso to the 9-beat count",
+      "For children: Eagle Stance Game: children walk proudly with eagle arms to the 9-beat rhythm and freeze like statues on the 9th beat pause"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 9/8 or 9/4 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the 9-beat pulse and high eagle arm posture.",
+      "Historically associated with male warrior gatherings, band encampments, and martial celebration, the Zeybek carries explicit cultural meanings of heroism, honor, integrity, and self-reliance.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute the Gezinleme promenade and structural pauses",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute the Gezinleme promenade and structural pauses.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A dignified Aegean folk dancer demonstrating calm authority, precision of balance, and historical respect for the Efe tradition."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, tall torso conveying pride and heroism, with chest open",
+      "Arms extended broad at shoulder height with elbows flexible and open hands raised to head level, mimicking an eagle",
+      "Stable, held torso; subtle shoulder shakes in fast variants"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 9/8 or 9/4 bar out loud, then in pairs of bars. The meter is 9/8 or 9/4.",
+      "Rhythm pattern: 2+2+2+3 or 3+2+2+2 asymmetrical 9-beat count.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Gezinleme (Promenade): Walk forward with slow, deliberate, proud strides holding arms extended at shoulder height",
+      "Step 2: Kolları Açma: Raise arms to shoulder height with elbows slightly bent and open hands at head level",
+      "Drill: Walk slow grounded steps on counts 1, 3, 5, 7"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 9/8 or 9/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Diz Çökme: Drop deeply onto one knee while keeping upper torso tall and proud",
+      "Step 4: Dönüş (Turn): Pivot slowly on one foot maintaining wide arm extension",
+      "Gezinleme: Slow, majestic walking promenade establishing pride before main steps",
+      "Diz Çökme: Deep single-knee bend touching or lowering close to the floor while keeping chest high",
+      "Drill: Practice holding dynamic one-leg balance pauses on the 9th beat"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 9/8 or 9/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rushing the 9-beat rhythm; do not collapse chest during knee drops; refrain from holding hands with other dancers"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the arm extensions and open hand gestures at shoulder level from a chair, swaying torso to the 9-beat count · For children: Eagle Stance Game: children walk proudly with eagle arms to the 9-beat rhythm and freeze like statues on the 9th beat pause"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the arm extensions and open hand gestures at shoulder level from a chair, swaying torso to the 9-beat count",
+      "For children: Eagle Stance Game: children walk proudly with eagle arms to the 9-beat rhythm and freeze like statues on the 9th beat pause"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 9/8 or 9/4 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Solo or semi-circle facing inward; dancers move independently across open space without touching"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the Gezinleme promenade and structural pauses.",
+      "Key historical figures in the lineage of Zeybek include legendary guerrilla commanders (*efe*) such as Yörük Ali Efe, Çerkes Ethem, Atçalı Kel Mehmet Efe, and Çakırcalı Mehmet Efe, who led mountain bands and Kuva-yi Milliye units.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Combine deep knee drops with full space navigation",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Combine deep knee drops with full space navigation.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A dignified Aegean folk dancer demonstrating calm authority, precision of balance, and historical respect for the Efe tradition."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, tall torso conveying pride and heroism, with chest open",
+      "Arms extended broad at shoulder height with elbows flexible and open hands raised to head level, mimicking an eagle",
+      "Stable, held torso; subtle shoulder shakes in fast variants"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 9/8 or 9/4 bar out loud, then in pairs of bars. The meter is 9/8 or 9/4.",
+      "Rhythm pattern: 2+2+2+3 or 3+2+2+2 asymmetrical 9-beat count.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Diz Çökme: Drop deeply onto one knee while keeping upper torso tall and proud",
+      "Step 2: Dönüş (Turn): Pivot slowly on one foot maintaining wide arm extension",
+      "Drill: Lower down to a single knee drop on count 7 and recover by count 9"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 9/8 or 9/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Gezinleme: Slow, majestic walking promenade establishing pride before main steps",
+      "Diz Çökme: Deep single-knee bend touching or lowering close to the floor while keeping chest high",
+      "Drill: Execute dynamic turns while maintaining arm height and open torso"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 9/8 or 9/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rushing the 9-beat rhythm; do not collapse chest during knee drops; refrain from holding hands with other dancers"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the arm extensions and open hand gestures at shoulder level from a chair, swaying torso to the 9-beat count · For children: Eagle Stance Game: children walk proudly with eagle arms to the 9-beat rhythm and freeze like statues on the 9th beat pause"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the arm extensions and open hand gestures at shoulder level from a chair, swaying torso to the 9-beat count",
+      "For children: Eagle Stance Game: children walk proudly with eagle arms to the 9-beat rhythm and freeze like statues on the 9th beat pause"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 9/8 or 9/4 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Solo or semi-circle facing inward; dancers move independently across open space without touching"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Combine deep knee drops with full space navigation.",
+      "The Zeybek evolved from the mountain outlaw bands (efe and kızan) of the Ottoman Aegean into a standardized folk genre during the early 20th century through the fieldwork and stagings of Selim Sırrı Tarcan.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 100,
+  "meter": "9/8 or 9/4",
+  "rhythm_pattern": "2+2+2+3 or 3+2+2+2 asymmetrical 9-beat count",
+  "instruments": [
+   "davul",
+   "zurna",
+   "bağlama",
+   "kabak kemane",
+   "kaşık"
+  ],
+  "vocal_style": "Spontaneous shouts or vocal calls (nara); primarily instrumental with occasional folk vocals",
+  "musical_form": "Introductory slow promenade section followed by main rhythmic movement cycles",
+  "mood": [
+   "dignified",
+   "heroic",
+   "proud",
+   "solemn",
+   "energetic"
+  ],
+  "sound_description": "Resonant bass pulses from the davul drum driving an uneven 9-beat meter, overlaid by piercing melodic ornamentations from the zurna horn or expressive strumming on the long-necked bağlama lute.",
+  "listen_before_composing": [
+   "Sarı Zeybek — Traditional Aegean",
+   "Harmandalı Zeybeği — Traditional Aegean"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Zeybek (Turkiye). Meter 9/8 or 9/4. Tempo about 100 bpm. Rhythm pattern: 2+2+2+3 or 3+2+2+2 asymmetrical 9-beat count. Instruments: davul, zurna, bağlama, kabak kemane, kaşık. Vocal style: Spontaneous shouts or vocal calls (nara); primarily instrumental with occasional folk vocals. Form: Introductory slow promenade section followed by main rhythmic movement cycles. Mood: dignified, heroic, proud, solemn, energetic. It should sound like this: Resonant bass pulses from the davul drum driving an uneven 9-beat meter, overlaid by piercing melodic ornamentations from the zurna horn or expressive strumming on the long-necked bağlama lute. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 70
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 100
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "ZD1y3FCa4gU",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The traditional male Zeybek costume mirrors the attire of historical Aegean mountain fighters. It features a small fez or a turban-like headpiece (akavuk) decorated with floral cloth or embroidery. The upper body is layered with a loose white shirt (gömlek) beneath an intricately embroidered vest (yelek) or jacket (cepken). Around the waist, dancers wind a broad, multi-layered cloth sash (kuşak), designed historically to carry yatagan knives and sidearms. Short, baggy trousers (şalvar) extend to the middle of the thigh, paired with embroidered long socks and knee-high black leather boots (çizme).\n\nFemale Zeybek attire, developed primarily during 20th-century stage adaptations, consists of a floral headpiece covered by a sequined headscarf, often embellished with gold coins across the forehead. Women wear a light embroidered shirt under an Ottoman three-skirt robe (üçetek entari) and a fitted velvet jacket (cepken). A decorated metal buckle fastens the waist belt over full şalvar trousers, completed by soft black leather shoes.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AZeybek.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ADursunbey_Barana_ekibi.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AGroup_of_Zeibeks-c.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Zeybek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/76/Zeybek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Arjety at Turkish Wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AZeybek.jpg",
+    "description": "Zeybek oynayan çocuk"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Dursunbey_Barana_ekibi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Dursunbey_Barana_ekibi.jpg/1280px-Dursunbey_Barana_ekibi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Originally created and uploaded to the Turkish Wikipedia by tr:User:Alperx / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADursunbey_Barana_ekibi.jpg",
+    "description": "Barana (folk dance) group (Dursunbey, Balıkesir)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Group_of_Zeibeks-c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Group_of_Zeibeks-c.jpg/1280px-Group_of_Zeibeks-c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Group_of_Zeibeks.jpg: ?\nderivative work: Underlying lk (talk) / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGroup_of_Zeibeks-c.jpg",
+    "description": "Group of Zeibeks"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Bizimkiler_%28Zeybekler%29_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Bizimkiler_%28Zeybekler%29_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "hursitakinci / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABizimkiler_%28Zeybekler%29_-_panoramio.jpg",
+    "description": "Bizimkiler (Zeybekler)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Stanislaus_von_chlebowski_zeybek_a_brousse052023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Stanislaus_von_chlebowski_zeybek_a_brousse052023%29.jpg/1280px-Stanislaus_von_chlebowski_zeybek_a_brousse052023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Stanisław Chlebowski / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AStanislaus_von_chlebowski_zeybek_a_brousse052023%29.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Zeybek_Dans%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/46/Zeybek_Dans%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Hapşik / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AZeybek_Dans%C4%B1.jpg",
+    "description": "zeybek"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Arms spread like an eagle backdrop against the sunset",
+   "Close-up of boots striking dirt in unison with the davul drum beat",
+   "Embroidered sashes (kuşak) and vest details"
+  ],
+  "costume_notes": "The traditional male Zeybek costume mirrors the attire of historical Aegean mountain fighters. It features a small fez or a turban-like headpiece (akavuk) decorated with floral cloth or embroidery. The upper body is layered with a loose white shirt (gömlek) beneath an intricately embroidered vest (yelek) or jacket (cepken). Around the waist, dancers wind a broad, multi-layered cloth sash (kuşak), designed historically to carry yatagan knives and sidearms. Short, baggy trousers (şalvar) extend to the middle of the thigh, paired with embroidered long socks and knee-high black leather boots (çizme).\n\nFemale Zeybek attire, developed primarily during 20th-century stage adaptations, consists of a floral headpiece covered by a sequined headscarf, often embellished with gold coins across the forehead. Women wear a light embroidered shirt under an Ottoman three-skirt robe (üçetek entari) and a fitted velvet jacket (cepken). A decorated metal buckle fastens the waist belt over full şalvar trousers, completed by soft black leather shoes.",
+  "setting_notes": "Historically associated with male warrior gatherings, band encampments, and martial celebration, the Zeybek carries explicit cultural meanings of heroism, honor, integrity, and self-reliance. While originally tied to rural outlaws and freedom fighters, the dance evolved into a core element of national folklore after the founding of the Republic of Turkey.\n\nToday, the dance is actively performed at weddings, circumcision ceremonies, regional festivals, and civic events throughout Turkey. It serves as both a proud solo display of personal expression and a communal tribute to historical Anatolian independence.",
+  "map": {
+   "country": "Turkiye",
+   "region": "Middle East",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "508 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 508,
+  "counting": "count the 9/8 or 9/4 bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "remate",
+   "right left right",
+   "hop back",
+   "un dos",
+   "let's go",
+   "putar"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed reference footage",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Zeybek_(dance)",
+  "https://www.wikidata.org/wiki/Q15861367",
+  "https://fr.wikipedia.org/wiki/Zeybek",
+  "https://de.wikipedia.org/wiki/Zeybek_(Tanz)"
+ ],
+ "claims_verified": 9,
+ "claims": 9,
+ "polished": false,
+ "input_fingerprint": "1369efbfb76e33cfb76bec595c7281436a4c0df75f65c21999c19a4859b3a649",
+ "hero_checked": "pass"
+}

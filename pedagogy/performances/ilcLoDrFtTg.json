@@ -1,0 +1,77 @@
+{
+ "youtube_id": "ilcLoDrFtTg",
+ "slug": "lindjo",
+ "dance": "Linđo",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T19:04:43Z",
+ "url": "https://www.youtube.com/watch?v=ilcLoDrFtTg",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Public square in Dubrovnik, Croatia, during a daytime event.",
+  "dancers": "Group of mixed men and women in traditional folk costumes.",
+  "formation_and_space": "Circle formation, with dancers moving in a clockwise direction.",
+  "posture": "Upright torso, with knees slightly bent and weight distributed on the balls of the feet.",
+  "footwork": "Rhythmic, quick steps, including hops and jumps, performed on the beat.",
+  "arms_and_hands": "Arms are held at shoulder height, with hands joined or held by partners.",
+  "hips_and_torso": "Torso remains relatively still, with some slight swaying.",
+  "partnering": "Couples hold hands, with some lead and follow movements.",
+  "levels_jumps_turns": "Jumps and turns are incorporated into the dance.",
+  "costume_and_props": "Traditional Croatian folk costumes, including embroidered vests, skirts, and hats.",
+  "cannot_infer": "The video is a montage of different performances, so it is difficult to determine the exact sequence of steps or the full extent of the dance.",
+  "music_heard": {
+   "instruments": [
+    "Lijerica",
+    "Cello",
+    "Guitar"
+   ],
+   "vocals": "Chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 107,
+    "end_s": 112,
+    "what": "Dancers perform a series of quick, rhythmic steps in a circle, with some dancers jumping and turning."
+   },
+   {
+    "start_s": 135,
+    "end_s": 140,
+    "what": "Dancers perform a series of quick, rhythmic steps in a circle, with some dancers jumping and turning."
+   },
+   {
+    "start_s": 208,
+    "end_s": 213,
+    "what": "Dancers perform a series of quick, rhythmic steps in a circle, with some dancers jumping and turning."
+   },
+   {
+    "start_s": 229,
+    "end_s": 234,
+    "what": "Dancers perform a series of quick, rhythmic steps in a circle, with some dancers jumping and turning."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:21:10Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Croatian Linđo dance performed in a public square in Dubrovnik.",
+    "why": "The video features dancers in traditional costumes moving in a circle to lijerica music in Dubrovnik, perfectly matching the described Linđo dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

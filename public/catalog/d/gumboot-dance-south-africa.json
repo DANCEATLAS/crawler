@@ -285,20 +285,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 10,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "mistakes",
@@ -308,8 +300,58 @@
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "performance",
+   "rhythm": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "fYYYymWvhAI",
+   "url": "https://www.youtube.com/watch?v=fYYYymWvhAI",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "Outdoor stage on school grounds with a yellow building backdrop, audience seated on the grass in front.",
+    "dancers": "Group of 10 young people, mixed male and female.",
+    "formation_and_space": "A single line facing forward across the stage.",
+    "posture": "Upright torso, knees bent when executing stomps and steps, weight shifting dynamically.",
+    "footwork": "Stomping, stepping, kicking, and striking the boots with hands while keeping time with the rhythm.",
+    "arms_and_hands": "Arms swing, hands clap against the thighs and boots, sometimes raised in a salute or punch.",
+    "hips_and_torso": "Bending forward at the waist during rapid stomping segments, returning to upright posture.",
+    "partnering": "None",
+    "levels_jumps_turns": "Standing level with occasional jumps and deep knee bends, no floor work.",
+    "costume_and_props": "Matching blue coveralls (overalls) and black rubber gumboots.",
+    "cannot_infer": "Exact acoustic micro-timing of boots on the stage surface due to outdoor audio limitations.",
+    "music_heard": {
+     "instruments": [
+      "drum",
+      "clapping"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 16,
+      "end_s": 25,
+      "what": "Dancers bend forward and rhythmically slap their gumboots with their hands while stepping."
+     },
+     {
+      "start_s": 26,
+      "end_s": 31,
+      "what": "Dancers stand upright in a row and execute a crisp military-style salute."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -319,6 +361,6 @@
   "polished": false,
   "file": "episodes/gumboot-dance-south-africa.json"
  },
- "fingerprint": "db9c44a58194960c",
- "updated": "2026-12-22"
+ "fingerprint": "eabca50ceb692765",
+ "updated": "2026-12-24"
 }

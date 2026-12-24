@@ -329,28 +329,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 8,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "mistakes",
@@ -361,8 +345,65 @@
     "label": "a lesson the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "5zkeepMiErg",
+   "url": "https://www.youtube.com/watch?v=5zkeepMiErg",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "outdoor dirt ground in Nebbi, Uganda, with a grassy hill in the background",
+    "dancers": "large group of teenagers and young adults, mixed male and female (heritage club members)",
+    "formation_and_space": "a curved arc/line facing side groups or drummers, shifting into rows and moving collectively",
+    "posture": "upright to slightly leaning forward, knees bent with weight bouncing on the beat",
+    "footwork": "stamping and stepping rhythmically on the beat with knees lifting and pumping; precise footwork details are obscured by low resolution",
+    "arms_and_hands": "holding long wooden sticks/clubs raised vertically or angled overhead, some dancers swinging arms or holding foliage",
+    "hips_and_torso": "bouncing and undulating hips and torso in time with the stepping and knee bends",
+    "partnering": "none",
+    "levels_jumps_turns": "constant knee-bending levels, occasional small bounces and energetic leaps/turns",
+    "costume_and_props": "bright layered ruffled skirts (yellow, red, black) worn by many, t-shirts in blue or yellow, some dancers in leaf/foliage attire, others in casual clothes or wrappers; long wooden sticks/clubs held as props",
+    "cannot_infer": "exact foot placement and rapid ankle articulations are obscured by low resolution and camera distance",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "horns"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 115,
+      "end_s": 125,
+      "what": "dancers in a line synchronously squat and pump their knees up and down while holding sticks upright"
+     },
+     {
+      "start_s": 136,
+      "end_s": 147,
+      "what": "dancers hopping rhythmically on alternate feet in a circle while shaking their skirts"
+     },
+     {
+      "start_s": 230,
+      "end_s": 242,
+      "what": "individual dancers stepping forward out of the line to perform fast foot-stamping variations solo"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -372,6 +413,6 @@
   "polished": false,
   "file": "episodes/agwara-dance.json"
  },
- "fingerprint": "00ae8ef7f8519206",
- "updated": "2026-12-22"
+ "fingerprint": "48a0b601930a5212",
+ "updated": "2026-12-24"
 }

@@ -149,7 +149,16 @@
    "verdict": "pass",
    "checked_at": "2026-11-02T21:14:52Z",
    "soft_fail": []
-  }
+  },
+  "tutorials": [
+   {
+    "youtube_id": "RSvawKDFCsI",
+    "title": "Tutorial Yo también bailo Currulao",
+    "channel": "6ta Bienal Internacional de Danza de Cali Cali",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -486,6 +495,115 @@
  },
  "lessons": [
   {
+   "youtube_id": "KIrDZDbNhSk",
+   "url": "https://www.youtube.com/watch?v=KIrDZDbNhSk",
+   "title": "Pasos Básicos Currulao",
+   "channel": "DANZIA ( DANZA ACADEMICA)",
+   "analysed_on": "2026-12-24",
+   "level": "beginner",
+   "language": "es",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "context",
+     "note": "Teacher introduces the Pacific region, departments, demographics, and history of Currulao."
+    },
+    {
+     "t": "1:28",
+     "seconds": 88,
+     "segment": "full_demo",
+     "note": "Demonstration of women's basic steps with handkerchief and head wrap."
+    },
+    {
+     "t": "2:41",
+     "seconds": 161,
+     "segment": "full_demo",
+     "note": "Demonstration of men's basic steps with hat and white handkerchief."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Movimiento pies de lado",
+     "description": "Side-to-side foot movement for women."
+    },
+    {
+     "name": "Hombros y pies",
+     "description": "Shoulder and foot coordination for women."
+    },
+    {
+     "name": "Círculos",
+     "description": "Circular traveling steps for women."
+    },
+    {
+     "name": "Movimiento de brazos",
+     "description": "Arm movement with handkerchief for men."
+    },
+    {
+     "name": "Paso básico",
+     "description": "Basic stepping and hat handling for men."
+    },
+    {
+     "name": "Zapateo",
+     "description": "Stomping steps for men."
+    },
+    {
+     "name": "Saludos",
+     "description": "Greeting movements for men."
+    },
+    {
+     "name": "Giros",
+     "description": "Turns with hat for men."
+    }
+   ],
+   "safety": [
+    "Antes de cualquier actividad realiza estiramiento antes y después de practicar."
+   ],
+   "teacher_style": "The instructor provides historical and cultural context verbally in an introductory segment, followed by demonstrations of both women's and men's basic steps. She uses visual titles and on-screen text to label each movement section while performing to music.",
+   "distinctive_method": "Structuring the tutorial purely as a demonstration divided into separate women's and men's technique sections accompanied by folkloric song lyrics on screen, without spoken verbal breakdown.",
+   "what_works": [
+    "Clear on-screen text labels indicating each movement section.",
+    "Demonstration of both female and male roles separately."
+   ],
+   "what_hinders": [
+    "Lack of verbal breakdown or counts, relying entirely on visual imitation over music."
+   ],
+   "evidence": [
+    {
+     "start_s": 4,
+     "end_s": 123,
+     "topic": "teaching",
+     "observation": "Teacher sits against a plain white wall speaking directly to the camera to explain history and geography.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 128,
+     "end_s": 236,
+     "topic": "movement",
+     "observation": "Female instructor demonstrates footwork and arm gestures with a red handkerchief in a home studio setting.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "exact weight transfer details due to loose clothing",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 242,
+     "end_s": 420,
+     "topic": "movement",
+     "observation": "Instructor demonstrates male styling with a straw hat and white handkerchief.",
+     "viewpoint": "front and side, unknown if mirrored",
+     "cannot_infer": "foot placement details under wide trousers",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "RSvawKDFCsI",
    "url": "https://www.youtube.com/watch?v=RSvawKDFCsI",
    "title": "Tutorial Yo también bailo Currulao",
@@ -697,6 +815,6 @@
   "polished": false,
   "file": "episodes/currulao.json"
  },
- "fingerprint": "59dab8f9b5f62313",
- "updated": "2026-12-23"
+ "fingerprint": "68f7a2085565c74c",
+ "updated": "2026-12-24"
 }

@@ -1,10 +1,11 @@
 {
  "youtube_id": "wENXN_g4mtM",
- "slug": "xibelani",
+ "slug": "xibelani-south-africa",
  "dance": "Xibelani",
  "kind": "performance",
- "analysed_at": "2026-11-20T19:58:56Z",
+ "analysed_at": "2026-12-24T19:04:17Z",
  "url": "https://www.youtube.com/watch?v=wENXN_g4mtM",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,20 +15,20 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "Street performance outside a local tavern or shop, with a seated crowd watching on the side of the road.",
-  "dancers": "Mixed group of children and adults, featuring solo dancers and shifting groups.",
-  "formation_and_space": "Informal open space in the street, with dancers taking turns in the center while others watch from the perimeter.",
-  "posture": "Upper body upright or leaning forward slightly, knees bent with a low center of gravity.",
-  "footwork": "Energetic rapid stepping, hopping, and shuffling on the beat, with quick shifts of weight.",
-  "arms_and_hands": "Arms held loosely by the sides or moving with the rhythm, sometimes gesturing or clapping.",
-  "hips_and_torso": "Pronounced hip shaking and shaking of the fringed skirt.",
-  "partnering": "None, solo and group dancing without physical contact.",
-  "levels_jumps_turns": "Frequent jumps, low squats, drops to hands and feet, and fast turns.",
-  "costume_and_props": "Traditional fringed skirts (xibelani), t-shirts, headbands, and colorful sneakers.",
-  "cannot_infer": "Precise footwork details are obscured by low camera resolution and fast movement.",
+  "setting": "outdoor public space, likely a street or parking lot, with a crowd of spectators seated on the ground and standing in the background",
+  "dancers": "multiple, mixed gender and age, including children and adults; solo and small group performances",
+  "formation_and_space": "informal, with dancers moving in the open space in front of the audience",
+  "posture": "torso is generally upright, with knees bent and weight shifted to facilitate hip movement",
+  "footwork": "rhythmic, repetitive stepping, often involving small hops or shifts in weight to drive the hip movement; precise footwork is difficult to discern due to camera movement and low resolution",
+  "arms_and_hands": "arms are often held out to the sides or used for balance, sometimes moving in coordination with the hip shaking",
+  "hips_and_torso": "the defining movement is a rapid, vigorous shaking of the hips, which causes the skirt to swing rhythmically",
+  "partnering": "none; dancers perform individually or in loose groups",
+  "levels_jumps_turns": "occasional small jumps and shifts in level, but the focus is on the hip movement",
+  "costume_and_props": "dancers wear traditional-style skirts (xibelani) made of many layers of fabric or yarn, which accentuate the hip movement; some wear hats or headbands",
+  "cannot_infer": "the exact nature of the footwork and weight transfer is difficult to determine due to the camera's movement and the low resolution of the video",
   "music_heard": {
    "instruments": [
-    "electronic beat",
+    "electronic percussion",
     "synthesizer"
    ],
    "vocals": "chorus",
@@ -36,33 +37,38 @@
   },
   "signature_moments": [
    {
-    "start_s": 8,
-    "end_s": 13,
-    "what": "Dancer drops down to hands and knees while rapidly shaking hips and skirt"
+    "start_s": 0,
+    "end_s": 5,
+    "what": "a dancer shakes her hips vigorously, causing the xibelani skirt to swing in a wide arc"
    },
    {
-    "start_s": 22,
-    "end_s": 27,
-    "what": "Dancer hops rapidly on one spot with vigorous hip shaking and upright torso"
+    "start_s": 10,
+    "end_s": 15,
+    "what": "a dancer bends forward slightly while continuing to shake her hips"
    },
    {
-    "start_s": 143,
-    "end_s": 147,
-    "what": "Dancer drops low into a crouch and bounces rapidly on the beat"
+    "start_s": 45,
+    "end_s": 50,
+    "what": "a young boy mimics the hip-shaking movement of the adult dancers"
+   },
+   {
+    "start_s": 125,
+    "end_s": 130,
+    "what": "a young girl performs the hip-shaking movement while moving across the space"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:41:11Z",
+  "asked_at": "2026-12-24T19:18:39Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "Tsonga women performing the traditional Xibelani dance in a street setting.",
-    "why": "The video features the characteristic rapid hip-shaking, the specific tinguvu skirt, and the traditional Tsonga dance style described in the library entry.",
-    "model": "gemini-3.1-flash-lite"
+    "shows": "Tsonga women and children performing the traditional Xibelani dance outdoors.",
+    "why": "Dancers wear traditional xibelani skirts and perform characteristic vigorous hip-shaking movements to rhythmic music.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
   "verdict": "this_dance"

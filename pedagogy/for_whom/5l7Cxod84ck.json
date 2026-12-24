@@ -33,6 +33,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-23"
+  },
+  {
+   "start": 600,
+   "end": 1200,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 5,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any instructional breakdown or modification of footwork for specific injuries.",
+   "made_for": "Beginner routine - No Jumping",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "said to anyone",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-24"
   }
  ],
  "moves": [
@@ -79,10 +100,65 @@
    "reader": "gemini-3.1-flash-lite",
    "checker": "gemini-3.5-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "10:41",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher tells learners to keep their breathing steady while dancing.",
+   "cue": "MANTEN ESTABLE TU RESPIRACION",
+   "case": "These learners are exercising and need to monitor their breathing.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "11:48",
+   "who": "",
+   "kind": "what_they_come_for",
+   "says": "The teacher prompts learners to hydrate during the routine.",
+   "cue": "HIDRATATE",
+   "case": "These learners are working out and sweating.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "13:26",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher encourages learners by telling them they can do everything.",
+   "cue": "VAMOS TU PUEDES CON TODO",
+   "case": "These learners might feel challenged during the routine.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "15:20",
+   "who": "",
+   "kind": "what_they_come_for",
+   "says": "The teacher reminds learners to hydrate.",
+   "cue": "HIDRATATE",
+   "case": "These learners are continuing their workout session.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "19:21",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher instructs learners to inhale and exhale to avoid a stitch (side cramp).",
+   "cue": "INHALA Y EXHALA PARA EVITAR BAZO",
+   "case": "These learners are doing cardio and may experience side cramps.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {},
- "read_to": 600,
+ "read_to": 1200,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "Beginners"

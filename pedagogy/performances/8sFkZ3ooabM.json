@@ -1,0 +1,73 @@
+{
+ "youtube_id": "8sFkZ3ooabM",
+ "slug": "meringue-haiti",
+ "dance": "Haitian Meringue",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T18:59:03Z",
+ "url": "https://www.youtube.com/watch?v=8sFkZ3ooabM",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "on stage at a performing arts center, with musical instruments in the background and stage lighting on the floor",
+  "dancers": "one man and one woman, as a couple",
+  "formation_and_space": "a couple moving together on stage, transitioning between open and closed ballroom holds and solo turns",
+  "posture": "upright ballroom posture with slight knee flexion, torso engaged",
+  "footwork": "smooth rhythmic steps shifting weight side-to-side and stepping on the beat, blending salsa/merengue style social dance steps",
+  "arms_and_hands": "intermittent closed partner hold, one-hand holds, and expressive open arm styling for the female dancer",
+  "hips_and_torso": "gentle hip motion and torso rotation coordinated with weight shifts",
+  "partnering": "frequent transitions between closed dance hold, open hand-to-hand holds, turns, and dips",
+  "levels_jumps_turns": "spins, turns, deep dips, and a dramatic lift where the female dancer wraps around the male dancer",
+  "costume_and_props": "man in a dark suit with a bow tie; woman in a vibrant red knee-length dress with a flower in her hair",
+  "cannot_infer": "exact foot placement details and subtle weight transfers due to video compression and lighting reflections on the floor",
+  "music_heard": {
+   "instruments": [
+    "drums",
+    "keyboard",
+    "saxophone",
+    "guitar"
+   ],
+   "vocals": "solo",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 30,
+    "end_s": 35,
+    "what": "closed hold rotation with smooth side steps"
+   },
+   {
+    "start_s": 156,
+    "end_s": 160,
+    "what": "a dynamic lift where the female dancer jumps into the male dancer's arms"
+   },
+   {
+    "start_s": 218,
+    "end_s": 222,
+    "what": "a deep back dip in partner hold with extended leg"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:09:23Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A partner dance performance of Haitian Meringue and Konpa.",
+    "why": "The video features the characteristic weight shifts, partner holds, and rhythmic social dance style associated with Haitian Meringue and its modern evolution, Konpa.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

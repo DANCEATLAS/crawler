@@ -1,0 +1,128 @@
+{
+ "slug": "biguine-martinique",
+ "version": 4,
+ "fingerprint": "29053280202ad1a2",
+ "asked_at": "2026-12-24T19:49:07Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Biguine",
+   "kind": "encyclopedia",
+   "chars": 4218
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Biguine",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://doi.org/10.4000/etudescaribeennes.11858",
+   "kind": "study",
+   "chars": 2134,
+   "index": "doaj",
+   "title": "La culture musicale de la biguine martiniquaise à l’aune du XXIe siècle : mémoire et avenir. La question de la continuité masquée, du bèlè à la biguine"
+  },
+  {
+   "url": "https://bnf.hal.science/hal-04352230v1",
+   "kind": "study",
+   "chars": 1596,
+   "index": "hal",
+   "title": "Danser à Paris dans l'entre-deux-guerres : Lieux, pratiques et imaginaires des danses de société des Amériques (1919-1939)"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Biguine originated in Saint-Pierre, Martinique in the 19th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Biguine",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance fuses West African bélé with French ballroom steps.",
+   "stands_on": "https://en.wikipedia.org/wiki/Biguine",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Drum biguine uses the bèlè drum and tibwa rhythm sticks.",
+   "stands_on": "https://en.wikipedia.org/wiki/Biguine",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The clarinet and trombone interplay is the signature sound.",
+   "stands_on": "https://en.wikipedia.org/wiki/Biguine",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Biguine was previously referred to as polka due to its European influences.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Biguine",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition is still actively performed by groups like the Pomme-Cannelle ballet.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Biguine",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Biguine is a living tradition in the French Antilles today.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Biguine",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Biguine",
+   "quote": "Quoi qu'il en soit, la biguine est emblématique de Saint-Pierre en Martinique et plusieurs témoignages historiques le confirment.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Biguine",
+   "quote": "Avant l'apparition du mot biguine, on la désignait sous le nom de polka car elle est en effet issue d'un mélange entre la polka européenne et les musiques des esclaves (ex. : bèlè martiniquais, gwoka guadeloupéen, etc.).",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 2,
+   "source": "https://doi.org/10.4000/etudescaribeennes.11858",
+   "quote": "Concerning the bèlè, the drum has two roles: the tibwa is struck on the back of the instrument whilst the second musician improvises or hits the drum skin on the front to accompany the dance.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 1,
+  "eric": 0
+ }
+}

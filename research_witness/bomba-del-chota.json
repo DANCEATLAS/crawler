@@ -1,0 +1,116 @@
+{
+ "slug": "bomba-del-chota",
+ "version": 4,
+ "fingerprint": "ddacdd4b90cfc97a",
+ "asked_at": "2026-12-24T19:49:21Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Bomba_(Ecuador)",
+   "kind": "encyclopedia",
+   "chars": 1971
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Bomba_del_Chota",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://doi.org/10.17645/si.v9i4.4369",
+   "kind": "study",
+   "chars": 1907,
+   "index": "doaj",
+   "title": "Decolonial Possibilities of Reintroducing the Devil in the Public Space of Afro‐Ecuadorian Territories"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Bomba del Chota is an Afro-Ecuadorian music and dance form from the Chota Valley area of Ecuador.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bomba_(Ecuador)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Bomba_del_Chota",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La Bomba del Chota o Bomba ecuatoriana es un género musical afrodescendiente originario del Valle del Chota, Ecuador que se encuentra en los límites de las provincias de Imbabura y Carchi."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition was declared Intangible Cultural Heritage of the country in 2020.",
+   "stands_on": "https://es.wikipedia.org/wiki/Bomba_del_Chota",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music is played with guitars, requintos, and the bomba drum.",
+   "stands_on": "https://es.wikipedia.org/wiki/Bomba_del_Chota",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The banda mocha is a traditional instrumental group that uses improvised instruments.",
+   "stands_on": "https://es.wikipedia.org/wiki/Bomba_del_Chota",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Women often dance while balancing a bottle on their heads.",
+   "stands_on": "https://es.wikipedia.org/wiki/Bomba_del_Chota",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed in three primary ways, including a partner dance, a row formation, and a line formation.",
+   "stands_on": "https://es.wikipedia.org/wiki/Bomba_del_Chota",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 1,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://en.wikipedia.org/wiki/Bomba_(Ecuador)",
+   "quote": "It is usually played with guitars along with the main local instrument which is also called bomba which is a drum along with a guiro and sometimes bombos and bongos.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Bomba_(Ecuador)",
+   "quote": "A variation of it is la banda mocha which are groups that play bomba with a bombo, guiro and plant leaves to give melody.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

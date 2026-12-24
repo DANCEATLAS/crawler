@@ -1,0 +1,840 @@
+{
+ "slug": "estonian-folk-dance",
+ "name": "Estonian folk dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-24T19:37:24Z",
+ "researched_at": "2026-12-24T17:59:45Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A seasoned 'tantsujuht' (dance leader) who emphasizes precision, heritage, and the collective spirit.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Estonian folk dance",
+   "rahvatants",
+   "eesti rahvatants",
+   "parimustants",
+   "Estonian traditional dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Estonian folk dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "In 1934, the first national festival transformed village steps into a massive synchronized spectacle that UNESCO now recognizes as a masterpiece of the Oral and Intangible Heritage of Humanity.",
+     "This is Estonian folk dance. 19th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (7aujEEhCHHE)",
+     "Title card: Estonian folk dance · Estonia · 19th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The tradition evolved from ancient runic circle dances into 19th-century couple dances like the labajalavalss.",
+     "In 1934, the first national festival was held, marking the transition to the modern 'Dance Celebration' era."
+    ],
+    "on_screen": [
+     "Map: Estonia · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance is a primary expression of Estonian national identity.",
+     "It is performed at local village festivities and reaches its peak during the UNESCO-recognized Song and Dance Celebrations.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Crescendo 224 - The Baltic Rites of Spring - Seattle Public Library (https://archive.org/details/scm-408029-crescendo224-thebalticritesof)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers maintain a grounded posture, particularly in the labajalavalss where the foot remains flat on the floor.",
+     "Formations range from intimate couples to massive, synchronized patterns involving thousands of participants on a stadium field.",
+     "Watch for Labajalavalss."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (7aujEEhCHHE)",
+     "Captions name each signature move as it appears",
+     "Formation: Transitions from small circles or couple rotations to massive, stadium-wide geometric patterns."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Traditional accompaniment includes the bagpipe (torupill), fiddle, and accordion.",
+     "The music is characterized by steady 2/4 or 3/4 rhythms, often played with a calm, deliberate tempo.",
+     "Listen for the Accordion, Fiddle, Bagpipe (torupill), Kannel.",
+     "The pulse is 3/4 or 2/4 at about 100 beats a minute.",
+     "A blend of melodic fiddle or accordion lines over a steady, rhythmic pulse, often featuring the drone-like qualities of the traditional torupill."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Steady, grounded pulses with emphasis on the first beat."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performers wear regional folk dress (rahvarõivad) featuring parish-specific embroidery and patterns.",
+     "The primary modern setting is the Kalevi Keskstaadion in Tallinn during the five-yearly Dance Festival."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Anna Raudkats is credited with the first major systematization of the dances in her 1926 book 'Eesti rahvatantsud'.",
+     "Variants exist across Estonia's parishes, with distinct differences in costume and specific step variations between the mainland and the islands like Saaremaa and Hiiumaa.",
+     "The tradition descends from European folk dance lineages, specifically influenced by Northern European circle and partner dance traditions."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Estonian folk dance is variant of Labajalavalss: The core couple dance style within the Estonian tradition.",
+     "Estonian folk dance is variant of Tuljak: The most famous choreographed 'wedding' dance in the Estonian repertoire."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Labajala samm (Flat-foot step)",
+     "Polka samm (Polka step)",
+     "Count it: 1-2-3, 2-2-3 (three counts a bar).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a quiet village waltz transformed into a stadium-sized symbol of national survival.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the flat-foot walk",
+   "level": "The Grounding",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the flat-foot walk.",
+      "Level: The Grounding. Difficulty of the dance overall: beginner.",
+      "Your instructor: A seasoned 'tantsujuht' (dance leader) who emphasizes precision, heritage, and the collective spirit."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but grounded; weight is kept low and stable.",
+      "Couples often hold hands in a closed or semi-open position; in group dances, hands may be on hips or joined in a circle.",
+      "Stable and quiet; movement is concentrated in the legs and feet."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 2/4.",
+      "Rhythm pattern: Steady, grounded pulses with emphasis on the first beat..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Labajala samm (Flat-foot step)",
+      "Step 2: Polka samm (Polka step)",
+      "Footwork from the sources: Characterized by the 'flat-foot' (labajala) technique where the dancer does not rise onto the toes.",
+      "Drill: Walking in 3/4 time keeping the heel and toe hitting simultaneously"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Hüplev samm (Skipping step)",
+      "Drill: Maintaining a level head height while moving (no bouncing)"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rising onto the balls of the feet (relevé) which breaks the traditional 'flat-foot' aesthetic."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 3/4 rhythmic tapping with feet while seated; arm movements mimic the weaving patterns of the group dances. · For children: The 'Kaerajaan' mimicry steps, imitating farm tasks or animals."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 3/4 rhythmic tapping with feet while seated; arm movements mimic the weaving patterns of the group dances.",
+      "For children: The 'Kaerajaan' mimicry steps, imitating farm tasks or animals."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the flat-foot walk.",
+      "The dance is a primary expression of Estonian national identity.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Basic couple rotation",
+   "level": "The Connection",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Basic couple rotation.",
+      "Level: The Connection. Difficulty of the dance overall: beginner.",
+      "Your instructor: A seasoned 'tantsujuht' (dance leader) who emphasizes precision, heritage, and the collective spirit."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but grounded; weight is kept low and stable.",
+      "Couples often hold hands in a closed or semi-open position; in group dances, hands may be on hips or joined in a circle.",
+      "Stable and quiet; movement is concentrated in the legs and feet."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 2/4.",
+      "Rhythm pattern: Steady, grounded pulses with emphasis on the first beat..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Labajala samm (Flat-foot step)",
+      "Step 2: Polka samm (Polka step)",
+      "Drill: Closed position hold with steady torso"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Hüplev samm (Skipping step)",
+      "Labajalavalss: A waltz step performed with flat feet and no vertical rise.",
+      "Drill: Rotating 360 degrees over six counts using flat steps"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rising onto the balls of the feet (relevé) which breaks the traditional 'flat-foot' aesthetic."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 3/4 rhythmic tapping with feet while seated; arm movements mimic the weaving patterns of the group dances. · For children: The 'Kaerajaan' mimicry steps, imitating farm tasks or animals."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 3/4 rhythmic tapping with feet while seated; arm movements mimic the weaving patterns of the group dances.",
+      "For children: The 'Kaerajaan' mimicry steps, imitating farm tasks or animals."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Transitions from small circles or couple rotations to massive, stadium-wide geometric patterns."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Basic couple rotation.",
+      "Anna Raudkats is credited with the first major systematization of the dances in her 1926 book 'Eesti rahvatantsud'.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Estonian folk dance",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Estonian folk dance.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: A seasoned 'tantsujuht' (dance leader) who emphasizes precision, heritage, and the collective spirit."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but grounded; weight is kept low and stable.",
+      "Couples often hold hands in a closed or semi-open position; in group dances, hands may be on hips or joined in a circle.",
+      "Stable and quiet; movement is concentrated in the legs and feet."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 2/4.",
+      "Rhythm pattern: Steady, grounded pulses with emphasis on the first beat..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Polka samm (Polka step)",
+      "Step 2: Hüplev samm (Skipping step)"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Labajalavalss: A waltz step performed with flat feet and no vertical rise."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rising onto the balls of the feet (relevé) which breaks the traditional 'flat-foot' aesthetic."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 3/4 rhythmic tapping with feet while seated; arm movements mimic the weaving patterns of the group dances. · For children: The 'Kaerajaan' mimicry steps, imitating farm tasks or animals."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 3/4 rhythmic tapping with feet while seated; arm movements mimic the weaving patterns of the group dances.",
+      "For children: The 'Kaerajaan' mimicry steps, imitating farm tasks or animals."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Transitions from small circles or couple rotations to massive, stadium-wide geometric patterns."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Estonian folk dance.",
+      "The tradition descends from European folk dance lineages, specifically influenced by Northern European circle and partner dance traditions.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 100,
+  "meter": "3/4 or 2/4",
+  "rhythm_pattern": "Steady, grounded pulses with emphasis on the first beat.",
+  "instruments": [
+   "Accordion",
+   "Fiddle",
+   "Bagpipe (torupill)",
+   "Kannel"
+  ],
+  "vocal_style": "Historically runic chanting; modernly instrumental or choral.",
+  "musical_form": "Binary or ternary folk tunes with repeated sections.",
+  "mood": [
+   "Steady",
+   "Calm",
+   "Communal",
+   "Sturdy"
+  ],
+  "sound_description": "A blend of melodic fiddle or accordion lines over a steady, rhythmic pulse, often featuring the drone-like qualities of the traditional torupill.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Estonian folk dance (Estonia). Meter 3/4 or 2/4. Tempo about 100 bpm. Rhythm pattern: Steady, grounded pulses with emphasis on the first beat.. Instruments: Accordion, Fiddle, Bagpipe (torupill), Kannel. Vocal style: Historically runic chanting; modernly instrumental or choral.. Form: Binary or ternary folk tunes with repeated sections.. Mood: Steady, Calm, Communal, Sturdy. It should sound like this: A blend of melodic fiddle or accordion lines over a steady, rhythmic pulse, often featuring the drone-like qualities of the traditional torupill. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 70
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 100
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "7aujEEhCHHE",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Performers wear regional folk dress (rahvarõivad) featuring parish-specific embroidery and patterns. The primary modern setting is the Kalevi Keskstaadion in Tallinn during the five-yearly Dance Festival.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AXVIII_tantsupidu_%282%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ATallinna_song_festival6.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AXIX_%C3%BCldtantsupidu%2C_ettevalmistused_02.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/XVIII_tantsupidu_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/XVIII_tantsupidu_%282%29.jpg/1280px-XVIII_tantsupidu_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Egon Tintse / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AXVIII_tantsupidu_%282%29.jpg",
+    "description": "18th Estonian Dance Celebration."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tallinna_song_festival6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Tallinna_song_festival6.jpg/1280px-Tallinna_song_festival6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "MaSii / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATallinna_song_festival6.jpg",
+    "description": "Tallinn dance festival 2009"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/XIX_%C3%BCldtantsupidu%2C_ettevalmistused_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/XIX_%C3%BCldtantsupidu%2C_ettevalmistused_02.JPG/1280px-XIX_%C3%BCldtantsupidu%2C_ettevalmistused_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ivo Kruusamägi / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AXIX_%C3%BCldtantsupidu%2C_ettevalmistused_02.JPG",
+    "description": "Preparations for XIX Estonian Dance Celebration."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/XIX_%C3%BCldtantsupidu_16.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/XIX_%C3%BCldtantsupidu_16.JPG/1280px-XIX_%C3%BCldtantsupidu_16.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ivo Kruusamägi / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AXIX_%C3%BCldtantsupidu_16.JPG",
+    "description": "XIX üldtantsupidu Kalevi keskstaadionil."
+   }
+  ],
+  "footage": [
+   {
+    "title": "Crescendo 224 - The Baltic Rites of Spring - Seattle Public Library",
+    "url": "https://archive.org/details/scm-408029-crescendo224-thebalticritesof",
+    "year": 2014,
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Geometric patterns from above",
+   "Intricate silver brooches",
+   "Striped wool skirts in motion",
+   "The green grass of the stadium"
+  ],
+  "costume_notes": "Performers wear regional folk dress (rahvarõivad) featuring parish-specific embroidery and patterns. The primary modern setting is the Kalevi Keskstaadion in Tallinn during the five-yearly Dance Festival.",
+  "setting_notes": "The dance is a primary expression of Estonian national identity. It is performed at local village festivities and reaches its peak during the UNESCO-recognized Song and Dance Celebrations.",
+  "map": {
+   "country": "Estonia",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "508 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 508,
+  "counting": "1-2-3, 2-2-3 (three counts a bar)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "remate",
+   "right left right",
+   "hop back",
+   "un dos",
+   "let's go",
+   "putar"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Estonian_Dance_Festival",
+  "https://www.wikidata.org/wiki/Q65260156"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "30c6c436f2b1327649b786a2a9e3d855ad97a357d4e50590ce59c01ff7d9d3c3",
+ "hero_checked": "pass"
+}

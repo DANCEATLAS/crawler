@@ -5,7 +5,7 @@
   "autonomy",
   "demo_first"
  ],
- "written_at": "2026-12-17T03:29:09Z",
+ "written_at": "2026-12-24T18:26:35Z",
  "question": 2,
  "sources": [
   {
@@ -43,36 +43,67 @@
    "year": "2024",
    "journal": "arXiv (a preprint: not reviewed)",
    "cited_by": 0
+  },
+  {
+   "url": "https://europepmc.org/article/MED/22459668",
+   "kind": "paper",
+   "title": "Outcomes of social care for adults: developing a preference-weighted measure",
+   "authors": "Netten A, Burge P, Malley J, Potoglou D, Towers AM, Brazier J, Flynn T, Forder J, Wall B.",
+   "year": "2012",
+   "journal": "Health technology assessment (Winchester, England)",
+   "cited_by": 257
+  },
+  {
+   "url": "https://europepmc.org/article/MED/26926837",
+   "kind": "paper",
+   "title": "Implementing a social network intervention designed to enhance and diversify support for people with long-term conditions. A qualitative study",
+   "authors": "Kennedy A, Vassilev I, James E, Rogers A.",
+   "year": "2016",
+   "journal": "Implementation science : IS",
+   "cited_by": 50
+  },
+  {
+   "url": "https://europepmc.org/article/MED/34369801",
+   "kind": "paper",
+   "title": "A Systematic Review of Shared Decision-Making Interventions for Service Users With Serious Mental Illnesses: State of the Science and Future Directions",
+   "authors": "Thomas EC, Ben-David S, Treichler E, Roth S, Dixon LB, Salzer M, Zisman-Ilani Y.",
+   "year": "2021",
+   "journal": "Psychiatric services (Washington, D.C.)",
+   "cited_by": 38
+  },
+  {
+   "url": "https://europepmc.org/article/MED/35619044",
+   "kind": "paper",
+   "title": "Preference Elicitation Techniques Used in Valuing Children's Health-Related Quality-of-Life: A Systematic Review",
+   "authors": "Bailey C, Howell M, Raghunandan R, Salisbury A, Chen G, Coast J, Craig JC, Devlin NJ, Huynh E, Lancsar E, Mulhern BJ, Norman R, Petrou S, Ratcliffe J, Street DJ",
+   "year": "2022",
+   "journal": "PharmacoEconomics",
+   "cited_by": 29
   }
  ],
- "indexes_that_did_not_answer": [
+ "read_from": [
+  "arXiv",
   "Europe PMC"
  ],
- "quotes_offered": 3,
+ "quotes_offered": 2,
  "findings": [
   {
-   "finding": "Adapting conversational style based on user expertise and allowing flexibility between styles improves user satisfaction.",
+   "finding": "Adapting conversational strategies based on user expertise and allowing flexibility between high-involvement and high-considerateness styles enhances user satisfaction and recommendation effectiveness.",
    "quote": "Our results indicate that adapting conversational strategies based on user expertise and allowing flexibility between styles can enhance both user satisfaction and the effectiveness of recommendations in CRSs.",
    "source": "https://arxiv.org/abs/2504.13095"
   },
   {
-   "finding": "The optimal strategy for asking questions changes as the conversation progresses, moving from attributes to specific items.",
+   "finding": "Optimal preference elicitation strategies are stage-dependent: attribute-based inquiries work in early stages, while item-based strategies become superior as preferences refine.",
    "quote": "We provide empirical evidence that optimal preference elicitation strategies are stage-dependent and context-sensitive: attribute-based inquiries are effective in early stages, while item-based strategies become superior as preferences refine.",
    "source": "https://arxiv.org/abs/2607.06765"
-  },
-  {
-   "finding": "Systems must avoid simplistic guessing games by allowing users to discover their preferences through enriched, dynamic interactions.",
-   "quote": "PEPPER enables realistic user-CRS dialogues without falling into simplistic guessing games, allowing users to gradually discover their preferences through enriched interactions",
-   "source": "https://arxiv.org/abs/2411.16160"
   }
  ],
- "principle": "Effective preference elicitation requires adapting conversational style and inquiry strategies to the specific stage of the interaction and the user's expertise.",
+ "principle": "Adapting conversational style and using stage-aware strategies—such as attribute inquiries early and item options as preferences refine—enhance user satisfaction and preference elicitation.",
  "for_the_teacher": [
-  "Start by asking about general attributes of dance styles before showing specific dance examples.",
-  "Offer the user a choice between a direct, fast-paced interaction style and a more polite, considerate style.",
-  "Avoid repetitive guessing games by ensuring the conversation evolves based on the user's previous feedback.",
-  "Switch to showing specific dance clips once the user has narrowed down their general preferences."
+  "Ask broad attribute questions at the very beginning to understand the learner's general style.",
+  "Switch to showing specific dance item options once the learner's preferences start to become clearer.",
+  "Adjust your conversation pace and directness to match the user's comfort level and expertise."
  ],
- "when_it_does_not_apply": "All findings are based on preprints (Kostric et al., 2025; Xia et al., 2026; Kim et al., 2024) which have not yet been peer-reviewed.",
+ "when_it_does_not_apply": "These findings are drawn from preprint computational and conversational recommender system studies (Kostric et al. 2025; Xia et al. 2026) that have not yet been peer-reviewed.",
  "status": "ok"
 }

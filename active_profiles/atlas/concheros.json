@@ -1,13 +1,66 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Dancers form two concentric circles around central musicians; officers and elders form the inner circle while younger dancers form the outer circle.",
+          "source": "https://en.wikipedia.org/wiki/Concheros"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands hold musical instruments, armadillo lutes, gourd rattles (ayacaxtli), or wooden bows; hands remain free from partnering contact.",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Two concentric circles facing inward toward a central altar and drummers; lieutenants mark the four cardinal directions.",
+      "hips_and_torso": "Movement is concentrated in the torso and legs while maintaining absolute spatial orientation within the circle.",
+      "levels_and_jumps": "Outer circle includes leaps and dynamic turns executed by younger dancers; inner circle moves in grounded steps.",
+      "partnering": "None. Dancers do not touch each other.",
+      "posture": "Upright torso with slight forward engagement, keeping the upper body grounded while feet strike the earth.",
+      "signature_moves": [],
+      "tempo_feel": "Starts at a measured pace in inner circle; builds to vibrant speed in the outer circle before slowing at the conclusion.",
+      "what_to_avoid": "Do not touch other dancers; do not break spatial orientation; do not alter sacred cardinal directions."
+    },
+    "music_profile": {
+      "instruments": [
+        "huehuetl",
+        "teponaztli",
+        "concha (armadillo shell lute)",
+        "conch shell trumpet",
+        "ayoyotes",
+        "ayacaxtli"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "devotional",
+        "ancestral",
+        "rhythmic",
+        "solemn",
+        "energetic"
+      ],
+      "musical_form": "Strophic sacred praises interspersed with percussive dance sequences.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Repetitive driving percussive pulse anchored by huehuetl bass drum beats and high teponaztli wooden rhythms, accented by armadillo-shell strumming and ankle rattles.",
+      "sound_description": "A continuous acoustic landscape marked by deep, resonant huehuetl drum strikes, rhythmic scraping and clicking of armadillo-shell lutes, metallic or shell ankle rattles shaking in sync with footwork, and piercing conch shell calls.",
+      "tempo_bpm": "",
+      "vocal_style": "Resonant group singing of devotional praises and ancestral calls."
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Concentric circles surrounding central drummers and officers, divided into four cardinal sections.",
+      "level_notes": "Sacred community ritual; participation is governed by group lineage and spiritual obligations rather than formal theatrical levels.",
+      "rhythm": "Binary and driving percussive beat supplied by huehuetl and teponaztli drums accompanied by armadillo-shell concha lutes and leg rattles."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f1ede06660eb3fe07b4416213223f68d85cf7003e697041f2cbec033e26cc536",
+  "fingerprint": "f414dd232def4836ac443ef15302afaaa67f9cfa9a024baf0803c4fde6e16c3d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +68,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork",
+      "interaction: learning_units, feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +85,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific step patterns and footwork counts used by traditional Conchero mesas during cardinal direction changes? Evidence needed: Video documentation of traditional Conchero mesa ceremonies showing step mechanics."
     ]
   },
   "id": "atlas:concheros",
@@ -45,7 +97,17 @@
   ],
   "music_options": [],
   "name": "Concheros",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "6ad36eb2fb0e727c",
+      "next_evidence": "Video documentation of traditional Conchero mesa ceremonies showing step mechanics.",
+      "question": "What are the specific step patterns and footwork counts used by traditional Conchero mesas during cardinal direction changes?",
+      "source": "https://en.wikipedia.org/wiki/Concheros",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork counts and step patterns are not described in text sources, which is necessary before interactive motion analysis can be built."
+    }
+  ],
   "research_file": "research_results/concheros.json",
   "runtime_active": false,
   "scope": {
@@ -56,7 +118,11 @@
     "session_modes": []
   },
   "slug": "concheros",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Concheros",
+    "https://www.wikidata.org/wiki/Q5158628",
+    "https://es.wikipedia.org/wiki/Concheros"
+  ],
   "state": "teaching_withheld",
   "video_evidence": []
 }

@@ -1,0 +1,150 @@
+{
+ "slug": "charleston-stroll",
+ "version": 4,
+ "fingerprint": "2263a24e6c852f0b",
+ "asked_at": "2026-12-24T19:53:01Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Charleston_(dance)",
+   "kind": "encyclopedia",
+   "chars": 15178
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Charlestón",
+   "kind": "encyclopedia",
+   "chars": 2205
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Charleston_(danse)",
+   "kind": "encyclopedia",
+   "chars": 4909
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Charleston_(dança)",
+   "kind": "encyclopedia",
+   "chars": 1298
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Charleston_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 3878
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Charleston rhythm was popularized by a 1923 tune by James P. Johnson in the Broadway show Runnin' Wild.",
+   "stands_on": "https://en.wikipedia.org/wiki/Charleston_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Charlestón",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "fue popularizado por una melodía de 1923 llamada The Charleston, del compositor James P. Johnson. Esta melodía formaba parte del espectáculo de Broadway Runnin' Wild"
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Charleston_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le titre The Charleston est composé par le pianiste de jazz américain James P. Johnson (considéré comme « le père du piano stride ») pour sa comédie musicale de Broadway « Runnin' Wild » créée le 29 octobre 1923"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Charleston dance reached its peak popularity between mid-1926 and 1927.",
+   "stands_on": "https://en.wikipedia.org/wiki/Charleston_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Charlestón",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El año pico del éxito del charlestón fue desde mediados de 1926 a 1927"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "James P. Johnson observed the dance as early as 1913 at the Jungles Casino in New York City.",
+   "stands_on": "https://en.wikipedia.org/wiki/Charleston_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Guinness World Record for the largest Charleston dance reached 1,096 participants in 2018.",
+   "stands_on": "https://en.wikipedia.org/wiki/Charleston_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 20s Partner Charleston, leaders touch their left foot back on counts 1 and 2 while followers touch their right foot in front.",
+   "stands_on": "https://en.wikipedia.org/wiki/Charleston_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In France, Josephine Baker performed the Charleston with resounding success in Parisian cabarets starting in 1925.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Charleston_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Charleston is danced to fast music with tempos ranging from 50 to 75 bars per minute.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Charleston_(danse)",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Charleston_(Tanz)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Der Charleston ist ein verhältnismäßig schneller Tanz bei 50 bis 75 Takten pro Minute."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 4,
+  "otherwise": 0,
+  "part": 1,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Charlestón",
+   "quote": "El origen de este baile es anterior a su éxito a nivel nacional, ya que parece haberse originado como una danza folclórica de la población de raza negra de los puertos —entre ellos Charleston (Carolina del Sur)— hacia el año 1903.",
+   "why": "no"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Charleston_(Tanz)",
+   "quote": "In Europa wurde er 1925 durch Josephine Baker bekannt.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

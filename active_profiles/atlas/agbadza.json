@@ -1,13 +1,96 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Extended duration",
+          "Complex drum language interpretations"
+        ],
+        "counts": "Simple 4-count phrases matching the bell.",
+        "duration_minutes": "5",
+        "game_version": "The 'Follow the Leader' game where children mimic the 'chicken' motions of the lead dancer."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid acceleration",
+          "Deep knee bends",
+          "Vigorous torso twisting"
+        ],
+        "counts": "Focus on the 1-2-3-4 pulse of the bell.",
+        "seated_version": "Perform the shoulder and arm 'wing' motions while seated, maintaining the rhythmic contraction of the shoulder blades.",
+        "standing_version": "Perform the shoulder movements with a reduced knee flex, using a chair for balance if needed.",
+        "tempo_and_range": "Maintain a steady, moderate tempo; avoid the 'brutal' high-energy acceleration."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Bird-like motions involving the shoulders and omoplates (shoulder blades)",
+      "difficulty": "intermediate",
+      "footwork": "Feet strike the ground alternately in synchronization with the shoulder movements",
+      "formation_and_space": "Open participation; dancers typically face the drum ensemble or move in a communal space",
+      "hips_and_torso": "Strong movements of the shoulders; torso remains engaged in the dooplé stance",
+      "levels_and_jumps": "Low center of gravity (dooplé); no major jumps described",
+      "partnering": "None; individual expression within a group context",
+      "posture": "Dooplé (knees flexed), arms partially folded on the chest",
+      "signature_moves": [
+        {
+          "description": "Bird-like flapping motions created by the rhythmic contraction of the shoulder blades.",
+          "name": "Chicken Motion"
+        }
+      ],
+      "tempo_feel": "Starts slow and light, progressing to energetic and 'brutal' intensity",
+      "what_to_avoid": "Avoid standing with straight legs; the dooplé (flexed knees) is essential for the rhythm."
+    },
+    "music_profile": {
+      "instruments": [
+        "Gankogui (double bell)",
+        "Atoke (banana bell)",
+        "Sogo (lead drum)",
+        "Kidi (response drum)",
+        "Kagan (support drum)",
+        "Axatse (beaded rattle)",
+        "Handclaps"
+      ],
+      "meter": "Compound (often 12/8 feel)",
+      "mood_keywords": [
+        "energetic",
+        "communal",
+        "vigorous",
+        "identitarian"
+      ],
+      "musical_form": "Five sections: Banyinyi, Vutsortsor, Adzo, Hatsatsa, Vutsortsor",
+      "reference_recordings": [
+        {
+          "artist": "Adze",
+          "title": "Rhythm Agbadja"
+        }
+      ],
+      "rhythm_pattern": "Recurring bell timeline with interlocking drum support",
+      "sound_description": "A dense, high-energy polyrhythmic texture anchored by a metallic bell timeline. The lead Sogo drum provides 'drum language' cues that direct the ensemble, while call-and-response vocals and rhythmic handclaps create a layered, conversational sound.",
+      "tempo_bpm": "Variable, starting slow and accelerating to high speed",
+      "vocal_style": "Call and response (Se Se Se Ioooo / Aho Aho Ahoooo)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Assume the dooplé posture with knees flexed and torso slightly forward.",
+        "Position arms partially folded across the chest, mimicking wings.",
+        "Initiate rhythmic contractions of the shoulders and shoulder blades.",
+        "Strike the feet alternately against the ground in time with the Gankogui bell.",
+        "Increase intensity and speed as the Sogo drum signals the transition to Vutsortsor."
+      ],
+      "formation": "Open social gathering; often performed in a circle or informal group where everyone can join.",
+      "level_notes": "Beginners should focus on the 'dooplé' knee flex and the shoulder rhythm before attempting the full 'chicken' motion.",
+      "rhythm": "Based on a recurring bell timeline (Gankogui) with call-and-response vocals."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "06898f9c993fc8a6e811c3a2abdd75d359498e8ae50d299bb069c0447e7acb1a",
+  "fingerprint": "cd765ee7b845f8d6df842bb3c73eec22b8b2096b00cf6d981c2910592a6bad38",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +98,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 'drum language' signals used by the Sogo to communicate with dancers? Evidence needed: https://en.wikipedia.org/wiki/Agbadza"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +115,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific visual differences between the 'light' and 'brutal' phases of the Vutsortsor? Evidence needed: https://fr.wikipedia.org/wiki/Agbadja"
     ]
   },
   "id": "atlas:agbadza",
@@ -45,7 +127,26 @@
   ],
   "music_options": [],
   "name": "Agbadza",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "25d4fd5f8d66889b",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Agbadja",
+      "question": "What are the specific visual differences between the 'light' and 'brutal' phases of the Vutsortsor?",
+      "source": "https://fr.wikipedia.org/wiki/Agbadja",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately teach the progression of intensity described in the French source."
+    },
+    {
+      "domain": "research",
+      "id": "af6dff5c7e0be4b4",
+      "next_evidence": "https://en.wikipedia.org/wiki/Agbadza",
+      "question": "What are the specific 'drum language' signals used by the Sogo to communicate with dancers?",
+      "source": "https://en.wikipedia.org/wiki/Agbadza",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide concrete cues for the lesson ladder and interactive feedback."
+    }
+  ],
   "research_file": "research_results/agbadza.json",
   "runtime_active": false,
   "scope": {
@@ -58,7 +159,8 @@
   "slug": "agbadza",
   "sources": [
     "https://en.wikipedia.org/wiki/Agbadza",
-    "https://www.motac.gov.gh/en/wp-content/uploads/TRADITIONAL-DANCE-OF-THE-EWES-AGBAZA.pdf"
+    "https://www.wikidata.org/wiki/Q30632442",
+    "https://fr.wikipedia.org/wiki/Agbadja"
   ],
   "state": "researching",
   "video_evidence": []

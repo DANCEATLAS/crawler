@@ -1,13 +1,65 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Solo spirit impersonator visiting village households supported by an accompanist playing the tembere drum and singing paddana.",
+          "source": "https://en.wikipedia.org/wiki/Aati_kalenja"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "holding an umbrella made of dry palm leaves and sprinkling a mixture of charcoal, turmeric, and tamarind water",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "solo house-to-house ritual processional movement in villages",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "none; solo dancer supported by a drummer-singer",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "sprinkling water mixed with charcoal, turmeric powder, and tamarind around house yards to ward off evil spirits and disease",
+          "name": "water sprinkling ritual"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "avoid disrespecting the sacred nature of the ritual or imitating sacred spirit impersonation without community authority"
+    },
+    "music_profile": {
+      "instruments": [
+        "tembere drum"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "sacred",
+        "ritualistic",
+        "protective",
+        "agrarian"
+      ],
+      "musical_form": "narrative folk recitation with drum accompaniment",
+      "reference_recordings": [],
+      "rhythm_pattern": "tembere drum beats accompanying paddana recitation",
+      "sound_description": "The music consists of vocal recitations of Tulu paddana songs accompanied by rhythmic beats on the traditional tembere drum.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "recitation of Tulu paddana narrative folk songs"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "solo dancer visiting private households accompanied by a drummer",
+      "level_notes": "technique not described in sources",
+      "rhythm": "rhythms played on the tembere drum"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "fd9c4c6b48f0c5399c88003df189ec251bd9e31a384468ddc4a17887b869c244",
+  "fingerprint": "a0088b5cc2e1e8bf008b5ab437ca74cd3231685696b366dc343fc0bbfdec5de3",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +67,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "movement: footwork, posture",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, prerequisites",
       "Investigate: For the documented Mugera variant, which learner goals and movement translations are community-permitted, and which interactions must remain contextual only? Evidence needed: Within an eligible existing Atlas research slot, find explicit public community-authored guidance on variant identity, permitted teaching and adaptation. Preserve unknowns and cultural holds. If guidance is absent, leave embodied objectives unresolved; no outreach or imitation exercise."
     ],
     "review": [
@@ -35,7 +86,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific movement steps and posture mechanics are performed by the Nalike dancer during house visits? Evidence needed: Field video recordings or ethnographic documentation of Aati Kalenja house performances."
     ]
   },
   "id": "atlas:aati-kalenja",
@@ -48,6 +100,15 @@
   "name": "Aati Kalenja",
   "open_questions": [
     {
+      "domain": "video",
+      "id": "e8ad7d6176f7a9a2",
+      "next_evidence": "Field video recordings or ethnographic documentation of Aati Kalenja house performances.",
+      "question": "What specific movement steps and posture mechanics are performed by the Nalike dancer during house visits?",
+      "source": "https://en.wikipedia.org/wiki/Aati_kalenja",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement technical details are absent from current sources, preventing dance movement analysis."
+    },
+    {
       "domain": "research",
       "id": "b7da571b948e97d3",
       "next_evidence": "Within an eligible existing Atlas research slot, find explicit public community-authored guidance on variant identity, permitted teaching and adaptation. Preserve unknowns and cultural holds. If guidance is absent, leave embodied objectives unresolved; no outreach or imitation exercise.",
@@ -57,7 +118,7 @@
       "why_needed": "The current dossier has no research file, units or reviewed adaptations. Its linked source describes a ritual revival; public documentation does not establish instructional permission."
     }
   ],
-  "research_file": null,
+  "research_file": "research_results/aati-kalenja.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -69,8 +130,8 @@
   "slug": "aati-kalenja",
   "sources": [
     "https://en.wikipedia.org/wiki/Aati_kalenja",
-    "https://diff.wikimedia.org/2024/11/04/reviving-tuluvas-aati-month-saving-the-endangered-mugera-aati-kalenja-tradition/"
+    "https://www.wikidata.org/wiki/Q4662783"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

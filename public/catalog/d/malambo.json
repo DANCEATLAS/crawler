@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "malambo",
  "name": "Malambo",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AR"
@@ -12,11 +12,13 @@
   "name": "Malambo",
   "country": "Argentina",
   "country_code": "AR",
+  "flag_emoji": "🇦🇷",
   "region": "Pampas",
+  "family": "folk-circle",
   "era": "17th century (gaucho competitive duels)",
   "tagline": "Competitive solo gaucho footwork duel of the Pampas.",
-  "profile": "Malambo is a solo, traditionally all-male competitive gaucho dance from the Pampas, with no formal choreography. Dancers face off in counterpoint, displaying elaborate percussive footwork - zapateados (stomping) and cepillados (brushing) - often with spinning boleadoras and accompanied by guitar and bombo (English Wikipedia). Two main styles exist: estilo sureño (southern) and estilo norteño (northern, faster). The first musical version was published by Ventura Lynch in 1883.",
-  "insight": "Malambo is the central solo expression of gaucho identity; the National Malambo Festival has been held in Laborde, Córdoba, since 1966, and the troupe Malevo brought it to a global audience on America's Got Talent in 2016 (English Wikipedia).",
+  "profile": "Malambo is a percussive Argentine folk dance originating in the 17th-century Pampas. Traditionally a competitive duel between men, it focuses on intricate footwork—zapateados and cepillados—performed to the rhythm of guitar and bombo. Modern practice includes solo, group, and female-led performances, with two primary regional styles: the faster, more aggressive Norteño and the solemn, leg-focused Sureño.",
+  "insight": "In the 17th-century Pampas, gauchos performed Malambo as a high-stakes duel, sometimes dancing around lit candles or knives to prove their skill without tripping or extinguishing the flames.",
   "aliases": [
    "Malambo sureño",
    "Malambo norteño",
@@ -30,7 +32,10 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Malambo_(dance)",
-   "https://www.britannica.com/art/Gaucho-dance"
+   "https://www.britannica.com/art/Gaucho-dance",
+   "https://www.wikidata.org/wiki/Q10869884",
+   "https://es.wikipedia.org/wiki/Malambo_(danza)",
+   "https://fr.wikipedia.org/wiki/Malambo_(danse)"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Malambo_(dance)",
   "wikidata_qid": "Q10869884",
@@ -74,10 +79,60 @@
   },
   "lat": -36,
   "lng": -62,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-24T18:10:03Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Malambo emerged in the 17th century within the Pampas region of Argentina as a competitive display of skill among gauchos. Originally a solo, exclusively masculine dance, it functioned as a duel where two men faced each other, performing complex footwork until one conceded. These early performances were often high-stakes; gauchos would dance around lit candles or knives stuck into the ground, demonstrating their precision by avoiding contact with the flames or blades. The dance is defined by the 'mudanza', a series of combined foot movements that constitute the core of the performance. A 'repique'—a rapid, distinct sound produced by the feet—serves as a transition, signaling the end of one mudanza and the start of another. Each sequence is performed with 'ida y vuelta', meaning the dancer repeats the pattern using the opposite foot. The dance is deeply tied to the gaucho identity, reflecting the ruggedness of the Pampas. While historically male-dominated, the tradition has evolved significantly. Since 2018, the Campeonato Nacional de Malambo Femenino in Carlos Paz has provided a formal competitive space for women, challenging the long-standing invisibilization of female practitioners. Today, Malambo is performed solo, in synchronized groups, or in counterpoint duels. Major events like the Festival Nacional del Malambo in Laborde, held since 1966, continue to preserve and promote the dance, while global troupes like Malevo and Legión have introduced the style to international audiences through television and stage performances. The dance remains a living tradition, adapting to modern contexts while maintaining its technical rigor and competitive spirit.",
+  "album_candidates": [
+   {
+    "title": "Malambo pampa N°5",
+    "artist": "Raúl Maldonado",
+    "source": "https://fr.wikipedia.org/wiki/Malambo_(danse)",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/The_Chakaymanta_Dance_School_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/The_Chakaymanta_Dance_School_%284%29.jpg/1280px-The_Chakaymanta_Dance_School_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5496,
+    "height": 3664,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Ministerio de Cultura de la Nación Argentina / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThe_Chakaymanta_Dance_School_%284%29.jpg",
+    "description": "Buenos Aires, 01 de diciembre de 2017\nEl Ministerio de Cultura de la Nación homenajeó a la Escuela de Danza Chakaymanta, de Mendoza, en el Museo de Casa Rosada. Con motivo de sus 45 años de trabajo, la asociación civil fue invitada a realizar una presentación artística. El homenaje fue declarado de Interés Cultural.\nEn el evento estuvieron presentes el ministro de Cultura de la Nación, Pablo Avell"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/The_Chakaymanta_Dance_School_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/The_Chakaymanta_Dance_School_%287%29.jpg/1280px-The_Chakaymanta_Dance_School_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5632,
+    "height": 3754,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Ministerio de Cultura de la Nación Argentina / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThe_Chakaymanta_Dance_School_%287%29.jpg",
+    "description": "Buenos Aires, 01 de diciembre de 2017\nEl Ministerio de Cultura de la Nación homenajeó a la Escuela de Danza Chakaymanta, de Mendoza, en el Museo de Casa Rosada. Con motivo de sus 45 años de trabajo, la asociación civil fue invitada a realizar una presentación artística. El homenaje fue declarado de Interés Cultural.\nEn el evento estuvieron presentes el ministro de Cultura de la Nación, Pablo Avell"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Malambo_solista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Malambo_solista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 967,
+    "height": 717,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Overkill53 / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMalambo_solista.jpg",
+    "description": "Man dancing Malambo, a folk dance of gaucho culture. Gauchos are skilled horsemen who live in Argentina, Paraguay and southern Brazil."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -106,6 +161,247 @@
    "zamba",
    "pericon"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Originating in the 17th-century Pampas, Malambo began as a competitive duel between gauchos. It was popularized in the early 19th century and first documented musically by Ventura Lynch in 1883. The dance has transitioned from a spontaneous rural duel to a structured competitive discipline showcased in national festivals.",
+   "how_it_is_danced": "The dance consists of 'mudanzas'—complex combinations of 'zapateado' (stomping) and 'cepillado' (brushing). Dancers use a 'repique' to transition between sequences. Performance requires 'ida y vuelta', where the dancer executes the same movement pattern using the opposite foot. Posture is critical for balance and aesthetic presentation.",
+   "music_and_instruments": "The music is characterized by a 6/8 rhythmic meter. The primary instrument is the guitar, often accompanied by the 'bombo legüero' in the northern regions. The music serves as a rhythmic foundation for the dancer's percussive footwork.",
+   "costume_and_setting": "Costumes vary by region. In the South, dancers wear 'botas de potro' (rawhide boots without soles), 'chiripá', and 'calzoncillo cribado'. In the North, due to rocky terrain and brush, dancers wear leather boots with soles, 'bombachas' (wide trousers), and ponchos.",
+   "occasions_and_meaning": "Malambo is a competitive art form centered on technical skill, strength, and endurance. It is performed at festivals like the Festival Nacional del Malambo in Laborde to strengthen social bonds and celebrate national culture. It serves as a symbol of gaucho identity and resilience.",
+   "notable_figures": "Ivana Carrazco and Jose Luis Baez (founders of the National Women's Malambo Championship), Ventura Lynch (first to publish musical versions), and troupes like Malevo and Legión.",
+   "regional_variants": "The 'estilo norteño' is faster, more aggressive, and emphasizes foot resistance. The 'estilo sureño' is more solemn, focusing on leg movement and muscle contraction, often performed with bare feet or thin rawhide boots.",
+   "lineage": "An Argentine folk dance rooted in the rural gaucho traditions of the Pampas, with historical influence from the Banda Oriental region."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Zapateado: Stomping the floor with the feet.",
+    "Cepillado: Brushing or scrubbing the floor with the foot.",
+    "Repique: A rapid, sharp sound made by the feet to transition between sequences.",
+    "Ida y vuelta: Executing a sequence with one foot, then repeating it with the other."
+   ],
+   "rhythm": "6/8 meter",
+   "formation": "Solo, counterpoint duels, or synchronized groups.",
+   "level_notes": "Advanced: requires high physical stamina, precise footwork, and core control."
+  },
+  "claims": [
+   {
+    "text": "Malambo is a solo, traditionally all-male competitive gaucho dance from the Pampas.",
+    "source": "https://en.wikipedia.org/wiki/Malambo_(dance)"
+   },
+   {
+    "text": "The first musical version of malambo was published by Ventura Lynch in 1883.",
+    "source": "https://en.wikipedia.org/wiki/Malambo_(dance)"
+   },
+   {
+    "text": "The Festival Nacional del Malambo has been held in Laborde since 1966.",
+    "source": "https://en.wikipedia.org/wiki/Malambo_(dance)"
+   },
+   {
+    "text": "The two main styles are the 'estilo sureño' and 'estilo norteño'.",
+    "source": "https://en.wikipedia.org/wiki/Malambo_(dance)"
+   },
+   {
+    "text": "The first National Female Malambo Championship was held in 2018.",
+    "source": "https://en.wikipedia.org/wiki/Malambo_(dance)"
+   },
+   {
+    "text": "Mudanzas are the combined foot movements that constitute the Malambo.",
+    "source": "https://es.wikipedia.org/wiki/Malambo_(danza)"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:The Chakaymanta Dance School (4).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/The_Chakaymanta_Dance_School_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/The_Chakaymanta_Dance_School_%284%29.jpg/1280px-The_Chakaymanta_Dance_School_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5496,
+    "height": 3664,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Ministerio de Cultura de la Nación Argentina",
+    "description": "Buenos Aires, 01 de diciembre de 2017\nEl Ministerio de Cultura de la Nación homenajeó a la Escuela de Danza Chakaymanta, de Mendoza, en el Museo de Casa Rosada. Con motivo de sus 45 años de trabajo, la asociación civil fue invitada a realizar una presentación artística. El homenaje fue declarado de Interés Cultural.\nEn el evento estuvieron presentes el ministro de Cultura de la Nación, Pablo Avell",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThe_Chakaymanta_Dance_School_%284%29.jpg",
+    "attribution": "Ministerio de Cultura de la Nación Argentina / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:The Chakaymanta Dance School (7).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/The_Chakaymanta_Dance_School_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/The_Chakaymanta_Dance_School_%287%29.jpg/1280px-The_Chakaymanta_Dance_School_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5632,
+    "height": 3754,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Ministerio de Cultura de la Nación Argentina",
+    "description": "Buenos Aires, 01 de diciembre de 2017\nEl Ministerio de Cultura de la Nación homenajeó a la Escuela de Danza Chakaymanta, de Mendoza, en el Museo de Casa Rosada. Con motivo de sus 45 años de trabajo, la asociación civil fue invitada a realizar una presentación artística. El homenaje fue declarado de Interés Cultural.\nEn el evento estuvieron presentes el ministro de Cultura de la Nación, Pablo Avell",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThe_Chakaymanta_Dance_School_%287%29.jpg",
+    "attribution": "Ministerio de Cultura de la Nación Argentina / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Malambo solista.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Malambo_solista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Malambo_solista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 967,
+    "height": 717,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Overkill53",
+    "description": "Man dancing Malambo, a folk dance of gaucho culture. Gauchos are skilled horsemen who live in Argentina, Paraguay and southern Brazil.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMalambo_solista.jpg",
+    "attribution": "Overkill53 / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "6/8",
+   "rhythm_pattern": "6/8 rhythmic cycle",
+   "instruments": [
+    "Guitar",
+    "Bombo legüero"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "Rhythmic accompaniment for percussive footwork",
+   "mood_keywords": [
+    "Energetic",
+    "Solemn",
+    "Competitive"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Malambo pampa N°5",
+     "artist": "Raúl Maldonado"
+    },
+    {
+     "title": "Malambo",
+     "artist": "Alberto Ginastera"
+    }
+   ],
+   "sound_description": "The music is driven by a repetitive 6/8 rhythm, typically featuring guitar strumming and the deep, resonant beat of the bombo legüero, providing a steady pulse for the dancer's percussive footwork."
+  },
+  "movement_profile": {
+   "posture": "Upright and controlled, essential for balance and image.",
+   "footwork": "Zapateados (stomping) and cepillados (brushing/scrubbing).",
+   "arms_and_hands": "Generally held along the body or at shoulder height.",
+   "hips_and_torso": "Requires constant muscle contraction, particularly in the thighs and calves.",
+   "formation_and_space": "Solo, counterpoint duels, or synchronized groups.",
+   "partnering": "Competitive counterpoint; dancers take turns executing mudanzas.",
+   "tempo_feel": "Fast and frenetic in the North; solemn and grave in the South.",
+   "signature_moves": [
+    {
+     "name": "Mudanza",
+     "description": "A unique combination of basic foot movements."
+    },
+    {
+     "name": "Repique",
+     "description": "A rapid foot sound signaling the end of a sequence."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "advanced",
+   "what_to_avoid": "Avoid losing balance or posture; in historical contexts, avoid tripping or knocking over objects like knives or candles."
+  },
+  "episode_brief": {
+   "title_hook": "The Gaucho Duel: The Rhythm of the Pampas",
+   "logline": "Discover the high-stakes world of Malambo, where the floor is the instrument and the gaucho is the master.",
+   "beats": [
+    "Introduction to the Pampas landscape and the gaucho spirit.",
+    "The history of the competitive duel.",
+    "Demonstration of the Norteño versus Sureño styles.",
+    "The role of the guitar and bombo legüero.",
+    "The evolution of Malambo into modern festivals.",
+    "The rise of female Malambo dancers.",
+    "A look at the technical complexity of the mudanza."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic zapateado rhythm.",
+     "drills": [
+      "Practice simple rhythmic stomping to a 6/8 beat.",
+      "Learn the difference between a stomp and a brush."
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute a basic mudanza.",
+     "drills": [
+      "Combine stomps and brushes into a 4-count sequence.",
+      "Practice the ida y vuelta transition."
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Perform a full sequence with a repique.",
+     "drills": [
+      "Integrate the repique transition.",
+      "Maintain posture while increasing tempo."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Wide-angle shots of the Pampas plains.",
+    "Close-ups of boots striking the earth.",
+    "The silhouette of a dancer against a sunset.",
+    "Traditional gaucho attire details."
+   ],
+   "instructor_persona": "A seasoned Malambo competitor from Córdoba with deep knowledge of both northern and southern styles.",
+   "music_cue": "A rhythmic 6/8 guitar strumming pattern building into a bombo beat."
+  },
+  "connections": [
+   {
+    "name": "Chacarera",
+    "relation": "shares_music",
+    "note": "Both are Argentine folk dances that utilize the guitar and bombo."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Focus on rhythmic foot tapping while seated to maintain the 6/8 beat.",
+    "standing_version": "Use a chair for balance support while practicing basic zapateado movements.",
+    "tempo_and_range": "Reduced tempo; focus on small, controlled movements.",
+    "counts": "Simplified 4-count sequences.",
+    "avoid": [
+     "Jumping",
+     "High-impact stomping",
+     "Complex turns"
+    ]
+   },
+   "children": {
+    "game_version": "A rhythm-matching game where children mirror the instructor's simple foot patterns.",
+    "duration_minutes": "15",
+    "counts": "Simple 2-count and 4-count patterns.",
+    "avoid": [
+     "Aggressive stomping",
+     "Complex transitions"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-24T18:10:03Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -384,6 +680,15 @@
    }
   }
  ],
- "fingerprint": "a9483d98c8b7bec4",
- "updated": "2026-12-23"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/malambo.json"
+ },
+ "fingerprint": "36c577b5b18552ed",
+ "updated": "2026-12-24"
 }

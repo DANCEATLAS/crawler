@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "serra",
  "name": "Serra",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GR"
@@ -245,14 +245,11 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
+  "have": 6,
   "of": 6,
-  "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   }
-  ]
+  "via": {
+   "signature_moves": "performance"
+  }
  },
  "teaching_withheld": "Filed under ritual and sacred dances and not yet read as open to all: the story is told, the dance is not taught until its profile has been read for that.",
  "episodes": {
@@ -264,6 +261,6 @@
   "polished": false,
   "file": "episodes/serra.json"
  },
- "fingerprint": "86c55940defeaea6",
- "updated": "2026-12-23"
+ "fingerprint": "d247a3bc8a260e6c",
+ "updated": "2026-12-24"
 }

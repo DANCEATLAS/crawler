@@ -1,6 +1,6 @@
 # Chhau — episode pack
 
-*Status: withheld-chapters · built 2026-12-23 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-24 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check
 
@@ -108,9 +108,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 117 tutorial(s) of the ritual-sacred family studied · videos studied: 117
+Source: 120 tutorial(s) of the ritual-sacred family studied · videos studied: 120
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; uno dos; deong-ttakki-deongtta-eolssu; one two three; satu dua tiga empat; patia; lua pati; le manu; turn to your right side; you have to smile; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
+Cues: 1-2-3; 1-2-3-4; one two three; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side; you have to smile
 
 Sources (8): https://en.wikipedia.org/wiki/Chhau; https://www.wikidata.org/wiki/Q1071518; https://es.wikipedia.org/wiki/Danza_Chhau; https://fr.wikipedia.org/wiki/Chhau_(danse); https://pt.wikipedia.org/wiki/Dança-a-Chhau; https://de.wikipedia.org/wiki/Chhau; https://ich.unesco.org/en/RL/00337; https://archive.org/details/celebrationoflif0000pani

@@ -1,13 +1,62 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Dual-wielded grip with one sword held in each hand, clashing against opponents' blades during choreographed mock combat",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Two opposing ranks representing the White and Black armies, initiating with central solo dialogues, expanding into full-rank skirmishes, and concluding in surrounding encirclement",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Coordinated adversarial pairings and kingly duels, striking swords in set patterns with matched partners",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Simultaneous or alternating clashing of two handheld swords against an opponent's weapons during combat figures.",
+          "name": "Dual sword strike"
+        },
+        {
+          "description": "The culminating tactical formation where the White army surrounds and disarms the Black soldiers.",
+          "name": "Encirclement of the Black King"
+        }
+      ],
+      "tempo_feel": "Escalating rhythmic intensity progressing from formal spoken introductions into rapid striking exchanges",
+      "what_to_avoid": "Performers must be native to Korčula; uncoordinated weapon contact poses immediate physical injury hazards."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "martial",
+        "dramatic",
+        "combative",
+        "regal"
+      ],
+      "musical_form": "A suite shifting across seven distinct dances with varying rhythms matching escalating battle action",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Dramatic spoken dialogue and challenges between the primary characters"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Two opposing groups facing each other, moving from confrontation into clashing circles and encirclement",
+      "level_notes": "Performers must be native to Korčula; intricate dual-sword clashing requires advanced stage combat coordination and timing across seven figures.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "254bbf261e880fd856107e62849ff53e3bc45adb7ff2d33eca373e2eba98e39f",
+  "fingerprint": "a613c5a88c078604964c7de547f5999973ba84bf753fd05573e71c5deabe19c7",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,8 +64,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: footwork, posture",
       "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
@@ -27,14 +75,16 @@
       "language: current human review with evidence and scope",
       "rights: current human review with evidence and scope",
       "social_accessibility: current human review with evidence and scope",
-      "Declare languages, audiences, session modes and territories covered by review"
+      "Declare languages, audiences, session modes and territories covered by review",
+      "Investigate: Are outsiders or non-native descendants permitted to rehearse or learn Moreška choreography in educational contexts? Evidence needed: Written governance charters or public educational policies from the two Korčula sword dance societies."
     ],
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact strike patterns, foot positioning, and tempo counts across each of the seven kolapa dances? Evidence needed: Frame-by-frame video transcription of performances by the Korčula Moreška societies."
     ]
   },
   "id": "atlas:moreska",
@@ -44,9 +94,28 @@
     "Video model observations are candidates, not motion capture or expert verification."
   ],
   "music_options": [],
-  "name": "Moreska",
-  "open_questions": [],
-  "research_file": null,
+  "name": "Moreška",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "c004abf805e97e40",
+      "next_evidence": "Frame-by-frame video transcription of performances by the Korčula Moreška societies.",
+      "question": "What are the exact strike patterns, foot positioning, and tempo counts across each of the seven kolapa dances?",
+      "source": "https://en.wikipedia.org/wiki/More%C5%A1ka",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profiles and instructional ladders cannot be developed without documenting blade angles, foot placements, and safety parameters."
+    },
+    {
+      "domain": "review",
+      "id": "36c3795709c7573c",
+      "next_evidence": "Written governance charters or public educational policies from the two Korčula sword dance societies.",
+      "question": "Are outsiders or non-native descendants permitted to rehearse or learn Moreška choreography in educational contexts?",
+      "source": "https://en.wikipedia.org/wiki/More%C5%A1ka",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source states performers must be native to Korčula, which may restrict formal instruction to local community members."
+    }
+  ],
+  "research_file": "research_results/moreska.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +127,7 @@
   "slug": "moreska",
   "sources": [
     "https://en.wikipedia.org/wiki/More%C5%A1ka",
-    "https://visitkorcula.net/moreska.html"
+    "https://www.wikidata.org/wiki/Q3497322"
   ],
   "state": "teaching_withheld",
   "video_evidence": []

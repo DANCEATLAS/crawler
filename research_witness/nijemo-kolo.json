@@ -2,7 +2,7 @@
  "slug": "nijemo-kolo",
  "version": 4,
  "fingerprint": "e04ddd9dcceb36c0",
- "asked_at": "2026-12-23T18:53:06Z",
+ "asked_at": "2026-12-24T19:47:00Z",
  "human_verified": false,
  "read_against": [
   {
@@ -24,18 +24,115 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
- "readers": [],
- "statements": [],
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Nijemo Kolo is a silent dance originating from the Dalmatian hinterland in southern Croatia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Nijemo_kolo",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Nijemo_Kolo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le Nijemo Kolo est une ronde dansée sans accompagnement musical du sud de la Croatie, dans l'arrière-pays dalmate."
+    },
+    {
+     "source": "https://ich.unesco.org/en/RL/00359",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "Nijemo Kolo, silent circle dance of the Dalmatian hinterland \"HR\" 2011 Representative List The Nijemo Kolo is practised by communities in the Dalmatian hinterland, in southern Croatia.",
+     "in_the_same_words": true
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed in a closed circle by men leading their female partners.",
+   "stands_on": "https://ich.unesco.org/en/RL/00359",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Nijemo_kolo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Nijemo kolo is performed by a group forming a closed circle with the men leading their female partners in quick steps, which are often vigorous and daunting."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The defining feature is that it is performed without music.",
+   "stands_on": "https://ich.unesco.org/en/RL/00359",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Nijemo_kolo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "The most noticeable aspect of the dance is that it performed entirely without music."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Vrlika variant is considered the oldest.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Nijemo_Kolo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is traditionally performed at various festive occasions including weddings and carnivals.",
+   "stands_on": "https://ich.unesco.org/en/RL/00359",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Nijemo_Kolo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Elle est effectuée à plusieurs occasions festives : foires, mariages, carnavals, et autres jours de fêtes, notamment célébrations de saints."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is used as a way to distinguish village identities.",
+   "stands_on": "https://ich.unesco.org/en/RL/00359",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Nijemo_Kolo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Il permet aussi, du fait des différences d'exécution entre villages, de marquer une identité villageoise."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 0,
+  "offered": 10,
   "names_nothing": 0,
-  "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 6,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 1
  },
- "refused": [],
- "verdict": "failed",
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Nijemo_kolo",
+   "quote": "Today, Nijemo kolo continues to be performed by local village groups and can be seen in festivals, competitions, fairs, church celebrations, and weddings.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

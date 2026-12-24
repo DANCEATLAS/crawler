@@ -131,6 +131,18 @@
    "do_not_fit": 38,
    "the_owner_said": 179,
    "day": "2026-12-23"
+  },
+  {
+   "lines": 1336,
+   "by_hand": 603,
+   "by_the_machine": 12,
+   "questions": 808,
+   "questions_by_the_machine": 93,
+   "ties": 1140,
+   "hold": 12,
+   "do_not_fit": 38,
+   "the_owner_said": 179,
+   "day": "2026-12-24"
   }
  ],
  "states": {
@@ -798,7 +810,7 @@
   "N.stage.hero_qc": "partial",
   "N.stage.build": "nightly",
   "N.stage.teaching": "nightly",
-  "N.stage.pedagogy": "nightly",
+  "N.stage.pedagogy": "partial",
   "N.stage.footage": "nightly",
   "N.stage.pictures": "nightly",
   "N.stage.canon": "partial",
@@ -1173,7 +1185,7 @@
   "X.chair.ethnomusicologist": "partial",
   "X.chair.competitive_dancer": "partial",
   "X.chair.teacher_of_thirty_years": "partial",
-  "X.chair.glasses_engineer": "nothing",
+  "X.chair.glasses_engineer": "partial",
   "X.chair.motion_engineer": "nothing",
   "X.chair.voice_agent_engineer": "nothing",
   "X.chair.childrens_safety_regulator": "nothing",
@@ -5503,6 +5515,20 @@
    "how": "new",
    "to": "unknown",
    "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-24",
+   "id": "N.stage.pedagogy",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-24",
+   "id": "X.chair.glasses_engineer",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
   }
  ]
 }

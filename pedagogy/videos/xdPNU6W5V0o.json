@@ -143,5 +143,95 @@
   ],
   "distinctive_method": "Emphasizing internal bodily sensations, such as imagining a line in front of the body and feeling the friction of the inner feet, combined with the traditional lineage philosophy that footwork reveals a dancer's true skill."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-24T18:46:05Z",
+  "window": {
+   "start_s": 83,
+   "end_s": 563,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "02:14",
+      "name": "腰を落とす / Drop lower body",
+      "counts": "",
+      "feet": "Feet together, knees slightly loose",
+      "body": "Drop lower abdomen (tandan) downwards"
+     },
+     {
+      "t": "02:51",
+      "name": "まっすぐ歩く / Walk straight",
+      "counts": "",
+      "feet": "Step forward with toes tracing a straight line on the floor",
+      "body": "Walk straight forward, keeping hips aligned"
+     },
+     {
+      "t": "03:40",
+      "name": "足を擦っていく / Sliding feet",
+      "counts": "",
+      "feet": "Slide inner side of the foot against the floor, ensuring some part of the sole always stays in contact with the ground",
+      "body": "Keep feet close together as you slide forward"
+     },
+     {
+      "t": "06:10",
+      "name": "腰で歩く / Walk from the waist",
+      "counts": "",
+      "feet": "Walking forward while maintaining contact with the floor",
+      "body": "Move the waist forward together with the steps, as if being pulled from the waist"
+     }
+    ],
+    "pattern": "Practice walking forward while dropping the lower body, sliding the inner edge of the feet along a straight line, and moving from the waist.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "1:50",
+      "name": "Lowering the hips",
+      "counts": "",
+      "feet": "Standing in place, feet together",
+      "body": "Lowering the center of gravity by bending the knees slightly and engaging the lower abdomen (tanden)."
+     },
+     {
+      "t": "2:41",
+      "name": "Walking straight",
+      "counts": "",
+      "feet": "Walking forward by tracing a straight line with the toes",
+      "body": "Keeping the upper body stable and upright while walking."
+     },
+     {
+      "t": "3:45",
+      "name": "Rubbing the feet",
+      "counts": "",
+      "feet": "Sliding the feet along the floor without lifting them completely",
+      "body": "Maintaining contact with the floor with the sole of the foot throughout the step."
+     },
+     {
+      "t": "6:10",
+      "name": "Walking from the waist",
+      "counts": "",
+      "feet": "Walking forward",
+      "body": "Initiating the movement from the waist, as if being pulled forward from the center of the body."
+     }
+    ],
+    "pattern": "The steps are combined to form a continuous, smooth walking motion, emphasizing the connection between the lower body and the waist.",
+    "cannot_tell": "The exact rhythm or tempo of the steps, as the teacher does not count aloud.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

@@ -1,13 +1,80 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Processional masquerade band with designated character roles (Pitchy Patchy, Belly Woman, Cow Head, King, Queen) supported by drummers and backup dancers moving along public roads.",
+          "source": "https://en.wikipedia.org/wiki/Junkanoo"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Characters manipulate theatrical props including cattle whips, wooden swords, pitchforks, collection cups, or balance elaborate headdresses.",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Processional troupe marching along roads and open streets, dispersing into surrounding crowds.",
+      "hips_and_torso": "Belly Woman utilizes comic torso and belly movements; general masqueraders engage in energetic street dancing.",
+      "levels_and_jumps": "Ranging from ground acrobatics to elevated dancing on stilts.",
+      "partnering": "Solo character improvisations accompanied by Red-Set Girls backup ensembles and collective marching bands.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Cracking a cattle whip to clear pathways and maintain spectator order.",
+          "name": "Pitchy Patchy Whip Crack"
+        },
+        {
+          "description": "Acrobatic feats performed at houses and parade stops by the lead masquerader.",
+          "name": "Jonkonnu Acrobatic Display"
+        },
+        {
+          "description": "Dancing elevated on wooden stilts, traditionally performed by Cow Head.",
+          "name": "Stilt Walking"
+        }
+      ],
+      "tempo_feel": "Energetic and driving.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Goatskin drums",
+        "Cowbells",
+        "Whistles"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "Energetic",
+        "Celebratory",
+        "Percussive",
+        "Processional"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Kenny Loggins",
+          "title": "Junkanoo Holiday (Fallin'-Flyin')"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Continuous, driving acoustic rhythm built upon goatskin hand and stick drumming, sharp cowbells, and police whistles that govern the tempo and progression of the street parade.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Processional parade along streets and roads",
+      "level_notes": "Participants perform stylized characters with theatrical mime, acrobatics, or stilt walking.",
+      "rhythm": "Choreographed to the rhythm of goatskin drums and cowbells"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "e69fa1ebe50c9082bc115d29511ff2ffa1bfe0da5cc83b28b432c78f9375a714",
+  "fingerprint": "d4cb12ed8dace9b2c426b9bae0b931fef001ae0f1367febca049156cf83226d9",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +82,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: How do contemporary Jamaican Jonkonnu troupes distinguish choreography between traditional Christmas processions and modern August National Festival competitions? Evidence needed: Curriculum documentation or performance guidelines from the Jamaica Cultural Development Commission."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +101,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific step sequences, tempos, and rhythmic counts used by Jamaican Jonkonnu character dancers during street processions? Evidence needed: Field video recordings and choreographic transcriptions of Jamaican Festival Commission Jonkonnu troupes."
     ]
   },
   "id": "atlas:jonkonnu",
@@ -45,7 +113,26 @@
   ],
   "music_options": [],
   "name": "Jonkonnu",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "6378aa07bce1190d",
+      "next_evidence": "Field video recordings and choreographic transcriptions of Jamaican Festival Commission Jonkonnu troupes.",
+      "question": "What are the specific step sequences, tempos, and rhythmic counts used by Jamaican Jonkonnu character dancers during street processions?",
+      "source": "https://archive.org/details/ERIC_ED390786",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profiles currently lack granular footwork and count breakdowns needed to teach or validate steps."
+    },
+    {
+      "domain": "research",
+      "id": "5d70fbd9bce8f7b1",
+      "next_evidence": "Curriculum documentation or performance guidelines from the Jamaica Cultural Development Commission.",
+      "question": "How do contemporary Jamaican Jonkonnu troupes distinguish choreography between traditional Christmas processions and modern August National Festival competitions?",
+      "source": "https://archive.org/details/ERIC_ED390786",
+      "status": "candidate_unreviewed",
+      "why_needed": "Understanding regional context and performance format differences ensures accurate categorization and interactive staging."
+    }
+  ],
   "research_file": "research_results/jonkonnu.json",
   "runtime_active": false,
   "scope": {
@@ -56,7 +143,15 @@
     "session_modes": []
   },
   "slug": "jonkonnu",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Junkanoo",
+    "https://www.wikidata.org/wiki/Q1612069",
+    "https://es.wikipedia.org/wiki/Junkanoo",
+    "https://fr.wikipedia.org/wiki/Junkanoo",
+    "https://de.wikipedia.org/wiki/Junkanoo_Parade",
+    "https://it.wikipedia.org/wiki/Junkanoo",
+    "https://archive.org/details/ERIC_ED390786"
+  ],
   "state": "researching",
   "video_evidence": []
 }

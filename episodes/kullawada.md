@@ -1,6 +1,6 @@
 # Kullawada — episode pack
 
-*Status: draft · built 2026-12-23 · judge 9.5 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-24 · judge 9.5 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Processional walking step in time with the brass band
 NARRATION: Rhythmic shoulder shimmy (moving shoulders forward and back)
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-3 / derecho-izquierdo.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 6/8.
+NARRATION: Count: 1-2-3 / derecho-izquierdo. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Constant, driving eighth-note pulse typical of Andean brass bands.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,10 +121,10 @@ NARRATION: Step 1: Processional walking step in time with the brass band
 NARRATION: Step 2: Rhythmic shoulder shimmy (moving shoulders forward and back)
 NARRATION: Footwork from the sources: Rhythmic marching steps, often with a slight bounce or lift on the beat.
 NARRATION: Drill: Marching in place to a 2/4 beat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / derecho-izquierdo · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Spinning motion with the kapu (distaff) held in the hands
@@ -132,7 +132,7 @@ NARRATION: Step 4: Side-to-side swaying while maintaining the block formation
 NARRATION: Drill: Walking forward with a slight lift on the 'and' count
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / derecho-izquierdo · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -151,7 +151,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm. · For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3 / derecho-izquierdo.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -182,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 6/8.
+NARRATION: Count: 1-2-3 / derecho-izquierdo. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Constant, driving eighth-note pulse typical of Andean brass bands.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,10 +193,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Processional walking step in time with the brass band
 NARRATION: Step 2: Rhythmic shoulder shimmy (moving shoulders forward and back)
 NARRATION: Drill: Holding an imaginary distaff at chest height
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / derecho-izquierdo · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Spinning motion with the kapu (distaff) held in the hands
@@ -207,7 +207,7 @@ NARRATION: Drill: Circular hand rotations in time with the feet
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / derecho-izquierdo · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -226,7 +226,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm. · For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3 / derecho-izquierdo.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear blocks or columns that move through city streets; dancers maintain tight spacing.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -257,7 +257,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 6/8.
+NARRATION: Count: 1-2-3 / derecho-izquierdo. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Constant, driving eighth-note pulse typical of Andean brass bands.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -268,10 +268,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Spinning motion with the kapu (distaff) held in the hands
 NARRATION: Step 2: Side-to-side swaying while maintaining the block formation
 NARRATION: Drill: Isolating the shoulders for forward/back movement
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / derecho-izquierdo · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: El Hilado: The circular motion of the hands mimicking the twisting of wool onto a spindle.
@@ -280,7 +280,7 @@ NARRATION: Drill: Double-time shoulder shimmies over a slow walk
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / derecho-izquierdo · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -299,7 +299,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm. · For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3 / derecho-izquierdo.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear blocks or columns that move through city streets; dancers maintain tight spacing.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -340,9 +340,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 487 tutorial(s) of the folk-circle family studied · videos studied: 487
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; right left right; hop back; un dos; let's go; putar
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3 / derecho-izquierdo
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
+Cues: derecha izquierda; adelante y atrs; derecha; izquierda
 
 Sources (4): https://en.wikipedia.org/wiki/Kullawada; https://www.wikidata.org/wiki/Q3200329; https://es.wikipedia.org/wiki/Kullawada; https://fr.wikipedia.org/wiki/Kullawa

@@ -1,0 +1,453 @@
+{
+ "slug": "odissi",
+ "name": "Odissi",
+ "pack_version": "e2",
+ "built_at": "2026-12-24T19:37:24Z",
+ "researched_at": "2026-12-24T17:46:15Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An authoritative Odissi master dancer who explains the geometric precision and spiritual depth of the art form with warmth and clarity.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Odissi",
+   "Orissi",
+   "Odra-Nritya",
+   "Odra Magadhi"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Odissi",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Sculptures in Motion: The Story of Odissi",
+     "This is Odissi. Ancient roots (2nd-c BCE evidence); revived mid-20th c."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (52bscmW8x80)",
+     "Title card: Odissi · India · Ancient roots (2nd-c BCE evidence); revived mid-20th c"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Odissi originates in Odisha, an eastern coastal state of India, tracing its theoretical foundations to the ancient Sanskrit drama treatise Natya Shastra, which refers to the regional style Odra-Magadhi.",
+     "The earliest physical record of the art form survives in relief carvings dated to the first and second centuries BCE in the Manchapuri and Ranigumpha caves of the Udayagiri and Khandagiri hills near Bhubaneswar."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Rooted in devotional worship (bhakti), Odissi historically served as a sacred ritual inside the Jagannath Temple in Puri.",
+     "The dance explores universal spiritual themes through metaphors of love and longing.",
+     "Physical intimacy and Shringara in text and gesture are viewed as expressions of celebration and divine union, where the seeker strives to realize the infinite self.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Odissi: Dedicated to Jagannatha, Volume 2 (https://archive.org/details/dli.pb.odissi.2)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Odissi is structured around two foundational geometric stances: chowk (or chauka), a wide, square stance with knees bent outward and weight evenly distributed to represent masculine energy (tandava), and tribhanga, a three-bend posture where the head, torso, and hips curve independently to form an 'S' shape, representing feminine energy (lasya).",
+     "Movement in Odissi requires precise isolations of the head, neck, eyes, and chest (bhangi).",
+     "A complete performance repertoire follows a rigorous sequential structure.",
+     "Watch for Chowk, Tribhanga."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (52bscmW8x80)",
+     "Captions name each signature move as it appears",
+     "Formation: Frontal orientation facing the audience; solo spatial paths or patterned group formations in contemporary dance-dramas."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is strictly performed to Odissi music, an independent classical music tradition governed by distinct ragas and talas.",
+     "Key rhythmic cycles (talas) include Ekatali, Khemata, Rupaka, Tripata, Jhampa, Jati Tala, Adatali, Matha, Aditala, Sarimana, and Kuduka.",
+     "Listen for the Mardala (pakhawaj), Flute, Violin, Sitar.",
+     "The pulse is Varies by tala (e.g., Ekatali, Rupaka, Tripata, Aditala) at about 110 beats a minute.",
+     "Melodic Odissi ragas sung in Sanskrit or Odia accompanied by flute and string instruments, driven by rhythmic percussion patterns on the mardala and crisp foot-bell resonance."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Strict classical Odissi tala structures featuring progressive accelerations (crescendo) in Pallavi sections."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historically performed inside temple sanctums and the Nata-mandapa (hall of dance), modern Odissi is presented on theatrical stages as well as traditional temple courtyards.",
+     "Dancers wear traditional silk sarees tailored for mobility, decorated with silver jewelry native to Odisha, including filigree ornaments, armlets, waistbands, and headpieces framed with white flowers."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Guru Pankaj Charan Das, Guru Kelucharan Mohapatra, and Guru Deba Prasad Das are celebrated as the founding fathers of modern Odissi.",
+     "The two primary traditional streams of Odissi are the Mahari style (developed by women as solemn, spiritual temple dances inside Jagannath Temple) and the Gotipua style (developed by boys dressed as girls, adding acrobatic and athletic elements for temple courtyards and open fairs).",
+     "Odissi traces its historical lineage through the Odra-Magadhi style described in the Natya Shastra, medieval Mahari temple traditions, 17th-century Gotipua traditions, and the post-independence 1950s reconstruction movement led by Jayantika and master gurus."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Odissi is parent of Mahari: Traditional temple dance by female Maharis served as a primary foundation for Odissi.",
+     "Odissi is parent of Gotipua: Boys' folk dance tradition that preserved and contributed athletic technique to Odissi.",
+     "Odissi is sibling of Bharatanatyam: Fellow Indian classical dance form sharing Natya Shastra roots and post-independence revival history."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Odissi is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how ancient temple carvings and village traditions revived Odisha's classical dance of chowk and tribhanga.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 110,
+  "meter": "Varies by tala (e.g., Ekatali, Rupaka, Tripata, Aditala)",
+  "rhythm_pattern": "Strict classical Odissi tala structures featuring progressive accelerations (crescendo) in Pallavi sections.",
+  "instruments": [
+   "Mardala (pakhawaj)",
+   "Flute",
+   "Violin",
+   "Sitar",
+   "Manjira (cymbals)"
+  ],
+  "vocal_style": "Classical Odissi vocal singing in Odia and Sanskrit, emphasizing classical ragas.",
+  "musical_form": "Sequential structure progressing from devotional hymns to rhythmic non-melodic percussion and lyrical poetic verses.",
+  "mood": [
+   "devotional",
+   "lyrical",
+   "sensuous",
+   "rhythmic",
+   "serene"
+  ],
+  "sound_description": "Melodic Odissi ragas sung in Sanskrit or Odia accompanied by flute and string instruments, driven by rhythmic percussion patterns on the mardala and crisp foot-bell resonance.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Odissi (India). Meter Varies by tala (e.g., Ekatali, Rupaka, Tripata, Aditala). Tempo about 110 bpm. Rhythm pattern: Strict classical Odissi tala structures featuring progressive accelerations (crescendo) in Pallavi sections.. Instruments: Mardala (pakhawaj), Flute, Violin, Sitar, Manjira (cymbals). Vocal style: Classical Odissi vocal singing in Odia and Sanskrit, emphasizing classical ragas.. Form: Sequential structure progressing from devotional hymns to rhythmic non-melodic percussion and lyrical poetic verses.. Mood: devotional, lyrical, sensuous, rhythmic, serene. It should sound like this: Melodic Odissi ragas sung in Sanskrit or Odia accompanied by flute and string instruments, driven by rhythmic percussion patterns on the mardala and crisp foot-bell resonance. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 77
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 110
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "52bscmW8x80",
+   "checked_by_vision_model": false,
+   "title": "Maryam Shakiba - Odissi Dance - Mangalacharan Ganesh Vandana"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Historically performed inside temple sanctums and the Nata-mandapa (hall of dance), modern Odissi is presented on theatrical stages as well as traditional temple courtyards. Dancers wear traditional silk sarees tailored for mobility, decorated with silver jewelry native to Odisha, including filigree ornaments, armlets, waistbands, and headpieces framed with white flowers. Facial makeup features intricate artistic patterns above the eyebrows and a red bindi, while the palms and feet are stained with red dye (alta) to emphasize hand mudras and foot movements.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AOrissa_Flag%28INDIA%29.png",
+    "https://commons.wikimedia.org/wiki/File%3AMadhumita_Raut.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKonark_Sun_Temple_Wheel.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Orissa_Flag%28INDIA%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Orissa_Flag%28INDIA%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "AlexR.L. / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOrissa_Flag%28INDIA%29.png",
+    "description": "Orissa Flag"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Madhumita_Raut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/50/Madhumita_Raut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Ratanmaitra / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMadhumita_Raut.jpg",
+    "description": "Odissi by Madhumita Raut"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Konark_Sun_Temple_Wheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Konark_Sun_Temple_Wheel.jpg/1280px-Konark_Sun_Temple_Wheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Amartyabag / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKonark_Sun_Temple_Wheel.jpg",
+    "description": "The Chariot Wheel of Sun Temple, Konark, Odisha"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Dancing_Figures.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Dancing_Figures.JPG/1280px-Dancing_Figures.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Kinkiniroy2012 / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADancing_Figures.JPG",
+    "description": "This is a photo of ASI monument number"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Oxford_Odissi_Centre.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Oxford_Odissi_Centre.JPG/1280px-Oxford_Odissi_Centre.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Sravani Mohanty / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOxford_Odissi_Centre.JPG",
+    "description": "Founder-Director of Oxford Odissi Centre Baisali Mohanty introducing Odissi dance to an audience at the historic Corpus Christi Hall, Oxford University, while announcing opening of the centre from 2016."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Odissi_group_performance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Odissi_group_performance.jpg/1280px-Odissi_group_performance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Koushikd284 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOdissi_group_performance.jpg",
+    "description": "Odissi group performance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Odissi_Dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Odissi_Dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Koushikd284 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOdissi_Dancer.jpg",
+    "description": "Odissi is a classical Indian dance that originated in Odisha, India"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Odissi_is_a_classical_Indian_dance_that_originated_in_Odisha%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Odissi_is_a_classical_Indian_dance_that_originated_in_Odisha%2C_India.jpg/1280px-Odissi_is_a_classical_Indian_dance_that_originated_in_Odisha%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Koushikd284 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOdissi_is_a_classical_Indian_dance_that_originated_in_Odisha%2C_India.jpg",
+    "description": "Odissi is a classical Indian dance that originated in Odisha, India"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Odissi: Dedicated to Jagannatha, Volume 2",
+    "url": "https://archive.org/details/dli.pb.odissi.2",
+    "year": 2007,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Odissi: Dedicated to Jagannatha, Volume 1",
+    "url": "https://archive.org/details/dli.pb.odissi.1",
+    "year": 2005,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Odissi Dance Performed by Vishnu Tattva Das",
+    "url": "https://archive.org/details/RETNFIM2011OdissiDance",
+    "year": 2011,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Stone relief dancers on Konark temple walls mirrored by live dancers.",
+   "Silver filigree jewelry and red alta dye on hands and feet.",
+   "Intricate hand mudras framed against dramatic theatrical lighting."
+  ],
+  "costume_notes": "Historically performed inside temple sanctums and the Nata-mandapa (hall of dance), modern Odissi is presented on theatrical stages as well as traditional temple courtyards. Dancers wear traditional silk sarees tailored for mobility, decorated with silver jewelry native to Odisha, including filigree ornaments, armlets, waistbands, and headpieces framed with white flowers. Facial makeup features intricate artistic patterns above the eyebrows and a red bindi, while the palms and feet are stained with red dye (alta) to emphasize hand mudras and foot movements.",
+  "setting_notes": "Rooted in devotional worship (bhakti), Odissi historically served as a sacred ritual inside the Jagannath Temple in Puri. The dance explores universal spiritual themes through metaphors of love and longing. Physical intimacy and Shringara in text and gesture are viewed as expressions of celebration and divine union, where the seeker strives to realize the infinite self. In contemporary settings, recitals take place during classical dance festivals such as the Konark Dance Festival and public cultural events.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "87 tutorial(s) of the classical-court family studied",
+  "videos_studied": 87,
+  "counting": "count the Varies by tala (e.g., Ekatali, Rupaka, Tripata, Aditala) bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "2",
+   "shoulders down",
+   "sindhet",
+   "1 2 3 4",
+   "one two",
+   "pull that belly button in",
+   "lift the chest",
+   "breathe inhale up",
+   "soft knees",
+   "5 6 7 8",
+   "phm thp thp",
+   "chui"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "warmup",
+   "breakdown",
+   "full_demo",
+   "slow_practice",
+   "follow_along",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "the hero video's vision check"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Odissi",
+  "https://www.wikidata.org/wiki/Q2014687",
+  "https://es.wikipedia.org/wiki/Odissi",
+  "https://fr.wikipedia.org/wiki/Odissi",
+  "https://pt.wikipedia.org/wiki/Odissi",
+  "https://de.wikipedia.org/wiki/Odissi",
+  "https://archive.org/details/odissidance00cent"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "a32bff060a7d05a89da328542f6e6fa98be8d09a6e0ed6198e2bf67f29476429",
+ "hero_checked": null
+}

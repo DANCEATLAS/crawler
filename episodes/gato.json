@@ -1,0 +1,817 @@
+{
+ "slug": "gato",
+ "name": "Gato",
+ "pack_version": "e2",
+ "built_at": "2026-12-24T19:37:24Z",
+ "researched_at": "2026-12-24T18:08:47Z",
+ "qc_score": 9.1,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An engaging Argentine folk dance exponent with deep knowledge of provincial traditions and rural folklore history.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Gato",
+   "Gato cuyano",
+   "Gato con relaciones",
+   "Gato polqueado",
+   "El gato"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Gato",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Playful Cat of the Pampas",
+     "This is Gato. Emerged before 1820; peak popularity from the first half of the 19th century to the early 20th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (PpqECzjEY9E)",
+     "Title card: Gato · Argentina · Emerged before 1820; peak popularity from the first half of the 19th century to the early 20th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The gato is a traditional Argentine music style and folk dance with influences from Spanish flamenco and indigenous traditions, spreading widely across South America during the nineteenth century."
+    ],
+    "on_screen": [
+     "Map: Argentina · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance represents a playful courtship where a gentleman pursues a lady with elegance while dancers frequently incorporate humorous verses or double meanings.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed as an agile, loose-couple courtship game featuring a specific sequence of figures ordered by vocal commands like 'Adentro' and 'Aura', including full turns, half turns, a giro, and alternating sections of male zapateo footwork and female zarandeo swaying.",
+     "Watch for Zapateo, Zarandeo."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (PpqECzjEY9E)",
+     "Captions name each signature move as it appears",
+     "Formation: loose couple dance (pareja suelta) describing a playful courtship game with turns and traverses"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music follows an AAB AAB AA scheme with a 7a5b7c5b metric structure, traditionally played on guitar, bombo legüero, and violin, with regional variants substituting accordions or standard drum kits.",
+     "Listen for the guitarra, bombo legüero, violín, acordeón.",
+     "A lively acoustic texture driven by strummed guitars and the deep pulse of the bombo legüero drum, overlaid with a soaring violin or accordion and humorous vocal lines."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historically danced by all social classes in rural environments and provinces across Argentina, Bolivia, Chile, Paraguay, and Uruguay as a festive community gathering."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Variants include the gato cuyano, gato encadenado, gato patriótico, gato polqueado, gato cordobés, and gato correntino.",
+     "Influenced by Spanish rhythms and northern Argentine folk styles, sharing rhythmic roots with the chacarera."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Gato is sibling of Chacarera: Shares a similar rhythm and regional context but differs in choreographic structure.",
+     "Gato is sibling of Huella: Shares lyrical and metric verse structures with the gato."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. {'movement': 'Vuelta entera (full turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}",
+     "{'movement': 'Giro (turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the lively Argentine gato, a nineteenth-century couple dance of pursuit, footwork, and wit.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Execute the basic spatial figures and formations in a loose couple format.",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Execute the basic spatial figures and formations in a loose couple format..",
+      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Your instructor: An engaging Argentine folk dance exponent with deep knowledge of provincial traditions and rural folklore history."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "zarandeo (swaying movements) performed by the woman"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: {'movement': 'Vuelta entera (full turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}",
+      "Step 2: {'movement': 'Giro (turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}",
+      "Footwork from the sources: zapateo performed by the man",
+      "Drill: Practice walking the initial 8-measure vuelta entera in time with the music."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: {'movement': 'Zapateo (male footwork) and zarandeo (female balancing)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}",
+      "Step 4: {'movement': 'Media vuelta (half turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}",
+      "Drill: Execute the 4-measure giro and media vuelta formations."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Learn the basic spacing of the loose couple courtship interaction."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the basic spatial figures and formations in a loose couple format..",
+      "The dance represents a playful courtship where a gentleman pursues a lady with elegance while dancers frequently incorporate humorous verses or double meanings.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Gato",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Gato.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
+      "Your instructor: An engaging Argentine folk dance exponent with deep knowledge of provincial traditions and rural folklore history."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "zarandeo (swaying movements) performed by the woman"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: {'movement': 'Vuelta entera (full turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}",
+      "Step 2: {'movement': 'Giro (turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: {'movement': 'Zapateo (male footwork) and zarandeo (female balancing)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}",
+      "Step 4: {'movement': 'Media vuelta (half turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}",
+      "Zapateo: Intricate footwork performed by the man during specific musical sections.",
+      "Zarandeo: Balancing and swaying movements performed by the woman in correspondence to the man's pursuit."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: loose couple dance (pareja suelta) describing a playful courtship game with turns and traverses"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Gato.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Gato",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Gato.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: An engaging Argentine folk dance exponent with deep knowledge of provincial traditions and rural folklore history."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "zarandeo (swaying movements) performed by the woman"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: {'movement': 'Zapateo (male footwork) and zarandeo (female balancing)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}",
+      "Step 2: {'movement': 'Media vuelta (half turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Zapateo: Intricate footwork performed by the man during specific musical sections.",
+      "Zarandeo: Balancing and swaying movements performed by the woman in correspondence to the man's pursuit."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: loose couple dance (pareja suelta) describing a playful courtship game with turns and traverses"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Gato.",
+      "Influenced by Spanish rhythms and northern Argentine folk styles, sharing rhythmic roots with the chacarera.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "guitarra",
+   "bombo legüero",
+   "violín",
+   "acordeón",
+   "bombo criollo",
+   "batería standard",
+   "bajo eléctrico"
+  ],
+  "vocal_style": "picaresque or humorous sung verses, often featuring improvised recited couplets",
+  "musical_form": null,
+  "mood": [
+   "alegre",
+   "ligera",
+   "viva",
+   "picaresca"
+  ],
+  "sound_description": "A lively acoustic texture driven by strummed guitars and the deep pulse of the bombo legüero drum, overlaid with a soaring violin or accordion and humorous vocal lines.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Gato (Argentina). Instruments: guitarra, bombo legüero, violín, acordeón, bombo criollo, batería standard, bajo eléctrico. Vocal style: picaresque or humorous sung verses, often featuring improvised recited couplets. Mood: alegre, ligera, viva, picaresca. It should sound like this: A lively acoustic texture driven by strummed guitars and the deep pulse of the bombo legüero drum, overlaid with a soaring violin or accordion and humorous vocal lines. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "PpqECzjEY9E",
+   "checked_by_vision_model": true,
+   "title": "GATO"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Historically danced by all social classes in rural environments and provinces across Argentina, Bolivia, Chile, Paraguay, and Uruguay as a festive community gathering.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AFolklore_danza_gato_%287%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Folklore_danza_gato_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Folklore_danza_gato_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Roblespepe / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFolklore_danza_gato_%287%29.jpg",
+    "description": "Folklore dance: Gato. Argentina. Gaucho."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Rural landscapes of the Argentine pampas",
+   "Dancers performing graceful turns in traditional attire",
+   "Musicians playing the bombo legüero and acoustic guitar"
+  ],
+  "costume_notes": "Historically danced by all social classes in rural environments and provinces across Argentina, Bolivia, Chile, Paraguay, and Uruguay as a festive community gathering.",
+  "setting_notes": "The dance represents a playful courtship where a gentleman pursues a lady with elegance while dancers frequently incorporate humorous verses or double meanings.",
+  "map": {
+   "country": "Argentina",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "508 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 508,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "remate",
+   "right left right",
+   "hop back",
+   "un dos",
+   "let's go",
+   "putar"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "notable figures",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gato_(artform)",
+  "https://www.wikidata.org/wiki/Q2494949",
+  "https://es.wikipedia.org/wiki/Gato_(danza)",
+  "https://fr.wikipedia.org/wiki/Gato_(danse)",
+  "https://pt.wikipedia.org/wiki/Gato_(dança)",
+  "https://archive.org/details/musiciansintrans00karu"
+ ],
+ "claims_verified": 8,
+ "claims": 9,
+ "polished": false,
+ "input_fingerprint": "910a238a8e5c3c7406189d95a31161ad8f707616c52dc331348f8a95c5bef980",
+ "hero_checked": "pass"
+}

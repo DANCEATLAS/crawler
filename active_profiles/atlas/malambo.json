@@ -1,13 +1,97 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Aggressive stomping",
+          "Complex transitions"
+        ],
+        "counts": "Simple 2-count and 4-count patterns.",
+        "duration_minutes": "15",
+        "game_version": "A rhythm-matching game where children mirror the instructor's simple foot patterns."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping",
+          "High-impact stomping",
+          "Complex turns"
+        ],
+        "counts": "Simplified 4-count sequences.",
+        "seated_version": "Focus on rhythmic foot tapping while seated to maintain the 6/8 beat.",
+        "standing_version": "Use a chair for balance support while practicing basic zapateado movements.",
+        "tempo_and_range": "Reduced tempo; focus on small, controlled movements."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Generally held along the body or at shoulder height.",
+      "difficulty": "advanced",
+      "footwork": "Zapateados (stomping) and cepillados (brushing/scrubbing).",
+      "formation_and_space": "Solo, counterpoint duels, or synchronized groups.",
+      "hips_and_torso": "Requires constant muscle contraction, particularly in the thighs and calves.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Competitive counterpoint; dancers take turns executing mudanzas.",
+      "posture": "Upright and controlled, essential for balance and image.",
+      "signature_moves": [
+        {
+          "description": "A unique combination of basic foot movements.",
+          "name": "Mudanza"
+        },
+        {
+          "description": "A rapid foot sound signaling the end of a sequence.",
+          "name": "Repique"
+        }
+      ],
+      "tempo_feel": "Fast and frenetic in the North; solemn and grave in the South.",
+      "what_to_avoid": "Avoid losing balance or posture; in historical contexts, avoid tripping or knocking over objects like knives or candles."
+    },
+    "music_profile": {
+      "instruments": [
+        "Guitar",
+        "Bombo legüero"
+      ],
+      "meter": "6/8",
+      "mood_keywords": [
+        "Energetic",
+        "Solemn",
+        "Competitive"
+      ],
+      "musical_form": "Rhythmic accompaniment for percussive footwork",
+      "reference_recordings": [
+        {
+          "artist": "Raúl Maldonado",
+          "title": "Malambo pampa N°5"
+        },
+        {
+          "artist": "Alberto Ginastera",
+          "title": "Malambo"
+        }
+      ],
+      "rhythm_pattern": "6/8 rhythmic cycle",
+      "sound_description": "The music is driven by a repetitive 6/8 rhythm, typically featuring guitar strumming and the deep, resonant beat of the bombo legüero, providing a steady pulse for the dancer's percussive footwork.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Zapateado: Stomping the floor with the feet.",
+        "Cepillado: Brushing or scrubbing the floor with the foot.",
+        "Repique: A rapid, sharp sound made by the feet to transition between sequences.",
+        "Ida y vuelta: Executing a sequence with one foot, then repeating it with the other."
+      ],
+      "formation": "Solo, counterpoint duels, or synchronized groups.",
+      "level_notes": "Advanced: requires high physical stamina, precise footwork, and core control.",
+      "rhythm": "6/8 meter"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "45db78840b4c287b7c22a804e606d2394f4311a4378ae70e492694576fd99dc8",
+  "fingerprint": "02d45d3fceeccf90c91619798e2e18807d545558f4f84d7eb9a853fa00479197",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +99,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic variations between the Norteño and Sureño styles beyond tempo? Evidence needed: Musicological analysis of regional Malambo recordings."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,7 +126,17 @@
   ],
   "music_options": [],
   "name": "Malambo",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "5881bf56220541a5",
+      "next_evidence": "Musicological analysis of regional Malambo recordings.",
+      "question": "What are the specific rhythmic variations between the Norteño and Sureño styles beyond tempo?",
+      "source": "https://es.wikipedia.org/wiki/Malambo_(danza)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate musical guidance for practitioners."
+    }
+  ],
   "research_file": "research_results/malambo.json",
   "runtime_active": false,
   "scope": {
@@ -57,7 +149,9 @@
   "slug": "malambo",
   "sources": [
     "https://en.wikipedia.org/wiki/Malambo_(dance)",
-    "https://www.britannica.com/art/Gaucho-dance"
+    "https://www.wikidata.org/wiki/Q10869884",
+    "https://es.wikipedia.org/wiki/Malambo_(danza)",
+    "https://fr.wikipedia.org/wiki/Malambo_(danse)"
   ],
   "state": "researching",
   "video_evidence": [

@@ -138,7 +138,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-22T19:09:07Z",
+  "asked_at": "2026-12-24T18:49:21Z",
   "window": {
    "start_s": 18,
    "end_s": 498,
@@ -149,6 +149,30 @@
    {
     "teaches_steps": true,
     "counts_aloud": true,
+    "counting": "1-2-3 / 1-2-6 / 1-2-3-5-6-7",
+    "steps": [
+     {
+      "t": "0:56",
+      "name": "step 1",
+      "counts": "1-2-3-6",
+      "feet": "stepping in place",
+      "body": "arms moving"
+     },
+     {
+      "t": "1:32",
+      "name": "step 2",
+      "counts": "1-2-6",
+      "feet": "stepping side to side",
+      "body": "arms moving"
+     }
+    ],
+    "pattern": "Two steps: first stepping in place counting 1-2-3-6, then stepping side to side counting 1-2-6.",
+    "cannot_tell": "feet out of frame at times, full body movement obscured in dim lighting",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
     "counting": "1-2-3 / 1-2-3-4",
     "steps": [
      {
@@ -156,35 +180,36 @@
       "name": "Kwassa kwassa basic",
       "counts": "1-2-3-4",
       "feet": "Step side to side, shifting weight",
-      "body": "Hips sway side to side, arms move in a circular motion in front of the body"
+      "body": "Hips sway side to side, arms move in a circular motion in front of the chest"
      },
      {
       "t": "0:57",
       "name": "Side step",
       "counts": "1-2-3",
-      "feet": "Step to the side with one foot, then the other",
-      "body": "Arms are extended and move with the hips"
+      "feet": "Step side to side",
+      "body": "Hips sway side to side"
      },
      {
       "t": "1:32",
       "name": "Side step",
       "counts": "1-2-3",
-      "feet": "Step to the side with one foot, then the other",
-      "body": "Arms are extended and move with the hips"
+      "feet": "Step side to side",
+      "body": "Hips sway side to side"
      },
      {
       "t": "2:02",
       "name": "Side step",
       "counts": "1-2-3",
-      "feet": "Step to the side with one foot, then the other",
-      "body": "Arms are extended and move with the hips"
+      "feet": "Step side to side",
+      "body": "Hips sway side to side"
      }
     ],
-    "pattern": "The dance consists of repeating the basic Kwassa kwassa step followed by a side-to-side step pattern.",
-    "cannot_tell": "The video is filmed in a dark, crowded environment, making it difficult to see the precise footwork of the dancers.",
+    "pattern": "The dance consists of a basic side-to-side step with hip movement, repeated throughout the song.",
+    "cannot_tell": "The video is filmed in a dark, crowded room with poor lighting, making it difficult to see the precise footwork and arm movements.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "differ",
+  "likeness": 0.5
  }
 }

@@ -1,0 +1,68 @@
+{
+ "youtube_id": "5SsYz5wZs-E",
+ "slug": "jenkka",
+ "dance": "Jenkka",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T18:58:07Z",
+ "url": "https://www.youtube.com/watch?v=5SsYz5wZs-E",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "not_the_dance",
+ "observation": {
+  "setting": "Outdoor wooden pier by a body of water under a blue sky",
+  "dancers": "One solo male dancer",
+  "formation_and_space": "Solo performance staying in one spot on the pier",
+  "posture": "Upright torso, slightly bent knees during hopping and stepping",
+  "footwork": "Side-to-side steps (left and right), followed by small hops and jumps in place",
+  "arms_and_hands": "Initially swinging arms, then placing hands behind the lower back, and later pointing index fingers forward",
+  "hips_and_torso": "Minimal torso movement, slight bouncing with the steps",
+  "partnering": "None",
+  "levels_jumps_turns": "Small vertical jumps and hops in place",
+  "costume_and_props": "Orange puffer jacket, jeans, and sneakers; no props",
+  "cannot_infer": "Exact weight distribution and precise foot placement details due to low-resolution video and camera framing",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "brass"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 2,
+    "end_s": 6,
+    "what": "Stepping to the left and right with hands behind the back, followed by small hops in place"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:08:53Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A solo line-dance style performance of the Letkis (Letkajenkka) craze.",
+    "why": "The video shows the Letkis line dance, a 1960s pop-culture phenomenon, rather than the traditional Finnish partner-based Jenkka described.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Letkiss line-dance craze version of the Jenkka",
+    "why": "The video shows a solo dancer performing the Letkis/Letkajenkka line dance craze rather than the traditional Finnish partner Jenkka.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
+}

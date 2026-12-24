@@ -1,13 +1,109 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Overly complex pelvic movements",
+          "High-velocity spinning in congested spaces"
+        ],
+        "counts": "Simple 1-2 march counts aligned with the primary drum beat.",
+        "duration_minutes": "15",
+        "game_version": "The Tammorra Freeze-Turn: Children dance in pairs facing each other clacking rhythm sticks until the teacher hits a loud drum stroke, prompting a quick turn and freeze."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid pivoting on unplanted feet",
+          "Deep knee bends",
+          "Abrupt physical collisions during close vutade"
+        ],
+        "counts": "Counted in steady 2-beat or 4-beat measures (1-2, 1-2).",
+        "seated_version": "Perform rhythmic clicking of castagnette while seated upright, matching the binary pulse and raising arms laterally during vutata cues.",
+        "standing_version": "Stationary facing steps with gentle weight shifts and castagnette rhythm, executing slow turning in place instead of sudden spins.",
+        "tempo_and_range": "Maintain a moderate binary tempo; eliminate deep knee flexions and rapid rotational spins."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Intense kinetic dynamics of hands, arms, and torso driven by the continuous clacking of wooden castagnette (nacchere)",
+      "difficulty": "intermediate",
+      "footwork": "Ground-oriented walking steps, position exchanges during the passata, stepping rotations during vutade, and deep knee flexion",
+      "formation_and_space": "Strictly couple-based dancing in an open circle or cleared gathering space, executing frontal approaches, crossings, and rotational maneuvers",
+      "hips_and_torso": "Engaged torso with prominent oscillatory pelvic movements specifically featured in the Nocerino style",
+      "levels_and_jumps": "Primarily grounded level; incorporates deep leg bends (piegamenti sulle gambe) without aerial jumping",
+      "partnering": "Pairs dance facing one another, either non-contact or linked/close during rotational vutade; danced between man and woman, two men, or two women",
+      "posture": "Erect upper body with active arms raised to hold castagnette, interspersed with grounded leg bends in the Nocerino style",
+      "signature_moves": [
+        {
+          "description": "A rapid rotational turn executed in close proximity or lightly linked, triggered precisely by a forceful accent on the tammorra.",
+          "name": "Vutata"
+        },
+        {
+          "description": "A forward crossing figure where partners pass by each other to swap spatial orientation.",
+          "name": "Passata"
+        },
+        {
+          "description": "A reverse counter-rotation figure breaking or balancing the circular momentum.",
+          "name": "Controgiro"
+        },
+        {
+          "description": "Rhythmic swaying and oscillatory movement of the pelvis characteristic of the Nocerino style.",
+          "name": "Oscillazione del bacino"
+        }
+      ],
+      "tempo_feel": "Urgent and relentlessly rhythmic, synchronizing dynamic bodily surges to drum intensifications",
+      "what_to_avoid": "Avoid dancing solo; avoid triple-meter generic tarantella hops; avoid abandoning the continuous castagnette rhythm."
+    },
+    "music_profile": {
+      "instruments": [
+        "tammorra",
+        "castagnette (nacchere)",
+        "sisco",
+        "putipù (caccavella)",
+        "triccheballacche",
+        "scetavajasse",
+        "treccia",
+        "scacciapensieri",
+        "flauto dolce",
+        "doppio flauto a becco",
+        "fisarmonica"
+      ],
+      "meter": "Strictly binary (4/4 or 2/4), with localized triplet subdivision in Pimontese style",
+      "mood_keywords": [
+        "pulsing",
+        "percussive",
+        "devotional",
+        "intense",
+        "earthy",
+        "communal"
+      ],
+      "musical_form": "Continuous cyclic accompaniment with rhythmic intensification leading to percussion cues",
+      "reference_recordings": [],
+      "rhythm_pattern": "Repetitive binary frame-drum pulse driven by heavy base strokes and tin jingle resonance, augmented by dancer castagnette clicks",
+      "sound_description": "A relentless, vibrating skin beat and metallic tin jingle wash from the tammorra drum interlocks with the high-pitched clacking of castagnette clappers. Piercing rustic woodwinds like the sisco flute or accordion weave around raw, highly modulated vocal chants delivered at peak volume.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "High-intensity human voice (male or female) modulated with specialized local ornamental techniques, alternating major melodies with minor cadences in coastal styles"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Frontal stance with continuous castagnette clacking to establish binary pulse",
+        "Lateral step-close shifting facing the partner during the frontal section",
+        "Passata crossing step past the partner to exchange positions",
+        "Controgiro counter-turning step transitioning away from rotation",
+        "Vutata rotation figure turning closely linked or adjacent upon the drum strike accent"
+      ],
+      "formation": "Couples (man-woman, man-man, or woman-woman) dancing face-to-face or rotating in tight circles",
+      "level_notes": "Beginners start by coordinating continuous castagnette clacking with the walking pulse before practicing the sudden vutata turn on the heavy drum accent.",
+      "rhythm": "Rigid binary rhythm (2/4 or 4/4 time marked by the tammorra; Pimontese variant features triplet rolls)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "8052b2b15f39da4377783de5693746d3cffe0f6b20c7323c82ad13d2467cceba",
+  "fingerprint": "0f133402ffce4e2ae6e3393041442c9e8002bec3de64822f4409903b39748bf9",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +111,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do the rhythm patterns and cadential structures strictly vary between the binary Vesuviano form and the Pimontese triplet variant? Evidence needed: Ethnomusicological transcription of tammorra drum strokes and vocal cadences from Pimonte and Sarno."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +128,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact spatial pathways and foot positioning mechanics during the 'passata' and 'controgiro' across the four sub-styles? Evidence needed: Annotated field footage or choreological dance notation from Campanian folklore archives."
     ]
   },
   "id": "atlas:tammurriata",
@@ -45,7 +140,26 @@
   ],
   "music_options": [],
   "name": "Tammurriata",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "dc7aa26f397402c1",
+      "next_evidence": "Annotated field footage or choreological dance notation from Campanian folklore archives.",
+      "question": "What are the exact spatial pathways and foot positioning mechanics during the 'passata' and 'controgiro' across the four sub-styles?",
+      "source": "https://it.wikipedia.org/wiki/Tammurriata",
+      "status": "candidate_unreviewed",
+      "why_needed": "Precise step-by-step interactive teaching requires tracking footwork trajectory beyond generic passing descriptions."
+    },
+    {
+      "domain": "research",
+      "id": "e84089b6cfe8993d",
+      "next_evidence": "Ethnomusicological transcription of tammorra drum strokes and vocal cadences from Pimonte and Sarno.",
+      "question": "How do the rhythm patterns and cadential structures strictly vary between the binary Vesuviano form and the Pimontese triplet variant?",
+      "source": "https://it.wikipedia.org/wiki/Tammurriata",
+      "status": "candidate_unreviewed",
+      "why_needed": "A composer and interactive audio feedback engine must distinguish proper metric timing rules per sub-region."
+    }
+  ],
   "research_file": "research_results/tammurriata.json",
   "runtime_active": false,
   "scope": {
@@ -56,7 +170,12 @@
     "session_modes": []
   },
   "slug": "tammurriata",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tarantella",
+    "https://www.wikidata.org/wiki/Q3980643",
+    "https://it.wikipedia.org/wiki/Tammurriata",
+    "https://fr.wikipedia.org/wiki/Tammurriata"
+  ],
   "state": "researching",
   "video_evidence": []
 }

@@ -1,13 +1,51 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "funerary",
+        "communal"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "80a0fa252287021c7bc5a36919afdb6e663af154b30708cea7764ac413e2e590",
+  "fingerprint": "80978bd4bd0bb5c4ddc7caa70efc99446e2dc75a5a6eaa49e88fc18acdde65ea",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +53,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific physical footwork, rhythms, and gestures constitute Mwanzele dancing during traditional funerals? Evidence needed: Ethnochoreological documentation or field recordings of Mijikenda funerary customs in Kilifi County."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +72,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do recordings of performances by Bini Ya Mama, Bin Hare, or Nyerere wa Konde depict the accompanying dance? Evidence needed: Archival audio-visual recordings of coastal Kenyan music ensembles performing Mwanzele."
     ]
   },
   "id": "atlas:mwanzele",
@@ -45,8 +84,27 @@
   ],
   "music_options": [],
   "name": "Mwanzele",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "18a7bc8c1fc4c499",
+      "next_evidence": "Ethnochoreological documentation or field recordings of Mijikenda funerary customs in Kilifi County.",
+      "question": "What specific physical footwork, rhythms, and gestures constitute Mwanzele dancing during traditional funerals?",
+      "source": "https://en.wikipedia.org/wiki/Mwanzele",
+      "status": "candidate_unreviewed",
+      "why_needed": "The available sources describe Mwanzele as a dance and musical style but provide no movement mechanics or step descriptions."
+    },
+    {
+      "domain": "video",
+      "id": "8d1e5dab4b7b69a1",
+      "next_evidence": "Archival audio-visual recordings of coastal Kenyan music ensembles performing Mwanzele.",
+      "question": "How do recordings of performances by Bini Ya Mama, Bin Hare, or Nyerere wa Konde depict the accompanying dance?",
+      "source": "https://en.wikipedia.org/wiki/Mwanzele",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profiles, instruction ladders, and teaching materials cannot be populated without verifiable footage or choreographic records."
+    }
+  ],
+  "research_file": "research_results/mwanzele.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +116,7 @@
   "slug": "mwanzele",
   "sources": [
     "https://en.wikipedia.org/wiki/Mwanzele",
-    "https://www.jumuiya.co.ke/nyerere-khonde-the-mwanzele-crooner/"
+    "https://www.wikidata.org/wiki/Q6944687"
   ],
   "state": "researching",
   "video_evidence": []

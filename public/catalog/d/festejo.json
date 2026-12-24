@@ -63,6 +63,19 @@
     "verified": false
    }
   ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Miraflores_en_Escena_-_Melod%C3%ADa_Blanquirroja_en_calle_Virgen_Milagrosa_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Miraflores_en_Escena_-_Melod%C3%ADa_Blanquirroja_en_calle_Virgen_Milagrosa_%2816%29.jpg/1280px-Miraflores_en_Escena_-_Melod%C3%ADa_Blanquirroja_en_calle_Virgen_Milagrosa_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5569,
+    "height": 3713,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Municipalidad de Miraflores / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMiraflores_en_Escena_-_Melod%C3%ADa_Blanquirroja_en_calle_Virgen_Milagrosa_%2816%29.jpg",
+    "description": "Jóvenes bailando festejo"
+   }
+  ],
   "publish_gate": "publish",
   "movie_ready": true,
   "tradition_status": "living",
@@ -134,6 +147,23 @@
    "supported": 6,
    "rate": 1.0
   },
+  "images": [
+   {
+    "title": "File:Miraflores en Escena - Melodía Blanquirroja en calle Virgen Milagrosa (16).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Miraflores_en_Escena_-_Melod%C3%ADa_Blanquirroja_en_calle_Virgen_Milagrosa_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Miraflores_en_Escena_-_Melod%C3%ADa_Blanquirroja_en_calle_Virgen_Milagrosa_%2816%29.jpg/1280px-Miraflores_en_Escena_-_Melod%C3%ADa_Blanquirroja_en_calle_Virgen_Milagrosa_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5569,
+    "height": 3713,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Municipalidad de Miraflores",
+    "description": "Jóvenes bailando festejo",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMiraflores_en_Escena_-_Melod%C3%ADa_Blanquirroja_en_calle_Virgen_Milagrosa_%2816%29.jpg",
+    "attribution": "Municipalidad de Miraflores / Wikimedia Commons / CC BY 2.0",
+    "found_in": "the article about it in the es Wikipedia",
+    "looked_at": "Four traditional dancers perform outdoors in front of a crowd."
+   }
+  ],
   "gaps": [
    "Specific BPM ranges are not provided in the sources.",
    "Detailed 'what to avoid' for safety or cultural reasons is not explicitly listed."
@@ -281,12 +311,34 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:CIRCULO DE BAILE.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/CIRCULO_DE_BAILE.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Crhistian Enrique Caballero Traslaviña / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "CIRCULO FORMADO DURANTE EL FESTEJO",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACIRCULO_DE_BAILE.webm",
+    "source": "commons"
+   },
+   {
+    "title": "Festejo : Afro-Peruvian folk dance",
+    "url": "https://archive.org/details/395578934133121",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Festejo : Afro-Peruvian folk dance",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-23T17:38:05Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -296,13 +348,81 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "PK2TbtquNr4",
+   "url": "https://www.youtube.com/watch?v=PK2TbtquNr4",
+   "title": "Marita Flores Teaching Peruvian Festejo Dance in Cañete, Perú - Lesson 1",
+   "channel": "Evan Livingstone",
+   "analysed_on": "2026-12-24",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction and setup of the class environment"
+    },
+    {
+     "t": "1:11",
+     "seconds": 71,
+     "segment": "warmup",
+     "note": "Warming up arms and legs to live percussion"
+    },
+    {
+     "t": "1:55",
+     "seconds": 115,
+     "segment": "follow_along",
+     "note": "Practicing rhythmic movements and foot lifts following the teacher"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Festejo Basic Step",
+     "counts": "1-8",
+     "description": "Foot lifts and rhythmic stepping with arms moving to the percussion beat"
+    }
+   ],
+   "cues": [
+    "Calentamos",
+    "Arriba",
+    "Estira"
+   ],
+   "teacher_style": "The teacher leads a group class through enthusiastic, high-energy demonstrations accompanied by live percussion. She counts out loud and guides students directly through warmups and dance steps with encouragement.",
+   "distinctive_method": "Teaching with live cajon and percussion accompaniment in an open community space",
+   "what_works": [
+    "Live percussion accompaniment helps keep the rhythm",
+    "Repetitive practice of counts with the group"
+   ],
+   "what_hinders": [
+    "Wide camera angle showing many participants can make footwork harder to see clearly"
+   ],
+   "evidence": [
+    {
+     "start_s": 114,
+     "end_s": 130,
+     "topic": "movement",
+     "observation": "Teacher leads arm movements facing the class while musicians play percussion seated on the left",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "exact foot placement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "PK2TbtquNr4",
@@ -358,6 +478,6 @@
   "polished": false,
   "file": "episodes/festejo.json"
  },
- "fingerprint": "435c2b5b75ad52f8",
- "updated": "2026-12-23"
+ "fingerprint": "d500401dd1ccee8d",
+ "updated": "2026-12-24"
 }

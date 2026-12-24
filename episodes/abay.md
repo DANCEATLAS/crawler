@@ -1,6 +1,6 @@
 # Abayı — episode pack
 
-*Status: draft · built 2026-12-23 · judge 10.0 · 7/8 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-24 · judge 10.0 · 7/8 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; the costume & setting section; notable figures; two or more connections; teaching steps written out
 
@@ -11,7 +11,7 @@
 ## Episode 1 · Meet Abayı · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The humor of middle age in Shaki.
+NARRATION: The Humor of Middle Age in Shaki
 NARRATION: This is Abayı. Traditional.
 ON SCREEN: Hero video, first 10 seconds (Lw9W3d8YFD0)
 ON SCREEN: Title card: Abayı · Azerbaijan · Traditional
@@ -45,9 +45,9 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
 NARRATION: Shaki composers wrote the melody of Abayı.
-NARRATION: The performance is set to a slow tempo and is traditionally accompanied by Azerbaijani musical instruments: the long-necked plucked lute (tar), bowed spike fiddle (kamancha), plucked folk lute (saz), and frame drum (daf).
+NARRATION: Traditional Azerbaijani musical instruments accompany the slow tempo, including the long-necked plucked lute, tar, bowed spike fiddle, kamancha, plucked folk lute, saz, and frame drum, daf.
 NARRATION: Listen for the tar, kamancha, saz, and daf.
-NARRATION: The music features melody composed by Shaki musicians, driven by the rhythmic framing of the daf alongside the melodic interplay of the tar, saz, and kamancha at a slow, measured tempo suitable for comedic pantomime.
+NARRATION: Shaki musicians composed the melody, driven by the rhythmic framing of the daf alongside the melodic interplay of the tar, saz, and kamancha at a slow, measured tempo suitable for comedic pantomime.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -87,9 +87,9 @@ MUSIC: theme (20 s)
 ## Chapter 1 · First steps — the first steps of Abayı · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: the first steps of Abayı.
-NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An encouraging, expressive instructor who emphasizes theatrical humor, character interpretation, and relaxed movement over rigid technical precision.
+NARRATION: Chapter 1 features the first steps of Abayı.
+NARRATION: The level is beginner, with an overall dance difficulty of beginner.
+NARRATION: Your instructor is encouraging and expressive, emphasizing theatrical humor, character interpretation, and relaxed movement over rigid technical precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,15 +118,15 @@ MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Perform Step A, then Step B without stopping, starting slow.
+NARRATION: Move to half tempo, then full tempo.
+NARRATION: The instructor faces you and mirrors your movements, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid fast tempo or aggressive athletic movements that detract from the slow, humorous characterization.
+NARRATION: Avoid fast tempos or aggressive athletic movements that detract from the slow, humorous characterization.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -148,9 +148,9 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Abayı · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Abayı.
-NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An encouraging, expressive instructor who emphasizes theatrical humor, character interpretation, and relaxed movement over rigid technical precision.
+NARRATION: Chapter 2 focuses on building the dance of Abayı.
+NARRATION: The level is intermediate, with an overall dance difficulty of beginner.
+NARRATION: Your instructor is encouraging and expressive, emphasizing theatrical humor, character interpretation, and relaxed movement over rigid technical precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -174,21 +174,21 @@ MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Middle-age exaggeration: Humorous, exaggerated physical gestures illustrating the mannerisms of middle age.
+NARRATION: Use middle-age exaggeration with humorous, exaggerated physical gestures illustrating the mannerisms of middle age.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Perform Step A, then Step B without stopping, starting slow.
+NARRATION: Move to half tempo, then full tempo.
+NARRATION: The instructor faces you and mirrors your movements, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid fast tempo or aggressive athletic movements that detract from the slow, humorous characterization.
+NARRATION: Avoid fast tempos or aggressive athletic movements that detract from the slow, humorous characterization.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -209,9 +209,9 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Abayı · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Abayı.
-NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An encouraging, expressive instructor who emphasizes theatrical humor, character interpretation, and relaxed movement over rigid technical precision.
+NARRATION: Chapter 3 covers dancing Abayı fully.
+NARRATION: The level is advanced, with an overall dance difficulty of beginner.
+NARRATION: Your instructor is encouraging and expressive, emphasizing theatrical humor, character interpretation, and relaxed movement over rigid technical precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -235,21 +235,21 @@ MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Middle-age exaggeration: Humorous, exaggerated physical gestures illustrating the mannerisms of middle age.
+NARRATION: Use middle-age exaggeration with humorous, exaggerated physical gestures illustrating the mannerisms of middle age.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Perform Step A, then Step B without stopping, starting slow.
+NARRATION: Move to half tempo, then full tempo.
+NARRATION: The instructor faces you and mirrors your movements, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid fast tempo or aggressive athletic movements that detract from the slow, humorous characterization.
+NARRATION: Avoid fast tempos or aggressive athletic movements that detract from the slow, humorous characterization.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -291,9 +291,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 487 tutorial(s) of the folk-circle family studied · videos studied: 487
+Source: 508 tutorial(s) of the folk-circle family studied · videos studied: 508
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; right left right; hop back; un dos; let's go; putar
+Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; right left right; hop back; un dos; let's go; putar
 
 Sources (2): https://en.wikipedia.org/wiki/Abayi; https://www.wikidata.org/wiki/Q4663610

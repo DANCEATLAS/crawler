@@ -307,7 +307,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -315,19 +315,71 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "signature_moves": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "_WLfqDMwA_o",
+   "url": "https://www.youtube.com/watch?v=_WLfqDMwA_o",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "Stage with pink and purple backdrop, indoor performance setting.",
+    "dancers": "Group of mixed male and female dancers, young adults.",
+    "formation_and_space": "Dancers move in lines, pairs, and groups around and between pairs of bamboo poles held by kneeling or sitting dancers.",
+    "posture": "Upright, torso mostly upright with knees bending during jumps and light steps.",
+    "footwork": "Hopping, stepping, and jumping between and over moving bamboo poles on the beat.",
+    "arms_and_hands": "Arms held out to the sides, hands relaxed, occasionally holding partner's hands or placed on hips.",
+    "hips_and_torso": "Torso remains relatively stable with natural bounce from jumping; minimal hip isolations.",
+    "partnering": "Dancers dance individually, in pairs holding hands, or facing each other while navigating the poles.",
+    "levels_jumps_turns": "Frequent small and medium jumps over poles; dancers alternate between standing, squatting, and kneeling to hold poles.",
+    "costume_and_props": "White short-sleeved shirts, red or dark blue cropped trousers/skirts, neck scarves; long bamboo poles used as props.",
+    "cannot_infer": "Exact footwork precision and subtle weight transfers are obscured by camera movements and distance.",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "acoustic string"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 24,
+      "end_s": 32,
+      "what": "Dancers hop rhythmically on one foot between clapping bamboo poles while keeping hands behind their backs."
+     },
+     {
+      "start_s": 40,
+      "end_s": 48,
+      "what": "Couples hold hands and leap over and between the striking bamboo poles in coordination."
+     },
+     {
+      "start_s": 116,
+      "end_s": 122,
+      "what": "Dancer in a pair skips and turns across the length of parallel bamboo poles."
+     },
+     {
+      "start_s": 228,
+      "end_s": 236,
+      "what": "Couples hold hands and execute quick alternating foot steps across interlocking bamboo poles."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -337,6 +389,6 @@
   "polished": false,
   "file": "episodes/tinikling-philippines.json"
  },
- "fingerprint": "c758ba60280b8cff",
- "updated": "2026-12-23"
+ "fingerprint": "3da235e6457dffd8",
+ "updated": "2026-12-24"
 }

@@ -1,8 +1,8 @@
 # Hora — episode pack
 
-*Status: draft · built 2026-12-23 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-24 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check
+**Gaps** (handed to the research queue): a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic Balkan folk dance leader focused on community connection and clear spatial alignment.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Endless Circle: Dancing the Balkan Hora
 NARRATION: This is Hora. Ancient origins; modern forms documented from the 19th century.
-ON SCREEN: Hero video, first 10 seconds (kU11n-JbIgQ)
+ON SCREEN: Hero video, first 10 seconds (27jABq105j4)
 ON SCREEN: Title card: Hora · Romania · Ancient origins; modern forms documented from the 19th century
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Dancers form a closed or open circle, holding hands or interlocking a
 NARRATION: In standard Romanian variants, participants move in a continuous sequence consisting of three steps forward and one step back, driving the circle in a counterclockwise or clockwise direction.
 NARRATION: Bulgarian and Macedonian variants introduce diverse step counts ranging from three to eight steps forward and one to six steps back, often led by a designated leader who winds the line into tight spirals or serpentine paths.
 NARRATION: Watch for Three-forward one-back step.
-ON SCREEN: Hero video full screen, 30–45 s (kU11n-JbIgQ)
+ON SCREEN: Hero video full screen, 30–45 s (27jABq105j4)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Large concentric circles or winding line moving clockwise or counterclockwise across the floor.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -319,7 +319,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance is performed in open village squares, community halls, urban boulevards, and wedding reception venues. Participants wear traditional regional folk attire during cultural festivals, or contemporary formal wear during family celebrations such as weddings and b'nai mitzvah.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'kU11n-JbIgQ', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': '27jABq105j4', 'checked_by_vision_model': True, 'title': 'Romanian traditional dance (Hora din Moldova)-1'}
 Images: 4 licensed — Wikimedia Commons / Public domain (Public domain); Chajeshukarie (talk) / Wikimedia Commons / Public domain (Public domain); Ivan Mrkvička / Wikimedia Commons / Public domain (Public domain); Auteur anonyme - éditeur inidentifiable / Wikimedia Commons / Public domain (Public domain)
 Footage: Zavilo Se Vito Horo [ 2020: 2021] [ Www. Etoile. App] — https://archive.org/details/zavilo-se-vito-horo-2020-2021-www.-etoile.-app
 Motifs: Interlocked hands rotating in slow motion., Spiral formations winding and unwinding., Cymbalom hammers striking strings in tempo.

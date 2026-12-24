@@ -1,13 +1,92 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Deep backbends",
+          "Excessive dizzying spins without spotting"
+        ],
+        "counts": "Simplified 1-2-3-4 counting structure for stepping and turns.",
+        "duration_minutes": "15",
+        "game_version": "Snake Charmer Freeze Game: Children move like serpents during music and spin when the drum speeds up, freezing when the poongi stops."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid continuous spins",
+          "Acrobatic backbends",
+          "Sudden direction changes"
+        ],
+        "counts": "Standard 4-count rhythm matching simple drum beats.",
+        "seated_version": "Seated torso undulations and serpentine arm/wrist gestures performed to percussion beats.",
+        "standing_version": "Gentle circular stepping and side-to-side torso sways at a moderate, non-accelerating tempo.",
+        "tempo_and_range": "Maintain a steady, slow-to-moderate tempo avoiding fast acceleration and tight spins."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Sinuous hand waves and fluid wrist movements imitating snake hood motions",
+      "difficulty": "advanced",
+      "footwork": "Fast circular steps and foot taps accelerating into rapid stationary twirling",
+      "formation_and_space": "Circular spatial path expanding during high-speed skirts-flaring spins",
+      "hips_and_torso": "Rhythmic hip sways and continuous serpentine torso twists",
+      "levels_and_jumps": "Low ground-level acrobatic bends transitioning to upright high-speed spins",
+      "partnering": "Solo performance or side-by-side group sync with no physical partner contact",
+      "posture": "Upright spine with fluid lateral torso undulations and flexible backbends",
+      "signature_moves": [
+        {
+          "description": "Continuous high-speed turning that expands the mirror-embroidered lehenga into a flat rotating disk.",
+          "name": "Skirt Flare Spin"
+        },
+        {
+          "description": "Sinuous side-to-side torso and hand motion replicating snake movement.",
+          "name": "Serpentine Wave"
+        }
+      ],
+      "tempo_feel": "Gradually building from measured rhythmic sway to frantic, high-speed twirls",
+      "what_to_avoid": "Avoid rigid torso posturing or sudden halts during spin acceleration."
+    },
+    "music_profile": {
+      "instruments": [
+        "Poongi (Been)",
+        "Khanjari",
+        "Dufli (Daf)",
+        "Dholak",
+        "Morchang",
+        "Khuralio"
+      ],
+      "meter": "Duple or quadruple pulse accelerating rapidly",
+      "mood_keywords": [
+        "Ecstatic",
+        "Hypnotic",
+        "Energetic",
+        "Festive"
+      ],
+      "musical_form": "Improvisational strophic form with accelerating tempo built around reoccurring wind motifs",
+      "reference_recordings": [],
+      "rhythm_pattern": "Driving frame-drum and dholak patterns with accelerating percussion syncopation",
+      "sound_description": "A continuous, high-pitched reedy wind melody played on the poongi over an accelerating, thumping percussion rhythm created by dholak and khanjari, accompanied by improvised vocal call-and-response.",
+      "tempo_bpm": "Accelerating from moderate to extremely fast",
+      "vocal_style": "Spontaneously improvised lyrics sung in high-pitched oral tradition style"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Circular stepping pattern in sync with the dholak and khanjari beats",
+        "Serpentine wrist undulation and body sways imitating snake movement",
+        "Accelerating continuous central twirls causing the lehenga skirt to flare outward"
+      ],
+      "formation": "Solo or small group of female dancers surrounded by seated male musicians",
+      "level_notes": "Requires building high dizziness resistance for sustained rapid spins and core flexibility for acrobatic backbends.",
+      "rhythm": "Accelerating meter driven by khanjari, dufli, and dholak percussion"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "49d66d492a519d3269898a3a86ca3af57d1f39048b4573f09db1898a98ea24eb",
+  "fingerprint": "e9fc8bdcc54adca91c6eda106f262fe395ddcd2ea62d849d583177163b65f507",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +94,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -57,8 +133,11 @@
   },
   "slug": "kalbelia",
   "sources": [
-    "https://ich.unesco.org/en/RL/kalbelia-folk-songs-and-dances-of-rajasthan-00340",
-    "https://en.wikipedia.org/wiki/Kalbelia"
+    "https://en.wikipedia.org/wiki/Kalbelia",
+    "https://www.wikidata.org/wiki/Q6351763",
+    "https://fr.wikipedia.org/wiki/Kalbelia",
+    "https://ich.unesco.org/en/RL/00340",
+    "https://archive.org/details/celebrationoflif0000pani"
   ],
   "state": "researching",
   "video_evidence": []

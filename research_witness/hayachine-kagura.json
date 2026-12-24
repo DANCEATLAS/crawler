@@ -2,7 +2,7 @@
  "slug": "hayachine-kagura",
  "version": 4,
  "fingerprint": "75bab1f8a28ac778",
- "asked_at": "2026-12-23T19:02:53Z",
+ "asked_at": "2026-12-24T19:47:19Z",
  "human_verified": false,
  "read_against": [
   {
@@ -29,18 +29,139 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
- "readers": [],
- "statements": [],
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Hayachine Kagura takes place annually on August 1 at Hayachine Shrine in Hanamaki, Iwate Prefecture.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hayachine_kagura",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Kagura_de_Hayachine",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El Kagura de Hayachine (早池峰神楽, Kagura de Hayachine?) es un kagura constituido por una serie de doce danzas rituales realizadas cada 1 de agosto en el santuario de Hayachine en la ciudad de Hanamaki, prefectura de Iwate, Japón."
+    },
+    {
+     "source": "https://ich.unesco.org/en/RL/00272",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "In the fourteenth or fifteenth century, when the people of Iwate Prefecture in the northern part of mainland Japan worshipped Mt. Hayachine as a deity, they began a tradition of folk performance that continues to enliven the Great Festival of the Hayachine Shrine held in Hanamaki City on the first day of August."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Performers wear masks and dance to the accompaniment of drums, cymbals, and flutes.",
+   "stands_on": "https://ich.unesco.org/en/RL/00272",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Kagura_de_Hayachine",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Estas danzas teatrales ejecutadas por bailarines enmascarados al son de tambores, címbalos y flautas, se realizan en honor de Seoritsu, deidad tutelar del Monte Hayachine y venerada en su santuario."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The ritual cycle opens with six dances including the Torimai bird dance and Iwato biraki cave dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hayachine_kagura",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kagura_d'Hayachine",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Les six premières danses, appelées danse des oiseaux torimai (鳥舞), danse du vieillard okina (翁), danse du troisième vieillard sanbasō (三番叟), danse du dieu de la guerre Hachiman (八幡), danse du dieu de la montagne Yama no kami (山の神), danse de l’ouverture de la caverne rocheuse Iwato biraki (岩戸開), sont rituelles"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The final performance features a dancer representing a shishi lion creature personifying the mountain deity.",
+   "stands_on": "https://ich.unesco.org/en/RL/00272",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Hayachine_kagura",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "The final dance is performed by a shishi, a personification of the mountain god."
+    },
+    {
+     "source": "https://es.wikipedia.org/wiki/Kagura_de_Hayachine",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "la danza final es realizada por un bailarín representando a un shishi, criatura fantástica parecida a un león, que sería la personificación del dios de la montaña de Hayachine."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition originated in the fourteenth or fifteenth century and was influenced by yamabushi mountain ascetics.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hayachine_kagura",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Kagura_de_Hayachine",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Esta tradición se remonta al siglo XIV o XV y fue influenciada por las prácticas de los kagura de los yamabushi, los ascetas budistas retirados en las montañas."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kagura_d'Hayachine",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La tradition remonterait au XIVe ou XVe siècle et aurait été influencée par les pratiques des yamabushi, des ascètes bouddhistes retirés dans les montagnes"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Originally performed by Shinto shrine priests, the dances are now maintained by community representatives.",
+   "stands_on": "https://es.wikipedia.org/wiki/Kagura_de_Hayachine",
+   "said_too": [
+    {
+     "source": "https://ich.unesco.org/en/RL/00272",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "Originally danced by holy officers of the Shrine to demonstrate the power of the mountain deity and bless the people, the Hayachine Kagura is now performed by representatives of the entire community, who take pride in their distinctive culture."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 0,
+  "offered": 11,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 11,
+  "same": 9,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "failed",
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://en.wikipedia.org/wiki/Hayachine_kagura",
+   "quote": "These dances are performed in honor of Seoritsu, tutelary deity of Mount Hayachine, to music of containing drums, cymbals and flutes. The dancers are masked.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Kagura_de_Hayachine",
+   "quote": "Las seis primeras danzas son rituales, la danza de los pájaros Torimai  (鳥舞, danza de los pájaros Torimai ?), la danza del viejo Okina (翁, danza del viejo Okina?), la del tercer viejo Sanbasō (三番叟, tercer viejo Sanbasō?), las del dios de la",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 9,
-  "missing": 20
+  "one_witness": 11,
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -59,7 +59,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher StepFlix, in a filmed lesson"
+   ],
+   "count": 4,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -145,7 +151,16 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "hips action",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -169,5 +184,5 @@
   "the_tradition_is_named": "Haiti, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }

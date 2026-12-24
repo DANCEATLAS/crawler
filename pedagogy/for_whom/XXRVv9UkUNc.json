@@ -43,6 +43,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 2,
    "on": "2026-12-23"
+  },
+  {
+   "start": 1200,
+   "end": 1303,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 3,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any seated options or equipment requirements.",
+   "made_for": "ANYBODY Can Do",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said to anyone",
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 1,
+   "on": "2026-12-24"
   }
  ],
  "moves": [
@@ -67,10 +88,32 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 600
+  },
+  {
+   "t": "20:07",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher tells learners to do the step so they don't get dizzy.",
+   "cue": "So you don't get dizzy",
+   "case": "These learners get dizzy when they spin.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "20:51",
+   "who": "",
+   "kind": "their_choice",
+   "says": "The teacher reassures learners that they do not have to spin a certain way.",
+   "cue": "You don't have to spin like that",
+   "case": "These learners might not be able to spin a certain way.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
   }
  ],
  "tries": {},
- "read_to": 1200,
+ "read_to": 1303,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "ANYBODY"

@@ -286,28 +286,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 7,
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -321,8 +305,59 @@
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "_gQkWMekXeQ",
+   "url": "https://www.youtube.com/watch?v=_gQkWMekXeQ",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "indoor studio with white walls and wooden floor",
+    "dancers": "two men",
+    "formation_and_space": "side-by-side, facing the camera",
+    "posture": "upright torso, knees bent and bouncy",
+    "footwork": "rhythmic jogging in place, lifting knees high, alternating feet on the beat",
+    "arms_and_hands": "one arm extended forward, the other arm raised above the head with a clenched fist, moving in a stabbing motion",
+    "hips_and_torso": "torso remains relatively upright while the legs and arms are active",
+    "partnering": "none, except for a brief moment of facing each other",
+    "levels_jumps_turns": "bouncy jogging, occasional small jumps",
+    "costume_and_props": "casual clothing: hoodies, jeans, trousers, and a fedora hat",
+    "cannot_infer": "the video is a tutorial, so the movements are demonstrated slowly and in isolation, which may not reflect the full, continuous, and energetic nature of the toyi-toyi as performed in a real-world protest setting",
+    "music_heard": {
+     "instruments": [
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 139,
+      "end_s": 145,
+      "what": "rhythmic jogging in place with high knee lifts"
+     },
+     {
+      "start_s": 200,
+      "end_s": 205,
+      "what": "one arm extended forward, the other arm raised above the head with a clenched fist, moving in a stabbing motion"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -332,6 +367,6 @@
   "polished": false,
   "file": "episodes/toyi-toyi-south-africa.json"
  },
- "fingerprint": "6816c3b1676c9a27",
- "updated": "2026-12-22"
+ "fingerprint": "bef0e8eaa2708691",
+ "updated": "2026-12-24"
 }

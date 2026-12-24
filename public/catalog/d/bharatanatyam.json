@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bharatanatyam",
  "name": "Bharatanatyam",
- "state": "listed",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "bharatanatyam-india",
  "countries": [
@@ -13,7 +13,9 @@
   "name": "Bharatanatyam",
   "country": "India",
   "country_code": "IN",
+  "flag_emoji": "🇮🇳",
   "region": "South Asia",
+  "family": "classical-court",
   "era": "Ancient roots (Natya Shastra); renamed/revived 20th century (renamed 1932)",
   "tagline": "Tamil Nadu's temple-born classical dance of mudras and aramandi",
   "profile": "Bharatanatyam is a major Indian classical dance form originating in Tamil Nadu, recognized by the Sangeet Natak Akademi as one of India's oldest classical dance forms (Wikipedia). It is noted for a fixed upper torso, bent legs and flexed knees (aramandi), intricate footwork, and a vocabulary of hand, eye and facial gestures, accompanied by Carnatic music and a nattuvanar conductor (Wikipedia). Its repertoire spans nritta (pure dance), nritya (expression) and natya (drama). Once a temple dance known as Sadir/Sadiraattam, it was renamed Bharatanatyam around 1932 and revived for the public stage in the 20th century (ipassio).",
@@ -22,7 +24,11 @@
    "Sadir",
    "Sadiraattam",
    "Dasiattam",
-   "Sadir Natyam"
+   "Sadir Natyam",
+   "Dasi Attam",
+   "Cathir",
+   "Parathaiyar Aattam",
+   "Thevarattam"
   ],
   "related": [
    "Kuchipudi",
@@ -32,7 +38,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Bharatanatyam",
-   "https://www.britannica.com/list/6-classical-dances-of-india"
+   "https://www.britannica.com/list/6-classical-dances-of-india",
+   "https://www.wikidata.org/wiki/Q334156",
+   "https://es.wikipedia.org/wiki/Bharatanatyam",
+   "https://fr.wikipedia.org/wiki/Bharata_natyam",
+   "https://pt.wikipedia.org/wiki/Bharatanatyam",
+   "https://de.wikipedia.org/wiki/Bharatanatyam"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bharatanatyam",
   "wikidata_qid": "Q334156",
@@ -132,16 +143,356 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.7,
+  "last_researched_at": "2026-12-24T17:53:29Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Bharatanatyam is a classical dance tradition from the South Indian state of Tamil Nadu, rooted in the ancient Sanskrit treatise Natya Shastra and the Tamil epic Silappatikaram. Historically known as Sadiraattam or Dasi Attam, it was performed by Devadasis—women dedicated to temple service—as a form of spiritual offering and royal entertainment. The dance is deeply intertwined with Shaivism, often dedicated to Nataraja, the cosmic dancer form of Shiva. During the 19th century, the art form faced a severe decline under British colonial rule, culminating in a 1910 ban on temple dancing due to Victorian moral prejudices. This triggered a 20th-century revival led by figures like E. Krishna Iyer and Rukmini Devi Arundale, who sanitized the repertoire, renamed it Bharatanatyam, and established institutions like Kalakshetra to ensure its survival as a national art form.\n\nThe technique of Bharatanatyam is defined by its geometric precision and physical rigor. The foundational posture is aramandi (or ardhamandala), a semi-seated position where the knees are turned out to form a diamond shape and the back remains perfectly straight. Movement is organized into basic units called adavus, which combine specific footwork (chari), body positions (sthanaka), and hand gestures (hasta). The dance is a sophisticated integration of three elements: Nritta (pure, abstract dance focused on rhythm and form), Nritya (expressive dance using gestures and facial muscles to convey meaning), and Natya (dramatic storytelling). A full performance, known as a margam (path), typically follows a specific sequence from the introductory Alarippu to the climactic, fast-paced Thillana.\n\nMusic is inseparable from the dance, with Bharatanatyam always performed to Carnatic music. The ensemble is led by a nattuvanar, the conductor who beats the rhythm using cymbals (citalam) and recites rhythmic syllables (sollukattu). The dancer’s feet, adorned with heavy copper bells (ghungru), act as a percussion instrument, striking the floor in complex syncopation with the mridangam drum. The lyrical content of the songs usually draws from Hindu mythology, particularly the Puranas and the Ramayana, allowing the dancer to portray multiple characters through shifts in posture and expression. Today, while it remains a solo-centric art, modern productions often feature troupes and explore contemporary or secular themes while maintaining the traditional technical framework.",
+  "album_candidates": [
+   {
+    "title": "Carnatic Music for Bharatanatyam",
+    "artist": "Various Artists",
+    "source": "https://en.wikipedia.org/wiki/Bharatanatyam",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Bharatanatyam_danseuse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Bharatanatyam_danseuse.jpg/1280px-Bharatanatyam_danseuse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1516,
+    "height": 2292,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "https://www.flickr.com/photos/dalbera/ / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABharatanatyam_danseuse.jpg",
+    "description": "Bharatanatyam dancer Rama Vaidyanathan"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Hasthamudra11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Hasthamudra11.JPG/1280px-Hasthamudra11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Aruna at ml.wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasthamudra11.JPG",
+    "description": "ഹംസാസ്യഹസ്തം"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Hasthamudra17.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Hasthamudra17.JPG/1280px-Hasthamudra17.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Aruna at Malayalam Wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasthamudra17.JPG",
+    "description": "പദ്മകോശഹസ്തം"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Hasthamudra18.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Hasthamudra18.JPG/1280px-Hasthamudra18.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Aruna at ml.wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasthamudra18.JPG",
+    "description": "തൃശൂലഹസ്തം"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Hasthamudra19.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Hasthamudra19.JPG/1280px-Hasthamudra19.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Aruna at ml.wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasthamudra19.JPG",
+    "description": "അലപദ്മഹസ്തം"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Hasthamudra8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Hasthamudra8.JPG/1280px-Hasthamudra8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Aruna at ml.wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasthamudra8.JPG",
+    "description": "അഞലി ഹസ്തം"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Hasthamudra7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Hasthamudra7.JPG/1280px-Hasthamudra7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Aruna at Malayalam Wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasthamudra7.JPG",
+    "description": "താമ്രചൂഡഹസ്തം"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Bharathanatyam_By_Ranjitha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Bharathanatyam_By_Ranjitha.jpg/1280px-Bharathanatyam_By_Ranjitha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4472,
+    "height": 3456,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Kamranahmedar / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABharathanatyam_By_Ranjitha.jpg",
+    "description": "Bharatanatyam originated in southern India in the state of Tamilnadu. It started as a temple dance tradition called Dasiyattam (the dance of the maid-servants) 2000 years ago and is perhaps the most advanced and evolved dance form of all the classical Indian dance forms. \nThe name Bharatanatyam is a simple derivation from the four most important aspects of dance (in Sanskrit). These are: Bha from "
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Originally a temple ritual; many performances still begin with Pushpanjali (flower offering) to Nataraja or Ganesha.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "teaching_held": {
-   "why": "same_dance",
-   "with": "bharatanatyam-india"
+   "why": "own"
   },
   "related_slugs": [
    "kuchipudi",
    "mohiniyattam"
   ]
  },
- "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Bharatanatyam): the story is told, the dance is not taught under any of its entries.",
- "fingerprint": "3e9bcee5c774209d",
- "updated": "2026-12-22"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The foundations of Bharatanatyam are traced to the Natya Shastra (c. 500 BCE – 500 CE) and the Tamil epic Silappatikaram (c. 2nd century CE). Originally called Sadiraattam, it was the exclusive domain of temple dancers (Devadasis) and was patronized by kingdoms like the Thanjavur Marathas. The Thanjavur Quartet in the 19th century formalized the modern repertoire. After being suppressed by the British 'anti-dance movement' in the late 1800s and banned in 1910, it was revived in the 1930s by activists and artists who transitioned the dance from temples to the public stage.",
+   "how_it_is_danced": "The dancer maintains a straight upper torso while performing in the aramandi (semi-seated) or muzhumandi (fully seated) positions. Footwork involves rhythmic striking of the floor (tattadavu) and sliding (skhalita). Hand gestures, or mudras, function as a sign language to tell stories. The dance is categorized into Nritta (abstract rhythm), Nritya (expression), and Natya (drama). A beginner starts with adavus (basic steps) before progressing to the Arangetram, a solo debut performance marking the end of formal training.",
+   "music_and_instruments": "Bharatanatyam is accompanied by Carnatic music. The ensemble typically includes a vocalist, a mridangam (double-headed drum), a flute or violin, and a veena. The nattuvanar (conductor) provides the rhythmic direction using cymbals and vocalized syllables called sollukattu. The music is structured around ragas (melodic frameworks) and talas (rhythmic cycles).",
+   "costume_and_setting": "Dancers wear a colorful silk sari tailored with a pleated cloth in the front that opens like a fan during the aramandi posture. They are adorned with temple jewelry, including headpieces (talaisaman), necklaces, and belts. A distinctive feature is the use of red dye (alta) on the fingertips and soles of the feet to highlight gestures, and heavy copper bells (ghungru) tied around the ankles.",
+   "occasions_and_meaning": "Historically a sacred ritual (Sodasa Upacharam) in Hindu temples, it is now performed in theaters and festivals. It is considered a 'fire dance'—a mystic manifestation of the fire element in the human body. The movements often symbolize spiritual ideas, such as the 'Ananda Tandavam' (dance of bliss) of Shiva, representing the five actions of creation, maintenance, destruction, concealment, and grace.",
+   "notable_figures": "Key figures include the Thanjavur Quartet (Chinnayya, Ponniah, Sivanandam, and Vadivelu) who structured the repertoire; E. Krishna Iyer and Rukmini Devi Arundale who led the 20th-century revival; and legendary dancers like Balasaraswati, Yamini Krishnamurti, and Padma Subrahmanyam.",
+   "regional_variants": "The dance is organized into 'banis' or traditions named after gurus or villages. Notable styles include Pandanallur (known for its linear geometry), Thanjavur (rich in abhinaya), and Kalakshetra (a modernized, standardized style established by Rukmini Devi Arundale).",
+   "lineage": "Bharatanatyam is considered the 'mother' of many Indian classical styles. It shares roots with Kuchipudi and Mohiniyattam through the Natya Shastra. Its modern form is a reconstruction of the historical Sadir/Cathir style."
+  },
+  "claims": [
+   {
+    "text": "Bharatanatyam is a classical dance form from Tamil Nadu recognized by the Sangeet Natak Akademi.",
+    "source": "https://en.wikipedia.org/wiki/Bharatanatyam"
+   },
+   {
+    "text": "The dance was renamed from Sadiraattam to Bharatanatyam in 1932.",
+    "source": "https://en.wikipedia.org/wiki/Bharatanatyam"
+   },
+   {
+    "text": "The style is characterized by a fixed upper torso and bent knees called aramandi.",
+    "source": "https://en.wikipedia.org/wiki/Bharatanatyam"
+   },
+   {
+    "text": "The British colonial government banned temple dancing in 1910.",
+    "source": "https://en.wikipedia.org/wiki/Bharatanatyam"
+   },
+   {
+    "text": "Rukmini Devi Arundale founded the Kalakshetra school in 1936 to revive the art.",
+    "source": "https://es.wikipedia.org/wiki/Bharatanatyam"
+   },
+   {
+    "text": "The dance includes three body positions: standing, semi-seated, and fully seated.",
+    "source": "https://fr.wikipedia.org/wiki/Bharata_natyam"
+   },
+   {
+    "text": "Bharatanatyam is currently practiced as a living tradition.",
+    "source": "https://pt.wikipedia.org/wiki/Bharatanatyam"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Bharatanatyam danseuse.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Bharatanatyam_danseuse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Bharatanatyam_danseuse.jpg/1280px-Bharatanatyam_danseuse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1516,
+    "height": 2292,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "https://www.flickr.com/photos/dalbera/",
+    "description": "Bharatanatyam dancer Rama Vaidyanathan",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABharatanatyam_danseuse.jpg",
+    "attribution": "https://www.flickr.com/photos/dalbera/ / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Hasthamudra11.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Hasthamudra11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Hasthamudra11.JPG/1280px-Hasthamudra11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Aruna at ml.wikipedia",
+    "description": "ഹംസാസ്യഹസ്തം",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasthamudra11.JPG",
+    "attribution": "Aruna at ml.wikipedia / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Hasthamudra17.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Hasthamudra17.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Hasthamudra17.JPG/1280px-Hasthamudra17.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Aruna at Malayalam Wikipedia",
+    "description": "പദ്മകോശഹസ്തം",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasthamudra17.JPG",
+    "attribution": "Aruna at Malayalam Wikipedia / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Hasthamudra18.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Hasthamudra18.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Hasthamudra18.JPG/1280px-Hasthamudra18.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Aruna at ml.wikipedia",
+    "description": "തൃശൂലഹസ്തം",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasthamudra18.JPG",
+    "attribution": "Aruna at ml.wikipedia / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Hasthamudra19.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Hasthamudra19.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Hasthamudra19.JPG/1280px-Hasthamudra19.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Aruna at ml.wikipedia",
+    "description": "അലപദ്മഹസ്തം",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasthamudra19.JPG",
+    "attribution": "Aruna at ml.wikipedia / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Hasthamudra8.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Hasthamudra8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Hasthamudra8.JPG/1280px-Hasthamudra8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Aruna at ml.wikipedia",
+    "description": "അഞലി ഹസ്തം",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasthamudra8.JPG",
+    "attribution": "Aruna at ml.wikipedia / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Hasthamudra7.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Hasthamudra7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Hasthamudra7.JPG/1280px-Hasthamudra7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Aruna at Malayalam Wikipedia",
+    "description": "താമ്രചൂഡഹസ്തം",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasthamudra7.JPG",
+    "attribution": "Aruna at Malayalam Wikipedia / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Bharathanatyam By Ranjitha.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Bharathanatyam_By_Ranjitha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Bharathanatyam_By_Ranjitha.jpg/1280px-Bharathanatyam_By_Ranjitha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4472,
+    "height": 3456,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kamranahmedar",
+    "description": "Bharatanatyam originated in southern India in the state of Tamilnadu. It started as a temple dance tradition called Dasiyattam (the dance of the maid-servants) 2000 years ago and is perhaps the most advanced and evolved dance form of all the classical Indian dance forms. \nThe name Bharatanatyam is a simple derivation from the four most important aspects of dance (in Sanskrit). These are: Bha from ",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABharathanatyam_By_Ranjitha.jpg",
+    "attribution": "Kamranahmedar / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "Varies by tala (e.g., Adi Tala 8 beats, Rupaka Tala 3 beats)",
+   "rhythm_pattern": "Complex syncopated patterns called Jatis",
+   "instruments": [
+    "Mridangam",
+    "Cymbals (Citalam)",
+    "Flute",
+    "Violin",
+    "Veena",
+    "Tambura"
+   ],
+   "vocal_style": "Carnatic classical vocalization",
+   "musical_form": "Margam (Alarippu, Jathiswaram, Shabdam, Varnam, Padam, Thillana)",
+   "mood_keywords": [
+    "devotional",
+    "rhythmic",
+    "intense",
+    "graceful"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A lead vocalist sings melodic ragas while a nattuvanar recites rhythmic syllables (sollukattu) punctuated by sharp cymbal strikes. The mridangam provides a deep, resonant percussive base that mirrors the dancer's ankle bells."
+  },
+  "episode_brief": {
+   "title_hook": "The Fire in the Temple",
+   "logline": "From banned temple ritual to global stage, discover the geometric precision and spiritual intensity of India's oldest classical dance.",
+   "beats": [
+    "The dancer ties the ghungru (bells), a sacred ritual before entering the stage.",
+    "A close-up of the aramandi posture, showing the physical strain and geometric perfection.",
+    "The nattuvanar's hands striking the cymbals, setting a blistering pace for the Thillana.",
+    "The transition from pure rhythm to abhinaya, where a single face portrays an entire epic.",
+    "The story of the 1910 ban and the secret survival of the dance in the 20th century.",
+    "The Arangetram: a young dancer's 'coming of age' after a decade of training."
+   ],
+   "visual_motifs": [
+    "The pleated sari fan opening and closing",
+    "Red-dyed fingertips (alta) tracing patterns in the air",
+    "Stone carvings of karanas in the Chidambaram temple",
+    "The rhythmic dust rising from the stage during footwork"
+   ],
+   "music_cue": "A sharp transition from a melodic flute alapana to a high-speed mridangam jati."
+  },
+  "connections": [
+   {
+    "name": "Kuchipudi",
+    "relation": "sibling",
+    "note": "Shares similar roots in the Natya Shastra but features more rounded movements and specific plate-dancing traditions."
+   },
+   {
+    "name": "Sadir",
+    "relation": "parent",
+    "note": "The historical temple dance form from which Bharatanatyam was reconstructed."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-24T17:53:29Z",
+  "qc_score": 9.7
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 5,
+  "of": 6,
+  "missing": [
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ]
+ },
+ "teaching_withheld": "Originally a temple ritual; many performances still begin with Pushpanjali (flower offering) to Nataraja or Ganesha.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 3,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/bharatanatyam.json"
+ },
+ "fingerprint": "3664fb0bb5f0efed",
+ "updated": "2026-12-24"
 }

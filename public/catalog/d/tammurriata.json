@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tammurriata",
  "name": "Tammurriata",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IT"
@@ -11,12 +11,18 @@
   "slug": "tammurriata",
   "name": "Tammurriata",
   "country": "Italy",
+  "country_code": "IT",
+  "flag_emoji": "🇮🇹",
   "region": "Campania",
+  "family": "folk-circle",
   "era": "traditional",
   "tagline": "The frame-drum dance of the Madonnas",
   "profile": "The frame-drum dance of the Madonnas — Tammurriata (Italy, Campania). Full sourced 9-field A+ profile in research artifact W9; concise schema stub pending text expansion.",
   "aliases": [
-   "Tammurriata"
+   "Tammurriata",
+   "'o ballo e 'o canto 'ncopp'o tammurro",
+   "ballo sul tamburo",
+   "siscariata"
   ],
   "related": [
    "flamenco",
@@ -24,11 +30,50 @@
    "sevillanas",
    "ballet"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tarantella",
+   "https://www.wikidata.org/wiki/Q3980643",
+   "https://it.wikipedia.org/wiki/Tammurriata",
+   "https://fr.wikipedia.org/wiki/Tammurriata"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tarantella",
+  "wikidata_qid": "Q3980643",
   "unesco": false,
   "hero_video_youtube_id": "Qa8tlT30ooY",
   "image_significance": "The frame-drum dance of the Madonnas. A representative image shows folk dress and patterned partner or group figures — Campania, Italy.",
   "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-24T16:52:53Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The tammurriata, known among traditional practitioners in Campania as 'o ballo e 'o canto 'ncopp'o tammurro or simply 'ballo', represents a complex family of dances performed to the beat of the drum. Within the broader taxonomy of southern Italian folk dances, it constitutes a specific branch of the southern tarantella family. Unlike many generic triple-meter tarantellas, the tammurriata is founded upon a strictly binary pulse that governs every gesture, step, and vocal line. Until recent decades, the term tammurriata designated primarily a vocal and instrumental repertoire, but today it defines the living choreographic and musical tradition executed across a wide territory extending from the lower Volturno river valley and Caserta through the agro giuglianese, the circumvesuvian area, the Agro Nocerino, Nola, and the Amalfi Coast.\n\nAt the core of the dance is exclusive participation in couples, which may consist of male-female pairings or same-gender partners (man with man or woman with woman). The movement vocabulary demands an intense dynamic from the arms and torso, directly conditioned by the mandatory use of castagnette (nacchere). These wooden clappers provide the basic percussive rhythm while enforcing a specific kinetic coordination across the hands, arms, and upper body. Choreographic structures feature distinct motifs, most prominently the 'vutata'—a rotation figure performed either joined or in close proximity—which is struck precisely in coincidence with an intensifying accent or heavy blow from the drum player. In addition to rotational turns, traditional forms incorporate the counter-turn (controgiro), frontal facing sequences (parte frontale), and the 'passata'. In specific variants such as the Nocerino style, the dance integrates deep pantomimic engagement, marked by oscillating movements of the pelvis, sharp leg bends, frequent approaches between the dancers' bodies, and diverse arm elevations.\n\nThe acoustic foundation is dominated by the tammorra, a large painted frame drum fitted with tin jingles, sometimes embellished with ribbons, polychrome paintings, and small bells. Accompaniment often features traditional folk instruments including the friction drum (putipù or caccavella), the triccheballacche (a wooden rattle with sliding hammers and jingles), the scetavajasse (a notched scraper stick rubbed with a wand), the jew's harp (scacciapensieri), recorders, double beak flutes, and bicycle bells ('treccia'). In the agro giuglianese style, melodic accompaniment is led by the sisco—a specific traditional flute from Lago di Patria—giving rise to the term 'siscariata'. In contrast, Vesuviano styles frequently organize around an ensemble or 'paranza' that may introduce an accordion alongside the frame drums, whereas Pimontese and Amalfi traditions strictly exclude modern non-traditional instruments, relying on rolling triplet skin-vibrations and distinctive melodic vocal shifts between major and minor modal cadences.\n\nTammurriata traditions remain inextricably linked to communal celebrations, particularly Marian feast cycles. Paranze parade on decorated floats during Easter for the Madonna dell'Arco, while festive gatherings mark the feasts of the Madonna delle Tre Corone in Sarno on August 14–15, the Madonna di Montevergine in September, and the Madonna del Carmine. In the Agro Nocerino, the dance flourishes during the celebrations of the Madonna dei Miracoli, the Madonna delle Galline in Pagani, the Madonna Materdomini, and the Madonna dei Bagni in Scafati, perpetuating a vibrant communal exchange driven by competitive endurance between drummer, singer, and dancers.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Apollon_Mokritsky_Rim_Italyanki_na_Terrase_1846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Apollon_Mokritsky_Rim_Italyanki_na_Terrase_1846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1135,
+    "height": 820,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Apollon Mokritsky / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AApollon_Mokritsky_Rim_Italyanki_na_Terrase_1846.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Feiernde_Neapolitaner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/64/Feiernde_Neapolitaner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 628,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Anonymous (Italian artist)Unknown author / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFeiernde_Neapolitaner.jpg",
+    "description": "Feiernde Neapolitaner. Öl auf Leinwand, 108 × 210 cm"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -43,6 +88,267 @@
    "sevillanas",
    "ballet"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The tammurriata belongs to the wider southern Italian tarantella tradition, existing as a specific regional dance of Campania. Historically designated as 'o ballo e 'o canto 'ncopp'o tammurro, the word tammurriata referred exclusively to a vocal-instrumental repertoire until recent decades, after which it came to encompass the entire living dance family. Originating across agricultural and coastal settlements of Campania, the dance reflects centuries of localized folk practice preserved within autonomous communities across the lower Volturno, the Neapolitan hinterland, and Mount Vesuvius.",
+   "how_it_is_danced": "The dance is executed exclusively in couples, either mixed-gender or same-gender (man with man, woman with woman). Dancers operate with castagnette (wooden hand clappers) that set the underlying rhythm and dictate distinct kinetics through the hands, arms, and torso. Formations center on coordinated rotation figures known as 'vutade' executed either connected or close together. In the Vesuviano style, dancers alternate between frontal positioning, the passata, the counter-turn (controgiro), and the vutata, which snaps into place upon a forceful accent from the drum. The Nocerino style incorporates active pantomime, oscillating hip and pelvic dynamics, deliberate leg bends, and close-body approaches.",
+   "music_and_instruments": "Music for the tammurriata is defined by a rigid binary meter anchored by the tammorra, a large frame drum with tin jingles and painted frames. Singing features distinctive vocal modulation techniques delivered by male or female voices. Traditional supporting instruments include the sisco (a flute from Lago di Patria), the putipù (friction drum), the triccheballacche (three-hammered wooden rattle), the scetavajasse (notched scraping stick), bicycle bell clusters ('treccia'), jaw harp (scacciapensieri), and double flutes. Modern accordions appear in some Vesuviano paranze, while Pimontese and Amalfi traditions reject non-traditional instruments and employ triplet drum rolls.",
+   "costume_and_setting": "Tammurriata takes place primarily during open-air religious and community feasts across Campania. In the Giuglianese style, historic groups known as 'paranze' parade on carts decorated for Easter celebrations. The tammorra frame drums are themselves visual centerpieces, frequently adorned with polychrome paint, ribbons, and small bells. Beyond rural processions and sanctuary forecourts, the dance is staged in streets and public squares across Caserta, Giugliano, Nola, Sarno, and the Amalfi coast.",
+   "occasions_and_meaning": "The dance serves as a devotional and communal ritual closely bound to local religious calendars. Key occasions include Easter celebrations for the Madonna dell'Arco, the Feast of the Madonna delle Tre Corone in Sarno on August 14 and 15, the pilgrimage of the Madonna Greca di Montevergine on September 8 and 12, and the Madonna del Carmine on Easter Monday and July 16. In the Agro Nocerino, it forms an essential rite during the feasts of the Madonna delle Galline in Pagani, the Madonna dei Miracoli, the Madonna Materdomini, and the Madonna dei Bagni.",
+   "notable_figures": "The dance is sustained by collective community paranze (traditional groups of musicians and dancers) specific to each locality, including the historical paranze of Giugliano, the paranza of the Vesuviano-Sommese area, and regional traditional vocalists who transmit local modal repertoire, such as the historic vocal traditions documented around Pimonte.",
+   "regional_variants": "Sources identify at least four primary regional styles: the Giuglianese (marked by simple rhythms, the sisco flute, coordinated turns, and paranza carts); the Vesuviano sarnese-sommese (utilizing large multi-instrumental paranze, accordions, and strict choreography including the vutata on drum strokes); the Nocerino (characterized by pantomime, body proximity, oscillatory pelvic movement, and knee bends); and the Pimontese/Amalfi Coast style (featuring continuous skin triplet vibrations, absence of modern instruments, and vocal shifts alternating major modes with minor cadences).",
+   "lineage": "Categorized within the broader family of the southern Italian tarantella ('tarantella meridionale'), the tammurriata forms an autonomous sub-branch defined by strict binary rhythm, couple-only performance, and reliance on the tammorra and castagnette, contrasting with Apulian forms like the pizzica or Calabrian sonu a ballu."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Frontal stance with continuous castagnette clacking to establish binary pulse",
+    "Lateral step-close shifting facing the partner during the frontal section",
+    "Passata crossing step past the partner to exchange positions",
+    "Controgiro counter-turning step transitioning away from rotation",
+    "Vutata rotation figure turning closely linked or adjacent upon the drum strike accent"
+   ],
+   "rhythm": "Rigid binary rhythm (2/4 or 4/4 time marked by the tammorra; Pimontese variant features triplet rolls)",
+   "formation": "Couples (man-woman, man-man, or woman-woman) dancing face-to-face or rotating in tight circles",
+   "level_notes": "Beginners start by coordinating continuous castagnette clacking with the walking pulse before practicing the sudden vutata turn on the heavy drum accent."
+  },
+  "claims": [
+   {
+    "text": "Tammurriata is a traditional dance of Campania classified as a specific subgroup of the southern tarantella.",
+    "source": "https://it.wikipedia.org/wiki/Tammurriata"
+   },
+   {
+    "text": "The dance is characterized by a strictly binary rhythm and danced exclusively in couples, which may be mixed or same-gender.",
+    "source": "https://it.wikipedia.org/wiki/Tammurriata"
+   },
+   {
+    "text": "The use of castagnette clappers provides the basic rhythm and enforces specific kinetics across the hands, arms, and torso.",
+    "source": "https://it.wikipedia.org/wiki/Tammurriata"
+   },
+   {
+    "text": "The tammorra is a large frame drum with tin jingles, painted frames, and optional ribbons or bells.",
+    "source": "https://it.wikipedia.org/wiki/Tammurriata"
+   },
+   {
+    "text": "The Vesuviano sarnese-sommese style includes choreographic figures like the vutata turn on a drum accent, the counter-turn, frontal position, and passata.",
+    "source": "https://it.wikipedia.org/wiki/Tammurriata"
+   },
+   {
+    "text": "The Nocerino style incorporates pantomimic action, frequent body proximity, pelvic oscillations, leg bends, and varied arm movements.",
+    "source": "https://it.wikipedia.org/wiki/Tammurriata"
+   },
+   {
+    "text": "The dance is performed across an extensive area of Campania, from Caserta and the Volturno valley to Nola, Sarno, and the Amalfi coast.",
+    "source": "https://fr.wikipedia.org/wiki/Tammurriata"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Apollon Mokritsky Rim Italyanki na Terrase 1846.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Apollon_Mokritsky_Rim_Italyanki_na_Terrase_1846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Apollon_Mokritsky_Rim_Italyanki_na_Terrase_1846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1135,
+    "height": 820,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Apollon Mokritsky",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AApollon_Mokritsky_Rim_Italyanki_na_Terrase_1846.jpg",
+    "attribution": "Apollon Mokritsky / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Feiernde Neapolitaner.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Feiernde_Neapolitaner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/64/Feiernde_Neapolitaner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 628,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Anonymous (Italian artist)Unknown author",
+    "description": "Feiernde Neapolitaner. Öl auf Leinwand, 108 × 210 cm",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFeiernde_Neapolitaner.jpg",
+    "attribution": "Anonymous (Italian artist)Unknown author / Wikimedia Commons / Public domain"
+   }
+  ],
+  "gaps": [
+   "Specific BPM tempos are not provided by the sources.",
+   "Specific published commercial albums or direct discographical references for tammurriata are not named in the sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "Strictly binary (4/4 or 2/4), with localized triplet subdivision in Pimontese style",
+   "rhythm_pattern": "Repetitive binary frame-drum pulse driven by heavy base strokes and tin jingle resonance, augmented by dancer castagnette clicks",
+   "instruments": [
+    "tammorra",
+    "castagnette (nacchere)",
+    "sisco",
+    "putipù (caccavella)",
+    "triccheballacche",
+    "scetavajasse",
+    "treccia",
+    "scacciapensieri",
+    "flauto dolce",
+    "doppio flauto a becco",
+    "fisarmonica"
+   ],
+   "vocal_style": "High-intensity human voice (male or female) modulated with specialized local ornamental techniques, alternating major melodies with minor cadences in coastal styles",
+   "musical_form": "Continuous cyclic accompaniment with rhythmic intensification leading to percussion cues",
+   "mood_keywords": [
+    "pulsing",
+    "percussive",
+    "devotional",
+    "intense",
+    "earthy",
+    "communal"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A relentless, vibrating skin beat and metallic tin jingle wash from the tammorra drum interlocks with the high-pitched clacking of castagnette clappers. Piercing rustic woodwinds like the sisco flute or accordion weave around raw, highly modulated vocal chants delivered at peak volume."
+  },
+  "movement_profile": {
+   "posture": "Erect upper body with active arms raised to hold castagnette, interspersed with grounded leg bends in the Nocerino style",
+   "footwork": "Ground-oriented walking steps, position exchanges during the passata, stepping rotations during vutade, and deep knee flexion",
+   "arms_and_hands": "Intense kinetic dynamics of hands, arms, and torso driven by the continuous clacking of wooden castagnette (nacchere)",
+   "hips_and_torso": "Engaged torso with prominent oscillatory pelvic movements specifically featured in the Nocerino style",
+   "formation_and_space": "Strictly couple-based dancing in an open circle or cleared gathering space, executing frontal approaches, crossings, and rotational maneuvers",
+   "partnering": "Pairs dance facing one another, either non-contact or linked/close during rotational vutade; danced between man and woman, two men, or two women",
+   "tempo_feel": "Urgent and relentlessly rhythmic, synchronizing dynamic bodily surges to drum intensifications",
+   "signature_moves": [
+    {
+     "name": "Vutata",
+     "description": "A rapid rotational turn executed in close proximity or lightly linked, triggered precisely by a forceful accent on the tammorra."
+    },
+    {
+     "name": "Passata",
+     "description": "A forward crossing figure where partners pass by each other to swap spatial orientation."
+    },
+    {
+     "name": "Controgiro",
+     "description": "A reverse counter-rotation figure breaking or balancing the circular momentum."
+    },
+    {
+     "name": "Oscillazione del bacino",
+     "description": "Rhythmic swaying and oscillatory movement of the pelvis characteristic of the Nocerino style."
+    }
+   ],
+   "levels_and_jumps": "Primarily grounded level; incorporates deep leg bends (piegamenti sulle gambe) without aerial jumping",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid dancing solo; avoid triple-meter generic tarantella hops; avoid abandoning the continuous castagnette rhythm."
+  },
+  "episode_brief": {
+   "title_hook": "The Pulse of the Tammorra: Campania's Dance on the Drum",
+   "logline": "Across the shadow of Vesuvius, couples snap wooden clappers to lock into a furious, unbroken binary beat driven by the painted tammorra.",
+   "beats": [
+    "Open on a paranza cart rolling through Giugliano with sisco flutes and frame drums blazing.",
+    "Demonstrate the construction of the tammorra: painted wooden frame, goat skin, and buzzing tin jingles.",
+    "Break down the kinetic requirement of the castagnette and how hand snapping drives the dancer's upper body posture.",
+    "Examine the four geographical branches: the sisco of Giugliano, the Vesuvian paranza, the pelvic sway of Nocera, and the triplet rolls of Pimonte.",
+    "Show the moment of the vutata: drum hits maximum intensity, striking a sudden cue that pulls the dancers into an interconnected spin."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Novice",
+     "goal": "Master the binary pulse while playing the castagnette in a standing position",
+     "drills": [
+      "Stand grounded and articulate a two-count binary rhythm with wooden castagnette in each hand",
+      "Walk forward and backward in two counts maintaining steady upper-arm carriage",
+      "Face a partner at a two-meter distance and maintain binary castagnette clacks in unison"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute the frontal approach and passata crossing",
+     "drills": [
+      "Step forward in four binary counts to close distance with partner (parte frontale)",
+      "Perform the passata crossing past the partner's right shoulder without dropping castagnette tempo",
+      "Incorporate low leg bends (piegamenti) while stepping through the basic measure"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Execute the vutata rotation on cue with percussion accents",
+     "drills": [
+      "Identify the percussive heavy stroke ('botta di tamburo') in continuous drum rhythm",
+      "Perform a tight 360-degree vutata spin either close-partnered or joined on the exact beat accent",
+      "Sequence frontal stepping, controgiro counter-turn, and spontaneous vutata in continuous couple dialogue"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Large hand-painted tammorra drumheads with vibrating tin cymbals",
+    "Hands grasping wooden castagnette with raised curved arms",
+    "Festive carts (carri) decked with ribbons parading during Easter",
+    "Vesuvian sanctuary crowds clapping in circular paranze"
+   ],
+   "instructor_persona": "An authentic Campanian folk dancer and tambourine player who stresses listening to the drum stroke above all else.",
+   "music_cue": "A driving binary frame-drum beat accelerating into a sharp rim accent followed by high-pitched sisco flute calls."
+  },
+  "connections": [
+   {
+    "name": "Tarantella",
+    "relation": "parent",
+    "note": "Tammurriata constitutes a distinct binary-rhythm subgroup of the southern Italian tarantella family."
+   },
+   {
+    "name": "Pizzica",
+    "relation": "sibling",
+    "note": "Both are regional branches of southern Italian tarantella, though pizzica originates in Salento and typically uses smaller tambourines."
+   },
+   {
+    "name": "Sonu a ballu",
+    "relation": "sibling",
+    "note": "Calabrian regional equivalent within the southern Italian folk dance family."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform rhythmic clicking of castagnette while seated upright, matching the binary pulse and raising arms laterally during vutata cues.",
+    "standing_version": "Stationary facing steps with gentle weight shifts and castagnette rhythm, executing slow turning in place instead of sudden spins.",
+    "tempo_and_range": "Maintain a moderate binary tempo; eliminate deep knee flexions and rapid rotational spins.",
+    "counts": "Counted in steady 2-beat or 4-beat measures (1-2, 1-2).",
+    "avoid": [
+     "Rapid pivoting on unplanted feet",
+     "Deep knee bends",
+     "Abrupt physical collisions during close vutade"
+    ]
+   },
+   "children": {
+    "game_version": "The Tammorra Freeze-Turn: Children dance in pairs facing each other clacking rhythm sticks until the teacher hits a loud drum stroke, prompting a quick turn and freeze.",
+    "duration_minutes": "15",
+    "counts": "Simple 1-2 march counts aligned with the primary drum beat.",
+    "avoid": [
+     "Overly complex pelvic movements",
+     "High-velocity spinning in congested spaces"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-24T16:52:53Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
+  "ritual_context": true
  },
  "performances": [
   {
@@ -91,6 +397,15 @@
    }
   }
  ],
- "fingerprint": "79f03f18f48ed90c",
- "updated": "2026-12-06"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/tammurriata.json"
+ },
+ "fingerprint": "c7f4b4b70d82e0e8",
+ "updated": "2026-12-24"
 }

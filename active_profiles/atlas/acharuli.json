@@ -1,13 +1,66 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Danced by men and women interacting together in a relaxed, playful flirtatious format.",
+          "source": "https://en.wikipedia.org/wiki/Georgian_dance"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Playful, relaxed, and informal flirtation between men and women",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "Lively and cheerful",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "panduri",
+        "chonguri",
+        "salamuri",
+        "duduk",
+        "doli",
+        "garmoni"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "cheerful",
+        "bright",
+        "lively",
+        "joyful",
+        "playful"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Men and women dancing together in pairs or groups",
+      "level_notes": "Technique not described in sources.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "e7fdae8e1f9daf138beda149597c91212c6f888d7d1cc7f0de5d2527dd20b578",
+  "fingerprint": "133caa3f7f3c3128d65c2314cd4c095ede62fd72c6fa2b758c820bf10b39a200",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +68,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What is the standard time signature and rhythmic meter used in Acharuli musical accompaniments? Evidence needed: Ethnomusicological field recordings and sheet music transcriptions of Adjaran dance melodies."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +87,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact basic footwork sequences, knee bends, and arm styling used during the flirtation figures of Acharuli? Evidence needed: Instructional dance syllabus or archive video documentation from the Sukhishvili academy or Adjaran state ensembles detailing Acharuli technique."
     ]
   },
   "id": "atlas:acharuli",
@@ -45,7 +99,26 @@
   ],
   "music_options": [],
   "name": "Acharuli",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "61f95c226e1b8c44",
+      "next_evidence": "Instructional dance syllabus or archive video documentation from the Sukhishvili academy or Adjaran state ensembles detailing Acharuli technique.",
+      "question": "What are the exact basic footwork sequences, knee bends, and arm styling used during the flirtation figures of Acharuli?",
+      "source": "https://en.wikipedia.org/wiki/Georgian_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profiles, lesson ladders, and beginner adaptations cannot be created without verified kinematic descriptions of the steps."
+    },
+    {
+      "domain": "research",
+      "id": "b5be36f100ce1e74",
+      "next_evidence": "Ethnomusicological field recordings and sheet music transcriptions of Adjaran dance melodies.",
+      "question": "What is the standard time signature and rhythmic meter used in Acharuli musical accompaniments?",
+      "source": "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne",
+      "status": "candidate_unreviewed",
+      "why_needed": "Accurate sound reconstruction and drill timing require specific meter and tempo benchmarks."
+    }
+  ],
   "research_file": "research_results/acharuli.json",
   "runtime_active": false,
   "scope": {
@@ -58,7 +131,8 @@
   "slug": "acharuli",
   "sources": [
     "https://en.wikipedia.org/wiki/Georgian_dance",
-    "https://www.lcsd.gov.hk/CE/CulturalService/Programme/en/dance/programs_1678.html"
+    "https://www.wikidata.org/wiki/Q3647082",
+    "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne"
   ],
   "state": "researching",
   "video_evidence": []

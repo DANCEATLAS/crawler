@@ -1,13 +1,106 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex theatrical pursuit steps",
+          "intricate footwork combinations"
+        ],
+        "counts": "Basic 4-count or slow 6/8 step adaptation.",
+        "duration_minutes": "3",
+        "game_version": "A playful mirroring game where children practice the handkerchief flourish in pairs."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "small jumps",
+          "rapid turns",
+          "deep zapateo stomping"
+        ],
+        "counts": "Counted steadily to a simplified 3/4 meter.",
+        "seated_version": "Perform upper-body handkerchief flourishes and alternating heel taps while seated.",
+        "standing_version": "Execute modified weight shifts and arm flourishes holding onto a stable support.",
+        "tempo_and_range": "Reduced tempo with smaller range of motion for foot slides."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Graceful manipulation of a handkerchief (raboegallo)",
+      "difficulty": "intermediate",
+      "footwork": "Placing one foot in front of the other, supported on the tip of the toe, sliding it backward in a small jump, combined with zapateo",
+      "formation_and_space": "A single dancing couple on the floor while spectators watch and accompany from the sides",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Small jumps accompanying the backward foot slide",
+      "partnering": "A theatrical courtship enactment featuring seduction, pursuit, and courtesy with brief delicate contact",
+      "posture": "Smooth and elegant carriage appropriate for a polite courtship",
+      "signature_moves": [
+        {
+          "description": "Graceful manipulation of the handkerchief by the partners to add elegance to the courtship interaction.",
+          "name": "Raboegallo Flourish"
+        },
+        {
+          "description": "Stepping forward onto a toe-supported foot, sliding backward with a small jump, and incorporating traditional foot-tapping.",
+          "name": "Zapateo and Slide"
+        }
+      ],
+      "tempo_feel": "Moderate and highly rhythmic",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "guitar",
+        "tiple",
+        "requinto",
+        "bandola",
+        "transverse flute",
+        "percussion"
+      ],
+      "meter": "6/8 or 3/4",
+      "mood_keywords": [
+        "romantic",
+        "nostalgic",
+        "descriptive",
+        "proud",
+        "smooth",
+        "sentimental"
+      ],
+      "musical_form": "Melodies composed of one to three parts according to the poem",
+      "reference_recordings": [
+        {
+          "artist": "Traditional",
+          "title": "Cuatro Preguntas"
+        },
+        {
+          "artist": "Rafael Godoy",
+          "title": "Soy colombiano"
+        },
+        {
+          "artist": "José Jacinto Monroy Franco",
+          "title": "Colombia es amor"
+        }
+      ],
+      "rhythm_pattern": "Sesquialtera alternating between 6/8 and 3/4 meters",
+      "sound_description": "A smooth, sentimental, and rhythmically shifting Andean string texture driven by the interlocking plucked patterns of the tiple, bandola, and guitar, accompanied by two-part vocal harmonies.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Traditional duets singing in two voices with octosyllabic verses"
+    },
+    "teaching": {
+      "basic_steps": [
+        "{'description': 'Placing one foot before the other with the back foot supported on the toe, then sliding it backward with a small jump.'}",
+        "{'description': 'Executing the characteristic zapateo footwork while alternating steps with the partner.'}"
+      ],
+      "formation": "Couples dance individually while spectators watch and accompany from the surroundings.",
+      "level_notes": "not described in sources",
+      "rhythm": "6/8 or 3/4 meter sesquialtera"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b93ebc0a12d8aa70f36e0c31da75105664f76b830b1e7a59f250a5e065030a84",
+  "fingerprint": "ffde4a6a222a5bfde6240bc2f34c3efdc94dc28e3d01de9b70e5f24f1ce096ef",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +108,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What precise micro-rhythmic variations distinguish the 6/8 accompaniment of the tiple from the 3/4 melody in live performance? Evidence needed: Musicological transcription studies detailing sesquialtera interaction in Andean string ensembles."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +126,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact spatial pathways and hand grips used during the partner turn sequences in bambuco fiestero? Evidence needed: Field recordings or instructional choreography manuals from regional Colombian dance academies."
     ]
   },
   "id": "atlas:bambuco",
@@ -45,8 +138,27 @@
   ],
   "music_options": [],
   "name": "Bambuco",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "2334a3aab27e3d07",
+      "next_evidence": "Field recordings or instructional choreography manuals from regional Colombian dance academies.",
+      "question": "What are the exact spatial pathways and hand grips used during the partner turn sequences in bambuco fiestero?",
+      "source": "https://es.wikipedia.org/wiki/Bambuco",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure accurate interactive teaching of the courtship choreography without relying on general visual assumptions."
+    },
+    {
+      "domain": "research",
+      "id": "4fbf15f1da17797e",
+      "next_evidence": "Musicological transcription studies detailing sesquialtera interaction in Andean string ensembles.",
+      "question": "What precise micro-rhythmic variations distinguish the 6/8 accompaniment of the tiple from the 3/4 melody in live performance?",
+      "source": "https://en.wikipedia.org/wiki/Bambuco",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide composers and automated rhythm engines with actionable mechanical constraints for authentic accompaniment."
+    }
+  ],
+  "research_file": "research_results/bambuco.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +169,13 @@
   },
   "slug": "bambuco",
   "sources": [
-    "https://www.britannica.com/art/bambuco",
-    "https://en.wikipedia.org/wiki/Bambuco"
+    "https://en.wikipedia.org/wiki/Bambuco",
+    "https://www.wikidata.org/wiki/Q527675",
+    "https://es.wikipedia.org/wiki/Bambuco",
+    "https://fr.wikipedia.org/wiki/Bambuco",
+    "https://pt.wikipedia.org/wiki/Bambuco",
+    "https://de.wikipedia.org/wiki/Bambuco",
+    "https://archive.org/details/honoringafrocol1226beta"
   ],
   "state": "researching",
   "video_evidence": [

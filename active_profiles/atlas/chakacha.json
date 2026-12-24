@@ -1,13 +1,72 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Private parties; women-only spaces",
+      "hips_and_torso": "Hip-swaying movements resembling Middle Eastern belly dances",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "none",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Fluid rotations and swaying of the hips accentuated by a waist belt",
+          "name": "Hip-swaying"
+        }
+      ],
+      "tempo_feel": "Fast and rhythmic",
+      "what_to_avoid": "Men attending traditional private women's performances"
+    },
+    "music_profile": {
+      "instruments": [
+        "Drums",
+        "Metal percussion",
+        "Electric guitar (modern)",
+        "Synthesizer (modern)"
+      ],
+      "meter": "12/8",
+      "mood_keywords": [
+        "celebratory",
+        "rhythmic",
+        "energetic",
+        "coastal"
+      ],
+      "musical_form": "Ngoma performance",
+      "reference_recordings": [
+        {
+          "artist": "Mombasa Roots",
+          "title": "Modern Chakacha adaptations"
+        },
+        {
+          "artist": "Them Mushrooms",
+          "title": "Modern Chakacha adaptations"
+        }
+      ],
+      "rhythm_pattern": "Twelve-beat triplet rhythm",
+      "sound_description": "A driving, high-tempo percussive sound built on a 12-beat triplet cycle, often featuring bright guitar lines in modern versions and melodic Swahili vocals.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Swahili lyrics, similar to Taarab"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Traditionally performed in private groups (women only)",
+      "level_notes": "Focus is on hip isolation and fluidity.",
+      "rhythm": "Twelve-beat triplet rhythm"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f6ac7122479bbee2c8dd1f31551a92a5735c7ffd64f7ace8f2b33df512268a69",
+  "fingerprint": "d5f5d318425506ea586d9465983577c135d452520f9aaef032e57703b1fa229e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +74,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork, posture",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -46,7 +103,7 @@
   "music_options": [],
   "name": "Chakacha",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/chakacha.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +115,7 @@
   "slug": "chakacha",
   "sources": [
     "https://en.wikipedia.org/wiki/Chakacha",
-    "https://linguafonica.com/blog/chakacha-swahili-music-and-dance/"
+    "https://www.wikidata.org/wiki/Q4888166"
   ],
   "state": "teaching_withheld",
   "video_evidence": []

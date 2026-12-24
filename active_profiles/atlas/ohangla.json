@@ -1,13 +1,69 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Processional into home during funerals; informal group spacing in clubs and gatherings",
+      "hips_and_torso": "Vigorous hip gyrations and energetic twisting of the hips",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Solo and informal group dancing; historically suggestive and provocative movements",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Energetic, rapid twisting and rotation of the hips and pelvis",
+          "name": "Hip gyration"
+        }
+      ],
+      "tempo_feel": "Very fast, driving, relentless",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "more than eight stick-beaten drums",
+        "cylindrical shoulder-slung drum",
+        "orutu",
+        "nyatiti",
+        "oporo",
+        "ajauw",
+        "flute",
+        "harmonica",
+        "kinanda"
+      ],
+      "meter": "Polyrhythmic",
+      "mood_keywords": [
+        "energetic",
+        "provocative",
+        "driving",
+        "festive",
+        "boisterous"
+      ],
+      "musical_form": "Cyclic, extended drum-driven vamps with layered instrumental solos and vocal refrains",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rapid, interlocking stick patterns over a steady bass beat from the cylindrical drum",
+      "sound_description": "A dense, driving percussion ensemble where rapid stick work across eight or more tuned drums interlocks with a shoulder-slung bass drum, punctuated by wailing orutu, piercing harmonica or flute, and resonant call-and-response singing in Dholuo.",
+      "tempo_bpm": "Fast tempo",
+      "vocal_style": "Dholuo vocals, traditionally with explicit or satirical adult lyrics and call-and-response vocal harmonies"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Communal open social dance or ritual procession into the homestead",
+      "level_notes": "Focuses on rapid pelvic isolations and hip gyrations synced to high-tempo stick drumming",
+      "rhythm": "Fast, driving polyrhythmic percussion played across multiple drums"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "697af1d344611a8cdc4c537aa4d68b3ba6c8e637b7611a7da131252009e96c8f",
+  "fingerprint": "57e93a852cdeca2d28dd3c720283542be6883eac5d698e73dae1d0a83aae3228",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +71,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork, posture, what_to_avoid",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -27,14 +81,16 @@
       "language: current human review with evidence and scope",
       "rights: current human review with evidence and scope",
       "social_accessibility: current human review with evidence and scope",
-      "Declare languages, audiences, session modes and territories covered by review"
+      "Declare languages, audiences, session modes and territories covered by review",
+      "Investigate: How do contemporary Luo elders and communities view modern instructional use of Ohangla given its historical prohibition for youth and association with mature lyrics? Evidence needed: Interviews and ethnographic publications focusing on modern urban and rural pedagogical attitudes toward Ohangla."
     ],
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the precise footwork patterns and step counts supporting the rapid hip gyrations in social Ohangla? Evidence needed: Instructional movement breakdowns or annotated video recordings documenting social dance floor foot mechanics."
     ]
   },
   "id": "atlas:ohangla",
@@ -45,8 +101,27 @@
   ],
   "music_options": [],
   "name": "Ohangla",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "675bcefb0fa071e0",
+      "next_evidence": "Instructional movement breakdowns or annotated video recordings documenting social dance floor foot mechanics.",
+      "question": "What are the precise footwork patterns and step counts supporting the rapid hip gyrations in social Ohangla?",
+      "source": "https://en.wikipedia.org/wiki/Ohangla",
+      "status": "candidate_unreviewed",
+      "why_needed": "The provided text sources describe hip gyrations and energetic twisting but omit foot mechanics, steps, and weight distribution, preventing the creation of an accurate beginner teaching curriculum."
+    },
+    {
+      "domain": "review",
+      "id": "2c6e2658f5f71bd5",
+      "next_evidence": "Interviews and ethnographic publications focusing on modern urban and rural pedagogical attitudes toward Ohangla.",
+      "question": "How do contemporary Luo elders and communities view modern instructional use of Ohangla given its historical prohibition for youth and association with mature lyrics?",
+      "source": "https://en.wikipedia.org/wiki/Ohangla",
+      "status": "candidate_unreviewed",
+      "why_needed": "Historical prohibitions framed Ohangla as adult-only entertainment, requiring community-guided cultural context when structuring public educational lessons."
+    }
+  ],
+  "research_file": "research_results/ohangla.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +133,8 @@
   "slug": "ohangla",
   "sources": [
     "https://en.wikipedia.org/wiki/Ohangla",
-    "https://www.danceus.org/style/ohangla-dance-in-kenya/"
+    "https://www.wikidata.org/wiki/Q3349878",
+    "https://fr.wikipedia.org/wiki/Ohangla"
   ],
   "state": "researching",
   "video_evidence": []

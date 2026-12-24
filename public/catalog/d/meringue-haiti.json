@@ -338,7 +338,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -346,16 +346,149 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "B9DlnOvYZlw",
+   "url": "https://www.youtube.com/watch?v=B9DlnOvYZlw",
+   "title": "StepFlix Kompa Merengue, Level 1, class 5: music interpretation",
+   "channel": "StepFlix",
+   "analysed_on": "2026-12-24",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "and-1-and-2-and-3-and-4",
+   "parts": [
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "intro",
+     "note": "Instructor introduces himself and partner"
+    },
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "context",
+     "note": "Explains purpose of the DVD and defines dancing"
+    },
+    {
+     "t": "0:44",
+     "seconds": 44,
+     "segment": "breakdown",
+     "note": "Explains five elements of music construction"
+    },
+    {
+     "t": "2:13",
+     "seconds": 133,
+     "segment": "context",
+     "note": "Defines kompa and its characteristics"
+    },
+    {
+     "t": "3:19",
+     "seconds": 199,
+     "segment": "music_practice",
+     "note": "Demonstration to music with partner"
+    }
+   ],
+   "cues": [
+    "quick quick quick quick quick quick",
+    "hips action"
+   ],
+   "teacher_style": "The instructor explains musical concepts and theory extensively before having students dance. He presents instructional segments with calm delivery and clear categorization.",
+   "distinctive_method": "Focuses heavily on musical structure and theory before introducing movement.",
+   "what_works": [
+    "structured breakdown of musical elements"
+   ],
+   "what_hinders": [
+    "long theoretical lectures without physical practice early on"
+   ],
+   "evidence": [
+    {
+     "start_s": 9,
+     "end_s": 14,
+     "topic": "teaching",
+     "observation": "Instructor standing facing camera with partner standing beside him in dance posture",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 319,
+     "end_s": 335,
+     "topic": "movement",
+     "observation": "Instructor and partner demonstrate basic weight shift and hip movement in place to music",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight transfer details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "8sFkZ3ooabM",
+   "url": "https://www.youtube.com/watch?v=8sFkZ3ooabM",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "on stage at a performing arts center, with musical instruments in the background and stage lighting on the floor",
+    "dancers": "one man and one woman, as a couple",
+    "formation_and_space": "a couple moving together on stage, transitioning between open and closed ballroom holds and solo turns",
+    "posture": "upright ballroom posture with slight knee flexion, torso engaged",
+    "footwork": "smooth rhythmic steps shifting weight side-to-side and stepping on the beat, blending salsa/merengue style social dance steps",
+    "arms_and_hands": "intermittent closed partner hold, one-hand holds, and expressive open arm styling for the female dancer",
+    "hips_and_torso": "gentle hip motion and torso rotation coordinated with weight shifts",
+    "partnering": "frequent transitions between closed dance hold, open hand-to-hand holds, turns, and dips",
+    "levels_jumps_turns": "spins, turns, deep dips, and a dramatic lift where the female dancer wraps around the male dancer",
+    "costume_and_props": "man in a dark suit with a bow tie; woman in a vibrant red knee-length dress with a flower in her hair",
+    "cannot_infer": "exact foot placement details and subtle weight transfers due to video compression and lighting reflections on the floor",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "keyboard",
+      "saxophone",
+      "guitar"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 30,
+      "end_s": 35,
+      "what": "closed hold rotation with smooth side steps"
+     },
+     {
+      "start_s": 156,
+      "end_s": 160,
+      "what": "a dynamic lift where the female dancer jumps into the male dancer's arms"
+     },
+     {
+      "start_s": 218,
+      "end_s": 222,
+      "what": "a deep back dip in partner hold with extended leg"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -365,6 +498,6 @@
   "polished": false,
   "file": "episodes/meringue-haiti.json"
  },
- "fingerprint": "95a8136ba01cd46a",
- "updated": "2026-12-22"
+ "fingerprint": "88fe7ef3866adaf5",
+ "updated": "2026-12-24"
 }

@@ -1,0 +1,160 @@
+{
+ "slug": "bachata-dance",
+ "version": 4,
+ "fingerprint": "072e2c93b20ca3bc",
+ "asked_at": "2026-12-24T19:48:59Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Bachata_(dance)",
+   "kind": "encyclopedia",
+   "chars": 5037
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Bachata_(baile)",
+   "kind": "encyclopedia",
+   "chars": 7998
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Bachata_(danse)",
+   "kind": "encyclopedia",
+   "chars": 4020
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Bachata",
+   "kind": "encyclopedia",
+   "chars": 5632
+  },
+  {
+   "url": "https://doi.org/10.5565/rev/periferia.487",
+   "kind": "study",
+   "chars": 1242,
+   "index": "doaj",
+   "title": "Bailando la diferencia: identidades culturales y música salsa en Barcelona"
+  },
+  {
+   "url": "https://dumas.ccsd.cnrs.fr/dumas-03734860v1",
+   "kind": "study",
+   "chars": 804,
+   "index": "hal",
+   "title": "L'apprentissage de la bachata en couple. Une pratique individuelle communautaire et pédagogique"
+  },
+  {
+   "url": "https://doi.org/10.17060/ijodaep.2018.n1.v4.1262",
+   "kind": "study",
+   "chars": 1269,
+   "index": "doaj",
+   "title": "Influence of the latino dance “bachata” on the social and functional life in the elderly"
+  },
+  {
+   "url": "https://media.hal.science/medihal-00802287v1",
+   "kind": "study",
+   "chars": 1244,
+   "index": "hal",
+   "title": "La culture musicale caribéenne de New York - 14"
+  },
+  {
+   "url": "https://doi.org/10.25267/Hachetetepe.2019.v2.i19.11",
+   "kind": "study",
+   "chars": 947,
+   "index": "doaj",
+   "title": "FITGIPSY DANCE: Nueva disciplina deportiva y terapéutica"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Bachata is a social couple dance from the Dominican Republic that is now danced globally.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bachata_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The foundational basic step consists of an eight-count side-to-side movement featuring an exaggerated hip check on counts 4 and 8.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bachata_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Authentic Dominican bachata originated during the 1960s in closed position and evolved from the bolero basic step.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bachata_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Bachata Sensual was created in Cádiz, Andalusia, Spain, by Korke Escalona and Judith Cordero.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bachata_(dance)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Bachata_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le style de danse sensual est créé à Cadix, en Andalousie, par Korke Escalona et Judith Cordero."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Bachata Fusion was developed around 2005 by Mexican dancer Carlos Espinosa.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Bachata_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 2019, Bachata was inscribed on the UNESCO Representative List of Intangible Cultural Heritage of Humanity.",
+   "stands_on": "https://de.wikipedia.org/wiki/Bachata",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Bachata music features a 4/4 meter with tempos ranging between 100 and 160 bpm.",
+   "stands_on": "https://de.wikipedia.org/wiki/Bachata",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "RoleRotation was established in Spain and Portugal by Felipe Ramírez and Tiago Adegas to allow partners to switch roles dynamically.",
+   "stands_on": "https://es.wikipedia.org/wiki/Bachata_(baile)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 3,
+  "same": 1,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Bachata_(baile)",
+   "quote": "Una danza llamada fusión se desarrolló probablemente alrededor de 2005 en los elementos básicos de la danza «tradicional occidental» (primera danza de fusión occidental). [...] El creador de este estilo es Carlos Espinosa un bailarín Mexica",
+   "why": "not in the source word for word"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 10,
+  "hal": 10,
+  "eric": 0
+ }
+}

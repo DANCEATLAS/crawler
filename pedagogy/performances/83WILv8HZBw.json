@@ -1,0 +1,67 @@
+{
+ "youtube_id": "83WILv8HZBw",
+ "slug": "polka-paraguaya",
+ "dance": "Polka Paraguaya",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T19:01:29Z",
+ "url": "https://www.youtube.com/watch?v=83WILv8HZBw",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "stage with large digital backdrop and overhead lighting, indoor performance",
+  "dancers": "group of 5 female dancers",
+  "formation_and_space": "line formation shifting to diagonal lines, circles, and paired formations across the stage",
+  "posture": "upright torso, erect posture with soft knees",
+  "footwork": "quick patterned steps on toes and balls of feet moving laterally and turning",
+  "arms_and_hands": "arms held rounded at waist or extended outward holding and manipulating large ruffled skirt hems",
+  "hips_and_torso": "minimal torso isolation, stable core while lower body and skirts move",
+  "partnering": "none",
+  "levels_jumps_turns": "continuous pivoting turns and a final kneeling pose on the floor",
+  "costume_and_props": "voluminous white dresses with layered pink ruffled hems, white tops, floral hairpieces",
+  "cannot_infer": "exact foot placement and weight shift details are obscured by long ruffled dresses",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "guitar",
+    "bass"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 26,
+    "end_s": 35,
+    "what": "dancers in a diagonal line sweeping wide skirts outward while stepping sideways across the stage"
+   },
+   {
+    "start_s": 140,
+    "end_s": 149,
+    "what": "dancers traveling in a circle while rapidly manipulating skirt hems with both hands"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:16:30Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Paraguayan polka staged dance performance by female group",
+    "why": "The video features dancers performing Paraguayan dance movements with traditional music, characteristic voluminous ruffled skirts, and staging matching the described genre.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

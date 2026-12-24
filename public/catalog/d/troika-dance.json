@@ -313,24 +313,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 9,
+  "have": 12,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "study_video",
@@ -340,8 +328,68 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "UhkHKvh-Ua4",
+   "url": "https://www.youtube.com/watch?v=UhkHKvh-Ua4",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "outdoor paved ground with grassy fields and mountains in the background",
+    "dancers": "six dancers, mixed group of men and women",
+    "formation_and_space": "trios of dancers forming circles and lines, moving in circle formations",
+    "posture": "upright torso, relaxed knees with active stepping",
+    "footwork": "bouncing steps, fast running and stepping in circle rotations on beat",
+    "arms_and_hands": "holding hands in circles, arms raised or held at sides",
+    "hips_and_torso": "minimal torso movement, upright and stable",
+    "partnering": "trios holding hands and rotating in circles",
+    "levels_jumps_turns": "circular turns, group formation shifts, final lift of one dancer",
+    "costume_and_props": "white shirts, blue and white skirts/dresses with sashes for women, dark trousers for men",
+    "cannot_infer": "exact footwork details due to wide camera angles and low-resolution video",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "electronic accordion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 46,
+      "end_s": 48,
+      "what": "trio of dancers holding hands and running in a fast circle"
+     },
+     {
+      "start_s": 123,
+      "end_s": 127,
+      "what": "dancers holding hands and weaving under arched arms while stepping"
+     },
+     {
+      "start_s": 240,
+      "end_s": 246,
+      "what": "trios circling rapidly holding hands"
+     },
+     {
+      "start_s": 251,
+      "end_s": 255,
+      "what": "final pose where one dancer is lifted overhead by the trio"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -351,6 +399,6 @@
   "polished": false,
   "file": "episodes/troika-dance.json"
  },
- "fingerprint": "0ebd5b9c226ca02d",
- "updated": "2026-12-22"
+ "fingerprint": "52587d796b21a998",
+ "updated": "2026-12-24"
 }

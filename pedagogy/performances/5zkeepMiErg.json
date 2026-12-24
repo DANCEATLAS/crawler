@@ -1,10 +1,11 @@
 {
  "youtube_id": "5zkeepMiErg",
- "slug": "agwara",
+ "slug": "agwara-dance",
  "dance": "Agwara",
  "kind": "performance",
- "analysed_at": "2026-11-24T22:46:30Z",
+ "analysed_at": "2026-12-24T19:02:47Z",
  "url": "https://www.youtube.com/watch?v=5zkeepMiErg",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,50 +15,54 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "outdoor dirt clearing with a low hill and open sky in the background, daytime",
-  "dancers": "large group of mixed young men and women",
-  "formation_and_space": "semi-circle formation facing inward and moving slightly in place or shifting positions",
-  "posture": "upright torso with knees slightly bent and bouncing, weight shifting between feet",
-  "footwork": "rhythmic stepping and stamping on the spot matching the musical beat, shifting weight side to side",
-  "arms_and_hands": "holding long wooden sticks or horns upright in one hand, often raised high or moved in coordination with the beat",
-  "hips_and_torso": "bouncing and swaying of the hips and torso corresponding to the knee bends and stepping",
+  "setting": "outdoor dirt ground in Nebbi, Uganda, with a grassy hill in the background",
+  "dancers": "large group of teenagers and young adults, mixed male and female (heritage club members)",
+  "formation_and_space": "a curved arc/line facing side groups or drummers, shifting into rows and moving collectively",
+  "posture": "upright to slightly leaning forward, knees bent with weight bouncing on the beat",
+  "footwork": "stamping and stepping rhythmically on the beat with knees lifting and pumping; precise footwork details are obscured by low resolution",
+  "arms_and_hands": "holding long wooden sticks/clubs raised vertically or angled overhead, some dancers swinging arms or holding foliage",
+  "hips_and_torso": "bouncing and undulating hips and torso in time with the stepping and knee bends",
   "partnering": "none",
-  "levels_jumps_turns": "low level bouncing, occasional small hops, no extensive jumps or floor work, slight turning transitions",
-  "costume_and_props": "women wear layered ruffled skirts in black, yellow, red, and blue with matching t-shirts; men wear traditional tunics, patterned wrappers, or leaf adornments; holding long wooden sticks/horns",
-  "cannot_infer": "exact foot placement details obscured by skirts and ground dust",
+  "levels_jumps_turns": "constant knee-bending levels, occasional small bounces and energetic leaps/turns",
+  "costume_and_props": "bright layered ruffled skirts (yellow, red, black) worn by many, t-shirts in blue or yellow, some dancers in leaf/foliage attire, others in casual clothes or wrappers; long wooden sticks/clubs held as props",
+  "cannot_infer": "exact foot placement and rapid ankle articulations are obscured by low resolution and camera distance",
   "music_heard": {
    "instruments": [
     "drums",
-    "horns",
-    "percussion"
+    "horns"
    ],
-   "vocals": "call and response",
+   "vocals": "chorus",
    "tempo_feel": "moderate",
    "meter_feel": "duple"
   },
   "signature_moments": [
    {
-    "start_s": 136,
-    "end_s": 145,
-    "what": "dancers in semi-circle stepping rhythmically with bent knees while holding sticks upright"
+    "start_s": 115,
+    "end_s": 125,
+    "what": "dancers in a line synchronously squat and pump their knees up and down while holding sticks upright"
    },
    {
-    "start_s": 235,
-    "end_s": 245,
-    "what": "dancers shifting position while maintaining the bounce step and upright stick hold"
+    "start_s": 136,
+    "end_s": 147,
+    "what": "dancers hopping rhythmically on alternate feet in a circle while shaking their skirts"
+   },
+   {
+    "start_s": 230,
+    "end_s": 242,
+    "what": "individual dancers stepping forward out of the line to perform fast foot-stamping variations solo"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:02:23Z",
+  "version": 2,
+  "asked_at": "2026-12-24T19:16:48Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "Nyaravur secondary students performing traditional Alur agwara trumpet dance outdoors.",
-    "why": "The video features the Alur agwara dance with long wooden horns, traditional attire, and characteristic semi-circle formation in Uganda.",
+    "shows": "Alur royal horn-dance Agwara performed by a youth group",
+    "why": "The teenagers perform the Agwara horn-dance to traditional music, holding props and executing characteristic waist and leg movements in Uganda.",
     "model": "gemini-3.5-flash-lite"
    }
   ],

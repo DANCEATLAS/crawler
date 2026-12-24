@@ -1,0 +1,901 @@
+{
+ "slug": "khon",
+ "name": "Khon",
+ "pack_version": "e2",
+ "built_at": "2026-12-24T19:37:24Z",
+ "researched_at": "2026-12-24T17:09:51Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced court-theatre master dedicated to preserving the rigorous physical language and acrobatic disciplines of the Ramakien.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Khon",
+   "โขน",
+   "Cone",
+   "Khôn",
+   "Khon Thai"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Khon",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Masks of Ayutthaya",
+     "This is Khon. Ayutthaya Kingdom (16th century) to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (-FLLOQ45Fag)",
+     "Title card: Khon · Thailand · Ayutthaya Kingdom (16th century) to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Khon developed within the Siamese royal court during the Ayutthaya Kingdom.",
+     "The form is referenced in the Thai narrative poem Lilit Phra Lo, dating to around 1529 before the reign of King Narai.",
+     "In 1687, French diplomat Simon de la Loubère witnessed Ayutthaya theatre and recorded that the performance called Cone was a figure dance depicting combat to the accompaniment of instruments, executed by masked and armed dancers executing high motions and extravagant postures."
+    ],
+    "on_screen": [
+     "Map: Thailand · Southeast Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally staged exclusively in royal court settings, Khon dramatizes the eternal struggle between good and evil through the national epic Ramakien.",
+     "Historically enacted by members of the royal court and king's sons, its modern performances celebrate classical Thai heritage, national anniversaries, and state theatrical showcases.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Khmer Dance and Music Project: KRISHNA N. Soeun, Dedoreck CEDORECK teaching Khon Siv at UCLA (https://archive.org/details/calauem_000224)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Performers do not speak while masked; instead, narrative meaning is communicated through a formal physical sign system known as Khon language.",
+     "This movement system employs gestures and isolations of the torso, hands, arms, legs, feet, shoulders, neck, and head to project emotional states and plot actions, such as shaking the head to signify refusal.",
+     "The four traditional role types—heroes, heroines, monkeys, and demons—follow distinct choreographic modes.",
+     "Watch for Vanara back flip, Head-shake refusal."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (-FLLOQ45Fag)",
+     "Captions name each signature move as it appears",
+     "Formation: Combat scenes, processional encounters, and staged dramatic confrontation between opposing mythic factions"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Performances are accompanied by a traditional piphat ensemble, which includes the klong khon barrel drum, alongside side-stage narrators and a chorus.",
+     "The chorus recites and sings the story in verse alongside the stage, allowing the masked dancers to focus entirely on visual and physical execution.",
+     "Listen for the klong khon, piphat ensemble.",
+     "A dynamic interplay of tuned percussion and wind instruments from the piphat ensemble driven by the deep accents of the klong khon barrel drum, punctuated by dramatic verse recitations and choral responses from the side of the stage."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Costumes are made of silk brocades, heavily ornamented to depict mythological ranks.",
+     "Dancers representing monkeys and demons wear elaborate, color-coded masks, while most human and divine characters perform unmasked.",
+     "Historically, as recorded in 1687, dancers wore high, pointed gilded paper bonnets adorned with stones and hanging gilded wood pendants beside the ears."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Simon de la Loubère recorded the earliest Western eyewitness account of the dance in 1687.",
+     "In the modern era, former Prime Minister Kukrit Pramoj, himself a trained Khon dancer in his youth, created the Thammasat University Khon troupe.",
+     "A prominent adaptation with female performers is khon phu ying.",
+     "Khon draws its narrative material from the Ramakien, the Thai version of the Indian Ramayana, and shares strong artistic cross-pollination with the courtly drama lakhon nai as well as the shadow play nang yai."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Khon is variant of Lakhon Khol: Cambodian masked dance-drama variant enacting Ramayana narratives.",
+     "Khon is influence of Lakhon Nai: Inner-palace court drama whose refined conventions were absorbed into modern Khon.",
+     "Khon is influence of Nang Yai: Court shadow puppet theatre whose decline in the 19th century was tied to the popularization of Khon.",
+     "Khon is influence of Yoke thé: Burmese marionette theatre influenced by Ayutthaya court performers taken to Ava after 1767."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Step inside Thailand's royal court drama where masked warriors, monkey gods, and demons fight mythic battles without speaking a single word.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "the first steps of Khon",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: the first steps of Khon.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: An experienced court-theatre master dedicated to preserving the rigorous physical language and acrobatic disciplines of the Ramakien."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Bodily gestures and stylized hand and arm movements used in Khon language to convey dialogue and emotion",
+      "Controlled torso isolations and contortions working as part of the silent narrative gesture language"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the first steps of Khon.",
+      "Originally staged exclusively in royal court settings, Khon dramatizes the eternal struggle between good and evil through the national epic Ramakien.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Khon",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Khon.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: An experienced court-theatre master dedicated to preserving the rigorous physical language and acrobatic disciplines of the Ramakien."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Bodily gestures and stylized hand and arm movements used in Khon language to convey dialogue and emotion",
+      "Controlled torso isolations and contortions working as part of the silent narrative gesture language"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Vanara back flip: Acrobatic back flips performed by monkey warriors to exhibit supernatural agility and realism.",
+      "Head-shake refusal: A formalized head turn and shake in Khon sign language signifying clear rejection or refusal."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Combat scenes, processional encounters, and staged dramatic confrontation between opposing mythic factions"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Khon.",
+      "Simon de la Loubère recorded the earliest Western eyewitness account of the dance in 1687.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Khon",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Khon.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: An experienced court-theatre master dedicated to preserving the rigorous physical language and acrobatic disciplines of the Ramakien."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Bodily gestures and stylized hand and arm movements used in Khon language to convey dialogue and emotion",
+      "Controlled torso isolations and contortions working as part of the silent narrative gesture language"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Vanara back flip: Acrobatic back flips performed by monkey warriors to exhibit supernatural agility and realism.",
+      "Head-shake refusal: A formalized head turn and shake in Khon sign language signifying clear rejection or refusal."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Combat scenes, processional encounters, and staged dramatic confrontation between opposing mythic factions"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Khon.",
+      "Khon draws its narrative material from the Ramakien, the Thai version of the Indian Ramayana, and shares strong artistic cross-pollination with the courtly drama lakhon nai as well as the shadow play nang yai.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "klong khon",
+   "piphat ensemble"
+  ],
+  "vocal_style": "Narrated verse and recitations delivered by an offstage side chorus and solo narrators",
+  "musical_form": "Episodic dramatic accompaniment following stage combat and narrative poetry",
+  "mood": [
+   "dramatic",
+   "martial",
+   "ceremonial",
+   "epic"
+  ],
+  "sound_description": "A dynamic interplay of tuned percussion and wind instruments from the piphat ensemble driven by the deep accents of the klong khon barrel drum, punctuated by dramatic verse recitations and choral responses from the side of the stage.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Khon (Thailand). Instruments: klong khon, piphat ensemble. Vocal style: Narrated verse and recitations delivered by an offstage side chorus and solo narrators. Form: Episodic dramatic accompaniment following stage combat and narrative poetry. Mood: dramatic, martial, ceremonial, epic. It should sound like this: A dynamic interplay of tuned percussion and wind instruments from the piphat ensemble driven by the deep accents of the klong khon barrel drum, punctuated by dramatic verse recitations and choral responses from the side of the stage. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "-FLLOQ45Fag",
+   "checked_by_vision_model": false,
+   "title": "Royal Khon Performance(โขนพระราชทาน) : Thai ballet and classical dance : Prelude Dance"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Costumes are made of silk brocades, heavily ornamented to depict mythological ranks. Dancers representing monkeys and demons wear elaborate, color-coded masks, while most human and divine characters perform unmasked. Historically, as recorded in 1687, dancers wore high, pointed gilded paper bonnets adorned with stones and hanging gilded wood pendants beside the ears.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AKhon_Dance_Frankfurt_Germany_2006.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ASiamese_theater_group_around_1900.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKhon_Thammasat_20090306_01.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Khon_Dance_Frankfurt_Germany_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Khon_Dance_Frankfurt_Germany_2006.jpg/1280px-Khon_Dance_Frankfurt_Germany_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Günter Trageser / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKhon_Dance_Frankfurt_Germany_2006.jpg",
+    "description": "Thai Khon Dance, performance at Frankfurt/Main, Germany"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Siamese_theater_group_around_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Siamese_theater_group_around_1900.jpg/1280px-Siamese_theater_group_around_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Berlin Phonogramm-Archiv / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASiamese_theater_group_around_1900.jpg",
+    "description": "A theater group from Bangkok, Thailand (then Siam). Photo probably taken in Thailand prior to the ensemble's departure to Germany, where they performed in Berlin."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Khon_Thammasat_20090306_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Khon_Thammasat_20090306_01.jpg/1280px-Khon_Thammasat_20090306_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Kinkku Ananas / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKhon_Thammasat_20090306_01.jpg",
+    "description": "Khon performance at w:Thammasat University Main Auditorium, Tha Phrachan Campus, Bangkok, Thailand"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Korea-Andong-Hahoe_Folk_Village-Thai_dancer-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/05/Korea-Andong-Hahoe_Folk_Village-Thai_dancer-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Robert at w:Picasa / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKorea-Andong-Hahoe_Folk_Village-Thai_dancer-01.jpg",
+    "description": "Hahoe Folk Village in Andong, Gyeongsangbuk-do, South Korea."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Atthami_Bucha_Festival_Laplae_Uttaradit_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Atthami_Bucha_Festival_Laplae_Uttaradit_02.jpg/1280px-Atthami_Bucha_Festival_Laplae_Uttaradit_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Takeaway / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAtthami_Bucha_Festival_Laplae_Uttaradit_02.jpg",
+    "description": "The Atthami Bucha Festival is held each year at \"Wat Phra Borom That Thung Yang\" in Thung Yang village, along road 102, just a few kilometres west of Uttaradit, commemorating the cremation of the Buddha."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Atthami_Bucha_Festival_Laplae_Uttaradit_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Atthami_Bucha_Festival_Laplae_Uttaradit_03.jpg/1280px-Atthami_Bucha_Festival_Laplae_Uttaradit_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Takeaway / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAtthami_Bucha_Festival_Laplae_Uttaradit_03.jpg",
+    "description": "The Atthami Bucha Festival is held each year at \"Wat Phra Borom That Thung Yang\" in Thung Yang village, along road 102, just a few kilometres west of Uttaradit, commemorating the cremation of the Buddha."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Actor_Maiyarap_Celebrate_The_Masked_Play.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Actor_Maiyarap_Celebrate_The_Masked_Play.jpg/1280px-Actor_Maiyarap_Celebrate_The_Masked_Play.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Saerin / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AActor_Maiyarap_Celebrate_The_Masked_Play.jpg",
+    "description": "Actor Maiyarap Celebrate form The Masked Play \"The Battle of Maiyarap\" 15th-31st July 2011, Main Hall, Thailand Cultural Center"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/An_Thai_khon_actor_as_Prince.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6b/An_Thai_khon_actor_as_Prince.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAn_Thai_khon_actor_as_Prince.png",
+    "description": "An Thai khon actor as Prince"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Khmer Dance and Music Project: KRISHNA N. Soeun, Dedoreck CEDORECK teaching Khon Siv at UCLA",
+    "url": "https://archive.org/details/calauem_000224",
+    "year": 1987,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Khon: Thai Masked Dance and Music",
+    "url": "https://archive.org/details/calauem_200201_omvf0000616_ac",
+    "year": 2023,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Classical Dance Troup - Khon Ballet",
+    "url": "https://archive.org/details/dni.ncaa.ICCR-639-UM",
+    "year": 1990,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Khon performance “Asuraphong Dance”",
+    "url": "https://archive.org/details/khon-performance",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Intricately painted demon and monkey full-head masks",
+   "Gilded pointed paper bonnets with hanging ear ornaments",
+   "Embroidered silk brocade tunics in stage battle lighting",
+   "Piphat percussionists striking the klong khon drum"
+  ],
+  "costume_notes": "Costumes are made of silk brocades, heavily ornamented to depict mythological ranks. Dancers representing monkeys and demons wear elaborate, color-coded masks, while most human and divine characters perform unmasked. Historically, as recorded in 1687, dancers wore high, pointed gilded paper bonnets adorned with stones and hanging gilded wood pendants beside the ears.",
+  "setting_notes": "Originally staged exclusively in royal court settings, Khon dramatizes the eternal struggle between good and evil through the national epic Ramakien. Historically enacted by members of the royal court and king's sons, its modern performances celebrate classical Thai heritage, national anniversaries, and state theatrical showcases.",
+  "map": {
+   "country": "Thailand",
+   "region": "Southeast Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "87 tutorial(s) of the classical-court family studied",
+  "videos_studied": 87,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "2",
+   "shoulders down",
+   "sindhet",
+   "1 2 3 4",
+   "one two",
+   "pull that belly button in",
+   "lift the chest",
+   "breathe inhale up",
+   "soft knees",
+   "5 6 7 8",
+   "phm thp thp",
+   "chui"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "warmup",
+   "breakdown",
+   "full_demo",
+   "slow_practice",
+   "follow_along",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "teaching steps written out",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Khon",
+  "https://www.wikidata.org/wiki/Q915953",
+  "https://es.wikipedia.org/wiki/Khon",
+  "https://fr.wikipedia.org/wiki/Khon",
+  "https://de.wikipedia.org/wiki/Khon",
+  "https://archive.org/details/ERIC_EJ1135105"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "dbdec7aff4cc7da0eda73ab711e9f1112d9a0d72b2a61e4ea5f9c1e32a4e1043",
+ "hero_checked": null
+}

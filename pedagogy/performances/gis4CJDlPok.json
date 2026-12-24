@@ -1,0 +1,70 @@
+{
+ "youtube_id": "gis4CJDlPok",
+ "slug": "ma-ulu-ulu-tonga",
+ "dance": "Ma'ulu'ulu (Tonga)",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T19:00:31Z",
+ "url": "https://www.youtube.com/watch?v=gis4CJDlPok",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Outdoor public gathering on grass under tents with tables, chairs, spectators, and blue-and-white balloons",
+  "dancers": "Large group seated on the ground in long rows, plus several standing and moving male and female soloists and supporting dancers",
+  "formation_and_space": "Seated chorus in long straight lines, with soloists dancing standing in front of and around the musicians and seated group",
+  "posture": "Seated dancers upright with upper bodies engaged; standing dancers upright with slight knee bounce",
+  "footwork": "Seated dancers use hand and upper body gestures; standing dancers step lightly in place or shift weight to the beat",
+  "arms_and_hands": "Seated and standing dancers perform expressive, synchronized arm and hand movements, often holding ribbon-like tassels or props",
+  "hips_and_torso": "Controlled hip movement and shoulder/torso emphasis responding to drumbeats",
+  "partnering": "None",
+  "levels_jumps_turns": "Dancers alternate between sitting on the ground and standing; no extreme jumps or floor work",
+  "costume_and_props": "Seated dancers wear blue shirts/dresses with white accents and floral garlands; standing dancers wear colorful patterned skirts (tupenu), sashes, and hold hanging streamer props",
+  "cannot_infer": "Exact footwork of the seated dancers is occluded; weight transfer details of standing dancers are limited by camera angle and distance.",
+  "music_heard": {
+   "instruments": [
+    "drums"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 40,
+    "end_s": 55,
+    "what": "Standing male dancer holding colorful streamers shakes and circles his arms overhead while stepping in place to the drumming"
+   },
+   {
+    "start_s": 125,
+    "end_s": 140,
+    "what": "Standing dancers shake pink and blue paper streamers vigorously in rhythm with the ensemble singing and drumming"
+   },
+   {
+    "start_s": 198,
+    "end_s": 215,
+    "what": "Featured male leader in blue jacket dances forward, waving streamers overhead with sweeping arm gestures"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:16:26Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Tongan ma'ulu'ulu seated dance with drummers and standing soloists",
+    "why": "The video shows a large seated Tongan group performing synchronized upper-body gestures accompanied by drummers and singers, matching the ma'ulu'ulu.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

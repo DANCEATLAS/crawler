@@ -52,6 +52,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-23"
+  },
+  {
+   "start": 1200,
+   "end": 1800,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.1-flash-lite",
+   "proposed": 2,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any specific safety instructions or modifications for when a step is hard.",
+   "made_for": "Adultos Mayores",
+   "checker": "gemini-3.5-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented",
+    "said to anyone"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 1,
+   "on": "2026-12-24"
   }
  ],
  "moves": [
@@ -98,10 +119,21 @@
    "reader": "gemini-3.1-flash-lite",
    "checker": "gemini-3.5-flash-lite",
    "stretch": 600
+  },
+  {
+   "t": "21:01",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher tells the learners to move gently because the song is long and they might get tired.",
+   "cue": "suavecito",
+   "case": "These learners may have less stamina.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
   }
  ],
  "tries": {},
- "read_to": 1200,
+ "read_to": 1800,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "Adultos Mayores"

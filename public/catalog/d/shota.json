@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "shota",
  "name": "Shota",
- "state": "listed",
+ "state": "not_published",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "XK",
@@ -54,6 +54,10 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "review",
+  "qc_score": 8.7,
+  "last_researched_at": "2026-12-24T17:42:18Z",
+  "pipeline_version": "v3.3",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -64,6 +68,45 @@
    "vallja-e-tropojes",
    "tsifteteli"
   ]
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 9,
+  "of": 15,
+  "missing": [
+   {
+    "key": "published",
+    "label": "passed every quality gate and the independent judge"
+   },
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
  "performances": [
   {
@@ -112,6 +155,6 @@
    }
   }
  ],
- "fingerprint": "5591749499836b8b",
- "updated": "2026-12-15"
+ "fingerprint": "d674d1421ec67779",
+ "updated": "2026-12-24"
 }

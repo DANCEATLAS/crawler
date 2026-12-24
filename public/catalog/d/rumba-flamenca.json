@@ -142,6 +142,13 @@
     "channel": "Jose Manuel Álvarez",
     "level": "general",
     "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "9yErBeNqkrQ",
+    "title": "Cómo Bailar RUMBA FLAMENCA: Pataíta para PRINCIPIANTES #1",
+    "channel": "FlamencoSon",
+    "level": "general",
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -348,32 +355,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 8,
+  "have": 13,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
    },
    {
     "key": "lesson_plan",
@@ -381,6 +368,10 @@
    }
   ],
   "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
    "mistakes": "lesson",
    "study_video": "lesson"
   }
@@ -510,6 +501,57 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "oUExfRjeYOw",
+   "url": "https://www.youtube.com/watch?v=oUExfRjeYOw",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "outdoor public viewpoint overlooking a historic castle and valley in Spain, with spectators seated along a low stone wall",
+    "dancers": "one female solo dancer, with a group of musicians and spectators seated around her",
+    "formation_and_space": "solo dancer in the center of an open cobblestone area, facing outward toward musicians and onlookers",
+    "posture": "upright torso, knees slightly bent with weight shifting between feet, natural posture with expressive upper body movement",
+    "footwork": "stepping side to side, light stomping or tapping on the cobblestones in rhythm with the music, exact contact not fully clear due to low camera angle",
+    "arms_and_hands": "arms raised above head and extended outward, wrists rolling and hands making flowing gestures and finger snaps",
+    "hips_and_torso": "gentle hip sways and torso bends accompanying the footwork and arm movements",
+    "partnering": "none",
+    "levels_jumps_turns": "frequent quick turns and spins, occasional light hops, maintaining low-to-medium level with bent knees",
+    "costume_and_props": "black sleeveless top, tight blue jeans, white sneakers, long loose dark hair; no props held by dancer",
+    "cannot_infer": "exact heel-toe weight distribution on cobblestones is obscured by camera angle and footwear",
+    "music_heard": {
+     "instruments": [
+      "guitar",
+      "cajon"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 14,
+      "end_s": 22,
+      "what": "spinning rapidly with arms overhead and hands gesturing gracefully, followed by a hip accent on the beat"
+     },
+     {
+      "start_s": 56,
+      "end_s": 63,
+      "what": "arching the torso backward with arms extended upward while continuing rhythmic foot taps"
+     },
+     {
+      "start_s": 108,
+      "end_s": 116,
+      "what": "tossing hair back dynamically while executing a sharp turn and snapping fingers"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -519,6 +561,6 @@
   "polished": false,
   "file": "episodes/rumba-flamenca.json"
  },
- "fingerprint": "721072b475365bee",
- "updated": "2026-12-23"
+ "fingerprint": "6bf0713049a0d770",
+ "updated": "2026-12-24"
 }

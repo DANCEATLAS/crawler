@@ -1,13 +1,56 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Holding and leaning on a wooden cane.",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Group performance historically consisting of four Danzantes.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Stooped, mimicking an elderly man leaning on a wooden cane.",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Violin",
+        "Clarinet",
+        "Guitar"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "lively",
+        "percussive",
+        "traditional"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Accompanied by an ensemble of violin, clarinet, and guitar, creating a melodic backdrop that supports the rhythmic tapping of the dancers' wooden-soled sandals and wooden canes.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Traditionally performed by four dancers (Petamunis).",
+      "level_notes": "technique not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "befddafd043ddce6d0fb5d68929a0cf8234b96ace42ae5ac7a64d4a349396653",
+  "fingerprint": "c997a15933cee70463cd14e6851dfe653918a004043e63bed7fd302d17dd1d7c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +58,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +76,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific choreography steps and rhythmic footwork counts used by Danzantes during the percussive sections? Evidence needed: Video documentation or instructional notation of authentic Purépecha Danza de los Viejitos step sequences."
     ]
   },
   "id": "atlas:danza-de-los-viejitos",
@@ -45,7 +88,17 @@
   ],
   "music_options": [],
   "name": "Danza de los Viejitos",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "4ddefaa2b5027c64",
+      "next_evidence": "Video documentation or instructional notation of authentic Purépecha Danza de los Viejitos step sequences.",
+      "question": "What are the specific choreography steps and rhythmic footwork counts used by Danzantes during the percussive sections?",
+      "source": "https://en.wikipedia.org/wiki/Danza_de_los_Viejitos",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork details are not described in the sources, preventing the creation of step-by-step teaching modules."
+    }
+  ],
   "research_file": "research_results/danza-de-los-viejitos.json",
   "runtime_active": false,
   "scope": {
@@ -56,7 +109,9 @@
     "session_modes": []
   },
   "slug": "danza-de-los-viejitos",
-  "sources": [],
-  "state": "researching",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Danza_de_los_Viejitos"
+  ],
+  "state": "teaching_withheld",
   "video_evidence": []
 }

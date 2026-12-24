@@ -1,0 +1,207 @@
+{
+ "youtube_id": "x-SufmWO_vs",
+ "slug": "huapango",
+ "dance": "Huapango",
+ "title": "How To Dance Huapangos! | Con la Brissa",
+ "channel": "Armando Rubio",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-24T18:39:16Z",
+ "url": "https://www.youtube.com/watch?v=x-SufmWO_vs",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor explains steps conversationally with a partner, frequently demonstrating movements and using casual humor. They alternate between talking to the camera and showing practical applications together.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:20",
+    "segment": "intro",
+    "note": "Instructor and partner introduce themselves and the tutorial topic"
+   },
+   {
+    "t": "1:46",
+    "segment": "breakdown",
+    "note": "Breaking down basic steps and footwork for Huapangos"
+   },
+   {
+    "t": "3:58",
+    "segment": "breakdown",
+    "note": "Explaining frame, hold, and hand placement positions"
+   },
+   {
+    "t": "4:49",
+    "segment": "slow_practice",
+    "note": "Practicing dancing together and combining steps"
+   },
+   {
+    "t": "5:52",
+    "segment": "layering",
+    "note": "Adding styling tips and variations for men and women"
+   }
+  ],
+  "counting_scheme": "1-2-3",
+  "cues": [
+   "One, two, three",
+   "Don't be stiff"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Being too stiff",
+   "Not separating legs properly"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Basic Huapango steps",
+    "counts": "1-2-3",
+    "description": "Stepping and pushing off with slight knee bend and hip movement"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Demonstrating with a partner helps visualize the hold and movement",
+    "Breaking down instructions separately for guys and girls"
+   ],
+   "what_hinders": [
+    "The explanation can be repetitive and unstructured at times"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:34",
+    "text": "Today we're going to be dancing Huapangos or a tutorial"
+   },
+   {
+    "t": "2:11",
+    "text": "One, two, three, and then you just push off"
+   },
+   {
+    "t": "2:49",
+    "text": "Don't be too stiff with it, you have to know how to push back"
+   },
+   {
+    "t": "3:40",
+    "text": "You got to get good at dancing by yourself first"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 21,
+    "end_s": 24,
+    "topic": "teaching",
+    "observation": "Instructor talking while partner stands next to him",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "exact footwork",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 211,
+    "end_s": 213,
+    "topic": "movement",
+    "observation": "Instructor demonstrating stepping pattern counting 1 2 3",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "weight transfer details",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 403,
+    "end_s": 405,
+    "topic": "movement",
+    "observation": "Demonstrating partner embrace and hold position",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "tension in hold",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Teaching alongside a dance partner from the start to show both individual roles and partnered interactions simultaneously."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-24T18:43:35Z",
+  "window": {
+   "start_s": 86,
+   "end_s": 566,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3",
+    "steps": [
+     {
+      "t": "2:12",
+      "name": "Basic step",
+      "counts": "1-2-3",
+      "feet": "Step alternating feet on the spot, shifting weight with bent knees",
+      "body": "Hips sway naturally with each step"
+     },
+     {
+      "t": "4:04",
+      "name": "Hold/Embrace",
+      "counts": "",
+      "feet": "On the spot or stepping lightly with the beat",
+      "body": "Leader holds the follower around the waist, follower rests arms on the leader's shoulders"
+     },
+     {
+      "t": "5:17",
+      "name": "Dancing together",
+      "counts": "1-2-3",
+      "feet": "Stepping and moving around together with bent knees",
+      "body": "Couples embrace while moving together to the rhythm"
+     }
+    ],
+    "pattern": "Start with basic footwork on the spot, transition into embrace hold, and move around together while maintaining the basic step rhythm.",
+    "cannot_tell": "Feet are occasionally obscured by clothing or angle, but steps are fully described.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3",
+    "steps": [
+     {
+      "t": "2:11",
+      "name": "Basic step",
+      "counts": "1-2-3",
+      "feet": "Step on each foot in place, alternating, with knees bent",
+      "body": "Hips move with the steps"
+     },
+     {
+      "t": "9:11",
+      "name": "Basic step with partner",
+      "counts": "1-2",
+      "feet": "Bounce twice on each foot, alternating",
+      "body": "Partners hold hands and face each other"
+     }
+    ],
+    "pattern": "The basic step is a 3-count rhythm that repeats. Partners can dance it alone or together, adding turns and dips.",
+    "cannot_tell": "The exact tempo of the music is not provided, and the feet are sometimes partially obscured by the dancers' clothing.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.91
+ }
+}

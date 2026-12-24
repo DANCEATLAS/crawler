@@ -1,6 +1,6 @@
 # Fusion Dance — episode pack
 
-*Status: draft · built 2026-12-23 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-24 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -288,6 +288,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 61 tutorial(s) of the ballroom-partner family studied · videos studied: 61
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: side close side; 1-2-3; side together side; side step; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; schritt schrg zurck; doppel vorwrts
+Cues: side close side; 1-2-3; side together side; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; schritt schrg zurck; doppel vorwrts; schritt links
 
 Sources (3): https://en.wikipedia.org/wiki/Fusion_dance; https://www.wikidata.org/wiki/Q17081177; https://es.wikipedia.org/wiki/Baile_fusión

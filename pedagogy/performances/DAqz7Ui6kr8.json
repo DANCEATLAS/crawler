@@ -1,0 +1,67 @@
+{
+ "youtube_id": "DAqz7Ui6kr8",
+ "slug": "maculele-dance",
+ "dance": "Maculelê (dance)",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T18:58:24Z",
+ "url": "https://www.youtube.com/watch?v=DAqz7Ui6kr8",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Outdoor public stone-paved square in Brazil during a daylight event with drums and singing.",
+  "dancers": "Group of mixed adult men and women, with some musicians playing drums and others holding sticks in a circle.",
+  "formation_and_space": "Circular formation with musicians on one side and dancers taking turns in pairs in the center.",
+  "posture": "Athletic and upright with slightly bent knees and wide stance during strikes.",
+  "footwork": "Stepping, side-to-side weight shifts, and leaps matching the musical rhythm.",
+  "arms_and_hands": "Holding wooden sticks/machetes, striking them together rhythmically in pairs.",
+  "hips_and_torso": "Dynamic bending, turning, and occasional ducking/dodging movements.",
+  "partnering": "Paired interaction striking sticks together with responsive movement.",
+  "levels_jumps_turns": "Low squats, spinning turns, and occasional jumps.",
+  "costume_and_props": "Matching white trousers and t-shirts, wielding wooden sticks/machete props.",
+  "cannot_infer": "Exact foot placement and precise weight shifts due to camera movement and wide shots.",
+  "music_heard": {
+   "instruments": [
+    "drums",
+    "percussion",
+    "berimbau"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 5,
+    "end_s": 10,
+    "what": "Dancers in the center striking their sticks together in rhythm while spinning and dodging."
+   },
+   {
+    "start_s": 15,
+    "end_s": 22,
+    "what": "Pair of dancers exchanging fast rhythmic stick strikes with turns and low squats."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:09:02Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Afro-Brazilian Maculelê stick dance performance in a roda.",
+    "why": "The video depicts the characteristic circular formation, rhythmic stick striking, and musical accompaniment consistent with the Afro-Brazilian martial dance tradition of Maculelê.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

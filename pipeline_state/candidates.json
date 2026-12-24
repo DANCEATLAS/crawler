@@ -34953,5 +34953,87 @@
    "tries": 0
   },
   "researched_at": "2026-12-20T15:21:36Z"
+ },
+ "break-dance": {
+  "name": "Break Dance",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Break_Dance",
+  "wikidata_qid": null,
+  "country": null,
+  "via": [
+   "cat:Breakdancing"
+  ],
+  "status": "screened_out",
+  "found_at": "2026-12-24T16:41:35Z",
+  "slug": "break-dance",
+  "country_code": null,
+  "region": null,
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-24T16:42:51Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Break Dance (also known as Breakdance) is a 1984 rhythm game developed by Beck-Tech and published by Epyx in North America and Europe for the Commodore 64.",
+     "names": [],
+     "what": "a 1984 rhythm game",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Break Dance (also known as Breakdance) is a 1984 rhythm game developed by Beck-Tech",
+     "names": [],
+     "what": "1984 rhythm game for Commodore 64",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a 1984 rhythm game",
+  "screened_at": "2026-12-24T16:42:54Z"
+ },
+ "simd-dance": {
+  "name": "Simd (dance)",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Simd_(dance)",
+  "wikidata_qid": null,
+  "country": null,
+  "via": [
+   "list:List of dances"
+  ],
+  "status": "duplicate_of",
+  "found_at": "2026-12-24T16:41:35Z",
+  "slug": "simd-dance",
+  "country_code": null,
+  "region": null,
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-24T16:42:54Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "The Simd (Iron Ossetic: симд) is an Ossetian folk group dance.",
+     "names": [
+      "Simd",
+      "симд"
+     ],
+     "what": "Ossetian folk group dance",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "The Simd (Iron Ossetic: симд) is an Ossetian folk group dance.",
+     "names": [
+      "Simd",
+      "симд"
+     ],
+     "what": "Ossetian folk group dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "simdi",
+  "score": 1.0
  }
 }

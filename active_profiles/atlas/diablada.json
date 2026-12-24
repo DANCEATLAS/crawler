@@ -1,13 +1,88 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Archangel holds sword and shield; devils hold plaster snakes or handkerchiefs, moving arms in wide arcs.",
+      "difficulty": "advanced",
+      "footwork": "High knee lifts and explosive jumps (patada saltada).",
+      "formation_and_space": "Linear columns that break into geometric figures like circles, stars, and spirals.",
+      "hips_and_torso": "Torso remains relatively stable to support the heavy mask and cape.",
+      "levels_and_jumps": "Frequent mid-air jumps and low crouches.",
+      "partnering": "Non-contact; dancers interact through theatrical combat gestures.",
+      "posture": "Upright and proud for the Archangel; crouching and energetic for the devils.",
+      "signature_moves": [
+        {
+          "description": "A high-energy jump where one leg kicks out while the other lifts.",
+          "name": "Patada Saltada"
+        }
+      ],
+      "tempo_feel": "Energetic and relentless.",
+      "what_to_avoid": "Leaning too far forward (risk of mask falling or neck strain); losing synchronization in the columns."
+    },
+    "music_profile": {
+      "instruments": [
+        "Trumpets",
+        "Trombones",
+        "Tubas",
+        "Bombo (Bass Drum)",
+        "Snare Drum",
+        "Cymbals"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "triumphant",
+        "driving",
+        "theatrical",
+        "heavy"
+      ],
+      "musical_form": "Sectional: March followed by the Mecapaqueña.",
+      "reference_recordings": [
+        {
+          "artist": "Banda Intercontinental Poopó",
+          "title": "Diablada Ferroviaria"
+        }
+      ],
+      "rhythm_pattern": "Heavy downbeat followed by syncopated brass accents.",
+      "sound_description": "A wall of brass sound characterized by bright, piercing trumpet melodies over a thunderous, repetitive bass drum beat.",
+      "tempo_bpm": "110",
+      "vocal_style": "Instrumental; occasionally includes group shouts or chants."
+    },
+    "teaching": {
+      "basic_steps": [
+        "The March: A rhythmic, high-stepping walk in columns.",
+        "Patada Saltada: A jumped kick performed by the devils to show agitation.",
+        "The Cross: A formation change where columns intersect.",
+        "The Ovillo: A spiral formation where the troop winds into a tight circle.",
+        "The Confrontation: A theatrical sequence of lunges and parries between Michael and the Devils."
+      ],
+      "formation": "Two parallel columns led by central figures (Michael, Lucifer).",
+      "level_notes": "Requires high cardiovascular fitness due to costume weight and jumping.",
+      "rhythm": "Binary meter (2/4), syncopated and driving."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f9499aea2a9de0206e4b242b61dc1a0eb02ac8f7725d6e8fe57cb70fddf30054",
+  "fingerprint": "b7e404f998f3132754760b4006dca78141d4622fa87a8e38b273793b9eac02e6",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +90,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific gender-based restrictions for the role of the Archangel Michael in contemporary Oruro? Evidence needed: https://fr.wikipedia.org/wiki/Diablada"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +107,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns for each of the seven movements mentioned in the sources? Evidence needed: https://en.wikipedia.org/wiki/Diablada"
     ]
   },
   "id": "atlas:diablada",
@@ -45,8 +119,27 @@
   ],
   "music_options": [],
   "name": "Diablada",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "01460d5d22db426c",
+      "next_evidence": "https://en.wikipedia.org/wiki/Diablada",
+      "question": "What are the specific footwork patterns for each of the seven movements mentioned in the sources?",
+      "source": "https://en.wikipedia.org/wiki/Diablada",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a usable lesson ladder and movement profile for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "d3485a77aca2fc0b",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Diablada",
+      "question": "Are there specific gender-based restrictions for the role of the Archangel Michael in contemporary Oruro?",
+      "source": "https://fr.wikipedia.org/wiki/Diablada",
+      "status": "candidate_unreviewed",
+      "why_needed": "The French source mentions angels are often women, but the role of Michael is historically male; clarity is needed for accurate cultural representation."
+    }
+  ],
+  "research_file": "research_results/diablada.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +151,11 @@
   "slug": "diablada",
   "sources": [
     "https://en.wikipedia.org/wiki/Diablada",
-    "Source: Diablada on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Diablada"
+    "https://www.wikidata.org/wiki/Q17080921",
+    "https://es.wikipedia.org/wiki/Diablada",
+    "https://fr.wikipedia.org/wiki/Diablada",
+    "https://pt.wikipedia.org/wiki/Diablada",
+    "https://it.wikipedia.org/wiki/Diablada"
   ],
   "state": "teaching_withheld",
   "video_evidence": []

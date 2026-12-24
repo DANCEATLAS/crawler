@@ -1,0 +1,66 @@
+{
+ "youtube_id": "cQA71TjOo8E",
+ "slug": "tibetan-opera-lhamo-china",
+ "dance": "Tibetan Opera (Ache Lhamo)",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T19:04:09Z",
+ "url": "https://www.youtube.com/watch?v=cQA71TjOo8E",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor stage, public celebration",
+  "dancers": "4 men, group",
+  "formation_and_space": "line, moving in unison",
+  "posture": "torso upright, knees bent, weight shifted side to side",
+  "footwork": "rhythmic stepping, lifting knees, stomping, cannot see exact weight transfer",
+  "arms_and_hands": "arms extended, hands holding small sticks, rhythmic movements",
+  "hips_and_torso": "torso remains relatively still, hips move with the stepping",
+  "partnering": "none",
+  "levels_jumps_turns": "low level, small jumps, no floor work, no turns",
+  "costume_and_props": "traditional masks, white wigs, colorful robes, small sticks",
+  "cannot_infer": "low resolution makes it difficult to see exact footwork and weight transfer",
+  "music_heard": {
+   "instruments": [
+    "drum",
+    "cymbals"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 50,
+    "end_s": 60,
+    "what": "rhythmic stomping with knees lifted high, arms extended and moving in sync with the beat"
+   },
+   {
+    "start_s": 218,
+    "end_s": 226,
+    "what": "dancers huddle together, moving in a tight circle while stomping"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:17:44Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "traditional Tibetan Ache Lhamo masked dance performance",
+    "why": "The video features dancers in traditional masks and colorful robes performing rhythmic steps to drum and cymbal music, matching Tibetan Opera.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

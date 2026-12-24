@@ -1,10 +1,11 @@
 {
  "youtube_id": "8qXaUL6K2bk",
- "slug": "quadrille",
- "dance": "Quadrille",
+ "slug": "les-lanciers",
+ "dance": "Les Lanciers",
  "kind": "performance",
- "analysed_at": "2026-11-24T22:40:32Z",
+ "analysed_at": "2026-12-24T19:04:37Z",
  "url": "https://www.youtube.com/watch?v=8qXaUL6K2bk",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,22 +15,20 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "Grand staircase of the Palais Garnier, Paris, during a formal ball.",
-  "dancers": "Large group of mixed-gender couples.",
-  "formation_and_space": "Couples are arranged in a long, double-file line, moving in a procession down the stairs and onto the floor.",
-  "posture": "Upright, formal, and elegant.",
-  "footwork": "Walking steps, precise and rhythmic, matching the beat of the music. The low resolution makes it difficult to see the exact footwork.",
-  "arms_and_hands": "Partners hold hands, with arms held in a formal, slightly elevated position. Some dancers hold their partner's hand while the other hand is at their side or holding their dress.",
-  "hips_and_torso": "Still and upright, maintaining a formal posture.",
-  "partnering": "Couples hold hands, with a clear lead-and-follow dynamic as they move in unison.",
-  "levels_jumps_turns": "No jumps or floor work; the movement is primarily walking and turning.",
-  "costume_and_props": "Men wear formal military-style uniforms with gold buttons and white gloves. Women wear long, elegant red evening gowns with black gloves.",
-  "cannot_infer": "The low resolution and camera angles make it difficult to see the exact footwork and weight transfer.",
+  "setting": "Grand staircase of the Palais Garnier, Paris; formal event",
+  "dancers": "Large group of men in military uniforms and women in red evening gowns; couples",
+  "formation_and_space": "Couples arranged in a long line, moving in a procession down the staircase and then forming a large circle on the floor",
+  "posture": "Upright, formal, and elegant",
+  "footwork": "Walking steps, rhythmic and precise, following the beat of the music; specific footwork is obscured by the long dresses and camera angle",
+  "arms_and_hands": "Couples hold hands, sometimes with arms extended or raised; hands are gloved",
+  "hips_and_torso": "Still and upright, maintaining a formal posture",
+  "partnering": "Couples maintain contact, leading and following in a structured, choreographed manner",
+  "levels_jumps_turns": "Mostly standing, with some turns and pivots as part of the choreography",
+  "costume_and_props": "Men in formal military uniforms with white gloves; women in long, red evening gowns with black gloves",
+  "cannot_infer": "The exact footwork is difficult to see due to the long dresses and the camera angle. The speed of the dance and the precise weight transfer are also hard to determine from the video.",
   "music_heard": {
    "instruments": [
-    "Violin",
-    "Cello",
-    "Piano"
+    "orchestra"
    ],
    "vocals": "none",
    "tempo_feel": "moderate",
@@ -38,37 +37,27 @@
   "signature_moments": [
    {
     "start_s": 0,
-    "end_s": 10,
-    "what": "The procession of couples walking down the grand staircase in a synchronized, formal manner."
-   },
-   {
-    "start_s": 35,
-    "end_s": 45,
-    "what": "Couples walking in a line, maintaining a consistent, elegant pace."
-   },
-   {
-    "start_s": 50,
-    "end_s": 60,
-    "what": "Couples turning and interacting with their partners while maintaining the line formation."
+    "end_s": 30,
+    "what": "The procession of couples walking down the grand staircase in a synchronized, formal manner"
    },
    {
     "start_s": 210,
-    "end_s": 220,
-    "what": "Couples performing a synchronized turn while moving in the procession."
+    "end_s": 240,
+    "what": "Couples performing a series of turns and hand-holding movements while moving in a circle"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T03:58:52Z",
+  "version": 2,
+  "asked_at": "2026-12-24T19:21:06Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "A formal Quadrille des Lanciers performed at a traditional French ball.",
-    "why": "The Quadrille des Lanciers is a specific, well-documented 19th-century variant of the French Quadrille, fitting the historical context and ballroom tradition described.",
-    "model": "gemini-3.1-flash-lite"
+    "shows": "Quadrille des Lanciers performance at Opera Garnier, Paris.",
+    "why": "The video shows a performance of the Quadrille des Lanciers, which matches the historic five-figure quadrille dance tradition.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
   "verdict": "this_dance"

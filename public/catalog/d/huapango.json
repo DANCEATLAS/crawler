@@ -101,6 +101,15 @@
    "checked_at": "2026-11-03T18:24:53Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "MNhax1i24Wg",
+    "title": "COMO BAILAR EL ZAPATEADO | HUAPANGO 💃 (DESDE CERO) ✅",
+    "channel": "Baila Facilito",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "salsa",
    "charleston",
@@ -316,22 +325,121 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "signature_moves": "performance"
+   "signature_moves": "performance",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "x-SufmWO_vs",
+   "url": "https://www.youtube.com/watch?v=x-SufmWO_vs",
+   "title": "How To Dance Huapangos! | Con la Brissa",
+   "channel": "Armando Rubio",
+   "analysed_on": "2026-12-24",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "intro",
+     "note": "Instructor and partner introduce themselves and the tutorial topic"
+    },
+    {
+     "t": "1:46",
+     "seconds": 106,
+     "segment": "breakdown",
+     "note": "Breaking down basic steps and footwork for Huapangos"
+    },
+    {
+     "t": "3:58",
+     "seconds": 238,
+     "segment": "breakdown",
+     "note": "Explaining frame, hold, and hand placement positions"
+    },
+    {
+     "t": "4:49",
+     "seconds": 289,
+     "segment": "slow_practice",
+     "note": "Practicing dancing together and combining steps"
+    },
+    {
+     "t": "5:52",
+     "seconds": 352,
+     "segment": "layering",
+     "note": "Adding styling tips and variations for men and women"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Huapango steps",
+     "counts": "1-2-3",
+     "description": "Stepping and pushing off with slight knee bend and hip movement"
+    }
+   ],
+   "cues": [
+    "One, two, three",
+    "Don't be stiff"
+   ],
+   "common_mistakes": [
+    "Being too stiff",
+    "Not separating legs properly"
+   ],
+   "teacher_style": "The instructor explains steps conversationally with a partner, frequently demonstrating movements and using casual humor. They alternate between talking to the camera and showing practical applications together.",
+   "distinctive_method": "Teaching alongside a dance partner from the start to show both individual roles and partnered interactions simultaneously.",
+   "what_works": [
+    "Demonstrating with a partner helps visualize the hold and movement",
+    "Breaking down instructions separately for guys and girls"
+   ],
+   "what_hinders": [
+    "The explanation can be repetitive and unstructured at times"
+   ],
+   "evidence": [
+    {
+     "start_s": 21,
+     "end_s": 24,
+     "topic": "teaching",
+     "observation": "Instructor talking while partner stands next to him",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "exact footwork",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 211,
+     "end_s": 213,
+     "topic": "movement",
+     "observation": "Instructor demonstrating stepping pattern counting 1 2 3",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "weight transfer details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 403,
+     "end_s": 405,
+     "topic": "movement",
+     "observation": "Demonstrating partner embrace and hold position",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "tension in hold",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "yKXezL5dlxc",
@@ -394,6 +502,6 @@
   "polished": false,
   "file": "episodes/huapango.json"
  },
- "fingerprint": "042c1391f69f5d60",
- "updated": "2026-12-23"
+ "fingerprint": "a50fdc913627fbdc",
+ "updated": "2026-12-24"
 }

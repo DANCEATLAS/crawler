@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "palo-rd",
  "name": "Palo (Baile de palo)",
- "state": "listed",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "DO"
@@ -12,7 +12,9 @@
   "name": "Palo (Baile de palo)",
   "country": "Dominican Republic",
   "country_code": "DO",
+  "flag_emoji": "🇩🇴",
   "region": "island-wide (regional variants)",
+  "family": "ritual-sacred",
   "era": "Colonial roots (16th c.); continuous folk-religious practice",
   "tagline": "Afro-Dominican sacred drum-and-dance for saints and misterios.",
   "profile": "Palo (also atabales; baile de palos as the dance) is Afro-Dominican sacred drum-and-dance music with roots in the Kongo region of Central-West Africa, played at religious ceremonies coinciding with saints' days (velaciones), funerals and special occasions. Drums called palos are hollowed logs with cowhide heads: a master drum (palo mayor) with two or three slimmer alcahuetes, plus guira. Palos are tied to Dominican folk Catholicism and the cofradias, with a pantheon of misterios shared with Vodu Dominicano (Las 21 Divisiones). The baile de palos is a couple dance of 'respect,' traditionally danced unembraced; spirit possession may occur (English Wikipedia; Mediatheque Caraibe/Lameca).",
@@ -21,7 +23,8 @@
    "atabales",
    "baile de palos",
    "bambula",
-   "quiyombo"
+   "quiyombo",
+   "Fiesta de Palos"
   ],
   "related": [
    "salve",
@@ -31,7 +34,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Palo_music",
-   "https://www.lameca.org/publications-numeriques/dossiers-et-articles/palos-drumming-of-the-dominican-republic/2-afro-dominican-religious-brotherhoods-and-their-palos-music/"
+   "https://www.lameca.org/publications-numeriques/dossiers-et-articles/palos-drumming-of-the-dominican-republic/2-afro-dominican-religious-brotherhoods-and-their-palos-music/",
+   "https://www.wikidata.org/wiki/Q24204889",
+   "https://es.wikipedia.org/wiki/Música_de_palo"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Palo_music",
   "wikidata_qid": "Q24204889",
@@ -53,6 +58,19 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-24T17:56:11Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Palo represents one of the most enduring African legacies in the Dominican Republic, tracing its lineage directly to the Congo region of Central-West Africa. Historically, the tradition was organized through cofradías—religious brotherhoods modeled after Mediterranean guild societies and African mutual aid groups. These organizations were initially male-dominated but evolved into family-based lineages where women play a critical role in preserving the sanctity of the rituals. Each cofradía is dedicated to a specific patron saint, and the performance of Palo is considered a sacred duty to honor these figures during annual festivals known as velaciones.\n\nThe physical construction of the instruments reflects regional environmental and cultural adaptations. Every drum is a 'palo' (stick or piece of wood), crafted from a hollowed-out tree trunk. In the eastern regions, the cowhide heads are secured using a system of hoops and pegs, whereas in the southwest, they are traditionally fastened with nails. The ensemble typically features a palo mayor, which provides the foundational rhythm, and two or three smaller, thinner drums called alcahuetes. This percussion section is frequently augmented by the güira, a metal scraper, and sometimes maracas or the catá—a small stick used to strike the side of the master drum.\n\nTechnically, the music is characterized by a polyrhythmic structure where three drummers play distinct patterns that interlock into a unified melody. The lead drummer often doubles as a vocalist, singing verses that are answered by the community. Regional variations are distinct: the 'palo corrido' dominates the East, while 'palo abajo' is the signature rhythm of San Cristóbal. The music is not merely for entertainment; it is a functional tool for the invocation of ancestors and saints (misterios). During these ceremonies, the intensity of the drumming and the communal singing often lead to spiritual possession among the participants.\n\nThe dance accompanying the drums, known as the baile de palos, is performed in the presence of the community who surround the musicians. It is characterized by a respectful distance between partners, though the specific footwork and posture vary by region and the specific saint being honored. Because the drums are considered sacred objects—often undergoing a form of baptism before use—the dance space is treated with reverence. Even in secular settings, the presence of the palos carries a weight of historical and spiritual authority that dictates the behavior of both dancers and spectators.",
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Palos are sacred instruments associated with religious cofradías and the invocation of spirits; possession is common and the drums themselves are often treated as consecrated objects.",
+  "movie_ready": false,
+  "tradition_status": "living",
+  "teaching_held": {
+   "why": "own"
+  },
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -66,57 +84,144 @@
    "rara"
   ]
  },
- "performances": [
-  {
-   "youtube_id": "WdSvQNS_2q4",
-   "url": "https://www.youtube.com/watch?v=WdSvQNS_2q4",
-   "analysed_on": "2026-12-05",
-   "observation": {
-    "setting": "indoor studio or practice room with a wooden floor, white walls, wooden beams, chairs, and a Dominican flag displayed",
-    "dancers": "one woman solo, adult",
-    "formation_and_space": "solo dancer moving in place and shifting position slightly within the studio floor",
-    "posture": "torso upright with a slight forward lean, knees slightly bent and bouncing, weight shifting",
-    "footwork": "stepping side to side and tapping on the beat with short bouncy weight changes; exact heel-toe action is occluded by sneakers and video resolution",
-    "arms_and_hands": "arms move fluidly, occasionally resting on hips or swinging to the sides and overhead in circular gestures",
-    "hips_and_torso": "frequent hip circles, rolls, and side-to-side isolations with a loose torso",
-    "partnering": "none, solo performance",
-    "levels_jumps_turns": "low level with bent knees; small weight-shift steps; occasional small pivot turns",
-    "costume_and_props": "black tank top, light grey leggings, black athletic shoes, hoop earrings",
-    "cannot_infer": "exact foot placement details and precise weight distribution are obscured by low resolution and camera angle",
-    "music_heard": {
-     "instruments": [
-      "drums",
-      "percussion"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 5,
-      "end_s": 15,
-      "what": "bouncing step with hand on hip and circular hip roll"
-     },
-     {
-      "start_s": 35,
-      "end_s": 45,
-      "what": "arms sweeping overhead while stepping and turning with hip movement"
-     },
-     {
-      "start_s": 100,
-      "end_s": 110,
-      "what": "side-to-side weight shift with accentuated hip isolation and hands on waist"
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "The roots of Palo lie in the Congo region of Central-West Africa, brought to the island through the transatlantic slave trade. These African rhythmic foundations merged with European melodic influences and the structure of Mediterranean cofradías (brotherhoods). Over centuries, these brotherhoods became the primary custodians of the tradition, ensuring its survival as a form of folk Catholicism that honors a pantheon of deities known as misterios.",
+   "how_it_is_danced": "The dance is typically performed by couples within a circle formed by the community. Dancers maintain a posture of respect, often dancing without physical contact. The movement is driven by the polyrhythmic interplay of the three drums. While specific steps are not detailed in the primary sources, the dance is noted for its role in spiritual possession, where the movements transition from social patterns to the manifestations of specific spirits or ancestors.",
+   "music_and_instruments": "The ensemble is centered on hollowed-log drums called palos. The palo mayor is the largest, accompanied by smaller alcahuetes. In the East, two alcahuetes are used; in other regions, three is standard. The drums are played with the hands. Supporting instruments include the güira (metal scraper), maracas, and the catá (a stick used to hit the drum body). The music features a call-and-response vocal style led by one of the drummers.",
+   "costume_and_setting": "Performances occur during velaciones (vigils), saint's day festivals, and funerals. The setting is usually a community space or a chapel dedicated to a saint. Drummers sit or stand, often with the drums held between their legs or tied to their waists with rope. There is no specific 'uniform' for Palo, but participants dress in a manner appropriate for a religious ceremony, often incorporating colors associated with the specific saint being honored.",
+   "occasions_and_meaning": "Palo is performed to fulfill 'promesas' (vows) to saints, to celebrate patronal festivals, and to mark the passing of community members. It is a bridge between the physical and spiritual worlds. The drums are seen as sacred vessels capable of calling down the misterios, making the event both a social gathering and a profound religious ritual.",
+   "notable_figures": "The tradition is maintained by the heads of the cofradías and the master paleros (drummers) who pass the rhythms down through family lines. While individual names are often localized to specific towns, the collective identity of the 'paleros' is a recognized social class within Dominican folk culture.",
+   "regional_variants": "Regional differences are marked by drum construction and rhythm. The East uses 'palo corrido' and peg-tuned drums. San Cristóbal is known for 'palo abajo.' The Southwest uses nail-tuned drums. The number of alcahuetes also shifts from two in the East to three in other provinces.",
+   "lineage": "Palo is a subclass of Dominican music with direct lineage from Congolese drumming traditions. It shares a spiritual and rhythmic vocabulary with other Afro-Dominican forms like the Congos de Villa Mella and the Salve, as well as syncretic traditions in Haiti, Cuba, and Brazil."
+  },
+  "claims": [
+   {
+    "text": "Palo is a sacred music found throughout the Dominican Republic, primarily using drums and voice.",
+    "source": "https://es.wikipedia.org/wiki/Música_de_palo"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "The roots of the tradition are in the Congo region of Africa, mixed with European melodic influences.",
+    "source": "https://es.wikipedia.org/wiki/Música_de_palo"
+   },
+   {
+    "text": "The drums are made from hollowed-out logs and use cowhide for the heads.",
+    "source": "https://es.wikipedia.org/wiki/Música_de_palo"
+   },
+   {
+    "text": "In the southwest, drums are fastened with nails, while the east uses hoops and pegs.",
+    "source": "https://es.wikipedia.org/wiki/Música_de_palo"
+   },
+   {
+    "text": "Drummers often tie the instruments to their waists with a rope while playing.",
+    "source": "https://es.wikipedia.org/wiki/Música_de_palo"
+   },
+   {
+    "text": "Participants may experience spiritual possession during the ceremonies.",
+    "source": "https://es.wikipedia.org/wiki/Música_de_palo"
+   },
+   {
+    "text": "The tradition is currently practiced by cofradías dedicated to specific saints.",
+    "source": "https://es.wikipedia.org/wiki/Música_de_palo"
    }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific footwork patterns and counts are not described in the sources.",
+   "Typical tempo in BPM is not specified.",
+   "The exact meter (e.g., 6/8 or 4/4) is not explicitly stated, though polyrhythmic nature is noted."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Three distinct interlocking rhythms played by the palo mayor and alcahuetes.",
+   "instruments": [
+    "Palo mayor (large drum)",
+    "Alcahuetes (small drums)",
+    "Güira",
+    "Maracas",
+    "Catá"
+   ],
+   "vocal_style": "Call-and-response; one drummer sings verses while the audience/chorus responds.",
+   "musical_form": "Strophic verses with repetitive choral refrains.",
+   "mood_keywords": [
+    "sacred",
+    "intense",
+    "rhythmic",
+    "devotional"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A dense, driving percussion-heavy sound dominated by the deep resonance of hollowed-log drums and the sharp metallic scrape of the güira, topped with communal chanting."
+  },
+  "episode_brief": {
+   "title_hook": "The Drums of the Brotherhood",
+   "logline": "In the heart of the Dominican countryside, the hollowed-log drums of the Palo call down the saints in a rhythmic display of faith and ancestry.",
+   "beats": [
+    "A master craftsman hollowing out a log to create a new palo mayor.",
+    "The 'baptism' of the drums before they are allowed to play for the cofradía.",
+    "The gathering of the community for a velación under the moonlight.",
+    "The first strike of the palo mayor, establishing the 'palo corrido' rhythm.",
+    "A couple entering the circle, dancing with restrained, respectful movements.",
+    "The transition of the energy as the singing intensifies and a participant enters a state of possession.",
+    "The closing of the ceremony as the sun rises, marking the end of the vigil."
+   ],
+   "visual_motifs": [
+    "Close-ups of hands striking cowhide",
+    "The texture of weathered wood on the drums",
+    "Ropes tied around the waists of drummers",
+    "Flickering candles of a saint's altar"
+   ],
+   "music_cue": "The sudden, unified entry of three drums and a güira into a high-intensity polyrhythm."
+  },
+  "connections": [
+   {
+    "name": "Congos de Villa Mella",
+    "relation": "sibling",
+    "note": "Both are Afro-Dominican sacred traditions rooted in the Congo region and organized via cofradías."
+   },
+   {
+    "name": "Vodu Dominicano",
+    "relation": "shares_music",
+    "note": "Palo music is used to invoke the misterios (deities) within the 21 Divisions."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-24T17:56:11Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 5,
+  "of": 6,
+  "missing": [
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance"
   }
- ],
- "fingerprint": "18e79461606b2f79",
- "updated": "2026-12-15"
+ },
+ "teaching_withheld": "Palos are sacred instruments associated with religious cofradías and the invocation of spirits; possession is common and the drums themselves are often treated as consecrated objects.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 6,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/palo-rd.json"
+ },
+ "fingerprint": "feba8c9e02835100",
+ "updated": "2026-12-24"
 }

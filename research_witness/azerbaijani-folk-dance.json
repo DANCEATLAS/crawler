@@ -1,0 +1,124 @@
+{
+ "slug": "azerbaijani-folk-dance",
+ "version": 4,
+ "fingerprint": "9c84e9e0a4b3109d",
+ "asked_at": "2026-12-24T19:48:50Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Azerbaijani_dances",
+   "kind": "encyclopedia",
+   "chars": 11994
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Bailes_nacionales_de_Azerbaiyán",
+   "kind": "encyclopedia",
+   "chars": 5720
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danses_azerbaïdjanaises",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Aserbaidschanische_Volkstänze",
+   "kind": "encyclopedia",
+   "chars": 4853
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Balli_tipici_dell'Azerbaigian",
+   "kind": "encyclopedia",
+   "chars": 8000
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Azerbaijani dances are traditional dances developed and performed in the Republic of Azerbaijan.",
+   "stands_on": "https://en.wikipedia.org/wiki/Azerbaijani_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The musical meters of these dances are 6/8 and 3/4.",
+   "stands_on": "https://de.wikipedia.org/wiki/Aserbaidschanische_Volkstänze",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1959, the girls' dance group Chinar was created in Azerbaijan under the direction of Amina Dilbazi.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danses_azerbaïdjanaises",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Bailes_nacionales_de_Azerbaiyán",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "En 1959, en Azerbaiyán se creó el grupo de baile de chicas \"Chinar\" (Azerí. Çinar — plátano), bajo la dirección de Amina Dilbazi."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Anzali is a traditional dance that was created approximately in 1880–1890 in Baku.",
+   "stands_on": "https://en.wikipedia.org/wiki/Azerbaijani_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Rock paintings from the 5th-3rd millennium BC in the Gobustan reserve resemble the Yally dance.",
+   "stands_on": "https://de.wikipedia.org/wiki/Aserbaidschanische_Volkstänze",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 1,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Danses_azerbaïdjanaises",
+   "quote": "Les danses azerbaïdjanaises (en azéri, Azərbaycan Rəqsləri) regroupent l'ensemble des danses traditionnelles pratiquées par les peuples azerbaïdjanais et les azerbaïdjanais d’Iran.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Bailes_nacionales_de_Azerbaiyán",
+   "quote": "Anzali (Azerí: Ənzəli) es la melodía de un baile que fue creado en los años 1880-1890 en Bakú.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Bailes_nacionales_de_Azerbaiyán",
+   "quote": "Lo demuestran pinturas rupestres de bailes en Parque nacional de Gobustán.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,13 +1,88 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "duration_minutes": "Not derivable yet",
+        "game_version": "Not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "seated_version": "Not derivable yet",
+        "standing_version": "Not derivable yet",
+        "tempo_and_range": "Not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Man holds woman's back; woman rests arm on man's shoulder",
+      "difficulty": "beginner",
+      "footwork": "Close-embrace steps, smooth weight transfers",
+      "formation_and_space": "Couples in close proximity",
+      "hips_and_torso": "Sensual, fluid movement, close torso connection",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Leader guides follower through torso and frame",
+      "posture": "Upright but relaxed, close contact with partner",
+      "signature_moves": [
+        {
+          "description": "The fundamental position where partners are in constant contact.",
+          "name": "Close embrace"
+        }
+      ],
+      "tempo_feel": "Smooth and flowing",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Synthesizers",
+        "Drum machines",
+        "Horns",
+        "Percussion (Ka drums)"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Sensual",
+        "Festive",
+        "Romantic",
+        "Energetic"
+      ],
+      "musical_form": "Verse-chorus structure common in pop/dance music",
+      "reference_recordings": [
+        {
+          "artist": "Kassav'",
+          "title": "Zouk-la se sel medikaman nou ni"
+        },
+        {
+          "artist": "Zouk Machine",
+          "title": "Maldòn"
+        }
+      ],
+      "rhythm_pattern": "Percussion-driven with heavy bass and synth accents",
+      "sound_description": "A fusion of Caribbean percussion and modern electronic textures, characterized by a driving, danceable beat and melodic horn lines.",
+      "tempo_bpm": "120-145 (zouk béton)",
+      "vocal_style": "Creole lyrics, often romantic or social themes"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Close embrace hold",
+        "Step-touch rhythm",
+        "Leading and following through torso connection"
+      ],
+      "formation": "Couples",
+      "level_notes": "Beginners should focus on maintaining a constant, comfortable connection with the partner.",
+      "rhythm": "4/4 time, often with a syncopated feel"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "5c642d6a423a10fae72fb0ed4f518a3d5adbc0290226bb0618d27ae76a2a7b4a",
+  "fingerprint": "23937f2fed0e6352e90e85f4565d739a5555fe36217ddb2bf43b51be2e4f4800",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +90,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific footwork patterns for the 'zouk-love' style compared to 'zouk béton'? Evidence needed: Dance instruction manuals or technical analysis of Caribbean zouk."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,7 +119,17 @@
   ],
   "music_options": [],
   "name": "Zouk",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "d0ba039f9d792091",
+      "next_evidence": "Dance instruction manuals or technical analysis of Caribbean zouk.",
+      "question": "What are the specific footwork patterns for the 'zouk-love' style compared to 'zouk béton'?",
+      "source": "https://en.wikipedia.org/wiki/Zouk",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate teaching material for the movement_profile."
+    }
+  ],
   "research_file": "research_results/zouk.json",
   "runtime_active": false,
   "scope": {
@@ -58,7 +142,11 @@
   "slug": "zouk",
   "sources": [
     "https://en.wikipedia.org/wiki/Zouk",
-    "Source: Zouk on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Zouk"
+    "https://www.wikidata.org/wiki/Q227045",
+    "https://es.wikipedia.org/wiki/Zouk",
+    "https://fr.wikipedia.org/wiki/Zouk",
+    "https://pt.wikipedia.org/wiki/Zouk",
+    "https://de.wikipedia.org/wiki/Zouk"
   ],
   "state": "researching",
   "video_evidence": []

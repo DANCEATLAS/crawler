@@ -121,5 +121,27 @@
   ],
   "distinctive_method": "The teacher uses a live-stream format to teach the dance, interacting with the audience while demonstrating the movements."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-24T18:54:12Z",
+  "window": {
+   "start_s": 163,
+   "end_s": 643,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a live stream with people chatting, and a woman sitting and talking/moving slightly, but no dance steps are broken down or taught.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
 }

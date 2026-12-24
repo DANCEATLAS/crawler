@@ -2,9 +2,9 @@
  "slug": "set-dance",
  "name": "Set Dance",
  "pack_version": "e2",
- "built_at": "2026-12-23T18:45:03Z",
- "researched_at": "2026-11-01T16:27:38Z",
- "qc_score": 10.0,
+ "built_at": "2026-12-24T19:37:25Z",
+ "researched_at": "2026-12-24T16:52:11Z",
+ "qc_score": 9.85,
  "status": "draft",
  "release_status": "not_validated",
  "sacred": false,
@@ -45,7 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An experienced County Clare set dance tutor who values grounded musicality, community ease, and floor rhythm over rigid posture.",
+   "persona": "A seasoned County Clare set dancer and teacher who emphasises communal rhythm, footwork precision, and historical context over formal staging.",
    "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
   },
   "pronunciation": [
@@ -64,7 +64,7 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "The Floor That Drums Back",
+     "Resonating Flagstones: The Secret Pulse of Irish Set Dancing",
      "This is Set Dance. 19th century to present."
     ],
     "on_screen": [
@@ -78,9 +78,9 @@
     "title": "Where and when",
     "duration_s": 70,
     "narration": [
-     "Irish set dancing traces its origins to the nineteenth century, when the French quadrille was introduced to Ireland by the British Army.",
-     "Rural Irish communities appropriated these court figures, marrying them to indigenous musical traditions and high-tempo stepping.",
-     "In 1897, the newly formed Gaelic League actively discouraged set dancing, viewing its quadrille lineage as foreign and antithetical to nationalist cultural revival, choosing instead to engineer and promote céilí dances."
+     "Set dancing developed in the nineteenth century when the British Army introduced French quadrilles to Ireland.",
+     "Irish dancers reshaped these court dances into energetic rural folk dances, pairing figures with native reels, jigs, and polkas.",
+     "In 1897, the newly established Gaelic League actively discouraged set dancing due to its foreign origins, favouring ceili dancing instead."
     ],
     "on_screen": [
      "Map: Ireland · Europe",
@@ -93,8 +93,9 @@
     "title": "When it is danced",
     "duration_s": 60,
     "narration": [
-     "Originally integrated into rural house dances, seasonal agricultural celebrations, and domestic gatherings, set dancing served as a core communal recreation separate from the codified solo step-dancing circuit.",
-     "Following its post-1980 revival, set dancing functions as a widespread international social pastime across Ireland, the Commonwealth, and continental Europe, uniting hobbyists at weekend workshops, festivals, and multi-day summer camps."
+     "Set dancing is performed socially at céilithe, weekend workshops, and summer festivals across Ireland and internationally, most notably at the annual Willie Clancy Summer School held each July in Miltown Malbay, County Clare.",
+     "It functions as an expression of community sociability and local regional heritage, celebrating regional identity through localized sequences and steps.",
+     "Today it is a living tradition."
     ],
     "on_screen": [
      "Footage — MISSING (use images)"
@@ -106,14 +107,15 @@
     "title": "Watch it",
     "duration_s": 75,
     "narration": [
-     "The standard social set dance is performed by eight dancers arranged as four couples facing inward on the four sides of a square, though two-couple variations called half sets also exist.",
-     "The couple with their backs to the band is designated 'First Tops', directly facing 'Second Tops'; 'First Sides' traditionally stands on the left of First Tops (or on the right in western regions like Connemara), facing 'Second Sides'.",
-     "Watch for Battering, Tops and Sides Rotation."
+     "The standard set dance involves eight dancers arranged in four couples forming a square, though two-couple half sets also occur.",
+     "The couple with their backs to the band are First Tops, facing Second Tops, while First Sides stand to their left facing Second Sides.",
+     "The dance consists of three to nine figures (commonly four to six), interspersed with short pauses.",
+     "Watch for Battering."
     ],
     "on_screen": [
      "Hero video full screen, 30–45 s (fIVLnXkfRHs)",
      "Captions name each signature move as it appears",
-     "Formation: Square formation of eight dancers on four sides; paths navigate inward crossings, wheeling, and perimeter promenades."
+     "Formation: Four couples arranged along the edges of a square facing inwards; Top couples face each other, Side couples face each other."
     ],
     "music": "diegetic (the video's own sound), underscore under narration"
    },
@@ -122,20 +124,19 @@
     "title": "Listen",
     "duration_s": 70,
     "narration": [
-     "Social sets are danced to traditional Irish dance music, predominantly reels, jigs, polkas, and hornpipes, alongside less common mazurkas.",
-     "Historic solo set dances are linked to specific melodies featuring irregular phrase lengths or metrical peculiarities; nineteenth-century musical collections noted tunes like 'The Ace and Deuce of Pipering' and 'The Job of Journeywork' as benchmark pieces for solo dancers, played on bagpipes and fiddles.",
-     "Listen for the Fiddle, Uilleann pipes, Accordion, Tin whistle.",
-     "The pulse is 4/4, 2/4, 6/8, 9/8, or 3/4 depending on the figure.",
-     "A high-speed acoustic ensemble featuring driving fiddle, box, or pipes playing regular 8-bar dance strains, underscored by the heavy, rhythmic clatter of flat-soled shoes battering timber or stone floorboards."
+     "Set dancing is performed to Irish traditional music including reels, jigs, polkas, hornpipes, and occasionally mazurkas.",
+     "Céilí bands provide live musical accompaniment during social dances.",
+     "A rapid, driving acoustic performance by traditional céilí bands, characterised by fast reel, jig, and polka melodies underscored by the rhythmic percussion of dancers' shoes battering the floor."
     ],
     "on_screen": [
      "Instrument names on screen as each is mentioned",
      "Verified recording — MISSING",
-     "Waveform or rhythm-pattern graphic: Driving continuous eighth-note or triplet pulses accented by dancer foot percussion"
+     "Waveform or rhythm-pattern graphic: Fast traditional dance tunes in reel, jig, polka, hornpipe, and mazurka rhythms."
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
     "needs": [
-     "tempo"
+     "tempo",
+     "meter"
     ]
    },
    {
@@ -143,8 +144,9 @@
     "title": "The costume and the setting",
     "duration_s": 60,
     "narration": [
-     "Historically danced in domestic rural kitchens and homesteads, the acoustic properties of the setting were deliberate: households sometimes positioned a cast-iron pot beneath the hearth flagstones to serve as a sound chamber for foot percussion.",
-     "Today, social sets take place primarily at community dance gatherings known as céilithe (or 'céilí and old time' events) and summer schools, such as the Willie Clancy Summer School in County Clare."
+     "Social set dancing takes place in dance halls, community centres, and outdoor gatherings during evening events known as céilithe, as well as rural homesteads historically.",
+     "Participants wear casual social clothing with hard or flat-soled shoes suitable for battering against wooden or stone floors.",
+     "In competitive solo set dancing, advanced dancers wear codified competition attire and hard shoes governed by dance organizations."
     ],
     "on_screen": [
      "Images — MISSING",
@@ -160,10 +162,10 @@
     "title": "The people",
     "duration_s": 60,
     "narration": [
-     "Connie Ryan was the central figure of the 1980s revival, responsible for researching, collecting, and reintroducing dozens of neglected regional sets across Ireland.",
-     "Historical collectors P.W. Joyce (1873) and J.G. O'Keeffe and Art O'Brien (1934) documented the solo and regional figure traditions, while modern practitioner Pat Murphy compiled core repertoires in landmark manuals.",
-     "Sets are strongly local and typically bear the names of parishes, towns, or counties.",
-     "Derived from the French court quadrille and adapted into nineteenth-century Irish rural folk culture, social set dancing evolved in parallel with Irish traditional step dance and solo sean-nós."
+     "Connie Ryan was a central figure in the 1980s revival, recovering neglected sets and teaching them across Ireland and abroad.",
+     "Authors J. G. O'Keeffe and Art O'Brien documented traditional sets and figure dances in their 1902 and 1934 manuals, while contemporary instructors like Pat Murphy and Gerard Butler have documented and preserved broad repertoires of regional sets.",
+     "Distinct regional sets carry the names of specific townlands and counties.",
+     "Set dancing descends directly from eighteenth- and nineteenth-century French court quadrilles, adapted by rural Irish communities through traditional Irish stepdancing and sean-nós traditions."
     ],
     "on_screen": [
      "Names on screen as they are spoken",
@@ -176,10 +178,10 @@
     "title": "Family tree",
     "duration_s": 40,
     "narration": [
-     "Set Dance is parent of Quadrille: Nineteenth-century French court quadrilles were adapted by Irish rural communities into set dances.",
-     "Set Dance is sibling of Irish stepdance: Shares footwork techniques and solo traditional set dance choreographies like 'The Blackbird'.",
-     "Set Dance is influence of Sean-nós dance: Influenced the percussive battering steps characteristic of County Clare set dancing.",
-     "Set Dance is variant of Ceili dance: Promoted by the Gaelic League as a nationalist replacement for quadrille-derived set dances."
+     "Set Dance is parent of Quadrille: French court dance brought to Ireland in the 19th century by the British Army and transformed into rural sets.",
+     "Set Dance is sibling of Ceili dance: Promoted by the Gaelic League from 1897 as a nationalist alternative to foreign-derived set dances.",
+     "Set Dance is influence of Sean-nós dance: Traditional freeform percussive dance that strongly influenced the battering footwork of Clare sets.",
+     "Set Dance is sibling of Irish stepdance: Shares solo traditional set choreographies and competitive performance structures."
     ],
     "on_screen": [
      "Graph: the connections with their relation labels"
@@ -190,25 +192,23 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Square formation: Arrange four couples along the edges of a square facing inward.",
-     "Identification: Identify First Tops (back to band), Second Tops (opposite), First Sides, and Second Sides.",
-     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
     "title": "Until next time",
     "duration_s": 25,
     "narration": [
-     "How rural Irish communities turned Napoleonic court quadrilles into an underground kitchen percussion tradition that survived state and church bans.",
-     "Sources: 5 references are listed with the profile."
+     "Discover how rural Irish communities turned an aristocratic French quadrille into a fast, floor-shaking folk tradition that survived church bans and modern pop to thrive in local dance halls.",
+     "Sources: 4 references are listed with the profile."
     ],
     "on_screen": [
      "Credits: sources, image and footage licences, music provenance"
@@ -222,17 +222,17 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the 4-couple geometry and identify Tops and Sides",
-   "level": "Level 1: The Square Framework",
+   "goal": "the first steps of Set Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the 4-couple geometry and identify Tops and Sides.",
-      "Level: Level 1: The Square Framework. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced County Clare set dance tutor who values grounded musicality, community ease, and floor rhythm over rigid posture."
+      "Chapter 1 — First steps. Today: the first steps of Set Dance.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned County Clare set dancer and teacher who emphasises communal rhythm, footwork precision, and historical context over formal staging."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -244,9 +244,7 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "Upright, grounded torso with arms held loosely or in couple ballroom hold; low center of gravity without stiff arching.",
-      "Partner holds during couple movement; loose natural carriage at sides or linked arms during figures.",
-      "Torso remains upright and relatively steady while the legs produce percussive foot rhythms."
+      "Relatively flat-footed carriage keeping feet low to the floor while travelling rapidly through square figures."
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -258,8 +256,8 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4, 2/4, 6/8, 9/8, or 3/4 depending on the figure.",
-      "Rhythm pattern: Driving continuous eighth-note or triplet pulses accented by dancer foot percussion.",
+      "Count: .",
+      "Rhythm pattern: Fast traditional dance tunes in reel, jig, polka, hornpipe, and mazurka rhythms..",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -268,42 +266,40 @@
      ],
      "music": "lesson_slow (clicks only until the step lands)",
      "needs": [
-      "tempo"
+      "tempo",
+      "meter"
      ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Square formation: Arrange four couples along the edges of a square facing inward.",
-      "Step 2: Identification: Identify First Tops (back to band), Second Tops (opposite), First Sides, and Second Sides.",
-      "Footwork from the sources: Flat-footed traveling and percussive battering steps kept low to the floor.",
-      "Drill: Walk the perimeter square and return to home station"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Flat-footed progression: Advance along the perimeter with close-to-floor gliding steps without jumping.",
-      "Step 4: Battering step: Execute rhythmic flat-shoe taps against the floor on accented beats while maintaining square alignment.",
-      "Drill: Identify First Tops, Second Tops, First Sides, and Second Sides positions"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -312,8 +308,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Practice advancing to the center and retiring in timing with an 8-bar phrase"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -326,7 +321,7 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Do not leap or kick high off the floor; avoid relying on a caller as choreography is predefined by the set's name."
+      "Avoid high jumps, aerial kicks, and calling figures when dancers know the routine."
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -340,7 +335,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Count-in: .",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -354,8 +349,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the 4-couple geometry and identify Tops and Sides.",
-      "Originally integrated into rural house dances, seasonal agricultural celebrations, and domestic gatherings, set dancing served as a core communal recreation separate from the codified solo step-dancing circuit.",
+      "You can now: the first steps of Set Dance.",
+      "Set dancing is performed socially at céilithe, weekend workshops, and summer festivals across Ireland and internationally, most notably at the annual Willie Clancy Summer School held each July in Miltown Malbay, County Clare.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -369,17 +364,17 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute traveling steps without jumping while partnering",
-   "level": "Level 2: Grounded Gliding and Turning",
+   "goal": "the building the dance of Set Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute traveling steps without jumping while partnering.",
-      "Level: Level 2: Grounded Gliding and Turning. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced County Clare set dance tutor who values grounded musicality, community ease, and floor rhythm over rigid posture."
+      "Chapter 2 — Building the dance. Today: the building the dance of Set Dance.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned County Clare set dancer and teacher who emphasises communal rhythm, footwork precision, and historical context over formal staging."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -391,9 +386,7 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "Upright, grounded torso with arms held loosely or in couple ballroom hold; low center of gravity without stiff arching.",
-      "Partner holds during couple movement; loose natural carriage at sides or linked arms during figures.",
-      "Torso remains upright and relatively steady while the legs produce percussive foot rhythms."
+      "Relatively flat-footed carriage keeping feet low to the floor while travelling rapidly through square figures."
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -405,8 +398,8 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4, 2/4, 6/8, 9/8, or 3/4 depending on the figure.",
-      "Rhythm pattern: Driving continuous eighth-note or triplet pulses accented by dancer foot percussion.",
+      "Count: .",
+      "Rhythm pattern: Fast traditional dance tunes in reel, jig, polka, hornpipe, and mazurka rhythms..",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -415,41 +408,39 @@
      ],
      "music": "lesson_slow (clicks only until the step lands)",
      "needs": [
-      "tempo"
+      "tempo",
+      "meter"
      ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Chorus figure: Dance the opening repeated sequence simultaneously with all four couples.",
-      "Step 2: Couple feature: First Tops dance the core figure, followed in order by First Sides, Second Tops, and Second Sides.",
-      "Drill: Low-to-the-floor gliding steps across the set"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Battering: Rhythmic, close-to-the-floor percussive tapping executed with hard or flat shoes without leaping.",
-      "Tops and Sides Rotation: Sequential repetition where First Tops lead a figure followed sequentially by Sides and Second Tops.",
-      "Drill: Couple promenade hold along the perimeter"
+      "Battering: Percussive rhythmic hard shoe stepping performed low to the floor, prominent in County Clare variants."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "counts": "",
      "repetitions": 3
     },
     {
@@ -459,8 +450,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Executing clockwise couple turns while keeping feet flat"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -473,7 +463,7 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Do not leap or kick high off the floor; avoid relying on a caller as choreography is predefined by the set's name."
+      "Avoid high jumps, aerial kicks, and calling figures when dancers know the routine."
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -487,8 +477,8 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
-      "Full tempo, the whole sequence, twice. Formation: Square formation of eight dancers on four sides; paths navigate inward crossings, wheeling, and perimeter promenades."
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Four couples arranged along the edges of a square facing inwards; Top couples face each other, Side couples face each other."
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
@@ -501,8 +491,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute traveling steps without jumping while partnering.",
-      "Connie Ryan was the central figure of the 1980s revival, responsible for researching, collecting, and reintroducing dozens of neglected regional sets across Ireland.",
+      "You can now: the building the dance of Set Dance.",
+      "Connie Ryan was a central figure in the 1980s revival, recovering neglected sets and teaching them across Ireland and abroad.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -516,17 +506,17 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Integrate percussive foot taps into standard figure choreographies",
-   "level": "Level 3: Battering and Figure Transitions",
+   "goal": "the dancing it fully of Set Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Integrate percussive foot taps into standard figure choreographies.",
-      "Level: Level 3: Battering and Figure Transitions. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced County Clare set dance tutor who values grounded musicality, community ease, and floor rhythm over rigid posture."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Set Dance.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned County Clare set dancer and teacher who emphasises communal rhythm, footwork precision, and historical context over formal staging."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -538,9 +528,7 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "Upright, grounded torso with arms held loosely or in couple ballroom hold; low center of gravity without stiff arching.",
-      "Partner holds during couple movement; loose natural carriage at sides or linked arms during figures.",
-      "Torso remains upright and relatively steady while the legs produce percussive foot rhythms."
+      "Relatively flat-footed carriage keeping feet low to the floor while travelling rapidly through square figures."
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -552,8 +540,8 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4, 2/4, 6/8, 9/8, or 3/4 depending on the figure.",
-      "Rhythm pattern: Driving continuous eighth-note or triplet pulses accented by dancer foot percussion.",
+      "Count: .",
+      "Rhythm pattern: Fast traditional dance tunes in reel, jig, polka, hornpipe, and mazurka rhythms..",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -562,41 +550,39 @@
      ],
      "music": "lesson_slow (clicks only until the step lands)",
      "needs": [
-      "tempo"
+      "tempo",
+      "meter"
      ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Chorus figure: Dance the opening repeated sequence simultaneously with all four couples.",
-      "Step 2: Couple feature: First Tops dance the core figure, followed in order by First Sides, Second Tops, and Second Sides.",
-      "Drill: Basic low battering tap drills on accented counts"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Battering: Rhythmic, close-to-the-floor percussive tapping executed with hard or flat shoes without leaping.",
-      "Tops and Sides Rotation: Sequential repetition where First Tops lead a figure followed sequentially by Sides and Second Tops.",
-      "Drill: Coordinating battering steps while crossing with opposite couples"
+      "Battering: Percussive rhythmic hard shoe stepping performed low to the floor, prominent in County Clare variants."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "counts": "",
      "repetitions": 3
     },
     {
@@ -606,8 +592,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Dancing an entire uncalled figure from the Second Sides position"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -620,7 +605,7 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Do not leap or kick high off the floor; avoid relying on a caller as choreography is predefined by the set's name."
+      "Avoid high jumps, aerial kicks, and calling figures when dancers know the routine."
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -634,8 +619,8 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
-      "Full tempo, the whole sequence, twice. Formation: Square formation of eight dancers on four sides; paths navigate inward crossings, wheeling, and perimeter promenades."
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Four couples arranged along the edges of a square facing inwards; Top couples face each other, Side couples face each other."
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
@@ -648,8 +633,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Integrate percussive foot taps into standard figure choreographies.",
-      "Derived from the French court quadrille and adapted into nineteenth-century Irish rural folk culture, social set dancing evolved in parallel with Irish traditional step dance and solo sean-nós.",
+      "You can now: the dancing it fully of Set Dance.",
+      "Set dancing descends directly from eighteenth- and nineteenth-century French court quadrilles, adapted by rural Irish communities through traditional Irish stepdancing and sean-nós traditions.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -666,29 +651,21 @@
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
   "tempo_bpm": null,
-  "meter": "4/4, 2/4, 6/8, 9/8, or 3/4 depending on the figure",
-  "rhythm_pattern": "Driving continuous eighth-note or triplet pulses accented by dancer foot percussion",
-  "instruments": [
-   "Fiddle",
-   "Uilleann pipes",
-   "Accordion",
-   "Tin whistle",
-   "Flute",
-   "Piano",
-   "Bodhrán"
-  ],
-  "vocal_style": "Instrumental (no singing during dance)",
-  "musical_form": "Multi-part dance tunes structured into distinct figures (often 3 to 6 per set)",
+  "meter": null,
+  "rhythm_pattern": "Fast traditional dance tunes in reel, jig, polka, hornpipe, and mazurka rhythms.",
+  "instruments": [],
+  "vocal_style": "Instrumental accompaniment; vocal calling is traditionally omitted.",
+  "musical_form": "Multi-part dance tunes arranged in sequential figures corresponding to set choreographies.",
   "mood": [
-   "spirited",
+   "lively",
+   "rhythmic",
    "energetic",
-   "driving",
-   "communal",
-   "rhythmic"
+   "social",
+   "driving"
   ],
-  "sound_description": "A high-speed acoustic ensemble featuring driving fiddle, box, or pipes playing regular 8-bar dance strains, underscored by the heavy, rhythmic clatter of flat-soled shoes battering timber or stone floorboards.",
+  "sound_description": "A rapid, driving acoustic performance by traditional céilí bands, characterised by fast reel, jig, and polka melodies underscored by the rhythmic percussion of dancers' shoes battering the floor.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Set Dance (Ireland). Meter 4/4, 2/4, 6/8, 9/8, or 3/4 depending on the figure. Rhythm pattern: Driving continuous eighth-note or triplet pulses accented by dancer foot percussion. Instruments: Fiddle, Uilleann pipes, Accordion, Tin whistle, Flute, Piano, Bodhrán. Vocal style: Instrumental (no singing during dance). Form: Multi-part dance tunes structured into distinct figures (often 3 to 6 per set). Mood: spirited, energetic, driving, communal, rhythmic. It should sound like this: A high-speed acoustic ensemble featuring driving fiddle, box, or pipes playing regular 8-bar dance strains, underscored by the heavy, rhythmic clatter of flat-soled shoes battering timber or stone floorboards. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Set Dance (Ireland). Rhythm pattern: Fast traditional dance tunes in reel, jig, polka, hornpipe, and mazurka rhythms.. Vocal style: Instrumental accompaniment; vocal calling is traditionally omitted.. Form: Multi-part dance tunes arranged in sequential figures corresponding to set choreographies.. Mood: lively, rhythmic, energetic, social, driving. It should sound like this: A rapid, driving acoustic performance by traditional céilí bands, characterised by fast reel, jig, and polka melodies underscored by the rhythmic percussion of dancers' shoes battering the floor. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -730,7 +707,7 @@
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
    "restricted_attire": false,
-   "from_sources": "Historically danced in domestic rural kitchens and homesteads, the acoustic properties of the setting were deliberate: households sometimes positioned a cast-iron pot beneath the hearth flagstones to serve as a sound chamber for foot percussion. Today, social sets take place primarily at community dance gatherings known as céilithe (or 'céilí and old time' events) and summer schools, such as the Willie Clancy Summer School in County Clare. Solo set dances are danced in hard shoes for percussive acoustic feedback during formal stage demonstrations and feiseanna competitions.",
+   "from_sources": "Social set dancing takes place in dance halls, community centres, and outdoor gatherings during evening events known as céilithe, as well as rural homesteads historically. Participants wear casual social clothing with hard or flat-soled shoes suitable for battering against wooden or stone floors. In competitive solo set dancing, advanced dancers wear codified competition attire and hard shoes governed by dance organizations.",
    "reference_images": [],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
@@ -742,12 +719,13 @@
   "images": [],
   "footage": [],
   "motifs": [
-   "The iron pot buried under stone flagstones",
-   "Bird's-eye view of four couples tracing geometric square pathways",
-   "Close-up of leather soles vibrating against wooden hall floors"
+   "Inverted iron cooking pot under stone flagstones",
+   "Square formation of four couples on a polished wooden dance hall floor",
+   "Live céilí band playing fiddles and accordions on a raised platform",
+   "Close-up of flat-soled hard shoes battering in sync"
   ],
-  "costume_notes": "Historically danced in domestic rural kitchens and homesteads, the acoustic properties of the setting were deliberate: households sometimes positioned a cast-iron pot beneath the hearth flagstones to serve as a sound chamber for foot percussion. Today, social sets take place primarily at community dance gatherings known as céilithe (or 'céilí and old time' events) and summer schools, such as the Willie Clancy Summer School in County Clare. Solo set dances are danced in hard shoes for percussive acoustic feedback during formal stage demonstrations and feiseanna competitions.",
-  "setting_notes": "Originally integrated into rural house dances, seasonal agricultural celebrations, and domestic gatherings, set dancing served as a core communal recreation separate from the codified solo step-dancing circuit. Following its post-1980 revival, set dancing functions as a widespread international social pastime across Ireland, the Commonwealth, and continental Europe, uniting hobbyists at weekend workshops, festivals, and multi-day summer camps.",
+  "costume_notes": "Social set dancing takes place in dance halls, community centres, and outdoor gatherings during evening events known as céilithe, as well as rural homesteads historically. Participants wear casual social clothing with hard or flat-soled shoes suitable for battering against wooden or stone floors. In competitive solo set dancing, advanced dancers wear codified competition attire and hard shoes governed by dance organizations.",
+  "setting_notes": "Set dancing is performed socially at céilithe, weekend workshops, and summer festivals across Ireland and internationally, most notably at the annual Willie Clancy Summer School held each July in Miltown Malbay, County Clare. It functions as an expression of community sociability and local regional heritage, celebrating regional identity through localized sequences and steps.",
   "map": {
    "country": "Ireland",
    "region": "Europe",
@@ -760,23 +738,23 @@
   ]
  },
  "teaching_formula": {
-  "source": "487 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 487,
-  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "source": "508 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 508,
+  "counting": "",
+  "counting_basis": "missing",
   "demonstration": [
    "views used by most teachers: front, back, side",
    "tempo progression: slow → half → full",
    "repetitions per step: about 4"
   ],
   "cues": [
+   "1-2-3",
    "1-2-3-4",
    "1-2-3-4-5-6-7-8",
-   "1-2-3",
    "1 2 3 4",
    "5-6-7-8",
-   "remate",
    "un dos tres",
+   "remate",
    "right left right",
    "hop back",
    "un dos",
@@ -798,20 +776,22 @@
  },
  "gaps": [
   "tempo (bpm)",
+  "meter",
+  "instruments",
   "a verified recording to listen to",
   "licensed images (3 needed)",
-  "licensed reference footage"
+  "licensed reference footage",
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Irish_set_dancing",
   "https://www.wikidata.org/wiki/Q1425009",
   "https://fr.wikipedia.org/wiki/Set_dance",
-  "https://de.wikipedia.org/wiki/Set_Dance",
-  "https://archive.org/details/AncientIrishMusic"
+  "https://de.wikipedia.org/wiki/Set_Dance"
  ],
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "b0af37950f5161baa3835181fe1c61010cfe9693566f5dcd00ba5a0bbb82b720",
+ "input_fingerprint": "5b5a1cd3d75493b8ca56e3f1d2d800c047285fa5e394a65e07c0827ebb845230",
  "hero_checked": "pass"
 }

@@ -1,0 +1,151 @@
+{
+ "slug": "cha-cha-cha",
+ "version": 4,
+ "fingerprint": "7059cd8e3fe74b1f",
+ "asked_at": "2026-12-24T19:52:41Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
+   "kind": "encyclopedia",
+   "chars": 8119
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Chachachá_(baile)",
+   "kind": "encyclopedia",
+   "chars": 7971
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Cha-cha-cha_(danse)",
+   "kind": "encyclopedia",
+   "chars": 5412
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Chá-chá-chá_(dança)",
+   "kind": "encyclopedia",
+   "chars": 4110
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Cha-Cha-Cha",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://doi.org/10.1016/j.conctc.2025.101436",
+   "kind": "study",
+   "chars": 1927,
+   "index": "doaj",
+   "title": "C.E.R.E.B.R.O.: A home-based physical activity study for older Latino adults"
+  },
+  {
+   "url": "https://doi.org/10.17309/tmfv.2023.2.10",
+   "kind": "study",
+   "chars": 1480,
+   "index": "doaj",
+   "title": "Aerobics approach in Teaching Social Dance"
+  },
+  {
+   "url": "https://doi.org/10.20310/1810-0201-2019-24-182-123-129",
+   "kind": "study",
+   "chars": 2484,
+   "index": "doaj",
+   "title": "Sports and ballroom dancing competitive infrastructure analysis in the context of international organizations on sports and ballroom dancing"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The cha-cha-chá was introduced by Enrique Jorrín in the early 1950s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Cha-Cha-Cha",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Der Rhythmus des Cha-Cha-Chas wurde zwischen 1948 und 1951 von Enrique Jorrín erfunden"
+    }
+   ]
+  },
+  {
+   "text": "The name is an onomatopoeia for the shuffling sound of the dancers' feet.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was developed from the danzón-mambo.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The first recordings were released in 1953 on the Panart label.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The basic footwork pattern is found in Afro-Cuban Santería dances.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "By 1955, the dance had become popular internationally.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 0,
+  "otherwise": 1,
+  "part": 2,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://pt.wikipedia.org/wiki/Chá-chá-chá_(dança)",
+   "quote": "O chá-chá-chá foi introduzido em Cuba pelo compositor e violinista Enrique Jorrín, em 1953.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://pt.wikipedia.org/wiki/Chá-chá-chá_(dança)",
+   "quote": "Sua música “La Engañadora”, de 1951, é considerada o primeiro cha-cha-chá.",
+   "why": "no"
+  },
+  {
+   "statement": 3,
+   "source": "https://de.wikipedia.org/wiki/Cha-Cha-Cha",
+   "quote": "1953 nahm die Orquesta América Jorríns Hits La Engañadora und Silver Star auf. Der neue Rhythmus kam beim Publikum sehr gut an und inspirierte die Tänzer zu einem Tanzschritt",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 3,
+  "hal": 0,
+  "eric": 0
+ }
+}

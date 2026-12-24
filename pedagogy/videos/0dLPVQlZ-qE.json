@@ -126,5 +126,49 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-24T18:49:27Z",
+  "window": {
+   "start_s": 10,
+   "end_s": 490,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8 / open-close",
+    "steps": [
+     {
+      "t": "0:36",
+      "name": "Basic step with foot tap",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "stepping and tapping feet alternately to the beat",
+      "body": "arms moving gracefully at waist level, bending knees"
+     },
+     {
+      "t": "2:23",
+      "name": "Step and touch",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "stepping side to side, touching feet together on counts",
+      "body": "arms swaying side to side with graceful wrist movements"
+     },
+     {
+      "t": "3:19",
+      "name": "Open-close foot pattern",
+      "counts": "",
+      "feet": "opening and closing feet repeatedly on the beat",
+      "body": "hands held near waist, gentle torso bounce"
+     }
+    ],
+    "pattern": "Basic step transitions to side-to-side stepping and open-close footwork, repeating in sequence.",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "one_reading"
  }
 }

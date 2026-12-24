@@ -257,14 +257,30 @@
    "withheld": "the sources do not describe the footwork: no version for older people or for children is derived",
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Traditional Dance and Music from Tanzania",
+    "url": "https://archive.org/details/dni.ncaa.ICCR-453-VHS",
+    "year": 1988,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Indian Council for Cultural Relations, Delhi ( ICCR ) Identifier 453 Title Traditional Dance and Music from Tanzania Alternative ICCR-453-VHS Medium Video Home System ExtentOriginal 01:45:23 Spatial FICCI Auditorium Temporal Cultural Programme Created 28.10.1988 Rights Indian C",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-23T17:12:11Z",
   "qc_score": 9.7
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 8,
   "of": 15,
   "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
    {
     "key": "posture",
     "label": "posture"
@@ -274,161 +290,24 @@
     "label": "arms and hands"
    },
    {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
-  "via": {
-   "footwork_counts": "lesson",
-   "rhythm": "lesson",
-   "lesson_plan": "lesson",
-   "study_video": "lesson"
-  },
   "ritual_context": true
  },
- "lessons": [
-  {
-   "youtube_id": "p-84m_Fv1gQ",
-   "url": "https://www.youtube.com/watch?v=p-84m_Fv1gQ",
-   "title": "Zimbabwean Traditional dance Tutorial (Mbakumba 01 - Basic Introduction)",
-   "channel": "Ndomupeishe Chipendo ",
-   "analysed_on": "2026-11-28",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "1-2 / 1-2-3 / gi-ta-ta gi-ta",
-   "parts": [
-    {
-     "t": "0:02",
-     "seconds": 2,
-     "segment": "intro",
-     "note": "Welcome greeting and introduction to the Mbakumba dance style."
-    },
-    {
-     "t": "1:22",
-     "seconds": 82,
-     "segment": "context",
-     "note": "Explanation of lesson breakdown into four weekly sections and dedication."
-    },
-    {
-     "t": "1:50",
-     "seconds": 110,
-     "segment": "breakdown",
-     "note": "Demonstration of Week 1 rhythmic clapping."
-    },
-    {
-     "t": "2:04",
-     "seconds": 124,
-     "segment": "breakdown",
-     "note": "Detailed breakdown of Jeketera steps with on-screen count prompts."
-    },
-    {
-     "t": "3:14",
-     "seconds": 194,
-     "segment": "layering",
-     "note": "Combining rhythm, clapping, and footwork."
-    },
-    {
-     "t": "3:46",
-     "seconds": 226,
-     "segment": "breakdown",
-     "note": "Closing Jeketera with mujibha hopping."
-    },
-    {
-     "t": "4:34",
-     "seconds": 274,
-     "segment": "slow_practice",
-     "note": "Reviewing simple version, adding hop, and closing."
-    },
-    {
-     "t": "5:02",
-     "seconds": 302,
-     "segment": "music_practice",
-     "note": "Dancing Jeketera to music with clapping and footwork."
-    },
-    {
-     "t": "5:45",
-     "seconds": 345,
-     "segment": "recap",
-     "note": "Closing remarks, sign-off, and encouragement."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Jeketera Basic",
-     "counts": "1-2 (forward) 1-2-3 (back)",
-     "description": "Two steps forward starting with the left foot, followed by three steps back."
-    },
-    {
-     "name": "Jeketera with Hop",
-     "counts": "1-2 gi-ta-ta gi-ta",
-     "description": "Basic forward steps with rhythmic hopping patterns during the backward transition."
-    },
-    {
-     "name": "Mujibha Closing",
-     "counts": "1-2 mujibha",
-     "description": "Closing step featuring hopping backwards and arm movements."
-    }
-   ],
-   "cues": [
-    "One, two, three",
-    "Gi-ta-ta gi-ta",
-    "Mujibha",
-    "One, two"
-   ],
-   "teacher_style": "The instructor uses an encouraging, structured approach, breaking down steps into component parts with distinct verbal counts and on-screen text aids. She combines clapping rhythms with footwork demonstrations, progressing from simple versions to variations with hops.",
-   "distinctive_method": "Integrating traditional song lyrics and rhythmic vocal prompts (Gi-Ta-Ta) directly into the instructional counting method.",
-   "what_works": [
-    "On-screen text guides displaying counts and step names",
-    "Clear progression from simple steps to adding hops and music"
-   ],
-   "what_hinders": [
-    "Camera angle remains static from the front without rear-view demonstration"
-   ],
-   "evidence": [
-    {
-     "start_s": 2,
-     "end_s": 20,
-     "topic": "teaching",
-     "observation": "Teacher speaks directly to camera introducing the dance topic with hand gestures.",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "footwork",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 204,
-     "end_s": 227,
-     "topic": "movement",
-     "observation": "Teacher demonstrates stepping forward and back with corresponding on-screen text overlays for counts.",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "exact weight transfer mechanics",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 236,
-     "end_s": 257,
-     "topic": "movement",
-     "observation": "Teacher performs hopping step variations while vocalizing rhythmic syllables.",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "floor impact force",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 348,
-     "end_s": 365,
-     "topic": "movement",
-     "observation": "Teacher demonstrates closing mujibha movement with arms raised and hopping backwards.",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "exact balance control",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -438,6 +317,6 @@
   "polished": false,
   "file": "episodes/ngoma-tanzania.json"
  },
- "fingerprint": "7faa3f480d9a22d1",
- "updated": "2026-12-23"
+ "fingerprint": "3826dd691273fe34",
+ "updated": "2026-12-24"
 }

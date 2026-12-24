@@ -385,7 +385,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -393,16 +393,65 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "I8k_I_MMIeg",
+   "url": "https://www.youtube.com/watch?v=I8k_I_MMIeg",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "spacious indoor exhibition hall with white flooring and black ceiling",
+    "dancers": "group of men in traditional attire, later joined by children",
+    "formation_and_space": "two parallel lines facing each other, later forming circles around drummers",
+    "posture": "upright torso, slight knee bending",
+    "footwork": "stepping side to side and marching on the spot, exact weight shifts partially obscured by long garments",
+    "arms_and_hands": "holding long thin sticks or canes vertically or horizontally, some clapping or resting at sides",
+    "hips_and_torso": "upright and mostly still with gentle swaying",
+    "partnering": "none",
+    "levels_jumps_turns": "some crouching and kneeling down around the drummers",
+    "costume_and_props": "white thobes and head coverings (ghutrah/shemagh and agal), holding wooden sticks",
+    "cannot_infer": "exact footwork details due to long garments covering feet",
+    "music_heard": {
+     "instruments": [
+      "drums"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 8,
+      "what": "Two long lines of men facing each other holding sticks and swaying slightly to the rhythm"
+     },
+     {
+      "start_s": 139,
+      "end_s": 147,
+      "what": "Dancers kneeling in a circle around the drummers while continuing to sway and sing"
+     },
+     {
+      "start_s": 245,
+      "end_s": 255,
+      "what": "Young boy dancing energetically in the center space between the lines with a stick"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -412,6 +461,6 @@
   "polished": false,
   "file": "episodes/ayyala-uae-oman.json"
  },
- "fingerprint": "9d51d26d1f2c41d1",
- "updated": "2026-12-23"
+ "fingerprint": "59606ac7fabdb76c",
+ "updated": "2026-12-24"
 }

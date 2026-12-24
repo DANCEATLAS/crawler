@@ -37,14 +37,35 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Maculel%C3%AA_(stick_dance)",
   "wikidata_qid": "Q476719",
   "unesco": false,
-  "hero_video_youtube_id": "3ea5lVezHjo",
+  "hero_video_youtube_id": "DAqz7Ui6kr8",
   "video_stack": [
    {
-    "youtube_id": "3ea5lVezHjo",
+    "youtube_id": "DAqz7Ui6kr8",
     "role": "hero",
-    "title": "5 Minute Basic Brazilian Dance | Maculele | Brazilian Warrior Workout",
-    "channel": "Hip Shake Fitness",
+    "title": "#maculele #capoeirasantamarta #professorsil #apegadanaopara #capoeiraabada #abadacapoeira",
+    "channel": "Mestre Sil",
     "hd": true
+   },
+   {
+    "youtube_id": "Hvs2Tf_aH1o",
+    "role": "rendition",
+    "title": "Maculelê - Espetáculo Ayeye (Nova Era)",
+    "channel": "Um Quê de Negritude",
+    "hd": true
+   },
+   {
+    "youtube_id": "F9UhzFEkYwE",
+    "role": "rendition",
+    "title": "MACULELÊ",
+    "channel": "Borrachinha - Capoeira",
+    "hd": true
+   },
+   {
+    "youtube_id": "Qo6nOt4Mkm0",
+    "role": "rendition",
+    "title": "Maculelê com Contramestre Vaguinho da Escola Piracicabana de Capoeira Angola.",
+    "channel": "Escola Piracicabana de Capoeira Angola - EPCA",
+    "hd": false
    }
   ],
   "tier": "content_ready",
@@ -85,11 +106,13 @@
   "movie_ready": true,
   "tradition_status": "living",
   "read_open": true,
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-23T18:07:10Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-24T18:25:28Z",
+   "soft_fail": [
+    "not_vertical"
+   ]
   },
   "tutorials": [
    {
@@ -337,28 +360,71 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
    {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
   ]
  },
+ "performances": [
+  {
+   "youtube_id": "DAqz7Ui6kr8",
+   "url": "https://www.youtube.com/watch?v=DAqz7Ui6kr8",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "Outdoor public stone-paved square in Brazil during a daylight event with drums and singing.",
+    "dancers": "Group of mixed adult men and women, with some musicians playing drums and others holding sticks in a circle.",
+    "formation_and_space": "Circular formation with musicians on one side and dancers taking turns in pairs in the center.",
+    "posture": "Athletic and upright with slightly bent knees and wide stance during strikes.",
+    "footwork": "Stepping, side-to-side weight shifts, and leaps matching the musical rhythm.",
+    "arms_and_hands": "Holding wooden sticks/machetes, striking them together rhythmically in pairs.",
+    "hips_and_torso": "Dynamic bending, turning, and occasional ducking/dodging movements.",
+    "partnering": "Paired interaction striking sticks together with responsive movement.",
+    "levels_jumps_turns": "Low squats, spinning turns, and occasional jumps.",
+    "costume_and_props": "Matching white trousers and t-shirts, wielding wooden sticks/machete props.",
+    "cannot_infer": "Exact foot placement and precise weight shifts due to camera movement and wide shots.",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "percussion",
+      "berimbau"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 5,
+      "end_s": 10,
+      "what": "Dancers in the center striking their sticks together in rhythm while spinning and dodging."
+     },
+     {
+      "start_s": 15,
+      "end_s": 22,
+      "what": "Pair of dancers exchanging fast rhythmic stick strikes with turns and low squats."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/maculele-dance.json"
  },
- "fingerprint": "076e60759d731a09",
- "updated": "2026-12-23"
+ "fingerprint": "89573a230d5bfae8",
+ "updated": "2026-12-24"
 }

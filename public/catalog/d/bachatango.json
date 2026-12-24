@@ -2,21 +2,23 @@
  "contract": "da_dance_v1",
  "slug": "bachatango",
  "name": "Bachatango",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
-  "AR"
+  "IT"
  ],
  "card": {
   "slug": "bachatango",
   "name": "Bachatango",
-  "country": "Argentina",
-  "country_code": "AR",
-  "region": "South America",
+  "country": "Italy",
+  "country_code": "IT",
+  "flag_emoji": "🇮🇹",
+  "region": "Europe",
+  "family": "latin-caribbean",
   "era": "Late 20th / early 21st century (c. early-mid 2000s)",
-  "tagline": "Fusion of Dominican bachata with Argentine tango moves.",
-  "profile": "Bachatango is a fusion style combining the four-step Dominican bachata with Argentine tango elements - kicks, dips, turns, ganchos, leg wraps, and long pauses - characterized by sensual hip movements; partners hold a closed position with inner-thigh contact (English Wikipedia). It originated among dance instructors in Turin, Italy, was once popular in foreign ballrooms, and is now rare on social floors.",
-  "insight": "Bachatango exemplifies the early-2000s 'Bachata Fusion' trend in which dancers blended bachata with tango, salsa, and zouk; it is essentially unknown in the Dominican Republic, bachata's homeland (English Wikipedia).",
+  "tagline": "Fusion of four-step Dominican bachata with Argentine tango moves.",
+  "profile": "Bachatango is a fusion style combining the four-step Dominican bachata with Argentine tango elements, including elaborated kicks, dips, turns, ganchos, leg wraps, and long pauses. The dance is characterized by sensual hip and body movements, with partners holding each other in a closed position. It originated around 2006 in Turin, Italy, created by dance instructors who enriched bachata technique with tango figures. While once popular in European Latin dance courses and shows, its popularity declined in Italy following the rise of kizomba.",
+  "insight": "Born in Turin in 2006, Bachatango merges the four-step bachata tap with tango ganchos, though it faded in Italy after 2012 as kizomba arrived.",
   "aliases": [
    "Bachata-tango",
    "Bachata fusion (tango variant)",
@@ -30,7 +32,10 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Bachatango",
-   "https://en.wikipedia.org/wiki/Bachata_(dance)"
+   "https://en.wikipedia.org/wiki/Bachata_(dance)",
+   "https://www.wikidata.org/wiki/Q927352",
+   "https://fr.wikipedia.org/wiki/Bachatango",
+   "https://it.wikipedia.org/wiki/Bachatango"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bachatango",
   "wikidata_qid": "Q927352",
@@ -68,7 +73,7 @@
   ],
   "lat": -34.61,
   "lng": -58.38,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_albums": [
    {
@@ -78,6 +83,23 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "country_before_research": "Argentina",
+  "region_before_research": "South America",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-24T18:04:37Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Bachatango is a dance style that emerged from the fusion of traditional bachata and Argentine tango movements. The dance is characterized by sensual hip and body movements, with partners holding each other in a closed position where the female's inside right thigh is in contact with the inside of the male's right thigh, while using the hand placements of typical Latin style dances. The technique involves alternating between erotic bachata figures like hip movements, shoulder rolls, body waves, and close embraces, and emblematic tango figures such as ganchos, jetés, leg crosses, and abrupt rhythm changes. The step count follows a pattern of 1-3, pause, 5-7, pause, though some instructors advocate for continuous counting during tango figures while others recommend dropping the count altogether.\n\nThe origins of Bachatango trace back to around 2006 in Turin, Italy, where experienced bachata dancers sought to evolve their technique by incorporating tango figures. Conceived through the creativity of Italian dance instructors, the style gained significant success in Italy and across Europe, being taught in Latin dance courses and showcased through DVDs and free video clips. However, its trajectory in Italy proved transient; by 2015, Bachatango tracks had largely disappeared from club playlists, overtaken starting around 2012 by the growing popularity of kizomba.\n\nMusically, Bachatango lacks a dedicated foundational genre and is instead danced to tracks of bachata, modern techno-tango, or custom compositions produced by Italian DJs and musical show troupes. Both bachata and tango share historical roots tracing back to the Latin American bolero of the late 19th and early 20th centuries, sharing common emotional themes of passion, nostalgia, and heartbreak. While traditional bachata relies heavily on requinto guitars (tres and segunda) with reverb and echo effects alongside a distinct percussion tap on the 4th and 8th beats, Bachatango music often subdues the guitars in favor of violins, piano, accordion, and electronic or classical drum beats replacing the traditional percussion mark.\n\nThe fundamental structure of the dance remains rooted in bachata, utilizing three steps and a tap—a step without weight where only the ball of the foot touches the floor—accompanied by a characteristic pelvic movement known as MCB. Simple bachata turns and figures like the cabral and catalina are integrated. Rather than imposing rigid tango figures onto bachata rhythm in a static manner, Bachatango resolves and modifies bachata figures with tango technical elements such as sentadas, voleos, and caschés, maintaining a dynamic, harmonious, and vital movement quality.",
+  "album_candidates": [
+   {
+    "title": "I've seen that face before",
+    "artist": "Grace Jones",
+    "source": "https://it.wikipedia.org/wiki/Bachatango",
+    "verified": false
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "historical",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -97,6 +119,231 @@
    "bachata",
    "argentine-tango"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Le Bachatango est une danse née en 2006, à Turin, en Italie, lorsque des danseurs confirmés de bachata ont voulu faire évoluer leur technique en l'enrichissant de figures de tango. En Italie, où les maîtres de ballo ont eu le coup de génie de mélanger ces styles, le genre a connu un succès notable avant de céder du terrain à partir de 2012 face à l'arrivée de la kizomba.",
+   "how_it_is_danced": "La structure de base reste celle de la bachata : 3 passes et un TAP avec un mouvement caractéristique du bacino (MCB), combiné avec des figures de tango telles que des croisés de jambes (gancho), des jetés, des sentadas et des voleos. Le compte des pas alterne des temps marqués par une pause, soit 1-3, pause, 5-7, pause, bien que certains professeurs préconisent de cesser le comptage durant les figures de tango.",
+   "music_and_instruments": "À défaut d'avoir un courant musical dédié, le bachatango se danse sur des airs de bachata ou sur certains airs de tango moderne, avec des compositions créées par des DJs italiens. Contrairement à la bachata traditionnelle où les guitares et les percussions marquent un 'TOC' distinctif sur les 4e et 8e temps, la bachatango met en avant les violons, le piano, la fisarmonica et des batteries classiques ou électroniques.",
+   "costume_and_setting": "Le bachatango est enseigné dans les cours de danse latine et pratiqué dans les discothèques et salles de danse aux côtés d'autres genres latino-américains et de la kizomba, en Europe et notamment en Italie.",
+   "occasions_and_meaning": "Les deux genres partagent des thèmes de Tardo-Romanticismo évoquant la passion, la nostalgie, l'amour abandonné ou irréalisable, issus du Bolero latino-américain des Caraïbes. Le mélange de ces deux styles donne lieu à une danse à la fois sexy et forte d'une énergie positive qui possède sa propre identité.",
+   "notable_figures": "Fabio Tagliapietra and Matilde Patti, Maestri di Ballo from the Associazione Nazionale Maestri di Ballo, authored analytical articles regarding the future of BachaTango.",
+   "regional_variants": "Originating in Italy and spreading through European Latin dance courses, the dance saw variations driven by individual instructors bringing their personal touch to the evolving technique.",
+   "lineage": "Derived from the fusion of Dominican bachata and Argentine tango, sharing historical roots in the Latin American bolero."
+  },
+  "teaching": {
+   "basic_steps": [
+    "{'movement': 'Three steps in bachata rhythm followed by a tap with a pelvic movement (MCB)'}",
+    "{'movement': 'Execution of tango-influenced elements like ganchos, jetés, or leg wraps to conclude or modify figures'}"
+   ],
+   "rhythm": "4/4 time with a count of 1-3, pause, 5-7, pause",
+   "formation": "Closed position partner dance",
+   "level_notes": "Technique is in evolution with instructors bringing personal touches; counts may be suspended during tango figures"
+  },
+  "claims": [
+   {
+    "text": "Bachatango is a style of dance that fuses the four-step Dominican bachata with Argentine tango moves, including elaborated kicks, dips, turns, ganchos, leg wraps and long pauses.",
+    "source": "https://en.wikipedia.org/wiki/Bachatango"
+   },
+   {
+    "text": "Partners hold each other in a closed position where the female's inside right thigh is in contact with the inside of the male's right thigh.",
+    "source": "https://en.wikipedia.org/wiki/Bachatango"
+   },
+   {
+    "text": "Le Bachatango est une danse née en 2006, à Turin, en Italie.",
+    "source": "https://fr.wikipedia.org/wiki/Bachatango"
+   },
+   {
+    "text": "Le compte des pas est le suivant : 1-3, pause, 5-7, pause.",
+    "source": "https://fr.wikipedia.org/wiki/Bachatango"
+   },
+   {
+    "text": "À défaut d'avoir un courant musical dédié, le bachatango se danse sur des airs de bachata ou sur certains airs de tango moderne.",
+    "source": "https://fr.wikipedia.org/wiki/Bachatango"
+   },
+   {
+    "text": "Divenne famoso nel 2005 circa, grazie alla scelta di DJ che iniziano ad inserire all'interno della loro scaletta di Bachata alcuni brani musicali che denotano particolari sonorità 'tanghere'.",
+    "source": "https://it.wikipedia.org/wiki/Bachatango"
+   },
+   {
+    "text": "In Italia, dove nel 2015 non è praticamente più possibile ascoltare brani di BachaTango, soprattutto da quando, a partire dal 2012, si è affacciata la kizomba.",
+    "source": "https://it.wikipedia.org/wiki/Bachatango"
+   },
+   {
+    "text": "La struttura di base rimane quella della bachata : 3 passi ed un TAP (passo senza peso con sola punta del piede appoggiata).",
+    "source": "https://it.wikipedia.org/wiki/Bachatango"
+   }
+  ],
+  "citation": {
+   "claims": 8,
+   "supported": 8,
+   "rate": 1.0
+  },
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "4/4",
+   "rhythm_pattern": "Traditional bachata 4/4 meter with percussion emphasizing the 4th and 8th beats, or techno-modern tango rhythms replacing traditional percussive marks",
+   "instruments": [
+    "guitars (tres and segunda)",
+    "violins",
+    "piano",
+    "accordion",
+    "classical or electronic drums"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "sexy",
+    "passionate",
+    "nostalgic",
+    "dramatic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "I've Seen That Face Before (Libertango)",
+     "artist": "Grace Jones"
+    }
+   ],
+   "sound_description": "A blend of standard bachata guitar textures and electronic or classical tango instrumentation, featuring prominent violins, piano, and accordion over a 4/4 beat."
+  },
+  "movement_profile": {
+   "posture": "Closed position where the female's inside right thigh is in contact with the inside of the male's right thigh",
+   "footwork": "Three steps and a tap (step without weight with sole point of foot touching), interspersed with tango leg crosses, ganchos, and jetés",
+   "arms_and_hands": "Hand placements of typical Latin style dances",
+   "hips_and_torso": "Sensual hip movements (MCB - movimento caratteristico del bacino), shoulder rolls, and body waves",
+   "formation_and_space": "Closed partner hold",
+   "partnering": "Close body contact with inner-thigh alignment and dynamic transitions into dips, turns, and long pauses",
+   "tempo_feel": "Dynamic and alternating between smooth sensual movements and abrupt rhythm changes",
+   "signature_moves": [
+    {
+     "name": "Gancho",
+     "description": "Leg hook wrap incorporating tango technique into the bachata framework"
+    },
+    {
+     "name": "Cabral",
+     "description": "Basic bachata figure executed within the fusion style"
+    },
+    {
+     "name": "Catalina",
+     "description": "Basic turning and partnering figure adapted from bachata"
+    },
+    {
+     "name": "Sentada",
+     "description": "Tango-derived sitting or lowered posture movement"
+    },
+    {
+     "name": "Voleo",
+     "description": "A sweeping or flinging action of the leg derived from tango"
+    }
+   ],
+   "levels_and_jumps": "Includes elaborated kicks, jetés, and dips, with fluid floor levels",
+   "difficulty": "intermediate",
+   "what_to_avoid": "avoid executing tango figures rigidly on top of bachata timing without dynamic adaptation"
+  },
+  "episode_brief": {
+   "title_hook": "When Turin Dancers Remixed the Caribbean",
+   "logline": "Discover how Italian dance instructors fused Dominican bachata with Argentine tango to create Bachatango.",
+   "beats": [
+    "{'scene': 'Introduction in a Turin dance studio where instructors experiment with blending Latin and tango steps.'}",
+    "{'scene': 'Breakdown of the foundational 4-step bachata rhythm with the pelvic tap (MCB).'}",
+    "{'scene': 'Exploration of the closed embrace and inner-thigh contact shared between partners.'}",
+    "{'scene': 'Integration of tango-specific ornaments like ganchos, voleos, and sudden pauses.'}",
+    "{'scene': 'Musical transition from traditional requinto guitars to modern techno-tango arrangements.'}"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the 4-step bachata timing and basic closed embrace posture",
+     "drills": [
+      "Count 1-3, tap, 5-7, tap with weight transfers",
+      "Practice closed hold with inner-thigh alignment"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Incorporate upper body waves and basic turns",
+     "drills": [
+      "Shoulder rolls and hip movements on the tap",
+      "Execute cabral and catalina figures smoothly"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Integrate tango ornaments without breaking the flow",
+     "drills": [
+      "Transition cleanly into a gancho during the pause counts",
+      "Perform dynamic speed changes and long pauses"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Close embrace with thigh contact",
+    "Sharp leg ganchos interrupting fluid hip motion",
+    "DJs mixing techno-tango tracks in European dance floors"
+   ],
+   "instructor_persona": "A precise European Latin dance instructor experienced in both traditional bachata aesthetics and tango technique.",
+   "music_cue": "A transition from a heavy-guitar bachata track into a Gotan Project style techno-tango."
+  },
+  "connections": [
+   {
+    "name": "Bachata",
+    "relation": "parent",
+    "note": "Provides the foundational four-step structure, basic figures, and partner hold."
+   },
+   {
+    "name": "Argentine tango",
+    "relation": "parent",
+    "note": "Contributes technical figures including ganchos, leg wraps, kicks, and dramatic pauses."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "historical",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform upper-body shoulder rolls and arm styling from a seated chair position while maintaining the 4/4 rhythm count.",
+    "standing_version": "Execute modified weight shifts and basic step-taps holding onto a stable barre or partner support without inner-thigh pressure.",
+    "tempo_and_range": "Reduced tempo and eliminated high leg extensions, kicks, and dips.",
+    "counts": "1-3, pause, 5-7, pause counted at a slower, even pace.",
+    "avoid": [
+     "balance",
+     "knees",
+     "spine",
+     "jumps"
+    ]
+   },
+   "children": {
+    "game_version": "A rhythm-copying game where children match three steps and a freeze pose on the tap count.",
+    "duration_minutes": "5",
+    "counts": "1-3, freeze, 5-7, freeze",
+    "avoid": [
+     "closed partner embrace with thigh contact",
+     "complex tango ganchos and dips"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-24T18:04:37Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -247,6 +494,15 @@
    }
   }
  ],
- "fingerprint": "6f75d3e5f72882f1",
- "updated": "2026-12-22"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/bachatango.json"
+ },
+ "fingerprint": "4f67c6ddcc7d957d",
+ "updated": "2026-12-24"
 }

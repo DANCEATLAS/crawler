@@ -1,0 +1,70 @@
+{
+ "youtube_id": "I8k_I_MMIeg",
+ "slug": "ayyala-uae-oman",
+ "dance": "Al-Ayyala",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T18:58:51Z",
+ "url": "https://www.youtube.com/watch?v=I8k_I_MMIeg",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "spacious indoor exhibition hall with white flooring and black ceiling",
+  "dancers": "group of men in traditional attire, later joined by children",
+  "formation_and_space": "two parallel lines facing each other, later forming circles around drummers",
+  "posture": "upright torso, slight knee bending",
+  "footwork": "stepping side to side and marching on the spot, exact weight shifts partially obscured by long garments",
+  "arms_and_hands": "holding long thin sticks or canes vertically or horizontally, some clapping or resting at sides",
+  "hips_and_torso": "upright and mostly still with gentle swaying",
+  "partnering": "none",
+  "levels_jumps_turns": "some crouching and kneeling down around the drummers",
+  "costume_and_props": "white thobes and head coverings (ghutrah/shemagh and agal), holding wooden sticks",
+  "cannot_infer": "exact footwork details due to long garments covering feet",
+  "music_heard": {
+   "instruments": [
+    "drums"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 8,
+    "what": "Two long lines of men facing each other holding sticks and swaying slightly to the rhythm"
+   },
+   {
+    "start_s": 139,
+    "end_s": 147,
+    "what": "Dancers kneeling in a circle around the drummers while continuing to sway and sing"
+   },
+   {
+    "start_s": 245,
+    "end_s": 255,
+    "what": "Young boy dancing energetically in the center space between the lines with a stick"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:09:16Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Emirati Al-Ayyala dance performance",
+    "why": "The video depicts the characteristic two-line formation, stick-wielding, and rhythmic swaying typical of the traditional Emirati martial dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

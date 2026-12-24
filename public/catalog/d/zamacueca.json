@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "zamacueca",
  "name": "Zamacueca",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PE"
@@ -335,19 +335,166 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
-   }
-  ]
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "2e-faja40ys",
+   "url": "https://www.youtube.com/watch?v=2e-faja40ys",
+   "title": "Tutorial de Zamacueca",
+   "channel": "Cultura PUCP",
+   "analysed_on": "2026-12-24",
+   "level": "beginner",
+   "language": "es",
+   "counting_scheme": "1-2-3 / 1-2-3-4",
+   "parts": [
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the tutorial series on Zamacueca."
+    },
+    {
+     "t": "0:51",
+     "seconds": 51,
+     "segment": "breakdown",
+     "note": "Explanation of the music and cajón rhythm for Zamacueca versus festejo."
+    },
+    {
+     "t": "1:26",
+     "seconds": 86,
+     "segment": "breakdown",
+     "note": "Breakdown of the basic step of Zamacueca."
+    },
+    {
+     "t": "2:30",
+     "seconds": 150,
+     "segment": "slow_practice",
+     "note": "Practicing the basic step with counting and guidance on right foot landing."
+    },
+    {
+     "t": "3:01",
+     "seconds": 181,
+     "segment": "breakdown",
+     "note": "Explanation of hip movements in relation to the compás."
+    },
+    {
+     "t": "4:16",
+     "seconds": 256,
+     "segment": "slow_practice",
+     "note": "Practicing hip movements with the basic step counting."
+    },
+    {
+     "t": "4:54",
+     "seconds": 294,
+     "segment": "layering",
+     "note": "Detailing knee flexion and posture for Afro-Peruvian dances."
+    },
+    {
+     "t": "6:09",
+     "seconds": 369,
+     "segment": "slow_practice",
+     "note": "Practicing the basic step with knee flexion."
+    },
+    {
+     "t": "6:40",
+     "seconds": 400,
+     "segment": "breakdown",
+     "note": "Explanation and demonstration of holding and using handkerchiefs."
+    },
+    {
+     "t": "7:42",
+     "seconds": 462,
+     "segment": "breakdown",
+     "note": "Explanation that handkerchief movement comes from the wrists, not the arms."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso básico de Zamacueca",
+     "counts": "1-2-3-4",
+     "description": "Marching step where acute beats coincide with the right foot hitting the floor."
+    },
+    {
+     "name": "Movimiento de caderas",
+     "counts": "1-2-3",
+     "description": "Three hip movements per step count, maintaining continuous motion while feet move."
+    },
+    {
+     "name": "Flexión de rodillas",
+     "counts": "1-2-3-4",
+     "description": "Knee flexion reaching near 90 degrees to allow hip freedom and proper Afro-Peruvian posture."
+    }
+   ],
+   "cues": [
+    "Agudo",
+    "Derecho en el agudo",
+    "Un dos tres"
+   ],
+   "images": [
+    "Como si fuera una marcha"
+   ],
+   "common_mistakes": [
+    "Not aligning sharp cajón beats with the right foot",
+    "Thinking only women move their hips",
+    "Treating handkerchief movement as an arm movement instead of wrist movement"
+   ],
+   "safety": [
+    "Mantener la espalda recta y relajada",
+    "Pecho abierto",
+    "Flexión de rodillas"
+   ],
+   "teacher_style": "Olga Gallardo teaches with a structured, methodical approach, breaking down Afro-Peruvian dance technique into components like music, basic steps, hip movement, knee flexion, and handkerchief usage. She demonstrates clearly from the front and side while explaining the rhythm and body mechanics verbally.",
+   "distinctive_method": "Isolating the upper body hip movement count (three accents per step) against a four-count musical compás before integrating them.",
+   "what_works": [
+    "Clear step-by-step division into music, footwork, hips, posture, and props",
+    "Repetitive verbal counting accompanying the demonstrations",
+    "Side-view angle used to clearly show posture and knee flexion"
+   ],
+   "what_hinders": [
+    "Temporary lack of traditional handkerchief props initially required improvising smaller substitutes"
+   ],
+   "evidence": [
+    {
+     "start_s": 51,
+     "end_s": 75,
+     "topic": "teaching",
+     "observation": "Teacher sits straddling a cajón, demonstrating rhythmic patterns with her hands.",
+     "viewpoint": "front",
+     "cannot_infer": "exact acoustic dynamics from visual alone",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 145,
+     "end_s": 160,
+     "topic": "movement",
+     "observation": "Teacher demonstrates marching in place, lifting knees while keeping an upright posture.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight transfer details through sneakers",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 410,
+     "end_s": 420,
+     "topic": "movement",
+     "observation": "Teacher continues marching in place while executing subtle hip rotations.",
+     "viewpoint": "front",
+     "cannot_infer": "tension in the lower back muscles",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "LDa-nufsQaM",
@@ -408,6 +555,6 @@
   "polished": false,
   "file": "episodes/zamacueca.json"
  },
- "fingerprint": "26e293a5cbb40a81",
- "updated": "2026-12-23"
+ "fingerprint": "70ee074641746e66",
+ "updated": "2026-12-24"
 }

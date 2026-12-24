@@ -1,13 +1,114 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex French terminology",
+          "Over-arching the back",
+          "Long durations of high-tension posture"
+        ],
+        "counts": "Simple 1-2, 1-2 marching counts.",
+        "duration_minutes": "15",
+        "game_version": "The 'Matador and the Bull' game: one child is the matador (dancing), one is the cape, and they must freeze when the 'highlight' music plays."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Sharp stamps (knees)",
+          "Deep back arches (spine)",
+          "Rapid pivots"
+        ],
+        "counts": "Standard 1-2 march counts.",
+        "seated_version": "Perform the march steps with the feet while seated; use the arms to mimic the 'cape' movements and the 'matador' posture.",
+        "standing_version": "Reduce the tempo; focus on the walking steps without the high-impact stamps (appell).",
+        "tempo_and_range": "Slow the music to 90-100 BPM; limit the travel across the floor."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Leader's arms are rounded and firm, held as if holding a cape; follower's arms are expressive, often mimicking flamenco styles.",
+      "difficulty": "intermediate",
+      "footwork": "Heel leads for forward marches; steps are sharp and precise. Stamping (appell) is used to signal changes.",
+      "formation_and_space": "Progressive; travels counter-clockwise around the dance floor.",
+      "hips_and_torso": "No Cuban hip motion; the torso remains a solid, powerful unit to maintain the martial look.",
+      "levels_and_jumps": "Mostly grounded; jumps are generally avoided to maintain the dignity of the matador.",
+      "partnering": "Closed position with a slight leftward offset; the leader directs the follower's path like a matador guiding a cape.",
+      "posture": "Extremely upright; chest expanded, shoulders down and back, pelvis slightly forward but weight centered behind the hips.",
+      "signature_moves": [
+        {
+          "description": "A sharp stamp of the foot on the floor to initiate a figure or change direction.",
+          "name": "Appell"
+        },
+        {
+          "description": "The leader remains relatively stationary while the follower circles them, mimicking the movement of a bullfighter's cloth.",
+          "name": "The Cape"
+        },
+        {
+          "description": "Static, dramatic poses held during specific musical crescendos.",
+          "name": "Highlights"
+        }
+      ],
+      "tempo_feel": "Staccato and urgent; every step is a deliberate march.",
+      "what_to_avoid": "Avoid soft or bouncy knees; avoid Cuban hip motion; do not lose the 'arched' back posture."
+    },
+    "music_profile": {
+      "instruments": [
+        "Trumpet",
+        "Trombone",
+        "Snare drum",
+        "Cymbals",
+        "Castanets",
+        "Clarinet"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "Martial",
+        "Dramatic",
+        "Proud",
+        "Tense",
+        "Triumphant"
+      ],
+      "musical_form": "Binary form (A-B) with a trio section and specific 'highlights' or breaks.",
+      "reference_recordings": [
+        {
+          "artist": "Pascual Marquina Narro",
+          "title": "España cañí"
+        },
+        {
+          "artist": "Manuel Penella",
+          "title": "El Gato Montés"
+        },
+        {
+          "artist": "Gustavo Pascual Falcó",
+          "title": "Paquito el Chocolatero"
+        }
+      ],
+      "rhythm_pattern": "Constant duple pulse with sharp accents on the first beat of each measure.",
+      "sound_description": "A driving, brass-heavy march with a sharp snare pulse. It is instantly recognizable by its dramatic fanfares and sudden silences (breaks) that demand a physical response.",
+      "tempo_bpm": "120",
+      "vocal_style": "Often instrumental; popular versions feature bold, operatic, or patriotic vocals."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Appell (a sharp stamp of the foot to initiate movement)",
+        "Sur Place (marking time on the spot)",
+        "Chassés (side steps with feet closing together)",
+        "Promenade (moving forward in an open position)",
+        "The Cape (the follower circles the leader like a muleta)",
+        "Huit (an eight-count figure involving a series of turns and steps)"
+      ],
+      "formation": "Progressive partner dance in closed position.",
+      "level_notes": "Beginners focus on the march and basic chassés; advanced dancers must master musical phrasing and 'highlights'.",
+      "rhythm": "Binary 2/4 time; one step per beat."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "1a4694de6b0fedba5ab445c9233c2457e2fe46859f3cdbab5e76d0044a68eb86",
+  "fingerprint": "decf8d70475e70ce78fde25fbda373ead37bb42a23029260d488dc25a85006c1",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +116,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific footwork patterns for the 'pasodoble festero' used in Valencian street parades? Evidence needed: https://es.wikipedia.org/wiki/Pasodoble"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +132,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do the 'highlights' in non-standard pasodoble music (e.g., Mexican or Puerto Rican) differ from the 'España cañí' structure? Evidence needed: https://en.wikipedia.org/wiki/Pasodoble"
     ]
   },
   "id": "atlas:paso-doble",
@@ -44,8 +144,27 @@
   ],
   "music_options": [],
   "name": "Paso Doble",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "f6e63a4e099bd85f",
+      "next_evidence": "https://en.wikipedia.org/wiki/Pasodoble",
+      "question": "How do the 'highlights' in non-standard pasodoble music (e.g., Mexican or Puerto Rican) differ from the 'España cañí' structure?",
+      "source": "https://en.wikipedia.org/wiki/Pasodoble",
+      "status": "candidate_unreviewed",
+      "why_needed": "Ballroom dancers are trained strictly on 'España cañí'; social or regional dancers need to know how to identify breaks in other music."
+    },
+    {
+      "domain": "research",
+      "id": "560838cd0f42c877",
+      "next_evidence": "https://es.wikipedia.org/wiki/Pasodoble",
+      "question": "What are the specific footwork patterns for the 'pasodoble festero' used in Valencian street parades?",
+      "source": "https://es.wikipedia.org/wiki/Pasodoble",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources focus on ballroom and general march, but the 'festero' style is a major living tradition with its own steps."
+    }
+  ],
+  "research_file": "research_results/paso-doble.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +176,11 @@
   "slug": "paso-doble",
   "sources": [
     "https://en.wikipedia.org/wiki/Pasodoble",
-    "Source: Pasodoble on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Pasodoble"
+    "https://www.wikidata.org/wiki/Q208341",
+    "https://es.wikipedia.org/wiki/Pasodoble",
+    "https://fr.wikipedia.org/wiki/Paso_doble",
+    "https://pt.wikipedia.org/wiki/Pasodoble",
+    "https://de.wikipedia.org/wiki/Paso_Doble"
   ],
   "state": "researching",
   "video_evidence": [

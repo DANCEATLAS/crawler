@@ -1,0 +1,65 @@
+{
+ "youtube_id": "_gQkWMekXeQ",
+ "slug": "toyi-toyi-south-africa",
+ "dance": "Toyi-toyi",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T19:05:32Z",
+ "url": "https://www.youtube.com/watch?v=_gQkWMekXeQ",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "indoor studio with white walls and wooden floor",
+  "dancers": "two men",
+  "formation_and_space": "side-by-side, facing the camera",
+  "posture": "upright torso, knees bent and bouncy",
+  "footwork": "rhythmic jogging in place, lifting knees high, alternating feet on the beat",
+  "arms_and_hands": "one arm extended forward, the other arm raised above the head with a clenched fist, moving in a stabbing motion",
+  "hips_and_torso": "torso remains relatively upright while the legs and arms are active",
+  "partnering": "none, except for a brief moment of facing each other",
+  "levels_jumps_turns": "bouncy jogging, occasional small jumps",
+  "costume_and_props": "casual clothing: hoodies, jeans, trousers, and a fedora hat",
+  "cannot_infer": "the video is a tutorial, so the movements are demonstrated slowly and in isolation, which may not reflect the full, continuous, and energetic nature of the toyi-toyi as performed in a real-world protest setting",
+  "music_heard": {
+   "instruments": [
+    "percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 139,
+    "end_s": 145,
+    "what": "rhythmic jogging in place with high knee lifts"
+   },
+   {
+    "start_s": 200,
+    "end_s": 205,
+    "what": "one arm extended forward, the other arm raised above the head with a clenched fist, moving in a stabbing motion"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:21:40Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A comedic or satirical tutorial demonstrating the toyi-toyi march.",
+    "why": "The video shows high-kneed foot-stomping and rhythmic arm movements with a clenched fist, matching the toyi-toyi protest march-dance despite its humorous title.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

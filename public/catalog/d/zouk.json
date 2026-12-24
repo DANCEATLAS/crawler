@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "zouk",
  "name": "Zouk",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "zouk-french-antilles",
  "countries": [
@@ -12,7 +12,10 @@
   "slug": "zouk",
   "name": "Zouk",
   "country": "Guadeloupe",
+  "country_code": "GP",
+  "flag_emoji": "🇬🇵",
   "region": "Caribbean",
+  "family": "african-diaspora",
   "era": "Late 20th century",
   "tagline": "Guadeloupe and Martinique, 1979 — Kassav' invented zouk by speeding up Caribbean rhythms with synthesizers.",
   "profile": "Zouk is a musical movement and dance pioneered by the French Antillean band Kassav' in the early 1980s. It was originally characterized by a fast tempo (120–145 bpm), a percussion-driven rhythm, and a loud horn section. Musicians from Martinique and Guadeloupe eventually added MIDI instrumentation to their compas style, which developed into a genre called zouk-love. Zouk-love is effectively the French Lesser Antilles' compas, and it gradually became indistinguishable from compas.",
@@ -21,7 +24,11 @@
    "زوک (سبک موسیقی)",
    "ズーク",
    "주크 (음악)",
-   "Зук"
+   "Зук",
+   "mizik zouk",
+   "zouk beton",
+   "zouk chire",
+   "zouk-love"
   ],
   "related": [
    "brazilian-zouk",
@@ -32,7 +39,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Zouk",
-   "Source: Zouk on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Zouk"
+   "Source: Zouk on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Zouk",
+   "https://www.wikidata.org/wiki/Q227045",
+   "https://es.wikipedia.org/wiki/Zouk",
+   "https://fr.wikipedia.org/wiki/Zouk",
+   "https://pt.wikipedia.org/wiki/Zouk",
+   "https://de.wikipedia.org/wiki/Zouk"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Zouk",
   "wikidata_qid": "Q227045",
@@ -97,6 +109,25 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-24T18:09:24Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Zouk originated in the French Antilles, specifically Guadeloupe and Martinique, during the late 1970s. The movement was spearheaded by Pierre-Édouard Décimus, a musician from the group Les Vikings de la Guadeloupe, who sought to modernize traditional Antillean music. In 1979, he formed the band Kassav' alongside his brother Georges Décimus and guitarist Jacob Desvarieux. The band’s debut album, 'Love and Ka Dance', laid the foundation for the genre by integrating traditional gwo ka rhythms with modern synthesizers, drum machines, and funk influences. The name 'zouk' itself is a Creole word that historically referred to popular dance parties or unconventional ballrooms in Martinique, rather than a specific musical genre. The genre gained its definitive name following the 1984 release of the Kassav' hit 'Zouk-la se sel medikaman nou ni'.\n\nThe original iteration of the music, known as 'zouk béton', 'zouk chiré', or 'zouk hard', was characterized by a fast tempo ranging from 120 to 145 beats per minute, heavy percussion, and a powerful horn section. This style was designed for Carnival and was often danced without a partner. As the genre matured, it incorporated MIDI technology and evolved into 'zouk-love', a slower, more romantic style that became nearly indistinguishable from compas. While the music was initially a tool for expressing cultural identity, it eventually became a global phenomenon, influencing and being influenced by various Afro-Latin and urban genres. In the late 1990s, the dance arrived in Brazil, where it underwent significant adaptations, merging with local styles like lambada to create the distinct 'Brazilian Zouk' lineage, which emphasizes flow, sensuality, and complex partner connection. Today, the dance is practiced in various forms across the globe, from the original close-embrace Caribbean style to the more expansive, fluid movements of the Brazilian variant.",
+  "albums": [
+   {
+    "title": "Love and Ka Dance",
+    "artist": "Kassav’",
+    "year": "1979",
+    "mbid": "4532c277-d536-4335-87e4-1be6f3b43c03",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/4532c277-d536-4335-87e4-1be6f3b43c03",
+    "type": "Album",
+    "source": "https://fr.wikipedia.org/wiki/Zouk",
+    "verified": true
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -125,6 +156,217 @@
    "kizomba"
   ]
  },
- "fingerprint": "2d986f7a44f5ab7f",
- "updated": "2026-12-22"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Zouk was born in the late 1970s in Guadeloupe and Martinique, led by the band Kassav'. It synthesized gwo ka, kadans, konpa, and biguine with modern electronic instrumentation. The name was popularized internationally by the 1984 Kassav' hit 'Zouk-la se sel medikaman nou ni'.",
+   "how_it_is_danced": "In the Caribbean, it is danced in a close embrace, similar to konpa dirék, with the man holding the woman's back and the woman resting her arm on the man's shoulder. It involves smooth, sensual movements with specific pauses and cuts. Brazilian variants incorporate more fluid, expansive movements, waves, and cambrés.",
+   "music_and_instruments": "The music features a percussion-driven rhythm, synthesizers, drum machines, and a strong horn section. Early 'zouk béton' was fast (120-145 BPM), while 'zouk-love' is slower and more melodic.",
+   "costume_and_setting": "Historically associated with Carnival and popular dance parties (zouk). Modern settings include dance clubs and festivals.",
+   "occasions_and_meaning": "Originally a celebration of Antillean cultural pride and a party atmosphere. It serves as a social dance and a medium for romantic expression.",
+   "notable_figures": "Kassav' (Pierre-Édouard Décimus, Georges Décimus, Jacob Desvarieux, Jean-Philippe Marthély, Jocelyne Béroard, Patrick Saint-Éloi), Zouk Machine, Tanya Saint-Val.",
+   "regional_variants": "Zouk béton (fast, Caribbean), Zouk-love (romantic, Caribbean), Brazilian Zouk (fluid, partner-focused, influenced by lambada), Cabo Zouk (African/Cape Verdean).",
+   "lineage": "Roots in gwo ka, kadans, and konpa; evolved into zouk-love and influenced the development of kizomba and Brazilian Zouk."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Close embrace hold",
+    "Step-touch rhythm",
+    "Leading and following through torso connection"
+   ],
+   "rhythm": "4/4 time, often with a syncopated feel",
+   "formation": "Couples",
+   "level_notes": "Beginners should focus on maintaining a constant, comfortable connection with the partner."
+  },
+  "claims": [
+   {
+    "text": "Zouk was pioneered by the band Kassav' in the early 1980s.",
+    "source": "https://en.wikipedia.org/wiki/Zouk"
+   },
+   {
+    "text": "The word zouk means 'party' in Creole.",
+    "source": "https://de.wikipedia.org/wiki/Zouk"
+   },
+   {
+    "text": "Zouk béton is a synthesis of various French Antillean dance music styles.",
+    "source": "https://en.wikipedia.org/wiki/Zouk"
+   },
+   {
+    "text": "The 1984 hit 'Zouk-la se sel medikaman nou ni' gave the genre its name.",
+    "source": "https://fr.wikipedia.org/wiki/Zouk"
+   },
+   {
+    "text": "The dance is performed in a close embrace similar to konpa dirék.",
+    "source": "https://es.wikipedia.org/wiki/Zouk"
+   },
+   {
+    "text": "Zouk is characterized by a fast tempo of 120-145 BPM.",
+    "source": "https://fr.wikipedia.org/wiki/Zouk"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Love and Ka Dance",
+    "artist": "Kassav’",
+    "year": "1979",
+    "mbid": "4532c277-d536-4335-87e4-1be6f3b43c03",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/4532c277-d536-4335-87e4-1be6f3b43c03",
+    "type": "Album",
+    "source": "https://fr.wikipedia.org/wiki/Zouk",
+    "verified": true
+   }
+  ],
+  "gaps": [
+   "Detailed footwork patterns for specific zouk styles are not explicitly described in the sources.",
+   "Specific safety guidelines or cultural taboos regarding the dance are not described in the sources."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "120-145 (zouk béton)",
+   "meter": "4/4",
+   "rhythm_pattern": "Percussion-driven with heavy bass and synth accents",
+   "instruments": [
+    "Synthesizers",
+    "Drum machines",
+    "Horns",
+    "Percussion (Ka drums)"
+   ],
+   "vocal_style": "Creole lyrics, often romantic or social themes",
+   "musical_form": "Verse-chorus structure common in pop/dance music",
+   "mood_keywords": [
+    "Sensual",
+    "Festive",
+    "Romantic",
+    "Energetic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Zouk-la se sel medikaman nou ni",
+     "artist": "Kassav'"
+    },
+    {
+     "title": "Maldòn",
+     "artist": "Zouk Machine"
+    }
+   ],
+   "sound_description": "A fusion of Caribbean percussion and modern electronic textures, characterized by a driving, danceable beat and melodic horn lines."
+  },
+  "movement_profile": {
+   "posture": "Upright but relaxed, close contact with partner",
+   "footwork": "Close-embrace steps, smooth weight transfers",
+   "arms_and_hands": "Man holds woman's back; woman rests arm on man's shoulder",
+   "hips_and_torso": "Sensual, fluid movement, close torso connection",
+   "formation_and_space": "Couples in close proximity",
+   "partnering": "Leader guides follower through torso and frame",
+   "tempo_feel": "Smooth and flowing",
+   "signature_moves": [
+    {
+     "name": "Close embrace",
+     "description": "The fundamental position where partners are in constant contact."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Medicine of the Party",
+   "logline": "Discover how a Caribbean party rhythm became a global dance sensation.",
+   "beats": [
+    "Origins in Guadeloupe and Martinique",
+    "The formation of Kassav'",
+    "The 1984 breakthrough",
+    "The evolution of zouk-love",
+    "The global spread of the dance"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Establish a comfortable close embrace",
+     "drills": [
+      "Posture check",
+      "Weight transfer",
+      "Basic step-touch"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Carnival scenes",
+    "Studio recording equipment",
+    "Close-up of partner connection"
+   ],
+   "instructor_persona": "Knowledgeable, rhythmic, and welcoming",
+   "music_cue": "Kassav' - Zouk-la se sel medikaman nou ni"
+  },
+  "connections": [
+   {
+    "name": "kompa",
+    "relation": "influence",
+    "note": "Zouk-love is considered the French Lesser Antilles' version of compas."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Not derivable yet",
+    "standing_version": "Not derivable yet",
+    "tempo_and_range": "Not derivable yet",
+    "counts": "Not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "Not derivable yet",
+    "duration_minutes": "Not derivable yet",
+    "counts": "Not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-24T18:09:24Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 10,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/zouk.json"
+ },
+ "fingerprint": "bbf5ffe9e2523e99",
+ "updated": "2026-12-24"
 }

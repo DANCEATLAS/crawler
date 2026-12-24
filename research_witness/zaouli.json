@@ -1,0 +1,148 @@
+{
+ "slug": "zaouli",
+ "version": 4,
+ "fingerprint": "e67729bff97065cc",
+ "asked_at": "2026-12-24T19:47:15Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Zaouli",
+   "kind": "encyclopedia",
+   "chars": 2105
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Zaouli",
+   "kind": "encyclopedia",
+   "chars": 3239
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Zaouli",
+   "kind": "encyclopedia",
+   "chars": 1430
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Zaouli",
+   "kind": "encyclopedia",
+   "chars": 2599
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Zaouli",
+   "kind": "encyclopedia",
+   "chars": 981
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/01255",
+   "kind": "register",
+   "chars": 1481
+  },
+  {
+   "url": "https://doi.org/10.48734/akofena.hs.14.17.2025",
+   "kind": "study",
+   "chars": 1410,
+   "index": "doaj",
+   "title": "Le Zaouli, symbole d’appropriation culturelle de son histoire par l’Afrique à travers les classiques littéraires, Camara Nangala dans Zaouli, virtuose de la danse et Macaire Etty dans Zaouli(Djêla) le"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Zaouli is a traditional dance of the Guro people in central Ivory Coast.",
+   "stands_on": "https://en.wikipedia.org/wiki/Zaouli",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Zaouli mask was created in the 1950s, inspired by a girl named Djela Lou Zaouli.",
+   "stands_on": "https://en.wikipedia.org/wiki/Zaouli",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "UNESCO inscribed Zaouli on the Representative List of the Intangible Cultural Heritage of Humanity in 2017.",
+   "stands_on": "https://en.wikipedia.org/wiki/Zaouli",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Top Zaouli dancers auditioned by UNESCO were timed at over 200 steps per minute.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Zaouli",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Zaouli mask was created in Zrabi Séhifla in the 1950s by Ouinnaila.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Zaouli",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Zaouli",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Claudie Haxaire traces its origin to the village of Zougounéfla."
+    }
+   ]
+  },
+  {
+   "text": "Kouaï Bi Voïzié was the first dancer to wear the Zaouli mask.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Zaouli",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The upper body of the Zaouli dancer appears motionless or moves slowly horizontally.",
+   "stands_on": "https://de.wikipedia.org/wiki/Zaouli",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Zaouli was the favorite dance of President Félix Houphouët-Boigny.",
+   "stands_on": "https://en.wikipedia.org/wiki/Zaouli",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Zaouli is currently practised by Guro communities and popular performances take place two or three times a week.",
+   "stands_on": "https://ich.unesco.org/en/RL/01255",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 1,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Zaouli",
+   "quote": "Die Masken, die bei dem Tanz verwendet werden, wurden erst in den frühen 1950er Jahren kreiert.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

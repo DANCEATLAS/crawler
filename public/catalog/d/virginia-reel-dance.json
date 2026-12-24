@@ -290,17 +290,9 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
@@ -312,6 +304,7 @@
   ],
   "via": {
    "footwork_counts": "lesson",
+   "posture": "performance",
    "study_video": "lesson"
   }
  },
@@ -498,6 +491,61 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "gnLEnf-6S_U",
+   "url": "https://www.youtube.com/watch?v=gnLEnf-6S_U",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "A spacious wooden-floored hall with green-trimmed walls, large windows with burgundy drapes, and onlookers seated on benches along the sides.",
+    "dancers": "A mixed group of around ten to twelve dancers, including men and women or teenagers in historical attire, forming two opposing lines.",
+    "formation_and_space": "Two parallel lines facing each other, one line of men and one line of women, with couples performing turns and figures down the center between the lines.",
+    "posture": "Upright torso, relaxed knees, weight shifting actively with the rhythmic steps.",
+    "footwork": "Bouncy stepping and walking on the beat, advancing and retreating in lines, turning and skipping with partners.",
+    "arms_and_hands": "Arms held at waist height or bent at elbows, joining hands with partners for turns, or clapping in time while waiting in line.",
+    "hips_and_torso": "Torso remains upright and stable with natural bounce from stepping; no isolated hip movements.",
+    "partnering": "Couples join hands or link arms for turns and twirls in the center, then return to their respective lines.",
+    "levels_jumps_turns": "Upright posture throughout; full spins and turns in pairs with momentum from held hands.",
+    "costume_and_props": "Dancers wear 19th-century style garments: women in long dresses and boots, men in trousers, shirts, and waistcoats or vests; no handheld props.",
+    "cannot_infer": "Exact footwork details below ankle level are partially obscured by long skirts and floor distance.",
+    "music_heard": {
+     "instruments": [
+      "accordion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 16,
+      "end_s": 27,
+      "what": "Couples join hands and spin rapidly in circles down the center of the hall."
+     },
+     {
+      "start_s": 33,
+      "end_s": 39,
+      "what": "Dancers in the side lines clap rhythmically while watching the lead couple."
+     },
+     {
+      "start_s": 109,
+      "end_s": 121,
+      "what": "Lead couple promenades down the center with joined hands while other couples arch their arms above."
+     },
+     {
+      "start_s": 139,
+      "end_s": 147,
+      "what": "All dancers form a large circle and skip around in a continuous ring."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -507,6 +555,6 @@
   "polished": false,
   "file": "episodes/virginia-reel-dance.json"
  },
- "fingerprint": "e0ff9ca52131c9ca",
- "updated": "2026-12-22"
+ "fingerprint": "43b6e6cdabf2a19f",
+ "updated": "2026-12-24"
 }

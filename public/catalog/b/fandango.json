@@ -307,12 +307,16 @@
     ]
    },
    "steps": {
-    "grade": "read",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Zapateado (heel-tapping)",
+     "second": "right foot taps"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -336,7 +340,7 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -362,13 +366,13 @@
   },
   "counts": {
    "held": 1,
-   "general": 1,
+   "general": 2,
    "otherwise": 1,
    "read": 5,
-   "not_compared": 2,
+   "not_compared": 1,
    "one": 3
   }
  },
  "more": "d/fandango.json",
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }

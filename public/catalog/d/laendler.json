@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "laendler",
  "name": "Landler",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "landler",
  "countries": [
@@ -15,13 +15,14 @@
   "country_code": "AT",
   "region": "Alpine (Austria/Germany/Switzerland)",
   "era": "Rose to popularity late 18th c.; direct ancestor of the waltz",
-  "tagline": "Alpine couple turning dance, ancestor of the waltz.",
-  "profile": "The Landler is a European folk dance in 3/4 time. Couples turn under each other's arms with complex hand-holds, dance back to back, and rotate in closed hold to moderate triple-time music (Styrian harmonica, fiddle, zither). It originated in the rural Alps - Wikidata records its country as Switzerland, Germany and Austria - with its name from the 'Landl' district of Upper Austria. It strongly influenced the waltz and appears in works by Mozart, Beethoven and the Strauss family (English Wikipedia; Britannica).",
-  "insight": "It is more Austrian/Alpine than specifically German - a shared Austria/Germany/Switzerland dance and the direct rustic predecessor of the Viennese waltz (Britannica; English Wikipedia).",
+  "tagline": "Alpine couple turning dance and rustic predecessor of the Viennese waltz.",
+  "profile": "The Ländler is a European folk dance in triple meter, widely documented in Austria, Germany, Switzerland, and Slovenia. Historically functioning as a courtship or group dance, it features intricate arm figures, hopping, stamping, and rhythmic clapping. Classical composers from Mozart and Beethoven to Mahler and Berg integrated its distinct melodies into their symphonic and chamber works. Today, it survives as a living tradition in Alpine folk dancing and continues to influence regional music genres.",
+  "insight": "In nineteenth-century European ballrooms, the rustic Ländler was accelerated and refined into the waltz, while men shed the heavy hobnail boots they once wore to stamp out its rhythm.",
   "aliases": [
    "Landler",
    "Landlertanz",
-   "German Dance (historical)"
+   "German Dance (historical)",
+   "German Dance"
   ],
   "related": [
    "waltz",
@@ -35,13 +36,48 @@
   "updated_at": "2026-06-08",
   "sources": [
    "https://en.wikipedia.org/wiki/L%C3%A4ndler",
-   "https://www.britannica.com/art/Landler"
+   "https://www.britannica.com/art/Landler",
+   "https://www.wikidata.org/wiki/Q166705",
+   "https://de.wikipedia.org/wiki/Ländler",
+   "https://es.wikipedia.org/wiki/Landler",
+   "https://fr.wikipedia.org/wiki/Ländler"
   ],
   "unesco": false,
   "_is_sacred": false,
   "lat": 47.8,
   "lng": 13,
+  "flag_emoji": "🇦🇹",
   "hero_video_youtube_id": "G4Yd-Ru3RRQ",
+  "research_gate": "publish",
+  "qc_score": 9.7,
+  "last_researched_at": "2026-12-24T18:11:45Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Ländler is a European folk dance in three-four time, historically popular in Austria, southern Germany, German-speaking Switzerland, Slovenia, Bohemia, Moravia, and northern Italy. The name is believed to derive either from the 'Landl' region of Upper Austria or as a shortening of 'ländlicher Tanz', meaning country dance. Originally a rural form, it rose to prominence during the late eighteenth and early nineteenth centuries, where publications often grouped it under the generic term German Dance alongside the waltz and the allemande. In rural communities, it served as a courtship dance where men demonstrated physical agility through complex arm turns, hopping, and stamping. Traditional performance often included vocal accompaniment such as yodeling, 'Gstanzl' singing, rhythmic clapping known as 'Paschen', and the distinct sound of heavy hobnail boots on wooden floors.\n\nAs nineteenth-century European dance halls grew in popularity, the Ländler underwent a transformation, becoming quicker and more elegant while men discarded their hobnail boots. This evolution contributed directly to the development of the waltz. Numerous classical composers embraced the form, including Ludwig van Beethoven, Franz Schubert, Anton Bruckner, and Josef Lanner, while Gustav Mahler famously replaced the traditional minuet with a Ländler in several of his symphonies. Alban Berg incorporated Carinthian folk tunes and Ländler motifs into his Violin Concerto and his opera Wozzeck. In popular culture, the dance gained global visibility through Benjamin Britten's opera Peter Grimes and the musical film The Sound of Music, which featured a choreographed version of the dance.\n\nRegionally, the Ländler manifests in diverse forms, ranging from the group dances of Upper Austria to the slower, eight-bar classical structures found in the Swiss Innerschweiz and Appenzellerland. Variations include the Schleunige in the Salzkammergut, the Steirischer Tanz, and closely related forms like the Schuhplattler. Musical accompaniment historically relied on instruments such as the Styrian harmonica, fiddle, and zither, maintaining a moderate triple meter that ranges from sixty to one hundred eighty beats per minute depending on the local variant. Today, the Ländler persists both as a preserved folk tradition within Alpine societies and as a foundational pillar of traditional regional music genres.",
+  "album_candidates": [
+   {
+    "title": "Seventeen Ländler",
+    "artist": "Franz Schubert",
+    "source": "https://en.wikipedia.org/wiki/L%C3%A4ndler",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Glaspalast_M%C3%BCnchen_1897_081.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Glaspalast_M%C3%BCnchen_1897_081.jpg/1280px-Glaspalast_M%C3%BCnchen_1897_081.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4500,
+    "height": 3025,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Emil Rau / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGlaspalast_M%C3%BCnchen_1897_081.jpg",
+    "description": "Ein Landler"
+   }
+  ],
+  "tier": "content_ready",
+  "movie_ready": false,
+  "tradition_status": "living",
+  "read_open": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -65,6 +101,202 @@
    "zwiefacher",
    "allemande"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The Ländler originated in rural Alpine regions, with the name appearing around 1800 as a shortening of 'ländlicher Tanz' or referencing the 'Landl' district of Upper Austria. It gained widespread popularity across Austria, southern Germany, and Switzerland during the late eighteenth and early nineteenth centuries. Over time, its transition into urban dance halls influenced the development of the waltz.",
+   "how_it_is_danced": "The Ländler is danced as a couple or group dance featuring hopping, stamping, and intricate arm figures. Participants execute complex turns beneath arms and improvise steps while incorporating yodeling, clapping, and foot-stamping. Historically, men wore heavy hobnail boots to emphasize the stamping rhythm before the dance was refined for urban ballrooms.",
+   "music_and_instruments": "Ländler music is predominantly in three-four time, though rare variants exist in two-four or seven-eight time. Tempo varies from sixty to one hundred eighty beats per minute. Traditional instruments include the Styrian harmonica, fiddle, and zither, often accompanied by vocal yodeling and Gstanzl singing.",
+   "costume_and_setting": "Originally performed in rural settings and village halls, dancers wore traditional regional attire, with men specifically wearing heavy hobnail boots for stamping. In nineteenth-century urban dance halls, the attire and footwear became more refined and elegant.",
+   "occasions_and_meaning": "The Ländler functioned historically as a crucial social and courtship dance in Alpine communities, allowing young men to demonstrate physical skill and agility. It also served as a communal group presentation for male associations known as a Rud or Pass.",
+   "notable_figures": "Classical composers who wrote or incorporated Ländler music include Wolfgang Amadeus Mozart, Ludwig van Beethoven, Franz Schubert, Joseph Haydn, Anton Bruckner, Gustav Mahler, Alban Berg, and Josef Lanner.",
+   "regional_variants": "Regional variants include the Schleunige in the Salzkammergut, the Steirischer Tanz, the Salzkammergut-Landler, the Mühlviertel variant, the Innviertler Landler, and the Innerschweiz Ländler. Related forms include the Schuhplattler and the Swiss Gäuerlen.",
+   "lineage": "The Ländler is a direct ancestor of the Viennese waltz and shares historical ties with the allemande, the Zwiefacher, and the Schuhplattler."
+  },
+  "teaching": {
+   "basic_steps": [],
+   "rhythm": "mostly 3/4 time, with rare 2/4 or 7/8 variants",
+   "formation": "couple dance or group dance",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "The Ländler is a European folk dance in three-four time.",
+    "source": "https://en.wikipedia.org/wiki/L%C3%A4ndler"
+   },
+   {
+    "text": "Composers from various nations wrote Ländler music, including Austria, Switzerland, Bohemia, Moravia, Slovenia, and northern Italy.",
+    "source": "https://en.wikipedia.org/wiki/L%C3%A4ndler"
+   },
+   {
+    "text": "The Ländler is a partner dance that strongly features hopping and stamping.",
+    "source": "https://en.wikipedia.org/wiki/L%C3%A4ndler"
+   },
+   {
+    "text": "In 19th-century dance halls, the Ländler was made quicker and more elegant while men shed their hobnail boots.",
+    "source": "https://en.wikipedia.org/wiki/L%C3%A4ndler"
+   },
+   {
+    "text": "Gustav Mahler replaced the menuet with a Ländler in several of his symphonies.",
+    "source": "https://en.wikipedia.org/wiki/L%C3%A4ndler"
+   },
+   {
+    "text": "The tempo of the Ländler moves from 60 in Upper Austria to 180 beats per minute in Tyrol.",
+    "source": "https://de.wikipedia.org/wiki/Ländler"
+   },
+   {
+    "text": "Dancers frequently improvise steps accompanied by Gstanzl singing, yodeling, clapping, or stamping while executing complex arm figures.",
+    "source": "https://de.wikipedia.org/wiki/Ländler"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Glaspalast München 1897 081.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Glaspalast_M%C3%BCnchen_1897_081.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Glaspalast_M%C3%BCnchen_1897_081.jpg/1280px-Glaspalast_M%C3%BCnchen_1897_081.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4500,
+    "height": 3025,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Emil Rau",
+    "description": "Ein Landler",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGlaspalast_M%C3%BCnchen_1897_081.jpg",
+    "attribution": "Emil Rau / Wikimedia Commons / Public domain"
+   }
+  ],
+  "gaps": [
+   "Detailed footwork counts and posture descriptions are not provided in the sources.",
+   "Specific teaching drills and step-by-step beginner instructions are missing from the source text."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "60 to 180 beats per minute",
+   "meter": "3/4 time (rarely 2/4 or 7/8)",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "Styrian harmonica",
+    "fiddle",
+    "zither"
+   ],
+   "vocal_style": "yodeling, Gstanzl singing, lumpeliedli",
+   "musical_form": "8-bar or 16-bar repeating melodic sections",
+   "mood_keywords": [
+    "cheerful",
+    "moderate",
+    "lively",
+    "rustic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Dornbacher Ländler",
+     "artist": "Josef Lanner"
+    },
+    {
+     "title": "Seventeen Ländler",
+     "artist": "Franz Schubert"
+    }
+   ],
+   "sound_description": "A moderate triple-meter acoustic sound driven by the bright, reedy tones of a Styrian harmonica or zither, underscored by rhythmic stamping and vocal yodeling."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "hopping and stamping",
+   "arms_and_hands": "complex arm figures and hand-holds under which partners turn",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "couple dance and group dance where participants move in a shared space",
+   "partnering": "partner dance with individual couple variations and closed hold",
+   "tempo_feel": "moderate triple time, ranging from slow rural pacing to fast ballroom execution",
+   "signature_moves": [
+    {
+     "name": "Arm turns",
+     "description": "Couples rotate and weave underneath each other's arms using intricate hand-holds."
+    }
+   ],
+   "levels_and_jumps": "features hopping and stamping",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Rustic Roots of the Waltz",
+   "logline": "Discover how the rugged Alpine Ländler evolved from booted mountain stomps into the elegant waltzes of Vienna.",
+   "beats": [
+    "Introduce the Alpine origins and rural communities of Austria and Switzerland.",
+    "Demonstrate the traditional 3/4 rhythm using a Styrian harmonica.",
+    "Explore the physical execution of hopping, stamping, and complex arm turns.",
+    "Examine the transition from hobnail boots in village halls to nineteenth-century ballrooms.",
+    "Highlight classical interpretations by composers such as Schubert, Mahler, and Lanner."
+   ],
+   "lesson_ladder": [],
+   "visual_motifs": [
+    "Traditional Alpine wooden dance floors",
+    "Styrian harmonica and zither instruments",
+    "Intricate partner arm turns and hand-holds",
+    "Historical ballroom illustrations from nineteenth-century Vienna"
+   ],
+   "instructor_persona": "An Alpine folk dance historian with deep knowledge of regional Austrian and Swiss traditions.",
+   "music_cue": "A bright 3/4 melody played on a Styrian harmonica, opening with a rhythmic stomp."
+  },
+  "connections": [
+   {
+    "name": "waltz",
+    "relation": "parent",
+    "note": "The Ländler is widely considered the direct rustic predecessor of the Viennese waltz."
+   },
+   {
+    "name": "Schuhplattler",
+    "relation": "sibling",
+    "note": "Shares common Alpine roots, physical stamping, and regional overlap in Bavaria and Austria."
+   },
+   {
+    "name": "allemande",
+    "relation": "sibling",
+    "note": "Frequently grouped together under the generic term German Dance in late 18th-century publications."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "0",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-24T18:11:45Z",
+  "qc_score": 9.7
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "posture": "performance",
+   "signature_moves": "lesson",
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -230,6 +462,15 @@
    }
   }
  ],
- "fingerprint": "323f0afa5510061c",
- "updated": "2026-12-23"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/laendler.json"
+ },
+ "fingerprint": "c3e47275a0ea2b9a",
+ "updated": "2026-12-24"
 }

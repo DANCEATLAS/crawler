@@ -1,10 +1,11 @@
 {
  "youtube_id": "lxvUfgAKZi8",
- "slug": "hiplet",
- "dance": "Hiplet",
+ "slug": "hiplet-dance-style",
+ "dance": "Hiplet (dance style)",
  "kind": "performance",
- "analysed_at": "2026-11-22T20:13:51Z",
+ "analysed_at": "2026-12-24T19:04:24Z",
  "url": "https://www.youtube.com/watch?v=lxvUfgAKZi8",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,21 +15,20 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "outdoor urban plaza and indoor dance studio",
+  "setting": "outdoor public plaza and indoor dance studio",
   "dancers": "group of 6 young women",
-  "formation_and_space": "lines and staggered formation, moving across the space",
-  "posture": "upright torso, knees bent in plié, weight centered over pointe shoes",
-  "footwork": "ballet-based steps on pointe, including jumps, glissades, and turns, performed to a hip-hop rhythm",
-  "arms_and_hands": "varied, including ballet port de bras and hip-hop inspired arm movements",
-  "hips_and_torso": "torso isolations and rhythmic hip movements",
+  "formation_and_space": "lines and staggered formation, moving forward and across the space",
+  "posture": "upright torso, knees bent in plié, weight centered over the toes",
+  "footwork": "ballet-based steps performed on pointe, including jumps, turns, and small, rapid steps",
+  "arms_and_hands": "varied, including ballet-style port de bras and more relaxed, expressive movements",
+  "hips_and_torso": "torso isolations and rhythmic movement, more fluid than traditional ballet",
   "partnering": "none",
-  "levels_jumps_turns": "jumps, turns, and pliés on pointe",
-  "costume_and_props": "casual street clothes (jeans, jackets, t-shirts) and pointe shoes",
-  "cannot_infer": "the exact weight distribution on the pointe shoes is difficult to determine due to camera angles and video compression",
+  "levels_jumps_turns": "frequent jumps, turns, and level changes, including pliés and jumps on pointe",
+  "costume_and_props": "casual clothing (jeans, jackets, sweaters) and pointe shoes",
+  "cannot_infer": "the exact weight transfer and speed of the footwork is difficult to determine due to the low-resolution sampled frames",
   "music_heard": {
    "instruments": [
-    "synthesizer",
-    "drum machine"
+    "electronic beat"
    ],
    "vocals": "none",
    "tempo_feel": "moderate",
@@ -38,46 +38,46 @@
    {
     "start_s": 0,
     "end_s": 2,
-    "what": "a series of jumps on pointe with arms extended in a hip-hop style"
+    "what": "a group of dancers performing a series of jumps on pointe in unison"
    },
    {
     "start_s": 10,
     "end_s": 12,
-    "what": "a synchronized jump on pointe with arms raised overhead"
+    "what": "a group of dancers performing a synchronized jump with arms extended upwards"
    },
    {
     "start_s": 104,
     "end_s": 106,
-    "what": "a solo dancer performing a jump on pointe with a hip-hop arm gesture"
+    "what": "a solo dancer performing a jump on pointe with arms extended"
    },
    {
     "start_s": 108,
     "end_s": 110,
-    "what": "a close-up of footwork showing the transition between pointe positions"
+    "what": "a close-up of a dancer's feet performing a series of small, rapid steps on pointe"
    },
    {
     "start_s": 112,
     "end_s": 114,
-    "what": "a dancer performing a jump on pointe with a sharp arm movement"
+    "what": "a solo dancer performing a jump on pointe with arms raised"
    },
    {
-    "start_s": 124,
-    "end_s": 126,
-    "what": "a dancer performing a turn on pointe with a hip-hop torso isolation"
+    "start_s": 202,
+    "end_s": 204,
+    "what": "a group of dancers performing a synchronized movement with arms extended upwards while moving forward"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:15:15Z",
+  "version": 2,
+  "asked_at": "2026-12-24T19:18:43Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "dancers performing ballet pointe technique fused with hip-hop movements and music",
-    "why": "The video features dancers in pointe shoes executing ballet steps combined with hip-hop arm gestures and rhythms, which matches the definition of Hiplet.",
-    "model": "gemini-3.1-flash-lite"
+    "shows": "Hiplet fusion of pointe work and hip hop dance style",
+    "why": "The video shows dancers performing ballet steps on pointe in casual clothing to electronic beats, matching the description of Hiplet.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
   "verdict": "this_dance"

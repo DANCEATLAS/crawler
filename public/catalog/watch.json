@@ -56,10 +56,10 @@
    "found_at": [],
    "studies": {
     "index": "Europe PMC and arXiv (preprints)",
-    "last_read": "2026-12-16",
+    "last_read": "2026-12-24",
     "current": true,
-    "read": 5,
-    "kept": 3
+    "read": 10,
+    "kept": 6
    }
   },
   "children_and_the_law": {
@@ -214,6 +214,54 @@
   }
  },
  "read_outside": [
+  {
+   "on": "2026-12-24",
+   "subject": "makers_of_music",
+   "title": "Exploring Security Vulnerabilities in Multilingual Speech Translation Systems via Deceptive Inputs",
+   "published": "2026-06-01",
+   "journal": "IEEE transactions on pattern analysis and machine intelligence",
+   "address": "https://europepmc.org/article/MED/41605164",
+   "says": "Speech translation systems have systemic vulnerabilities to imperceptible audio perturbations and adversarial music, misleading models into harmful outputs.",
+   "touches": "E4",
+   "how": "supports",
+   "why": "Exposes technical vulnerabilities in processing audio and speech securely in neural systems.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-24",
+   "subject": "makers_of_music",
+   "title": "A study on the emotional accuracy of generative AI music from the perspective of the \"Emotion Wheel\" theory",
+   "published": "2026-07-17",
+   "journal": "Frontiers in psychology",
+   "address": "https://europepmc.org/article/MED/42539384",
+   "says": "Human-composed music has higher emotional expression accuracy than Suno AI for high-arousal emotions like rage, ecstasy, and terror, but not for grief.",
+   "touches": "M4",
+   "how": "supports",
+   "why": "Demonstrates current limitations of AI-generated music in accurately conveying specific high-arousal emotional states.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-24",
+   "subject": "makers_of_music",
+   "title": "Building music AI in Nigeria: Korin AI and the contradictions of GenAI futures",
+   "published": "2026-08-12",
+   "journal": "AI & society",
+   "address": "https://europepmc.org/article/MED/42920643",
+   "says": "Korin AI in Nigeria shows how music GenAI in the Global South combines decolonial ambitions for local sounds with unequal dependencies on global capital and legal structures.",
+   "touches": "C4",
+   "how": "supports",
+   "why": "Highlights the complex legal and infrastructural realities of securing music rights and data in developing regions.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
   {
    "on": "2026-12-23",
    "subject": "teaching_with_devices",
@@ -727,8 +775,8 @@
    }
   }
  ],
- "studies_read": 55,
- "readings_kept": 32,
+ "studies_read": 60,
+ "readings_kept": 35,
  "subjects_no_open_index_answers": [
   "glasses",
   "assistants",
@@ -757,5 +805,5 @@
  },
  "answered": 0,
  "current": 0,
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }

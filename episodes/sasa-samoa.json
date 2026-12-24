@@ -2,7 +2,7 @@
  "slug": "sasa-samoa",
  "name": "Sasa",
  "pack_version": "e2",
- "built_at": "2026-12-23T18:45:03Z",
+ "built_at": "2026-12-24T19:37:25Z",
  "researched_at": "2026-12-20T16:38:42Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -276,7 +276,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -420,7 +420,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -565,7 +565,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -764,41 +764,33 @@
   ]
  },
  "teaching_formula": {
-  "source": "487 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 487,
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: front, overhead",
+   "tempo progression: full"
   ],
   "cues": [
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1-2-3",
-   "1 2 3 4",
-   "5-6-7-8",
-   "remate",
-   "un dos tres",
-   "right left right",
-   "hop back",
-   "un dos",
-   "let's go",
-   "putar"
+   "clap your hands together",
+   "move your right hand forward",
+   "tap your thighs twice"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "context",
-   "full_demo",
    "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
+   "full_demo"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Basic Sasa Hand Movement",
+    "counts": "",
+    "description": "Clap hands together and move right hand forward while keeping left hand still by chest"
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -816,6 +808,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e31a16ba19a07c5394ca6f1b00a3f14b07645e35555bfb355ef617dc7fce981e",
+ "input_fingerprint": "d17d08f715aff6ab6124a185be9648635d53517d8283b617006382d55472f735",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kopanitsa",
  "name": "Kopanitsa",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BG"
@@ -12,7 +12,9 @@
   "name": "Kopanitsa",
   "country": "Bulgaria",
   "country_code": "BG",
+  "flag_emoji": "🇧🇬",
   "region": "Shop/Graovo",
+  "family": "folk-circle",
   "era": "Traditional folk",
   "tagline": "Lightning 11/16 line dance of western Bulgaria.",
   "profile": "A family of lively line dances from western Bulgaria (the Shop-Graovo region, also Thrace/Sredna Gora) in 11/16 meter, rhythm 2+2+3+2+2. Dancers form a curved line facing in, holding hands down or belts; many are 'called' dances where the leader on the right end signals pattern changes. Often very fast, with musicians speeding up to challenge the dancers. The name derives from kopam ('to dig/hoe') (English Wikipedia; Folkdance Footnotes).",
@@ -20,7 +22,8 @@
   "aliases": [
    "Kopanica",
    "Gankino horo",
-   "Krivo (W. Thrace)"
+   "Krivo (W. Thrace)",
+   "Krivo"
   ],
   "related": [
    "Gankino horo",
@@ -29,7 +32,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Kopanitsa",
-   "https://folkdancefootnotes.org/dance/a-real-folk-dance-what-is-it/about/gankino-kopanitsa-more-in-11-16-bulgaria/"
+   "https://folkdancefootnotes.org/dance/a-real-folk-dance-what-is-it/about/gankino-kopanitsa-more-in-11-16-bulgaria/",
+   "https://www.wikidata.org/wiki/Q3816446",
+   "https://it.wikipedia.org/wiki/Kopanica"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kopanitsa",
   "wikidata_qid": "Q3816446",
@@ -42,6 +47,33 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-24T17:57:30Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Kopanitsa, or kopanica, represents a significant family of folk dances originating from the Shopluk region of western Bulgaria, encompassing towns such as Sofia, Pernik, Radomir, and Kyustendil. The dance is performed in an 11/16 meter, which is often described by dancers as a sequence of quick and slow beats following a 2-2-3-2-2 pattern. The name itself is derived from the Bulgarian verb 'kopam', meaning 'to dig' or 'to hoe', leading to its occasional translation as the 'little digging dance'. While the term Kopanitsa is most prevalent in the west, the dance is known by other names in different regions; for instance, it is called 'Gankino' (Ganka's dance) in northern Bulgaria and 'Krivo' (crooked) in western Thrace. The dance is structured as a line formation, with participants arranged in a curve facing inward. Depending on the specific regional style, dancers either hold hands with their arms hanging down or grasp the belts of their neighbors. These are often 'called' dances, meaning the leader at the right end of the line dictates the transition between different step patterns. The music is an integral part of the experience, and it is common for musicians to increase the tempo as the dance progresses, creating a physical challenge for the participants. Variations are highly localized, with specific styles named after villages, such as the Divotinka kopanitsa from the village of Divotino. Beyond Bulgaria, similar 11/16 dances exist in neighboring countries, including North Macedonia and Serbia, though they may carry different names and rhythmic nuances. The dance remains a living tradition, frequently adapted by international folk dance groups who often use the 'Gankino' step as a standard entry point into the complex 11/16 rhythm. Improvisation is encouraged, particularly during the fourth and fifth beats of the measures, where dancers may incorporate foot slaps or jumps to showcase their skill. The music has also transcended its regional origins, appearing on international albums and influencing musicians outside of the Balkans.",
+  "albums": [
+   {
+    "title": "Live From the Powerhouse",
+    "artist": "Mozaik",
+    "year": "2004",
+    "mbid": "f03198bd-03cb-327c-ae66-37296607bd29",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/f03198bd-03cb-327c-ae66-37296607bd29",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Kopanitsa",
+    "verified": true
+   }
+  ],
+  "album_candidates": [
+   {
+    "title": "EastWind",
+    "artist": "Andy Irvine and Davy Spillane",
+    "source": "https://en.wikipedia.org/wiki/Kopanitsa",
+    "verified": false
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -68,6 +100,198 @@
    "buchimish",
    "daychovo-horo"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originated in the Shopluk region of western Bulgaria. The name is linked to the agricultural act of digging or hoeing. It is a subclass of the Bulgarian horo, with regional variations like the Graovska kopanitsa and Divotinka kopanitsa.",
+   "how_it_is_danced": "Dancers form a curved line facing inward. They hold hands with arms down or grasp the belts of adjacent dancers. The dance is led by the person on the right end, who calls out pattern changes. Dancers repeat specific sequences until a new pattern is initiated.",
+   "music_and_instruments": "The music is set to an 11/16 meter (or 11/8 as noted in some sources), with a rhythmic structure of 2-2-3-2-2. Musicians often accelerate the tempo during the performance to challenge the dancers.",
+   "costume_and_setting": "not described in sources",
+   "occasions_and_meaning": "The dance is a social folk tradition. The name relates to the verb 'kopam' (to dig). It serves as a communal activity where the leader manages the flow of the dance.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "Variations include the Shopska, Graovska, and Divotinka kopanitsa in the Shopluk region. In northern Bulgaria, it is known as Gankino. In western Thrace, it is often called Krivo or Krivata.",
+   "lineage": "It is a type of Bulgarian horo. It shares the 11/16 meter with dances like Gankino and is related to regional forms in North Macedonia and Serbia, such as the Serbian Kopačka."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Measure 1: Step right on right, step behind right on left, step right on right, step left in front of right on left, pause.",
+    "Measure 2: Step right on right, step behind right on left, step right on right, close left next to right, pause.",
+    "Measure 3: Step left on left, step behind left on right, step right on right, close right next to left, pause."
+   ],
+   "rhythm": "11/16 (2-2-3-2-2)",
+   "formation": "Curved line facing in, holding hands or belts.",
+   "level_notes": "The basic Gankino step is the most common entry point for international groups."
+  },
+  "claims": [
+   {
+    "text": "Kopanitsa is a family of lively folk dances from western Bulgaria performed in 11/16 meter.",
+    "source": "https://en.wikipedia.org/wiki/Kopanitsa"
+   },
+   {
+    "text": "The rhythm is counted as 2-2-3-2-2.",
+    "source": "https://en.wikipedia.org/wiki/Kopanitsa"
+   },
+   {
+    "text": "The name originates from the verb 'kopam', meaning to dig or hoe.",
+    "source": "https://en.wikipedia.org/wiki/Kopanitsa"
+   },
+   {
+    "text": "Dancers form a curved line and hold hands or belts.",
+    "source": "https://en.wikipedia.org/wiki/Kopanitsa"
+   },
+   {
+    "text": "Musicians often increase the tempo to challenge the dancers.",
+    "source": "https://en.wikipedia.org/wiki/Kopanitsa"
+   },
+   {
+    "text": "The term Kopanitsa is primarily used in the Shopluk region.",
+    "source": "https://it.wikipedia.org/wiki/Kopanica"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Live From the Powerhouse",
+    "artist": "Mozaik",
+    "year": "2004",
+    "mbid": "f03198bd-03cb-327c-ae66-37296607bd29",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/f03198bd-03cb-327c-ae66-37296607bd29",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Kopanitsa",
+    "verified": true
+   }
+  ],
+  "gaps": [
+   "Specific costume details",
+   "Specific musical instruments used",
+   "Historical figures or originators",
+   "Detailed posture and torso movement descriptions"
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "11/16",
+   "rhythm_pattern": "2-2-3-2-2",
+   "instruments": [],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "lively",
+    "challenging"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The music is characterized by an 11/16 meter with a distinct quick-quick-slow-quick-quick beat pattern. It is known for a tendency to accelerate during the dance."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "Grapevine steps to the right and left, with optional foot slaps (plesni) or jumps (hlopchi) on the fourth and fifth beats.",
+   "arms_and_hands": "Hands held with arms down or holding the belts of neighboring dancers.",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Curved line facing inward.",
+   "partnering": "not described in sources",
+   "tempo_feel": "Fast, with frequent acceleration.",
+   "signature_moves": [
+    {
+     "name": "Plesni",
+     "description": "A foot slap performed during the fourth and fifth beats."
+    },
+    {
+     "name": "Hlopchi",
+     "description": "A jump apart followed by a jump together."
+    }
+   ],
+   "levels_and_jumps": "Includes jumps (hlopchi) as an improvisational variation.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The 11/16 Challenge",
+   "logline": "Discover the rhythmic complexity of the Bulgarian Kopanitsa, a dance that speeds up to test the limits of the line.",
+   "beats": [
+    "Introduction to the 11/16 rhythm.",
+    "Explanation of the 'digging' etymology.",
+    "Demonstration of the curved line formation.",
+    "Breakdown of the basic Gankino step.",
+    "Introduction of improvisational variations like the plesni.",
+    "The challenge: musicians accelerating the tempo."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the 11/16 step pattern",
+     "drills": [
+      "Practice the 2-2-3-2-2 count",
+      "Walk the grapevine pattern slowly",
+      "Coordinate the pause in the measure"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Curved line of dancers",
+    "Close-up of footwork",
+    "Hands holding belts"
+   ],
+   "instructor_persona": "A knowledgeable folk dance practitioner who emphasizes the connection between the rhythm and the regional history.",
+   "music_cue": "Traditional Bulgarian folk music in 11/16 meter."
+  },
+  "connections": [
+   {
+    "name": "Gankino horo",
+    "relation": "variant",
+    "note": "Often used interchangeably with Kopanitsa in international folk dance contexts."
+   },
+   {
+    "name": "Kopačka",
+    "relation": "variant",
+    "note": "A Serbian dance in 11/16, distinct from the Macedonian Kopačka."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-24T17:57:30Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "sound": "performance",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -278,6 +502,15 @@
    }
   }
  ],
- "fingerprint": "e4a9d28bb68f4f92",
- "updated": "2026-12-23"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 6,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/kopanitsa.json"
+ },
+ "fingerprint": "7ae7f5d25b0ff4a4",
+ "updated": "2026-12-24"
 }

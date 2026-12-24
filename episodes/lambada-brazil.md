@@ -1,6 +1,6 @@
 # Lambada — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-24 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed)
 
@@ -123,7 +123,7 @@ NARRATION: Step 1: Adopt a close embrace with arched legs
 NARRATION: Step 2: Step side-to-side on the 'quick-quick-slow' rhythm (1, 2, and)
 NARRATION: Footwork from the sources: Side-to-side steps on 'quick-quick-slow' counts; no front-to-back movement in original form
 NARRATION: Drill: Side-to-side stepping in place with arched legs
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -194,7 +194,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain upper body contact while allowing the hips to move in a wave-like motion
 NARRATION: Drill: Coordinated spine ripples (the whip motion)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -267,7 +267,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Execute a reactive outward rotation of the free leg on the 'slow' count
 NARRATION: Step 2: Maintain upper body contact while allowing the hips to move in a wave-like motion
 NARRATION: Drill: Balão apagado head rolls
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -336,9 +336,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 42 tutorial(s) of the latin-caribbean family studied · videos studied: 42
+Source: 46 tutorial(s) of the latin-caribbean family studied · videos studied: 46
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 2
-Cues: let it go; open lunge; simple turn; illusion; keep the connection with the foot; transfer the weight; lead with upper body; left right left; right left right; shift your weight; hands above the waist; one two three tap five six seven tap
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 3
+Cues: side close side; open out; keep your body up; let it go; open lunge; simple turn; illusion; keep the connection with the foot; transfer the weight; lead with upper body; left right left; right left right
 
 Sources (6): https://en.wikipedia.org/wiki/Lambada_(dance); https://www.wikidata.org/wiki/Q533946; https://pt.wikipedia.org/wiki/Lambada; https://es.wikipedia.org/wiki/Lambada; https://fr.wikipedia.org/wiki/Lambada; https://de.wikipedia.org/wiki/Lambada_(Tanz)

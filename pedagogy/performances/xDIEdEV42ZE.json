@@ -1,0 +1,82 @@
+{
+ "youtube_id": "xDIEdEV42ZE",
+ "slug": "champeta-colombia",
+ "dance": "Champeta",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T18:58:05Z",
+ "url": "https://www.youtube.com/watch?v=xDIEdEV42ZE",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor paved public square or park at night, illuminated by overhead streetlights",
+  "dancers": "group of about 20 mixed young adults and teenagers, men and women",
+  "formation_and_space": "semicircle formation of cheering and clapping participants with individuals taking turns stepping out to dance solo in the center",
+  "posture": "upright to slightly leaning forward, knees bent with bouncy weight distribution",
+  "footwork": "fast rhythmic stepping, kicks, leg extensions, and quick foot switches on the beat; detailed footwork speed obscured by camera movement",
+  "arms_and_hands": "arms swing, pump, or reach out dynamically; cheering participants clap hands overhead",
+  "hips_and_torso": "bouncing torso with frequent hip drops and pelvic movements during solos",
+  "partnering": "none, solo dancing within a group circle",
+  "levels_jumps_turns": "frequent deep squats, jumps, low leg sweeps, and floor touches during solos",
+  "costume_and_props": "matching black t-shirts with a colorful African continent graphic and lettering, black shorts, and white sneakers",
+  "cannot_infer": "exact foot placement and micro-weight shifts are obscured by rapid camera movements and low-light video compression",
+  "music_heard": {
+   "instruments": [
+    "synthesizer",
+    "electronic percussion",
+    "bass guitar"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 10,
+    "end_s": 22,
+    "what": "a dancer steps into the center and performs fast knee lifts and kicks with alternating foot touches while maintaining a bouncy squat"
+   },
+   {
+    "start_s": 37,
+    "end_s": 45,
+    "what": "a dancer drops low into a quick squat and rapidly kicks their legs out while shifting weight side to side"
+   },
+   {
+    "start_s": 110,
+    "end_s": 121,
+    "what": "a dancer executes quick low jumps with alternating leg extensions and rapid hip shaking in a deep squat"
+   },
+   {
+    "start_s": 150,
+    "end_s": 160,
+    "what": "a dancer performs synchronized high kicks followed by a sudden drop to the ground and a quick recovery"
+   },
+   {
+    "start_s": 224,
+    "end_s": 235,
+    "what": "a dancer drops to the floor with knees bent and spins rapidly on hands and feet in a low circle"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 2,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:08:49Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Solo champeta dancing in a group setting",
+    "why": "The video features characteristic champeta movements like rapid leg extensions, squats, and hip shaking, consistent with the dance's style and culture.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

@@ -1,13 +1,100 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Prolonged static posture holds",
+          "Complex Sanskrit textual interpretation"
+        ],
+        "counts": "Simple 4-count and 8-count beat patterns.",
+        "duration_minutes": "20",
+        "game_version": "Statue game: Children freeze into temple sculpture postures (Chowk or Tribhanga) when the music stops."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep knee bends",
+          "Rapid foot stamping",
+          "Sharp spinal twisting"
+        ],
+        "counts": "4-count slow rhythmic beats.",
+        "seated_version": "Perform mudras, eye isolations, and neck movements while seated comfortably on a chair.",
+        "standing_version": "Execute modified Chowk and Tribhanga stances with shallower knee bends near a barre or wall support.",
+        "tempo_and_range": "Maintain a slow to moderate tempo, limiting deep pliés and intense foot stamping."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Mastering the basic Chowk stance with flat feet, outward turned knees, and balanced weight.",
+          "source": "https://pt.wikipedia.org/wiki/Odissi"
+        },
+        {
+          "description": "Mastering the Tribhanga posture breaking the body line at head, torso, and hips.",
+          "source": "https://es.wikipedia.org/wiki/Odissi"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Fluid arm extensions holding standardized mudras (symbolic hand gestures) to express text or maintain geometric balance.",
+      "difficulty": "advanced",
+      "footwork": "Rhythmic stamping and heel-toe strikes executed in Chowk and Tribhanga stances, building from slow cadence to rapid accelerations.",
+      "formation_and_space": "Frontal orientation facing the audience; solo spatial paths or patterned group formations in contemporary dance-dramas.",
+      "hips_and_torso": "Independent lateral torso movements (bhangi) and hip deflection, creating soft S-shaped undulations contrasting with rigid lower-body stances.",
+      "levels_and_jumps": "Plié-like deep knee bends in Chowk stance; ground-level foot strikes; occasional Gotipua-derived acrobatic elements in specific traditional contexts.",
+      "partnering": "Primarily solo; synchronized or counterpointed group positioning in modern ensemble choreographies.",
+      "posture": "Erect spine engaging either Chowk (wide, square, masculine stance with outward bent knees) or Tribhanga (feminine posture with independent bends at head, chest, and hips forming an S-curve).",
+      "signature_moves": [
+        {
+          "description": "A square, masculine stance with knees turned outward and weight balanced equally on both feet.",
+          "name": "Chowk"
+        },
+        {
+          "description": "A feminine three-bend stance breaking the body axis independently at the neck, torso, and hips.",
+          "name": "Tribhanga"
+        }
+      ],
+      "tempo_feel": "Starts with slow, fluid, lyrical control and builds into fast, crisp, high-energy rhythmic climaxes.",
+      "what_to_avoid": "Avoid collapsing the spine, losing the crisp outward knee angle in Chowk, or muddying hand mudras and eye isolations."
+    },
+    "music_profile": {
+      "instruments": [
+        "Mardala (pakhawaj)",
+        "Flute",
+        "Violin",
+        "Sitar",
+        "Manjira (cymbals)"
+      ],
+      "meter": "Varies by tala (e.g., Ekatali, Rupaka, Tripata, Aditala)",
+      "mood_keywords": [
+        "devotional",
+        "lyrical",
+        "sensuous",
+        "rhythmic",
+        "serene"
+      ],
+      "musical_form": "Sequential structure progressing from devotional hymns to rhythmic non-melodic percussion and lyrical poetic verses.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Strict classical Odissi tala structures featuring progressive accelerations (crescendo) in Pallavi sections.",
+      "sound_description": "Melodic Odissi ragas sung in Sanskrit or Odia accompanied by flute and string instruments, driven by rhythmic percussion patterns on the mardala and crisp foot-bell resonance.",
+      "tempo_bpm": "60-160",
+      "vocal_style": "Classical Odissi vocal singing in Odia and Sanskrit, emphasizing classical ragas."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Chowk (Chauka): Wide square stance with feet turned outward, knees bent sideways at right angles, weight evenly balanced.",
+        "Tribhanga: Three-bend posture curving the head, torso, and hips independently into an S-shape."
+      ],
+      "formation": "Solo performance presented frontally to the audience, or group ensemble compositions in modern Natya productions.",
+      "level_notes": "Training begins with foundational footwork, torso isolations (bhangi), and mudras, mastering chowk and tribhanga positions before progressing to Pallavi and Abhinaya.",
+      "rhythm": "Set to Odissi talas such as Ekatali, Khemata, Rupaka, Tripata, Jhampa, Jati Tala, Adatali, Matha, and Aditala."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "bd47abf9076a48b4f4b705a3b1d88b92ad7b8518fdb6a4b5e7eea53b6fedf998",
+  "fingerprint": "14e085731f4bfa3a1d4b79062c4a79257b6a94597692c36cd762374f14c84005",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +102,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, social_formats, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +118,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact video recording guidelines for assessing computer vision tracking of Tribhanga spinal curves? Evidence needed: Motion capture datasets of certified Odissi gurus performing basic bhangis."
     ]
   },
   "id": "atlas:odissi",
@@ -45,8 +130,18 @@
   ],
   "music_options": [],
   "name": "Odissi",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "716527779c21962c",
+      "next_evidence": "Motion capture datasets of certified Odissi gurus performing basic bhangis.",
+      "question": "What are the exact video recording guidelines for assessing computer vision tracking of Tribhanga spinal curves?",
+      "source": "https://fr.wikipedia.org/wiki/Odissi",
+      "status": "candidate_unreviewed",
+      "why_needed": "To train algorithmic pose-estimation models accurately without misinterpreting Odissi's intentional body isolations as posture flaws."
+    }
+  ],
+  "research_file": "research_results/odissi.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +153,12 @@
   "slug": "odissi",
   "sources": [
     "https://en.wikipedia.org/wiki/Odissi",
-    "https://www.britannica.com/art/odissi"
+    "https://www.wikidata.org/wiki/Q2014687",
+    "https://es.wikipedia.org/wiki/Odissi",
+    "https://fr.wikipedia.org/wiki/Odissi",
+    "https://pt.wikipedia.org/wiki/Odissi",
+    "https://de.wikipedia.org/wiki/Odissi",
+    "https://archive.org/details/odissidance00cent"
   ],
   "state": "teaching_withheld",
   "video_evidence": []

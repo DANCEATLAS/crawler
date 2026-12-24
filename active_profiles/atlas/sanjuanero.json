@@ -1,13 +1,57 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "portrays courting, falling in love, and a symbolic marriage",
+      "posture": "combines soft movements close to the ground with strong Spanish-influenced postures where bodies are lifted",
+      "signature_moves": [],
+      "tempo_feel": "made more agile, majestic, and lively through evolutionary modifications since 1968",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "majestic",
+        "playful"
+      ],
+      "musical_form": "subgénero del bambuco",
+      "reference_recordings": [
+        {
+          "artist": "Garzon y Collazos",
+          "title": "Sanjuanero"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A bambuco subgenre melody styled in the mold of the Rajaleña, featuring string instrumentation and traditional Colombian folk arrangements.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4d80d3ef1d46d8c6e30571fa7a5a68f80d1f47ae2624438ee44b77470997efe6",
+  "fingerprint": "53f88f2c5864f91ed74c566cd7f690fd2e3d189080d9206fa05e1a5246525777",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +59,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, formation_and_space, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the exact rhythmic counts and physical execution details for the three basic steps (caminado, bambuqueado, contradanza)? Evidence needed: Field manuals or regional dance instructional texts from Huila."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +89,18 @@
   ],
   "music_options": [],
   "name": "Sanjuanero",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "4c3278e670535dd3",
+      "next_evidence": "Field manuals or regional dance instructional texts from Huila.",
+      "question": "What are the exact rhythmic counts and physical execution details for the three basic steps (caminado, bambuqueado, contradanza)?",
+      "source": "https://en.wikipedia.org/wiki/Sanjuanero",
+      "status": "candidate_unreviewed",
+      "why_needed": "Essential for accurate interactive teaching modules and step-by-step breakdowns."
+    }
+  ],
+  "research_file": "research_results/sanjuanero.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +112,8 @@
   "slug": "sanjuanero",
   "sources": [
     "https://en.wikipedia.org/wiki/Sanjuanero",
-    "https://www.huila.gov.co/"
+    "https://www.wikidata.org/wiki/Q7418595",
+    "https://es.wikipedia.org/wiki/Sanjuanero"
   ],
   "state": "researching",
   "video_evidence": [

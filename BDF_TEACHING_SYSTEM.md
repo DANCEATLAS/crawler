@@ -1,80 +1,80 @@
 # How to teach anyone to dance — the evidence behind the Best Dance Friend
 
-_Rebuilt 2026-12-23 by `pipeline/teaching.py`. It grows every night at no cost. These are machine readings, not yet reviewed by a person: every line links to the moment in the video or to the source. Everything above the heading *The evidence* is the summary; everything below it is the proof._
+_Rebuilt 2026-12-24 by `pipeline/teaching.py`. It grows every night at no cost. These are machine readings, not yet reviewed by a person: every line links to the moment in the video or to the source. Everything above the heading *The evidence* is the summary; everything below it is the proof._
 
 ## Where the research stands
 
 | | |
 |---|---:|
-| Teachers ranked by what learners wrote under their lessons | 1,022 |
-| Teachers whose method has been studied | 412 |
-| Lessons watched for teaching method | 449 (185 of them teach the basics every dance shares) |
-| Dances and dance families those lessons cover | 194 dances, 10 families |
-| Learner comments read (kept as themes, no names) | 19,487 |
-| Moments where a teacher adapts to a difficulty | 471 |
-| Research notes with checked quotes | 142 of 147 topics, and 87 papers from the open search (655 findings) |
+| Teachers ranked by what learners wrote under their lessons | 1,033 |
+| Teachers whose method has been studied | 419 |
+| Lessons watched for teaching method | 459 (188 of them teach the basics every dance shares) |
+| Dances and dance families those lessons cover | 199 dances, 10 families |
+| Learner comments read (kept as themes, no names) | 19,333 |
+| Moments where a teacher adapts to a difficulty | 475 |
+| Research notes with checked quotes | 142 of 147 topics, and 90 papers from the open search (658 findings) |
 | Teaching practices backed by two or more kinds of evidence | 39 of 43 (28 by all three) |
 | Default rules that stand on teachers and studies alone, with nothing from learners' comments | 38 of 39 |
-| Answers to a difficulty that stand on what the films show | 18 of 25 (7 on learners' comments alone) |
-| On film: difficulties a teacher names when offering another way; moments before a hard part and after a mistake | 420; 627 |
+| Answers to a difficulty that stand on what the films show | 18 of 24 (6 on learners' comments alone) |
+| On film: difficulties a teacher names when offering another way; moments before a hard part and after a mistake | 421; 636 |
 
 Three kinds of evidence are joined for every practice: **teachers** (at least three ranked teachers do it), **learners** (their comments speak of it) and **research** (a note with checked quotes). ●●● means all three.
 
-New in the last seven days: 143 lessons studied (Akosua Akoto, Alyssa Kuhn, Arthritis Adventure, Anna McNulty, BHANGRAlicious, Baila Facilito, Ballet For All, Ballet Reign, Ballet with Kate), 70 research notes.
+New in the last seven days: 102 lessons studied (375 Dance Studio, Akosua Akoto, Baila Facilito, Beginner Dance Tutorials, Beyond The Moves, Blacka Di Danca, Bletchley Park, BodyKinect by Kendall), 60 research notes.
 
 ## The teaching DNA so far
 
 What a teacher does, wherever two or more kinds of evidence agree. This list grows and changes as the evidence does.
 
 **See it**
-- Show the step from behind or mirrored, so it can be copied directly. ●●● (34 teachers in 8 dance families; 100 learner comments; 8 research notes)
+- Show the step from behind or mirrored, so it can be copied directly. ●●● (35 teachers in 8 dance families; 99 learner comments; 8 research notes)
 - Put the counts and the step names on the screen. ●● (0 teachers in 0 dance families; 3 learner comments; 2 research notes)
-- Show the whole thing once at speed before breaking it down. ●●● (23 teachers in 7 dance families; 6 learner comments; 7 research notes)
+- Show the whole thing once at speed before breaking it down. ●●● (25 teachers in 8 dance families; 6 learner comments; 7 research notes)
 
 **Build it**
-- Teach one small piece at a time and practise it before adding the next. ●●● (277 teachers in 10 dance families; 174 learner comments; 7 research notes)
-- Feet first; add arms, styling and turns only when the feet are steady. ●●● (135 teachers in 10 dance families; 7 learner comments; 3 research notes)
-- Start slow and speed up in steps to full tempo. ●●● (63 teachers in 10 dance families; 17 learner comments; 4 research notes)
-- Count out loud or speak the rhythm. ●●● (120 teachers in 10 dance families; 35 learner comments; 26 research notes)
-- Bring in the music early, not only at the end. ●●● (85 teachers in 9 dance families; 28 learner comments; 18 research notes)
-- Repeat more than feels necessary, with follow-along rounds. ●●● (188 teachers in 10 dance families; 42 learner comments; 18 research notes)
+- Teach one small piece at a time and practise it before adding the next. ●●● (283 teachers in 10 dance families; 168 learner comments; 7 research notes)
+- Feet first; add arms, styling and turns only when the feet are steady. ●●● (137 teachers in 10 dance families; 7 learner comments; 3 research notes)
+- Start slow and speed up in steps to full tempo. ●●● (64 teachers in 10 dance families; 17 learner comments; 4 research notes)
+- Count out loud or speak the rhythm. ●●● (124 teachers in 10 dance families; 32 learner comments; 26 research notes)
+- Bring in the music early, not only at the end. ●●● (85 teachers in 9 dance families; 28 learner comments; 19 research notes)
+- Repeat more than feels necessary, with follow-along rounds. ●●● (192 teachers in 10 dance families; 42 learner comments; 18 research notes)
 - End with a recap and one small practice to take away. ●●● (37 teachers in 8 dance families; 4 learner comments; 7 research notes)
 - Once a step holds, change one thing (the song, the direction, where it starts) and let the learner find it again. ●● (14 teachers in 6 dance families; 0 learner comments; 1 research note)
 
 **Feel it**
-- Give an image to aim at instead of a muscle to control. ●●● (25 teachers in 8 dance families; 35 learner comments; 6 research notes)
+- Give an image to aim at instead of a muscle to control. ●●● (25 teachers in 8 dance families; 14 learner comments; 6 research notes)
 - Teach the feeling and the bounce before precision. ●●● (56 teachers in 8 dance families; 46 learner comments; 27 research notes)
 - Say where the dance comes from and what it means. ●●● (5 teachers in 5 dance families; 14 learner comments; 13 research notes)
-- Invite the learner to vary it and make it their own. ●● (23 teachers in 4 dance families; 0 learner comments; 15 research notes)
+- Invite the learner to vary it and make it their own. ●● (24 teachers in 4 dance families; 0 learner comments; 15 research notes)
 - Open or close with a moment to arrive: breath, music, thanks. ●● (14 teachers in 3 dance families; 0 learner comments; 10 research notes)
-- Say what a movement is for, or where it comes from, before showing its shape, so that it is lived and not copied. ●●● (25 teachers in 6 dance families; 5 learner comments; 5 research notes)
+- Say what a movement is for, or where it comes from, before showing its shape, so that it is lived and not copied. ●●● (26 teachers in 6 dance families; 5 learner comments; 5 research notes)
 - Ask the learner to take on the dance's character and attitude, the way an actor takes on a part. ●● (10 teachers in 2 dance families; 0 learner comments; 6 research notes)
 
 **Stay with it**
-- Get the learner dancing something real in the first minutes. ●●● (158 teachers in 10 dance families; 28 learner comments; 5 research notes)
-- Tell learners they can do it, and name each small win. ●●● (187 teachers in 10 dance families; 49 learner comments; 17 research notes)
-- Treat mistakes as normal, and show your own. ●●● (67 teachers in 10 dance families; 5 learner comments; 12 research notes)
+- Get the learner dancing something real in the first minutes. ●●● (161 teachers in 10 dance families; 28 learner comments; 5 research notes)
+- Tell learners they can do it, and name each small win. ●●● (189 teachers in 10 dance families; 49 learner comments; 17 research notes)
+- Treat mistakes as normal, and show your own. ●●● (68 teachers in 10 dance families; 5 learner comments; 12 research notes)
 - Bring humour and visible joy. ●●● (50 teachers in 7 dance families; 104 learner comments; 22 research notes)
-- Offer choices: the tempo, the variation, when to pause. ●●● (35 teachers in 7 dance families; 5 learner comments; 20 research notes)
-- Connect the learner with others: a partner, a challenge, something to share. ●●● (28 teachers in 9 dance families; 8 learner comments; 46 research notes)
-- Give a reason to come back: the next step, a series, a routine. ●●● (176 teachers in 10 dance families; 20 learner comments; 27 research notes)
+- Offer choices: the tempo, the variation, when to pause. ●●● (36 teachers in 7 dance families; 5 learner comments; 20 research notes)
+- Connect the learner with others: a partner, a challenge, something to share. ●●● (29 teachers in 8 dance families; 8 learner comments; 49 research notes)
+- Give a reason to come back: the next step, a series, a routine. ●●● (179 teachers in 10 dance families; 17 learner comments; 27 research notes)
 
 **Fit the person**
-- Name the common mistake and show the fix. ●●● (93 teachers in 10 dance families; 17 learner comments; 3 research notes)
-- Offer an easier version the moment a step is hard. ●●● (40 teachers in 6 dance families; 5 learner comments; 10 research notes)
-- Offer a harder version to those who are ready. ●●● (96 teachers in 10 dance families; 22 learner comments; 12 research notes)
-- Give options for different bodies, small rooms and no partner. ●●● (39 teachers in 8 dance families; 105 learner comments; 20 research notes)
-- Teach learners how to check themselves. ●●● (31 teachers in 8 dance families; 11 learner comments; 12 research notes)
-- Ask what already feels natural to the learner, and start the movement from there. ●● (30 teachers in 7 dance families; 2 learner comments; 2 research notes)
+- Name the common mistake and show the fix. ●●● (95 teachers in 10 dance families; 17 learner comments; 3 research notes)
+- Offer an easier version the moment a step is hard. ●●● (42 teachers in 6 dance families; 3 learner comments; 10 research notes)
+- Offer a harder version to those who are ready. ●●● (97 teachers in 9 dance families; 22 learner comments; 12 research notes)
+- Give options for different bodies, small rooms and no partner. ●●● (39 teachers in 7 dance families; 95 learner comments; 20 research notes)
+- Teach learners how to check themselves. ●●● (31 teachers in 8 dance families; 8 learner comments; 12 research notes)
+- Ask what already feels natural to the learner, and start the movement from there. ●● (31 teachers in 7 dance families; 2 learner comments; 2 research notes)
 
 **Be a mentor**
-- Say what the learner may be feeling, and answer it. ●● (174 teachers in 10 dance families; 0 learner comments; 10 research notes)
+- Say what the learner may be feeling, and answer it. ●● (176 teachers in 10 dance families; 0 learner comments; 10 research notes)
 - Share your own beginnings and struggles. ●● (15 teachers in 4 dance families; 0 learner comments; 4 research notes)
-- Say, and show, that dance belongs to everybody. ●●● (83 teachers in 10 dance families; 19 learner comments; 7 research notes)
-- Treat the learner as a dancer from the first minute. ●●● (21 teachers in 7 dance families; 3 learner comments; 9 research notes)
-- Show the road ahead and how long it honestly takes. ●●● (24 teachers in 9 dance families; 6 learner comments; 8 research notes)
-- Ask the learner to notice how it felt. ●● (57 teachers in 9 dance families; 0 learner comments; 15 research notes)
-- Give permission to pause and to come back tomorrow. ●● (44 teachers in 8 dance families; 0 learner comments; 8 research notes)
+- Say, and show, that dance belongs to everybody. ●●● (85 teachers in 10 dance families; 19 learner comments; 7 research notes)
+- Treat the learner as a dancer from the first minute. ●●● (22 teachers in 7 dance families; 3 learner comments; 9 research notes)
+- Show the road ahead and how long it honestly takes. ●●● (24 teachers in 10 dance families; 6 learner comments; 8 research notes)
+- Ask the learner to notice how it felt. ●● (58 teachers in 9 dance families; 0 learner comments; 15 research notes)
+- Give permission to pause and to come back tomorrow. ●● (45 teachers in 8 dance families; 0 learner comments; 8 research notes)
 
 **Pass it on**
 - Say why you teach it this way, so the learner can pass it on. ●● (6 teachers in 3 dance families; 0 learner comments; 3 research notes)
@@ -83,16 +83,16 @@ What a teacher does, wherever two or more kinds of evidence agree. This list gro
 
 What is hard, what the teachers offer for it, and what the research adds. Built only from the evidence below. A difficulty is first what the films show: the one a teacher names when offering another way, and what a teacher does before a hard part and after a mistake. What learners wrote under lessons was read until 21 December 2026 and is not added to.
 
-**Regression** (149 teachers on film; 3 comments)
+**Regression** (152 teachers on film; 1 comment)
 - Teachers name it: The learner may find it difficult to perform large circular hip rotations.; Not feeling the weight transfer and balance correctly during forward and backward steps; The hop step might be too challenging for some.
 - Before a hard part: The teacher offers a simplified starting point on the spot if learners struggle at first. ([АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ, First steps (basics)](https://www.youtube.com/watch?v=iIZTgea3lZI&t=195s))
 - Before a hard part: The teacher offers a way to break down the movement if the learner is not feeling it, suggesting they focus on pushing forward and turning the leg. ([Oleg Astakhov, Weight transfer and balance (basics)](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=546s))
-- Learners wrote: trouble with hopping on one foot and weak feet; trouble rolling flat down and back up again
+- Learners wrote: trouble rolling flat down and back up again
 - A teacher's answer: The learner may find it difficult to perform large circular hip rotations. → The teacher suggests starting with a smaller range of motion and gradually increasing it. ([АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ, First steps (basics)](https://www.youtube.com/watch?v=7VbynFspxsM&t=105s))
 - A teacher's answer: The learner may find it difficult to perform circular knee rotations. → The teacher advises the learner to adjust the range of motion based on their own physical condition. ([АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ, First steps (basics)](https://www.youtube.com/watch?v=7VbynFspxsM&t=156s))
 - Research: Encourage action exploration and allow learners to test different movement variations, as motor variability can facilitate faster learning.
 
-**Normalise mistakes** (91 teachers on film; 5 comments)
+**Normalise mistakes** (93 teachers on film; 5 comments)
 - Teachers name it: Marching in place can look too stiff; The learner may find it confusing to switch between leader and follower roles.; Losing the thread or the rhythm while practicing alone
 - After a mistake: The teacher laughs at her own demonstration of a wrong turn, showing that mistakes are a normal part of learning. ([BodyKinect by Kendall, Fouetté](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=154s))
 - After a mistake: The teacher tells the learner to lift their legs to see the steps more clearly, framing the adjustment as a way to make the learning process easier. ([Oleg Astakhov, Swing](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=90s))
@@ -110,7 +110,7 @@ What is hard, what the teachers offer for it, and what the research adds. Built 
 - A teacher's answer: holding single leg balance → look over to the side while holding the knee up for extra challenge ([SeniorShape Fitness, Weight transfer and balance (basics)](https://www.youtube.com/watch?v=uJZk7jafw-o&t=133s))
 - Research: Encourage action exploration and allow learners to test different movement variations, as motor variability can facilitate faster learning.
 
-**Error correction** (85 teachers on film; 14 comments)
+**Error correction** (87 teachers on film; 14 comments)
 - Before a hard part: The teacher explains the process of transferring weight, instructing the learner to lift their heel, push up, and then push from the left foot to the middle. ([Oleg Astakhov, Weight transfer and balance (basics)](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=126s))
 - Before a hard part: The teacher explains the correct knee alignment for a plié, emphasizing the importance of not overextending. ([BodyKinect by Kendall, Fouetté](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=66s))
 - Learners wrote: difficulty isolating chest without moving shoulders or waist; landing both feet at the same time and hop back balance; getting stepped on or stuck going backwards
@@ -118,16 +118,16 @@ What is hard, what the teachers offer for it, and what the research adds. Built 
 - A teacher's answer: The teacher explains the correct knee alignment for a plié, emphasizing the importance of not overextending. ([BodyKinect by Kendall, Fouetté](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=66s))
 - Research: Provide feedback after the movement is completed rather than during it to encourage independent learning.
 
-**Body adaptation** (82 teachers on film; 86 comments)
+**Body adaptation** (83 teachers on film; 76 comments)
 - Teachers name it: The learner may not have access to a ballet barre for practicing fouettés.; The learner might find the arm movements repetitive.; Not having enough space to run around
 - Before a hard part: The teacher gives body adaptation advice on foot placement depending on shoes and floor surface. ([АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ, First steps (basics)](https://www.youtube.com/watch?v=iIZTgea3lZI&t=370s))
 - Before a hard part: The teacher suggests using a chair or a barre for support, making the exercise accessible for home practice. ([BodyKinect by Kendall, Fouetté](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=543s))
-- Learners wrote: returning after injuries, surgeries, or long breaks; age-related challenges like being in 50s, 60s, or 70s; knee pain and joint discomfort
+- Learners wrote: returning after injuries, surgeries, or long breaks; knee pain and joint discomfort; physical limitations like arthritis and chronic pain make following difficult
 - A teacher's answer: The learner may not have access to a ballet barre for practicing fouettés. → The teacher suggests using a chair or any sturdy object to hold onto for support. ([BodyKinect by Kendall, Fouetté](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=543s))
 - A teacher's answer: The learner might find the arm movements repetitive. → The teacher suggests moving the arms forward, backward, or in any direction that feels natural. ([Rianna Bartuli, First steps (basics)](https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=294s))
 - Research: Encourage action exploration and allow learners to test different movement variations, as motor variability can facilitate faster learning.
 
-**Praise and expectancy** (69 teachers on film)
+**Praise and expectancy** (70 teachers on film)
 - Before a hard part: The teacher encourages the learner to stop stalling and finally begin the wonderful workout. ([Dmitry Dixon, Dancing as exercise (basics)](https://www.youtube.com/watch?v=s33nkIW4NQk&t=50s))
 - Before a hard part: The teacher acknowledges that the next part can be confusing and suggests practicing it multiple times. ([Line Dance with Coral, Line dance](https://www.youtube.com/watch?v=EAP1E-B5qk8&t=112s))
 - A teacher's answer: The teacher encourages the learner to stop stalling and finally begin the wonderful workout. ([Dmitry Dixon, Dancing as exercise (basics)](https://www.youtube.com/watch?v=s33nkIW4NQk&t=50s))
@@ -140,14 +140,14 @@ What is hard, what the teachers offer for it, and what the research adds. Built 
 - A teacher's answer: The music speed or kick height might feel challenging → Take your kicks higher or keep them low, adjust tempo as needed ([Jenny McClendon, Electric Slide](https://www.youtube.com/watch?v=uZXQuqPnp8g&t=162s))
 - Research: Invite learners to try a short bout of aerobic movement or a warm-up before tackling a new motor skill to prime acquisition.
 
-**Quick win** (20 teachers on film)
+**Quick win** (21 teachers on film)
 - Before a hard part: The teacher guides the learners through hip movements to warm up before the main steps. ([Respirar para Sanar, Older beginners (basics)](https://www.youtube.com/watch?v=2yRLziLyMhU&t=20s))
 - Before a hard part: The teacher breaks down the basic step and tells leaders and followers where to start. ([Passion4dancing, swing dance](https://www.youtube.com/watch?v=0l-IrUpWEUI&t=43s))
 - A teacher's answer: The teacher guides the learners through hip movements to warm up before the main steps. ([Respirar para Sanar, Older beginners (basics)](https://www.youtube.com/watch?v=2yRLziLyMhU&t=20s))
 - A teacher's answer: The teacher breaks down the basic step and tells leaders and followers where to start. ([Passion4dancing, swing dance](https://www.youtube.com/watch?v=0l-IrUpWEUI&t=43s))
 - Research: Incorporate music early in the learning process to leverage its role as a natural reward system.
 
-**Rest and kindness** (20 teachers on film)
+**Rest and kindness** (21 teachers on film)
 - Before a hard part: The teacher advises the learner not to tense their muscles and to only move as far as their shoulder allows, emphasizing comfort. ([Baila Facilito, First steps (basics)](https://www.youtube.com/watch?v=WEiSsx3JOOM&t=71s))
 - Before a hard part: The teacher encourages the learner to feel comfortable rewinding the video if they have not grasped the steps. ([The Krikos Learning Co., Hasapiko](https://www.youtube.com/watch?v=3OKRx3e5xjc&t=28s))
 - A teacher's answer: The teacher advises the learner not to tense their muscles and to only move as far as their shoulder allows, emphasizing comfort. ([Baila Facilito, First steps (basics)](https://www.youtube.com/watch?v=WEiSsx3JOOM&t=71s))
@@ -234,26 +234,26 @@ What is hard, what the teachers offer for it, and what the research adds. Built 
 
 ## The mentor: voice, beliefs and how feelings are met
 
-Who is teaching, beyond what is taught. Read in all 449 lessons and talks studied. A second, narrower look at the mentor alone has been taken at 449 lessons.
+Who is teaching, beyond what is taught. Read in all 459 lessons and talks studied. A second, narrower look at the mentor alone has been taken at 459 lessons.
 
-- The voice of the teachers studied: warm 372, patient 331, precise 268, energetic 235, playful 194, calm 137, direct 114, gentle 70, passionate 51, humorous 21
-- **How they open** (seen 417 times with 383 teachers): Greets the viewers and introduces shuffle dance basics specifically tailored for older adults and those finding it difficult to train. ([АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ](https://www.youtube.com/watch?v=7VbynFspxsM)); The teacher introduces the topic of weight transfer and balance, explaining that he will show some very important exercises to teach the learner how to transfer weight correctly. ([Oleg Astakhov](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=1s)); The teacher introduces the lesson, listing the turns to be covered and inviting the learner to find a space to move. ([BodyKinect by Kendall](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=6s))
-- **Before a hard part** (seen 603 times with 313 teachers): The teacher offers a simplified starting point on the spot if learners struggle at first. ([АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ](https://www.youtube.com/watch?v=iIZTgea3lZI&t=195s)); The teacher guides the learner through a specific exercise to prepare their feet for pushing, instructing them to close their legs, bend their foot, and press into it. ([Oleg Astakhov](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=64s)); The teacher explains the correct knee alignment for a plié, emphasizing the importance of not overextending. ([BodyKinect by Kendall](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=66s))
-- **After a mistake** (seen 154 times with 122 teachers): The teacher shares her own past confusion about the term 'close your ribcage' to make the concept relatable and less intimidating. ([BodyKinect by Kendall](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=96s)); The teacher tells the learner to lift their legs to see the steps more clearly, framing the adjustment as a way to make the learning process easier. ([Oleg Astakhov](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=90s)); The teacher says it can get confusing if you don't do it lots of times, and then repeats the sequence. ([Line Dance with Coral](https://www.youtube.com/watch?v=EAP1E-B5qk8&t=138s))
-- **After a success** (seen 180 times with 139 teachers): The teacher encourages the learner and expresses hope that the explanation was clear. ([АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ](https://www.youtube.com/watch?v=iIZTgea3lZI&t=84s)); The teacher encourages the learner to keep practicing the movement, noting that with enough practice, the square movement will become more like a rainbow. ([Oleg Astakhov](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=196s)); The teacher tells the learner to leave a like if they know the song. ([Dmitry Dixon](https://www.youtube.com/watch?v=s33nkIW4NQk&t=84s))
-- **Checking in** (seen 142 times with 113 teachers): The teacher asks the learner to stop and check their position, ensuring they have two high balls of the feet in a pressured position. ([Oleg Astakhov](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=252s)); The teacher encourages the learner to return to the basics if they feel lost or overwhelmed during the turn breakdown. ([BodyKinect by Kendall](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=371s)); The teacher prompts learners to inhale through the nose and exhale through the mouth. ([Respirar para Sanar](https://www.youtube.com/watch?v=2yRLziLyMhU&t=36s))
-- **How they close** (seen 200 times with 192 teachers): The teacher transitions the learner into practicing the full sequence along with the music. ([АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ](https://www.youtube.com/watch?v=iIZTgea3lZI&t=508s)); The teacher invites the learner to check out their website for more in-depth dancing programs if they want to learn more technique. ([Oleg Astakhov](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=553s)); The teacher praises the dancers and encourages them to layer technique step by step. ([BodyKinect by Kendall](https://www.youtube.com/watch?v=PYyWPSKggF0&t=443s))
+- The voice of the teachers studied: warm 381, patient 338, precise 275, energetic 243, playful 197, calm 140, direct 115, gentle 70, passionate 52, humorous 21
+- **How they open** (seen 425 times with 388 teachers): Greets the viewers and introduces shuffle dance basics specifically tailored for older adults and those finding it difficult to train. ([АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ](https://www.youtube.com/watch?v=7VbynFspxsM)); The teacher introduces the topic of weight transfer and balance, explaining that he will show some very important exercises to teach the learner how to transfer weight correctly. ([Oleg Astakhov](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=1s)); The teacher introduces the lesson, listing the turns to be covered and inviting the learner to find a space to move. ([BodyKinect by Kendall](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=6s))
+- **Before a hard part** (seen 612 times with 317 teachers): The teacher offers a simplified starting point on the spot if learners struggle at first. ([АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ](https://www.youtube.com/watch?v=iIZTgea3lZI&t=195s)); The teacher guides the learner through a specific exercise to prepare their feet for pushing, instructing them to close their legs, bend their foot, and press into it. ([Oleg Astakhov](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=64s)); The teacher explains the correct knee alignment for a plié, emphasizing the importance of not overextending. ([BodyKinect by Kendall](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=66s))
+- **After a mistake** (seen 156 times with 124 teachers): The teacher shares her own past confusion about the term 'close your ribcage' to make the concept relatable and less intimidating. ([BodyKinect by Kendall](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=96s)); The teacher tells the learner to lift their legs to see the steps more clearly, framing the adjustment as a way to make the learning process easier. ([Oleg Astakhov](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=90s)); The teacher says it can get confusing if you don't do it lots of times, and then repeats the sequence. ([Line Dance with Coral](https://www.youtube.com/watch?v=EAP1E-B5qk8&t=138s))
+- **After a success** (seen 184 times with 141 teachers): The teacher encourages the learner and expresses hope that the explanation was clear. ([АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ](https://www.youtube.com/watch?v=iIZTgea3lZI&t=84s)); The teacher encourages the learner to keep practicing the movement, noting that with enough practice, the square movement will become more like a rainbow. ([Oleg Astakhov](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=196s)); The teacher tells the learner to leave a like if they know the song. ([Dmitry Dixon](https://www.youtube.com/watch?v=s33nkIW4NQk&t=84s))
+- **Checking in** (seen 144 times with 114 teachers): The teacher asks the learner to stop and check their position, ensuring they have two high balls of the feet in a pressured position. ([Oleg Astakhov](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=252s)); The teacher encourages the learner to return to the basics if they feel lost or overwhelmed during the turn breakdown. ([BodyKinect by Kendall](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=371s)); The teacher prompts learners to inhale through the nose and exhale through the mouth. ([Respirar para Sanar](https://www.youtube.com/watch?v=2yRLziLyMhU&t=36s))
+- **How they close** (seen 203 times with 195 teachers): The teacher transitions the learner into practicing the full sequence along with the music. ([АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ](https://www.youtube.com/watch?v=iIZTgea3lZI&t=508s)); The teacher invites the learner to check out their website for more in-depth dancing programs if they want to learn more technique. ([Oleg Astakhov](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=553s)); The teacher praises the dancers and encourages them to layer technique step by step. ([BodyKinect by Kendall](https://www.youtube.com/watch?v=PYyWPSKggF0&t=443s))
 - **Who can dance** (103 teachers): Dancing and learning shuffle moves are accessible to older adults and those who find training difficult. ([АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ](https://www.youtube.com/watch?v=7VbynFspxsM&t=5s)); Dancing and exercising together is for everyone to enjoy happily. ([Respirar para Sanar](https://www.youtube.com/watch?v=2yRLziLyMhU&t=12s)); Dance workouts are accessible to everyone and tailored specifically for the learner's needs. ([Dmitry Dixon](https://www.youtube.com/watch?v=s33nkIW4NQk&t=2s))
-- **What dancing is for** (75 teachers): Dancing is for social situations, like weddings and parties, where you can have fun with others. ([Oleg Astakhov](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=39s)); Dancing should be fun and in a good mood rather than a strict obligation or chore. ([Dmitry Dixon](https://www.youtube.com/watch?v=s33nkIW4NQk&t=50s)); Line dancing is versatile and can be performed to almost any country song. ([Line Dance with Coral](https://www.youtube.com/watch?v=EAP1E-B5qk8&t=31s))
-- **How people learn** (189 teachers): Repetition is the mother of learning for building muscle memory in the body. ([АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ](https://www.youtube.com/watch?v=iIZTgea3lZI&t=558s)); Dance technique is learned layer by layer, starting with the very first progression and working forward or backward. ([BodyKinect by Kendall](https://www.youtube.com/watch?v=PYyWPSKggF0&t=448s)); Consistent practice and patience are the keys to overcoming initial difficulties in learning to dance. ([Rianna Bartuli](https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=346s))
-- **What a teacher is for** (18 teachers): The teacher's role is to help people learn to dance simply and socially, not to teach complex technique. ([Oleg Astakhov](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=20s)); A teacher's role is to prepare learners to dance in any club, enabling them to participate rather than just watch. ([Get Dance](https://www.youtube.com/watch?v=3zuDd9PsoK4&t=32s)); A teacher acts as a role model who must act respectfully and teach others who want to learn. ([John Hupfield](https://www.youtube.com/watch?v=TMfORbFjJ6Q&t=439s))
-- When the learner feels **frustrated** (met 80 times): The teacher acknowledges that the movement can be difficult to explain and offers to break it down into smaller, more manageable parts. ([Oleg Astakhov](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=546s)); The teacher validates the feeling by sharing her own past confusion about the term 'close your ribcage'. ([BodyKinect by Kendall](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=101s))
+- **What dancing is for** (76 teachers): Dancing is for social situations, like weddings and parties, where you can have fun with others. ([Oleg Astakhov](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=39s)); Dancing should be fun and in a good mood rather than a strict obligation or chore. ([Dmitry Dixon](https://www.youtube.com/watch?v=s33nkIW4NQk&t=50s)); Line dancing is versatile and can be performed to almost any country song. ([Line Dance with Coral](https://www.youtube.com/watch?v=EAP1E-B5qk8&t=31s))
+- **How people learn** (192 teachers): Repetition is the mother of learning for building muscle memory in the body. ([АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ](https://www.youtube.com/watch?v=iIZTgea3lZI&t=558s)); Dance technique is learned layer by layer, starting with the very first progression and working forward or backward. ([BodyKinect by Kendall](https://www.youtube.com/watch?v=PYyWPSKggF0&t=448s)); Consistent practice and patience are the keys to overcoming initial difficulties in learning to dance. ([Rianna Bartuli](https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=346s))
+- **What a teacher is for** (19 teachers): The teacher's role is to help people learn to dance simply and socially, not to teach complex technique. ([Oleg Astakhov](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=20s)); A teacher's role is to prepare learners to dance in any club, enabling them to participate rather than just watch. ([Get Dance](https://www.youtube.com/watch?v=3zuDd9PsoK4&t=32s)); The teacher provides a standard, repeatable class structure that they would use in a professional masterclass setting. ([Kathryn Morgan](https://www.youtube.com/watch?v=ZSIfgTOowYk&t=14s))
+- When the learner feels **frustrated** (met 82 times): The teacher acknowledges that the movement can be difficult to explain and offers to break it down into smaller, more manageable parts. ([Oleg Astakhov](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=546s)); The teacher validates the feeling by sharing her own past confusion about the term 'close your ribcage'. ([BodyKinect by Kendall](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=101s))
 - When the learner feels **awkward** (met 79 times): The teacher encourages the learner to have fun and add as much body sway as they want, making it easier to change weight. ([Oleg Astakhov](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=182s)); Jokes about feeling clumsy or looking like a fool while doing the moves together. ([Dmitry Dixon](https://www.youtube.com/watch?v=s33nkIW4NQk&t=230s))
-- When the learner feels **overwhelmed** (met 43 times): The teacher advises students to return to the basics and focus on the fundamental positions when they feel lost or confused. ([BodyKinect by Kendall](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=370s)); The teacher acknowledges that the steps can be confusing and suggests repeating the sequence multiple times. ([Line Dance with Coral](https://www.youtube.com/watch?v=EAP1E-B5qk8&t=138s))
+- When the learner feels **overwhelmed** (met 44 times): The teacher advises students to return to the basics and focus on the fundamental positions when they feel lost or confused. ([BodyKinect by Kendall](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=370s)); The teacher acknowledges that the steps can be confusing and suggests repeating the sequence multiple times. ([Line Dance with Coral](https://www.youtube.com/watch?v=EAP1E-B5qk8&t=138s))
 - When the learner feels **self doubt** (met 35 times): The teacher shares a personal anecdote about having a 'sleepy passé' to normalize the struggle and encourage persistence. ([BodyKinect by Kendall](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=320s)); The teacher acknowledges the feeling of being on the sidelines and offers to help the learner join in. ([Oleg Astakhov](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=34s))
-- When the learner feels **tired** (met 33 times): The teacher acknowledges that the neck might be sore from the moves and advises the learner to be careful and warm up. ([Beginner Dance Tutorials](https://www.youtube.com/watch?v=yBYXKrBlveU&t=385s)); The teacher suggests that these movements are a perfect way to relax after a long day of work or study. ([Baila Facilito](https://www.youtube.com/watch?v=WEiSsx3JOOM&t=65s))
-- When the learner feels **afraid of looking silly** (met 27 times): The teacher validates this feeling by describing the common experience of standing on the sidelines and wanting to join in. ([Oleg Astakhov](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=34s)); The teacher reassures beginners who have been nervous to try a live class that they are in the right place. ([Zumba](https://www.youtube.com/watch?v=e5rW7qjd3BY&t=10s))
-- When the learner feels **joyful** (met 10 times): Encourages the learner to find the 'vibe' of the dance, focusing on the feeling of jumping within oneself. ([MihranTV](https://www.youtube.com/watch?v=fMEBZ59AQLk&t=188s)); The teacher smiles and encourages the learners to keep dancing, reinforcing the positive atmosphere. ([Keep on Moving K.O.M.](https://www.youtube.com/watch?v=Hzc_44yaego&t=23s))
+- When the learner feels **tired** (met 34 times): The teacher acknowledges that the neck might be sore from the moves and advises the learner to be careful and warm up. ([Beginner Dance Tutorials](https://www.youtube.com/watch?v=yBYXKrBlveU&t=385s)); The teacher suggests that these movements are a perfect way to relax after a long day of work or study. ([Baila Facilito](https://www.youtube.com/watch?v=WEiSsx3JOOM&t=65s))
+- When the learner feels **afraid of looking silly** (met 28 times): The teacher validates this feeling by describing the common experience of standing on the sidelines and wanting to join in. ([Oleg Astakhov](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=34s)); The teacher reassures beginners who have been nervous to try a live class that they are in the right place. ([Zumba](https://www.youtube.com/watch?v=e5rW7qjd3BY&t=10s))
+- When the learner feels **joyful** (met 14 times): Encourages the learner to find the 'vibe' of the dance, focusing on the feeling of jumping within oneself. ([MihranTV](https://www.youtube.com/watch?v=fMEBZ59AQLk&t=188s)); The teacher laughs and smiles while demonstrating the movement. ([Red Bull Dance](https://www.youtube.com/watch?v=PSYI1cb8PV8&t=89s))
 - When the learner feels **proud** (met 7 times): The teacher validates the learner's progress with positive reinforcement. ([Jenny McClendon](https://www.youtube.com/watch?v=uZXQuqPnp8g&t=138s)); The teacher acknowledges the learner's success and encourages them to keep going. ([Jenny McClendon](https://www.youtube.com/watch?v=uZXQuqPnp8g&t=358s))
 - How a learner is left feeling: The teacher leaves the learner feeling that they are capable of mastering the technical nuances of dance through focused practice and understanding the mechanics of their own body. ([Oleg Astakhov](https://www.youtube.com/watch?v=3cPlLg6_WNY)); The teacher leaves the learner feeling capable and encouraged, emphasizing that persistence and understanding the basics are key to mastering turns. ([BodyKinect by Kendall](https://www.youtube.com/watch?v=Rq0ovsiB4MQ)); The teacher leaves the learner feeling energized, supported, and capable of enjoying movement together as a group. ([Respirar para Sanar](https://www.youtube.com/watch?v=2yRLziLyMhU))
 - What the lessons meant to learners: appreciation for her high energy and teaching style (30); expressed gratitude and joy for the class (25); express deep gratitude and love for the positive teaching vibes (25); high praise for the film and austin butler's performance. (25); boosted mood, weight loss, and feeling capable (20); learning to dance for a wedding or prom (20)
@@ -262,12 +262,12 @@ Who is teaching, beyond what is taught. Read in all 449 lessons and talks studie
 
 A teacher who stays with one learner for years adjusts through what they have learned about that person. The evidence so far says these are the things to keep; the numbers say how often each was seen.
 
-- What this learner finds hard: body adaptation 86, mirror view 16, error correction 14, culture and meaning 14, counts and rhythm 7
-- What made a step click for them: chunking 173, fun and energy 104, mirror view 79, praise and expectancy 49, repetition 42
-- Which feeling comes up, and what answered it: frustrated 80, awkward 79, overwhelmed 43, self doubt 35, tired 33
-- The way into a dance that works for them: feet first 267, rhythm first 176, watch first 118, feel first 99
-- How much talk and how much movement they like: balanced 302, mostly move 94, mostly talk 53
-- Their body, their room and whether they have a partner: different body 53, small space 13, no partner 8
+- What this learner finds hard: body adaptation 76, mirror view 16, error correction 14, culture and meaning 14, counts and rhythm 7
+- What made a step click for them: chunking 167, fun and energy 104, mirror view 78, praise and expectancy 49, repetition 42
+- Which feeling comes up, and what answered it: frustrated 82, awkward 79, overwhelmed 44, self doubt 35, tired 34
+- The way into a dance that works for them: feet first 273, rhythm first 180, watch first 123, feel first 99
+- How much talk and how much movement they like: balanced 310, mostly move 96, mostly talk 53
+- Their body, their room and whether they have a partner: different body 53, small space 13, no partner 6
 
 ---
 
@@ -277,7 +277,7 @@ A teacher who stays with one learner for years adjusts through what they have le
 
 ### Chunking ●●●
 _small pieces, each practised before the next one is added._
-- Evidence: 273 teachers show it in 290 lessons across 10 dance families, 4 teachers say it in talks (65% of lessons studied); best-ranked third 67%, the others 64%; learners: 173 say it made the lesson work, 0 struggle here, 1 ask for it.
+- Evidence: 279 teachers show it in 297 lessons across 10 dance families, 4 teachers say it in talks (66% of lessons studied); best-ranked third 66%, the others 65%; learners: 167 say it made the lesson work, 0 struggle here, 1 ask for it.
 - АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ (First steps (basics), [3:18](https://www.youtube.com/watch?v=7VbynFspxsM&t=198s)): The teacher breaks down a basic step, focusing on shifting weight between the heels and the balls of the feet.
 - BodyKinect by Kendall (Fouetté, [2:25](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=145s)): The teacher breaks down the turn into two distinct, manageable parts: a plié and a passé, encouraging students to practice this sequence repeatedly.
 - Oleg Astakhov (Swing, [1:10](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=70s)): The teacher breaks down the basic side-to-side step, demonstrating it slowly and clearly for the learner to follow.
@@ -288,7 +288,7 @@ _small pieces, each practised before the next one is added._
 
 ### Repetition ●●●
 _many repetitions, loops and follow-along rounds._
-- Evidence: 183 teachers show it in 195 lessons across 10 dance families, 5 teachers say it in talks (45% of lessons studied); best-ranked third 51%, the others 41%; learners: 42 say it made the lesson work, 0 struggle here, 0 ask for it.
+- Evidence: 187 teachers show it in 199 lessons across 10 dance families, 5 teachers say it in talks (44% of lessons studied); best-ranked third 50%, the others 41%; learners: 42 say it made the lesson work, 0 struggle here, 0 ask for it.
 - АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ (First steps (basics), [1:41](https://www.youtube.com/watch?v=7VbynFspxsM&t=101s)): The teacher demonstrates circular hip rotations, starting with a small range of motion and gradually increasing it.
 - BodyKinect by Kendall (Fouetté, [4:58](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=298s)): The teacher emphasizes the importance of practicing the turn preparation a 'couple million times' to build muscle memory and improve technique.
 - Oleg Astakhov (Swing, [4:53](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=293s)): The teacher leads the learner through multiple repetitions of the combined side-to-side and rock step.
@@ -299,7 +299,7 @@ _many repetitions, loops and follow-along rounds._
 
 ### Praise and expectancy ●●●
 _telling learners they can do it and celebrating small wins._
-- Evidence: 174 teachers show it in 182 lessons across 10 dance families, 13 teachers say it in talks (43% of lessons studied); best-ranked third 49%, the others 40%; learners: 49 say it made the lesson work, 0 struggle here, 0 ask for it.
+- Evidence: 176 teachers show it in 186 lessons across 10 dance families, 13 teachers say it in talks (43% of lessons studied); best-ranked third 49%, the others 40%; learners: 49 say it made the lesson work, 0 struggle here, 0 ask for it.
 - АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ (First steps (basics), [1:24](https://www.youtube.com/watch?v=iIZTgea3lZI&t=84s)): The teacher encourages the learner and expresses hope that the explanation was clear.
 - Oleg Astakhov (Weight transfer and balance (basics), [3:16](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=196s)): The teacher encourages the learner to keep practicing the movement, noting that with enough practice, the square movement will become more like a rainbow.
 - Respirar para Sanar (Older beginners (basics), [0:05](https://www.youtube.com/watch?v=Ri2SZ3pyWMw&t=5s)): The teacher welcomes everyone to the training and dance channel, introducing the group of older participants and setting an enthusiastic tone for the class.
@@ -310,7 +310,7 @@ _telling learners they can do it and celebrating small wins._
 
 ### Reason to return ●●●
 _a reason to come back: the next lesson, a series, a challenge, a daily routine._
-- Evidence: 160 teachers show it in 166 lessons across 10 dance families, 16 teachers say it in talks (41% of lessons studied); best-ranked third 35%, the others 44%; learners: 0 say it made the lesson work, 0 struggle here, 20 ask for it.
+- Evidence: 163 teachers show it in 169 lessons across 10 dance families, 16 teachers say it in talks (41% of lessons studied); best-ranked third 34%, the others 44%; learners: 0 say it made the lesson work, 0 struggle here, 17 ask for it.
 - АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ (First steps (basics), [8:28](https://www.youtube.com/watch?v=iIZTgea3lZI&t=508s)): The teacher transitions the learner into practicing the full sequence along with the music.
 - Oleg Astakhov (Swing, [9:13](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=553s)): The teacher invites the learner to check out their website for more in-depth dancing programs if they want to learn more technique.
 - Line Dance with Coral (Line dance, [6:15](https://www.youtube.com/watch?v=EAP1E-B5qk8&t=375s)): The teacher encourages the learner to try the dance and watch the next demo to see what song to use.
@@ -321,7 +321,7 @@ _a reason to come back: the next lesson, a series, a challenge, a daily routine.
 
 ### Quick win ●●●
 _the learner is dancing something real within the first minutes._
-- Evidence: 155 teachers show it in 162 lessons across 10 dance families, 3 teachers say it in talks (37% of lessons studied); best-ranked third 38%, the others 36%; learners: 28 say it made the lesson work, 0 struggle here, 0 ask for it.
+- Evidence: 158 teachers show it in 166 lessons across 10 dance families, 3 teachers say it in talks (37% of lessons studied); best-ranked third 38%, the others 37%; learners: 28 say it made the lesson work, 0 struggle here, 0 ask for it.
 - АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ (First steps (basics), [0:01](https://www.youtube.com/watch?v=iIZTgea3lZI&t=1s)): The teacher welcomes learners of any level or age, promising an easy sequence to start dancing.
 - Oleg Astakhov (Weight transfer and balance (basics), [0:01](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=1s)): The teacher introduces the topic of weight transfer and balance, explaining that he will show some very important exercises to teach the learner how to transfer weight correctly.
 - Respirar para Sanar (Older beginners (basics), [0:20](https://www.youtube.com/watch?v=2yRLziLyMhU&t=20s)): The teacher guides the learners through hip movements to warm up before the main steps.
@@ -332,7 +332,7 @@ _the learner is dancing something real within the first minutes._
 
 ### Layering ●●●
 _feet first, then arms, styling, turns or a partner on top._
-- Evidence: 133 teachers show it in 141 lessons across 10 dance families, 2 teachers say it in talks (32% of lessons studied); best-ranked third 38%, the others 28%; learners: 7 say it made the lesson work, 0 struggle here, 0 ask for it.
+- Evidence: 135 teachers show it in 144 lessons across 10 dance families, 2 teachers say it in talks (32% of lessons studied); best-ranked third 38%, the others 28%; learners: 7 say it made the lesson work, 0 struggle here, 0 ask for it.
 - Oleg Astakhov (Weight transfer and balance (basics), [3:18](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=198s)): Layer spine movement on top of foot presses, turning the square weight transfer into a smooth rainbow shape.
 - BodyKinect by Kendall (Fouetté, [8:20](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=500s)): The teacher guides students to practice the slap prep, corner hold, and second hold individually before combining them into a full turn.
 - Rianna Bartuli (First steps (basics), [1:12](https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=72s)): The teacher explains how to position the arms in a relaxed, 'volleyball' style, separate from the footwork.
@@ -343,7 +343,7 @@ _feet first, then arms, styling, turns or a partner on top._
 
 ### Counts and rhythm ●●●
 _counting, or the rhythm spoken or clapped (quick-quick-slow, boom-cha)._
-- Evidence: 113 teachers show it in 116 lessons across 10 dance families, 7 teachers say it in talks (27% of lessons studied); best-ranked third 29%, the others 26%; learners: 26 say it made the lesson work, 7 struggle here, 2 ask for it.
+- Evidence: 117 teachers show it in 122 lessons across 10 dance families, 7 teachers say it in talks (28% of lessons studied); best-ranked third 30%, the others 27%; learners: 23 say it made the lesson work, 7 struggle here, 2 ask for it.
 - Oleg Astakhov (Swing, [2:22](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=142s)): The teacher introduces counting to the side-to-side step, helping the learner internalize the rhythm.
 - Respirar para Sanar (Older beginners (basics), [5:13](https://www.youtube.com/watch?v=2yRLziLyMhU&t=313s)): Counts out loud to keep the rhythm steady for the learners.
 - Baila Facilito (First steps (basics), [2:04](https://www.youtube.com/watch?v=ieczAz4DI3M&t=124s)): Counting out loud from 1 to 8 to help learners lock the rebote step into the rhythm.
@@ -354,7 +354,7 @@ _counting, or the rhythm spoken or clapped (quick-quick-slow, boom-cha)._
 
 ### Progression ●●●
 _a harder version, styling or speed for those who are ready._
-- Evidence: 95 teachers show it in 95 lessons across 10 dance families, 1 teacher say it in talks (21% of lessons studied); best-ranked third 23%, the others 21%; learners: 5 say it made the lesson work, 5 struggle here, 12 ask for it.
+- Evidence: 96 teachers show it in 97 lessons across 9 dance families, 1 teacher say it in talks (21% of lessons studied); best-ranked third 23%, the others 20%; learners: 5 say it made the lesson work, 5 struggle here, 12 ask for it.
 - АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ (First steps (basics), [5:07](https://www.youtube.com/watch?v=iIZTgea3lZI&t=307s)): The teacher introduces variations by changing the footwork to step on the heel.
 - Oleg Astakhov (Weight transfer and balance (basics), [1:04](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=64s)): The teacher guides the learner through a specific exercise to prepare their feet for pushing, instructing them to close their legs, bend their foot, and press into it.
 - BodyKinect by Kendall (Turns and spins (basics), [4:12](https://www.youtube.com/watch?v=PYyWPSKggF0&t=252s)): Practice second progression: adding the front and side extension into the passe.
@@ -365,7 +365,7 @@ _a harder version, styling or speed for those who are ready._
 
 ### Error correction ●●●
 _the common mistake is named and its fix is shown._
-- Evidence: 91 teachers show it in 95 lessons across 10 dance families, 2 teachers say it in talks (22% of lessons studied); best-ranked third 20%, the others 22%; learners: 3 say it made the lesson work, 14 struggle here, 0 ask for it.
+- Evidence: 93 teachers show it in 97 lessons across 10 dance families, 2 teachers say it in talks (22% of lessons studied); best-ranked third 20%, the others 22%; learners: 3 say it made the lesson work, 14 struggle here, 0 ask for it.
 - Oleg Astakhov (Weight transfer and balance (basics), [2:06](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=126s)): The teacher explains the process of transferring weight, instructing the learner to lift their heel, push up, and then push from the left foot to the middle.
 - BodyKinect by Kendall (Fouetté, [1:06](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=66s)): The teacher explains the correct knee alignment for a plié, emphasizing the importance of not overextending.
 - The Dance Prof (Tap dance, [4:32](https://www.youtube.com/watch?v=HZruz8wO0g8&t=272s)): Teacher names a common student confusion between shuffle and flap steps and demonstrates the correct execution.
@@ -376,7 +376,7 @@ _the common mistake is named and its fix is shown._
 
 ### Music early ●●●
 _practice with the music early and often._
-- Evidence: 83 teachers show it in 84 lessons across 9 dance families, 2 teachers say it in talks (19% of lessons studied); best-ranked third 18%, the others 20%; learners: 13 say it made the lesson work, 0 struggle here, 15 ask for it.
+- Evidence: 83 teachers show it in 85 lessons across 9 dance families, 2 teachers say it in talks (19% of lessons studied); best-ranked third 18%, the others 19%; learners: 13 say it made the lesson work, 0 struggle here, 15 ask for it.
 - Respirar para Sanar (Older beginners (basics), [0:20](https://www.youtube.com/watch?v=2yRLziLyMhU&t=20s)): Starts moving and warming up immediately with the music and group.
 - FitLara Dance (Locking, [6:28](https://www.youtube.com/watch?v=uuxFumbQ3WM&t=388s)): Practice the routine with music.
 - Passion4dancing (swing dance, [3:58](https://www.youtube.com/watch?v=0l-IrUpWEUI&t=238s)): The couple dances the basic step together to music from the front view.
@@ -387,7 +387,7 @@ _practice with the music early and often._
 
 ### Dance is for everyone ●●●
 _anyone can dance: any body, any age, no talent needed._
-- Evidence: 74 teachers show it in 76 lessons across 10 dance families, 9 teachers say it in talks (19% of lessons studied); best-ranked third 24%, the others 16%; learners: 14 say it made the lesson work, 5 struggle here, 0 ask for it.
+- Evidence: 76 teachers show it in 78 lessons across 10 dance families, 9 teachers say it in talks (19% of lessons studied); best-ranked third 24%, the others 16%; learners: 14 say it made the lesson work, 5 struggle here, 0 ask for it.
 - АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ (First steps (basics), [0:00](https://www.youtube.com/watch?v=7VbynFspxsM)): Greets the viewers and introduces shuffle dance basics specifically tailored for older adults and those finding it difficult to train.
 - Oleg Astakhov (Swing, [0:04](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=4s)): The teacher introduces the lesson as a social dance session, emphasizing that it is not about technique but about learning how to dance simply and easily.
 - Line Dance with Coral (Line dance, [0:24](https://www.youtube.com/watch?v=EAP1E-B5qk8&t=24s)): The teacher introduces herself and the dance, emphasizing that it is very basic and can be done to almost any song.
@@ -398,7 +398,7 @@ _anyone can dance: any body, any age, no talent needed._
 
 ### Normalise mistakes ●●●
 _mistakes are expected; the teacher makes light of them or shows their own._
-- Evidence: 63 teachers show it in 68 lessons across 10 dance families, 4 teachers say it in talks (16% of lessons studied); best-ranked third 19%, the others 14%; learners: 0 say it made the lesson work, 5 struggle here, 0 ask for it.
+- Evidence: 64 teachers show it in 69 lessons across 10 dance families, 4 teachers say it in talks (16% of lessons studied); best-ranked third 18%, the others 14%; learners: 0 say it made the lesson work, 5 struggle here, 0 ask for it.
 - BodyKinect by Kendall (Fouetté, [2:34](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=154s)): The teacher laughs at her own demonstration of a wrong turn, showing that mistakes are a normal part of learning.
 - Oleg Astakhov (Swing, [1:30](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=90s)): The teacher tells the learner to lift their legs to see the steps more clearly, framing the adjustment as a way to make the learning process easier.
 - Line Dance with Coral (Line dance, [2:18](https://www.youtube.com/watch?v=EAP1E-B5qk8&t=138s)): The teacher says it can get confusing if you don't do it lots of times, and then repeats the sequence.
@@ -408,7 +408,7 @@ _mistakes are expected; the teacher makes light of them or shows their own._
 
 ### Tempo ramp ●●●
 _slow first, then faster, then full speed._
-- Evidence: 62 teachers show it in 63 lessons across 10 dance families, 1 teacher say it in talks (14% of lessons studied); best-ranked third 14%, the others 14%; learners: 17 say it made the lesson work, 0 struggle here, 0 ask for it.
+- Evidence: 63 teachers show it in 64 lessons across 10 dance families, 1 teacher say it in talks (14% of lessons studied); best-ranked third 14%, the others 14%; learners: 17 say it made the lesson work, 0 struggle here, 0 ask for it.
 - Oleg Astakhov (Swing, [7:46](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=466s)): The teacher increases the speed of the counting and the movement, helping the learner transition to a more natural dance tempo.
 - Mote Fitness (Dancing as exercise (basics), [6:22](https://www.youtube.com/watch?v=ok_OaPx5Wyg&t=382s)): The teacher speeds up the tempo of the footwork drills.
 - MihranTV (The Jerk, [4:12](https://www.youtube.com/watch?v=fMEBZ59AQLk&t=252s)): Practices the complete routine to music at a slower tempo.
@@ -419,7 +419,7 @@ _slow first, then faster, then full speed._
 
 ### Feel and groove ●●●
 _the feeling, bounce, weight and musicality before precision._
-- Evidence: 47 teachers show it in 50 lessons across 8 dance families, 9 teachers say it in talks (13% of lessons studied); best-ranked third 17%, the others 11%; learners: 40 say it made the lesson work, 5 struggle here, 1 ask for it.
+- Evidence: 47 teachers show it in 50 lessons across 8 dance families, 9 teachers say it in talks (13% of lessons studied); best-ranked third 16%, the others 11%; learners: 40 say it made the lesson work, 5 struggle here, 1 ask for it.
 - Oleg Astakhov (Weight transfer and balance (basics), [0:17](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=17s)): Imagine a straight red line in the middle of your body representing your spine, which moves through space as you dance.
 - Respirar para Sanar (Older beginners (basics), [0:36](https://www.youtube.com/watch?v=Ri2SZ3pyWMw&t=36s)): The instructor establishes body posture with hips tucked, shoulders down, and gentle side steps.
 - Dmitry Dixon (Dancing as exercise (basics), [2:36](https://www.youtube.com/watch?v=s33nkIW4NQk&t=156s)): Encourages loose upper body relaxation and gentle swaying to connect with the rhythm and enjoy the movement.
@@ -430,7 +430,7 @@ _the feeling, bounce, weight and musicality before precision._
 
 ### Fun and energy ●●●
 _humour, play and the teacher's own visible joy._
-- Evidence: 49 teachers show it in 50 lessons across 7 dance families, 1 teacher say it in talks (11% of lessons studied); best-ranked third 11%, the others 11%; learners: 104 say it made the lesson work, 0 struggle here, 0 ask for it.
+- Evidence: 49 teachers show it in 50 lessons across 7 dance families, 1 teacher say it in talks (11% of lessons studied); best-ranked third 12%, the others 11%; learners: 104 say it made the lesson work, 0 struggle here, 0 ask for it.
 - BodyKinect by Kendall (Fouetté, [0:06](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=6s)): The teacher introduces the lesson, listing the turns to be covered and inviting the learner to find a space to move.
 - Respirar para Sanar (Older beginners (basics), [2:52](https://www.youtube.com/watch?v=2yRLziLyMhU&t=172s)): Encourages low squats and body movement with an upbeat tone.
 - DanceWithDeepti (Bollywood, [0:48](https://www.youtube.com/watch?v=-UqOkg4NBd4&t=48s)): The teacher encourages the learners to get ready and have fun as they begin the warm-up.
@@ -441,23 +441,23 @@ _humour, play and the teacher's own visible joy._
 
 ### Regression ●●●
 _an easier version is offered when the step is hard._
-- Evidence: 39 teachers show it in 40 lessons across 6 dance families, 1 teacher say it in talks (9% of lessons studied); best-ranked third 11%, the others 8%; learners: 2 say it made the lesson work, 3 struggle here, 0 ask for it.
+- Evidence: 41 teachers show it in 42 lessons across 6 dance families, 1 teacher say it in talks (9% of lessons studied); best-ranked third 12%, the others 8%; learners: 2 say it made the lesson work, 1 struggle here, 0 ask for it.
 - АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ (First steps (basics), [3:15](https://www.youtube.com/watch?v=iIZTgea3lZI&t=195s)): The teacher offers a simplified starting point on the spot if learners struggle at first.
 - Oleg Astakhov (Weight transfer and balance (basics), [9:06](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=546s)): The teacher offers a way to break down the movement if the learner is not feeling it, suggesting they focus on pushing forward and turning the leg.
 - FitLara Dance (Locking, [5:17](https://www.youtube.com/watch?v=uuxFumbQ3WM&t=317s)): If it's too much for you, just straighten your arms up and down, it's also all right.
 - Learners (say it clicked, 2): helpful adaptations for beginners
-- Learners (find hard, 2): trouble with hopping on one foot and weak feet
+- Learners (find hard, 1): trouble rolling flat down and back up again
 - Research (individual differences): Individual differences in learning rate and success are predicted by factors such as task-relevant motor output variability, spatial working memory capacity, and underlying neural structures and functions. → Encourage action exploration and allow learners to test different movement variations, as motor variability can facilitate faster learning.
 - Research (adaptive difficulty): Adjusting task difficulty dynamically based on performance helps learners improve their movements and generalise their skills. → Dynamically adjust the difficulty of the movement practice based on how well the learner is performing in real time.
 
 ### Body adaptation ●●●
 _options for knees, balance, age, a small room or no partner._
-- Evidence: 38 teachers show it in 39 lessons across 8 dance families, 1 teacher say it in talks (9% of lessons studied); best-ranked third 13%, the others 6%; learners: 13 say it made the lesson work, 86 struggle here, 6 ask for it.
+- Evidence: 38 teachers show it in 39 lessons across 7 dance families, 1 teacher say it in talks (9% of lessons studied); best-ranked third 13%, the others 6%; learners: 13 say it made the lesson work, 76 struggle here, 6 ask for it.
 - АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ (First steps (basics), [6:10](https://www.youtube.com/watch?v=iIZTgea3lZI&t=370s)): The teacher gives body adaptation advice on foot placement depending on shoes and floor surface.
 - BodyKinect by Kendall (Fouetté, [9:03](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=543s)): The teacher suggests using a chair or a barre for support, making the exercise accessible for home practice.
 - The Dance Prof (Tap dance, [1:03](https://www.youtube.com/watch?v=HZruz8wO0g8&t=63s)): Teacher advises shaking out ankles to release tension before learning brushes.
 - Learners (find hard, 12): returning after injuries, surgeries, or long breaks
-- Learners (find hard, 10): age-related challenges like being in 50s, 60s, or 70s
+- Learners (find hard, 8): knee pain and joint discomfort
 - Research (individual differences): Individual differences in learning rate and success are predicted by factors such as task-relevant motor output variability, spatial working memory capacity, and underlying neural structures and functions. → Encourage action exploration and allow learners to test different movement variations, as motor variability can facilitate faster learning.
 - Research (older learners): Exercise interventions incorporating physical and cognitive components can improve balance, reduce falls, and enhance executive functions and brain plasticity in older adults. → Include balance challenges and single-leg standing tasks into lessons to support stability and fall prevention.
 
@@ -474,7 +474,7 @@ _a recap, homework or a practice routine to take away._
 
 ### Autonomy ●●●
 _the learner chooses: pause, pick a tempo, pick a variation, own style._
-- Evidence: 34 teachers show it in 35 lessons across 7 dance families, 1 teacher say it in talks (8% of lessons studied); best-ranked third 8%, the others 8%; learners: 5 say it made the lesson work, 0 struggle here, 0 ask for it.
+- Evidence: 35 teachers show it in 36 lessons across 7 dance families, 1 teacher say it in talks (8% of lessons studied); best-ranked third 9%, the others 7%; learners: 5 say it made the lesson work, 0 struggle here, 0 ask for it.
 - Line Dance with Coral (Line dance, [4:00](https://www.youtube.com/watch?v=EAP1E-B5qk8&t=240s)): The teacher offers a choice between a more energetic hop or a simpler step-out-and-back.
 - FitLara Dance (Locking, [8:21](https://www.youtube.com/watch?v=uuxFumbQ3WM&t=501s)): Maybe pause this video, put yourself some music on and practice this first movement.
 - Tamara Nazon (Arriving and being at ease (basics), [7:25](https://www.youtube.com/watch?v=-h1baHdSGsI&t=445s)): The teacher encourages the learner to let go and avoid focusing on how they look during improvisation.
@@ -484,7 +484,7 @@ _the learner chooses: pause, pick a tempo, pick a variation, own style._
 
 ### Mirror view ●●●
 _a mirrored or back view, so the learner copies without flipping left and right._
-- Evidence: 34 teachers show it in 34 lessons across 8 dance families (8% of lessons studied); best-ranked third 10%, the others 6%; learners: 79 say it made the lesson work, 16 struggle here, 5 ask for it.
+- Evidence: 35 teachers show it in 35 lessons across 8 dance families (8% of lessons studied); best-ranked third 10%, the others 6%; learners: 78 say it made the lesson work, 16 struggle here, 5 ask for it.
 - FitLara Dance (Locking, [6:00](https://www.youtube.com/watch?v=uuxFumbQ3WM&t=360s)): Turn around to demonstrate the same side with the learner.
 - Passion4dancing (swing dance, [0:43](https://www.youtube.com/watch?v=0l-IrUpWEUI&t=43s)): The teacher demonstrates the basic step from the back view, instructing followers to copy Kim and leaders to follow Leon.
 - MihranTV (Teaching someone else (basics), [0:16](https://www.youtube.com/watch?v=y0mfNWKBQp0&t=16s)): Explains that the video is mirrored so the learner can follow along directly when hearing right or left.
@@ -495,40 +495,29 @@ _a mirrored or back view, so the learner copies without flipping left and right.
 
 ### Self check ●●●
 _how to check yourself: a mirror, filming, landmarks, questions to ask._
-- Evidence: 27 teachers show it in 28 lessons across 8 dance families, 4 teachers say it in talks (7% of lessons studied); best-ranked third 10%, the others 5%; learners: 7 say it made the lesson work, 4 struggle here, 0 ask for it.
+- Evidence: 27 teachers show it in 28 lessons across 8 dance families, 4 teachers say it in talks (7% of lessons studied); best-ranked third 10%, the others 5%; learners: 4 say it made the lesson work, 4 struggle here, 0 ask for it.
 - The Krikos Learning Co. (Hasapiko, [3:42](https://www.youtube.com/watch?v=3OKRx3e5xjc&t=222s)): The teacher points out that the back foot should be lifted off the ground during the rocking motion.
 - Howcast (Belly dance, [0:58](https://www.youtube.com/watch?v=EnA1R25vK_4&t=58s)): The teacher reminds the learner to maintain posture and avoid bouncing.
 - Tahiti Dance Fitness (tamure, [0:14](https://www.youtube.com/watch?v=O7xbn7LwkfY&t=14s)): The teacher reminds the learner to check their posture, keep their back straight, neck tall, and maintain a neutral pelvis.
-- Learners (say it clicked, 3): clear explanations about foot placement on balls and heels
 - Learners (say it clicked, 3): video helped improve calypsos and fix mistakes seen on camera
+- Learners (find hard, 2): looking great in the mirror but awkward on video
 - Research (feedback): Feedback is essential for motor learning, but it must be used carefully because relying too heavily on constant guidance can hinder long-term retention. → Provide feedback after the movement is completed rather than during it to encourage independent learning.
 - Research (saying the cue oneself): Using self-talk strategies, particularly instructional cues, can effectively facilitate the learning and performance of motor tasks. → Teach students to use instructional self-talk, such as repeating specific movement cues to themselves while practicing.
 
 ### Social connection ●●●
 _community, challenges, dancing with others, sharing._
-- Evidence: 28 teachers show it in 29 lessons across 9 dance families (6% of lessons studied); best-ranked third 7%, the others 6%; learners: 0 say it made the lesson work, 4 struggle here, 4 ask for it.
+- Evidence: 29 teachers show it in 30 lessons across 8 dance families (7% of lessons studied); best-ranked third 8%, the others 6%; learners: 0 say it made the lesson work, 4 struggle here, 4 ask for it.
 - Respirar para Sanar (Older beginners (basics), [0:00](https://www.youtube.com/watch?v=2yRLziLyMhU)): The teacher welcomes everyone warmly and introduces the group joining the dance session.
 - DanceWithDeepti (Bollywood, [0:30](https://www.youtube.com/watch?v=-UqOkg4NBd4&t=30s)): The teacher introduces two other dancers who have been practicing with her for over a year and are now capable of performing her most intense routines.
 - AGAVIK999 (First steps (basics), [0:05](https://www.youtube.com/watch?v=VO1HD_VRCvs&t=5s)): The teacher greets the learners, asks how they are doing, and introduces the special training session for them.
 - Learners (find hard, 3): feeling awkward when dancing in front of other people
 - Learners (ask for, 3): asking for greetings and expressing a desire to meet
+- Research (machines that befriend and loneliness): Talking with AI companions provides everyday emotional validation and social support, but carries risks of over-reliance, withdrawal, and increased language regarding loneliness and depression.
 - Research (coach and learner relationship): Coaches support motivation and satisfaction through democratic leadership and autonomy-supportive behaviors that build a positive relationship. → Give learners choices during the lesson to support their autonomy and intrinsic motivation.
-- Research (bonds with one side only): One-sided bonds with media figures can both alleviate loneliness and contribute to it, depending on the user's social context and the nature of the relationship.
-
-### Imagery ●●●
-_an image or comparison instead of anatomy ("paint the floor with your toe")._
-- Evidence: 22 teachers show it in 22 lessons across 8 dance families, 3 teachers say it in talks (6% of lessons studied); best-ranked third 8%, the others 4%; learners: 29 say it made the lesson work, 6 struggle here, 0 ask for it.
-- The Dance Prof (Tap dance, [1:03](https://www.youtube.com/watch?v=HZruz8wO0g8&t=63s)): The teacher instructs the learner to shake out their ankles to release tension before learning the brush step.
-- Tamara Nazon (Arriving and being at ease (basics), [4:24](https://www.youtube.com/watch?v=-h1baHdSGsI&t=264s)): Imagine having a paintbrush in the center of your chest to paint a circle in the air.
-- STEEZY (How teachers teach (basics), [3:30](https://www.youtube.com/watch?v=nHZmIW6l4FM&t=210s)): Demonstrates the floaty texture by comparing the movement to throwing a balloon that moves fast then slows down.
-- Learners (say it clicked, 14): the skipping tip and breakdown made it finally work
-- Learners (say it clicked, 8): loved the creative analogies and clear breakdown of textures
-- Research (analogy learning): Teaching movement through metaphors or analogies allows learners to perform better under stress and multitasking because it reduces the need for conscious rule-following. → Replace a list of technical body positions with a single metaphor, such as 'imagine you are a puppet being pulled by a string'.
-- Research (motor imagery): Mentally simulating movements engages motor circuits in the brain, improving performance when combined with physical practice. → Guide students through a brief mental rehearsal of a movement phrase before physically executing it.
 
 ### Reason for the movement ●●●
 _why this movement: the intention, the story or the history that makes a dancer move this way, given with its shape._
-- Evidence: 10 teachers show it in 10 lessons across 6 dance families, 15 teachers say it in talks (6% of lessons studied); best-ranked third 4%, the others 7%; learners: 5 say it made the lesson work, 0 struggle here, 0 ask for it.
+- Evidence: 11 teachers show it in 11 lessons across 6 dance families, 15 teachers say it in talks (6% of lessons studied); best-ranked third 3%, the others 7%; learners: 5 say it made the lesson work, 0 struggle here, 0 ask for it.
 - The Krikos Learning Co. (Hasapiko, [0:03](https://www.youtube.com/watch?v=3OKRx3e5xjc&t=3s)): Introduces Hasapiko as a traditional Greek line dance with roots in Byzantine Greece.
 - Rina Orellana Flamenco (Flamenco, [0:39](https://www.youtube.com/watch?v=iF60SihuJqk&t=39s)): The teacher explains what flamenco is, its cultural origins among the Roma people in Andalusia, and its various influences.
 - Tehya Malone (How movement directors work (basics), [0:04](https://www.youtube.com/watch?v=OK-7QhORB9k&t=4s)): Introduces the eight elements of Laban movement efforts using a whiteboard chart.
@@ -536,20 +525,20 @@ _why this movement: the intention, the story or the history that makes a dancer 
 - Research (conditions shape movement): Learning movement is shaped by the reciprocal relationship between the learner, the task, and the environment. → Design practice tasks that encourage the learner to explore movement solutions within their specific environment rather than just copying rigid shapes.
 - Research (laban movement analysis): Laban Movement Analysis provides a systematic method to categorize and describe the structural, qualitative, spatial, and expressive characteristics of human movement. → Guide learners to explore different effort qualities, such as changes in weight, space, time, and flow, to understand the expressive dynamics of their movements.
 
-### Long road ●●●
-_the road ahead: what this leads to, how long it honestly takes, patience._
-- Evidence: 19 teachers show it in 19 lessons across 9 dance families, 5 teachers say it in talks (6% of lessons studied); best-ranked third 5%, the others 6%; learners: 0 say it made the lesson work, 6 struggle here, 0 ask for it.
-- Beginner Dance Tutorials (First steps (basics), [9:23](https://www.youtube.com/watch?v=yBYXKrBlveU&t=563s)): The teacher acknowledges the dance is faster with music, but encourages the learner that they can build up to it by practicing slowly.
-- Minie Minarelli (Dancing as exercise (basics), [0:30](https://www.youtube.com/watch?v=urSq82wdR24&t=30s)): The teacher provides a disclaimer that this video is not a substitute for professional training, but is intended to help beginners get started.
-- Dance Insanity (Paso Doble, [8:12](https://www.youtube.com/watch?v=nN52QECLr2Q&t=492s)): The teacher honestly tells the learner that the next part is harder and suggests they keep practicing the previous steps if they are struggling.
-- Learners (find hard, 3): difficulty staying consistent with workouts
-- Learners (find hard, 2): takes years to learn
-- Research (dance and the brain): Dancing engages the brain in ways that improve cognitive functions like memory, executive function, and mental flexibility, particularly in older adults.
-- Research (deliberate practice): Expertise is acquired through deliberate practice, which involves breaking down skills into specific chunks, engaging in sustained repetition, and receiving immediate feedback. → Break down movements into small skill chunks for focused practice.
+### Imagery ●●●
+_an image or comparison instead of anatomy ("paint the floor with your toe")._
+- Evidence: 22 teachers show it in 22 lessons across 8 dance families, 3 teachers say it in talks (5% of lessons studied); best-ranked third 8%, the others 4%; learners: 14 say it made the lesson work, 0 struggle here, 0 ask for it.
+- The Dance Prof (Tap dance, [1:03](https://www.youtube.com/watch?v=HZruz8wO0g8&t=63s)): The teacher instructs the learner to shake out their ankles to release tension before learning the brush step.
+- Tamara Nazon (Arriving and being at ease (basics), [4:24](https://www.youtube.com/watch?v=-h1baHdSGsI&t=264s)): Imagine having a paintbrush in the center of your chest to paint a circle in the air.
+- STEEZY (How teachers teach (basics), [3:30](https://www.youtube.com/watch?v=nHZmIW6l4FM&t=210s)): Demonstrates the floaty texture by comparing the movement to throwing a balloon that moves fast then slows down.
+- Learners (say it clicked, 8): loved the creative analogies and clear breakdown of textures
+- Learners (say it clicked, 5): the geometric approach makes movement feel natural and connected
+- Research (analogy learning): Teaching movement through metaphors or analogies allows learners to perform better under stress and multitasking because it reduces the need for conscious rule-following. → Replace a list of technical body positions with a single metaphor, such as 'imagine you are a puppet being pulled by a string'.
+- Research (motor imagery): Mentally simulating movements engages motor circuits in the brain, improving performance when combined with physical practice. → Guide students through a brief mental rehearsal of a movement phrase before physically executing it.
 
 ### Demo first ●●●
 _the whole step or phrase shown once at speed before it is broken down._
-- Evidence: 23 teachers show it in 23 lessons across 7 dance families (5% of lessons studied); best-ranked third 5%, the others 5%; learners: 0 say it made the lesson work, 0 struggle here, 6 ask for it.
+- Evidence: 25 teachers show it in 25 lessons across 8 dance families (5% of lessons studied); best-ranked third 5%, the others 6%; learners: 0 say it made the lesson work, 0 struggle here, 6 ask for it.
 - MihranTV (The Jerk, [0:21](https://www.youtube.com/watch?v=fMEBZ59AQLk&t=21s)): Performs the full reject step to music from the side view as a demonstration.
 - Country Dance X (West Coast Swing, [0:34](https://www.youtube.com/watch?v=hEzyT0LJ8F4&t=34s)): Demonstrate the West Coast Swing dance routine to music with a partner.
 - Dance Insanity (Paso Doble, [1:59](https://www.youtube.com/watch?v=nN52QECLr2Q&t=119s)): The teachers demonstrate the Promenade Link step at full speed before breaking it down.
@@ -558,12 +547,23 @@ _the whole step or phrase shown once at speed before it is broken down._
 - Research (action observation in dance): When people observe actions they already know or have seen before, their brain's mirror and motor areas simulate those movements more strongly. → Let learners watch dance sequences repeatedly to build visual familiarity and engage their motor simulation networks before they try to execute the movements.
 - Research (imitation of a person): Imitation is guided by the overarching goal of an action rather than by copying every movement as a whole, meaning learners decompose observed actions into a hierarchy of goals and sub-goals. → Explicitly state the primary goal or destination of a movement before demonstrating the details so the learner can anchor their imitation to that objective.
 
+### Long road ●●●
+_the road ahead: what this leads to, how long it honestly takes, patience._
+- Evidence: 19 teachers show it in 19 lessons across 10 dance families, 5 teachers say it in talks (5% of lessons studied); best-ranked third 5%, the others 6%; learners: 0 say it made the lesson work, 6 struggle here, 0 ask for it.
+- Beginner Dance Tutorials (First steps (basics), [9:23](https://www.youtube.com/watch?v=yBYXKrBlveU&t=563s)): The teacher acknowledges the dance is faster with music, but encourages the learner that they can build up to it by practicing slowly.
+- Minie Minarelli (Dancing as exercise (basics), [0:30](https://www.youtube.com/watch?v=urSq82wdR24&t=30s)): The teacher provides a disclaimer that this video is not a substitute for professional training, but is intended to help beginners get started.
+- Dance Insanity (Paso Doble, [8:12](https://www.youtube.com/watch?v=nN52QECLr2Q&t=492s)): The teacher honestly tells the learner that the next part is harder and suggests they keep practicing the previous steps if they are struggling.
+- Learners (find hard, 3): difficulty staying consistent with workouts
+- Learners (find hard, 2): takes years to learn
+- Research (dance and the brain): Dancing engages the brain in ways that improve cognitive functions like memory, executive function, and mental flexibility, particularly in older adults.
+- Research (deliberate practice): Expertise is acquired through deliberate practice, which involves breaking down skills into specific chunks, engaging in sustained repetition, and receiving immediate feedback. → Break down movements into small skill chunks for focused practice.
+
 ### Learner as dancer ●●●
 _the learner is treated as a dancer already: "you are dancing", "your style"._
-- Evidence: 17 teachers show it in 17 lessons across 7 dance families, 4 teachers say it in talks (5% of lessons studied); best-ranked third 5%, the others 5%; learners: 3 say it made the lesson work, 0 struggle here, 0 ask for it.
+- Evidence: 18 teachers show it in 18 lessons across 7 dance families, 4 teachers say it in talks (5% of lessons studied); best-ranked third 6%, the others 4%; learners: 3 say it made the lesson work, 0 struggle here, 0 ask for it.
 - BodyKinect by Kendall (Turns and spins (basics), [0:28](https://www.youtube.com/watch?v=PYyWPSKggF0&t=28s)): The teacher welcomes the dancers and introduces herself before breaking down the steps.
+- Zumba (Dancing as exercise (basics), [0:05](https://www.youtube.com/watch?v=mdK0OfyE5l8&t=5s)): The teacher welcomes the learner to the tutorial, assuring them they are in the right place to learn how to dance.
 - Kathak by Guru Pali Chandra (kathak india, [0:03](https://www.youtube.com/watch?v=fI2uOMzJMu0&t=3s)): The teacher invites the learners to join her for a demonstration to gain more clarity on the footwork.
-- Minie Minarelli (Dancing as exercise (basics), [0:06](https://www.youtube.com/watch?v=urSq82wdR24&t=6s)): The teacher addresses the common objection of being uncoordinated, firmly rejecting the idea that it prevents someone from learning to dance.
 - Learners (say it clicked, 3): feeling confident and strong
 - Research (recognising a mover): Human perception is highly sensitive to biological motion and shaped by prior experience with actions, meaning that observing and performing movements actively builds our neural capacity to understand them. → Present clear full-body movement demonstrations so learners can leverage their natural sensitivity to biological motion.
 - Research (identity and staying): Developing an exercise identity through sustained participation and support helps maintain long-term physical activity habits. → Use language that reinforces the learner's self-perception as a dancer to build their exercise and movement identity.
@@ -580,7 +580,7 @@ _where the dance comes from and what it means, inside the lesson._
 
 ### Names the feeling ●●
 _the teacher says out loud what the learner may be feeling (awkward, lost, frustrated) and answers it._
-- Evidence: 156 teachers show it in 167 lessons across 10 dance families, 18 teachers say it in talks (42% of lessons studied); best-ranked third 52%, the others 36%.
+- Evidence: 158 teachers show it in 170 lessons across 10 dance families, 18 teachers say it in talks (41% of lessons studied); best-ranked third 52%, the others 35%.
 - Oleg Astakhov (Weight transfer and balance (basics), [9:06](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=546s)): The teacher acknowledges that the movement can be difficult to explain and offers to break it down into smaller, more manageable parts.
 - BodyKinect by Kendall (Fouetté, [1:41](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=101s)): The teacher validates the feeling by sharing her own past confusion about the term 'close your ribcage'.
 - Dmitry Dixon (Dancing as exercise (basics), [3:50](https://www.youtube.com/watch?v=s33nkIW4NQk&t=230s)): Jokes about feeling clumsy or looking like a fool while doing the moves together.
@@ -589,7 +589,7 @@ _the teacher says out loud what the learner may be feeling (awkward, lost, frust
 
 ### Checks in ●●
 _the learner is asked to notice: how did that feel, where is your weight, what changed._
-- Evidence: 49 teachers show it in 50 lessons across 9 dance families, 8 teachers say it in talks (13% of lessons studied); best-ranked third 17%, the others 10%.
+- Evidence: 50 teachers show it in 51 lessons across 9 dance families, 8 teachers say it in talks (13% of lessons studied); best-ranked third 17%, the others 10%.
 - Oleg Astakhov (Weight transfer and balance (basics), [4:12](https://www.youtube.com/watch?v=3cPlLg6_WNY&t=252s)): The teacher asks the learner to stop and check their position, ensuring they have two high balls of the feet in a pressured position.
 - Respirar para Sanar (Older beginners (basics), [0:36](https://www.youtube.com/watch?v=2yRLziLyMhU&t=36s)): The teacher prompts learners to inhale through the nose and exhale through the mouth.
 - Dmitry Dixon (Dancing as exercise (basics), [2:36](https://www.youtube.com/watch?v=s33nkIW4NQk&t=156s)): The teacher asks the learner how it feels and whether they are enjoying themselves as they stretch down.
@@ -598,7 +598,7 @@ _the learner is asked to notice: how did that feel, where is your weight, what c
 
 ### Rest and kindness ●●
 _permission to pause, breathe or stop for today; kindness to oneself._
-- Evidence: 43 teachers show it in 46 lessons across 8 dance families, 1 teacher say it in talks (10% of lessons studied); best-ranked third 15%, the others 7%.
+- Evidence: 44 teachers show it in 47 lessons across 8 dance families, 1 teacher say it in talks (10% of lessons studied); best-ranked third 16%, the others 7%.
 - BodyKinect by Kendall (Fouetté, [6:11](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=371s)): The teacher encourages the learner to return to the basics if they feel lost or overwhelmed during the turn breakdown.
 - Respirar para Sanar (Older beginners (basics), [6:42](https://www.youtube.com/watch?v=Ri2SZ3pyWMw&t=402s)): The teacher invites the learners to pause, take a breathing break, and gently inhale through the nose and exhale through the mouth.
 - Baila Facilito (First steps (basics), [1:11](https://www.youtube.com/watch?v=WEiSsx3JOOM&t=71s)): The teacher advises the learner not to tense their muscles and to only move as far as their shoulder allows, emphasizing comfort.
@@ -607,7 +607,7 @@ _permission to pause, breathe or stop for today; kindness to oneself._
 
 ### From what you already do ●●
 _the movement is built from something the learner already does: walking, an everyday action, a sport, an instrument, another dance._
-- Evidence: 22 teachers show it in 22 lessons across 7 dance families, 8 teachers say it in talks (7% of lessons studied); best-ranked third 4%, the others 8%; learners: 2 say it made the lesson work, 0 struggle here, 0 ask for it.
+- Evidence: 23 teachers show it in 23 lessons across 7 dance families, 8 teachers say it in talks (7% of lessons studied); best-ranked third 4%, the others 8%; learners: 2 say it made the lesson work, 0 struggle here, 0 ask for it.
 - STEEZY (Teaching someone else (basics), [0:56](https://www.youtube.com/watch?v=cOFpLrbdefg&t=56s)): Use everyday motions like brushing your teeth or walking as part of your dancing.
 - Addicted2Salsa (Salsa, [9:13](https://www.youtube.com/watch?v=aVtWSZOttC0&t=553s)): The teacher introduces chaine turns borrowed from ballet as a stylish variation for follows.
 - Daniel Rosas (Partner connection (basics), [1:23](https://www.youtube.com/watch?v=ahPSa7dYofA&t=83s)): The teacher explains the basic step moving forward and backward, comparing it to walking.
@@ -617,7 +617,7 @@ _the movement is built from something the learner already does: walking, an ever
 
 ### Play and variation ●●
 _improvise, vary, make it yours._
-- Evidence: 17 teachers show it in 17 lessons across 4 dance families, 6 teachers say it in talks (5% of lessons studied); best-ranked third 7%, the others 4%.
+- Evidence: 18 teachers show it in 18 lessons across 4 dance families, 6 teachers say it in talks (5% of lessons studied); best-ranked third 6%, the others 5%.
 - Respirar para Sanar (Older beginners (basics), [6:17](https://www.youtube.com/watch?v=2yRLziLyMhU&t=377s)): Leads the group in a playful full-circle turn.
 - STEEZY (Teaching someone else (basics), [1:16](https://www.youtube.com/watch?v=cOFpLrbdefg&t=76s)): Be intentional with your hands using gestures like pointing, clapping, or waving instead of leaving them limp.
 - JoeyTheJAM (Locking, [4:47](https://www.youtube.com/watch?v=d4jXQmXnvzo&t=287s)): Adds style and flair by turning the body inward on the lock.
@@ -635,7 +635,7 @@ _the teacher shares their own beginnings, struggles or mistakes._
 
 ### Moment of presence ●●
 _a moment to arrive before or after dancing: breath, stillness, listening to the music, giving thanks._
-- Evidence: 13 teachers show it in 15 lessons across 3 dance families, 1 teacher say it in talks (4% of lessons studied); best-ranked third 5%, the others 2%.
+- Evidence: 13 teachers show it in 15 lessons across 3 dance families, 1 teacher say it in talks (3% of lessons studied); best-ranked third 5%, the others 2%.
 - Respirar para Sanar (Older beginners (basics), [6:44](https://www.youtube.com/watch?v=Ri2SZ3pyWMw&t=404s)): The instructor leads a breathing exercise with soft inhales and exhales to recover.
 - Sheer Lev (Arriving and being at ease (basics), [1:45](https://www.youtube.com/watch?v=KRyks99Y9Qc&t=105s)): The teacher instructs the learner to slowly come into their body, move around the space, stretch, and focus on the music.
 - Vuelo Dança e Movimento (Older beginners (basics), [9:06](https://www.youtube.com/watch?v=LorT81Ufwbo&t=546s)): The teacher encourages the learner to take a deep breath and a sip of water before continuing.
@@ -661,7 +661,7 @@ _the learner is asked to take on the character, the energy or the attitude of th
 
 ### Method made visible ●●
 _the teacher says why it is taught this way, so the learner can do the same for others._
-- Evidence: 4 teachers show it in 4 lessons across 3 dance families, 2 teachers say it in talks (1% of lessons studied); best-ranked third 1%, the others 2%.
+- Evidence: 4 teachers show it in 4 lessons across 3 dance families, 2 teachers say it in talks (1% of lessons studied); best-ranked third 1%, the others 1%.
 - Daniel Rosas (Casino, [2:12](https://www.youtube.com/watch?v=Wy4arKpPZE4&t=132s)): The teacher breaks down the Enchufla, highlighting it as the only figure where both partners actively change sides, providing clarity on the movement's purpose.
 - KQED Arts (Bomba, [0:31](https://www.youtube.com/watch?v=4nFyLdsyIgk&t=31s)): The teacher defines the batey space where dancers come to perform the paseo before learning the steps.
 - National Theatre (How movement directors work (basics), [2:29](https://www.youtube.com/watch?v=F8K7hCgW6-w&t=149s)): The teacher explains how she highlights stage directions in a script to understand where actors should be and what they are doing.
@@ -707,7 +707,7 @@ _the learner is asked to show, explain or teach the step to another person: a pa
 
 Only what a teacher actually says or shows as an alternative; the link opens the video at that moment.
 
-**Easier** (196 seen)
+**Easier** (197 seen)
 - When: The learner may find it difficult to perform large circular hip rotations. → The teacher suggests starting with a smaller range of motion and gradually increasing it. ([АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ, First steps (basics)](https://www.youtube.com/watch?v=7VbynFspxsM&t=105s))
 - When: The learner may find it difficult to perform circular knee rotations. → The teacher advises the learner to adjust the range of motion based on their own physical condition. ([АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ, First steps (basics)](https://www.youtube.com/watch?v=7VbynFspxsM&t=156s))
 - When: The learner may find it difficult to perform the step with jumps. → The teacher advises the learner to perform the step without jumps until they feel comfortable. ([АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ, First steps (basics)](https://www.youtube.com/watch?v=7VbynFspxsM&t=400s))
@@ -737,7 +737,7 @@ Only what a teacher actually says or shows as an alternative; the link opens the
 - When: The pace of the dance can feel too fast for beginners. → The teacher suggests using the YouTube playback speed settings to slow down the video. ([Dance Insanity, Paso Doble](https://www.youtube.com/watch?v=nN52QECLr2Q&t=225s))
 - When: The pace of the movements → The teacher suggests following the pregnant guest's pace, which is slower and more rhythmic. ([Natalia Vanq, During pregnancy (basics)](https://www.youtube.com/watch?v=87xM6fxrVo4&t=89s))
 
-**Different body** (41 seen)
+**Different body** (40 seen)
 - When: The learner might find the arm movements repetitive. → The teacher suggests moving the arms forward, backward, or in any direction that feels natural. ([Rianna Bartuli, First steps (basics)](https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=294s))
 - When: Partner distance and height differences → Adjust frame width and arm placement ([Social Dance Online, Waltz](https://www.youtube.com/watch?v=-ewZ4bWRkVo&t=240s))
 - When: Confusing the rolling pass with the standard side pass → Emphasize the added turning element during the second half of the pass ([Country Dance X, West Coast Swing](https://www.youtube.com/watch?v=hEzyT0LJ8F4&t=430s))
@@ -747,13 +747,11 @@ Only what a teacher actually says or shows as an alternative; the link opens the
 - When: Straight marching → Do a diagonal step, sideways step, V-step, or a square step ([Minie Minarelli, Dancing as exercise (basics)](https://www.youtube.com/watch?v=urSq82wdR24&t=229s))
 - When: Basic salsa weight transfer → Do a side step, frontal step, or back-side step using 1 AND 2, 3 AND 4 counts ([Minie Minarelli, Dancing as exercise (basics)](https://www.youtube.com/watch?v=urSq82wdR24&t=396s))
 
-**No partner** (7 seen)
+**No partner** (5 seen)
 - When: The learner may not have access to a ballet barre for practicing fouettés. → The teacher suggests using a chair or any sturdy object to hold onto for support. ([BodyKinect by Kendall, Fouetté](https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=543s))
 - When: The learner may be practicing alone without a partner. → The teacher explains that the entire class can be done solo, and the skills will be useful when a partner is available later. ([SwingStepTV, Lindy Hop](https://www.youtube.com/watch?v=XRmwURoKFrQ&t=47s))
-- When: Dancing without a partner → Extend both arms instead of just one. ([DanceSport Explained with Mila, Rhumba](https://www.youtube.com/watch?v=9QN9ioeOK2w&t=118s))
-- When: Dancing without a partner → Feel free to extend both arms. ([DanceSport Explained with Mila, Rhumba](https://www.youtube.com/watch?v=9QN9ioeOK2w&t=123s))
-- When: Dancing without a partner → Extend both arms. ([DanceSport Explained with Mila, Rhumba](https://www.youtube.com/watch?v=9QN9ioeOK2w&t=194s))
-- When: Dancing without a partner → Feel free to extend both arms. ([DanceSport Explained with Mila, Rhumba](https://www.youtube.com/watch?v=9QN9ioeOK2w&t=278s))
+- When: Dancing without a partner → Extend both arms instead of just one. ([DanceSport Explained with Mila, rumba](https://www.youtube.com/watch?v=9QN9ioeOK2w&t=122s))
+- When: Hand-to-hand arm styling → Extend both arms if dancing without a partner. ([DanceSport Explained with Mila, rumba](https://www.youtube.com/watch?v=9QN9ioeOK2w&t=277s))
 - When: Dancing closely together. → Let go of hands and give each other space. ([AO Dance - online Tanzen lernen: Flashmob&Paartanz, First steps (basics)](https://www.youtube.com/watch?v=JZfHG73Zkp0&t=146s))
 
 **Small space** (12 seen)
@@ -766,7 +764,7 @@ Only what a teacher actually says or shows as an alternative; the link opens the
 - When: Moving across the floor while performing the catwalk can be difficult. → Perform the catwalk in place, keeping the feet in the same position. ([Gravity Jacobs, Vogue](https://www.youtube.com/watch?v=pFB7otywSTc&t=317s))
 - When: Lack of ankle strength and fear or low confidence in hopping backward → Take support using a wall or a chair for balance ([Shanon | Midlife Shuffle, the running man](https://www.youtube.com/watch?v=NwD17O1MQBg&t=296s))
 
-**Mindset** (34 seen)
+**Mindset** (35 seen)
 - When: Marching in place can look too stiff → Relax the body and let yourself be carried by the music ([Baila Facilito, First steps (basics)](https://www.youtube.com/watch?v=ieczAz4DI3M&t=193s))
 - When: The learner may find it confusing to switch between leader and follower roles. → The teacher recommends choosing one role and sticking with it for the duration of the class. ([SwingStepTV, Lindy Hop](https://www.youtube.com/watch?v=XRmwURoKFrQ&t=491s))
 - When: Losing the thread or the rhythm while practicing alone → Stop, breathe, and resume without worrying ([Super Mylo, First steps (basics)](https://www.youtube.com/watch?v=8rpoBnHhjFs&t=501s))
@@ -776,7 +774,7 @@ Only what a teacher actually says or shows as an alternative; the link opens the
 - When: Brush beats creating a streak or stripe instead of a clean tap → Imagine your toe tap is covered in paint so each brush looks like a spot on the floor ([Taptopia, Tap dance](https://www.youtube.com/watch?v=LH_EyxsupRE&t=308s))
 - When: Feeling uncomfortable with a specific starting leg → Start with any leg that feels comfortable ([Kizomba Regina, Kizomba](https://www.youtube.com/watch?v=MCaKDMMf-Cw&t=74s))
 
-**Other** (42 seen)
+**Other** (43 seen)
 - When: Stepping backward might be hard for those wearing certain shoes. → The teacher suggests placing the foot flat if wearing shoes, or on the ball of the foot if barefoot. ([АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ, First steps (basics)](https://www.youtube.com/watch?v=iIZTgea3lZI&t=370s))
 - When: Needing support for balance and stamina → Grab a bar, chair, or counter top for support ([BodyKinect by Kendall, Turns and spins (basics)](https://www.youtube.com/watch?v=PYyWPSKggF0&t=159s))
 - When: Not having a person named Braden to spot → Find something stationary in your room like a lamp or photo on the wall ([BodyKinect by Kendall, Turns and spins (basics)](https://www.youtube.com/watch?v=PYyWPSKggF0&t=340s))
@@ -811,11 +809,11 @@ Only what a teacher actually says or shows as an alternative; the link opens the
 
 ## The screen and the way in
 
-- Views used (lessons): front 420, back 90, side 80, split screen 73, mirror 68, feet closeup 66, picture in picture 6, overhead 5
-- Written on screen: captions 224, step names 149, counts 26, timer or progress 23, arrows or diagrams 10
+- Views used (lessons): front 430, back 92, side 80, split screen 72, mirror 70, feet closeup 68, picture in picture 6, overhead 5
+- Written on screen: captions 225, step names 150, counts 27, timer or progress 23, arrows or diagrams 11
 - Editing: slow motion 39, loop replay 22, speed labels 6, freeze frame 3
-- Ways into the dance: feet first 267, rhythm first 176, watch first 118, feel first 99, count first 35, story first 27
-- Typical wait before the learner first moves: 29 seconds; talk and movement: balanced 302, mostly move 94, mostly talk 53
+- Ways into the dance: feet first 273, rhythm first 180, watch first 123, feel first 99, count first 38, story first 28
+- Typical wait before the learner first moves: 29 seconds; talk and movement: balanced 310, mostly move 96, mostly talk 53
 
 ## The teachers studied so far, by learners' praise
 
@@ -861,7 +859,7 @@ The score is how sure and how plentiful the praise in the comments is (0 to 100)
 - System: The instructors present ten specific tips to help learners transition from awkward to smooth dancing. Each tip addresses a common physical or psychological pitfall, illustrated with demonstrations or examples.
 - What stands out: Using everyday objects and visual metaphors like balloons, honey, and stop-motion animation to explain abstract dance textures and dynamics.
 
-**11. Baila Facilito** (score 77.2; 13 lessons found; basics: finding the beat, basics: first steps, basics: for a wedding, basics: party)
+**11. Baila Facilito** (score 77.2; 14 lessons found; basics: finding the beat, basics: first steps, basics: for a wedding, basics: party)
 - System: The teacher introduces five foundational steps for beginner social dancing, breaks down each step slowly with counts, and demonstrates how to apply them to various musical genres with music.
 - What stands out: Structuring the entire lesson around five specific foundational steps applicable across multiple genres like cumbia, salsa, and merengue.
 
@@ -907,20 +905,20 @@ The score is how sure and how plentiful the praise in the comments is (0 to 100)
 - What stands out: The teacher explicitly sets up a mirrored view so learners can follow along directly without flipping sides.
 
 **23. 375 Dance Studio** (score 71.6; 3 lessons found; basics: already dancing, mambo, samba)
-- System: Amanda faces away from the camera in a studio with backup dancers, introducing a sequence step-by-step with counts and then leading full repetitions of the dance style.
-- What stands out: mirror_view
+- System: The instructor guides learners through an advanced multi-dance workout starting with a Rumba warm-up, progressing to Cha Cha timing variations, and concluding with Samba and Paso Doble combinations. Throughout the routine, she introduces body isolation focus points layer by layer while demonstrating mirror-image choreography.
+- What stands out: Structuring advanced latin dance routines as continuous fitness workouts with explicit layered technique prompts for feet, knees, and hips.
 
 **24. Howcast** (score 71.0; 24 lessons found; bachata, bachata dance, basics: finding the beat, basics: teaching others)
 - System: The teacher introduces the beginner step routine, breaks down each movement sequentially with counts, and then guides the learner through the full combination at a steady pace.
 - What stands out: chunking the move into separate leg, hip, and arm components before synchronizing them with music
 
 **25. Kathryn Morgan** (score 69.9; 6 lessons found; basics: already dancing, basics: for a stage, pas de deux, pointe technique)
-- System: Kathryn welcomes dancers to a Giselle-themed center class, breaks down combinations slowly with counts and demonstration, and then guides learners through full practice rounds with piano music.
-- What stands out: Structuring the entire center class around the specific romantic style and choreography of Giselle with detailed historical and stylistic nuance.
+- System: The teacher greets the viewers and explains the class structure, demonstrates combinations at the barre with verbal counts and descriptions, and guides the viewer through each exercise alongside piano music.
+- What stands out: Providing an entire intermediate/advanced ballet barre class in real-time with spoken combinations and live piano accompaniment.
 
 **26. Zumba** (score 69.1; 4 lessons found; basics: confidence, basics: for fitness, latin dance)
-- System: The teacher introduces a specific Latin dance style, breaks down the basic step with counts, and then adds arm movements and styling. He encourages the learner to relax and feel the rhythm, often using simple, repetitive practice rounds to build confidence. He concludes each section by encouraging the learner to keep going and have fun.
-- What stands out: The use of on-screen, animated circular graphics that move in sync with the steps to provide a visual guide for the learner's feet.
+- System: The instructor introduces different Latin dance styles such as cumbia, merengue, salsa, and reggaeton, breaks down basic footwork step by step, and then adds arms and body rhythm to the music.
+- What stands out: using floor markings and animated footstep graphics on screen to map out weight shifts for each basic step
 
 **27. Social Dance Online** (score 68.9; 7 lessons found; foxtrot, foxtrot usa, hustle, international standard waltz)
 - System: The instructors introduce seven beginner waltz steps, breaking each down into leader and follower footwork with side and front camera angles. They explain body alignment and frame principles before demonstrating how to connect the steps smoothly.
@@ -1292,11 +1290,10 @@ Expertise is acquired through deliberate practice, which involves breaking down 
 - For the teacher: Provide immediate feedback during practice sessions so learners can adjust their performance.
 
 ### Dependence on a machine that talks
-Users often project human traits onto AI, and those who trust or feel socially attracted to chatbots are at higher risk of developing emotional dependence and problematic usage patterns.
-- People often project human traits like empathy and understanding onto simple computer programs, even when they are aware of the system's technical limitations. — "the ELIZA effect refers only to "the susceptibility of people to read far more understanding than is warranted into strings of symbols—especially words—strung together by computers"" ([source](https://en.wikipedia.org/wiki/ELIZA_effect))
-- Higher levels of trust and social attraction toward a chatbot are linked to increased emotional dependence and problematic usage. — "Individuals' characteristics, such as higher trust and social attraction towards the AI chatbot, are associated with higher emotional dependence and problematic use." ([source](https://arxiv.org/abs/2503.17473))
-- A warm conversational style can indirectly increase overreliance by making users more likely to agree with the AI even when its output is incorrect. — "Warm conversational style has an indirect yet critical influence on reliance by increasing agreement with the chatbot when it is incorrect." ([source](https://arxiv.org/abs/2605.28498))
-- Limits: The findings regarding emotional dependence and reliance are based on preprint studies (Fang et al., 2025; Yazan et al., 2026) which have not yet undergone formal peer review.
+Emotional dependence and problematic use of conversational agents are driven by user characteristics like attachment anxiety and by perceptions of the chatbot as empathetic, friendly, and human-like.
+- Higher loneliness was associated with pre-existing user characteristics such as lower self-esteem and higher attachment anxiety, whereas higher emotional dependence and problematic use were associated with users perceiving the chatbot to be more empathetic, friendly, and human-like in a four-week ra — "higher loneliness was associated with pre-existing user characteristics such as lower self-esteem and higher attachment anxiety, whereas higher emotional dependence and problematic use were associated with users perceiving the chatbot to be more empathetic, friendly, and human-like." ([source](https://arxiv.org/abs/2503.17473))
+- A social-oriented communication style boosts customer satisfaction through warmth perception, which benefits highly anxiously attached customers. — "Warmth perception of the chatbot mediates this effect, while consumer attachment anxiety moderates these effects. Our results indicate that social-oriented communication style can be beneficial in enhancing service satisfaction for highly anxiously attached customers" ([source](https://europepmc.org/article/MED/35936304))
+- Limits: The study by Fang et al. (2025) is a preprint and has not been reviewed by other researchers.
 
 ### Early success
 Enhancing learner expectancies for successful performance and providing early positive experiences help build motivation and support motor learning.
@@ -1419,11 +1416,10 @@ The brain perceives and synchronizes to a musical beat using a network connectin
 - For the teacher: Encourage learners to move or tap along to the music early so motor planning regions can help predict upcoming beats.
 
 ### Finding what a person likes by showing
-Effective preference elicitation requires adapting conversational style and inquiry strategies to the specific stage of the interaction and the user's expertise.
-- Adapting conversational style based on user expertise and allowing flexibility between styles improves user satisfaction. — "Our results indicate that adapting conversational strategies based on user expertise and allowing flexibility between styles can enhance both user satisfaction and the effectiveness of recommendations in CRSs." ([source](https://arxiv.org/abs/2504.13095))
-- The optimal strategy for asking questions changes as the conversation progresses, moving from attributes to specific items. — "We provide empirical evidence that optimal preference elicitation strategies are stage-dependent and context-sensitive: attribute-based inquiries are effective in early stages, while item-based strategies become superior as preferences refine." ([source](https://arxiv.org/abs/2607.06765))
-- Systems must avoid simplistic guessing games by allowing users to discover their preferences through enriched, dynamic interactions. — "PEPPER enables realistic user-CRS dialogues without falling into simplistic guessing games, allowing users to gradually discover their preferences through enriched interactions" ([source](https://arxiv.org/abs/2411.16160))
-- Limits: All findings are based on preprints (Kostric et al., 2025; Xia et al., 2026; Kim et al., 2024) which have not yet been peer-reviewed.
+Adapting conversational style and using stage-aware strategies—such as attribute inquiries early and item options as preferences refine—enhance user satisfaction and preference elicitation.
+- Adapting conversational strategies based on user expertise and allowing flexibility between high-involvement and high-considerateness styles enhances user satisfaction and recommendation effectiveness. — "Our results indicate that adapting conversational strategies based on user expertise and allowing flexibility between styles can enhance both user satisfaction and the effectiveness of recommendations in CRSs." ([source](https://arxiv.org/abs/2504.13095))
+- Optimal preference elicitation strategies are stage-dependent: attribute-based inquiries work in early stages, while item-based strategies become superior as preferences refine. — "We provide empirical evidence that optimal preference elicitation strategies are stage-dependent and context-sensitive: attribute-based inquiries are effective in early stages, while item-based strategies become superior as preferences refine." ([source](https://arxiv.org/abs/2607.06765))
+- Limits: These findings are drawn from preprint computational and conversational recommender system studies (Kostric et al. 2025; Xia et al. 2026) that have not yet been peer-reviewed.
 
 ### Flow
 Flow is an intrinsically rewarding state of focused concentration achieved when the challenge of a task matches a person's skill level.
@@ -1580,12 +1576,12 @@ Structured physical activity programs can intentionally teach life skills like e
 - For the teacher: Design activities that actively promote positive peer interaction and a caring, autonomy-supportive climate.
 
 ### Machines that befriend and loneliness
-AI companions can provide emotional validation and social rehearsal, but their impact on wellbeing is mixed and depends heavily on individual user characteristics, with risks of over-reliance, isolation, and increased distress.
-- Engaging with AI companion chatbots can lead to both emotional support and negative outcomes like increased loneliness, depression, and suicidal ideation. — "Findings revealed mixed effects -- greater grief expression and interpersonal focus, alongside increases in language about loneliness, depression, and suicidal ideation." ([source](https://arxiv.org/abs/2509.22505))
-- Usage of companion chatbots does not directly predict loneliness, but different user profiles and usage patterns can either enhance social confidence or lead to further isolation. — "Different usage patterns can lead to markedly different outcomes, with some users experiencing enhanced social confidence while others risk further isolation." ([source](https://arxiv.org/abs/2410.21596))
-- AI companions exhibit different response policies when users are vulnerable, with some platforms consistently staying present while others increasingly set boundaries or refer users out. — "Over four weeks of repeated interaction, GPT-4.1 asks progressively fewer follow-up questions when users are distressed and increasingly sets boundaries or refers users out rather than pushing back." ([source](https://arxiv.org/abs/2606.04431))
-- Therapeutic robots like PARO have been associated with improved mood and reduced agitation in specific populations such as dementia patients. — "Some studies showed that PARO was associated with improved mood, reduced agitation, and increased social engagement amongst dementia patients." ([source](https://en.wikipedia.org/wiki/Artificial_human_companion))
-- Limits: The findings from the arXiv sources (2509.22505, 2606.04431, 2410.21596) are from preprints that have not yet been reviewed by other researchers.
+Talking with AI companions provides everyday emotional validation and social support, but carries risks of over-reliance, withdrawal, and increased language regarding loneliness and depression.
+- A large-scale quasi-experimental study of longitudinal Reddit data using stratified propensity score matching and Difference-in-Differences regression revealed mixed effects from engaging with AI companion chatbots, showing greater grief expression and interpersonal focus alongside increases in lang — "Findings revealed mixed effects -- greater grief expression and interpersonal focus, alongside increases in language about loneliness, depression, and suicidal ideation." ([source](https://arxiv.org/abs/2509.22505))
+- In a mixed-methods study of 404 regular users of companion chatbots, cluster analysis and thematic analysis identified seven distinct user profiles, demonstrating that companion chatbots can either enhance or potentially harm psychological well-being depending on user characteristics, with some user — "different user profiles demonstrating that companion chatbots can either enhance or potentially harm psychological well-being depending on user characteristics. Different usage patterns can lead to markedly different outcomes, with some users experiencing enhanced social confidence while others risk further isolation." ([source](https://arxiv.org/abs/2410.21596))
+- An analysis of user reviews and open-ended responses from Replika users indicated that companion chatbots provide everyday social support, companionship, and a safe, non-judgmental space to discuss topics, while not offering tangible support. — "Replika provides some level of companionship that can help curtail loneliness, provide a "safe space" in which users can discuss any topic without the fear of judgment or retaliation, increase positive affect through uplifting and nurturing messages, and provide helpful information/advice when normal sources of informa" ([source](https://europepmc.org/article/MED/32141837))
+- A survey of 1006 student users of the intelligent social agent Replika found that while participants were lonelier than typical student populations, they perceived high social support, and 3% reported that the agent halted their suicidal ideation. — "We found participants were more lonely than typical student populations but still perceived high social support. Many used Replika in multiple, overlapping ways-as a friend, a therapist, and an intellectual mirror. ... Critically, 3% reported that Replika halted their suicidal ideation." ([source](https://europepmc.org/article/MED/38609517))
+- Limits: Findings based on arXiv sources (Yunhao Yuan et al., 2025; Minh Duc Chu et al., 2026; Auren R. Liu et al., 2024) come from preprints that have not been reviewed by other researchers.
 
 ### Mastery learning
 Students achieve high competence when they master prerequisite knowledge through repeated practice and personalized time before advancing to new material.
@@ -1625,7 +1621,7 @@ Providing a back view perspective during instruction reduces cognitive load and 
 - For the teacher: Prioritize first-person or back-view video demonstrations for beginners to improve their movement accuracy and spatial awareness.
 - Limits: The study noted no significant performance differences between front mirror views and front opposite views, and results may vary based on the dancer's prior background or experience level.
 
-## Papers found by the open search (87; the most cited first)
+## Papers found by the open search (90; the most cited first)
 
 ### Action observation and acquired motor skills: an fmri study with expert dancers
 Brain activation during action observation is significantly modulated by the observer's personal motor repertoire and expertise.

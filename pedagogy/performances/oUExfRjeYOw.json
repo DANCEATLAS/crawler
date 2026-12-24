@@ -1,0 +1,71 @@
+{
+ "youtube_id": "oUExfRjeYOw",
+ "slug": "rumba-flamenca",
+ "dance": "rumba flamenca",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T19:03:03Z",
+ "url": "https://www.youtube.com/watch?v=oUExfRjeYOw",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor public viewpoint overlooking a historic castle and valley in Spain, with spectators seated along a low stone wall",
+  "dancers": "one female solo dancer, with a group of musicians and spectators seated around her",
+  "formation_and_space": "solo dancer in the center of an open cobblestone area, facing outward toward musicians and onlookers",
+  "posture": "upright torso, knees slightly bent with weight shifting between feet, natural posture with expressive upper body movement",
+  "footwork": "stepping side to side, light stomping or tapping on the cobblestones in rhythm with the music, exact contact not fully clear due to low camera angle",
+  "arms_and_hands": "arms raised above head and extended outward, wrists rolling and hands making flowing gestures and finger snaps",
+  "hips_and_torso": "gentle hip sways and torso bends accompanying the footwork and arm movements",
+  "partnering": "none",
+  "levels_jumps_turns": "frequent quick turns and spins, occasional light hops, maintaining low-to-medium level with bent knees",
+  "costume_and_props": "black sleeveless top, tight blue jeans, white sneakers, long loose dark hair; no props held by dancer",
+  "cannot_infer": "exact heel-toe weight distribution on cobblestones is obscured by camera angle and footwear",
+  "music_heard": {
+   "instruments": [
+    "guitar",
+    "cajon"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 14,
+    "end_s": 22,
+    "what": "spinning rapidly with arms overhead and hands gesturing gracefully, followed by a hip accent on the beat"
+   },
+   {
+    "start_s": 56,
+    "end_s": 63,
+    "what": "arching the torso backward with arms extended upward while continuing rhythmic foot taps"
+   },
+   {
+    "start_s": 108,
+    "end_s": 116,
+    "what": "tossing hair back dynamically while executing a sharp turn and snapping fingers"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:17:43Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "an improvised rumba flamenca dance with musicians outdoors",
+    "why": "The video shows an improvised solo rumba flamenca dance in Spain with traditional guitar, cajon, and flamenco movements like wrist rolls and torso arching.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

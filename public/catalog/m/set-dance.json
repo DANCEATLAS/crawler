@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 7,
-  "missing": 22
+  "one_witness": 6,
+  "missing": 23
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -16,7 +16,11 @@
    "the_catalogues_were_asked": true
   },
   "tradition": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "belongs_to": {
    "state": "one witness",
@@ -27,7 +31,7 @@
   },
   "described": {
    "state": "one witness",
-   "value": "A high-speed acoustic ensemble featuring driving fiddle, box, or pipes playing regular 8-bar dance strains, underscored by the heavy, rhythmic clatter of flat-soled shoes battering timber or stone floorboards.",
+   "value": "A rapid, driving acoustic performance by traditional céilí bands, characterised by fast reel, jig, and polka melodies underscored by the rhythmic percussion of dancers' shoes battering the floor.",
    "witnesses": [
     "the dance's research"
    ]
@@ -38,18 +42,14 @@
    "state": "missing"
   },
   "meter": {
-   "state": "one witness",
-   "value": "4/4, 2/4, 6/8, 9/8, or 3/4 depending on the figure",
-   "witnesses": [
-    "the dance's research"
-   ]
+   "state": "missing"
   },
   "counted": {
    "state": "missing"
   },
   "rhythm_cell": {
    "state": "one witness",
-   "value": "Driving continuous eighth-note or triplet pulses accented by dancer foot percussion",
+   "value": "Fast traditional dance tunes in reel, jig, polka, hornpipe, and mazurka rhythms.",
    "witnesses": [
     "the dance's research"
    ]
@@ -66,24 +66,11 @@
  },
  "sound": {
   "instruments": {
-   "state": "one witness",
-   "value": [
-    "Fiddle",
-    "Uilleann pipes",
-    "Accordion",
-    "Tin whistle",
-    "Flute",
-    "Piano",
-    "Bodhrán"
-   ],
-   "witnesses": [
-    "the dance's research"
-   ],
-   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+   "state": "missing"
   },
   "voice": {
    "state": "one witness",
-   "value": "Instrumental (no singing during dance)",
+   "value": "Instrumental accompaniment; vocal calling is traditionally omitted.",
    "witnesses": [
     "the dance's research"
    ]
@@ -101,7 +88,7 @@
  "form": {
   "form": {
    "state": "one witness",
-   "value": "Multi-part dance tunes structured into distinct figures (often 3 to 6 per set)",
+   "value": "Multi-part dance tunes arranged in sequential figures corresponding to set choreographies.",
    "witnesses": [
     "the dance's research"
    ]
@@ -154,5 +141,5 @@
   "the_tradition_is_named": "Ireland, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-24"
 }

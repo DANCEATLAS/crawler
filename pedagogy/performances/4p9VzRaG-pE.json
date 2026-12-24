@@ -1,0 +1,72 @@
+{
+ "youtube_id": "4p9VzRaG-pE",
+ "slug": "attan-pakistan",
+ "dance": "Attan",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T18:59:39Z",
+ "url": "https://www.youtube.com/watch?v=4p9VzRaG-pE",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "spacious white banquet hall with tables, seated guests, and a grand staircase in the background",
+  "dancers": "initially four men in suits, later joined by more men",
+  "formation_and_space": "dancers form a line moving in a circular path around the room",
+  "posture": "upright torso, slight knee bend, weight shifting rhythmically",
+  "footwork": "stepping sideways with heel/toe lifts, stamping on beats, and pivoting while traveling",
+  "arms_and_hands": "arms bent at elbow, clapping hands or waving one arm high while holding or gesturing with handkerchiefs",
+  "hips_and_torso": "torso remains upright with subtle turning and bending during foot movements",
+  "partnering": "none, dancing in unison side by side",
+  "levels_jumps_turns": "occasional lower levels with one knee bent low to the floor, full turns while moving",
+  "costume_and_props": "men in modern western business suits and dress shoes",
+  "cannot_infer": "exact percussion instrument models and fine foot placement details due to camera motion and wide framing",
+  "music_heard": {
+   "instruments": [
+    "drum",
+    "keyboard",
+    "electronic percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 15,
+    "end_s": 27,
+    "what": "dancers step quickly in a circle while swinging arms and dropping to one knee before rising"
+   },
+   {
+    "start_s": 47,
+    "end_s": 55,
+    "what": "lead dancer spins in place with arms outstretched while others follow the circular path"
+   },
+   {
+    "start_s": 115,
+    "end_s": 128,
+    "what": "group of men in suits line up and execute fast synchronized steps and turns in a circle"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:09:49Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group of men performing a traditional Pashtun Attan dance.",
+    "why": "The video depicts the characteristic circular formation, accelerating tempo, synchronized clapping, and handkerchief gestures typical of the Attan dance at a wedding.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

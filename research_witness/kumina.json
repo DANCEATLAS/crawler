@@ -1,0 +1,126 @@
+{
+ "slug": "kumina",
+ "version": 4,
+ "fingerprint": "3491faeb428168e6",
+ "asked_at": "2026-12-24T19:48:36Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kumina",
+   "kind": "encyclopedia",
+   "chars": 3411
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kumina",
+   "kind": "encyclopedia",
+   "chars": 3845
+  },
+  {
+   "url": "https://archive.org/details/ERIC_ED390786",
+   "kind": "book",
+   "chars": 3880
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED390786",
+   "kind": "study",
+   "chars": 2963,
+   "index": "eric",
+   "title": "Balancing the Curricula in the Arts: The Caribbean Connection. Jamaica, Trinidad, and Tobago."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Kumina emerged in Jamaica during the 19th century drawing influence from Kongo religion.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kumina",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kumina is mostly associated with St. Thomas parish in eastern Jamaica.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kumina",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the second half of the 19th century Kumina syncretised with Myalism.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kumina",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kumina dancers move in a counterclockwise circular scheme around drummers.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Kumina",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers keep weight toward the heel and knees slightly bent to allow mobility in the hip joint.",
+   "stands_on": "https://archive.org/details/ERIC_ED390786",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Key vocabulary includes pivot steps and wheeling paddle turns.",
+   "stands_on": "https://archive.org/details/ERIC_ED390786",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 0,
+  "otherwise": 0,
+  "part": 3,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Kumina",
+   "quote": "Apparentée au myalisme, elle trouve ses origines dans les héritages culturels et spirituels apportés par les populations Kongos déportées dans l'île durant la période esclavagiste.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Kumina",
+   "quote": "Kumina ou Cumina connu sous les noms de Kalunga ou Kaduunga, est à la fois une pratique religieuse et une musique pratiquée par les habitants de l'est de la Jamaïque.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Kumina",
+   "quote": "Apparentée au myalisme, elle trouve ses origines dans les héritages culturels et spirituels apportés par les populations Kongos déportées dans l'île durant la période esclavagiste.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Kumina",
+   "quote": "The practices of Kumina are primarily linked to healing. Healing ceremonies utilise singing, dancing, drumming, animal sacrifice, and spirit possession, with the intent of summoning spirits to heal the sick individual.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 1
+ }
+}

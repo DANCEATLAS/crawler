@@ -6,9 +6,9 @@
  "teacher": "Caroline Kay",
  "teacher_key": "caroline-kay",
  "teacher_score": 37.8,
- "analysed_at": "2026-11-25T21:05:34Z",
+ "analysed_at": "2026-12-24T18:30:13Z",
  "url": "https://www.youtube.com/watch?v=EP3Q3ttFwtU",
- "comments_read": 60,
+ "comments_read": 0,
  "schema": 3,
  "window": {
   "start_s": 0,
@@ -17,17 +17,14 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher breaks down the running man into sequential foundational pre-steps, starting with simple jumps on the balls of the feet and progressing through single and double bounces. She then introduces the skipping imagery and sliding mechanics to connect the footwork with upper body posture and arm movement.",
-  "signature": "Using the childhood memory of skipping to naturally trigger the gravity-driven bounce of the running man.",
+  "teacher_system": "The teacher breaks the running man into seven distinct steps, starting with simple jumping and progressing to adding arm movements. She emphasizes the importance of landing on the balls of the feet and maintaining a core engagement throughout the movement. Finally, she explains the 'down-slide' technique to create the illusion of floating.",
+  "signature": "She uses the analogy of a child skipping through the forest to help learners grasp the feel of the movement.",
   "screen": {
    "views": [
-    "front",
-    "side",
-    "split_screen"
+    "front"
    ],
    "on_screen": [
-    "step_names",
-    "captions"
+    "step_names"
    ],
    "editing": []
   },
@@ -35,60 +32,53 @@
    {
     "tag": "chunking",
     "t": "0:28",
-    "what": "Jump in place on the balls of the feet to establish the foundational bounce."
+    "what": "The teacher demonstrates jumping in place to establish the basic rhythm and landing on the balls of the feet."
    },
    {
     "tag": "chunking",
     "t": "0:59",
-    "what": "Hop on one foot at a time while engaging the core for balance."
+    "what": "The teacher demonstrates the jumping motion on one foot to practice balance and core engagement."
    },
    {
     "tag": "chunking",
     "t": "1:29",
-    "what": "Alternate hopping on feet and practice lifting knees slightly."
+    "what": "The teacher introduces alternating feet while maintaining the jumping motion."
    },
    {
     "tag": "chunking",
     "t": "1:47",
-    "what": "Perform double bounces on each foot to get into the rhythm."
+    "what": "The teacher introduces a double-bounce rhythm to the movement."
    },
    {
     "tag": "imagery",
-    "t": "2:03",
-    "what": "Imitate skipping through the forest to capture the feeling and weight distribution."
+    "t": "2:09",
+    "what": "The teacher uses the imagery of a child skipping through the forest to explain the feel of the movement."
+   },
+   {
+    "tag": "chunking",
+    "t": "2:24",
+    "what": "The teacher adds an upward lift to the movement, emphasizing the floating sensation."
    },
    {
     "tag": "chunking",
     "t": "3:15",
-    "what": "Practice the down-slide motion by placing the heel down and sliding the foot back."
-   },
-   {
-    "tag": "imagery",
-    "t": "4:00",
-    "what": "Repeat the mental cue 'down, slide' in your head while practicing."
+    "what": "The teacher introduces the 'down-slide' technique, where the foot slides back after the jump."
    },
    {
     "tag": "layering",
-    "t": "5:15",
-    "what": "Add arm movements to create a bigger effect and maintain balance."
+    "t": "5:24",
+    "what": "The teacher demonstrates the movement without arms, then adds arm movements to enhance the effect and balance."
    }
   ],
   "adaptations": [
    {
-    "t": "1:02",
-    "difficulty": "Struggling with balance on one foot",
-    "adjustment": "Grab onto something for support",
-    "kind": "easier"
-   },
-   {
-    "t": "5:24",
-    "difficulty": "Coordinating arms and legs together",
-    "adjustment": "Practice the footwork without arms first, then add them back",
+    "t": "1:03",
+    "difficulty": "Struggling with balance while hopping on one foot.",
+    "adjustment": "Grab onto something for support.",
     "kind": "easier"
    }
   ],
   "entry_points": [
-   "feet_first",
    "feel_first"
   ],
   "pace": {
@@ -113,6 +103,11 @@
      "t": "6:13",
      "belief": "The teacher believes learning complex steps requires mastering foundational basics first rather than skipping straight to advanced moves.",
      "about": "how_people_learn"
+    },
+    {
+     "t": "6:37",
+     "belief": "You have to learn the basics before you can learn to run.",
+     "about": "how_people_learn"
     }
    ],
    "feelings": [
@@ -120,6 +115,11 @@
      "t": "6:30",
      "feeling": "self_doubt",
      "response": "The teacher acknowledges the feeling of not being able to do it and reassures learners by relating through their own experience."
+    },
+    {
+     "t": "6:32",
+     "feeling": "frustrated",
+     "response": "The teacher validates the feeling by sharing that she also skipped these steps and had to go back to the basics."
     }
    ],
    "moments": [
@@ -145,75 +145,16 @@
    "what_stays": "The teacher leaves the learner feeling capable of mastering shuffle basics through patient, step-by-step guidance."
   },
   "learner_voice": {
-   "struggles": [
-    {
-     "theme": "Struggled for years until the skipping analogy made it click",
-     "tag": "imagery",
-     "count": 6
-    },
-    {
-     "theme": "Age-related challenges like being in 50s, 60s, or 70s",
-     "tag": "body_adaptation",
-     "count": 10
-    },
-    {
-     "theme": "Cardio intensity and getting exhausted quickly",
-     "tag": "other",
-     "count": 3
-    },
-    {
-     "theme": "Trouble with hopping on one foot and weak feet",
-     "tag": "regression",
-     "count": 2
-    }
-   ],
-   "clicked": [
-    {
-     "theme": "The skipping tip and breakdown made it finally work",
-     "tag": "imagery",
-     "count": 14
-    },
-    {
-     "theme": "Focusing on fundamental movements and pre-steps",
-     "tag": "chunking",
-     "count": 6
-    },
-    {
-     "theme": "Clear explanations about foot placement on balls and heels",
-     "tag": "self_check",
-     "count": 3
-    },
-    {
-     "theme": "The down slide cue making the movement smooth",
-     "tag": "counts_and_rhythm",
-     "count": 3
-    }
-   ],
-   "requests": [
-    {
-     "theme": "Asking for more shuffle how-to tutorials",
-     "tag": "reason_to_return",
-     "count": 3
-    }
-   ],
-   "meant": [
-    {
-     "theme": "Feeling joy and excitement dancing in the living room at an older age",
-     "tag": "fun_and_energy",
-     "count": 8
-    },
-    {
-     "theme": "Gaining a great workout and cardio routine",
-     "tag": "quick_win",
-     "count": 3
-    }
-   ]
+   "struggles": [],
+   "clicked": [],
+   "requests": [],
+   "meant": []
   },
-  "limits": "Audio and video are clear; no limitations noted in observing the lesson."
+  "limits": "The video does not show any learner feedback or comments, so the learner_voice section is empty."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-25T21:13:54Z",
   "attempts": 1,

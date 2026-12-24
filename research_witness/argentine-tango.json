@@ -1,0 +1,144 @@
+{
+ "slug": "argentine-tango",
+ "version": 4,
+ "fingerprint": "5918c1b78232b089",
+ "asked_at": "2026-12-24T19:48:46Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Argentine_tango",
+   "kind": "encyclopedia",
+   "chars": 15404
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Tango_Argentino",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://doi.org/10.1186/s13063-026-09486-w",
+   "kind": "study",
+   "chars": 2898,
+   "index": "doaj",
+   "title": "Dance-based avenues to advance nonpharmacologic treatment of chemotherapy effects (DAANCE): study protocol for a multi-center, randomized controlled trial"
+  },
+  {
+   "url": "https://hal.science/hal-04919598v1",
+   "kind": "study",
+   "chars": 2141,
+   "index": "hal",
+   "title": "Lo \"popular\" en la danza"
+  },
+  {
+   "url": "https://doi.org/10.3389/fneur.2015.00122",
+   "kind": "study",
+   "chars": 2003,
+   "index": "doaj",
+   "title": "Therapeutic Argentine tango dancing for people living with Parkinson’s disease: a feasibility study"
+  },
+  {
+   "url": "https://hal.science/hal-01657054v1",
+   "kind": "study",
+   "chars": 643,
+   "index": "hal",
+   "title": "Le tango argentin comme pratique corporelle étayante d’un nouveau mode de lien au monde"
+  },
+  {
+   "url": "https://doi.org/10.1017/cts.2018.99",
+   "kind": "study",
+   "chars": 3000,
+   "index": "doaj",
+   "title": "2334 Neural correlates of externally Versus internally guided dance-based therapies for people with Parkinson’s disease"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Argentine tango originated at the end of the 19th century in the suburbs of Buenos Aires.",
+   "stands_on": "https://en.wikipedia.org/wiki/Argentine_tango",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The law recognizing tango as cultural heritage was passed in 1996.",
+   "stands_on": "https://en.wikipedia.org/wiki/Argentine_tango",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Tango became part of the UNESCO intangible cultural heritage in 2009.",
+   "stands_on": "https://de.wikipedia.org/wiki/Tango_Argentino",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Argentine_tango",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "The law \"Ley Nacional del Tango\", which recognized tango as an Argentine cultural tradition, was passed in 1996."
+    }
+   ]
+  },
+  {
+   "text": "The first published tango piano score was El Entreriano by Rosendo Mendizábal.",
+   "stands_on": "https://de.wikipedia.org/wiki/Tango_Argentino",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Tango lyrics are characterized by themes of nostalgia and lost love.",
+   "stands_on": "https://en.wikipedia.org/wiki/Argentine_tango",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The distinctive air of the orchestra is provided by the bandoneon.",
+   "stands_on": "https://en.wikipedia.org/wiki/Argentine_tango",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 1,
+  "part": 1,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Tango_Argentino",
+   "quote": "Seit dem Ende des 19. Jahrhunderts hat sich der Tango in verschiedenen Formen von Buenos Aires aus in der gesamten Welt verbreitet.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Argentine_tango",
+   "quote": "The Buenos Aires city government and the federal government started actively promoting tango by establishing a federal law to build Academia Nacional del tango.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 9,
+  "hal": 4,
+  "eric": 0
+ }
+}

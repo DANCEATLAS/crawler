@@ -282,32 +282,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 7,
+  "have": 12,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "mistakes",
@@ -319,6 +299,10 @@
    }
   ],
   "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "sound": "performance",
    "study_video": "lesson"
   }
  },
@@ -617,6 +601,66 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "0KUs1f1oaGc",
+   "url": "https://www.youtube.com/watch?v=0KUs1f1oaGc",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "A spacious, well-lit dance studio with wooden floors and large windows, during a instructional session.",
+    "dancers": "A single female dancer.",
+    "formation_and_space": "Solo dancer moving in place and traveling slightly forward.",
+    "posture": "Upright torso, knees slightly bent, weight shifts between feet.",
+    "footwork": "A rhythmic pattern of hops and steps, with a distinct '1-2' count. The dancer performs hops on one foot followed by a step on the other, often with a slight lift of the free leg.",
+    "arms_and_hands": "Arms are held in various positions, sometimes bent at the elbows with hands raised, and other times relaxed at the sides, moving in coordination with the steps.",
+    "hips_and_torso": "The torso remains relatively stable, with subtle shifts in weight and direction.",
+    "partnering": "None.",
+    "levels_jumps_turns": "The dance involves small hops and steps, maintaining a consistent level without significant jumps or floor work.",
+    "costume_and_props": "The dancer wears a black long-sleeved leotard, a black skirt, and a metallic belt. No props are used.",
+    "cannot_infer": "The video is a demonstration, so the exact weight transfer and speed of the footwork may be slightly stylized for instructional purposes.",
+    "music_heard": {
+     "instruments": [
+      "Accordion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "The dancer stands in a neutral position, preparing for the dance."
+     },
+     {
+      "start_s": 15,
+      "end_s": 20,
+      "what": "The dancer begins the rhythmic hop-step pattern, with arms raised and bent at the elbows."
+     },
+     {
+      "start_s": 40,
+      "end_s": 45,
+      "what": "A close-up of the footwork, showing the hop on the right foot followed by a step on the left."
+     },
+     {
+      "start_s": 55,
+      "end_s": 60,
+      "what": "The dancer continues the sequence, demonstrating the '1-2' count with precise foot placement."
+     },
+     {
+      "start_s": 215,
+      "end_s": 220,
+      "what": "The dancer performs a turn, incorporating the hop-step pattern while changing direction."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -626,6 +670,6 @@
   "polished": false,
   "file": "episodes/paydushko-horo.json"
  },
- "fingerprint": "820919325634090e",
- "updated": "2026-12-22"
+ "fingerprint": "82e04078e73e14ee",
+ "updated": "2026-12-24"
 }

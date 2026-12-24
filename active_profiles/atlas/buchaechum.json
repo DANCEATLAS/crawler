@@ -1,13 +1,115 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy paper fans that cause wrist strain",
+          "Complex continuous step patterns"
+        ],
+        "counts": "Simple 4-count steps and 2-count fan opens.",
+        "duration_minutes": "20",
+        "game_version": "The Blooming Garden game: children start as closed seeds (hiding behind fans) and bloom on cue when music plays, forming group giant flowers."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid knee bends",
+          "Sudden direction shifts",
+          "Sustained heel elevation"
+        ],
+        "counts": "4-count slow fan opens instead of 1-count rapid snaps.",
+        "seated_version": "Performers remain seated in sturdy chairs, executing fan opening snaps, arm sweeps, and face-reveal movements without footwork.",
+        "standing_version": "Performers stand in place without rapid travel, focusing on upper-body fan technique and slow gentle turns.",
+        "tempo_and_range": "Reduce tempo by 20% and limit rapid arm extensions above shoulder height."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Seated face-reveal transition into standing start pose.",
+          "source": "https://it.wikipedia.org/wiki/Buchaechum"
+        },
+        {
+          "description": "Synchronized mulberry-paper fan snap technique.",
+          "source": "https://it.wikipedia.org/wiki/Buchaechum"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Wrist flexibility and precise timing for fan manipulation.",
+          "source": "https://it.wikipedia.org/wiki/Buchaechum"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Synchronized ensemble group formation representing natural figures.",
+          "source": "https://en.wikipedia.org/wiki/Buchaechum"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Fluid arm swoops manipulating fans; active wrist flicks used to snap folding fans open and shut.",
+      "difficulty": "intermediate",
+      "footwork": "Small, light pattering steps (tippelnde Schritt) executed on ball of foot to create a gliding motion beneath long skirts.",
+      "formation_and_space": "Group line, circle, wave, and floral geometric formations executed collectively in stage space.",
+      "hips_and_torso": "Quiet, steady torso kept level during rapid foot movement to maintain floating illusion.",
+      "levels_and_jumps": "Transitions from seated floor position to standing; no high jumps to maintain smooth floating appearance.",
+      "partnering": "Non-contact ensemble work; fans overlapping or touching edges with neighboring dancers to form connected patterns.",
+      "posture": "Upright, serene torso with a fixed calm, smiling facial expression; weight distributed evenly over toes during quick steps.",
+      "signature_moves": [
+        {
+          "description": "Dancers kneel or cluster in a tight circle, opening painted fans outward simultaneously to resemble a giant blooming flower.",
+          "name": "Peony Bloom"
+        },
+        {
+          "description": "Performers stand side-by-side, raising and lowering overlapping fans in continuous sequential waves.",
+          "name": "Wave Motion (Pado)"
+        }
+      ],
+      "tempo_feel": "Smooth, hovering, and buoyant.",
+      "what_to_avoid": "Avoid heavy heel strikes, erratic torso bobbing, or uncoordinated fan snaps that disrupt group wave illusions."
+    },
+    "music_profile": {
+      "instruments": [
+        "Gayageum",
+        "Janggu",
+        "Haegeum",
+        "Daegeum"
+      ],
+      "meter": "3/4 or 6/8 compound folk meter",
+      "mood_keywords": [
+        "elegant",
+        "celebratory",
+        "buoyant",
+        "graceful",
+        "festive"
+      ],
+      "musical_form": "Sectional, beginning with quiet atmospheric introduction that shifts into rhythmic triple-meter melodies.",
+      "reference_recordings": [
+        {
+          "artist": "Traditional Korean Music Ensemble",
+          "title": "Arirang / Minyo Accompaniment"
+        }
+      ],
+      "rhythm_pattern": "Traditional Korean minyo rhythmic cycles (semachi or gutgeori jangdan) starting moderately slow and building to light, buoyant cadences.",
+      "sound_description": "Bright, resonant plucked gayageum zither notes accompanied by the characteristic thud and slap of the janggu drum, framed by soaring transverse flute melodies and the distinct snapping crack of mulberry paper fans opening in unison.",
+      "tempo_bpm": "80",
+      "vocal_style": "Clear, melodious folk minyo vocal styling or pure instrumental accompaniment."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Tippelnde Schritt (light pattering tiptoe step moving smoothly while keeping upper body level)",
+        "Fan Unfurling (holding mulberry paper fan closed near face, snapping it open in unison to reveal face)",
+        "Flower Wave Formation (linking adjacent fan edges while standing in line and waving arms sequentially)"
+      ],
+      "formation": "Seated line or semi-circle at start, expanding into spatial group formations representing flowers, circles, waves, and butterflies.",
+      "level_notes": "Beginners focus on wrist control and fan opening synchronization; advanced dancers master floating footwork underneath floor-length skirts.",
+      "rhythm": "Standard Korean folk minyo rhythmic patterns in triple or compound meter, starting slow and accelerating."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4d61a1db25fb4022c662600a36145d85458ae9f0ae21809fac9e6716be50c026",
+  "fingerprint": "9d7f70aa65a3f00ab9997a4c09a5b30543cb369600bf73216a349880aa388dba",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +117,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +133,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What exact footwork counts and step names are used by Korean traditional dance academies when teaching Buchaechum pattering steps? Evidence needed: Video tutorials or instructional manuals from Korean National University of Arts or traditional dance preservation societies."
     ]
   },
   "id": "atlas:buchaechum",
@@ -45,7 +145,17 @@
   ],
   "music_options": [],
   "name": "Buchaechum (Fan dance)",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "c1255529525ef187",
+      "next_evidence": "Video tutorials or instructional manuals from Korean National University of Arts or traditional dance preservation societies.",
+      "question": "What exact footwork counts and step names are used by Korean traditional dance academies when teaching Buchaechum pattering steps?",
+      "source": "https://de.wikipedia.org/wiki/Buchaechum",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to create standardized choreography step breakdowns beyond the generic description of pattering steps."
+    }
+  ],
   "research_file": "research_results/buchaechum.json",
   "runtime_active": false,
   "scope": {
@@ -58,7 +168,11 @@
   "slug": "buchaechum",
   "sources": [
     "https://en.wikipedia.org/wiki/Buchaechum",
-    "https://www.korea.net/NewsFocus/HonoraryReporters/view?articleId=202577"
+    "https://www.wikidata.org/wiki/Q1049193",
+    "https://es.wikipedia.org/wiki/Buchaechum",
+    "https://fr.wikipedia.org/wiki/Buchaechum",
+    "https://de.wikipedia.org/wiki/Buchaechum",
+    "https://it.wikipedia.org/wiki/Buchaechum"
   ],
   "state": "researching",
   "video_evidence": [

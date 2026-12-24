@@ -1,13 +1,85 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex interlocking finger holds that might cause tripping",
+          "Very fast tempos"
+        ],
+        "counts": "Simple 4-count steps.",
+        "duration_minutes": "5",
+        "game_version": "A 'follow the leader' game where the sercopi introduces new simple movements (claps, taps) for the circle to mimic."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid direction changes",
+          "High-intensity bouncing"
+        ],
+        "counts": "Simple 1-2-3-4 pulse.",
+        "seated_version": "Participants sit in a circle and hold hands or rest them on neighbors' knees, performing the rhythmic upper-body sway and foot taps.",
+        "standing_version": "A slower-paced walk in a circle using a chair for support if needed, focusing on the communal hand-hold.",
+        "tempo_and_range": "Reduced tempo; focus on small, rhythmic steps rather than hops."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands are either interlocked, holding fingers, or placed on the shoulders of neighbors. The lead dancer (sercopi) uses one free hand to twirl a handkerchief.",
+      "difficulty": "beginner",
+      "footwork": "Rhythmic stepping, often involving three-step patterns (Sê pê) or side-steps that move the circle laterally.",
+      "formation_and_space": "A geometric circle or a semi-circle; occasionally soloists or pairs move into the center.",
+      "hips_and_torso": "Generally stable, with movement coming from the knees and feet to create a collective bounce or sway.",
+      "levels_and_jumps": "Mostly low to the ground; some styles involve small hops or rhythmic bounces.",
+      "partnering": "Communal partnering; the entire line moves as a single unit.",
+      "posture": "Upright and connected; dancers stand shoulder-to-shoulder or hand-in-hand.",
+      "signature_moves": [
+        {
+          "description": "The lead dancer twirls a handkerchief while directing the direction and energy of the line.",
+          "name": "Sercopi Lead"
+        }
+      ],
+      "tempo_feel": "Starts with a grounded, steady pulse and often builds to a high-energy, fast-paced finish.",
+      "what_to_avoid": "Breaking the physical connection with neighbors; losing the synchronized step of the group."
+    },
+    "music_profile": {
+      "instruments": [
+        "Davul (drum)",
+        "Zurna (double-reed wind instrument)"
+      ],
+      "meter": "Variable (often 2/4, 4/4, or 6/8 depending on the style)",
+      "mood_keywords": [
+        "energetic",
+        "communal",
+        "celebratory",
+        "rhythmic"
+      ],
+      "musical_form": "Cyclical and repetitive to support long-duration circle dancing",
+      "reference_recordings": [],
+      "rhythm_pattern": "Driven by the davul drum with sharp melodic accents from the zurna",
+      "sound_description": "A high-pitched, piercing melody from the zurna floats over a deep, resonant, and driving beat from the davul drum. The music often starts at a moderate pace and accelerates as the dance progresses.",
+      "tempo_bpm": "Variable (slow to very fast)",
+      "vocal_style": "Often accompanied by rhythmic chanting or folk singing, though frequently instrumental"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Join the circle or semi-circle by holding hands or shoulders with adjacent dancers",
+        "Follow the lead dancer (sercopi) at the head of the line",
+        "Step in synchronization with the davul drum pulse",
+        "Maintain the circular formation while traveling in the direction of the lead"
+      ],
+      "formation": "Circle or semi-circle (half-circle)",
+      "level_notes": "Beginners should start in the middle of the line; the ends (sercopi) are reserved for experienced dancers who lead the movements.",
+      "rhythm": "Varies by style; typically driven by a steady drum pulse on the davul"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "605addf6647282710a9e1fe70b59ee7ed67c472d8d86df34809829a3c82e77dc",
+  "fingerprint": "31f336151234de068bac9110270cbd7e3f6216f39fe61f86365db409b51e89fd",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +87,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rules for the 'sercopi' (lead dancer) regarding handkerchief signals? Evidence needed: https://en.wikipedia.org/wiki/Kurdish_dance"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +103,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns for 'Sê pê' versus 'Çepî'? Evidence needed: https://en.wikipedia.org/wiki/Kurdish_dance"
     ]
   },
   "id": "atlas:govend",
@@ -44,8 +115,27 @@
   ],
   "music_options": [],
   "name": "Govend",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "853ec1f8e8388400",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kurdish_dance",
+      "question": "What are the specific footwork patterns for 'Sê pê' versus 'Çepî'?",
+      "source": "https://en.wikipedia.org/wiki/Kurdish_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instructional material for different regional variants."
+    },
+    {
+      "domain": "research",
+      "id": "da47ee415bbd87e3",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kurdish_dance",
+      "question": "What are the specific rules for the 'sercopi' (lead dancer) regarding handkerchief signals?",
+      "source": "https://en.wikipedia.org/wiki/Kurdish_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions the handkerchief but not the specific 'language' of its movements."
+    }
+  ],
+  "research_file": "research_results/govend.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,8 +146,7 @@
   },
   "slug": "govend",
   "sources": [
-    "https://en.wikipedia.org/wiki/Kurdish_dance",
-    "https://thekurdishproject.org/history-and-culture/kurdish-culture/kurdish-dance/"
+    "https://en.wikipedia.org/wiki/Kurdish_dance"
   ],
   "state": "researching",
   "video_evidence": [

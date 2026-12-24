@@ -1,6 +1,6 @@
 # Kuduro — episode pack
 
-*Status: draft · built 2026-12-23 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-24 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed)
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dance of the Landmines
 NARRATION: This is Kuduro. Late 1980s to present.
-ON SCREEN: Hero video, first 10 seconds (rhN2AP3dsg4)
+ON SCREEN: Hero video, first 10 seconds (HYhaQ5MGRZY)
 ON SCREEN: Title card: Kuduro · Angola · Late 1980s to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance is performed in street circles where participants take turn
 NARRATION: It features staccato isolations, 'pop and lock' movements, and breakdancing.
 NARRATION: A central motif is the theatrical simulation of disability, where dancers move on their knees or mimic the uncoordinated movements of landmine victims.
 NARRATION: Watch for Performance of Debility, Cu Duro.
-ON SCREEN: Hero video full screen, 30–45 s (rhN2AP3dsg4)
+ON SCREEN: Hero video full screen, 30–45 s (HYhaQ5MGRZY)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular street gathering where dancers claim the central space one by one.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -82,7 +82,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Assume a stiff, 'hard' posture with the core and glutes engaged
 NARRATION: Execute rapid, staccato isolations of the hips and shoulders
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: 1-2-3-4-5-6-7-8 / 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -111,7 +111,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8 / 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Four-to-the-floor bass drum with tresillo-style snare accents.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -126,7 +126,7 @@ NARRATION: Drill: Tense the glutes and core while maintaining a slight knee bend
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate 'pop and lock' movements in the arms and torso
@@ -134,7 +134,7 @@ NARRATION: Step 4: Perform low-level floorwork, including crawling or moving on 
 NARRATION: Drill: Practice 4/4 stepping to a 130 BPM beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 / 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -153,7 +153,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the sharp arm and shoulder isolations while seated, focusing on rhythmic 'pops' in the upper body. · For children: A 'follow the leader' circle game where children mimic the 'robot-like' stiff movements of the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 140 bpm
@@ -184,7 +184,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8 / 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Four-to-the-floor bass drum with tresillo-style snare accents.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -197,7 +197,7 @@ NARRATION: Drill: Isolate the hips in a 'hard' rhythmic pattern
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Performance of Debility: Mimicking the movements of an amputee or landmine victim, often dancing on the knees.
@@ -206,7 +206,7 @@ NARRATION: Drill: Combine arm 'pops' with the basic footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 / 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -225,7 +225,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the sharp arm and shoulder isolations while seated, focusing on rhythmic 'pops' in the upper body. · For children: A 'follow the leader' circle game where children mimic the 'robot-like' stiff movements of the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular street gathering where dancers claim the central space one by one.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 140 bpm
@@ -256,7 +256,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8 / 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Four-to-the-floor bass drum with tresillo-style snare accents.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -270,7 +270,7 @@ NARRATION: Drill: Transition from standing to the knees while maintaining the rh
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Performance of Debility: Mimicking the movements of an amputee or landmine victim, often dancing on the knees.
@@ -279,7 +279,7 @@ NARRATION: Drill: Simulate uncoordinated 'convulsive' movements with control
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 / 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -298,7 +298,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the sharp arm and shoulder isolations while seated, focusing on rhythmic 'pops' in the upper body. · For children: A 'follow the leader' circle game where children mimic the 'robot-like' stiff movements of the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular street gathering where dancers claim the central space one by one.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 140 bpm
@@ -327,7 +327,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance is native to the streets and informal neighborhoods (musseques) of Luanda. Dancers often sport distinctive urban styles, including dyed hair and specific group costumes like those of the Namayer. The setting is participatory, with the community forming a circle to cheer and clap for the dancers in the center.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'rhN2AP3dsg4', 'checked_by_vision_model': False, 'title': 'Danza Kuduro! With twitch and Allison!! #dance #danzakuduro'}
+Hero video: {'youtube_id': 'HYhaQ5MGRZY', 'checked_by_vision_model': False, 'title': "Kuduro avec L'EVAZION ! FLASHMOB 2022"}
 Images: 0 licensed
 Footage: File:Kuduro - One of the Angolan National Dances.webm — https://upload.wikimedia.org/wikipedia/commons/a/af/Kuduro_-_One_of_the_Angolan_National_Dances.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; Titica on Kuduro and Raising Awareness With Her Music | Red Bull Music Academy — https://archive.org/details/youtube-iNuoBKNMpBY
 Motifs: Dust rising from the feet of dancers in the musseques, The bright, pixelated interface of Fruity Loops on an old monitor, Vibrant street fashion and dyed hair against concrete backdrops, The rhythmic clapping of a surrounding crowd
@@ -337,9 +337,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 209 tutorial(s) of the street-urban family studied · videos studied: 209
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; cross; 5-6-7-8; bend your knees; let's go; lean back; hit; slow down; stop; shoulders back; out; 5 6 7 8
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8 / 5-6-7-8
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 4
+Cues: 1 2 3 4; 5 6 7 8; roll roll roll roll; boom boom boom boom
 
 Sources (6): https://en.wikipedia.org/wiki/Kuduro; https://www.wikidata.org/wiki/Q1191544; https://pt.wikipedia.org/wiki/Kuduro; https://es.wikipedia.org/wiki/Kuduro; https://fr.wikipedia.org/wiki/Kuduro; https://de.wikipedia.org/wiki/Kuduro

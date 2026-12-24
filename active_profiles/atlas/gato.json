@@ -1,13 +1,87 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "zapateo performed by the man",
+      "formation_and_space": "loose couple dance (pareja suelta) describing a playful courtship game with turns and traverses",
+      "hips_and_torso": "zarandeo (swaying movements) performed by the woman",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "man pursues the lady with elegance and caution while she evades and responds",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Intricate footwork performed by the man during specific musical sections.",
+          "name": "Zapateo"
+        },
+        {
+          "description": "Balancing and swaying movements performed by the woman in correspondence to the man's pursuit.",
+          "name": "Zarandeo"
+        }
+      ],
+      "tempo_feel": "vivo and ágil (lively and agile)",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "guitarra",
+        "bombo legüero",
+        "violín",
+        "acordeón",
+        "bombo criollo",
+        "batería standard",
+        "bajo eléctrico"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "alegre",
+        "ligera",
+        "viva",
+        "picaresca"
+      ],
+      "musical_form": "AAB AAB AA",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A lively acoustic texture driven by strummed guitars and the deep pulse of the bombo legüero drum, overlaid with a soaring violin or accordion and humorous vocal lines.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "picaresque or humorous sung verses, often featuring improvised recited couplets"
+    },
+    "teaching": {
+      "basic_steps": [
+        "{'movement': 'Vuelta entera (full turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}",
+        "{'movement': 'Giro (turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}",
+        "{'movement': 'Zapateo (male footwork) and zarandeo (female balancing)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}",
+        "{'movement': 'Media vuelta (half turn)', 'source': 'https://es.wikipedia.org/wiki/Gato_(danza)'}"
+      ],
+      "formation": "One or two pairs, loose couple dance",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "704d577e19845d5eee1910f65a3ab1f1b8f8362b841f91c57ee3db50c8f3f3ee",
+  "fingerprint": "46b7181e45cd3ddd8e0956c7feeaad32abd6d608396a66f30c83028575d03444",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +89,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -58,7 +131,11 @@
   "slug": "gato",
   "sources": [
     "https://en.wikipedia.org/wiki/Gato_(artform)",
-    "https://www.britannica.com/art/gato-dance"
+    "https://www.wikidata.org/wiki/Q2494949",
+    "https://es.wikipedia.org/wiki/Gato_(danza)",
+    "https://fr.wikipedia.org/wiki/Gato_(danse)",
+    "https://pt.wikipedia.org/wiki/Gato_(dança)",
+    "https://archive.org/details/musiciansintrans00karu"
   ],
   "state": "researching",
   "video_evidence": []

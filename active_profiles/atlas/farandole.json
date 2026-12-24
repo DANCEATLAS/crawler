@@ -1,25 +1,126 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Jerking or pulling linked arms violently",
+          "Running ahead of the chain leader"
+        ],
+        "counts": "Hop-step on 1, feet together on 2; hop-step on 3, feet together on 4.",
+        "duration_minutes": "15",
+        "game_version": "'Follow the Snake': Children link hands behind a designated leader who navigates around cones, winding into a snail spiral and unrolling."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping or hopping on single legs",
+          "Bending deeply under low arm arches",
+          "Abrupt directional changes in the chain"
+        ],
+        "counts": "Step on count 1, step on count 2 in standard compound meter without high kicks.",
+        "seated_version": "Perform rhythmic heel taps on strong beats and double foot taps on weak beats to 6/8 music while waving handkerchiefs overhead.",
+        "standing_version": "Walk the serpentine and spiral pathway holding hands at a gentle walking pace without skipping or jumping.",
+        "tempo_and_range": "Moderate walking tempo; reduce sharp turns and omit ducking beneath low arm arches."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Detect whether the dancer lands on one foot on the strong beat and both feet on the weak beat versus a flat unstructured walk.",
+          "source": "https://en.wikipedia.org/wiki/Farandole"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Mastering the basic 6/8 skip: hopping on one foot on strong beats with the opposite foot in the air, landing on both feet on weak beats.",
+          "source": "https://en.wikipedia.org/wiki/Farandole"
+        },
+        {
+          "description": "Practicing skipped side steps while maintaining hand, ribbon, or handkerchief connection.",
+          "source": "https://fr.wikipedia.org/wiki/Farandole"
+        },
+        {
+          "description": "Executing spatial chain maneuvers including the snail spiral and passing under the vault of raised arms.",
+          "source": "https://en.wikipedia.org/wiki/Farandole"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Cardiovascular stamina for sustained skipping and hopping across moving lines.",
+          "source": "https://en.wikipedia.org/wiki/Farandole"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Open-ended community chain where dancers hold hands, ribbons, or handkerchiefs, led by a bachelor or abbat-mage guiding the path.",
+          "source": "https://en.wikipedia.org/wiki/Farandole"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands joined in an unbroken chain, or linked by handkerchiefs or ribbons; lead dancer holds a flag, handkerchief, or ribboned halberd with the free hand; dancers elevate arms to form vaults or arches.",
+      "difficulty": "beginner",
+      "footwork": "Skips at every beat: strong beats land on one foot alternating left and right with the free foot in the air; weak beats land with both feet together; incorporates skipped side steps.",
+      "formation_and_space": "Open winding chain moving through outdoor streets or squares; traces serpentines, concentric inward-and-outward spirals ('snail'), rings, and passages through arches.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Continuous low skips and jumps marking each beat; passes ducking under raised arm arches.",
+      "partnering": "Chain connection side by side with adjacent dancers via held hands, handkerchiefs, or ribbons; lead dancer coordinates direction.",
+      "posture": "Upright, dynamic travelling stance ready for continuous skipping",
+      "signature_moves": [
+        {
+          "description": "The leader coils the continuous line inward into a tight circular labyrinth before winding back out.",
+          "name": "Spiral (snail or cacalaus)"
+        },
+        {
+          "description": "The chain passes rapidly underneath the uplifted arms of the last couple or intermediate dancers.",
+          "name": "Serpentine under the vault"
+        }
+      ],
+      "tempo_feel": "Moderate to fast allegro with light, springy bounces on every beat.",
+      "what_to_avoid": "Breaking hand or ribbon connections while navigating rapid curves and narrow street turns."
+    },
+    "music_profile": {
+      "instruments": [
+        "galoubet",
+        "tambourin"
+      ],
+      "meter": "6/8",
+      "mood_keywords": [
+        "lively",
+        "spirited",
+        "accented",
+        "festive",
+        "allegro"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Strongly accentuated 6/8 allegro rhythmic cadence marked by skipping pulses",
+      "sound_description": "A bright, high-pitched wooden flute melody dancing over the persistent, deep rhythmic ostinato of a single tabor drum, driving an energetic compound duple meter.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Skip on one foot on the strong beat while holding the opposite foot in the air",
+        "Land with both feet together on the weak beat",
+        "Alternate feet on successive strong beats while travelling forward in chain formation",
+        "Execute skipped side steps while maintaining hand, ribbon, or handkerchief hold with adjacent dancers",
+        "Duck under uplifted partner arms during arched vault figures"
+      ],
+      "formation": "Open wandering chain or serpentine line led by a single leader holding hands, ribbons, or handkerchiefs",
+      "level_notes": "Accessible to beginners; demands steady cardiovascular stamina to sustain skipping in rapid serpentine paths and tight spirals.",
+      "rhythm": "6/8 meter with strongly accentuated cadence, moderate to fast tempo"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "6a3e7e89d74c7cb16b7462904aff53b26812467dc71467d7bf4be5503e913581",
+  "fingerprint": "bd9c1d0bac6b37ba743730805b9c748d94056a8d618b0faa8e709aba31833801",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
       "Human BDF consent/matching, moderation and measured session synchronization",
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
-    "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
-    ],
+    "research": [],
     "review": [
       "practitioner: current human review with evidence and scope",
       "teaching: current human review with evidence and scope",
@@ -34,7 +135,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the precise spatial trajectory tolerances for coiling and uncoiling the snail spiral without line collision? Evidence needed: Video capture of festival performances in Provence documenting chain spacing and leadership cues."
     ]
   },
   "id": "atlas:farandole",
@@ -45,8 +147,18 @@
   ],
   "music_options": [],
   "name": "Farandole",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "029088370d93beb2",
+      "next_evidence": "Video capture of festival performances in Provence documenting chain spacing and leadership cues.",
+      "question": "What are the precise spatial trajectory tolerances for coiling and uncoiling the snail spiral without line collision?",
+      "source": "https://en.wikipedia.org/wiki/Farandole",
+      "status": "candidate_unreviewed",
+      "why_needed": "To program an interactive coaching platform that evaluates group formation flow."
+    }
+  ],
+  "research_file": "research_results/farandole.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +170,12 @@
   "slug": "farandole",
   "sources": [
     "https://en.wikipedia.org/wiki/Farandole",
-    "https://www.britannica.com/art/farandole"
+    "https://www.wikidata.org/wiki/Q1396228",
+    "https://fr.wikipedia.org/wiki/Farandole",
+    "https://es.wikipedia.org/wiki/Farandola_(danza)",
+    "https://de.wikipedia.org/wiki/Farandole",
+    "https://it.wikipedia.org/wiki/Farandola",
+    "https://archive.org/details/31761122033863"
   ],
   "state": "researching",
   "video_evidence": []

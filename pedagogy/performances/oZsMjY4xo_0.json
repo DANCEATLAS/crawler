@@ -1,0 +1,65 @@
+{
+ "youtube_id": "oZsMjY4xo_0",
+ "slug": "papa-stour-sword-dance",
+ "dance": "Papa Stour Sword Dance",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T19:04:53Z",
+ "url": "https://www.youtube.com/watch?v=oZsMjY4xo_0",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor public space, likely a festival or fair, with a chain-link fence in the background",
+  "dancers": "6 women",
+  "formation_and_space": "circle, moving clockwise and counter-clockwise",
+  "posture": "upright torso, knees slightly bent, weight on the balls of the feet",
+  "footwork": "rhythmic stepping, often a skip or hop on the beat; exact footwork is difficult to see due to low resolution",
+  "arms_and_hands": "each dancer holds one end of a long, thin wooden sword, forming a continuous circle of swords; arms are raised, lowered, and crossed to create patterns",
+  "hips_and_torso": "minimal movement, torso remains relatively stable",
+  "partnering": "dancers are connected by the swords they hold, creating a linked circle",
+  "levels_jumps_turns": "dancers occasionally duck under the swords, creating a change in level; no high jumps or complex turns",
+  "costume_and_props": "white trousers, black vests with red trim; each dancer holds a long, thin wooden sword",
+  "cannot_infer": "low resolution makes it difficult to see the exact footwork and weight transfer",
+  "music_heard": {
+   "instruments": [
+    "accordion"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 143,
+    "end_s": 150,
+    "what": "dancers move in a circle, passing under the swords held by others"
+   },
+   {
+    "start_s": 198,
+    "end_s": 205,
+    "what": "dancers raise the swords above their heads, forming a canopy"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:21:18Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Papa Stour sword dance performed by six women outdoors",
+    "why": "The video title and description show a linked sword dance using long swords in a circle, matching the tradition.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

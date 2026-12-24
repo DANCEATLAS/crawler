@@ -1,10 +1,11 @@
 {
  "youtube_id": "fYYYymWvhAI",
- "slug": "gumboot-dance",
+ "slug": "gumboot-dance-south-africa",
  "dance": "Gumboot dance",
  "kind": "performance",
- "analysed_at": "2026-11-17T21:29:04Z",
+ "analysed_at": "2026-12-24T19:00:21Z",
  "url": "https://www.youtube.com/watch?v=fYYYymWvhAI",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,20 +15,21 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "outdoor stage at a school or public event",
-  "dancers": "8 dancers, mixed gender, group",
-  "formation_and_space": "initially a line, then moving in unison, maintaining a line formation",
-  "posture": "torso upright or slightly bent forward, knees bent, weight shifted between feet",
-  "footwork": "rhythmic stomping and slapping of boots, synchronized with the beat",
-  "arms_and_hands": "arms swing, clap, or salute; hands strike the boots",
-  "hips_and_torso": "minimal hip movement, torso remains relatively stable while legs and arms are active",
-  "partnering": "none",
-  "levels_jumps_turns": "jumps, squats, and high kicks",
-  "costume_and_props": "matching blue jumpsuits and black rubber boots",
-  "cannot_infer": "low resolution makes it difficult to see the exact point of contact between hands and boots, and the speed of the footwork is hard to track precisely",
+  "setting": "Outdoor stage on school grounds with a yellow building backdrop, audience seated on the grass in front.",
+  "dancers": "Group of 10 young people, mixed male and female.",
+  "formation_and_space": "A single line facing forward across the stage.",
+  "posture": "Upright torso, knees bent when executing stomps and steps, weight shifting dynamically.",
+  "footwork": "Stomping, stepping, kicking, and striking the boots with hands while keeping time with the rhythm.",
+  "arms_and_hands": "Arms swing, hands clap against the thighs and boots, sometimes raised in a salute or punch.",
+  "hips_and_torso": "Bending forward at the waist during rapid stomping segments, returning to upright posture.",
+  "partnering": "None",
+  "levels_jumps_turns": "Standing level with occasional jumps and deep knee bends, no floor work.",
+  "costume_and_props": "Matching blue coveralls (overalls) and black rubber gumboots.",
+  "cannot_infer": "Exact acoustic micro-timing of boots on the stage surface due to outdoor audio limitations.",
   "music_heard": {
    "instruments": [
-    "percussion (stomping and slapping)"
+    "drum",
+    "clapping"
    ],
    "vocals": "chorus",
    "tempo_feel": "moderate",
@@ -35,37 +37,27 @@
   },
   "signature_moments": [
    {
-    "start_s": 0,
-    "end_s": 10,
-    "what": "synchronized stomping and slapping of boots while in a line formation"
+    "start_s": 16,
+    "end_s": 25,
+    "what": "Dancers bend forward and rhythmically slap their gumboots with their hands while stepping."
    },
    {
     "start_s": 26,
-    "end_s": 30,
-    "what": "saluting while standing in a line, followed by a rhythmic sequence of stomps and kicks"
-   },
-   {
-    "start_s": 116,
-    "end_s": 120,
-    "what": "saluting in unison, followed by a rhythmic sequence of stomps and kicks"
-   },
-   {
-    "start_s": 147,
-    "end_s": 150,
-    "what": "saluting in unison, followed by a rhythmic sequence of stomps and kicks"
+    "end_s": 31,
+    "what": "Dancers stand upright in a row and execute a crisp military-style salute."
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T03:56:24Z",
+  "version": 2,
+  "asked_at": "2026-12-24T19:16:22Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "Group performing Gumboot dance with stomps, slaps, and rubber boots.",
-    "why": "The dancers wear black rubber boots and perform the characteristic rhythmic stomping, slapping, and saluting gestures of the South African Gumboot dance.",
+    "shows": "Young performers dancing the gumboot dance in overalls and rubber boots.",
+    "why": "The video features dancers in matching coveralls and gumboots executing traditional percussive boot-slapping and stamping movements characteristic of the Gumboot dance.",
     "model": "gemini-3.5-flash-lite"
    }
   ],

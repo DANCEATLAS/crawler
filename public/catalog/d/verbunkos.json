@@ -327,7 +327,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -335,15 +335,70 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "NHI_7CySZK4",
+   "url": "https://www.youtube.com/watch?v=NHI_7CySZK4",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "outdoors on a grassy lawn in front of a traditional whitewashed building with a thatched roof, daytime",
+    "dancers": "group of nine men",
+    "formation_and_space": "a loose semi-circle and line formation facing forward or towards each other, dancing on the spot and moving around the space",
+    "posture": "upright and erect torso, knees bending dynamically with springy leg action and weight shifts",
+    "footwork": "complex stepping patterns including heel-clicks, alternating taps, high knee lifts, and stamping on the beat; exact foot placement details occluded by boots and camera angles",
+    "arms_and_hands": "arms held out to the sides, hands resting on hips, gesturing, or touching hat brims; some dancers hold wide sleeves of white shirts",
+    "hips_and_torso": "torso remains upright with occasional slight leans and turns; hips move naturally with leg lifts and foot strikes",
+    "partnering": "none, solo dancing within a group formation",
+    "levels_jumps_turns": "frequent jumps with leg extensions or heel clicks in the air, single turns, upright standing level",
+    "costume_and_props": "traditional male attire including dark trousers, white shirts with billowy sleeves, dark vests or jackets, black boots, and brimmed hats",
+    "cannot_infer": "rapid boot strikes and exact weight-transfer mechanics are difficult to observe due to camera distance and video resolution",
+    "music_heard": {
+     "instruments": [
+      "violins",
+      "double bass"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 17,
+      "end_s": 22,
+      "what": "a dancer steps forward, extends one leg out with heel touching the ground, and performs a sharp heel-click turn"
+     },
+     {
+      "start_s": 46,
+      "end_s": 51,
+      "what": "dancers lift high knee steps while holding arms wide and turning on the spot"
+     },
+     {
+      "start_s": 116,
+      "end_s": 123,
+      "what": "group synchronized high kicks with straight legs extending forward while stepping on the beat"
+     },
+     {
+      "start_s": 141,
+      "end_s": 146,
+      "what": "dancers leap into the air with bent knees and feet tucked beneath them, landing in rhythm"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -353,6 +408,6 @@
   "polished": false,
   "file": "episodes/verbunkos.json"
  },
- "fingerprint": "04600c78c72fafbc",
- "updated": "2026-12-22"
+ "fingerprint": "844495ccaae79391",
+ "updated": "2026-12-24"
 }

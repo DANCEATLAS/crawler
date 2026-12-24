@@ -1,13 +1,59 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "A circle of spectators and participants surrounding the musicians and a couple dancing in the center.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Couples dance without physical contact, maintaining a distance of respect.",
+      "posture": "Respectful; drummers often seated or standing with drums between legs.",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Avoid casual or disrespectful behavior as the dance can lead to spiritual possession; do not touch the drums unless authorized."
+    },
+    "music_profile": {
+      "instruments": [
+        "Palo mayor (large drum)",
+        "Alcahuetes (small drums)",
+        "Güira",
+        "Maracas",
+        "Catá"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "sacred",
+        "intense",
+        "rhythmic",
+        "devotional"
+      ],
+      "musical_form": "Strophic verses with repetitive choral refrains.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Three distinct interlocking rhythms played by the palo mayor and alcahuetes.",
+      "sound_description": "A dense, driving percussion-heavy sound dominated by the deep resonance of hollowed-log drums and the sharp metallic scrape of the güira, topped with communal chanting.",
+      "tempo_bpm": "",
+      "vocal_style": "Call-and-response; one drummer sings verses while the audience/chorus responds."
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Community circle surrounding the drummers and a central dance space for couples.",
+      "level_notes": "Technique for the dance is largely learned through community immersion rather than formal instruction.",
+      "rhythm": "Polyrhythmic; three distinct drum patterns interlocking"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "e20e08e08f2933c6bf2675668bab08d41e04a3d990c77856732fcd4550026e52",
+  "fingerprint": "0df7ee5c91bededb7d3dbcbd9a55d88c2896af3be1aa16bc19c84a983fda9aa5",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +61,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific gender roles in the modern dance, given the shift from male-only cofradías to family preservation? Evidence needed: https://es.wikipedia.org/wiki/Música_de_palo"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +80,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there specific footwork variations that distinguish 'palo corrido' from 'palo abajo'? Evidence needed: https://es.wikipedia.org/wiki/Música_de_palo"
     ]
   },
   "id": "atlas:palo-rd",
@@ -45,8 +92,27 @@
   ],
   "music_options": [],
   "name": "Palo (Baile de palo)",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "4df33cd36112e5f4",
+      "next_evidence": "https://es.wikipedia.org/wiki/Música_de_palo",
+      "question": "Are there specific footwork variations that distinguish 'palo corrido' from 'palo abajo'?",
+      "source": "https://es.wikipedia.org/wiki/Música_de_palo",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions rhythmic differences but does not describe if the dance steps change accordingly."
+    },
+    {
+      "domain": "research",
+      "id": "3a8807d2b8e45533",
+      "next_evidence": "https://es.wikipedia.org/wiki/Música_de_palo",
+      "question": "What are the specific gender roles in the modern dance, given the shift from male-only cofradías to family preservation?",
+      "source": "https://es.wikipedia.org/wiki/Música_de_palo",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source notes a historical shift in the cofradías but doesn't detail how this changed the dance floor dynamics."
+    }
+  ],
+  "research_file": "research_results/palo-rd.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +123,9 @@
   },
   "slug": "palo-rd",
   "sources": [
-    "https://en.wikipedia.org/wiki/Palo_music",
-    "https://www.lameca.org/publications-numeriques/dossiers-et-articles/palos-drumming-of-the-dominican-republic/2-afro-dominican-religious-brotherhoods-and-their-palos-music/"
+    "https://www.wikidata.org/wiki/Q24204889",
+    "https://es.wikipedia.org/wiki/Música_de_palo"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

@@ -1,0 +1,71 @@
+{
+ "youtube_id": "_w9v21ndnm4",
+ "slug": "atilogwu-nigeria",
+ "dance": "Atilogwu",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T18:58:41Z",
+ "url": "https://www.youtube.com/watch?v=_w9v21ndnm4",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "open grassy outdoor space during daytime, with spectators seated under white canopy tents and inflatable play structures in the background",
+  "dancers": "group of male dancers and musicians, including adult and younger male performers",
+  "formation_and_space": "group shifts between a semi-circle of seated musicians with dancers performing solos across the open ground and coordinated small group formations",
+  "posture": "upright torso with deep knee bends and athletic leaps, weight shifting dynamically",
+  "footwork": "fast-paced stepping, leaping, hopping, and running on the beat; exact individual foot contacts obscured by speed and distance",
+  "arms_and_hands": "arms swing and gesture dynamically, holding white whisks (horsehair switches) in hands",
+  "hips_and_torso": "energetic torso movements, twisting and bending during acrobatic sequences",
+  "partnering": "acrobatic partnering including lifting dancers onto shoulders and forming multi-tier human pyramids",
+  "levels_jumps_turns": "frequent high leaps, deep squats, cartwheels, backflips, floor rolls, and multi-tier human pyramids",
+  "costume_and_props": "matching red, yellow, and blue patterned sleeveless tops and shorts, white fur-trimmed waist wraps and anklets, red and white striped beanies or headwear; holding white whisks (horsehair switches)",
+  "cannot_infer": "exact footwork details are obscured by rapid camera motion, distance, and low video resolution",
+  "music_heard": {
+   "instruments": [
+    "drums",
+    "metal gong or bell"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 15,
+    "end_s": 20,
+    "what": "a dancer executes a rapid series of backflips across the open ground"
+   },
+   {
+    "start_s": 47,
+    "end_s": 53,
+    "what": "a dancer performs repeated tumbling flips forward across the turf"
+   },
+   {
+    "start_s": 149,
+    "end_s": 158,
+    "what": "dancers in a group drop low into synchronized deep squat hops while waving whisks"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:09:12Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Igbo Atilogwu dance featuring acrobatic stunts and human pyramids.",
+    "why": "The video displays characteristic Atilogwu elements: acrobatic human pyramids, rapid backflips, traditional percussion, and dancers wearing specific waist wraps and anklets.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

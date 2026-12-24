@@ -1,0 +1,126 @@
+{
+ "slug": "fandango-jarocho-mexico",
+ "version": 4,
+ "fingerprint": "e6c60f2479da8b0e",
+ "asked_at": "2026-12-24T19:54:00Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Son_jarocho",
+   "kind": "encyclopedia",
+   "chars": 4470
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Son_jarocho",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Son_jarocho",
+   "kind": "encyclopedia",
+   "chars": 2075
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Son_jarocho",
+   "kind": "encyclopedia",
+   "chars": 2950
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Son_jarocho",
+   "kind": "encyclopedia",
+   "chars": 5000
+  },
+  {
+   "url": "http://www.centrodedocumentacionmusicaldeandalucia.es/ojs/index.php/mos/article/view/212",
+   "kind": "study",
+   "chars": 1509,
+   "index": "doaj",
+   "title": "El fandango como fiesta y El fandango dentro de la fiesta: Tarima, Cante y Danza"
+  },
+  {
+   "url": "https://doi.org/10.25009/blj.v0i10.2566",
+   "kind": "study",
+   "chars": 1077,
+   "index": "doaj",
+   "title": "El fandango jarocho y el Movimiento Jaranero: un recorrido histórico/ The Fandango Jarocho and the Jaranero Movement: a Historical Review"
+  },
+  {
+   "url": "https://doi.org/10.11606/issn.1676-6288.prolam.2018.151949",
+   "kind": "study",
+   "chars": 998,
+   "index": "doaj",
+   "title": "El papel del movimiento Jaranero en la salvaguarda del fandango Jarocho (México)"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The tarima is a wooden platform used as a percussion instrument.",
+   "stands_on": "https://en.wikipedia.org/wiki/Son_jarocho",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The rhythm is generally sesquiáltero with syncopation.",
+   "stands_on": "https://es.wikipedia.org/wiki/Son_jarocho",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers perform redobles during instrumental sections and mudanzas during singing.",
+   "stands_on": "https://es.wikipedia.org/wiki/Son_jarocho",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition is a fusion of Spanish, Indigenous, and African elements.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Son_jarocho",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Son_jarocho",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Su origen se remonta a la época colonial, donde se mezclaron elementos españoles, indígenas y africanos."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 'café con pan' is a fundamental rhythmic scheme in the dance.",
+   "stands_on": "https://es.wikipedia.org/wiki/Son_jarocho",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 1,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 4,
+  "hal": 0,
+  "eric": 0
+ }
+}

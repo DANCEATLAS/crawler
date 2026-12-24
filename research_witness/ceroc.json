@@ -1,0 +1,96 @@
+{
+ "slug": "ceroc",
+ "version": 4,
+ "fingerprint": "5b3d71f95aef95f5",
+ "asked_at": "2026-12-24T19:52:37Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Ceroc",
+   "kind": "encyclopedia",
+   "chars": 15647
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ceroc",
+   "kind": "encyclopedia",
+   "chars": 723
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "James Cronin founded Ceroc in London, England, holding the first event in January 1980 at Porchester Hall.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ceroc",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name Ceroc is said to derive from the French phrase 'c'est le roc', meaning 'it is rock'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ceroc",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ceroc introduced taxi dancers in 1994 to assist beginners during classes.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ceroc",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ceroc classes are structured with frequent partner rotation, allowing the organization to advertise that no partner is required.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ceroc",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ceroc is a living tradition with more than 200 venues across the United Kingdom and franchises in Europe, Asia, Australia, and New Zealand.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ceroc",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Ceroc",
+   "quote": "Ceroc (frz. C'est Rock = das ist Rock) ist eine Variation, welche 1980 in London „erfunden“ wurde.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Ceroc",
+   "quote": "Ceroc (frz. C'est Rock = das ist Rock) ist eine Variation, welche 1980 in London „erfunden“ wurde.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

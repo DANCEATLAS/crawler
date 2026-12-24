@@ -245,28 +245,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 7,
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -280,8 +264,59 @@
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "8qXaUL6K2bk",
+   "url": "https://www.youtube.com/watch?v=8qXaUL6K2bk",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "Grand staircase of the Palais Garnier, Paris; formal event",
+    "dancers": "Large group of men in military uniforms and women in red evening gowns; couples",
+    "formation_and_space": "Couples arranged in a long line, moving in a procession down the staircase and then forming a large circle on the floor",
+    "posture": "Upright, formal, and elegant",
+    "footwork": "Walking steps, rhythmic and precise, following the beat of the music; specific footwork is obscured by the long dresses and camera angle",
+    "arms_and_hands": "Couples hold hands, sometimes with arms extended or raised; hands are gloved",
+    "hips_and_torso": "Still and upright, maintaining a formal posture",
+    "partnering": "Couples maintain contact, leading and following in a structured, choreographed manner",
+    "levels_jumps_turns": "Mostly standing, with some turns and pivots as part of the choreography",
+    "costume_and_props": "Men in formal military uniforms with white gloves; women in long, red evening gowns with black gloves",
+    "cannot_infer": "The exact footwork is difficult to see due to the long dresses and the camera angle. The speed of the dance and the precise weight transfer are also hard to determine from the video.",
+    "music_heard": {
+     "instruments": [
+      "orchestra"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 30,
+      "what": "The procession of couples walking down the grand staircase in a synchronized, formal manner"
+     },
+     {
+      "start_s": 210,
+      "end_s": 240,
+      "what": "Couples performing a series of turns and hand-holding movements while moving in a circle"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -291,6 +326,6 @@
   "polished": false,
   "file": "episodes/les-lanciers.json"
  },
- "fingerprint": "12232c1645a431bd",
- "updated": "2026-12-23"
+ "fingerprint": "7db75e087fcac424",
+ "updated": "2026-12-24"
 }

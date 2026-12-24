@@ -286,20 +286,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 7,
+  "have": 9,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
    },
    {
     "key": "signature_moves",
@@ -321,8 +313,53 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "formation": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "kG7zlB3617M",
+   "url": "https://www.youtube.com/watch?v=kG7zlB3617M",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "a stage in a theater or hall, with an orchestra in the background",
+    "dancers": "a group of 10 dancers, mixed men and women",
+    "formation_and_space": "the dancers start in a line, then move into a circle, and later form smaller groups and lines",
+    "posture": "upright, with a slight bend in the knees",
+    "footwork": "small, precise steps, often on the balls of the feet, with some gliding movements",
+    "arms_and_hands": "the arms are held gracefully, often extended to the side or held by a partner",
+    "hips_and_torso": "the torso is held upright and still, with minimal hip movement",
+    "partnering": "the dancers hold hands or arms with their partners, and there is some lead and follow",
+    "levels_jumps_turns": "the dancers perform small jumps and turns, with no floor work",
+    "costume_and_props": "the dancers wear elaborate 18th-century style costumes, with wigs and feathers",
+    "cannot_infer": "the video is low-resolution, so it is difficult to see the exact footwork and weight transfer",
+    "music_heard": {
+     "instruments": [
+      "strings",
+      "harpsichord"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "triple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "the dancers perform a series of small, precise steps in a circle, holding hands with their partners"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -332,6 +369,6 @@
   "polished": false,
   "file": "episodes/passepied-france.json"
  },
- "fingerprint": "4be9307d6ac4f386",
- "updated": "2026-12-22"
+ "fingerprint": "b2fca02b498b582f",
+ "updated": "2026-12-24"
 }

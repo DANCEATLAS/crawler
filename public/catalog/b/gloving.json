@@ -323,7 +323,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -333,18 +333,26 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "LED lights at the fingertips",
+     "second": "glowing LED gloves on fingers"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Solo performance, usually facing",
+     "second": "facing forward"
+    }
    },
    "partnering": {
     "grade": "not_compared",
@@ -354,26 +362,34 @@
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "hands and fingers execute the primary patterns",
+     "second": "fingers articulating intricate patterns with glowing LED lights"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Finger rolls",
+     "second": "finger rolls"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -398,11 +414,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Synthesizers, Drum machines",
+     "second": "electronic synthesizer, electronic drum beats"
+    }
    },
    "mistakes": {
     "grade": "not_compared",
@@ -417,14 +437,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 3,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 10,
+   "read": 2,
+   "not_compared": 3,
    "one": 2
   }
  },
  "more": "d/gloving.json",
- "updated": "2026-12-21"
+ "updated": "2026-12-24"
 }

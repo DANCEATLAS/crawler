@@ -125,5 +125,60 @@
   ],
   "distinctive_method": "Combining traditional step tutorials with meme cutaways and detailed costume explanations using labeled graphics."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-24T18:43:07Z",
+  "window": {
+   "start_s": 6,
+   "end_s": 486,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:26",
+      "name": "levantar pie derecho",
+      "counts": "",
+      "feet": "levantar el pie derecho hacia atrás, pequeño salto, piquete en el suelo, paso a la derecha con cambio de peso",
+      "body": "manos en los costados de las costillas"
+     }
+    ],
+    "pattern": "el paso se muestra con el pie derecho y luego con el pie izquierdo",
+    "cannot_tell": "the counts used by the teacher aloud",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:26",
+      "name": "Paso básico",
+      "counts": "",
+      "feet": "Lift right foot, step right, then place left foot behind right foot",
+      "body": "Small jump, slight bounce, weight change"
+     },
+     {
+      "t": "0:50",
+      "name": "Paso básico con pie izquierdo",
+      "counts": "",
+      "feet": "Lift left foot, step left, then place right foot behind left foot",
+      "body": "Small jump, slight bounce, weight change"
+     }
+    ],
+    "pattern": "The steps are a basic pattern that repeats, alternating between the right and left foot.",
+    "cannot_tell": "The video does not provide counts for the steps, and the teacher does not count aloud.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

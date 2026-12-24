@@ -251,7 +251,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -259,28 +259,8 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "study_video",
@@ -290,8 +270,57 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "Qa4wJL5x62Q",
+   "url": "https://www.youtube.com/watch?v=Qa4wJL5x62Q",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "gymnasium or school hall with wooden wall bars and a poster",
+    "dancers": "one solo female dancer",
+    "formation_and_space": "solo dancer moving back and forth within a stationary spot",
+    "posture": "upright torso, soft knees with weight distributed on feet",
+    "footwork": "stepping forward and backward in regular paces matching the rhythm, walking steps",
+    "arms_and_hands": "arms extended to the sides, moving gently with the upper body",
+    "hips_and_torso": "minimal torso movement with slight shifts corresponding to foot steps",
+    "partnering": "none, solo performance",
+    "levels_jumps_turns": "flat-foot stepping, no jumps or turns visible in the demonstration clip",
+    "costume_and_props": "black t-shirt with colorful emblem, black leggings, and athletic shoes",
+    "cannot_infer": "exact foot weight distribution and subtleties of footwork are limited by video resolution and single camera angle",
+    "music_heard": {
+     "instruments": [
+      "clarinet",
+      "accordion",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 32,
+      "end_s": 47,
+      "what": "solo dancer stepping back and forth with arms held open at shoulder height"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -301,6 +330,6 @@
   "polished": false,
   "file": "episodes/endeka-kozanis.json"
  },
- "fingerprint": "6f265bf591381c4a",
- "updated": "2026-12-22"
+ "fingerprint": "1924c808ca5bb414",
+ "updated": "2026-12-24"
 }

@@ -1,13 +1,57 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Performed as a synchronized group dance at weddings, folk festivals, and community celebrations.",
+          "source": "https://en.wikipedia.org/wiki/Shota_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "patriotic",
+        "festive",
+        "rhythmic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "strong rhythm",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "strong rhythm"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ef9baa41549636a0e359d561f09f3bcd9808d388737e6d94d61511813b55e449",
+  "fingerprint": "6e636e9dc87beba966256dbba94c2cc106e9924cd0663f57155b472e71a26ea0",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +59,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter, sound_description",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What is the musical meter, tempo range, and instrumentation standard to Shota music? Evidence needed: Musical transcriptions or audio recordings with documented time signatures and instrumentation."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +78,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific step patterns, arm gestures, and formations executed in traditional community performances of Shota? Evidence needed: Ethnochoreological video documentation or field recordings of Shota step patterns."
     ]
   },
   "id": "atlas:shota",
@@ -45,8 +90,27 @@
   ],
   "music_options": [],
   "name": "Shota",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "978cc4e5f1d1f3da",
+      "next_evidence": "Ethnochoreological video documentation or field recordings of Shota step patterns.",
+      "question": "What are the specific step patterns, arm gestures, and formations executed in traditional community performances of Shota?",
+      "source": "https://en.wikipedia.org/wiki/Shota_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement breakdown is absent from the provided source, preventing the creation of lesson ladders or interactive motion feedback."
+    },
+    {
+      "domain": "research",
+      "id": "56dc98f316acd927",
+      "next_evidence": "Musical transcriptions or audio recordings with documented time signatures and instrumentation.",
+      "question": "What is the musical meter, tempo range, and instrumentation standard to Shota music?",
+      "source": "https://en.wikipedia.org/wiki/Shota_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Music profile parameters are missing in the current source text."
+    }
+  ],
+  "research_file": "research_results/shota.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +121,7 @@
   },
   "slug": "shota",
   "sources": [
-    "https://en.wikipedia.org/wiki/Shota_(dance)",
-    "https://www.albanian-folklore.com/dances/articles/shota.html"
+    "https://en.wikipedia.org/wiki/Shota_(dance)"
   ],
   "state": "researching",
   "video_evidence": []

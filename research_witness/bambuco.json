@@ -1,0 +1,169 @@
+{
+ "slug": "bambuco",
+ "version": 4,
+ "fingerprint": "3ebf513c0b17d025",
+ "asked_at": "2026-12-24T19:40:48Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Bambuco",
+   "kind": "encyclopedia",
+   "chars": 723
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Bambuco",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Bambuco",
+   "kind": "encyclopedia",
+   "chars": 3189
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Bambuco",
+   "kind": "encyclopedia",
+   "chars": 2805
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Bambuco",
+   "kind": "encyclopedia",
+   "chars": 1464
+  },
+  {
+   "url": "https://archive.org/details/honoringafrocol1226beta",
+   "kind": "book",
+   "chars": 4411
+  },
+  {
+   "url": "https://doi.org/10.3897/zookeys.1226.123803",
+   "kind": "study",
+   "chars": 2322,
+   "index": "doaj",
+   "title": "Honoring the Afro-Colombian musical culture with the naming of Epipedobates currulao sp. nov. (Anura, Dendrobatidae), a frog from the Pacific rainforests"
+  },
+  {
+   "url": "https://hal.science/hal-05428864v1",
+   "kind": "study",
+   "chars": 1359,
+   "index": "hal",
+   "title": "D’une identité régionale vers des patrimoines multiples: circulations entre deux concours LGBT+ inspirés par le Reinado Nacional del Bambuco (Colombie)"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED280653",
+   "kind": "study",
+   "chars": 1275,
+   "index": "eric",
+   "title": "Colombia. America = Las Americas [Series]."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Bambuco is a traditional music genre from Colombia with a metric structure similar to the European waltz or polska.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bambuco",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Festival Folclórico y Reinado Nacional del Bambuco in Neiva celebrates bambuco music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bambuco",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "El bambuco se caracteriza por su ritmo binario y su melodía suave y sentimental, interpretado con guitarra, tiple, requinto y flauta.",
+   "stands_on": "https://es.wikipedia.org/wiki/Bambuco",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "En ocasiones, se utiliza un raboegallo pañuelo manipulado por los bailarines para agregar gracia.",
+   "stands_on": "https://es.wikipedia.org/wiki/Bambuco",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "El bambuco se escribe en una métrica de compás en 6/8, aunque se puede interpretar en compás de 3/4.",
+   "stands_on": "https://es.wikipedia.org/wiki/Bambuco",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Bambuco",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Dança de ritmo moderado num compasso de ¾ o de 6/8 (ou alternados)"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Le pas de danse consiste à placer un pied devant l'autre, puis, sur la pointe de l'orteil, le faire glisser en reculant d'un petit saut.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Bambuco",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Bambuco",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O passo mais simples da dança executa-se colocando um pé diante do outro que apenas está apoiado na ponta, fazendo-o resvalar nessa posição, retrocedendo num pequeno salto."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "A nova espécie de rã é nomeada em homenagem ao gênero musical currulao ou bambuco viejo.",
+   "stands_on": "https://archive.org/details/honoringafrocol1226beta",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 2,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Bambuco",
+   "quote": "Taktmäßig ist der Bambuco ähnlich dem europäischen Walzer oder der Polska (nicht  Polka).",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://hal.science/hal-05428864v1",
+   "quote": "This article analyzes two LGBT+ contests, queer reinterpretations of traditional Reinado Nacional del Bambuco.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Bambuco",
+   "quote": "C'est une danse à 3 temps, alternant le 3/4 et le 6/8.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 1,
+  "eric": 1
+ }
+}

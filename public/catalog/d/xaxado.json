@@ -69,6 +69,13 @@
   },
   "tutorials": [
    {
+    "youtube_id": "v31obeZx0-E",
+    "title": "Fluir com a Vida // Tutorial de ritmos populares - Ep. 3: Xaxado",
+    "channel": "Ascom UFPE",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "pnY7VPm9cNI",
     "title": "Xaxado passo a passo com Romualdo Freitas (Arcoverde/PE)",
     "channel": "Felipe Fiorenza Nunes",
@@ -308,6 +315,93 @@
   }
  },
  "lessons": [
+  {
+   "youtube_id": "3HXKQ9TVNo8",
+   "url": "https://www.youtube.com/watch?v=3HXKQ9TVNo8",
+   "title": "Aprenda a dar aula de xaxado com a Pisada do Sertão",
+   "channel": "Pisada do Sertão",
+   "analysed_on": "2026-12-24",
+   "level": "beginner",
+   "language": "Portuguese",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Cássio greets viewers and introduces the xaxado dance lesson."
+    },
+    {
+     "t": "1:40",
+     "seconds": 100,
+     "segment": "warmup",
+     "note": "Cássio guides viewers through a full-body stretching and warm-up routine."
+    },
+    {
+     "t": "5:00",
+     "seconds": 300,
+     "segment": "breakdown",
+     "note": "Cássio breaks down the basic counts and dragging technique for the xaxado."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Passo Base",
+     "counts": "1-2-3",
+     "description": "Basic dragging step moving the right foot forward and sliding with counts."
+    }
+   ],
+   "cues": [
+    "1-2-3",
+    "uma arrasta, duas arrasta, três para"
+   ],
+   "safety": [
+    "qualquer prática de exercício físico que você venha fazer, é importante fazer um alongamento"
+   ],
+   "teacher_style": "Cássio teaches with high energy and enthusiasm, guiding students through detailed breakdowns of steps. He combines historical context with physical conditioning and practice.",
+   "distinctive_method": "Breaking down the rhythm using a memorable verbal phrase ('uma arrasta, duas arrasta, três para') paired with counts of 1-2-3.",
+   "what_works": [
+    "Clear verbal counting and rhythmic repetition",
+    "Showing movements from both front and side angles"
+   ],
+   "what_hinders": [
+    "Lengthy preamble and warm-up before getting to the core dance steps"
+   ],
+   "evidence": [
+    {
+     "start_s": 2,
+     "end_s": 5,
+     "topic": "teaching",
+     "observation": "Teacher bows to greet the audience while standing in place.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 200,
+     "end_s": 208,
+     "topic": "movement",
+     "observation": "Teacher performs arm stretching exercises overhead with clasped hands.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "full flexibility range",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 298,
+     "end_s": 303,
+     "topic": "movement",
+     "observation": "Teacher bends forward touching toes with legs crossed.",
+     "viewpoint": "front and close-up on feet, unmirrored",
+     "cannot_infer": "hamstring tightness",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "pnY7VPm9cNI",
    "url": "https://www.youtube.com/watch?v=pnY7VPm9cNI",
@@ -667,6 +761,6 @@
   "polished": false,
   "file": "episodes/xaxado.json"
  },
- "fingerprint": "8a763834e2f729ae",
- "updated": "2026-12-23"
+ "fingerprint": "ff89216898941d94",
+ "updated": "2026-12-24"
 }

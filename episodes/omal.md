@@ -1,6 +1,6 @@
 # Omal — episode pack
 
-*Status: draft · built 2026-12-23 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-24 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
 
@@ -8,7 +8,7 @@
 **Instructor:** An experienced Pontian diaspora community instructor whose calm, grounded coaching emphasizes precision of touch, collective rhythm, and ancestral reverence.
 **Say it:** Omal, Omal monon, Omal aplon, Omal garasaris, Omal trapezountas
 
-## Episode 1 · Meet Omal · 9 min
+## Episode 1 · Meet Omal · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Smooth Step of Pontos
@@ -78,14 +78,10 @@ NARRATION: Omal is sibling of Horon: Black Sea circle dance tradition shared and
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Face into the circle and link hands with neighbors in a 'W' grip with elbows bent.
-NARRATION: Execute the smooth six-step pattern of omal monon traveling along the line.
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Omal is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover Omal, the gentle, linked circle dance through which displaced Pontic Greeks preserved their communal soul across generations of exile.
@@ -93,226 +89,7 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 'W' grip hold and uniform group posture · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 'W' grip hold and uniform group posture.
-NARRATION: Level: Level 1: The Circle Connection. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An experienced Pontian diaspora community instructor whose calm, grounded coaching emphasizes precision of touch, collective rhythm, and ancestral reverence.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, balanced, connected posture with torso held steady
-NARRATION: 'W' grip with elbows bent, hands clasped with neighbors
-NARRATION: Flexion and subtle torso rotation characteristic of Pontic dance, held in synchronized group alignment
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 9/8 depending on regional variant.
-NARRATION: Rhythm pattern: Even, unhurried pulse without abrupt tempo drops.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 78 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Face into the circle and link hands with neighbors in a 'W' grip with elbows bent.
-NARRATION: Step 2: Execute the smooth six-step pattern of omal monon traveling along the line.
-NARRATION: Footwork from the sources: Six simple, smooth steps in basic variants (omal monon), kept low and even without high leaps or stomping
-NARRATION: Drill: Establish elbow bend and secure hand clasp with partners on both sides
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Maintain a regular, unhurried cadence without jumping or forceful stomping.
-NARRATION: Step 4: Coordinate slight, subtle knee flexions in unison with the group line.
-NARRATION: Drill: Practice collective lateral swaying to the pulse of the lyra
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronize subtle knee bends without releasing arm tension
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid aggressive stomping, erratic leaping, breaking arm tension in the 'W' grip, or rushing the smooth tempo.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the upper-body movements seated in a sturdy chair: maintain the bent-elbow 'W' grip posture and execute smooth foot taps alternating left and right across six counts. · For children: 'The Smooth River': Children link hands in a continuous circle with bent elbows, imagining they are a calm stream of water that must flow continuously without any splashes (jumps) or rocks (stomps).
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the upper-body movements seated in a sturdy chair: maintain the bent-elbow 'W' grip posture and execute smooth foot taps alternating left and right across six counts. · For children: 'The Smooth River': Children link hands in a continuous circle with bent elbows, imagining they are a calm stream of water that must flow continuously without any splashes (jumps) or rocks (stomps). (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 112 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 'W' grip hold and uniform group posture.
-NARRATION: Dance is essential to Pontic Greek social and commemorative life.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Execute the fundamental six-step pathway smoothly in 2/4 time · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the fundamental six-step pathway smoothly in 2/4 time.
-NARRATION: Level: Level 2: The Six-Step Omal Monon. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An experienced Pontian diaspora community instructor whose calm, grounded coaching emphasizes precision of touch, collective rhythm, and ancestral reverence.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, balanced, connected posture with torso held steady
-NARRATION: 'W' grip with elbows bent, hands clasped with neighbors
-NARRATION: Flexion and subtle torso rotation characteristic of Pontic dance, held in synchronized group alignment
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 9/8 depending on regional variant.
-NARRATION: Rhythm pattern: Even, unhurried pulse without abrupt tempo drops.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 78 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Face into the circle and link hands with neighbors in a 'W' grip with elbows bent.
-NARRATION: Step 2: Execute the smooth six-step pattern of omal monon traveling along the line.
-NARRATION: Drill: Count out the six-step sequence slowly in place
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Maintain a regular, unhurried cadence without jumping or forceful stomping.
-NARRATION: Step 4: Coordinate slight, subtle knee flexions in unison with the group line.
-NARRATION: Omal Monon Step: Six-count smooth stepping sequence performed in connected 'W' hold without jumping.
-NARRATION: W-Grip Hold: Elbows bent close to the torso with hands clasped firmly with adjacent dancers.
-NARRATION: Drill: Travel laterally along a counterclockwise arc over six counts
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Smooth out all foot transitions to eliminate bounces and stomps
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid aggressive stomping, erratic leaping, breaking arm tension in the 'W' grip, or rushing the smooth tempo.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the upper-body movements seated in a sturdy chair: maintain the bent-elbow 'W' grip posture and execute smooth foot taps alternating left and right across six counts. · For children: 'The Smooth River': Children link hands in a continuous circle with bent elbows, imagining they are a calm stream of water that must flow continuously without any splashes (jumps) or rocks (stomps).
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the upper-body movements seated in a sturdy chair: maintain the bent-elbow 'W' grip posture and execute smooth foot taps alternating left and right across six counts. · For children: 'The Smooth River': Children link hands in a continuous circle with bent elbows, imagining they are a calm stream of water that must flow continuously without any splashes (jumps) or rocks (stomps). (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Closed circle or line, moving counterclockwise or clockwise, expanding and shrinking uniformly
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 112 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the fundamental six-step pathway smoothly in 2/4 time.
-NARRATION: Valerie Liddle (anthropologist who documented Pontian dance practices and diasporic memory); Alexia Ioannidou (Pontian Greek scholar who documented Pontian traditions, securing national intangible heritage listing for dances like serra).
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Adapt the omal movement to asymmetrical 9/8 timing · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Adapt the omal movement to asymmetrical 9/8 timing.
-NARRATION: Level: Level 3: Regional Flow & Meter. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An experienced Pontian diaspora community instructor whose calm, grounded coaching emphasizes precision of touch, collective rhythm, and ancestral reverence.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, balanced, connected posture with torso held steady
-NARRATION: 'W' grip with elbows bent, hands clasped with neighbors
-NARRATION: Flexion and subtle torso rotation characteristic of Pontic dance, held in synchronized group alignment
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 9/8 depending on regional variant.
-NARRATION: Rhythm pattern: Even, unhurried pulse without abrupt tempo drops.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 78 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Maintain a regular, unhurried cadence without jumping or forceful stomping.
-NARRATION: Step 2: Coordinate slight, subtle knee flexions in unison with the group line.
-NARRATION: Drill: Internalize the 9/8 dipat meter with clapping and listening exercises
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Omal Monon Step: Six-count smooth stepping sequence performed in connected 'W' hold without jumping.
-NARRATION: W-Grip Hold: Elbows bent close to the torso with hands clasped firmly with adjacent dancers.
-NARRATION: Drill: Execute the small, relaxed steps of omal trapezountas at 120 bpm
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain circle geometry during gradual expansion and contraction
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid aggressive stomping, erratic leaping, breaking arm tension in the 'W' grip, or rushing the smooth tempo.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the upper-body movements seated in a sturdy chair: maintain the bent-elbow 'W' grip posture and execute smooth foot taps alternating left and right across six counts. · For children: 'The Smooth River': Children link hands in a continuous circle with bent elbows, imagining they are a calm stream of water that must flow continuously without any splashes (jumps) or rocks (stomps).
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the upper-body movements seated in a sturdy chair: maintain the bent-elbow 'W' grip posture and execute smooth foot taps alternating left and right across six counts. · For children: 'The Smooth River': Children link hands in a continuous circle with bent elbows, imagining they are a calm stream of water that must flow continuously without any splashes (jumps) or rocks (stomps). (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Closed circle or line, moving counterclockwise or clockwise, expanding and shrinking uniformly
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 112 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Adapt the omal movement to asymmetrical 9/8 timing.
-NARRATION: Part of the Pontic Greek folk dance family, belonging to the broader category of Greek and Black Sea regional chain dances.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 
@@ -324,7 +101,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Omal is danced at large family dinners, weddings, marriage celebrations, birthdays, diaspora club events, and public commemorations. In Greece, it is integrated into school gym classes and performed at prominent gatherings, including the annual Panayía Soumelá pilgrimage on August 15 in the Vermio Mountains, where thousands assemble at the monastery. Attire ranges from ordinary social clothing at family events to traditional regional Pontic dress worn during formal stage and festival presentations.
+Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'ClKZoETnLVo', 'checked_by_vision_model': True, 'title': 'Greek Dances of Pontos Region "Omal, Kochari" by National Dance Ensemble "Romiosini"'}
@@ -337,9 +114,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 487 tutorial(s) of the folk-circle family studied · videos studied: 487
+Source: 508 tutorial(s) of the folk-circle family studied · videos studied: 508
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; right left right; hop back; un dos; let's go; putar
+Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; right left right; hop back; un dos; let's go; putar
 
 Sources (2): https://en.wikipedia.org/wiki/Pontic_Greek_folk_dance; https://www.wikidata.org/wiki/Q120705787

@@ -356,28 +356,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 8,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -389,7 +373,11 @@
    }
   ],
   "via": {
+   "posture": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
    "rhythm": "lesson",
+   "sound": "performance",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -477,6 +465,58 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "okmQbOkJ_II",
+   "url": "https://www.youtube.com/watch?v=okmQbOkJ_II",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "Outdoor public square or paved street in Ghana during an event, surrounded by a crowd of onlookers, seated musicians, and drummers.",
+    "dancers": "A small child initially solos, later joined by a group of women and older children in traditional attire forming a line.",
+    "formation_and_space": "Dancers form a line facing the musicians and audience, occasionally stepping side-to-side or shifting weight in place.",
+    "posture": "Torso upright with a slight forward lean at the hips; knees soft and bent with continuous bouncing motion.",
+    "footwork": "Rhythmic stepping and weight shifts on the beat, stamping lightly with heels or whole foot, lifting feet slightly.",
+    "arms_and_hands": "Arms held close to the body or crossed in front of the chest, hands gesturing or holding small pieces of cloth (kerchiefs).",
+    "hips_and_torso": "Subtle hip shifts and bouncing torso action coordinated with knee bends.",
+    "partnering": "None, solo and individual dancing within a group formation.",
+    "levels_jumps_turns": "Low level maintained through bent knees; occasional slight squatting motion and gentle turns.",
+    "costume_and_props": "Traditional Kente-patterned wrap skirts and dresses, beaded necklaces, bracelets, anklets, and headbands or crowns; dancers hold small cloths.",
+    "cannot_infer": "Exact foot placement and rapid ankle work are partially obscured by long garments and low camera angles.",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "rattles",
+      "gong/bell"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 2,
+      "end_s": 12,
+      "what": "Child dancer stands with arms crossed over chest while bouncing knees to the drumbeat"
+     },
+     {
+      "start_s": 47,
+      "end_s": 58,
+      "what": "Dancer turns smoothly while keeping arms crossed and knees bent in continuous bounce"
+     },
+     {
+      "start_s": 252,
+      "end_s": 265,
+      "what": "Line of women dancers step synchronously with knees bent, holding cloths and gesturing to the rhythm"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -486,6 +526,6 @@
   "polished": true,
   "file": "episodes/adowa-ghana.json"
  },
- "fingerprint": "cb5ca23170ee3ec4",
- "updated": "2026-12-23"
+ "fingerprint": "8e42bbd98bf42bbf",
+ "updated": "2026-12-24"
 }

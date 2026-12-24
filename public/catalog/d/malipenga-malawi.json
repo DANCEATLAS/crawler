@@ -235,28 +235,16 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 8,
+  "have": 11,
   "of": 15,
   "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
    },
    {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -266,8 +254,53 @@
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "arms": "performance",
+   "rhythm": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "8WVjecmr3zI",
+   "url": "https://www.youtube.com/watch?v=8WVjecmr3zI",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "Outdoor public arena on hard-packed red earth ground, with spectators gathered around the perimeter.",
+    "dancers": "A group of men in a single main line, accompanied by musicians carrying a large drum.",
+    "formation_and_space": "Dancers form a straight parallel line facing forward, stepping rhythmically in place with slight lateral shifting.",
+    "posture": "Torsos bent slightly forward from the waist, knees bent in a deep squatting or crouching posture throughout.",
+    "footwork": "Low, heavy stepping and stomping on the spot, shifting weight from foot to foot in time with the drum beat; precise foot placement cannot be seen clearly due to low resolution.",
+    "arms_and_hands": "Arms held out in front at chest height, hands holding short sticks or pointing forward, moving in sync with the body bounce.",
+    "hips_and_torso": "Torsos bounce vertically with each knee bend and step; hips remain low and relatively centered.",
+    "partnering": "None; independent group formation.",
+    "levels_jumps_turns": "Low level maintained throughout in a continuous deep knee squat; no jumps or turns visible.",
+    "costume_and_props": "Matching white shirts, white shorts or skirts, dark belts, dark headbands, and large white feathered headdresses; dancers hold short sticks or canes.",
+    "cannot_infer": "Exact footwork details and weight transfers are obscured by camera distance and low video resolution.",
+    "music_heard": {
+     "instruments": [
+      "large barrel drum",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "Dancers maintain a low squatting posture with bent knees, bouncing in unison while stepping rhythmically and holding sticks out in front."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -277,6 +310,6 @@
   "polished": false,
   "file": "episodes/malipenga-malawi.json"
  },
- "fingerprint": "09131a5d2f551dd8",
- "updated": "2026-12-23"
+ "fingerprint": "357645665ff45564",
+ "updated": "2026-12-24"
 }

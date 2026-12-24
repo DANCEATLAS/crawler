@@ -301,28 +301,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 8,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -333,8 +317,60 @@
     "label": "a lesson the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "cQA71TjOo8E",
+   "url": "https://www.youtube.com/watch?v=cQA71TjOo8E",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "outdoor stage, public celebration",
+    "dancers": "4 men, group",
+    "formation_and_space": "line, moving in unison",
+    "posture": "torso upright, knees bent, weight shifted side to side",
+    "footwork": "rhythmic stepping, lifting knees, stomping, cannot see exact weight transfer",
+    "arms_and_hands": "arms extended, hands holding small sticks, rhythmic movements",
+    "hips_and_torso": "torso remains relatively still, hips move with the stepping",
+    "partnering": "none",
+    "levels_jumps_turns": "low level, small jumps, no floor work, no turns",
+    "costume_and_props": "traditional masks, white wigs, colorful robes, small sticks",
+    "cannot_infer": "low resolution makes it difficult to see exact footwork and weight transfer",
+    "music_heard": {
+     "instruments": [
+      "drum",
+      "cymbals"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 50,
+      "end_s": 60,
+      "what": "rhythmic stomping with knees lifted high, arms extended and moving in sync with the beat"
+     },
+     {
+      "start_s": 218,
+      "end_s": 226,
+      "what": "dancers huddle together, moving in a tight circle while stomping"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -344,6 +380,6 @@
   "polished": false,
   "file": "episodes/tibetan-opera-lhamo-china.json"
  },
- "fingerprint": "5195604451352d1e",
- "updated": "2026-12-23"
+ "fingerprint": "e23ea0ed2bbf16b9",
+ "updated": "2026-12-24"
 }

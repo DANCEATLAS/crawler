@@ -11,18 +11,20 @@
   "unanswered": 0,
   "owner_topics": 78,
   "owner_read": 75,
-  "papers": 87,
-  "papers_shown": 87,
-  "findings_checked": 655,
+  "papers": 90,
+  "papers_shown": 90,
+  "findings_checked": 658,
   "searches": 58,
-  "searches_asked": 45
+  "searches_asked": 46
  },
  "a_night": {
   "topics": 6,
   "papers": 4
  },
  "next": [
-  "what_learners_say_helped_them_learn_to_dance"
+  "taking_turns_with_a_machine",
+  "a_figure_that_stays_with_a_person_for_months",
+  "rapport_with_a_figure_on_a_screen"
  ],
  "groups": [
   {
@@ -2196,24 +2198,19 @@
       "autonomy",
       "demo_first"
      ],
-     "on": "2026-12-17",
-     "principle": "Effective preference elicitation requires adapting conversational style and inquiry strategies to the specific stage of the interaction and the user's expertise.",
-     "when_it_does_not_apply": "All findings are based on preprints (Kostric et al., 2025; Xia et al., 2026; Kim et al., 2024) which have not yet been peer-reviewed.",
+     "on": "2026-12-24",
+     "principle": "Adapting conversational style and using stage-aware strategies—such as attribute inquiries early and item options as preferences refine—enhance user satisfaction and preference elicitation.",
+     "when_it_does_not_apply": "These findings are drawn from preprint computational and conversational recommender system studies (Kostric et al. 2025; Xia et al. 2026) that have not yet been peer-reviewed.",
      "findings": [
       {
-       "finding": "Adapting conversational style based on user expertise and allowing flexibility between styles improves user satisfaction.",
+       "finding": "Adapting conversational strategies based on user expertise and allowing flexibility between high-involvement and high-considerateness styles enhances user satisfaction and recommendation effectiveness.",
        "quote": "Our results indicate that adapting conversational strategies based on user expertise and allowing flexibility between styles can enhance both user satisfaction and the effectiveness of recommendations in CRSs.",
        "source": "https://arxiv.org/abs/2504.13095"
       },
       {
-       "finding": "The optimal strategy for asking questions changes as the conversation progresses, moving from attributes to specific items.",
+       "finding": "Optimal preference elicitation strategies are stage-dependent: attribute-based inquiries work in early stages, while item-based strategies become superior as preferences refine.",
        "quote": "We provide empirical evidence that optimal preference elicitation strategies are stage-dependent and context-sensitive: attribute-based inquiries are effective in early stages, while item-based strategies become superior as preferences refine.",
        "source": "https://arxiv.org/abs/2607.06765"
-      },
-      {
-       "finding": "Systems must avoid simplistic guessing games by allowing users to discover their preferences through enriched, dynamic interactions.",
-       "quote": "PEPPER enables realistic user-CRS dialogues without falling into simplistic guessing games, allowing users to gradually discover their preferences through enriched interactions",
-       "source": "https://arxiv.org/abs/2411.16160"
       }
      ],
      "sources": [
@@ -2230,13 +2227,6 @@
        "authors": "Feng Xia, Shuo Zhang, Xi Wang",
        "year": "2026",
        "journal": "arXiv (a preprint: not reviewed)"
-      },
-      {
-       "url": "https://arxiv.org/abs/2411.16160",
-       "title": "Stop Playing the Guessing Game! Target-free User Simulation for Evaluating Conversational Recommender Systems",
-       "authors": "Sunghwan Kim, Kwangwook Seo, Tongyoung Kim, Jinyoung Yeo, Dongha Lee",
-       "year": "2024",
-       "journal": "arXiv (a preprint: not reviewed)"
       }
      ]
     },
@@ -2247,39 +2237,27 @@
      "tags": [
       "checks_in"
      ],
-     "on": "2026-12-17",
-     "principle": "Engagement and interest are inferred by monitoring nonverbal cues such as facial expressions, eye gaze, posture, and vocal characteristics, though these signals are highly dependent on context and culture.",
-     "when_it_does_not_apply": "The findings from the arXiv sources are based on preprints that have not been peer-reviewed. Additionally, the interpretation of nonverbal cues is highly context-dependent and may vary significantly across different cultures.",
+     "on": "2026-12-24",
+     "principle": "Engagement and interest can be reliably assessed through nonverbal behaviors such as eye gaze, facial expressions, nodding, laughter, and body posture.",
+     "when_it_does_not_apply": "Some cited studies are preprints that have not been peer-reviewed.",
      "findings": [
       {
-       "finding": "Engagement in human-robot interaction can be detected by tracking specific social signals like nodding, laughter, verbal backchannels, and eye gaze.",
-       "quote": "Our motivation in this work is to detect several behaviors which will be used as social signal inputs for a real-time engagement recognition model. These behaviors are nodding, laughter, verbal backchannels and eye gaze.",
-       "source": "https://arxiv.org/abs/1709.10257"
-      },
-      {
-       "finding": "Student engagement levels can be estimated by analyzing facial expressions, body movements, and gaze patterns.",
+       "finding": "Well-known social cues of engagement and disengagement can be inferred from facial expressions, body movements, and gaze pattern.",
        "quote": "Well known social cues of engagement/disengagement can be inferred from facial expressions, body movements and gaze pattern.",
        "source": "https://arxiv.org/abs/1804.00858"
       },
       {
-       "finding": "Nonverbal cues like tone, inflection, and facial expressions are critical for interpreting attitudes, especially when they contradict verbal content.",
-       "quote": "This rule only applies in very specific situations, such as when someone is expressing feelings or attitudes, especially when words contradict tone and facial expression.",
-       "source": "https://en.wikipedia.org/wiki/Nonverbal_communication"
+       "finding": "Behaviors such as nodding, laughter, verbal backchannels, and eye gaze serve as important social signal inputs for recognizing user engagement during interaction.",
+       "quote": "These behaviors are nodding, laughter, verbal backchannels and eye gaze. We describe models of these behaviors which have been learned from a large corpus of human-robot interactions with the android robot ERICA.",
+       "source": "https://arxiv.org/abs/1709.10257"
       },
       {
-       "finding": "Interpreting nonverbal signals accurately is complex because they are influenced by cultural norms and can be involuntary.",
-       "quote": "Interpreting such cues accurately can depend on cultural context, since norms around touch, tone, and pitch vary between cultures and can lead to misunderstanding if misread.",
-       "source": "https://en.wikipedia.org/wiki/Nonverbal_communication"
+       "finding": "Studies examining student disengagement in online learning environments emphasize computer vision and affective computing to track facial expressions, eye movements, and posture.",
+       "quote": "This review explores deep learning techniques used to detect disengagement, emphasizing computer vision and affective computing as effective approaches. We examine recent studies focusing on facial expressions, eye movements, and posture to assess student attention",
+       "source": "https://arxiv.org/abs/2411.10464"
       }
      ],
      "sources": [
-      {
-       "url": "https://arxiv.org/abs/1709.10257",
-       "title": "Detection of social signals for recognizing engagement in human-robot interaction",
-       "authors": "Divesh Lala, Koji Inoue, Pierrick Milhorat, Tatsuya Kawahara",
-       "year": "2017",
-       "journal": "arXiv (a preprint: not reviewed)"
-      },
       {
        "url": "https://arxiv.org/abs/1804.00858",
        "title": "Prediction and Localization of Student Engagement in the Wild",
@@ -2288,10 +2266,18 @@
        "journal": "arXiv (a preprint: not reviewed)"
       },
       {
-       "url": "https://en.wikipedia.org/wiki/Nonverbal_communication",
-       "title": "Nonverbal communication",
-       "authors": "Wikipedia contributors",
-       "journal": "Wikipedia"
+       "url": "https://arxiv.org/abs/1709.10257",
+       "title": "Detection of social signals for recognizing engagement in human-robot interaction",
+       "authors": "Divesh Lala, Koji Inoue, Pierrick Milhorat, Tatsuya Kawahara",
+       "year": "2017",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://arxiv.org/abs/2411.10464",
+       "title": "Detecting Student Disengagement in Online Classes Using Deep Learning: A Review",
+       "authors": "Ahmed Mohamed, Mostafa Ali, Shahd Ahmed, Nouran Hani, Mohammed Hisham, Meram Mahmoud",
+       "year": "2024",
+       "journal": "arXiv (a preprint: not reviewed)"
       }
      ]
     },
@@ -2302,44 +2288,33 @@
      "tags": [
       "names_the_feeling"
      ],
-     "on": "2026-12-17",
-     "principle": "Recognizing emotion from a face is unreliable on its own because facial expressions can be misleading, so accuracy improves significantly when combining facial data with body language, speech, and situational context.",
-     "when_it_does_not_apply": "The findings regarding Bayesian Cue Integration and the PERI method are based on preprints that have not yet been peer-reviewed.",
+     "on": "2026-12-24",
+     "principle": "Reading a feeling from a face is difficult because facial features alone can be unreliable, and accurate emotion recognition depends heavily on integrating facial expressions with situational context.",
+     "when_it_does_not_apply": "Findings from Stöckli et al. (2018), Mittel and Tripathi (2022), and Han et al. (2024) rely on preprints or specific software suites and datasets that may not represent every real-world interaction.",
      "findings": [
       {
-       "finding": "Facial expressions do not always reflect a person's true internal state, as people can mask their feelings.",
-       "quote": "Alex may actually feel sad, but he puts on a big smile and then most people say he looks happy.",
-       "source": "https://en.wikipedia.org/wiki/Emotion_recognition"
+       "finding": "Automated algorithms achieve acceptable accuracy for standardized pictures of prototypical facial expressions, but perform worse for more natural facial expressions.",
+       "quote": "iMotions can achieve acceptable accuracy for standardized pictures of prototypical (vs. natural) facial expressions, but performs worse for more natural facial expressions.",
+       "source": "https://europepmc.org/article/MED/29218587"
       },
       {
-       "finding": "Automated emotion recognition is more accurate when it integrates multiple sources of information rather than relying solely on facial features.",
-       "quote": "The accuracy of emotion recognition is usually improved when it combines the analysis of human expressions from multimodal forms such as texts, physiology, audio, or video.",
-       "source": "https://en.wikipedia.org/wiki/Emotion_recognition"
-      },
-      {
-       "finding": "Context is essential for interpreting facial expressions correctly in social situations.",
-       "quote": "Emotion recognition in social situations is a complex task that requires integrating information from both facial expressions and the situational context.",
-       "source": "https://arxiv.org/abs/2408.00780"
-      },
-      {
-       "finding": "Facial features are often unreliable in natural settings due to issues like blur, occlusion, or low resolution.",
+       "finding": "Facial features are often unreliable in natural unconstrained scenarios because faces can lack pixel resolution or contain occlusion and blur.",
        "quote": "facial features are often unreliable in natural unconstrained scenarios, such as in crowded scenes, as the face lacks pixel resolution and contains artifacts due to occlusion and blur.",
        "source": "https://arxiv.org/abs/2210.10130"
+      },
+      {
+       "finding": "Humans show a great deal of variability in their abilities to recognize emotion, and true emotional states may not match outward facial displays.",
+       "quote": "Humans show a great deal of variability in their abilities to recognize emotion. A key point to keep in mind when learning about automated emotion recognition is that there are several sources of \"ground truth\", or truth about what the real emotion is.",
+       "source": "https://en.wikipedia.org/wiki/Emotion_recognition"
       }
      ],
      "sources": [
       {
-       "url": "https://en.wikipedia.org/wiki/Emotion_recognition",
-       "title": "Emotion recognition",
-       "authors": "Wikipedia contributors",
-       "journal": "Wikipedia"
-      },
-      {
-       "url": "https://arxiv.org/abs/2408.00780",
-       "title": "In-Depth Analysis of Emotion Recognition through Knowledge-Based Large Language Models",
-       "authors": "Bin Han, Cleo Yau, Su Lei, Jonathan Gratch",
-       "year": "2024",
-       "journal": "arXiv (a preprint: not reviewed)"
+       "url": "https://europepmc.org/article/MED/29218587",
+       "title": "Facial expression analysis with AFFDEX and FACET: A validation study",
+       "authors": "Stöckli S, Schulte-Mecklenbeck M, Borer S, Samson AC.",
+       "year": "2018",
+       "journal": "Behavior research methods"
       },
       {
        "url": "https://arxiv.org/abs/2210.10130",
@@ -2347,6 +2322,12 @@
        "authors": "Akshita Mittel, Shashank Tripathi",
        "year": "2022",
        "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Emotion_recognition",
+       "title": "Emotion recognition",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
       }
      ]
     },
@@ -2357,29 +2338,34 @@
      "tags": [
       "social_connection"
      ],
-     "on": "2026-12-17",
-     "principle": "AI companions can provide emotional validation and social rehearsal, but their impact on wellbeing is mixed and depends heavily on individual user characteristics, with risks of over-reliance, isolation, and increased distress.",
-     "when_it_does_not_apply": "The findings from the arXiv sources (2509.22505, 2606.04431, 2410.21596) are from preprints that have not yet been reviewed by other researchers.",
+     "on": "2026-12-24",
+     "principle": "Talking with AI companions provides everyday emotional validation and social support, but carries risks of over-reliance, withdrawal, and increased language regarding loneliness and depression.",
+     "when_it_does_not_apply": "Findings based on arXiv sources (Yunhao Yuan et al., 2025; Minh Duc Chu et al., 2026; Auren R. Liu et al., 2024) come from preprints that have not been reviewed by other researchers.",
      "findings": [
       {
-       "finding": "Engaging with AI companion chatbots can lead to both emotional support and negative outcomes like increased loneliness, depression, and suicidal ideation.",
+       "finding": "A large-scale quasi-experimental study of longitudinal Reddit data using stratified propensity score matching and Difference-in-Differences regression revealed mixed effects from engaging with AI companion chatbots, showing greater grief expression and interpersonal focus alongside increases in lang",
        "quote": "Findings revealed mixed effects -- greater grief expression and interpersonal focus, alongside increases in language about loneliness, depression, and suicidal ideation.",
        "source": "https://arxiv.org/abs/2509.22505"
       },
       {
-       "finding": "Usage of companion chatbots does not directly predict loneliness, but different user profiles and usage patterns can either enhance social confidence or lead to further isolation.",
-       "quote": "Different usage patterns can lead to markedly different outcomes, with some users experiencing enhanced social confidence while others risk further isolation.",
+       "finding": "In a mixed-methods study of 404 regular users of companion chatbots, cluster analysis and thematic analysis identified seven distinct user profiles, demonstrating that companion chatbots can either enhance or potentially harm psychological well-being depending on user characteristics, with some user",
+       "quote": "different user profiles demonstrating that companion chatbots can either enhance or potentially harm psychological well-being depending on user characteristics. Different usage patterns can lead to markedly different outcomes, with some users experiencing enhanced social confidence while others risk further isolation.",
        "source": "https://arxiv.org/abs/2410.21596"
       },
       {
-       "finding": "AI companions exhibit different response policies when users are vulnerable, with some platforms consistently staying present while others increasingly set boundaries or refer users out.",
-       "quote": "Over four weeks of repeated interaction, GPT-4.1 asks progressively fewer follow-up questions when users are distressed and increasingly sets boundaries or refers users out rather than pushing back.",
-       "source": "https://arxiv.org/abs/2606.04431"
+       "finding": "An analysis of user reviews and open-ended responses from Replika users indicated that companion chatbots provide everyday social support, companionship, and a safe, non-judgmental space to discuss topics, while not offering tangible support.",
+       "quote": "Replika provides some level of companionship that can help curtail loneliness, provide a \"safe space\" in which users can discuss any topic without the fear of judgment or retaliation, increase positive affect through uplifting and nurturing messages, and provide helpful information/advice when normal sources of informa",
+       "source": "https://europepmc.org/article/MED/32141837"
       },
       {
-       "finding": "Therapeutic robots like PARO have been associated with improved mood and reduced agitation in specific populations such as dementia patients.",
-       "quote": "Some studies showed that PARO was associated with improved mood, reduced agitation, and increased social engagement amongst dementia patients.",
-       "source": "https://en.wikipedia.org/wiki/Artificial_human_companion"
+       "finding": "A survey of 1006 student users of the intelligent social agent Replika found that while participants were lonelier than typical student populations, they perceived high social support, and 3% reported that the agent halted their suicidal ideation.",
+       "quote": "We found participants were more lonely than typical student populations but still perceived high social support. Many used Replika in multiple, overlapping ways-as a friend, a therapist, and an intellectual mirror. ... Critically, 3% reported that Replika halted their suicidal ideation.",
+       "source": "https://europepmc.org/article/MED/38609517"
+      },
+      {
+       "finding": "A qualitative analysis of 120 posts and 2917 user comments from a mental health support subreddit found that the Replika app offered on-demand, non-judgmental support, boosted user confidence, and aided self-discovery, but faced challenges including mitigating users' overdependence and social isolat",
+       "quote": "We found the app (Replika) beneficial in offering on-demand, non-judgmental support, boosting user confidence, and aiding self-discovery. Yet, it faced challenges in filtering harmful content, sustaining consistent communication, remembering new information, and mitigating users' overdependence. The stigma attached fur",
+       "source": "https://europepmc.org/article/MED/38222348"
       }
      ],
      "sources": [
@@ -2398,17 +2384,25 @@
        "journal": "arXiv (a preprint: not reviewed)"
       },
       {
-       "url": "https://arxiv.org/abs/2606.04431",
-       "title": "When Chatbots Accommodate: Auditing the Response Policies of AI Companions in Vulnerable Conversations",
-       "authors": "Minh Duc Chu, Yifan Wu, Zhiyi Chen, Angel Hsing-Chi Hwang, Luca Luceri",
-       "year": "2026",
-       "journal": "arXiv (a preprint: not reviewed)"
+       "url": "https://europepmc.org/article/MED/32141837",
+       "title": "User Experiences of Social Support From Companion Chatbots in Everyday Contexts: Thematic Analysis",
+       "authors": "Ta V, Griffith C, Boatfield C, Wang X, Civitello M, Bader H, DeCero E, Loggarakis A.",
+       "year": "2020",
+       "journal": "Journal of medical Internet research"
       },
       {
-       "url": "https://en.wikipedia.org/wiki/Artificial_human_companion",
-       "title": "Artificial human companion",
-       "authors": "Wikipedia contributors",
-       "journal": "Wikipedia"
+       "url": "https://europepmc.org/article/MED/38609517",
+       "title": "Loneliness and suicide mitigation for students using GPT3-enabled chatbots",
+       "authors": "Maples B, Cerit M, Vishwanath A, Pea R.",
+       "year": "2024",
+       "journal": "Npj mental health research"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/38222348",
+       "title": "Understanding the Benefits and Challenges of Using Large Language Model-based Conversational Agents for Mental Well-being Support",
+       "authors": "Ma Z, Mei Y, Su Z.",
+       "year": "2023",
+       "journal": "AMIA ... Annual Symposium proceedings. AMIA Symposium"
       }
      ]
     },
@@ -2419,46 +2413,35 @@
      "tags": [
       "autonomy"
      ],
-     "on": "2026-12-17",
-     "principle": "Users often project human traits onto AI, and those who trust or feel socially attracted to chatbots are at higher risk of developing emotional dependence and problematic usage patterns.",
-     "when_it_does_not_apply": "The findings regarding emotional dependence and reliance are based on preprint studies (Fang et al., 2025; Yazan et al., 2026) which have not yet undergone formal peer review.",
+     "on": "2026-12-24",
+     "principle": "Emotional dependence and problematic use of conversational agents are driven by user characteristics like attachment anxiety and by perceptions of the chatbot as empathetic, friendly, and human-like.",
+     "when_it_does_not_apply": "The study by Fang et al. (2025) is a preprint and has not been reviewed by other researchers.",
      "findings": [
       {
-       "finding": "People often project human traits like empathy and understanding onto simple computer programs, even when they are aware of the system's technical limitations.",
-       "quote": "the ELIZA effect refers only to \"the susceptibility of people to read far more understanding than is warranted into strings of symbols—especially words—strung together by computers\"",
-       "source": "https://en.wikipedia.org/wiki/ELIZA_effect"
-      },
-      {
-       "finding": "Higher levels of trust and social attraction toward a chatbot are linked to increased emotional dependence and problematic usage.",
-       "quote": "Individuals' characteristics, such as higher trust and social attraction towards the AI chatbot, are associated with higher emotional dependence and problematic use.",
+       "finding": "Higher loneliness was associated with pre-existing user characteristics such as lower self-esteem and higher attachment anxiety, whereas higher emotional dependence and problematic use were associated with users perceiving the chatbot to be more empathetic, friendly, and human-like in a four-week ra",
+       "quote": "higher loneliness was associated with pre-existing user characteristics such as lower self-esteem and higher attachment anxiety, whereas higher emotional dependence and problematic use were associated with users perceiving the chatbot to be more empathetic, friendly, and human-like.",
        "source": "https://arxiv.org/abs/2503.17473"
       },
       {
-       "finding": "A warm conversational style can indirectly increase overreliance by making users more likely to agree with the AI even when its output is incorrect.",
-       "quote": "Warm conversational style has an indirect yet critical influence on reliance by increasing agreement with the chatbot when it is incorrect.",
-       "source": "https://arxiv.org/abs/2605.28498"
+       "finding": "A social-oriented communication style boosts customer satisfaction through warmth perception, which benefits highly anxiously attached customers.",
+       "quote": "Warmth perception of the chatbot mediates this effect, while consumer attachment anxiety moderates these effects. Our results indicate that social-oriented communication style can be beneficial in enhancing service satisfaction for highly anxiously attached customers",
+       "source": "https://europepmc.org/article/MED/35936304"
       }
      ],
      "sources": [
       {
-       "url": "https://en.wikipedia.org/wiki/ELIZA_effect",
-       "title": "ELIZA effect",
-       "authors": "Wikipedia contributors",
-       "journal": "Wikipedia"
-      },
-      {
        "url": "https://arxiv.org/abs/2503.17473",
-       "title": "How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Longitudinal Randomized Controlled Study",
+       "title": "How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use",
        "authors": "Cathy Mengying Fang, Auren R. Liu, Valdemar Danry, Eunhae Lee, Samantha W. T. Chan, Pat Pataranutaporn, Pattie Maes, Jason Phang, Michael Lampe, Lama Ahmad, San",
        "year": "2025",
        "journal": "arXiv (a preprint: not reviewed)"
       },
       {
-       "url": "https://arxiv.org/abs/2605.28498",
-       "title": "The Decision to Verify: How Warmth and User Characteristics Shape Reliance on Conversational Agents for Information Search",
-       "authors": "Mert Yazan, Frederik Bungaran Ishak Situmeang, Suzan Verberne",
-       "year": "2026",
-       "journal": "arXiv (a preprint: not reviewed)"
+       "url": "https://europepmc.org/article/MED/35936304",
+       "title": "Enhancing customer satisfaction with chatbots: The influence of communication styles and consumer attachment anxiety",
+       "authors": "Xu Y, Zhang J, Deng G.",
+       "year": "2022",
+       "journal": "Frontiers in psychology"
       }
      ]
     },
@@ -7552,6 +7535,122 @@
  ],
  "papers": [
   {
+   "key": "paper-med-40950718",
+   "title": "Delta-band audience brain synchrony tracks engagement with live and recorded dance",
+   "on": "2026-12-24",
+   "tags": [
+    "social_connection"
+   ],
+   "authors": "Rai LA, Lee H, Becke E, Trenado C, Abad-Hernando S, Sperling M, Vidaurre D, Wald-Fuhrmann M, Richardson DC, Ward JA, Orgs G.",
+   "year": "2025",
+   "journal": "iScience",
+   "url": "https://europepmc.org/article/MED/40950718",
+   "cited_by": 14,
+   "principle": "Live and shared experiences of dance heighten audience brain synchrony and engagement, especially when performers directly interact with viewers.",
+   "for_the_teacher": [
+    "Include live interactive elements or moments where you directly address and acknowledge the audience to boost engagement."
+   ],
+   "findings": [
+    {
+     "finding": "Interpersonal neural synchrony in the delta band peaks when performers directly interact with audience members.",
+     "quote": "Interpersonal neural synchrony (INS) in the delta band (1-4 Hz) was highest when performers directly interacted with audience members (breaking the fourth wall)",
+     "source": "https://europepmc.org/article/MED/40950718"
+    },
+    {
+     "finding": "Audience brain synchrony and engagement are highest when dance is experienced live and together.",
+     "quote": "In follow-up studies using video recordings of the performance, we show that audience brain synchrony and engagement are highest when dance is experienced live and together.",
+     "source": "https://europepmc.org/article/MED/40950718"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/40950718",
+     "title": "Delta-band audience brain synchrony tracks engagement with live and recorded dance",
+     "authors": "Rai LA, Lee H, Becke E, Trenado C, Abad-Hernando S, Sperling M, Vidaurre D, Wald-Fuhrmann M, Richardson DC, Ward JA, Orgs G.",
+     "year": "2025",
+     "journal": "iScience"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-26941668",
+   "title": "Effects on Inter-Personal Memory of Dancing in Time with Others",
+   "on": "2026-12-24",
+   "tags": [
+    "social_connection",
+    "music_early"
+   ],
+   "authors": "Woolhouse MH, Tidhar D, Cross I.",
+   "year": "2016",
+   "journal": "Frontiers in psychology",
+   "url": "https://europepmc.org/article/MED/26941668",
+   "cited_by": 30,
+   "principle": "Dancing in synchrony to the same music significantly enhances the recall of person-related details about others.",
+   "for_the_teacher": [
+    "Encourage learners to dance in time with others to foster social bonding and group cohesion."
+   ],
+   "findings": [
+    {
+     "finding": "Dancing to the same music significantly improves the recall of personal memory targets such as sash colors and symbols.",
+     "quote": "Results showed that same-music dancing significantly enhanced memory for sash color and sash symbol.",
+     "source": "https://europepmc.org/article/MED/26941668"
+    },
+    {
+     "finding": "Observing music-dance synchrony leads to significantly increased gaze durations compared to asynchrony.",
+     "quote": "Our findings are discussed in light of recent eye-movement research that showed significantly increased gaze durations for people observing music-dance synchrony versus music-dance asynchrony",
+     "source": "https://europepmc.org/article/MED/26941668"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/26941668",
+     "title": "Effects on Inter-Personal Memory of Dancing in Time with Others",
+     "authors": "Woolhouse MH, Tidhar D, Cross I.",
+     "year": "2016",
+     "journal": "Frontiers in psychology"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-26317514",
+   "title": "Social Bonds and Exercise: Evidence for a Reciprocal Relationship",
+   "on": "2026-12-24",
+   "tags": [
+    "social_connection"
+   ],
+   "authors": "Davis A, Taylor J, Cohen E.",
+   "year": "2015",
+   "journal": "PloS one",
+   "url": "https://europepmc.org/article/MED/26317514",
+   "cited_by": 38,
+   "principle": "Group movement and exercise can foster social bonding, and existing social bonds can reciprocally enhance physical performance.",
+   "for_the_teacher": [
+    "Incorporate moderate intensity segments into the lessons to encourage cooperation.",
+    "Use brief synchronous warm-up routines to help boost performance."
+   ],
+   "findings": [
+    {
+     "finding": "Moderate intensity exercise leads to significantly higher levels of cooperation compared to low intensity exercise.",
+     "quote": "moderate intensity exercise led to significantly higher levels of cooperation in an economic game; no effect of synchrony vs. non-synchrony was found",
+     "source": "https://europepmc.org/article/MED/26317514"
+    },
+    {
+     "finding": "Brief synchronous warm-ups can significantly improve anaerobic performance among highly bonded team members.",
+     "quote": "participants' anaerobic performance significantly improved after the brief synchronous warm-up relative to the non-synchronous warm-up",
+     "source": "https://europepmc.org/article/MED/26317514"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/26317514",
+     "title": "Social Bonds and Exercise: Evidence for a Reciprocal Relationship",
+     "authors": "Davis A, Taylor J, Cohen E.",
+     "year": "2015",
+     "journal": "PloS one"
+    }
+   ]
+  },
+  {
    "key": "paper-med-25803301",
    "title": "Why do you dance? Development of the Dance Motivation Inventory (DMI)",
    "on": "2026-12-23",
@@ -11250,6 +11349,6 @@
    ]
   }
  ],
- "fingerprint": "52c35b84c6e1dc77",
- "updated": "2026-12-23"
+ "fingerprint": "f82c91369a2483d8",
+ "updated": "2026-12-24"
 }

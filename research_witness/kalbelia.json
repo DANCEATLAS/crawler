@@ -1,0 +1,131 @@
+{
+ "slug": "kalbelia",
+ "version": 4,
+ "fingerprint": "327286faace33de7",
+ "asked_at": "2026-12-24T19:45:48Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kalbelia",
+   "kind": "encyclopedia",
+   "chars": 7088
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kalbelia",
+   "kind": "encyclopedia",
+   "chars": 4910
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00340",
+   "kind": "register",
+   "chars": 1437
+  },
+  {
+   "url": "https://archive.org/details/celebrationoflif0000pani",
+   "kind": "book",
+   "chars": 2879
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Kalbelia are a snake charming tribe from the Thar Desert in Rajasthan, India.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kalbelia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kalbelias belong to the Nath Shaiva sect and are followers of Sage Kanifnath.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kalbelia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1952 the Criminal Tribes Act was repealed and the tribe was denotified.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kalbelia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Since the Wildlife Act of 1972, Kalbelias were pushed out of traditional snake handling.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kalbelia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 2010 Kalbelia songs and dances were inscribed on UNESCO's Intangible Heritage List.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kalbelia",
+   "said_too": [
+    {
+     "source": "https://ich.unesco.org/en/RL/00340",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "Kalbelia folk songs and dances of Rajasthan \"IN\" 2010 Representative List"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dr. Gulabo Sapera was awarded the Padma Shri for bringing global recognition to the dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kalbelia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "When dancers take fast turns their skirts take the shape of rotating umbrellas.",
+   "stands_on": "https://archive.org/details/celebrationoflif0000pani",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 1,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Kalbelia",
+   "quote": "Kalbelia ou Kabeliya est un mot qui désigne une tribu du Rajasthan.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://archive.org/details/celebrationoflif0000pani",
+   "quote": "They belong to the religious sect named Nath.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Kalbelia",
+   "quote": "Néanmoins depuis la promulgation de la loi relative à la protection de la faune de 1972, la profession traditionnelle de montreur de serpent a été interdite.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "hora-romania",
  "name": "Hora",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "hora-dance",
  "countries": [
@@ -46,7 +46,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hora_(dance)",
   "wikidata_qid": "Q653485",
   "unesco": false,
-  "hero_video_youtube_id": "kU11n-JbIgQ",
+  "hero_video_youtube_id": "27jABq105j4",
+  "video_stack": [
+   {
+    "youtube_id": "27jABq105j4",
+    "role": "hero",
+    "title": "Romanian traditional dance (Hora din Moldova)-1",
+    "channel": "Marian Gorban - Tour Guide",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -106,13 +115,11 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-08T17:22:21Z",
-   "soft_fail": [
-    "named"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-24T18:22:32Z",
+   "soft_fail": []
   },
   "tutorials": [
    {
@@ -351,19 +358,25 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Zavilo Se Vito Horo [ 2020: 2021] [ Www. Etoile. App]",
+    "url": "https://archive.org/details/zavilo-se-vito-horo-2020-2021-www.-etoile.-app",
+    "year": 2020,
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Movie by Euro Folk",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-23T17:21:15Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
@@ -462,15 +475,79 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "27jABq105j4",
+   "url": "https://www.youtube.com/watch?v=27jABq105j4",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "Stage performance in a theater with a live traditional orchestra in the background on risers.",
+    "dancers": "Large group of mixed men and women, approximately 30 dancers.",
+    "formation_and_space": "Starts in a long line holding hands, transitions into large and smaller circles moving clockwise and counter-clockwise, breaks into pairs/soloists, and re-forms lines and grids.",
+    "posture": "Upright torso, erect posture, knees slightly bent during stepping and jumping, weight shifts dynamically between feet.",
+    "footwork": "Brisk stepping to the beat, side-to-side steps, steps crossed behind, stamping, high kicks and heel clicks.",
+    "arms_and_hands": "Initially joined hand-in-hand in a chain or circle at shoulder height or extended; later arms open wide, on hips, or raised overhead with hands clapping.",
+    "hips_and_torso": "Torso remains relatively upright with slight bounding and turning movements, minimal hip isolations.",
+    "partnering": "Dancers hold hands in a circle/line chain, with brief moments of independent couple movements.",
+    "levels_jumps_turns": "Frequent small and energetic jumps, high leg extensions, kicks, and spinning turns in place and traveling.",
+    "costume_and_props": "Traditional folk costumes: men wear white shirts, vests, dark trousers, and tall boots; women wear embroidered blouses, red and patterned layered skirts, and headdress/ribbons.",
+    "cannot_infer": "Exact foot-to-floor weight transfer details are obscured by long-range stage camera framing.",
+    "music_heard": {
+     "instruments": [
+      "violin",
+      "accordion",
+      "flute",
+      "cymbalom",
+      "double bass"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 15,
+      "what": "Dancers in a long line holding hands at shoulder height, executing side-to-side steps with alternating high kicks."
+     },
+     {
+      "start_s": 20,
+      "end_s": 35,
+      "what": "The long line joins into a large circle, traveling clockwise with brisk side steps and heel kicks."
+     },
+     {
+      "start_s": 40,
+      "end_s": 50,
+      "what": "Dancers raise arms high overhead while maintaining circle formation and stepping rhythmically."
+     },
+     {
+      "start_s": 155,
+      "end_s": 170,
+      "what": "Circle splits into smaller nested circles and pairs performing synchronized turns."
+     },
+     {
+      "start_s": 198,
+      "end_s": 215,
+      "what": "Soloists step out to the center executing high kicks and spins while the group forms lines."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 2,
+  "gaps": 1,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/hora-romania.json"
  },
- "fingerprint": "1689f9173887c6f0",
- "updated": "2026-12-23"
+ "fingerprint": "65aa2e4b32058c03",
+ "updated": "2026-12-24"
 }

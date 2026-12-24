@@ -278,22 +278,19 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
+   "signature_moves": "lesson",
    "sound": "performance",
    "study_video": "lesson"
   }
@@ -366,9 +363,18 @@
    ],
    "steps": [
     {
-     "name": "Tekirdağ Karşılaması Temel Adım",
+     "name": "Nokta Koş Koş At Koy (Bouncing / Sekmeli)",
+     "counts": "3-4",
+     "description": "Bouncing steps with right foot tap and runs ending with stamp; Arms relaxed at sides, facing away",
+     "t": "1:26",
+     "seconds": 86
+    },
+    {
+     "name": "Turning variation",
      "counts": "1-2-3-4-5",
-     "description": "Basic walking and hopping step pattern starting with the right foot."
+     "description": "Bouncing runs with a turn; Arms up, turning during the sequence",
+     "t": "3:50",
+     "seconds": 230
     }
    ],
    "cues": [
@@ -404,6 +410,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.67,
+    "from_s": 0,
+    "to_s": 480,
+    "asked_on": "2026-12-24",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -471,6 +489,6 @@
   "polished": false,
   "file": "episodes/karsilama.json"
  },
- "fingerprint": "b335dd400cecfa8c",
- "updated": "2026-12-22"
+ "fingerprint": "dc078243f9fb0b84",
+ "updated": "2026-12-24"
 }

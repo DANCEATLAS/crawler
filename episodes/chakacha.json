@@ -1,0 +1,367 @@
+{
+ "slug": "chakacha",
+ "name": "Chakacha",
+ "pack_version": "e2",
+ "built_at": "2026-12-24T19:37:24Z",
+ "researched_at": "2026-12-24T17:41:39Z",
+ "qc_score": 9.3,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A Swahili elder or a professional coastal dancer who respects the traditional boundaries while celebrating the music's evolution.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Chakacha",
+   "Chakacha dance",
+   "Disco chakacha",
+   "Swahili wedding dance",
+   "Checha"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Chakacha",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Secret Rhythm of the Swahili Coast",
+     "This is Chakacha. Early 20th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (rmnxsFEtuZY)",
+     "Title card: Chakacha · Kenya · Early 20th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Chakacha is a traditional ngoma of the Swahili people of coastal Kenya and Tanzania, historically linked to wedding celebrations.",
+     "Its development is a product of the Swahili coast's history as a crossroads of African, Arab, and Persian influences."
+    ],
+    "on_screen": [
+     "Map: Kenya · Africa",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a rite for weddings to celebrate the bride and female community, it has evolved into a popular music genre performed at public concerts and festivals across East Africa.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is defined by hip-swaying movements that resemble Middle Eastern belly dance.",
+     "Dancers wear light clothing and a belt around the waist to emphasize the hip rotations.",
+     "Traditionally, it was performed only by women in private settings.",
+     "Watch for Hip-swaying."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (rmnxsFEtuZY)",
+     "Captions name each signature move as it appears",
+     "Formation: Private parties; women-only spaces"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music uses a twelve-beat triplet rhythm and shares Swahili lyrics and melodic structures with Taarab.",
+     "Modern versions utilize Afropop instrumentation, including electric guitars and brass, popularized by bands like Safari Sound Band.",
+     "Listen for the Drums, Metal percussion, Electric guitar (modern), Synthesizer (modern).",
+     "The pulse is 12/8.",
+     "A driving, high-tempo percussive sound built on a 12-beat triplet cycle, often featuring bright guitar lines in modern versions and melodic Swahili vocals."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Modern Chakacha adaptations — Mombasa Roots; Modern Chakacha adaptations — Them Mushrooms",
+     "Waveform or rhythm-pattern graphic: Twelve-beat triplet rhythm"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditional performance occurs in private wedding parties.",
+     "Dancers wear light garments and a functional waist belt.",
+     "The setting was historically restricted, with men strictly forbidden from attending."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key contributors to its modern popularity include the Mombasa Roots, Safari Sound Band, and Them Mushrooms, who adapted the style in the late 20th century.",
+     "While primarily a Swahili coastal tradition, variants exist across the Kenyan and Tanzanian coastlines, often overlapping with other local ngoma styles.",
+     "Chakacha is a subclass of Ngoma music and maintains a close relationship with Taarab through shared lyrical themes and coastal origins."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Chakacha is shares music of Taarab: Chakacha shares similar music and Swahili lyrics with Taarab.",
+     "Chakacha is parent of Ngoma: Chakacha is a traditional music and dance style classified as a ngoma performance."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "While not sacred in a religious sense, traditional Chakacha is a restricted gender-specific ritual; men were historically not allowed to attend."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a private women's wedding ritual broke out of the courtyard to become the heartbeat of Kenyan Afropop.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "12/8",
+  "rhythm_pattern": "Twelve-beat triplet rhythm",
+  "instruments": [
+   "Drums",
+   "Metal percussion",
+   "Electric guitar (modern)",
+   "Synthesizer (modern)"
+  ],
+  "vocal_style": "Swahili lyrics, similar to Taarab",
+  "musical_form": null,
+  "mood": [
+   "celebratory",
+   "rhythmic",
+   "energetic",
+   "coastal"
+  ],
+  "sound_description": "A driving, high-tempo percussive sound built on a 12-beat triplet cycle, often featuring bright guitar lines in modern versions and melodic Swahili vocals.",
+  "listen_before_composing": [
+   "Modern Chakacha adaptations — Mombasa Roots",
+   "Modern Chakacha adaptations — Them Mushrooms"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Chakacha (Kenya). Meter 12/8. Rhythm pattern: Twelve-beat triplet rhythm. Instruments: Drums, Metal percussion, Electric guitar (modern), Synthesizer (modern). Vocal style: Swahili lyrics, similar to Taarab. Mood: celebratory, rhythmic, energetic, coastal. It should sound like this: A driving, high-tempo percussive sound built on a 12-beat triplet cycle, often featuring bright guitar lines in modern versions and melodic Swahili vocals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "rmnxsFEtuZY",
+   "checked_by_vision_model": false,
+   "title": "World Cultures: The Swahili \"Chakacha\" dance"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Traditional performance occurs in private wedding parties. Dancers wear light garments and a functional waist belt. The setting was historically restricted, with men strictly forbidden from attending.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "A colorful sash or belt being knotted at the hip",
+   "The shimmering coastline of Kenya",
+   "Traditional drums juxtaposed with vintage 80s synthesizers",
+   "Fluid, circular hip movements"
+  ],
+  "costume_notes": "Traditional performance occurs in private wedding parties. Dancers wear light garments and a functional waist belt. The setting was historically restricted, with men strictly forbidden from attending.",
+  "setting_notes": "Originally a rite for weddings to celebrate the bride and female community, it has evolved into a popular music genre performed at public concerts and festivals across East Africa.",
+  "map": {
+   "country": "Kenya",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "508 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 508,
+  "counting": "count the 12/8 bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "remate",
+   "right left right",
+   "hop back",
+   "un dos",
+   "let's go",
+   "putar"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Chakacha",
+  "https://www.wikidata.org/wiki/Q4888166"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "0e61941bad124656dca09e1e3e9c867bddb9cd267323713e75c4eeaad39ab7f6",
+ "hero_checked": null
+}

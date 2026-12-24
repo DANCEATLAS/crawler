@@ -1,0 +1,66 @@
+{
+ "youtube_id": "3jMqFlCfqNA",
+ "slug": "pryvit",
+ "dance": "Pryvit",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T19:05:13Z",
+ "url": "https://www.youtube.com/watch?v=3jMqFlCfqNA",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor stage at a festival, with a large Ukrainian trident emblem on the backdrop",
+  "dancers": "group of 12 dancers, mixed men and women",
+  "formation_and_space": "the dancers move in lines, circles, and pairs, frequently changing formations across the stage",
+  "posture": "upright torso, with knees often bent during jumps and steps",
+  "footwork": "fast, intricate footwork including hops, kicks, and rapid steps that align with the music's rhythm; the specific weight transfers are difficult to see due to the camera distance",
+  "arms_and_hands": "arms are held in various positions, sometimes extended, sometimes on hips, or holding floral wreaths; hands are often used to expressively frame the body",
+  "hips_and_torso": "the torso remains relatively upright, with some controlled movement during turns and jumps",
+  "partnering": "couples hold hands or link arms, with some moments of independent movement and synchronized group patterns",
+  "levels_jumps_turns": "frequent jumps, including high leaps, and rapid turns; some dancers perform floor-based movements like squats and leg extensions",
+  "costume_and_props": "traditional Ukrainian folk costumes: women wear embroidered blouses, skirts, and floral headpieces; men wear embroidered shirts, trousers, and boots; some dancers hold floral wreaths",
+  "cannot_infer": "the camera distance and angle make it difficult to see the precise footwork and weight distribution in detail",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "string instruments"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 212,
+    "end_s": 225,
+    "what": "a male dancer performs a series of rapid, low-to-the-ground leg extensions while balancing on his hands"
+   },
+   {
+    "start_s": 255,
+    "end_s": 257,
+    "what": "the group performs a synchronized high jump, landing in a squatting position"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:21:31Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Ukrainian ensemble performing Pryvit with traditional costumes, folk steps, and formations",
+    "why": "The ensemble performs the traditional Ukrainian welcome dance 'Pryvit', featuring regional folk costumes, energetic footwork, and group choreography matching the description.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

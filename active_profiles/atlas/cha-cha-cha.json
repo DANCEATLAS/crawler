@@ -1,13 +1,95 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex partner holds",
+          "Advanced hip technique"
+        ],
+        "counts": "1, 2, 3-cha-cha.",
+        "duration_minutes": "15",
+        "game_version": "Mirroring game focusing on the 'cha-cha-cha' sound."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid turns",
+          "Deep knee bends"
+        ],
+        "counts": "2, 3, 4-and-1.",
+        "seated_version": "Perform the triple step with feet while seated, focusing on rhythm.",
+        "standing_version": "Supportive hold with a chair, reduced tempo.",
+        "tempo_and_range": "Reduced tempo and smaller step range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Flexible, open or closed hold.",
+      "difficulty": "beginner",
+      "footwork": "Ball-flat contact, compact steps.",
+      "formation_and_space": "Stationary, danced largely in place.",
+      "hips_and_torso": "Natural hip sway through alternate knee bending/straightening.",
+      "levels_and_jumps": "No jumps; dance is kept compact.",
+      "partnering": "Lead and follow, flirtatious interaction.",
+      "posture": "Upright, Latin style.",
+      "signature_moves": [
+        {
+          "description": "A triple step performed on the 4-and-1 count.",
+          "name": "Chassé"
+        }
+      ],
+      "tempo_feel": "Energetic and steady.",
+      "what_to_avoid": "Avoid large steps that hinder hip movement."
+    },
+    "music_profile": {
+      "instruments": [
+        "flute",
+        "violin",
+        "piano",
+        "bass",
+        "percussion"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "playful",
+        "flirtatious",
+        "energetic"
+      ],
+      "musical_form": "4/4 time with a strong downbeat.",
+      "reference_recordings": [
+        {
+          "artist": "Orquesta América",
+          "title": "La Engañadora"
+        },
+        {
+          "artist": "Orquesta América",
+          "title": "Silver Star"
+        }
+      ],
+      "rhythm_pattern": "Triple step on 4-and-1.",
+      "sound_description": "Energetic and steady beat, characterized by the absence of complex syncopation found in mambo.",
+      "tempo_bpm": "112-128",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step forward with the left foot (beat 2)",
+        "Return weight to the right foot (beat 3)",
+        "Perform a chassé to the side (4-and-1)"
+      ],
+      "formation": "Partnered, open or closed position.",
+      "level_notes": "International style is considered more complex than American Rhythm.",
+      "rhythm": "4/4 time, counted 2, 3, 4-and-1."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "aa1003c39557f82b9475acd5a25ebcea6b864446b254a03054897d1274d8af74",
+  "fingerprint": "37afd6a9bc01f8636ac66292b7df2a3d912dd6be11618a888132774c989e1f3a",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +97,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific regional variations of the 'cha-cha-chá' step in contemporary Cuban social dance that differ from the international syllabus? Evidence needed: Field observations or ethnographic studies of Havana social clubs."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -42,7 +122,17 @@
   ],
   "music_options": [],
   "name": "Cha Cha Cha",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "c713492a183d4954",
+      "next_evidence": "Field observations or ethnographic studies of Havana social clubs.",
+      "question": "Are there specific regional variations of the 'cha-cha-chá' step in contemporary Cuban social dance that differ from the international syllabus?",
+      "source": "https://de.wikipedia.org/wiki/Cha-Cha-Cha",
+      "status": "candidate_unreviewed",
+      "why_needed": "To distinguish between the standardized ballroom version and the living social tradition."
+    }
+  ],
   "research_file": "research_results/cha-cha-cha.json",
   "runtime_active": false,
   "scope": {
@@ -55,7 +145,11 @@
   "slug": "cha-cha-cha",
   "sources": [
     "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
-    "https://en.wikipedia.org/wiki/Cha-cha-ch%C3%A1_(music)"
+    "https://www.wikidata.org/wiki/Q208370",
+    "https://es.wikipedia.org/wiki/Chachachá_(baile)",
+    "https://fr.wikipedia.org/wiki/Cha-cha-cha_(danse)",
+    "https://pt.wikipedia.org/wiki/Chá-chá-chá_(dança)",
+    "https://de.wikipedia.org/wiki/Cha-Cha-Cha"
   ],
   "state": "researching",
   "video_evidence": [

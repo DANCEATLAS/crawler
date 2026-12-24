@@ -1,0 +1,71 @@
+{
+ "youtube_id": "AoizcZ2Sqh4",
+ "slug": "carinosa-philippines",
+ "dance": "Cariñosa",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T19:00:13Z",
+ "url": "https://www.youtube.com/watch?v=AoizcZ2Sqh4",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor garden area with lush tropical plants and potted plants, natural dirt and gravel ground",
+  "dancers": "five women",
+  "formation_and_space": "line formation facing forward, occasionally turning side-to-side or rotating in place",
+  "posture": "upright torso, soft knees, weight shifting between feet with gentle bounce",
+  "footwork": "stepping side to side, toe taps, and walking steps on the beat",
+  "arms_and_hands": "holding skirt sides and waving them, or raising arms with curved elbows and hand gestures",
+  "hips_and_torso": "minimal hip movement, slight swaying of the torso matching the steps",
+  "partnering": "none",
+  "levels_jumps_turns": "standing level throughout, pivoting turns and quarter turns in place",
+  "costume_and_props": "matching black short-sleeve t-shirts and long patterned or solid skirts with ruffles, sandals",
+  "cannot_infer": "exact foot placement details are partially obscured by long skirts and low camera angle",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "stringed instrument"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "Dancers stand in a line holding the sides of their skirts, swaying side to side with stepping footwork."
+   },
+   {
+    "start_s": 46,
+    "end_s": 65,
+    "what": "Dancers raise both arms with curved elbows, waving hands while stepping in place."
+   },
+   {
+    "start_s": 106,
+    "end_s": 122,
+    "what": "Dancers turn sideways in a line while holding their skirts out."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:13:59Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A group of women performing a generic folk dance routine.",
+    "why": "The video shows five women in matching t-shirts and skirts dancing in a line without partners, props, or the characteristic fan and handkerchief interplay.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ }
+}

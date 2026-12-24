@@ -1,13 +1,84 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex geometric formations requiring high precision"
+        ],
+        "counts": "Simple 1-2 or 1-2-3 counts.",
+        "duration_minutes": "15",
+        "game_version": "The 'Kaerajaan' mimicry steps, imitating farm tasks or animals."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid rotations",
+          "Backward steps without support"
+        ],
+        "counts": "Clear 1-2-3 pulse.",
+        "seated_version": "Perform the 3/4 rhythmic tapping with feet while seated; arm movements mimic the weaving patterns of the group dances.",
+        "standing_version": "Slowed-down walking steps without rotation to maintain balance.",
+        "tempo_and_range": "Reduced tempo; focus on small, controlled steps."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Couples often hold hands in a closed or semi-open position; in group dances, hands may be on hips or joined in a circle.",
+      "difficulty": "beginner",
+      "footwork": "Characterized by the 'flat-foot' (labajala) technique where the dancer does not rise onto the toes.",
+      "formation_and_space": "Transitions from small circles or couple rotations to massive, stadium-wide geometric patterns.",
+      "hips_and_torso": "Stable and quiet; movement is concentrated in the legs and feet.",
+      "levels_and_jumps": "Low levels; jumps are rare and usually small, mimicry-based hops.",
+      "partnering": "Extensive couple work involving rotations and synchronized stepping.",
+      "posture": "Upright but grounded; weight is kept low and stable.",
+      "signature_moves": [
+        {
+          "description": "A waltz step performed with flat feet and no vertical rise.",
+          "name": "Labajalavalss"
+        }
+      ],
+      "tempo_feel": "Deliberate and unhurried, even in faster polkas.",
+      "what_to_avoid": "Avoid rising onto the balls of the feet (relevé) which breaks the traditional 'flat-foot' aesthetic."
+    },
+    "music_profile": {
+      "instruments": [
+        "Accordion",
+        "Fiddle",
+        "Bagpipe (torupill)",
+        "Kannel"
+      ],
+      "meter": "3/4 or 2/4",
+      "mood_keywords": [
+        "Steady",
+        "Calm",
+        "Communal",
+        "Sturdy"
+      ],
+      "musical_form": "Binary or ternary folk tunes with repeated sections.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Steady, grounded pulses with emphasis on the first beat.",
+      "sound_description": "A blend of melodic fiddle or accordion lines over a steady, rhythmic pulse, often featuring the drone-like qualities of the traditional torupill.",
+      "tempo_bpm": "80-120",
+      "vocal_style": "Historically runic chanting; modernly instrumental or choral."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Labajala samm (Flat-foot step)",
+        "Polka samm (Polka step)",
+        "Hüplev samm (Skipping step)"
+      ],
+      "formation": "Couples, circles, and large-scale geometric field patterns.",
+      "level_notes": "Beginners focus on the grounded 'flat-foot' feel and basic couple coordination.",
+      "rhythm": "Varies by dance; 3/4 for labajalavalss, 2/4 for polka and kaerajaan."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "cab390027aa4fa117500f773ac7e09997c007093d99eb4918cdd1cab02e8b41d",
+  "fingerprint": "b75f854cab88e7044f933ffe0d3d46ef1e1c7ddad3e9473a4230d8e3fb317051",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +86,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +102,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do the geometric patterns on the stadium floor correspond to specific traditional Estonian symbols? Evidence needed: https://en.wikipedia.org/wiki/Estonian_Dance_Festival"
     ]
   },
   "id": "atlas:estonian-folk-dance",
@@ -45,8 +114,18 @@
   ],
   "music_options": [],
   "name": "Estonian folk dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "450c32c97f202095",
+      "next_evidence": "https://en.wikipedia.org/wiki/Estonian_Dance_Festival",
+      "question": "How do the geometric patterns on the stadium floor correspond to specific traditional Estonian symbols?",
+      "source": "https://en.wikipedia.org/wiki/Estonian_Dance_Festival",
+      "status": "candidate_unreviewed",
+      "why_needed": "To explain the visual logic of the massive formations in the episode brief."
+    }
+  ],
+  "research_file": "research_results/estonian-folk-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +136,8 @@
   },
   "slug": "estonian-folk-dance",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estonian_folk_dance",
-    "https://www.researchgate.net/publication/272952047_Estonian_Folk_Dance_Terms_and_Concepts_in_Theory_and_Practice"
+    "https://en.wikipedia.org/wiki/Estonian_Dance_Festival",
+    "https://www.wikidata.org/wiki/Q65260156"
   ],
   "state": "researching",
   "video_evidence": []

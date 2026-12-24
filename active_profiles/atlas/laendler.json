@@ -1,13 +1,83 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "complex arm figures and hand-holds under which partners turn",
+      "difficulty": "intermediate",
+      "footwork": "hopping and stamping",
+      "formation_and_space": "couple dance and group dance where participants move in a shared space",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "features hopping and stamping",
+      "partnering": "partner dance with individual couple variations and closed hold",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Couples rotate and weave underneath each other's arms using intricate hand-holds.",
+          "name": "Arm turns"
+        }
+      ],
+      "tempo_feel": "moderate triple time, ranging from slow rural pacing to fast ballroom execution",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Styrian harmonica",
+        "fiddle",
+        "zither"
+      ],
+      "meter": "3/4 time (rarely 2/4 or 7/8)",
+      "mood_keywords": [
+        "cheerful",
+        "moderate",
+        "lively",
+        "rustic"
+      ],
+      "musical_form": "8-bar or 16-bar repeating melodic sections",
+      "reference_recordings": [
+        {
+          "artist": "Josef Lanner",
+          "title": "Dornbacher Ländler"
+        },
+        {
+          "artist": "Franz Schubert",
+          "title": "Seventeen Ländler"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A moderate triple-meter acoustic sound driven by the bright, reedy tones of a Styrian harmonica or zither, underscored by rhythmic stamping and vocal yodeling.",
+      "tempo_bpm": "60 to 180 beats per minute",
+      "vocal_style": "yodeling, Gstanzl singing, lumpeliedli"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "couple dance or group dance",
+      "level_notes": "not described in sources",
+      "rhythm": "mostly 3/4 time, with rare 2/4 or 7/8 variants"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "cfe9d5f289f5704a5ae3047dbe4a6620862c93574e890851011135e8bb386cd6",
+  "fingerprint": "ae53fad740d59ded7f9c4e0e92d749f21ea17c8f0176f99cd1e892c2ace58d45",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +85,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: posture, what_to_avoid",
+      "music_structure: rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -33,7 +102,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific regional footwork counts are taught in contemporary Alpine folk dance preservation groups? Evidence needed: Field instructional manuals or video recordings from Austrian and Swiss folk dance archives."
     ]
   },
   "id": "atlas:laendler",
@@ -44,7 +114,17 @@
   ],
   "music_options": [],
   "name": "Landler",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "daf12194baf8350b",
+      "next_evidence": "Field instructional manuals or video recordings from Austrian and Swiss folk dance archives.",
+      "question": "What specific regional footwork counts are taught in contemporary Alpine folk dance preservation groups?",
+      "source": "https://de.wikipedia.org/wiki/Ländler",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources note that steps are frequently improvised and lack detailed technical breakdowns for instructional use."
+    }
+  ],
   "research_file": "research_results/laendler.json",
   "runtime_active": false,
   "scope": {
@@ -57,7 +137,10 @@
   "slug": "laendler",
   "sources": [
     "https://en.wikipedia.org/wiki/L%C3%A4ndler",
-    "https://www.britannica.com/art/Landler"
+    "https://www.wikidata.org/wiki/Q166705",
+    "https://de.wikipedia.org/wiki/Ländler",
+    "https://es.wikipedia.org/wiki/Landler",
+    "https://fr.wikipedia.org/wiki/Ländler"
   ],
   "state": "researching",
   "video_evidence": [

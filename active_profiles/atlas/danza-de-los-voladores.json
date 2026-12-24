@@ -1,13 +1,84 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [
+        {
+          "description": "High-altitude acrobatic endurance, core balance, and resistance to vertigo at heights exceeding 20 to 30 meters.",
+          "source": "https://es.wikipedia.org/wiki/Rito_de_los_voladores"
+        },
+        {
+          "description": "Extensive 10 to 12 year traditional apprenticeship in Totonac language, ritual customs, and pole preparation.",
+          "source": "https://en.wikipedia.org/wiki/Danza_de_los_Voladores"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Five-person ritual unit comprising one caporal musician-leader at the apex and four aerial flyers descending in four cardinal directions.",
+          "source": "https://en.wikipedia.org/wiki/Danza_de_los_Voladores"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms held extended outward simulating wings during aerial descent, or hands reaching to touch feet in advanced maneuvers; hands of the caporal hold and play flute and drum.",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Vertical axis from ground to pole top; circular rotational descent tracing an inverted cone or moving pyramid across 13 concentric circuits.",
+      "hips_and_torso": "Torso suspended upside down from ropes wrapped at the waist or thighs; caporal arches torso and bends fully backward atop the mast.",
+      "levels_and_jumps": "Extreme vertical altitude between 18 and 40 meters, featuring an inverted backward leap into flight.",
+      "partnering": "Synchronized quartet descent governed by the melodic and visual cues of the caporal at the apex.",
+      "posture": "Upright dancing on a narrow capstan for the caporal; suspended inverted posture (headfirst, facing earth) for the flyers during aerial descent.",
+      "signature_moves": [
+        {
+          "description": "Dropping backward into empty air from the cuadro, hanging upside down by waist ropes while rotating 13 times around the mast.",
+          "name": "Aerial Inverted Descent"
+        },
+        {
+          "description": "Standing on the apple pivot atop the mast, playing flute and drum while bending fully backward to face the sun.",
+          "name": "Caporal Sun Salutation"
+        },
+        {
+          "description": "Securing suspension by looping a single leg through the unwinding rope without a waist binding.",
+          "name": "Leg Lock Release"
+        }
+      ],
+      "tempo_feel": "Suspended, measured spiral accelerating outwards as ropes unwind.",
+      "what_to_avoid": "Never mount or attempt aerial flight without traditional multi-year community initiation and technical safety training; avoid breaking sacred taboos and ritual abstinences."
+    },
+    "music_profile": {
+      "instruments": [
+        "three-hole flute",
+        "hand tabor drum"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "solemn",
+        "ceremonial",
+        "piercing",
+        "sacred",
+        "rhythmic"
+      ],
+      "musical_form": "Sequential ceremonial sones including the son of forgiveness and the son of goodbye.",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A single musician standing atop a 30-meter pole simultaneously blows high, bird-like melodies on a small wooden flute while striking a steady rhythmic cadence on a handheld drum, punctuating each phase of the flight.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "instrumental only"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Four flyers launching from a revolving square frame around a central mast with one musician atop.",
+      "level_notes": "Not taught to the general public; traditionally requires 10 to 12 years of community initiation and training.",
+      "rhythm": "Ritual meter coordinated by live flute and tabor drum sones played by the caporal."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "25d004a101a3b8b7144a835bd0d5a2d149f5d65ad94088bc537e0a13eefe1078",
+  "fingerprint": "dd8fd6ff77abb23050e32699dfcb547bc3c3a6cfe8a2e69a6bcd1876c35eebc7",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +86,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules",
+      "Investigate: What are the specific musical structures, meters, and melodic sequences of the sones played during the ascent, caporal dance, and descent phases? Evidence needed: Field recordings and ethnomusicological notations of the Papantla ceremonial sones repertoire."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -27,7 +98,8 @@
       "language: current human review with evidence and scope",
       "rights: current human review with evidence and scope",
       "social_accessibility: current human review with evidence and scope",
-      "Declare languages, audiences, session modes and territories covered by review"
+      "Declare languages, audiences, session modes and territories covered by review",
+      "Investigate: How do the Totonac Council of Elders and regional flyer unions govern the safety parameters and authorization of public and touristic demonstrations? Evidence needed: Consult documentation from the Consejo de Ancianos Totonacas and Unión de Danzantes y Voladores de Papantla."
     ],
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
@@ -45,8 +117,27 @@
   ],
   "music_options": [],
   "name": "Danza de los Voladores",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "review",
+      "id": "baa6c7ccb1ecb80d",
+      "next_evidence": "Consult documentation from the Consejo de Ancianos Totonacas and Unión de Danzantes y Voladores de Papantla.",
+      "question": "How do the Totonac Council of Elders and regional flyer unions govern the safety parameters and authorization of public and touristic demonstrations?",
+      "source": "https://en.wikipedia.org/wiki/Danza_de_los_Voladores",
+      "status": "candidate_unreviewed",
+      "why_needed": "Balancing sacred heritage protocols and physical safety requires direct guidance from recognized traditional councils before any educational modeling."
+    },
+    {
+      "domain": "research",
+      "id": "07b461d9890b06be",
+      "next_evidence": "Field recordings and ethnomusicological notations of the Papantla ceremonial sones repertoire.",
+      "question": "What are the specific musical structures, meters, and melodic sequences of the sones played during the ascent, caporal dance, and descent phases?",
+      "source": "https://es.wikipedia.org/wiki/Rito_de_los_voladores",
+      "status": "candidate_unreviewed",
+      "why_needed": "A full musical recreation of the ritual soundscape requires documented transcriptions of the traditional pipe and tabor sones."
+    }
+  ],
+  "research_file": "research_results/danza-de-los-voladores.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +149,10 @@
   "slug": "danza-de-los-voladores",
   "sources": [
     "https://en.wikipedia.org/wiki/Danza_de_los_Voladores",
-    "Source: Danza de los Voladores on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Danza_de_los_Voladores"
+    "https://www.wikidata.org/wiki/Q1165268",
+    "https://es.wikipedia.org/wiki/Rito_de_los_voladores",
+    "https://fr.wikipedia.org/wiki/Danse_du_volador",
+    "https://de.wikipedia.org/wiki/Danza_del_Volador"
   ],
   "state": "teaching_withheld",
   "video_evidence": []

@@ -31,6 +31,24 @@
    "said_otherwise": 0,
    "said_to_anyone": 1,
    "on": "2026-12-23"
+  },
+  {
+   "start": 600,
+   "end": 950,
+   "status": "the checker failed the control: said elsewhere",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 3,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any modifications for injuries or alternative steps for different body types.",
+   "made_for": "Intermediate Dance Tutorial",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented",
+    "said to anyone"
+   ],
+   "on": "2026-12-24"
   }
  ],
  "moves": [
@@ -57,7 +75,9 @@
    "stretch": 0
   }
  ],
- "tries": {},
+ "tries": {
+  "600": 1
+ },
  "read_to": 600,
  "speakers": [],
  "people_of_the_craft": [],

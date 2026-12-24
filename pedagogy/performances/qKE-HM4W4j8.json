@@ -1,0 +1,72 @@
+{
+ "youtube_id": "qKE-HM4W4j8",
+ "slug": "viennese-waltz-austria",
+ "dance": "Viennese Waltz",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T18:58:31Z",
+ "url": "https://www.youtube.com/watch?v=qKE-HM4W4j8",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "formal ballroom event, large hall with parquet floor, raised stage at the end, seated audience lining the sides",
+  "dancers": "large group of mixed couples, young adults in formation",
+  "formation_and_space": "starts in paired lines walking onto the floor, forms a large circle, couples split into smaller circles and pairs turning in place, and returns to lines",
+  "posture": "upright, vertical torso, erect posture with frame maintained in closed position",
+  "footwork": "fast continuous revolving steps traveling around the floor; exact weight shifts cannot be seen from overhead high-angle shot",
+  "arms_and_hands": "closed ballroom dance hold between partners; hands joined in circle formations; arms extended outward in lines",
+  "hips_and_torso": "minimal torso movement, upper body upright and stable",
+  "partnering": "traditional closed ballroom hold, leading and following visible in rotational turns",
+  "levels_jumps_turns": "constant fast rotational turns in pairs; couples sink into kneeling poses at the conclusion",
+  "costume_and_props": "men in black tailcoats with white bow ties; women in long white ball gowns",
+  "cannot_infer": "exact footwork details and weight transfers are obscured by camera distance and overhead angle",
+  "music_heard": {
+   "instruments": [
+    "strings",
+    "brass",
+    "percussion"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "triple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 38,
+    "end_s": 42,
+    "what": "couples form a wide circle holding hands and raise arms while facing inward"
+   },
+   {
+    "start_s": 43,
+    "end_s": 52,
+    "what": "pairs transition into closed frame and begin continuous fast rotational turns"
+   },
+   {
+    "start_s": 135,
+    "end_s": 155,
+    "what": "women lean backward with extended arm while being supported in a dip turn by partners"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:09:06Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Viennese Waltz formation dance at a formal ballroom event",
+    "why": "The video depicts couples performing the characteristic fast rotational turns of the Viennese Waltz in a traditional ballroom setting.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

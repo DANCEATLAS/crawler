@@ -1,13 +1,97 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex belt-holds that might cause tripping",
+          "Extended durations at high speed"
+        ],
+        "counts": "Quick, Quick, Quick, Sloooow",
+        "duration_minutes": "3",
+        "game_version": "The 'Leader Says' game: children must only perform the variation if the leader uses the correct banter."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid scissor steps",
+          "Deep knee bends",
+          "Fast rotations"
+        ],
+        "counts": "1-2, 1-2, 1-2, 1-2-3",
+        "seated_version": "Perform the knee lifts and steps while seated, using hands to tap the 9/8 rhythm on the thighs.",
+        "standing_version": "Perform the basic step with a hand on a chair for balance; reduce the height of the knee lift.",
+        "tempo_and_range": "Slow the music to 100 BPM; replace stamps with light toe taps."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Usually held in a 'V' position (hands joined and down) or grasping the belts of neighbors in an 'X' or straight line.",
+      "difficulty": "intermediate",
+      "footwork": "Consists of knee lifts, steps in place, stamps, and scissor steps. The weight is primarily on the balls of the feet.",
+      "formation_and_space": "A circle or line moving generally counter-clockwise, with specific variations involving diagonal movements toward and away from the center.",
+      "hips_and_torso": "Mostly stable, with movement concentrated in the legs and feet; the torso follows the direction of the circle.",
+      "levels_and_jumps": "Low to ground; no high jumps, but frequent knee lifts and stamps.",
+      "partnering": "None; communal circle interaction.",
+      "posture": "Upright but flexible, with a slight bounce in the knees to absorb the asymmetrical rhythm.",
+      "signature_moves": [
+        {
+          "description": "Three rapid stamps with the right foot followed by a pause and a basic step.",
+          "name": "Chukni nane"
+        },
+        {
+          "description": "Three scissor steps ending with one foot extended and the knee straight.",
+          "name": "Ziza nane"
+        },
+        {
+          "description": "A paiduško-type crossing step moving to the left or right.",
+          "name": "Shetni nane"
+        }
+      ],
+      "tempo_feel": "Quick and bouncy, with a distinct emphasis on the fourth (long) beat of the measure.",
+      "what_to_avoid": "Avoid dragging the feet; the steps must be crisp to match the 9/8 timing. Do not miss the leader's call, as variations start immediately on the next measure."
+    },
+    "music_profile": {
+      "instruments": [
+        "Gaida",
+        "Gadulka",
+        "Kaval",
+        "Tapan",
+        "Accordion"
+      ],
+      "meter": "9/8",
+      "mood_keywords": [
+        "lively",
+        "energetic",
+        "playful",
+        "rhythmic"
+      ],
+      "musical_form": "Sectional with repeating 4-measure phrases to accommodate variations.",
+      "reference_recordings": [],
+      "rhythm_pattern": "2+2+2+3",
+      "sound_description": "A driving, asymmetrical 9/8 rhythm characterized by three short pulses and one elongated final pulse. The melody is typically played on high-pitched instruments like the gaida or kaval, punctuated by the deep, resonant strikes of the tapan drum.",
+      "tempo_bpm": "120-140",
+      "vocal_style": "Shouted call-and-response banter between leader and dancers."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Lift the right knee on the first beat (count 1)",
+        "Step in place with the right foot (count 2)",
+        "Step in place with the left foot (count 3)",
+        "Step in place with the right foot (count 4/long beat)",
+        "Repeat the sequence starting with a left knee lift"
+      ],
+      "formation": "Open or closed circle; leader at the right end or head of the circle.",
+      "level_notes": "Beginners should focus on the 2+2+2+3 pulse before attempting the leader's variations.",
+      "rhythm": "9/8 (2+2+2+3) or 'quick-quick-quick-slow'"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f484530c99c6c3814d4e3e6b616816548c57510979c7fc46ea438c7d70085ef8",
+  "fingerprint": "2411565369168ba899656d8787797682e592a12c38fc847afbd89fd9956a3436",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +99,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the regional differences in the 'Lula nane' wedge pattern across Northern Bulgaria? Evidence needed: https://en.wikipedia.org/wiki/Daychovo_horo"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +115,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there specific hand signals used by the leader in addition to the vocal banter? Evidence needed: https://en.wikipedia.org/wiki/Daychovo_horo"
     ]
   },
   "id": "atlas:daychovo-horo",
@@ -44,8 +127,27 @@
   ],
   "music_options": [],
   "name": "Daychovo horo",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "1f9e0d07afc205ca",
+      "next_evidence": "https://en.wikipedia.org/wiki/Daychovo_horo",
+      "question": "Are there specific hand signals used by the leader in addition to the vocal banter?",
+      "source": "https://en.wikipedia.org/wiki/Daychovo_horo",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a complete visual guide for the leader's role in an interactive setting."
+    },
+    {
+      "domain": "research",
+      "id": "77343dee1695c323",
+      "next_evidence": "https://en.wikipedia.org/wiki/Daychovo_horo",
+      "question": "What are the regional differences in the 'Lula nane' wedge pattern across Northern Bulgaria?",
+      "source": "https://en.wikipedia.org/wiki/Daychovo_horo",
+      "status": "candidate_unreviewed",
+      "why_needed": "To document authentic regional variants as required by the taxonomy."
+    }
+  ],
+  "research_file": "research_results/daychovo-horo.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,8 +158,7 @@
   },
   "slug": "daychovo-horo",
   "sources": [
-    "https://en.wikipedia.org/wiki/Daychovo_horo",
-    "https://socalfolkdance.org/dances/D/Dajcovo_Horo_(Zizaj_Nane)_E_Bulgarian.pdf"
+    "https://en.wikipedia.org/wiki/Daychovo_horo"
   ],
   "state": "researching",
   "video_evidence": [

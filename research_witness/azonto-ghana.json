@@ -1,0 +1,122 @@
+{
+ "slug": "azonto-ghana",
+ "version": 4,
+ "fingerprint": "3fab9fd4b3dddafe",
+ "asked_at": "2026-12-24T19:48:54Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Azonto",
+   "kind": "encyclopedia",
+   "chars": 3392
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Azonto",
+   "kind": "encyclopedia",
+   "chars": 4285
+  },
+  {
+   "url": "https://doi.org/10.4000/146av",
+   "kind": "study",
+   "chars": 1450,
+   "index": "doaj",
+   "title": "Circulaciones culturales de danzas afro urbanas. Redes, representaciones étnico-raciales desde Guadalajara (México)"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Azonto originates from Ghana and is connected to the traditional Ga dance Kpanlogo.",
+   "stands_on": "https://en.wikipedia.org/wiki/Azonto",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Azonto was formerly known as Apaa, which literally means to work.",
+   "stands_on": "https://en.wikipedia.org/wiki/Azonto",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Azonto",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "L'azonto était anciennement dénommé apaa (mot qui signifie travail dans une langue locale)"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The basic stance involves one foot stiff and planted while the other foot pivots on its ball.",
+   "stands_on": "https://en.wikipedia.org/wiki/Azonto",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involves slouched shoulders, a head turned to one side, and a defiant or flirtatious expression.",
+   "stands_on": "https://en.wikipedia.org/wiki/Azonto",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance incorporates mimed daily actions like ironing, washing, driving, and praying.",
+   "stands_on": "https://en.wikipedia.org/wiki/Azonto",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Amateur YouTube videos in 2011 set to U Go Kill Me spurred its rapid global popularity.",
+   "stands_on": "https://en.wikipedia.org/wiki/Azonto",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ghanaian footballer Asamoah Gyan popularized the dance by performing it after scoring goals.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Azonto",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 1,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Azonto",
+   "quote": "Pour certains , ce type de musique s'inspire aussi de la danse traditionnelle ghanéenne, le Kpanlogo, qui a commencé dans les communautés de pêcheurs de la grande région d'Accra et dans la ville portuaire de Tema.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Azonto",
+   "quote": "Les mouvements de base de l'azonto sont donc la reproduction de gestes quotidiens que l'on mime comme le fait de conduire, de faire le ménage ou la vaisselle, de se laver les mains ou bien encore de se coiffer, se maquiller, etc.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

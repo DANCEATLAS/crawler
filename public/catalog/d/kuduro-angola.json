@@ -4,7 +4,6 @@
  "name": "Kuduro",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
- "same_as": "kuduro",
  "countries": [
   "AO"
  ],
@@ -43,34 +42,34 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kuduro",
   "wikidata_qid": "Q1191544",
   "unesco": false,
-  "hero_video_youtube_id": "rhN2AP3dsg4",
+  "hero_video_youtube_id": "HYhaQ5MGRZY",
   "video_stack": [
    {
-    "youtube_id": "rhN2AP3dsg4",
+    "youtube_id": "HYhaQ5MGRZY",
     "role": "hero",
-    "title": "Danza Kuduro! With twitch and Allison!! #dance #danzakuduro",
-    "channel": "Happy Kelli",
+    "title": "Kuduro avec L'EVAZION ! FLASHMOB 2022",
+    "channel": "L'Effet des Faits",
     "hd": true
    },
    {
-    "youtube_id": "Q6LCJADfVCs",
+    "youtube_id": "Q_5JRE7aEX0",
     "role": "rendition",
-    "title": "Apprendre à DANSER LE KUDURO en 5 minutes",
-    "channel": "Kostas Markadas",
+    "title": "Jamie Borthwick & Michelle Tsiakkas Salsa to Danza Kuduro by Don Omar & Lucenzo  ✨ BBC Strictly 2024",
+    "channel": "BBC Strictly Come Dancing",
     "hd": true
    },
    {
-    "youtube_id": "kA3f_g533do",
+    "youtube_id": "44bK7OXmpRw",
     "role": "rendition",
-    "title": "Don Omar Feat  Lucenzo   Danza Kuduro HD (Premios Billboard 2011)",
-    "channel": "ZockVideos",
+    "title": "GANGNAM KUDURO - DON OMAR X PSY / SPREEUFER MASHUP / DANCE FITNESS / BMC",
+    "channel": "BEAST MOVERS CREW",
     "hd": true
    },
    {
-    "youtube_id": "jpRySFM7XAU",
+    "youtube_id": "EFCOsf7aAmw",
     "role": "rendition",
-    "title": "DANZA KUDURO - Dance Choreography inspired by @PhilWright",
-    "channel": "Melissa Rahman",
+    "title": "DANZA KUDURO - Don Omar & Lucenzo Zumba Fitness Choreography- Cardio Dance Workout (Choreo by Susan)",
+    "channel": "Susan Kane",
     "hd": true
    }
   ],
@@ -112,10 +111,8 @@
   "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-12-23T18:05:19Z",
-   "soft_fail": [
-    "not_vertical"
-   ]
+   "checked_at": "2026-12-24T18:22:45Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "semba",
@@ -381,23 +378,151 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "KfMDxy5BWdg",
+   "url": "https://www.youtube.com/watch?v=KfMDxy5BWdg",
+   "title": "Danza Kuduro Reels Dance Trend Tutorial | Danza Kuduro Instagram Dance Trend Tutorial",
+   "channel": "DANCE MARINE",
+   "analysed_on": "2026-12-24",
+   "level": "beginner",
+   "language": "Hindi",
+   "counting_scheme": "1-2-3-4-5-6-7-8 / 5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces himself and the dance tutorial"
+    },
+    {
+     "t": "0:08",
+     "seconds": 8,
+     "segment": "full_demo",
+     "note": "Full demonstration of the dance trend alongside reference video on screen"
+    },
+    {
+     "t": "0:29",
+     "seconds": 29,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown of the choreography"
+    },
+    {
+     "t": "4:52",
+     "seconds": 292,
+     "segment": "slow_practice",
+     "note": "Slow practice of the full routine from start to end"
+    },
+    {
+     "t": "5:36",
+     "seconds": 336,
+     "segment": "music_practice",
+     "note": "Practicing the routine with music and counts"
+    },
+    {
+     "t": "6:08",
+     "seconds": 368,
+     "segment": "other",
+     "note": "Closing remarks and social media plug"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Waist roll with squat",
+     "counts": "1-2-3-4",
+     "description": "Feet together in a small squat; Hands on thighs, rolling waist continuously",
+     "t": "0:43",
+     "seconds": 43
+    },
+    {
+     "name": "Waist roll with hands behind head",
+     "counts": "1-2-3-4",
+     "description": "Feet together, standing up; Hands behind head, rolling waist continuously",
+     "t": "0:54",
+     "seconds": 54
+    },
+    {
+     "name": "Alternating side steps with arm rolls",
+     "counts": "1-2-3-4",
+     "description": "Right foot steps open and close, then left foot steps open and close; Arms rolling outward alternatively",
+     "t": "1:13",
+     "seconds": 73
+    },
+    {
+     "name": "Right foot cross and open steps",
+     "counts": "1-2-3-4",
+     "description": "Right foot crosses open and close; Arms relaxed at sides",
+     "t": "2:30",
+     "seconds": 150
+    }
+   ],
+   "cues": [
+    "1 2 3 4",
+    "5 6 7 8",
+    "roll roll roll roll",
+    "boom boom boom boom"
+   ],
+   "teacher_style": "The teacher breaks down the choreography step by step with clear counts and verbal explanations in Hindi and English. He demonstrates facing forward and repeats sequences to ensure the learner can follow along easily.",
+   "distinctive_method": "Side-by-side split screen showing reference performance video on the left and teacher's tutorial on the right.",
+   "what_works": [
+    "Clear counting and mirror demonstration",
+    "Slow breakdown before music practice"
+   ],
+   "what_hinders": [
+    "Fast transitions between speaking and dancing"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 7,
+     "topic": "teaching",
+     "observation": "Teacher stands facing front and talks to the camera",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 29,
+     "end_s": 47,
+     "topic": "movement",
+     "observation": "Teacher demonstrates waist rolls with knees bent on counts 1 to 4",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.8,
+    "from_s": 9,
+    "to_s": 489,
+    "asked_on": "2026-12-24",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -407,6 +532,6 @@
   "polished": false,
   "file": "episodes/kuduro-angola.json"
  },
- "fingerprint": "1e386b226c4f96a5",
- "updated": "2026-12-23"
+ "fingerprint": "7a380b167d6a75a1",
+ "updated": "2026-12-24"
 }

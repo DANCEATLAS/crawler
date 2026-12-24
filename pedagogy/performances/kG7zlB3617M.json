@@ -1,0 +1,61 @@
+{
+ "youtube_id": "kG7zlB3617M",
+ "slug": "passepied-france",
+ "dance": "Passepied",
+ "kind": "performance",
+ "analysed_at": "2026-12-24T19:04:56Z",
+ "url": "https://www.youtube.com/watch?v=kG7zlB3617M",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "a stage in a theater or hall, with an orchestra in the background",
+  "dancers": "a group of 10 dancers, mixed men and women",
+  "formation_and_space": "the dancers start in a line, then move into a circle, and later form smaller groups and lines",
+  "posture": "upright, with a slight bend in the knees",
+  "footwork": "small, precise steps, often on the balls of the feet, with some gliding movements",
+  "arms_and_hands": "the arms are held gracefully, often extended to the side or held by a partner",
+  "hips_and_torso": "the torso is held upright and still, with minimal hip movement",
+  "partnering": "the dancers hold hands or arms with their partners, and there is some lead and follow",
+  "levels_jumps_turns": "the dancers perform small jumps and turns, with no floor work",
+  "costume_and_props": "the dancers wear elaborate 18th-century style costumes, with wigs and feathers",
+  "cannot_infer": "the video is low-resolution, so it is difficult to see the exact footwork and weight transfer",
+  "music_heard": {
+   "instruments": [
+    "strings",
+    "harpsichord"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "triple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "the dancers perform a series of small, precise steps in a circle, holding hands with their partners"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-24T19:21:19Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Baroque court passepied dance",
+    "why": "The video features 18th-century court costumes, Baroque music, and courtly steps matching the Baroque passepied from Lully's Thésée.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

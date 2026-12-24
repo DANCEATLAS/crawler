@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "topeng-cirebon-java",
  "name": "Cirebonese Mask Dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -489,20 +489,153 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "KrJJlocEdSU",
+   "url": "https://www.youtube.com/watch?v=KrJJlocEdSU",
+   "title": "Tutorial (FULL) Tari Topeng Kelana Cirebon versi Selangit | Mask Dance Indonesia | Cirebon West Java",
+   "channel": "Atas Nama Cinta",
+   "analysed_on": "2026-12-24",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:31",
+     "seconds": 31,
+     "segment": "intro",
+     "note": "Welcome greeting and channel introduction"
+    },
+    {
+     "t": "0:55",
+     "seconds": 55,
+     "segment": "context",
+     "note": "Explanation of Tari Topeng Kelana background"
+    },
+    {
+     "t": "1:26",
+     "seconds": 86,
+     "segment": "warmup",
+     "note": "Warmup routine starting with adeg-adeg stance"
+    },
+    {
+     "t": "4:32",
+     "seconds": 272,
+     "segment": "breakdown",
+     "note": "Breakdown of core dance movements with sampur"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Jalan Angkat Kaki",
+     "counts": "1 to 10",
+     "description": "Walk forward 10 steps, lifting knees high on each count.; Hands on hips, upper body upright, head moves side to side.",
+     "t": "05:15",
+     "seconds": 315
+    },
+    {
+     "name": "Buka Rawis / Boyok",
+     "counts": "1-2",
+     "description": "Feet together, bending knees slightly.; Throw sash (buang rawis), twist torso (boyok) with arms extending to sides.",
+     "t": "05:28",
+     "seconds": 328
+    },
+    {
+     "name": "Maju Tekuk Buka",
+     "counts": "1-2-3-4",
+     "description": "Step forward with alternate feet, bending knees on beats.; Arms bend at elbows and open out to the sides in a flowing motion.",
+     "t": "05:40",
+     "seconds": 340
+    },
+    {
+     "name": "Mundur Banting Kaki",
+     "counts": "1-2-3-4",
+     "description": "Step backward, lift and fling leg (banting) to the side.; One hand on hip, other arm extends and snaps in coordination with leg movement.",
+     "t": "05:54",
+     "seconds": 354
+    }
+   ],
+   "cues": [
+    "Buka",
+    "Tekuk",
+    "Banting",
+    "Tegak",
+    "Ayun"
+   ],
+   "teacher_style": "The teacher introduces the dance in traditional costume and explains background details before guiding the viewer through structured warmups. She breaks down movements step-by-step with clear Indonesian verbal names and repetitive practice counts.",
+   "distinctive_method": "Combining cultural storytelling and character psychology with basic movement warmups before teaching the actual choreography.",
+   "what_works": [
+    "Clear on-screen text labels for each movement name",
+    "Step-by-step physical demonstration matching the spoken explanation"
+   ],
+   "what_hinders": [
+    "No rear-angle demonstrations for complex footwork",
+    "Casual indoor recording environment without mirrored walls"
+   ],
+   "evidence": [
+    {
+     "start_s": 136,
+     "end_s": 147,
+     "topic": "movement",
+     "observation": "Teacher demonstrates adeg-adeg stance with bent knees and wide feet placement",
+     "viewpoint": "front view, unknown mirror status",
+     "cannot_infer": "exact weight distribution between feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 199,
+     "end_s": 216,
+     "topic": "movement",
+     "observation": "Teacher demonstrates capang arm movements with alternating bent and straight arms",
+     "viewpoint": "front view, unknown mirror status",
+     "cannot_infer": "exact muscle tension in forearms",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 255,
+     "end_s": 313,
+     "topic": "movement",
+     "observation": "Teacher executes lontang arm movements counting from one to eight",
+     "viewpoint": "front view, unknown mirror status",
+     "cannot_infer": "exact timing of breath",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 403,
+     "end_s": 422,
+     "topic": "movement",
+     "observation": "Teacher demonstrates nindak footwork lifting knees and stepping",
+     "viewpoint": "front view, unknown mirror status",
+     "cannot_infer": "floor grip and exact foot roll",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.33,
+    "from_s": 252,
+    "to_s": 732,
+    "asked_on": "2026-12-24",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "kBV6sDDPQfE",
    "url": "https://www.youtube.com/watch?v=kBV6sDDPQfE",
@@ -619,6 +752,6 @@
   "polished": false,
   "file": "episodes/topeng-cirebon-java.json"
  },
- "fingerprint": "834e8509899622bd",
- "updated": "2026-12-22"
+ "fingerprint": "e939d7b7f693429d",
+ "updated": "2026-12-24"
 }

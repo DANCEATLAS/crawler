@@ -159,5 +159,49 @@
   ],
   "distinctive_method": "The teacher uses the metaphor of 'flamenco squats' to explain the importance of keeping the knees bent."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-24T18:54:03Z",
+  "window": {
+   "start_s": 120,
+   "end_s": 600,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / ta-ta-ta",
+    "steps": [
+     {
+      "t": "06:16",
+      "name": "palmas a compas",
+      "counts": "1-2-3-4",
+      "feet": "weight shifts slightly, knees slightly flexed",
+      "body": "hands clap rhythmically in front of chest"
+     },
+     {
+      "t": "07:25",
+      "name": "marcaje frontal básico con toda la planta",
+      "counts": "1-2-3-4",
+      "feet": "stamp with whole foot, then slide the other foot slightly",
+      "body": "knees slightly bent, arms relaxed in flamenco posture"
+     },
+     {
+      "t": "09:11",
+      "name": "marcaje lateral",
+      "counts": "1-2-3-4",
+      "feet": "stamp with foot toward the side, slide the other foot along the floor, alternating right and left",
+      "body": "stepping to the right and left, torso upright, arms by sides"
+     }
+    ],
+    "pattern": "The teacher starts with body posture tips, introduces palmas a compas (clapping), then teaches the basic frontal marcaje with whole foot, and finally the lateral marcaje, repeating each pattern for practice.",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
 }

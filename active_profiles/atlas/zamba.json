@@ -1,13 +1,94 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "waving white handkerchiefs",
+      "difficulty": "intermediate",
+      "footwork": "simple steps, oversteps, and pointed steps",
+      "formation_and_space": "independent couple, circular paths",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "courtship interaction without touching",
+      "posture": "upright, elegant",
+      "signature_moves": [
+        {
+          "description": "A full circular path returning to the starting position.",
+          "name": "Vuelta entera"
+        },
+        {
+          "description": "A semi-circular path changing positions with the partner.",
+          "name": "Media vuelta"
+        },
+        {
+          "description": "Movements in the central space, often involving the man crowning the woman with a handkerchief.",
+          "name": "Arresto"
+        }
+      ],
+      "tempo_feel": "slow",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "guitar",
+        "bombo legüero"
+      ],
+      "meter": "3/4 or 6/8",
+      "mood_keywords": [
+        "majestic",
+        "slow",
+        "romantic",
+        "evocative"
+      ],
+      "musical_form": "binary (primera and segunda), with instrumental introduction",
+      "reference_recordings": [
+        {
+          "artist": "Jorge Cafrune",
+          "title": "Zamba de mi esperanza"
+        },
+        {
+          "artist": "Eduardo Falú",
+          "title": "Las Golondrinas"
+        }
+      ],
+      "rhythm_pattern": "croche pointée double, deux croches, noire",
+      "sound_description": "A slow, melodic genre featuring guitar and the deep, resonant pulse of the bombo legüero drum.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "sung, often poetic"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Simple step: two movements within one bar.",
+        "Overstep: four movements within one and a half bars.",
+        "Pointed step: three movements within half a bar."
+      ],
+      "formation": "Independent couple, facing each other.",
+      "level_notes": "Requires coordination of footwork and handkerchief manipulation.",
+      "rhythm": "3/4 or 6/8 time."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "e1c2635aea6e142358610fbc6e44c7a27f9f306b649ef32018cfc5d5773e8be6",
+  "fingerprint": "2e0c5206372300c53de36366b3e68cd1892d0a165d6d7166c5af4c57207c4fd4",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +96,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific traditional costume requirements for men and women in the zamba? Evidence needed: Regional ethnographic studies of Argentine folk dress."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +125,18 @@
   ],
   "music_options": [],
   "name": "Zamba",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "b61e740cb889bb98",
+      "next_evidence": "Regional ethnographic studies of Argentine folk dress.",
+      "question": "What are the specific traditional costume requirements for men and women in the zamba?",
+      "source": "https://es.wikipedia.org/wiki/Zamba",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a complete cultural profile for the encyclopedia."
+    }
+  ],
+  "research_file": "research_results/zamba.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +148,10 @@
   "slug": "zamba",
   "sources": [
     "https://en.wikipedia.org/wiki/Zamba_(artform)",
-    "https://dalefolklore.com/what-is-zamba/"
+    "https://www.wikidata.org/wiki/Q3106448",
+    "https://es.wikipedia.org/wiki/Zamba",
+    "https://fr.wikipedia.org/wiki/Zamba",
+    "https://de.wikipedia.org/wiki/Zamba_(Tanz)"
   ],
   "state": "researching",
   "video_evidence": []

@@ -29,11 +29,6 @@
   "tempo": "80-180+",
   "counted_steps_from_lessons": [
    {
-    "name": "Rhythm weight shift",
-    "counts": "downbeat",
-    "from_lesson": "taDnjYl5b38"
-   },
-   {
     "name": "First hand movement",
     "counts": "1-8",
     "from_lesson": "SypNK7RtMg8"
@@ -47,6 +42,11 @@
     "name": "Third hand movement",
     "counts": "1-8",
     "from_lesson": "SypNK7RtMg8"
+   },
+   {
+    "name": "Rhythm weight shift",
+    "counts": "downbeat",
+    "from_lesson": "taDnjYl5b38"
    }
   ],
   "avoid": "Avoid stiff movements; the dance requires extreme spinal flexibility and balance during high-speed rotation."
@@ -56,28 +56,38 @@
    "Jumping up and down instead of keeping weight on the earth"
   ],
   "what_teachers_say": [
-   "Catch the downbeat on a song",
-   "Mantén el tiempo",
-   "Make strong arms",
-   "Energía en todos tus deditos"
+   "open the hands",
+   "bring the palm in",
+   "scooping my hands",
+   "push the palms up"
   ],
   "pictures_teachers_use": [
-   "Grounded dance rooted in the earth",
    "Alapadma or the flower",
-   "sliding under something"
+   "sliding under something",
+   "Grounded dance rooted in the earth"
   ],
-  "care": [],
+  "care": [
+   "Your knees are soft so that the hips have room to move"
+  ],
   "from": "the lessons studied for this dance, as a machine read them"
  },
  "show": [
   {
+   "what": "basic",
+   "youtube_id": "SypNK7RtMg8",
+   "start": 16,
+   "end": 47,
+   "note": "Revision of the footwork basics",
+   "from": "the teacher's chapters"
+  },
+  {
    "what": "breakdown",
-   "youtube_id": "taDnjYl5b38",
-   "start": 60,
-   "end": 100,
-   "note": "Rhythm and downbeat practice",
+   "youtube_id": "SypNK7RtMg8",
+   "start": 64,
+   "end": 104,
+   "note": "The teacher breaks down the first hand movement.",
    "from": "the lesson study",
-   "part_ends": 161
+   "part_ends": 120
   },
   {
    "what": "practice",
@@ -88,10 +98,51 @@
    "from": "the lesson study"
   }
  ],
+ "lesson_map": {
+  "youtube_id": "SypNK7RtMg8",
+  "parts": [
+   {
+    "start": 16,
+    "end": 47,
+    "title": "Revision of the footwork basics"
+   },
+   {
+    "start": 64,
+    "end": 120,
+    "title": "Kalbeliya Hand Movement 1"
+   },
+   {
+    "start": 120,
+    "end": 180,
+    "title": "Kalbeliya Hand Movement 2"
+   },
+   {
+    "start": 180,
+    "end": 217,
+    "title": "Kalbeliya Hand Movement 3"
+   },
+   {
+    "start": 217,
+    "end": 255,
+    "title": "A Little Bit About the Community"
+   }
+  ],
+  "from": "the teacher's chapters"
+ },
  "watch": {
   "film": "QTKKLXrIBk8",
   "film_published": "2013-02-24",
   "lessons": [
+   {
+    "youtube_id": "SypNK7RtMg8",
+    "title": "Kalbelia dance tutorial: 3 beginner hand movements",
+    "level": "beginner",
+    "published": "2025-03-08",
+    "minutes": 5,
+    "counting": "1-2-3-4-5-6-7-8",
+    "works": "The teacher breaks down complex movements into simple, manageable steps.",
+    "hinders": "The video lacks a full-speed demonstration with music, which would help viewers understand the flow of the dance."
+   },
    {
     "youtube_id": "taDnjYl5b38",
     "title": "Kalbelia dance free mini tutorial danza kalbelia gratis - Elizabeth Medina",
@@ -107,12 +158,12 @@
     }
    },
    {
-    "youtube_id": "SypNK7RtMg8",
-    "title": "Kalbelia dance tutorial: 3 beginner hand movements",
+    "youtube_id": "64RqsjOT0zI",
+    "title": "Learn Kalbelia - Folk Dance of Rajasthan: 3 Basic Footwork Step",
     "level": "beginner",
-    "counting": "1-2-3-4-5-6-7-8",
-    "works": "The teacher breaks down complex movements into simple, manageable steps.",
-    "hinders": "The video lacks a full-speed demonstration with music, which would help viewers understand the flow of the dance."
+    "counting": "1-2-3-4",
+    "works": "Clear step-by-step numbering and directional descriptions.",
+    "hinders": "Lack of musical accompaniment during the initial instruction makes timing harder to follow."
    }
   ]
  },
@@ -125,12 +176,13 @@
  },
  "next": {
   "entry": {
-   "score": 55,
+   "score": 65,
    "because": [
     "its profile says of its difficulty: advanced",
     "no partner is needed",
     "its music can be as slow as 80 beats a minute",
     "a lesson was found",
+    "a lesson is made for beginners",
     "its steps are on record with counts",
     "its page holds everything on the starting line"
    ],
@@ -199,7 +251,7 @@
    "oldest_since": "2026-12-16"
   },
   "lesson": {
-   "held": 1,
+   "held": 2,
    "oldest_since": "2026-12-21"
   },
   "picture": {
@@ -331,5 +383,5 @@
   }
  },
  "more": "d/kalbelia-india.json",
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }

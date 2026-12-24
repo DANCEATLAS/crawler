@@ -1,0 +1,404 @@
+{
+ "slug": "pontic-greek-folk-dance",
+ "name": "Pontic Greek Folk Dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-24T19:37:25Z",
+ "researched_at": "2026-12-24T17:05:18Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic diaspora master dancer focused on structural precision, rhythm retention, and expressive cultural pride.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Pontic Greek Folk Dance",
+   "Pontian dance",
+   "Ποντιακοί χοροί",
+   "Black Sea Greek dance",
+   "Pontic dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Pontic Greek Folk Dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Echoes of the Black Sea: The Resilient Steps of Pontus",
+     "This is Pontic Greek Folk Dance. Ancient Black Sea tradition, codified 20th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (0heASWzEVBE)",
+     "Title card: Pontic Greek Folk Dance · Greece · Ancient Black Sea tradition, codified 20th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Pontic Greek folk dances integrate historical elements from Ancient Greek, Byzantine, Laz, Caucasian (including Armenian), and Turkish traditions.",
+     "Some dances date back to ancient Greek forms from the 8th century BC, such as the ancient Pyrrhichios or Pyrrhic war dance.",
+     "Most Pontians today live in Greece or the global diaspora, having arrived as refugees fleeing violence in the late Ottoman Empire or through the Greek-Turkish population exchange."
+    ],
+    "on_screen": [
+     "Map: Greece · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Dance is integral to Pontian group identity, emotion, and collective memory, serving as a medium to commemorate the loss of their historical homeland in Pontos.",
+     "Historically, dances like Kotsari held apotropaic significance to ward off evil spirits.",
+     "The Serra war dance carries deep symbolic narrative: its three phases depict an initially joyous community, an injured fighter struggling on bended knees, and ultimate redemption.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Pontic dances are performed in lines or circles with dancers linking hands or touching arms.",
+     "Formations shrink, expand, and move clockwise or counterclockwise.",
+     "Key grips include the 'W' grip (clasped hands with bent elbows), the 'T' grip (hands laid on neighbors' shoulders), and the 'V' grip (straight arms holding hands downwards).",
+     "Watch for Tromachton, Tik so gonaton."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (0heASWzEVBE)",
+     "Captions name each signature move as it appears",
+     "Formation: Circle or chain formations moving counterclockwise or clockwise, expanding and contracting dynamically."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Dances are accompanied by traditional Black Sea instruments, primarily the Pontic lyra, daouli drum, zurna, dankiyo, tulum bagpipe, and oud.",
+     "Instrumental tracks may perform standalone or accompany vocals.",
+     "Listen for the Pontic lyra, daouli, zurna, dankiyo.",
+     "The pulse is 5/8, 7/16, 9/8, 2/4, 7/8.",
+     "High-pitched bowed Pontic lyra melodies driven by rhythmic, heavy bass strikes from the daouli barrel drum and piercing zurna or tulum lines in asymmetric 5/8 or 7/16 meters."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Asymmetric quick-slow accents driving driving step-drop patterns"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dances are performed in community halls, open-air squares, stage venues, and sacred sites.",
+     "Key settings include large dinners, weddings, birthday celebrations, Greek cultural festivals, and commemorative events.",
+     "Annual performances take place during the August 15 dormition festivities at the Panayía Soumelá monastery in the Vermio Mountains."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Alexia Ioannidou, a Pontian Greek scholar whose research led to the inclusion of the Serra dance in Greece's National Index of Intangible Cultural Heritage in 2022.",
+     "Mouzenidis, an author who wrote an analysis of the Serra war dance for the Greek periodical Pontiaki Estia in 1956.",
+     "Regional styles varied significantly across the historical Pontos region, contrasting coastal Trapezunta traditions with rural mountain styles from Gümüşhane.",
+     "Derived from Ancient Greek forms (including the 8th-century BC Pyrrhichios) alongside Byzantine, Laz, Caucasian (Armenian), and Turkish communal dances."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Pontic Greek Folk Dance is variant of Horon: Black Sea dance tradition performed by Pontic Turks, sharing roots with the Serra/Horon family.",
+     "Pontic Greek Folk Dance is shares music of Kotsari: Arm-linked shoulder dance shared across Pontic Greek and Armenian heritage."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Pontic Greek Folk Dance is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how displaced Pontic Greek communities preserved an ancient legacy through driving 5/8 rhythms, shoulder tremors, and martial circle dances.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "5/8, 7/16, 9/8, 2/4, 7/8",
+  "rhythm_pattern": "Asymmetric quick-slow accents driving driving step-drop patterns",
+  "instruments": [
+   "Pontic lyra",
+   "daouli",
+   "zurna",
+   "dankiyo",
+   "tulum",
+   "oud"
+  ],
+  "vocal_style": "Call-and-response or unison verse singing, often accompanied by instrumental syncopation",
+  "musical_form": "Sectional modal melodies with accelerating tempo phases",
+  "mood": [
+   "driving",
+   "intense",
+   "resilient",
+   "festive",
+   "martial"
+  ],
+  "sound_description": "High-pitched bowed Pontic lyra melodies driven by rhythmic, heavy bass strikes from the daouli barrel drum and piercing zurna or tulum lines in asymmetric 5/8 or 7/16 meters.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Pontic Greek Folk Dance (Greece). Meter 5/8, 7/16, 9/8, 2/4, 7/8. Rhythm pattern: Asymmetric quick-slow accents driving driving step-drop patterns. Instruments: Pontic lyra, daouli, zurna, dankiyo, tulum, oud. Vocal style: Call-and-response or unison verse singing, often accompanied by instrumental syncopation. Form: Sectional modal melodies with accelerating tempo phases. Mood: driving, intense, resilient, festive, martial. It should sound like this: High-pitched bowed Pontic lyra melodies driven by rhythmic, heavy bass strikes from the daouli barrel drum and piercing zurna or tulum lines in asymmetric 5/8 or 7/16 meters. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "0heASWzEVBE",
+   "checked_by_vision_model": false,
+   "title": "Kotsari (Κότσαρι) Pontic (Pontian) Greek Folk Dances"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Dances are performed in community halls, open-air squares, stage venues, and sacred sites. Key settings include large dinners, weddings, birthday celebrations, Greek cultural festivals, and commemorative events. Annual performances take place during the August 15 dormition festivities at the Panayía Soumelá monastery in the Vermio Mountains. Specific ritual dances require specialized settings, such as the wedding Isaiah dance executed around a small table during church ceremonies, or prop-based dances like the Piçak Oyünü and Maxera, which feature dual performers miming knife play.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ARilievo_con_danza_pirrica_di_guerrieri%2C_arte_neoattica_%28100-50_ac._ca.%29_da_modello_ateniese_forse_del_350-300_ac_ca..JPG",
+    "https://commons.wikimedia.org/wiki/File%3A%CE%A7%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CE%B1_%CE%9A%CE%AC%CE%BB%CE%B1%CE%BD%CF%84%CE%B1_%CF%83%CF%84%CE%BF_%CE%A5%CE%A0%CE%95%CE%9E_%2811516207474%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A%CE%A7%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CE%B1_%CE%9A%CE%AC%CE%BB%CE%B1%CE%BD%CF%84%CE%B1_%CF%83%CF%84%CE%BF_%CE%A5%CE%A0%CE%95%CE%9E_%2811516300803%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Rilievo_con_danza_pirrica_di_guerrieri%2C_arte_neoattica_%28100-50_ac._ca.%29_da_modello_ateniese_forse_del_350-300_ac_ca..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Rilievo_con_danza_pirrica_di_guerrieri%2C_arte_neoattica_%28100-50_ac._ca.%29_da_modello_ateniese_forse_del_350-300_ac_ca..JPG/1280px-Rilievo_con_danza_pirrica_di_guerrieri%2C_arte_neoattica_%28100-50_ac._ca.%29_da_modello_ateniese_forse_del_350-300_ac_ca..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Sailko / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARilievo_con_danza_pirrica_di_guerrieri%2C_arte_neoattica_%28100-50_ac._ca.%29_da_modello_ateniese_forse_del_350-300_ac_ca..JPG",
+    "description": "Arte romana nei Musei Vaticani. Rilievo con danza di guerrieri, prima metà I sec. a.C. Da un originale della metà del IV sec. a.C. Museo Pio Clementino, Sala delle Muse. Inv. 321."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/%CE%A7%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CE%B1_%CE%9A%CE%AC%CE%BB%CE%B1%CE%BD%CF%84%CE%B1_%CF%83%CF%84%CE%BF_%CE%A5%CE%A0%CE%95%CE%9E_%2811516207474%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/%CE%A7%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CE%B1_%CE%9A%CE%AC%CE%BB%CE%B1%CE%BD%CF%84%CE%B1_%CF%83%CF%84%CE%BF_%CE%A5%CE%A0%CE%95%CE%9E_%2811516207474%29.jpg/1280px-%CE%A7%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CE%B1_%CE%9A%CE%AC%CE%BB%CE%B1%CE%BD%CF%84%CE%B1_%CF%83%CF%84%CE%BF_%CE%A5%CE%A0%CE%95%CE%9E_%2811516207474%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Υπουργείο Εξωτερικών / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%CE%A7%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CE%B1_%CE%9A%CE%AC%CE%BB%CE%B1%CE%BD%CF%84%CE%B1_%CF%83%CF%84%CE%BF_%CE%A5%CE%A0%CE%95%CE%9E_%2811516207474%29.jpg",
+    "description": "Τη Δευτέρα 23 Δεκεμβρίου, στον Αντιπρόεδρο της Κυβέρνησης και Υπουργό Εξωτερικών Ευάγγελο Βενιζέλο,  έψαλαν τα χριστουγεννιάτικα κάλαντα και χόρεψαν ποντιακούς χορούς παιδιά των Αστυνομικών, στο Υπουργείο Εξωτερικών.\n\nΠηγή:  ΑΠΕ-ΜΠΕ"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/%CE%A7%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CE%B1_%CE%9A%CE%AC%CE%BB%CE%B1%CE%BD%CF%84%CE%B1_%CF%83%CF%84%CE%BF_%CE%A5%CE%A0%CE%95%CE%9E_%2811516300803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/%CE%A7%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CE%B1_%CE%9A%CE%AC%CE%BB%CE%B1%CE%BD%CF%84%CE%B1_%CF%83%CF%84%CE%BF_%CE%A5%CE%A0%CE%95%CE%9E_%2811516300803%29.jpg/1280px-%CE%A7%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CE%B1_%CE%9A%CE%AC%CE%BB%CE%B1%CE%BD%CF%84%CE%B1_%CF%83%CF%84%CE%BF_%CE%A5%CE%A0%CE%95%CE%9E_%2811516300803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Υπουργείο Εξωτερικών / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%CE%A7%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CE%B1_%CE%9A%CE%AC%CE%BB%CE%B1%CE%BD%CF%84%CE%B1_%CF%83%CF%84%CE%BF_%CE%A5%CE%A0%CE%95%CE%9E_%2811516300803%29.jpg",
+    "description": "Τη Δευτέρα 23 Δεκεμβρίου, στον Αντιπρόεδρο της Κυβέρνησης και Υπουργό Εξωτερικών Ευάγγελο Βενιζέλο,  έψαλαν τα χριστουγεννιάτικα κάλαντα και χόρεψαν ποντιακούς χορούς παιδιά των Αστυνομικών, στο Υπουργείο Εξωτερικών.\n\nΠηγή:  ΑΠΕ-ΜΠΕ"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Enosi_Pontion_Pierias_Tanzgruppe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Enosi_Pontion_Pierias_Tanzgruppe.jpg/1280px-Enosi_Pontion_Pierias_Tanzgruppe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Juergen Weidner / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEnosi_Pontion_Pierias_Tanzgruppe.jpg",
+    "description": "Enosi Pontion Pierias, dance group"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Hands clasped tightly in an elevated 'W' frame against a mountain backdrop.",
+   "Close-up of rapid, rhythmic shoulder shaking perfectly timed to lyra strokes.",
+   "Aerial view of a massive concentric chain dance contracting and expanding.",
+   "Dancers dropping to one knee in unison during the Serra war dance."
+  ],
+  "costume_notes": "Dances are performed in community halls, open-air squares, stage venues, and sacred sites. Key settings include large dinners, weddings, birthday celebrations, Greek cultural festivals, and commemorative events. Annual performances take place during the August 15 dormition festivities at the Panayía Soumelá monastery in the Vermio Mountains. Specific ritual dances require specialized settings, such as the wedding Isaiah dance executed around a small table during church ceremonies, or prop-based dances like the Piçak Oyünü and Maxera, which feature dual performers miming knife play.",
+  "setting_notes": "Dance is integral to Pontian group identity, emotion, and collective memory, serving as a medium to commemorate the loss of their historical homeland in Pontos. Historically, dances like Kotsari held apotropaic significance to ward off evil spirits. The Serra war dance carries deep symbolic narrative: its three phases depict an initially joyous community, an injured fighter struggling on bended knees, and ultimate redemption. Festive traditions also include the Momogeria custom, performed during Lent and New Year celebrations.",
+  "map": {
+   "country": "Greece",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "508 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 508,
+  "counting": "count the 5/8, 7/16, 9/8, 2/4, 7/8 bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "remate",
+   "right left right",
+   "hop back",
+   "un dos",
+   "let's go",
+   "putar"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pontic_Greek_folk_dance",
+  "https://www.wikidata.org/wiki/Q120705787"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "ead036873ff1980f078be90cff8038ff8d51c225493b4b82d13ee57bad92827a",
+ "hero_checked": null
+}

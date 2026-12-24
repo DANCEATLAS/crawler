@@ -1,0 +1,137 @@
+{
+ "slug": "forro",
+ "version": 4,
+ "fingerprint": "7f5f00d18a3b38f3",
+ "asked_at": "2026-12-24T19:54:04Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Forr%C3%B3",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Forró_(gênero_musical)",
+   "kind": "encyclopedia",
+   "chars": 1148
+  },
+  {
+   "url": "http://www.redalyc.org/articulo.oa?id=115312644012",
+   "kind": "study",
+   "chars": 682,
+   "index": "doaj",
+   "title": "Caracterização do Xote e do Baião dançados no interior do Estado de São Paulo"
+  },
+  {
+   "url": "https://hal.science/hal-05506265v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Projeto de pesquisa “Mapeamento da produção cultural em uma favela da Zona Norte do Rio de Janeiro” / Research project “Mapping Cultural Production in a Favela in the North Zone of Rio de Janeiro”"
+  },
+  {
+   "url": "https://doi.org/10.33871/19805071.2020.23.2.3646",
+   "kind": "study",
+   "chars": 1669,
+   "index": "doaj",
+   "title": "Milonga e Forró: dois bailes populares"
+  },
+  {
+   "url": "https://hal.science/hal-05885269v1",
+   "kind": "study",
+   "chars": 1425,
+   "index": "hal",
+   "title": "Quand la statistique mène la danse : “heurs et malheurs” de la qualification des danses amateures adultes dans les enquêtes PCF et ENPPS"
+  },
+  {
+   "url": "https://doi.org/10.33871/2317417X.2023.19.2.8465",
+   "kind": "study",
+   "chars": 1452,
+   "index": "doaj",
+   "title": "História e perspectiva do forró no norte do Espírito Santo"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Forró encompasses a musical genre, rhythm, dance, and event that is central to the culture of Brazil's Northeastern Region.",
+   "stands_on": "https://en.wikipedia.org/wiki/Forró",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Forró dances were already documented in Pernambuco under names like forrobodó by the late 19th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Forró",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Luiz Gonzaga defined the base instrumentation of forró consisting of accordion, triangle, and zabumba.",
+   "stands_on": "https://en.wikipedia.org/wiki/Forró",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The musical meter of forró is quaternary (4/4).",
+   "stands_on": "https://pt.wikipedia.org/wiki/Forró_(gênero_musical)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Forró no Escuro, released in 1958 by Luiz Gonzaga, is considered the first recorded song explicitly identified as forró.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Forró_(gênero_musical)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The basic xote style is danced close together using a left-left-right-right pattern with no spinning.",
+   "stands_on": "https://en.wikipedia.org/wiki/Forró",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Forró received formal recognition as cultural heritage in Brazil in 2021.",
+   "stands_on": "https://en.wikipedia.org/wiki/Forró",
+   "said_too": [
+    {
+     "source": "https://doi.org/10.33871/2317417X.2023.19.2.8465",
+     "kind": "study",
+     "the_same_encyclopedia": false,
+     "quote": "O Forró Pé de Serra foi reconhecido como Patrimônio Cultural Imaterial brasileiro em 2021"
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 1,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 10,
+  "hal": 2,
+  "eric": 0
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "slug": "bullerengue",
+ "version": 4,
+ "fingerprint": "7a845d4fa8aaf5b3",
+ "asked_at": "2026-12-24T19:52:29Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Bullerengue",
+   "kind": "encyclopedia",
+   "chars": 4418
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Bullerengue",
+   "kind": "encyclopedia",
+   "chars": 7660
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Bullerengue",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://dumas.ccsd.cnrs.fr/dumas-05265582v1",
+   "kind": "study",
+   "chars": 942,
+   "index": "hal",
+   "title": "Música, oralidad y comunicación no verbal : huellas de africanía en la estructura narrativa de <i>Changó, el gran putas</i> / Music, orality and non-verbal communication : traces of Africanity in the "
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Bullerengue is a musical genre and dance from the Caribbean region of Colombia and Panama.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bullerengue",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Bullerengue",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El bullerengue o bullarengue es un género musical y una danza de la Región Caribe de Colombia​y de la provincia de Darién, Panamá.​"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition is primarily preserved by elderly women in Maroon communities.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bullerengue",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Colombia, the dance was historically performed exclusively by women as a puberty rite.",
+   "stands_on": "https://es.wikipedia.org/wiki/Bullerengue",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Panamanian variant is a sensual partner dance where the man tries to kiss the woman.",
+   "stands_on": "https://es.wikipedia.org/wiki/Bullerengue",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The ensemble consists of the tambor alegre and the tambor llamador.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Bullerengue",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Bullerengue",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La música incluye un tambor hembra o tambor alegre acompañado de un tambor macho o llamador que lleva el ritmo"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Cultural Space of San Basilio de Palenque was recognized by UNESCO in 2005.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Bullerengue",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 2,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Bullerengue",
+   "quote": "Le Bullerengue est un genre musical et de danse à forte composante scénographique de la côte caribéenne de la Colombie",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Bullerengue",
+   "quote": "Cette pratique se caractérise par être une danse chantée qui'est exclusivement exécutée que par des femmes.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 1,
+  "eric": 0
+ }
+}

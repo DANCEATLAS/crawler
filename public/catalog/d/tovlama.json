@@ -235,7 +235,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 7,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -245,18 +245,6 @@
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "mistakes",
@@ -270,8 +258,69 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "arms": "performance",
+   "formation": "performance",
+   "sound": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "iebWaQMkO84",
+   "url": "https://www.youtube.com/watch?v=iebWaQMkO84",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "outdoor evening event on a wooden deck with tables and chairs",
+    "dancers": "mixed group of men and women, dancing in a group",
+    "formation_and_space": "informal group, dancers move freely in the space",
+    "posture": "upright torso, relaxed knees, weight shifts between feet",
+    "footwork": "small, rhythmic steps, often shifting weight from side to side, cannot see details due to camera movement",
+    "arms_and_hands": "arms are held up, often bent at the elbows, hands move in rhythmic gestures, sometimes snapping fingers or holding a handkerchief",
+    "hips_and_torso": "subtle hip movements and torso swaying",
+    "partnering": "no formal partnering, though dancers interact and move around each other",
+    "levels_jumps_turns": "mostly upright, some small turns and spins",
+    "costume_and_props": "formal evening wear, some women in dresses, some men in suits, one man holds a drum",
+    "cannot_infer": "footwork details are obscured by camera movement and low resolution",
+    "music_heard": {
+     "instruments": [
+      "drum",
+      "synthesizer"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "dancers move with arms held up and bent at elbows, swaying torso and shifting weight"
+     },
+     {
+      "start_s": 20,
+      "end_s": 25,
+      "what": "dancer holds hair with one hand while moving arms rhythmically"
+     },
+     {
+      "start_s": 44,
+      "end_s": 47,
+      "what": "dancer raises both arms high above head while turning"
+     },
+     {
+      "start_s": 130,
+      "end_s": 135,
+      "what": "dancer interacts with a drummer, moving rhythmically to the beat"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -281,6 +330,6 @@
   "polished": false,
   "file": "episodes/tovlama.json"
  },
- "fingerprint": "d89387a63bb3224d",
- "updated": "2026-12-22"
+ "fingerprint": "bc59f68bf844b964",
+ "updated": "2026-12-24"
 }

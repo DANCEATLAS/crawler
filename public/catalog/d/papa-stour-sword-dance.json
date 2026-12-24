@@ -221,28 +221,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 7,
+  "have": 11,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
    },
    {
     "key": "lesson_plan",
@@ -256,8 +240,58 @@
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "oZsMjY4xo_0",
+   "url": "https://www.youtube.com/watch?v=oZsMjY4xo_0",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "outdoor public space, likely a festival or fair, with a chain-link fence in the background",
+    "dancers": "6 women",
+    "formation_and_space": "circle, moving clockwise and counter-clockwise",
+    "posture": "upright torso, knees slightly bent, weight on the balls of the feet",
+    "footwork": "rhythmic stepping, often a skip or hop on the beat; exact footwork is difficult to see due to low resolution",
+    "arms_and_hands": "each dancer holds one end of a long, thin wooden sword, forming a continuous circle of swords; arms are raised, lowered, and crossed to create patterns",
+    "hips_and_torso": "minimal movement, torso remains relatively stable",
+    "partnering": "dancers are connected by the swords they hold, creating a linked circle",
+    "levels_jumps_turns": "dancers occasionally duck under the swords, creating a change in level; no high jumps or complex turns",
+    "costume_and_props": "white trousers, black vests with red trim; each dancer holds a long, thin wooden sword",
+    "cannot_infer": "low resolution makes it difficult to see the exact footwork and weight transfer",
+    "music_heard": {
+     "instruments": [
+      "accordion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 143,
+      "end_s": 150,
+      "what": "dancers move in a circle, passing under the swords held by others"
+     },
+     {
+      "start_s": 198,
+      "end_s": 205,
+      "what": "dancers raise the swords above their heads, forming a canopy"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -267,6 +301,6 @@
   "polished": false,
   "file": "episodes/papa-stour-sword-dance.json"
  },
- "fingerprint": "692ea657276d975b",
- "updated": "2026-12-22"
+ "fingerprint": "87924ba167aa8d91",
+ "updated": "2026-12-24"
 }

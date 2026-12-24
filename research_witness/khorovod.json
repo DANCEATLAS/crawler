@@ -1,0 +1,144 @@
+{
+ "slug": "khorovod",
+ "version": 4,
+ "fingerprint": "dcdef3b930e34550",
+ "asked_at": "2026-12-24T19:41:59Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Khorovod",
+   "kind": "encyclopedia",
+   "chars": 804
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Jorovod",
+   "kind": "encyclopedia",
+   "chars": 854
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Khorovod",
+   "kind": "encyclopedia",
+   "chars": 782
+  },
+  {
+   "url": "https://archive.org/details/BSG_8YSUP2001",
+   "kind": "book",
+   "chars": 4302
+  },
+  {
+   "url": "https://doi.org/DOI:10.31577/EtnoRozpra.2024.31.2.05",
+   "kind": "study",
+   "chars": 1614,
+   "index": "doaj",
+   "title": "K problematike vývinu a súčasného stavu svadobného chorovodu v obci Vlachovo"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The khorovod is a Slavic folk dance combining circle dance and chorus singing.",
+   "stands_on": "https://en.wikipedia.org/wiki/Khorovod",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Participants hold hands or the little finger while dancing in a circle.",
+   "stands_on": "https://en.wikipedia.org/wiki/Khorovod",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance originated as a pagan ceremony for the god Yarilo.",
+   "stands_on": "https://es.wikipedia.org/wiki/Jorovod",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involves large groups of girls moving right to left in the direction of the sun.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Khorovod",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the Tula government, the dance begins at sunset on a hill with a prayer and a red egg.",
+   "stands_on": "https://archive.org/details/BSG_8YSUP2001",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was performed at the Russian court starting in the 19th century.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Khorovod",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The term khorovod is derived from Slavic words for 'solar circle' and 'to lead'.",
+   "stands_on": "https://es.wikipedia.org/wiki/Jorovod",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Khorovod",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "The term khorovod likely descends from the Greek Choreia (Ancient Greek: χορεία); Rus' culture was heavily influenced by Greek culture."
+    }
+   ]
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 0,
+  "otherwise": 1,
+  "part": 2,
+  "no": 2,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Jorovod",
+   "quote": "Arte que combina la danza circular y un coro cantando, similar a los bailes de Corea o de la Antigua Grecia.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://archive.org/details/BSG_8YSUP2001",
+   "quote": "Arrivées au lieu marqué, elles forment un cercle, se tenant par la main, et commencent à danser.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Khorovod",
+   "quote": "Le khorovod (ou khorovode, pluriel : khorovodi) est une danse traditionnelle et populaire russe liée au printemps.",
+   "why": "no"
+  },
+  {
+   "statement": 3,
+   "source": "https://archive.org/details/BSG_8YSUP2001",
+   "quote": "Si le village est grand, il s’organise un second Khorovod à l’autre extrémité de la rue et les deux troupes joyeuses se meuvent l’une vers l’autre en évolutions diverses, puis finissent par se mêler.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

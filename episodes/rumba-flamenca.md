@@ -1,6 +1,6 @@
 # rumba flamenca — episode pack
 
-*Status: draft · built 2026-12-23 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-24 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed reference footage; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out
 

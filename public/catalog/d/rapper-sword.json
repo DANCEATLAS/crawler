@@ -293,23 +293,188 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "_wuKtnlD580",
+   "url": "https://www.youtube.com/watch?v=_wuKtnlD580",
+   "title": "Rapper Sword Dance Class at the Folk School",
+   "channel": "John C. Campbell Folk School",
+   "analysed_on": "2026-12-24",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "breakdown",
+     "note": "The teacher leads the group through the steps by calling out instructions and counts while they perform."
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "breakdown",
+     "note": "The teacher explains the next figure, a figure eight, and guides the group through it."
+    },
+    {
+     "t": "1:38",
+     "seconds": 98,
+     "segment": "breakdown",
+     "note": "The teacher instructs the group to perform the figure again, emphasizing the need for precision."
+    },
+    {
+     "t": "2:03",
+     "seconds": 123,
+     "segment": "breakdown",
+     "note": "The teacher guides the group through the steps again, providing feedback and encouragement."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Figure Eight",
+     "counts": "5-6-7-8",
+     "description": "A figure where the dancers weave in and out of the chain."
+    }
+   ],
+   "cues": [
+    "Keep it nice and smooth",
+    "Keep the set tight",
+    "Keep it square"
+   ],
+   "images": [
+    "Keep it nice and smooth",
+    "Keep the set tight",
+    "Keep it square"
+   ],
+   "common_mistakes": [
+    "The dancers are not keeping the set tight enough.",
+    "The dancers are not keeping the set square."
+   ],
+   "safety": [
+    "The teacher emphasizes the need for precision to avoid injury."
+   ],
+   "teacher_style": "The teacher leads the group through the steps by calling out instructions and counts while they perform. He provides immediate feedback and encouragement to the dancers as they practice the movements.",
+   "distinctive_method": "The teacher uses a combination of verbal cues and immediate feedback to guide the dancers through the steps.",
+   "what_works": [
+    "The teacher's clear instructions and immediate feedback help the dancers learn the steps."
+   ],
+   "what_hinders": [
+    "The fast pace of the dance can be challenging for beginners."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher is standing in front of the group, calling out instructions and counts while they perform the dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 45,
+     "end_s": 55,
+     "topic": "teaching",
+     "observation": "The teacher is explaining the next figure, a figure eight, and guiding the group through it.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 138,
+     "end_s": 148,
+     "topic": "teaching",
+     "observation": "The teacher is instructing the group to perform the figure again, emphasizing the need for precision.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 203,
+     "end_s": 213,
+     "topic": "teaching",
+     "observation": "The teacher is guiding the group through the steps again, providing feedback and encouragement.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "nTDhfy8Frgs",
+   "url": "https://www.youtube.com/watch?v=nTDhfy8Frgs",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "outdoor public street performance at a folk festival, with onlookers gathered around",
+    "dancers": "group of five dancers, mixed men and women",
+    "formation_and_space": "circle formation and moving lines, travelling in a ring and facing inwards or outwards",
+    "posture": "upright torso, knees flexing on steps and jumps",
+    "footwork": "springy stepping and hopping on the beat, exact footwork obscured by dark shoes and speed",
+    "arms_and_hands": "holding short rigid sword-like props linked between dancers in a chain",
+    "hips_and_torso": "minimal hip movement, torso upright with upper body bending forward during specific figures",
+    "partnering": "linked via held swords in a closed ring",
+    "levels_jumps_turns": "frequent small jumps, stepping turns, and kneeling figures",
+    "costume_and_props": "white long-sleeved shirts, black trousers or shorts, yellow waist sashes, red socks, black shoes, and short rigid swords held in each hand",
+    "cannot_infer": "exact footwork details due to camera angles and low resolution",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "fiddle"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 27,
+      "end_s": 45,
+      "what": "dancers circle holding linked swords overhead and stepping in rhythm"
+     },
+     {
+      "start_s": 116,
+      "end_s": 123,
+      "what": "dancers form a line, kneeling and jumping over or under the linked swords"
+     },
+     {
+      "start_s": 131,
+      "end_s": 137,
+      "what": "dancers in a circle drop into a crouch while holding the locked sword structure"
+     },
+     {
+      "start_s": 207,
+      "end_s": 221,
+      "what": "tight circle weaving with fast stepping and sword linkage overhead"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -319,6 +484,6 @@
   "polished": false,
   "file": "episodes/rapper-sword.json"
  },
- "fingerprint": "37a9fd747f242198",
- "updated": "2026-12-23"
+ "fingerprint": "6d8ccb91858cc768",
+ "updated": "2026-12-24"
 }

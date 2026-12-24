@@ -1,13 +1,65 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Bodily gestures and stylized hand and arm movements used in Khon language to convey dialogue and emotion",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Combat scenes, processional encounters, and staged dramatic confrontation between opposing mythic factions",
+      "hips_and_torso": "Controlled torso isolations and contortions working as part of the silent narrative gesture language",
+      "levels_and_jumps": "High jumps, acrobatic leaps, and back flips executed especially by monkey roles",
+      "partnering": "Martial sparring and dramatic duels between heroes, monkeys, and demons",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Acrobatic back flips performed by monkey warriors to exhibit supernatural agility and realism.",
+          "name": "Vanara back flip"
+        },
+        {
+          "description": "A formalized head turn and shake in Khon sign language signifying clear rejection or refusal.",
+          "name": "Head-shake refusal"
+        }
+      ],
+      "tempo_feel": "Energetic combat motions contrasted with measured, stylized theatrical posturing",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "klong khon",
+        "piphat ensemble"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "dramatic",
+        "martial",
+        "ceremonial",
+        "epic"
+      ],
+      "musical_form": "Episodic dramatic accompaniment following stage combat and narrative poetry",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A dynamic interplay of tuned percussion and wind instruments from the piphat ensemble driven by the deep accents of the klong khon barrel drum, punctuated by dramatic verse recitations and choral responses from the side of the stage.",
+      "tempo_bpm": "",
+      "vocal_style": "Narrated verse and recitations delivered by an offstage side chorus and solo narrators"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Stage theatrical combats and ensemble group processions portraying Ramakien battle episodes",
+      "level_notes": "Rigorous training starts in early childhood to develop extreme flexibility for acrobatic monkey movements and precise stylized body isolations.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "3cdfa2fa839345116f05a5ef53a50d0d9f9f6b10d0b2306f35b5ec3e0db0b12f",
+  "fingerprint": "a31315873004ce6ca3c709893fe9b95ea68ed93b562619dbc8b997535039ec30",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +67,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the standard counts, meters, and rhythmic cues utilized by the piphat ensemble to cue specific combat sequences between monkeys and demons? Evidence needed: Consult ethnomusicological notations of piphat accompaniment for Khon battle scenes (e.g., Department of Fine Arts publications)."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +86,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the precise footwork patterns and foundational stances (such as knee bends and stepping drills) taught to beginners in each of the four roles (hero, heroine, monkey, demon)? Evidence needed: Review technical curriculum guides or pedagogical video archives from Thailand's Bunditpatanasilpa Institute or Fine Arts Department."
     ]
   },
   "id": "atlas:khon",
@@ -45,7 +98,26 @@
   ],
   "music_options": [],
   "name": "Khon",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "dde3543589e2adfc",
+      "next_evidence": "Review technical curriculum guides or pedagogical video archives from Thailand's Bunditpatanasilpa Institute or Fine Arts Department.",
+      "question": "What are the precise footwork patterns and foundational stances (such as knee bends and stepping drills) taught to beginners in each of the four roles (hero, heroine, monkey, demon)?",
+      "source": "https://en.wikipedia.org/wiki/Khon",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork is completely unrecorded in the available text sources, preventing the derivation of beginner lessons or adapted movement ladders."
+    },
+    {
+      "domain": "research",
+      "id": "217abe7ccab2435d",
+      "next_evidence": "Consult ethnomusicological notations of piphat accompaniment for Khon battle scenes (e.g., Department of Fine Arts publications).",
+      "question": "What are the standard counts, meters, and rhythmic cues utilized by the piphat ensemble to cue specific combat sequences between monkeys and demons?",
+      "source": "https://de.wikipedia.org/wiki/Khon",
+      "status": "candidate_unreviewed",
+      "why_needed": "Musical meter and tempo in BPM are not described in the sources, leaving interaction mechanics without timed accompaniment parameters."
+    }
+  ],
   "research_file": "research_results/khon.json",
   "runtime_active": false,
   "scope": {
@@ -58,7 +130,11 @@
   "slug": "khon",
   "sources": [
     "https://en.wikipedia.org/wiki/Khon",
-    "Source: Khon on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Khon"
+    "https://www.wikidata.org/wiki/Q915953",
+    "https://es.wikipedia.org/wiki/Khon",
+    "https://fr.wikipedia.org/wiki/Khon",
+    "https://de.wikipedia.org/wiki/Khon",
+    "https://archive.org/details/ERIC_EJ1135105"
   ],
   "state": "researching",
   "video_evidence": []

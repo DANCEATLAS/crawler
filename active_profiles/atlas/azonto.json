@@ -1,13 +1,128 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex acrobatic moves",
+          "Over-straining knee joints during low drops"
+        ],
+        "counts": "Simple 1-2-3-4 counting structure matching major steps.",
+        "duration_minutes": "15",
+        "game_version": "'Mime the Chore' freeze game where children perform an Azonto chore gesture until the music stops."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid ball-of-foot twisting",
+          "Deep knee bends",
+          "Acrobatic jumps"
+        ],
+        "counts": "4-count rhythm for hand movements and step taps.",
+        "seated_version": "Perform hand mimes (driving, washing, ironing) and facial expressions while seated, tapping feet on the floor to the beat.",
+        "standing_version": "Perform hand gestures and gentle torso tilts with feet stationary or taking small step-touches without sharp pivots.",
+        "tempo_and_range": "Reduce tempo to moderate pace; restrict arm sweeps to comfortable chest height."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Ball-of-foot pivot mechanic while maintaining grounded stance.",
+          "source": "https://en.wikipedia.org/wiki/Azonto"
+        },
+        {
+          "description": "Flowing circular hand movement execution from head to waist levels.",
+          "source": "https://en.wikipedia.org/wiki/Azonto"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Solo freestyle, pair dance battles, or group choreographies.",
+          "source": "https://en.wikipedia.org/wiki/Azonto"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Flowing circular hand motions pointing downward, shifting in level from head to waist.",
+      "difficulty": "intermediate",
+      "footwork": "One foot planted firmly while the other pivots and twists on its ball.",
+      "formation_and_space": "Freestyle street circles, stages, video sets, or face-to-face battle setups.",
+      "hips_and_torso": "Active hip movements and knee bends coordinated with upper-body miming.",
+      "levels_and_jumps": "Level changes ranging from high head-level gestures down to waist and low knee bends; includes advanced acrobatic jumps.",
+      "partnering": "Solo performance facing an audience or interactive face-to-face battle dynamic with an opponent.",
+      "posture": "Slouched shoulders, knees bent, head tilted to one side with expressive smirk.",
+      "signature_moves": [
+        {
+          "description": "Miming the back-and-forth pressing of clothes while pivoting on one foot.",
+          "name": "Ironing"
+        },
+        {
+          "description": "Steering an imaginary wheel while dropping levels with knee bends.",
+          "name": "Driving"
+        },
+        {
+          "description": "Scrubbing hands together in circular motions downward toward the waist.",
+          "name": "Washing"
+        }
+      ],
+      "tempo_feel": "Bouncy, fast-paced, highly rhythmic and agile.",
+      "what_to_avoid": "Stiff non-expressive face, rigid posture without knee flex, or omitting the ball-of-foot pivot."
+    },
+    "music_profile": {
+      "instruments": [
+        "Electronic synthesizers",
+        "Drum machine percussion",
+        "Bass synth",
+        "Vocal hooks"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "energetic",
+        "playful",
+        "humorous",
+        "uptempo",
+        "expressive"
+      ],
+      "musical_form": "Verse-chorus structure driven by repetitive dance-centric instrumental hooks.",
+      "reference_recordings": [
+        {
+          "artist": "Sarkodie feat. E.L. (prod. by NshonnaMusick)",
+          "title": "U Go Kill Me"
+        },
+        {
+          "artist": "Guru",
+          "title": "Lapaz Toyota"
+        },
+        {
+          "artist": "Sister Deborah",
+          "title": "Uncle Obama"
+        },
+        {
+          "artist": "Wizkid",
+          "title": "Azonto"
+        }
+      ],
+      "rhythm_pattern": "Fast-paced uptempo electronic beat with syncopated West African percussion syncopations.",
+      "sound_description": "Fast electronic urban dance production blending punchy drum machine beats, driving bass synth lines, syncopated Ghanaian percussion textures, and energetic vocal raps.",
+      "tempo_bpm": "120",
+      "vocal_style": "Rapped and sung vocals in Twi, Ga, Pidgin, and English, featuring humorous hooks and rhythmic phrasing."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Plant one foot firmly while keeping the opposite foot on the ball to pivot and twist the leg.",
+        "Slouch the shoulders slightly, tilt the head to one side, and hold a flirtatious or defiant expression.",
+        "Bend the knees and engage the hips in sync with the musical beat.",
+        "Execute flowing circular motions with both hands, tracing space from head level down to the waist.",
+        "Incorporate mimetic gestures such as driving, washing, or ironing while maintaining foot pivots."
+      ],
+      "formation": "Solo, paired battles, or group freestyle circles.",
+      "level_notes": "Beginners focus on the foot pivot, slouched posture, and simple hand mimes before advancing to acrobatic variations and rapid facial changes.",
+      "rhythm": "Fast-paced urban electronic uptempo beat (typically 4/4 meter)."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "aa827713d67119a99badf8bc37267c7a566cc639c653b15f737fe1c2742ab0c7",
+  "fingerprint": "064c739d1766b358c62f3fe93453d7e309e78e7443909263aeb463b4b8a1216b",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +130,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -57,7 +169,8 @@
   "slug": "azonto",
   "sources": [
     "https://en.wikipedia.org/wiki/Azonto",
-    "https://www.redbull.com/int-en/a-history-of-afropop-dance-crazes"
+    "https://www.wikidata.org/wiki/Q4832826",
+    "https://fr.wikipedia.org/wiki/Azonto"
   ],
   "state": "researching",
   "video_evidence": [

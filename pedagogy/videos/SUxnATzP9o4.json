@@ -211,5 +211,88 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-24T18:49:11Z",
+  "window": {
+   "start_s": 2,
+   "end_s": 482,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:39",
+      "name": "Basic Eskista shoulder movement",
+      "counts": "",
+      "feet": "feet remain planted, weight evenly distributed",
+      "body": "shoulders move up and down, alternating forward and backward motion, hands on hips"
+     },
+     {
+      "t": "0:56",
+      "name": "Shoulder movement with knee bend",
+      "counts": "",
+      "feet": "knees bend as weight shifts slightly forward and back",
+      "body": "shoulders continue up and down movement with a forward bending motion of the knees"
+     },
+     {
+      "t": "2:19",
+      "name": "Side-to-side shoulder movement",
+      "counts": "",
+      "feet": "feet remain in place, weight shifting slightly from side to side",
+      "body": "shoulders move up and down while the upper body shifts from side to side"
+     },
+     {
+      "t": "3:03",
+      "name": "Subtle shoulder and neck variation",
+      "counts": "",
+      "feet": "feet remain stationary on the ground",
+      "body": "shoulders move subtly up and down without excessive neck movement, side to side weight shift"
+     }
+    ],
+    "pattern": "The basic eskista pattern involves coordinating shoulder isolations and chest/upper body rhythms with continuous knee bounces and hip placement.",
+    "cannot_tell": "feet are mostly out of frame during the tutorial demonstrations.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:52",
+      "name": "Knee bend",
+      "counts": "",
+      "feet": "Bend knees",
+      "body": "Move shoulders up and down while bending knees"
+     },
+     {
+      "t": "1:06",
+      "name": "Shoulder back",
+      "counts": "",
+      "feet": "Bend knees",
+      "body": "Move shoulders back while bending knees"
+     },
+     {
+      "t": "4:13",
+      "name": "Double shoulder movement",
+      "counts": "",
+      "feet": "Bend knees",
+      "body": "Move shoulders up and down twice while bending knees"
+     }
+    ],
+    "pattern": "The basic pattern is a combination of shoulder movements and knee bends, which can be performed while standing still or moving side-to-side.",
+    "cannot_tell": "The speed of the movements is not specified, and the teacher does not count the steps aloud.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
  }
 }

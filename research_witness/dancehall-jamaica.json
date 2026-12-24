@@ -1,0 +1,190 @@
+{
+ "slug": "dancehall-jamaica",
+ "version": 4,
+ "fingerprint": "e1bd9b20bde53a01",
+ "asked_at": "2026-12-24T19:53:52Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Dancehall",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Dancehall",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Dancehall",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Dancehall",
+   "kind": "encyclopedia",
+   "chars": 4709
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Dancehall",
+   "kind": "encyclopedia",
+   "chars": 7187
+  },
+  {
+   "url": "https://doi.org/10.3390/rel17050598",
+   "kind": "study",
+   "chars": 1926,
+   "index": "doaj",
+   "title": "Protest, Resistance, and Identity Politics in Jamaican Dancehall Gospel: The Emergent Years"
+  },
+  {
+   "url": "https://univ-rennes2.hal.science/hal-02395813v1",
+   "kind": "study",
+   "chars": 2279,
+   "index": "hal",
+   "title": "Vybz Kartel, un révolutionnaire conservateur ? Mutations contemporaines de la figure de l’intellectuel organique dans l’Atlantique noir / Vybz Kartel, a Conservative Revolutionary? Contemporary Mutati"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1121777",
+   "kind": "study",
+   "chars": 1043,
+   "index": "eric",
+   "title": "Visualizing Caribbean Performance (Jamaican Dancehall and Trinidadian Carnival) as Praxis: An Autohistoria of Kiki's Journey"
+  },
+  {
+   "url": "https://doi.org/10.3390/humans6010008",
+   "kind": "study",
+   "chars": 1452,
+   "index": "doaj",
+   "title": "Pedagogies of the Vulgar: Lessons in Caribbean Music"
+  },
+  {
+   "url": "https://hal.science/hal-04850096v1",
+   "kind": "study",
+   "chars": 1257,
+   "index": "hal",
+   "title": "Dancehall Interview with dancer, Diane Eliot of Guadeloupe in 2021"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Dancehall is a genre of Jamaican popular music that originated in the late 1970s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dancehall",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Dancehall",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le dancehall (abréviation de l'anglais dance hall music, « musique de salle de bal ») est une musique populaire jamaïcaine apparue en Jamaïque à la fin des années 1970, en tant que variante du reggae."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The term 'Dancehall' originally referred to the physical venues where DJs and later toasters performed for audiences using sound systems.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dancehall",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 1985 hit '(Under Me) Sleng Teng' by Wayne Smith is credited as being the first digital rhythm in reggae.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dancehall",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancehall is also a very popular dance in Jamaica, developed in the downtown ghettos.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Dancehall",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Gerald Levy, known as Mr. Bogle, was the first dancer to popularize Dancehall.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Dancehall",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancehall dance is categorized into three eras: Old School, Middle School, and New School.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Dancehall",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Dancehall",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "In der internationalen Unterrichtspraxis wird diese häufig ohne einheitlich festgelegte Zeitgrenzen in die Kategorien Old School (1980er- und 1990er-Jahre, unter anderem geprägt durch Bogle), Middle School (Übergangsphase der frühen 2000er-Jahre) und New School (jüngere, fortlaufend neu entstehende Bewegungen) untertei"
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 10,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 10,
+  "same": 2,
+  "otherwise": 0,
+  "part": 5,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Dancehall",
+   "quote": "El dancehall es un género tradicional de música popular jamaicana que se originó a mediados de la década de los años setenta.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Dancehall",
+   "quote": "El dancehall debe su nombre a los dance halls (en castellano, \"sala de baile\") habituales en Jamaica, donde la música popular jamaiquina era reproducida por los sound systems locales.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Dancehall",
+   "quote": "Le nom de dancehall s'inspire des dance halls (« salle de danse » ou « salle de bal ») où des sound systems locaux jouent des chansons jamaïcaines.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Dancehall",
+   "quote": "El hit \"(Under Me) Sleng Teng\" publicado en 1985 por King Jammy, de Wayne Smith, con un riddim totalmente digital, provocó una revolución en el dancehall reggae.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Dancehall",
+   "quote": "It both refers to the music and an associated dance style.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Dancehall",
+   "quote": "In der internationalen Unterrichtspraxis wird diese häufig ohne einheitlich festgelegte Zeitgrenzen in die Kategorien Old School (1980er- und 1990er-Jahre, unter anderem geprägt durch Bogle), Middle School (Übergangsphase der frühen 2000er-",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 8,
+  "hal": 4,
+  "eric": 1
+ }
+}

@@ -1,13 +1,74 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Solo masked dancer supported by an animating male dance partner, an ensemble of roughly ten musicians (flutes and drums), and singers, performing for village audiences during celebrations or funerals.",
+          "source": "https://de.wikipedia.org/wiki/Zaouli"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Dancer holds tassels or pom-poms in hands",
+      "difficulty": "advanced",
+      "footwork": "Extremely fast, dextrous leg and foot movements reaching over 200 steps per minute",
+      "formation_and_space": "Solo masked dancer in an open performance field animated by a secondary male dancer and surrounded by musicians",
+      "hips_and_torso": "Upper body appears immobile or glides slowly horizontally",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Solo performance supported by an animating male partner on the sidelines",
+      "posture": "Upper body remains still or shifts slowly horizontally while upper torso is covered by hanging fabric",
+      "signature_moves": [],
+      "tempo_feel": "Hyper-fast and continuous leg dexterity",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "flutes",
+        "drums",
+        "percussion instruments"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "jovial",
+        "energetic",
+        "fast",
+        "enchanting"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Driven by an ensemble of approximately ten musicians playing flutes, percussion instruments, and drums alongside singing. The rhythm accelerates to support extreme footwork speeds exceeding 200 steps per minute.",
+      "tempo_bpm": "200+ steps per minute",
+      "vocal_style": "song provided by band and singers"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Solo dancer in a central space supported by a music ensemble and an animating male dance partner",
+      "level_notes": "Requires extreme foot agility, leg speed, and upper-body isolation",
+      "rhythm": "Fast-paced Zaouli rhythm played by flutes and percussion"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ba93cdf93cf0a3ae2d1f7f5b21a062d7a950dca3f688a626df2bfb06ff9a4fca",
+  "fingerprint": "ada1e76c26d19b58a048ba5fad9b16413773ed147cc55e74fb77b76dae9022b4",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +76,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +94,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific micro-movements and ankle mechanics constitute the footwork of Zaouli at speeds over 200 steps per minute? Evidence needed: High-speed multi-angle video motion analysis of authentic Guro Zaouli dancers."
     ]
   },
   "id": "atlas:zaouli",
@@ -45,8 +106,18 @@
   ],
   "music_options": [],
   "name": "Zaouli",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "8c03c2f9556d3f77",
+      "next_evidence": "High-speed multi-angle video motion analysis of authentic Guro Zaouli dancers.",
+      "question": "What specific micro-movements and ankle mechanics constitute the footwork of Zaouli at speeds over 200 steps per minute?",
+      "source": "https://fr.wikipedia.org/wiki/Zaouli",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources describe the extreme foot speed and upper-body isolation but do not detail individual step names, weight shifts, or precise foot placements needed for interactive teaching."
+    }
+  ],
+  "research_file": "research_results/zaouli.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +128,13 @@
   },
   "slug": "zaouli",
   "sources": [
-    "https://ich.unesco.org/en/RL/zaouli-popular-music-and-dance-of-the-guro-communities-in-cote-d-ivoire-01255",
-    "https://en.wikipedia.org/wiki/Zaouli"
+    "https://en.wikipedia.org/wiki/Zaouli",
+    "https://www.wikidata.org/wiki/Q3574796",
+    "https://fr.wikipedia.org/wiki/Zaouli",
+    "https://es.wikipedia.org/wiki/Zaouli",
+    "https://de.wikipedia.org/wiki/Zaouli",
+    "https://it.wikipedia.org/wiki/Zaouli",
+    "https://ich.unesco.org/en/RL/01255"
   ],
   "state": "researching",
   "video_evidence": []

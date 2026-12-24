@@ -2,27 +2,39 @@
  "contract": "da_crossref_v1",
  "what_this_is": "For each dance, statements compared across witnesses that do not depend on each other, by rule. counted: how teachers of different channels count the dance aloud (what they say, not the meter). said: what its profile states in words, each statement with the sources of another kind that state the same and those that state it otherwise, as two models read them (pipeline/witness.py); the encyclopedia in another language is counted on its own and holds nothing. tempo: how fast its music is, by the dance's research and by the measured tempo of recordings offered for it. held is true when at least two witnesses agree and outnumber those who say otherwise; say_otherwise names the dissent. One witness is not a conclusion.",
  "counts": {
-  "dances_whose_teachers_count_aloud": 500,
-  "counted_and_held_by_two_teachers": 135,
-  "counted_by_one_teacher_waiting_for_a_second": 330,
+  "dances_whose_teachers_count_aloud": 506,
+  "counted_and_held_by_two_teachers": 136,
+  "counted_by_one_teacher_waiting_for_a_second": 335,
   "counted_and_the_teachers_do_not_agree": 35,
   "counted_held_with_a_teacher_who_says_otherwise": 14,
-  "dances_with_a_tempo_from_the_research_or_a_measure": 322,
+  "dances_with_a_tempo_from_the_research_or_a_measure": 332,
   "tempo_held_by_two_witnesses": 26,
-  "tempo_with_one_witness_waiting_for_a_second": 276,
+  "tempo_with_one_witness_waiting_for_a_second": 286,
   "tempo_where_the_measure_says_otherwise": 20,
-  "tempo_where_the_research_span_is_too_wide_to_test": 33,
-  "statements_the_profiles_make_in_words": 10374,
-  "statements_held_by_a_second_source_of_another_kind": 88,
-  "statements_another_kind_of_source_says_in_the_same_words": 14,
-  "statements_the_same_encyclopedia_says_too_in_another_language": 337,
-  "statements_a_source_says_otherwise": 63,
-  "statements_on_one_source": 9935,
-  "dances_read_for_a_second_witness": 318,
-  "dances_waiting_to_be_read_for_one": 706,
-  "dances_researched_from_one_text": 528
+  "tempo_where_the_research_span_is_too_wide_to_test": 35,
+  "statements_the_profiles_make_in_words": 10717,
+  "statements_held_by_a_second_source_of_another_kind": 99,
+  "statements_another_kind_of_source_says_in_the_same_words": 15,
+  "statements_the_same_encyclopedia_says_too_in_another_language": 402,
+  "statements_a_source_says_otherwise": 72,
+  "statements_on_one_source": 10201,
+  "dances_read_for_a_second_witness": 364,
+  "dances_waiting_to_be_read_for_one": 702,
+  "dances_researched_from_one_text": 534
  },
  "dances": {
+  "aati-kalenja": {
+   "said": {
+    "statements": 8,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 8,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "name": "Aati Kalenja"
+  },
   "abakua": {
    "said": {
     "statements": 6,
@@ -59,15 +71,114 @@
    },
    "name": "Abbots Bromley Horn Dance"
   },
+  "acharuli": {
+   "said": {
+    "statements": 7,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 7,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "name": "Acharuli"
+  },
   "acro-dance": {
    "said": {
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 5,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 1,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "Acro dance is a style of dance that combines classical dance technique with acrobatic elements.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Danza_acrobática",
+        "kind": "encyclopedia",
+        "quote": "La danza acrobática es un estilo de baile que combina la técnica de la danza clásica con elementos acrobáticos."
+       },
+       {
+        "source": "https://pt.wikipedia.org/wiki/Dança_acrobática",
+        "kind": "encyclopedia",
+        "quote": "A dança acrobática (ou simplesmente acro) é um estilo de dança que combina a técnica da dança clássica com elementos acrobáticos."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Sherman Coates (1872–1912), who performed with the Watermelon Trust from 1900 to 1914, was recalled by fellow dancers as the first acrobatic dancer they had ever seen.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Dança_acrobática",
+        "kind": "encyclopedia",
+        "quote": "Sherman Coates (1872–1912), que se apresentava com o grupo Watermelon Trust entre 1900 e 1914, foi lembrado por colegas como o primeiro dançarino acrobático que haviam visto."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Acro dancers seldom dance barefoot, instead depending on footwear such as acro shoes or foot thongs to provide the necessary traction and cushioning.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Dança_acrobática",
+        "kind": "encyclopedia",
+        "quote": "os dançarinos acrobáticos raramente dançam descalços. Em vez disso, usam calçados específicos, como sapatos acrobáticos ou foot thongs, para obter a tração e o amortecimento necessários."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Strength, flexibility and balance are also major pillars of Acro Dance, and postures often inspired by those of contortion are used throughout Acro Dance along side agility (tricks) and dance technique.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Dança_acrobática",
+        "kind": "encyclopedia",
+        "quote": "Segundo BethanyRose Boutwell, professora de dança acrobática em Salt Lake City desde 2012, \"força, flexibilidade e equilíbrio são pilares fundamentais da dança acrobática, e posturas frequentemente inspiradas na contorção são utilizadas ao "
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Acro dance is a popular dance style in amateur competitive dance as well as in professional dance theater and in contemporary circus productions such as those by Cirque du Soleil.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Danza_acrobática",
+        "kind": "encyclopedia",
+        "quote": "Se trata de un estilo de baile popular en la danza competitiva, así como en el teatro de la danza profesional y en las producciones de circo contemporáneo como los de Cirque du Soleil."
+       },
+       {
+        "source": "https://pt.wikipedia.org/wiki/Dança_acrobática",
+        "kind": "encyclopedia",
+        "quote": "É um estilo popular tanto em competições amadoras de dança competitiva quanto em produções profissionais de teatro e no circo contemporâneo, como nas apresentações do Cirque du Soleil."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -306,6 +417,18 @@
     "say_otherwise": []
    },
    "name": "Afro fusion"
+  },
+  "agbadza": {
+   "said": {
+    "statements": 6,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 6,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "name": "Agbadza"
   },
   "agbadza-ghana": {
    "said": {
@@ -1215,9 +1338,26 @@
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
     "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
+    "a_source_says_otherwise": 1,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "Tango became part of the UNESCO intangible cultural heritage in 2009.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Argentine_tango",
+        "kind": "encyclopedia",
+        "quote": "The law \"Ley Nacional del Tango\", which recognized tango as an Argentine cultural tradition, was passed in 1996."
+       }
+      ]
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -1548,21 +1688,14 @@
    "name": "Attan"
   },
   "awa-odori": {
-   "counted": {
-    "says": "teachers count it aloud to two, four or eight",
-    "count": 2,
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "witnesses": [
-     {
-      "teacher": "AWAODORI PRESS",
-      "lesson": "0w_QfGsyGYw",
-      "says": "2-beat rhythm",
-      "count": 2
-     }
-    ],
-    "say_otherwise": []
+   "said": {
+    "statements": 6,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 6,
+    "waits": "to be read against the other sources gathered for it"
    },
    "name": "Awa Odori"
   },
@@ -1651,10 +1784,27 @@
     "statements": 5,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 5,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "In 1959, the girls' dance group Chinar was created in Azerbaijan under the direction of Amina Dilbazi.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Bailes_nacionales_de_Azerbaiyán",
+        "kind": "encyclopedia",
+        "quote": "En 1959, en Azerbaiyán se creó el grupo de baile de chicas \"Chinar\" (Azerí. Çinar — plátano), bajo la dirección de Amina Dilbazi."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -1675,6 +1825,15 @@
    "name": "Azerbaijani folk dance"
   },
   "azonto": {
+   "said": {
+    "statements": 7,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 7,
+    "waits": "to be read against the other sources gathered for it"
+   },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 4,
@@ -1691,6 +1850,24 @@
     ],
     "say_otherwise": []
    },
+   "tempo": {
+    "says": "its music runs at 120",
+    "beats_a_minute": [
+     120,
+     120
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "120"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
    "name": "Azonto"
   },
   "azonto-ghana": {
@@ -1698,10 +1875,27 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 6,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "Azonto was formerly known as Apaa, which literally means to work.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Azonto",
+        "kind": "encyclopedia",
+        "quote": "L'azonto était anciennement dénommé apaa (mot qui signifie travail dans une langue locale)"
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Azonto"
   },
@@ -1879,10 +2073,27 @@
     "statements": 8,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 7,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "Bachata Sensual was created in Cádiz, Andalusia, Spain, by Korke Escalona and Judith Cordero.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Bachata_(danse)",
+        "kind": "encyclopedia",
+        "quote": "Le style de danse sensual est créé à Cadix, en Andalousie, par Korke Escalona et Judith Cordero."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -1961,6 +2172,15 @@
    "name": "Bachata (dance)"
   },
   "bachatango": {
+   "said": {
+    "statements": 8,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 8,
+    "waits": "to be read against the other sources gathered for it"
+   },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 8,
@@ -2615,6 +2835,47 @@
    "name": "Bamboula"
   },
   "bambuco": {
+   "said": {
+    "statements": 7,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 2,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 5,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "El bambuco se escribe en una métrica de compás en 6/8, aunque se puede interpretar en compás de 3/4.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Bambuco",
+        "kind": "encyclopedia",
+        "quote": "Dança de ritmo moderado num compasso de ¾ o de 6/8 (ou alternados)"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Le pas de danse consiste à placer un pied devant l'autre, puis, sur la pointe de l'orteil, le faire glisser en reculant d'un petit saut.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Bambuco",
+        "kind": "encyclopedia",
+        "quote": "O passo mais simples da dança executa-se colocando um pé diante do outro que apenas está apoiado na ponta, fazendo-o resvalar nessa posição, retrocedendo num pequeno salto."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
+   },
    "counted": {
     "says": "teachers count it aloud to three or six",
     "count": 3,
@@ -2962,7 +3223,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-24",
+    "found": []
    },
    "tempo": {
     "says": "its music runs at about 88 beats a minute (or half, or double)",
@@ -3497,6 +3759,18 @@
    },
    "name": "Bhaona"
   },
+  "bharatanatyam": {
+   "said": {
+    "statements": 7,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 7,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "name": "Bharatanatyam"
+  },
   "bharatanatyam-india": {
    "said": {
     "statements": 6,
@@ -3723,7 +3997,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-24",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -4032,7 +4307,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-24",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -4078,7 +4354,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-24",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -4440,10 +4717,27 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 5,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "Bomba del Chota is an Afro-Ecuadorian music and dance form from the Chota Valley area of Ecuador.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Bomba_del_Chota",
+        "kind": "encyclopedia",
+        "quote": "La Bomba del Chota o Bomba ecuatoriana es un género musical afrodescendiente originario del Valle del Chota, Ecuador que se encuentra en los límites de las provincias de Imbabura y Carchi."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -5369,10 +5663,87 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 5,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 2,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "The term 'b-boy' was created by DJ Kool Herc.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Breakdance",
+        "kind": "encyclopedia",
+        "quote": "Los términos B-Boy, B-Girl, o B-Boying, fueron acuñados por quien se considera ampliamente como el «padre del hip hop» DJ Kool Herc"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Breaking consists of four primary movement types.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Breakdance",
+        "kind": "encyclopedia",
+        "quote": "Existem quatro elementos primários que formam o breakdance: toprock, downrock, power moves e freezes."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Breaking debuted as an Olympic sport in 2024.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Breakdance",
+        "kind": "encyclopedia",
+        "quote": "Actualmente, el reconocimiento del Breaking como disciplina olímpica por el COI y su inclusión en los Juegos Olímpicos de París 2024 han vuelto a darle un protagonismo tras años de evolución constante."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The term 'breaking' refers to the breaking point of the dancer's energy.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Breakdance",
+        "kind": "encyclopedia",
+        "quote": "Kool Herc expliquait que sa technique rendait les danseurs fous, au point qu'ils atteignaient un point de non-retour (point-break)"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Rock Steady Crew performed in the movie Flashdance.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Breakdance",
+        "kind": "encyclopedia",
+        "quote": "Un claro punto de viraje hacia la gran visibilidad de esta disciplina a nivel global se dio en una escena de la famosa película de 1983 Flashdance, dirigida por Adrian Lyne, en un momento en que la protagonista con su amiga se topan en una "
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -5481,6 +5852,36 @@
     ]
    },
    "name": "Bubble dance"
+  },
+  "buchaechum": {
+   "said": {
+    "statements": 6,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 6,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "tempo": {
+    "says": "its music runs at 80",
+    "beats_a_minute": [
+     80,
+     80
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "80"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Buchaechum (Fan dance)"
   },
   "buchaechum-korea": {
    "said": {
@@ -5766,10 +6167,27 @@
     "statements": 9,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 9,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 8,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "Dancers often count the compás in bars of six counts rather than twelve.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Bulería",
+        "kind": "encyclopedia",
+        "quote": "Une autre particularité du compás de bulería est qu'il peut se marquer en 6 (et plus rarement en 3)"
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -5848,10 +6266,42 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "Bullerengue is a musical genre and dance from the Caribbean region of Colombia and Panama.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Bullerengue",
+        "kind": "encyclopedia",
+        "quote": "El bullerengue o bullarengue es un género musical y una danza de la Región Caribe de Colombia​y de la provincia de Darién, Panamá.​"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The ensemble consists of the tambor alegre and the tambor llamador.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Bullerengue",
+        "kind": "encyclopedia",
+        "quote": "La música incluye un tambor hembra o tambor alegre acompañado de un tambor macho o llamador que lleva el ritmo"
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -6463,31 +6913,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
-    "read_on": "2026-12-18",
+    "read_on": "2026-12-24",
     "found": []
-   },
-   "tempo": {
-    "says": "its music runs at about 95 beats a minute (or half, or double)",
-    "beats_a_minute": [
-     87,
-     103
-    ],
-    "witnesses": [
-     {
-      "bpm": 95.0,
-      "performer": "Joe Falcon & Cleoma Breaux",
-      "title": "Allons à Lafayette",
-      "recording": "2379561a-21bf-42c6-a720-248e95277ff1",
-      "named_by": "research"
-     }
-    ],
-    "measured": [
-     95.0
-    ],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Cajun music"
   },
@@ -7280,10 +7707,57 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 3,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 3,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "Casino takes its name from casinos deportivos, the dance halls popular among better-off, white Cubans during the mid-1950s and onwards where the style was first created and popularised.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Salsa_cubana",
+        "kind": "encyclopedia",
+        "quote": "Il nome Casino deriva dal termine spagnolo per le sale da ballo, \"Casinos Deportivos\" dove si facevano molti balli di società tra i cubani bianchi più agiati durante la metà del 20º secolo in poi."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Casino is closely intertwined with Afro-Cuban dance traditions, and dancers frequently integrate movements, gestures, and extended passages from Orisha and Rumba",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Salsa_cubana",
+        "kind": "encyclopedia",
+        "quote": "essere addizionata di elementi danziari quali passi e movimenti di rumba cubana o, addirittura, relativi a riti religiosi afrocubani, come le pratiche di adorazione delle divinità Orisha."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Rueda de Casino is a lively dance in the round featuring called dance moves and frequent changes of partner.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Salsa_cubana",
+        "kind": "encyclopedia",
+        "quote": "Negli anni '50 Salsa Rueda o più precisamente Rueda de Casino è stata sviluppata a Cuba, presso L'Avana. Coppie di ballerini formano un cerchio (\"Rueda\" in spagnolo significa \"Ruota\"), con mosse di danza pronunciate da una persona. Molte de"
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -7383,10 +7857,87 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 5,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 1,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "The Cendrawasih dance is performed by two female dancers depicting the mating rituals of the bird of paradise.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Cendrawasih",
+        "kind": "encyclopedia",
+        "quote": "Exécutée par deux danseuses, elle imite l'accouplement de l'oiseau de paradis (burung cendrawasih en indonésien)."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "An early version of the dance was created by I Gde Manik in Buleleng Regency during the 1920s.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Cendrawasih",
+        "kind": "encyclopedia",
+        "quote": "Une danse nommée cendrawasih est conçue par I Gde Manik et est représentée pour la première fois dans le sous-district de Sawan de la régence de Buleleng dans les années 1920"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Modern Cendrawasih performances stem from choreography created by N. L. N. Swasthi Wijaya Bandem in 1988.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Cendrawasih",
+        "kind": "encyclopedia",
+        "quote": "Les représentations contemporaines de la danse cendrawasih proviennent de la chorégraphie de N. L. N. Swasthi Wijaya Bandem, qui arrange la première représentation en 1988."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Dancers wear Pandji-style headdresses with feathers and long flowing skirts featuring a pink stripe.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Cendrawasih",
+        "kind": "encyclopedia",
+        "quote": "Les danseurs sont vêtus de coiffes destyle Pandji couvertes de plumes, ainsi que de longues écharpes ou jupes fluides ayant une rayure rose."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Dancers stand en pointe and use trailing costumes to symbolize wings.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Cendrawasih",
+        "kind": "encyclopedia",
+        "quote": "Par exemple, les danseuses utilisent leurs costumes pour symboliser les ailes des oiseaux de paradis et peuvent se tenir en pointe."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -7442,7 +7993,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 5,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-24",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -7506,6 +8058,32 @@
    "name": "Ch'unchu"
   },
   "cha-cha-cha": {
+   "said": {
+    "statements": 6,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 1,
+    "on_one_source": 6,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "The cha-cha-chá was introduced by Enrique Jorrín in the early 1950s.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://de.wikipedia.org/wiki/Cha-Cha-Cha",
+        "kind": "encyclopedia",
+        "quote": "Der Rhythmus des Cha-Cha-Chas wurde zwischen 1948 und 1951 von Enrique Jorrín erfunden"
+       }
+      ]
+     }
+    ]
+   },
    "counted": {
     "says": "teachers count it aloud to three or six",
     "count": 3,
@@ -7529,6 +8107,24 @@
      }
     ]
    },
+   "tempo": {
+    "says": "its music runs at 112-128",
+    "beats_a_minute": [
+     112,
+     128
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "112-128"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
    "name": "Cha Cha Cha"
   },
   "cha-cha-cha-dance": {
@@ -7537,9 +8133,26 @@
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
     "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
+    "a_source_says_otherwise": 1,
     "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "In 1953 Orquesta América recorded the first cha-cha-chá pieces, La Engañadora and Silver Star, on Panart.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Chá-chá-chá_(dança)",
+        "kind": "encyclopedia",
+        "quote": "Sua música “La Engañadora”, de 1951, é considerada o primeiro cha-cha-chá."
+       }
+      ]
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -7589,10 +8202,42 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "the_same_encyclopedia_says_it_too": 1,
+    "a_source_says_otherwise": 1,
+    "on_one_source": 5,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "The dance involves a specific sequence including zapateo for men and zarandeo for women.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Chacarera",
+        "kind": "encyclopedia",
+        "quote": "C'est une danse d'improvisation qui se fait en pas de valse, mais certaines figures reviennent souvent : giro (petit tour), vuelta redonda (grand tour, les partenaires échangeant leur place et retour), zarandeo (jeu où la fille fait tournoy"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The music is traditionally played with guitar, violin, and bombo legüero.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Chacarera",
+        "kind": "encyclopedia",
+        "quote": "A música toca-se geralmente com violão, violino, acordeão e bombo leguero."
+       }
+      ]
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -7715,6 +8360,18 @@
     "waits": "nothing was gathered to read it against: it was researched from one text"
    },
    "name": "Chaiti Ghoda Nacha"
+  },
+  "chakacha": {
+   "said": {
+    "statements": 6,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 6,
+    "waits": "nothing was gathered to read it against: it was researched from one text"
+   },
+   "name": "Chakacha"
   },
   "chakacha-tanzania": {
    "said": {
@@ -8299,10 +8956,62 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 3,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "The Charleston rhythm was popularized by a 1923 tune by James P. Johnson in the Broadway show Runnin' Wild.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Charlestón",
+        "kind": "encyclopedia",
+        "quote": "fue popularizado por una melodía de 1923 llamada The Charleston, del compositor James P. Johnson. Esta melodía formaba parte del espectáculo de Broadway Runnin' Wild"
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Charleston_(danse)",
+        "kind": "encyclopedia",
+        "quote": "Le titre The Charleston est composé par le pianiste de jazz américain James P. Johnson (considéré comme « le père du piano stride ») pour sa comédie musicale de Broadway « Runnin' Wild » créée le 29 octobre 1923"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The Charleston dance reached its peak popularity between mid-1926 and 1927.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Charlestón",
+        "kind": "encyclopedia",
+        "quote": "El año pico del éxito del charlestón fue desde mediados de 1926 a 1927"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Charleston is danced to fast music with tempos ranging from 50 to 75 bars per minute.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://de.wikipedia.org/wiki/Charleston_(Tanz)",
+        "kind": "encyclopedia",
+        "quote": "Der Charleston ist ein verhältnismäßig schneller Tanz bei 50 bis 75 Takten pro Minute."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -8843,10 +9552,57 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 3,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 3,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "The 'Chiapanecas' melody was composed by the musician Bulmaro López Fernández (1878–1960), born in the city of Chiapa de Corzo.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Las_chiapanecas_(melodía)",
+        "kind": "encyclopedia",
+        "quote": "originalmente era solo la melodía y fue compuesta por el músico chiapacorceño, Bulmaro López Fernández (1878- 1960). Nacido en la ciudad de Chiapa de Corzo"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Juan Arozamena added the lyrics that became widely known.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Las_chiapanecas_(melodía)",
+        "kind": "encyclopedia",
+        "quote": "Posteriormente el músico, compositor y director de orquesta. Juan Arozamena (1899-1926), nacido en la ciudad de México, la interpretaría y le agregaría la letra, por todos conocida"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The dance is performed by women in traditional Chiapan costume.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Las_Chiapanecas",
+        "kind": "encyclopedia",
+        "quote": "As time passed, performers added choreography, usually intended to be danced by women wearing traditional Chiapan attire."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -9242,10 +9998,42 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "the_same_encyclopedia_says_it_too": 1,
+    "a_source_says_otherwise": 1,
+    "on_one_source": 5,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "Na marcação do zabumba, os cirandeiros pisam forte com o pé esquerdo à frente.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Ciranda",
+        "kind": "encyclopedia",
+        "quote": "En la marcación de la zabumba, los ciranderos pisan fuerte con el pie izquierdo al frente."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "O ritmo, quaternário simples, lento, com o compasso bem marcado por um toque grave da zabumba",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Ciranda",
+        "kind": "encyclopedia",
+        "quote": "El ritmo es cuaternario compuesto, lento, con un compás bien marcado por el toque fuerte de la zabumba"
+       }
+      ]
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -9291,7 +10079,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-24",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -9647,6 +10436,18 @@
     "waits": "to be read against the other sources gathered for it"
    },
    "name": "Comic ballet"
+  },
+  "concheros": {
+   "said": {
+    "statements": 6,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 6,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "name": "Concheros"
   },
   "concheros-mexico": {
    "said": {
@@ -10055,10 +10856,52 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 5,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "Cotton-Eyed Joe predates the American Civil War (1861–1865).",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Cotton-Eyed_Joe",
+        "kind": "encyclopedia",
+        "quote": "Los orígenes de esta canción no están claros, aunque es anterior a la guerra de Secesión de 1861-1865."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Cotton-Eyed_Joe",
+        "kind": "encyclopedia",
+        "quote": "Les origines de cette chanson ne sont pas claires, étant toutefois antérieure à la guerre civile américaine de 1861-1865."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Al Dean's 1967 instrumental version inspired a new round dance polka for couples.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Cotton-Eyed_Joe",
+        "kind": "encyclopedia",
+        "quote": "Una versión instrumental de 1967 de la canción de Al Dean inspiró una nueva polca de baile circular para parejas."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Cotton-Eyed_Joe",
+        "kind": "encyclopedia",
+        "quote": "Une version instrumentale de 1967 de la chanson d'Al Dean a inspiré une nouvelle polka de danse ronde pour les couples."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -10498,10 +11341,67 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 3,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 3,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "The rumba complex encompasses three traditional forms: yambú, guaguancó, and columbia.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Rumba",
+        "kind": "encyclopedia",
+        "quote": "Hay tres tipos de rumba: el yambú y la columbia, de Matanzas, y el guaguancó, de La Habana."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Rumba",
+        "kind": "encyclopedia",
+        "quote": "Ce genre musical se compose de différentes danses, chacune avec son rythme caractéristique : yambú, columbia et guaguancó."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "In 2016, UNESCO inscribed Cuban rumba on the Representative List of the Intangible Cultural Heritage of Humanity.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Rumba",
+        "kind": "encyclopedia",
+        "quote": "Le 30 novembre 2016, le Comité intergouvernemental de l'Unesco, réunie en Éthiopie, a décidé d'inclure la rumba cubaine sur la liste représentative du patrimoine culturel immatériel de l'humanité"
+       },
+       {
+        "source": "https://de.wikipedia.org/wiki/Afrokubanische_Rumba",
+        "kind": "encyclopedia",
+        "quote": "Im November 2016 wurde der Rumba in die Liste des immateriellen Kulturerbes als UNESCO-Weltkulturerbe aufgenommen."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The core instruments of any rumba ensemble are the claves and the conga drums.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://de.wikipedia.org/wiki/Afrokubanische_Rumba",
+        "kind": "encyclopedia",
+        "quote": "Instrumente: in der Grundbesetzung drei Congas oder Cajones, Claves und ein weiteres schärfer klingendes Perkussionsinstrument"
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -10530,12 +11430,44 @@
   "cueca": {
    "said": {
     "statements": 6,
-    "held": 0,
+    "held": 1,
     "another_kind_says_it_in_the_same_words": 0,
     "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "a_source_says_otherwise": 1,
+    "on_one_source": 5,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "The Chilean government officially declared cueca the national dance of Chile in November 1979.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Cueca_(dança)",
+        "kind": "encyclopedia",
+        "quote": "No Chile é considerada a dança nacional, assim oficialmente designada a 18 de setembro de 1979."
+       }
+      ]
+     },
+     {
+      "says": "Cueca is a set of musical styles and dances typical of Argentina, Chile, and Bolivia.",
+      "stands_on": "encyclopedia",
+      "held": true,
+      "witnesses": [
+       {
+        "source": "https://theses.hal.science/tel-04121672v1",
+        "kind": "study",
+        "quote": "La cueca est un genre musical, poétique et chorégraphique dit traditionnel pratiqué dans certains pays d'Amérique du Sud tels que le Pérou, la Bolivie, l'Argentine et le Chili"
+       }
+      ],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -10572,10 +11504,57 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 3,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "Cumbia is a dance of amorous conquest where partners do not touch.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Cumbia_(Colombia)",
+        "kind": "encyclopedia",
+        "quote": "Algunos músicos e investigadores alegan que su origen es una danza de cortejo entre hombres y mujeres, en donde las parejas bailan en círculos sin tocarse"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Cumbia is a tri-ethnic synthesis of African, Indigenous, and Spanish elements.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Cumbia",
+        "kind": "encyclopedia",
+        "quote": "La cumbia est une danse et un rythme, élaborés à travers le métissage culturel entre la culture africaine avec l'apport des esclaves, la culture européenne avec la colonisation espagnole en Colombie et la culture des peuples autochtones."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The traditional ensemble includes the llamador, alegre, and tambora drums.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Cumbia",
+        "kind": "encyclopedia",
+        "quote": "on trouve également plusieurs types de tambours qui créent le rythme, à savoir el Llamador (celui qui appelle) tenant le contre temps, l'Allegre, dérivé des congas africaines ayant une sonorité typique de la cumbia, elle tient les solos, ai"
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -10656,7 +11635,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-24",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -10891,10 +11871,82 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 4,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 2,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "The name Dabke is derived from the Arabic word for stamping feet.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://pt.wikipedia.org/wiki/Dabke",
+        "kind": "encyclopedia",
+        "quote": "O dabke , que em árabe significa \"sapateado\", surgiu entre o Líbano e a Palestina."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The dance is led by a leader known as the lawweeh.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Dabke",
+        "kind": "encyclopedia",
+        "quote": "A veces existe entre ellos un líder, denominado Al-lawah, quien debe ser una persona graciosa y encantadora."
+       },
+       {
+        "source": "https://pt.wikipedia.org/wiki/Dabke",
+        "kind": "encyclopedia",
+        "quote": "Às vezes, há um líder entre eles, chamado \"Al-Lawah\", que deve ser uma pessoa engraçada e encantadora."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Dabke was recognized by UNESCO as Intangible Cultural Heritage in 2023.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Dabkeh",
+        "kind": "encyclopedia",
+        "quote": "« La dabkeh, danse traditionnelle en Palestine » est inscrite sur la liste représentative du patrimoine culturel immatériel de l'humanité par l'UNESCO en décembre 2023."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The dance is a living tradition performed at weddings and celebrations.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Dabkeh",
+        "kind": "encyclopedia",
+        "quote": "Elle est le plus souvent dansée dans les mariages, les banquets et les fêtes occasionnelles."
+       },
+       {
+        "source": "https://de.wikipedia.org/wiki/Dabke",
+        "kind": "encyclopedia",
+        "quote": "Dabke wird gerne bei Familienfeiern, Hochzeiten, Beschneidungen, bei der Rückkehr oder Abreise von Reisenden, bei nationalen Feiertagen, getanzt."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -11200,10 +12252,42 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "Dancehall is a genre of Jamaican popular music that originated in the late 1970s.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Dancehall",
+        "kind": "encyclopedia",
+        "quote": "Le dancehall (abréviation de l'anglais dance hall music, « musique de salle de bal ») est une musique populaire jamaïcaine apparue en Jamaïque à la fin des années 1970, en tant que variante du reggae."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Dancehall dance is categorized into three eras: Old School, Middle School, and New School.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://de.wikipedia.org/wiki/Dancehall",
+        "kind": "encyclopedia",
+        "quote": "In der internationalen Unterrichtspraxis wird diese häufig ohne einheitlich festgelegte Zeitgrenzen in die Kategorien Old School (1980er- und 1990er-Jahre, unter anderem geprägt durch Bogle), Middle School (Übergangsphase der frühen 2000er-"
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -11474,6 +12558,18 @@
    },
    "name": "Danza de los Voladores"
   },
+  "danza-de-los-voladores": {
+   "said": {
+    "statements": 10,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 10,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "name": "Danza de los Voladores"
+  },
   "danza-de-tijeras": {
    "said": {
     "statements": 6,
@@ -11626,6 +12722,24 @@
     ],
     "say_otherwise": []
    },
+   "tempo": {
+    "says": "its music runs at 120-140",
+    "beats_a_minute": [
+     120,
+     140
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "120-140"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
    "name": "Daychovo horo"
   },
   "dekhni-goa": {
@@ -11771,6 +12885,18 @@
     "waits": "nothing was gathered to read it against: it was researched from one text"
    },
    "name": "Dhunuchi dance"
+  },
+  "diablada": {
+   "said": {
+    "statements": 6,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 6,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "name": "Diablada"
   },
   "diablada-punena": {
    "said": {
@@ -12359,7 +13485,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-24",
+    "found": []
    },
    "tempo": {
     "says": "its music runs at 100",
@@ -12793,6 +13920,36 @@
    },
    "name": "Estampie"
   },
+  "estonian-folk-dance": {
+   "said": {
+    "statements": 6,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 6,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "tempo": {
+    "says": "its music runs at 80-120",
+    "beats_a_minute": [
+     80,
+     120
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "80-120"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Estonian folk dance"
+  },
   "etighi": {
    "said": {
     "statements": 7,
@@ -13028,10 +14185,27 @@
     "statements": 5,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 5,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "The tradition is a fusion of Spanish, Indigenous, and African elements.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Son_jarocho",
+        "kind": "encyclopedia",
+        "quote": "Su origen se remonta a la época colonial, donde se mezclaron elementos españoles, indígenas y africanos."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -13149,6 +14323,80 @@
    },
    "name": "Fann at-Tanbura"
   },
+  "farandole": {
+   "said": {
+    "statements": 9,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 4,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 5,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "The carmagnole of the French Revolution is a direct derivative of the farandole.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Farandola",
+        "kind": "encyclopedia",
+        "quote": "Dalla farandola deriva la Carmagnola della Rivoluzione francese."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The earliest documented appearance of the name in French occurs in 1776 as 'farandoule'.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Farandole",
+        "kind": "encyclopedia",
+        "quote": "Il est cité pour la première fois par Schmidlin, en 1776, sous la forme de farandoule"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "In 1815, an angry mob in Toulouse used the farandole to encircle and assassinate General Jean-Pierre Ramel.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Farandola",
+        "kind": "encyclopedia",
+        "quote": "nel 1815 il generale Jean-Pierre Ramel fu assassinato a Tolosa dalla popolazione infuriata, che si servì della loro danza nazionale per circondarlo e massacrarlo."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Dancers and drummers traditionally wear white trousers tightened by a red wool taiole belt and a white shirt tied by a cord.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Farandola",
+        "kind": "encyclopedia",
+        "quote": "I ballerini e il batterista indossano un costume quasi identico, composto da pantaloni bianchi stretti da una taiole, una tipica cintura provenzale formata da una striscia di tessuto di lana rossa, e da una camicia bianca legata al colletto"
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
+   },
+   "name": "Farandole"
+  },
   "faroese-chain-dance": {
    "said": {
     "statements": 6,
@@ -13227,6 +14475,22 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
+   },
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Evan Livingstone",
+      "lesson": "PK2TbtquNr4",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
    },
    "name": "Festejo"
   },
@@ -13624,12 +14888,29 @@
   "forro": {
    "said": {
     "statements": 7,
-    "held": 0,
+    "held": 1,
     "another_kind_says_it_in_the_same_words": 0,
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 6,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "Forró received formal recognition as cultural heritage in Brazil in 2021.",
+      "stands_on": "encyclopedia",
+      "held": true,
+      "witnesses": [
+       {
+        "source": "https://doi.org/10.33871/2317417X.2023.19.2.8465",
+        "kind": "study",
+        "quote": "O Forró Pé de Serra foi reconhecido como Patrimônio Cultural Imaterial brasileiro em 2021"
+       }
+      ],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -13968,6 +15249,18 @@
    },
    "name": "Furiant"
   },
+  "furlana": {
+   "said": {
+    "statements": 8,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 8,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "name": "Furlana"
+  },
   "furry-dance": {
    "said": {
     "statements": 6,
@@ -13988,7 +15281,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-24",
+    "found": []
    },
    "name": "Furyu-odori, ritual dances imbued with people’s hopes and prayers"
   },
@@ -14662,6 +15956,115 @@
     "waits": "to be read against the other sources gathered for it"
    },
    "name": "Garudan Thookkam"
+  },
+  "gato": {
+   "said": {
+    "statements": 8,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 5,
+    "a_source_says_otherwise": 1,
+    "on_one_source": 3,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "The gato is a style of Argentine music and an associated folk dance.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Gato_(danza)",
+        "kind": "encyclopedia",
+        "quote": "El gato es un estilo musical y danza folklórica típica de Argentina"
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Gato_(danse)",
+        "kind": "encyclopedia",
+        "quote": "Le gato est un style musical et une danse folklorique typique de l'Argentine"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "El gato es un estilo musical y danza folklórica típica de Argentina.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Gato_(danse)",
+        "kind": "encyclopedia",
+        "quote": "Le gato est un style musical et une danse folklorique typique de l'Argentine"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "La pareja describe un juego amoroso, en el que el hombre persigue a la dama con elegancia y prudencia.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Gato_(danse)",
+        "kind": "encyclopedia",
+        "quote": "Le couple décrit un jeu affectueux où l'homme tente de séduire la dame avec élégance et prudence"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Se extendió rápidamente en Argentina, Bolivia, Chile, Paraguay y Uruguay.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Gato_(danse)",
+        "kind": "encyclopedia",
+        "quote": "Une fois mise en forme telle que nous la connaissons maintenant, cette danse s'est rapidement étendue en Argentine, Bolivie, Chili, Paraguay et Uruguay."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Suele utilizar los instrumentos del folklore argentino: bombo legüero, guitarra y violín.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Gato_(danse)",
+        "kind": "encyclopedia",
+        "quote": "On utilise habituellement les instruments du folklore argentin: bombo legüero, guitare et violon."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "O gato é uma alegre dança crioula que se dança na Argentina antes de 1820.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Gato_(danza)",
+        "kind": "encyclopedia",
+        "quote": "fue considerado uno de los bailes en pareja más populares, desde la primera mitad del siglo XIX hasta principios del siglo XX."
+       }
+      ]
+     }
+    ]
+   },
+   "name": "Gato"
   },
   "gato-artform": {
    "said": {
@@ -16702,12 +18105,120 @@
   "hayachine-kagura": {
    "said": {
     "statements": 6,
-    "held": 0,
+    "held": 4,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 0,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "Hayachine Kagura takes place annually on August 1 at Hayachine Shrine in Hanamaki, Iwate Prefecture.",
+      "stands_on": "encyclopedia",
+      "held": true,
+      "witnesses": [
+       {
+        "source": "https://ich.unesco.org/en/RL/00272",
+        "kind": "register",
+        "quote": "In the fourteenth or fifteenth century, when the people of Iwate Prefecture in the northern part of mainland Japan worshipped Mt. Hayachine as a deity, they began a tradition of folk performance that continues to enliven the Great Festival "
+       }
+      ],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Kagura_de_Hayachine",
+        "kind": "encyclopedia",
+        "quote": "El Kagura de Hayachine (早池峰神楽, Kagura de Hayachine?) es un kagura constituido por una serie de doce danzas rituales realizadas cada 1 de agosto en el santuario de Hayachine en la ciudad de Hanamaki, prefectura de Iwate, Japón."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Performers wear masks and dance to the accompaniment of drums, cymbals, and flutes.",
+      "stands_on": "register",
+      "held": true,
+      "witnesses": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Kagura_de_Hayachine",
+        "kind": "encyclopedia",
+        "quote": "Estas danzas teatrales ejecutadas por bailarines enmascarados al son de tambores, címbalos y flautas, se realizan en honor de Seoritsu, deidad tutelar del Monte Hayachine y venerada en su santuario."
+       }
+      ],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": []
+     },
+     {
+      "says": "The ritual cycle opens with six dances including the Torimai bird dance and Iwato biraki cave dance.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Kagura_d'Hayachine",
+        "kind": "encyclopedia",
+        "quote": "Les six premières danses, appelées danse des oiseaux torimai (鳥舞), danse du vieillard okina (翁), danse du troisième vieillard sanbasō (三番叟), danse du dieu de la guerre Hachiman (八幡), danse du dieu de la montagne Yama no kami (山の神), danse de"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The final performance features a dancer representing a shishi lion creature personifying the mountain deity.",
+      "stands_on": "register",
+      "held": true,
+      "witnesses": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Hayachine_kagura",
+        "kind": "encyclopedia",
+        "quote": "The final dance is performed by a shishi, a personification of the mountain god."
+       },
+       {
+        "source": "https://es.wikipedia.org/wiki/Kagura_de_Hayachine",
+        "kind": "encyclopedia",
+        "quote": "la danza final es realizada por un bailarín representando a un shishi, criatura fantástica parecida a un león, que sería la personificación del dios de la montaña de Hayachine."
+       }
+      ],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": []
+     },
+     {
+      "says": "The tradition originated in the fourteenth or fifteenth century and was influenced by yamabushi mountain ascetics.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Kagura_de_Hayachine",
+        "kind": "encyclopedia",
+        "quote": "Esta tradición se remonta al siglo XIV o XV y fue influenciada por las prácticas de los kagura de los yamabushi, los ascetas budistas retirados en las montañas."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Kagura_d'Hayachine",
+        "kind": "encyclopedia",
+        "quote": "La tradition remonterait au XIVe ou XVe siècle et aurait été influencée par les pratiques des yamabushi, des ascètes bouddhistes retirés dans les montagnes"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Originally performed by Shinto shrine priests, the dances are now maintained by community representatives.",
+      "stands_on": "encyclopedia",
+      "held": true,
+      "witnesses": [
+       {
+        "source": "https://ich.unesco.org/en/RL/00272",
+        "kind": "register",
+        "quote": "Originally danced by holy officers of the Shrine to demonstrate the power of the mountain deity and bless the people, the Hayachine Kagura is now performed by representatives of the entire community, who take pride in their distinctive cult"
+       }
+      ],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Hayachine Kagura"
   },
@@ -17414,10 +18925,47 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "The dance is accompanied by traditional folk instruments including cymbalom and accordion.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Hora_(baile)",
+        "kind": "encyclopedia",
+        "quote": "El címbalo húngaro, el acordeón, el violín, la viola, el contrabajo, el saxofón, la trompeta y la flauta de pan son los instrumentos que acompañan tradicionalmente una hora."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Hora_(danse)",
+        "kind": "encyclopedia",
+        "quote": "Le cymbalum, l'accordéon, le violon, l'alto, la contrebasse, le saxophone, la trompette et la flûte de pan sont des instruments qui accompagnent traditionnellement une hora."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The hora remains living today at weddings and village festivals.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Hora_(baile)",
+        "kind": "encyclopedia",
+        "quote": "Se baila todavía esta danza en bodas o grandes festividades populares en los pueblos; a veces puede contemplarse también por televisión."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -17796,6 +19344,22 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
     "waits": "to be read against the other sources gathered for it"
+   },
+   "counted": {
+    "says": "teachers count it aloud to three or six",
+    "count": 3,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Armando Rubio",
+      "lesson": "x-SufmWO_vs",
+      "says": "1-2-3",
+      "count": 3
+     }
+    ],
+    "say_otherwise": []
    },
    "tempo": {
     "says": "its music runs at 120-180",
@@ -19609,6 +21173,19 @@
    },
    "name": "Jongo (Caxambu)"
   },
+  "jonkonnu": {
+   "said": {
+    "statements": 8,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 8,
+    "read_on": "2026-12-24",
+    "found": []
+   },
+   "name": "Jonkonnu"
+  },
   "joropo": {
    "said": {
     "statements": 7,
@@ -20442,6 +22019,35 @@
    },
    "name": "Kalamatianos"
   },
+  "kalbelia": {
+   "said": {
+    "statements": 7,
+    "held": 1,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 6,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "In 2010 Kalbelia songs and dances were inscribed on UNESCO's Intangible Heritage List.",
+      "stands_on": "encyclopedia",
+      "held": true,
+      "witnesses": [
+       {
+        "source": "https://ich.unesco.org/en/RL/00340",
+        "kind": "register",
+        "quote": "Kalbelia folk songs and dances of Rajasthan \"IN\" 2010 Representative List"
+       }
+      ],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": []
+     }
+    ]
+   },
+   "name": "Kalbelia"
+  },
   "kalbelia-india": {
    "said": {
     "statements": 7,
@@ -20486,16 +22092,16 @@
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
-    "count": 8,
+    "count": 4,
     "held_by": 1,
     "against": 0,
     "held": false,
     "witnesses": [
      {
       "teacher": "Indian folk dance with Swapnil",
-      "lesson": "SypNK7RtMg8",
-      "says": "1-2-3-4-5-6-7-8",
-      "count": 8
+      "lesson": "64RqsjOT0zI",
+      "says": "1-2-3-4",
+      "count": 4
      }
     ],
     "say_otherwise": []
@@ -21393,6 +22999,15 @@
    "name": "Khaleegy"
   },
   "khaleegy": {
+   "said": {
+    "statements": 7,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 7,
+    "waits": "to be read against the other sources gathered for it"
+   },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 2,
@@ -21409,7 +23024,7 @@
     ],
     "say_otherwise": []
    },
-   "name": "Khaleegy (Khaliji)"
+   "name": "Khaleegy"
   },
   "khamba-thoibi-jagoi": {
    "said": {
@@ -21581,6 +23196,35 @@
    },
    "name": "Khigga"
   },
+  "khon": {
+   "said": {
+    "statements": 7,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 1,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 6,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "Khon was inscribed by UNESCO on the Representative List of the Intangible Cultural Heritage of Humanity in 2018.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://de.wikipedia.org/wiki/Khon",
+        "kind": "encyclopedia",
+        "quote": "2018 wurde Khon in die UNESCO-Liste des immateriellen Kulturerbes der Menschheit aufgenommen."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
+   },
+   "name": "Khon"
+  },
   "khon-thailand": {
    "said": {
     "statements": 8,
@@ -21621,6 +23265,35 @@
     "waits": "to be read against the other sources gathered for it"
    },
    "name": "Khorezm Lazgi"
+  },
+  "khorovod": {
+   "said": {
+    "statements": 7,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 1,
+    "on_one_source": 7,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "The term khorovod is derived from Slavic words for 'solar circle' and 'to lead'.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Khorovod",
+        "kind": "encyclopedia",
+        "quote": "The term khorovod likely descends from the Greek Choreia (Ancient Greek: χορεία); Rus' culture was heavily influenced by Greek culture."
+       }
+      ]
+     }
+    ]
+   },
+   "name": "Khorovod"
   },
   "khorumi": {
    "said": {
@@ -22393,6 +24066,15 @@
    "name": "Koothu"
   },
   "kopanitsa": {
+   "said": {
+    "statements": 6,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 6,
+    "waits": "to be read against the other sources gathered for it"
+   },
    "counted": {
     "says": "teachers count it aloud to five",
     "count": 5,
@@ -22649,6 +24331,22 @@
     "on_one_source": 7,
     "waits": "to be read against the other sources gathered for it"
    },
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "DANCE MARINE",
+      "lesson": "KfMDxy5BWdg",
+      "says": "1-2-3-4-5-6-7-8 / 5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
+   },
    "tempo": {
     "says": "its music runs at 140",
     "beats_a_minute": [
@@ -22719,6 +24417,22 @@
     "on_one_source": 7,
     "waits": "to be read against the other sources gathered for it"
    },
+   "counted": {
+    "says": "teachers count it aloud to three or six",
+    "count": 3,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Entre Gente Huancayo",
+      "lesson": "N6lXoe_MZkk",
+      "says": "1-2-3 / derecho-izquierdo",
+      "count": 3
+     }
+    ],
+    "say_otherwise": []
+   },
    "tempo": {
     "says": "its music runs at 90-110",
     "beats_a_minute": [
@@ -22771,7 +24485,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-24",
+    "found": []
    },
    "name": "Kumina"
   },
@@ -22904,6 +24619,18 @@
     "waits": "nothing was gathered to read it against: it was researched from one text"
    },
    "name": "Kuttichathan Theyyam"
+  },
+  "kwadril-gwadloup": {
+   "said": {
+    "statements": 6,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 6,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "name": "Quadrille (Guadeloupean)"
   },
   "kwassa-kwassa": {
    "said": {
@@ -23039,6 +24766,15 @@
    "name": "Labi-labi"
   },
   "laendler": {
+   "said": {
+    "statements": 7,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 7,
+    "waits": "to be read against the other sources gathered for it"
+   },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 4,
@@ -23053,6 +24789,25 @@
       "count": 4
      }
     ],
+    "say_otherwise": []
+   },
+   "tempo": {
+    "says": "its music runs at 60 to 180 beats per minute",
+    "beats_a_minute": [
+     60,
+     180
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "60 to 180 beats per minute"
+     }
+    ],
+    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
     "say_otherwise": []
    },
    "name": "Landler"
@@ -25511,6 +27266,15 @@
    "name": "makossa"
   },
   "malambo": {
+   "said": {
+    "statements": 6,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 6,
+    "waits": "to be read against the other sources gathered for it"
+   },
    "counted": {
     "says": "teachers count it aloud to three or six",
     "count": 3,
@@ -26341,21 +28105,14 @@
    "name": "Mayan Deer Dance"
   },
   "mayim-mayim": {
-   "counted": {
-    "says": "teachers count it aloud to two, four or eight",
-    "count": 4,
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "witnesses": [
-     {
-      "teacher": "Reut Segall",
-      "lesson": "PBhikgvqngA",
-      "says": "1-2-3-4",
-      "count": 4
-     }
-    ],
-    "say_otherwise": []
+   "said": {
+    "statements": 8,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 8,
+    "waits": "to be read against the other sources gathered for it"
    },
    "name": "Mayim Mayim"
   },
@@ -27074,6 +28831,22 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 9,
     "waits": "to be read against the other sources gathered for it"
+   },
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 4,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "StepFlix",
+      "lesson": "B9DlnOvYZlw",
+      "says": "and-1-and-2-and-3-and-4",
+      "count": 4
+     }
+    ],
+    "say_otherwise": []
    },
    "tempo": {
     "says": "its music runs at 80-116",
@@ -27870,6 +29643,36 @@
    },
    "name": "Montea"
   },
+  "mopacho": {
+   "said": {
+    "statements": 7,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 7,
+    "waits": "nothing was gathered to read it against: it was researched from one text"
+   },
+   "tempo": {
+    "says": "its music runs at 115-130 BPM",
+    "beats_a_minute": [
+     115,
+     130
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "115-130 BPM"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Mopacho"
+  },
   "moraego": {
    "said": {
     "statements": 10,
@@ -27939,6 +29742,18 @@
     "waits": "to be read against the other sources gathered for it"
    },
    "name": "Moresca"
+  },
+  "moreska": {
+   "said": {
+    "statements": 8,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 8,
+    "waits": "nothing was gathered to read it against: it was researched from one text"
+   },
+   "name": "Moreška"
   },
   "moreska-croatia": {
    "said": {
@@ -28412,6 +30227,18 @@
    },
    "name": "Mussoll"
   },
+  "mwanzele": {
+   "said": {
+    "statements": 7,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 7,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "name": "Mwanzele"
+  },
   "mwinoghe": {
    "said": {
     "statements": 6,
@@ -28765,22 +30592,6 @@
     "on_one_source": 8,
     "waits": "nothing was gathered to read it against: it was researched from one text"
    },
-   "counted": {
-    "says": "teachers count it aloud to three or six",
-    "count": 3,
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "witnesses": [
-     {
-      "teacher": "Ndomupeishe Chipendo ",
-      "lesson": "p-84m_Fv1gQ",
-      "says": "1-2 / 1-2-3 / gi-ta-ta gi-ta",
-      "count": 3
-     }
-    ],
-    "say_otherwise": []
-   },
    "name": "Ngoma"
   },
   "ngororombe": {
@@ -28834,12 +30645,95 @@
   "nijemo-kolo": {
    "said": {
     "statements": 6,
-    "held": 0,
-    "another_kind_says_it_in_the_same_words": 0,
+    "held": 4,
+    "another_kind_says_it_in_the_same_words": 1,
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 1,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "Nijemo Kolo is a silent dance originating from the Dalmatian hinterland in southern Croatia.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [
+       {
+        "source": "https://ich.unesco.org/en/RL/00359",
+        "kind": "register",
+        "quote": "Nijemo Kolo, silent circle dance of the Dalmatian hinterland \"HR\" 2011 Representative List The Nijemo Kolo is practised by communities in the Dalmatian hinterland, in southern Croatia."
+       }
+      ],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Nijemo_Kolo",
+        "kind": "encyclopedia",
+        "quote": "Le Nijemo Kolo est une ronde dansée sans accompagnement musical du sud de la Croatie, dans l'arrière-pays dalmate."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The dance is performed in a closed circle by men leading their female partners.",
+      "stands_on": "register",
+      "held": true,
+      "witnesses": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Nijemo_kolo",
+        "kind": "encyclopedia",
+        "quote": "Nijemo kolo is performed by a group forming a closed circle with the men leading their female partners in quick steps, which are often vigorous and daunting."
+       }
+      ],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": []
+     },
+     {
+      "says": "The defining feature is that it is performed without music.",
+      "stands_on": "register",
+      "held": true,
+      "witnesses": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Nijemo_kolo",
+        "kind": "encyclopedia",
+        "quote": "The most noticeable aspect of the dance is that it performed entirely without music."
+       }
+      ],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": []
+     },
+     {
+      "says": "It is traditionally performed at various festive occasions including weddings and carnivals.",
+      "stands_on": "register",
+      "held": true,
+      "witnesses": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Nijemo_Kolo",
+        "kind": "encyclopedia",
+        "quote": "Elle est effectuée à plusieurs occasions festives : foires, mariages, carnavals, et autres jours de fêtes, notamment célébrations de saints."
+       }
+      ],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": []
+     },
+     {
+      "says": "The dance is used as a way to distinguish village identities.",
+      "stands_on": "register",
+      "held": true,
+      "witnesses": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Nijemo_Kolo",
+        "kind": "encyclopedia",
+        "quote": "Il permet aussi, du fait des différences d'exécution entre villages, de marquer une identité villageoise."
+       }
+      ],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": []
+     }
+    ]
    },
    "name": "Nijemo Kolo"
   },
@@ -28884,6 +30778,37 @@
     "say_otherwise": []
    },
    "name": "Nisiotika"
+  },
+  "noh": {
+   "said": {
+    "statements": 6,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 6,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "tempo": {
+    "says": "its music runs at Variable (starts very slow, approx 30-40 bpm, accelerating to 120+ bpm in kyū se",
+    "beats_a_minute": [
+     30,
+     120
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "Variable (starts very slow, approx 30-40 bpm, accelerating to 120+ bpm in kyū se"
+     }
+    ],
+    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Noh"
   },
   "noh-japan": {
    "said": {
@@ -28991,6 +30916,35 @@
    },
    "name": "Oberek"
   },
+  "odissi": {
+   "said": {
+    "statements": 6,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 1,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 5,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "Odissi relies on two basic positions, chowka and tribhanga.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Odissi",
+        "kind": "encyclopedia",
+        "quote": "Se distingue particularmente de las otras formas de danza clásicas de la India por la importancia que da al tribhangi (literalmente: tres partes de quiebre), el movimiento independiente de la cabeza, pecho y pelvis​ y la postura básica cono"
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
+   },
+   "name": "Odissi"
+  },
   "odissi-india": {
    "said": {
     "statements": 7,
@@ -29027,6 +30981,18 @@
     "waits": "nothing was gathered to read it against: it was researched from one text"
    },
    "name": "Ohafia War Dance"
+  },
+  "ohangla": {
+   "said": {
+    "statements": 8,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 8,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "name": "Ohangla"
   },
   "ohuokhai": {
    "said": {
@@ -29180,24 +31146,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 8,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 104-120 bpm depending on regional variant (104 bpm for Kars omal garasaris; 120 ",
-    "beats_a_minute": [
-     104,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "104-120 bpm depending on regional variant (104 bpm for Kars omal garasaris; 120 "
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Omal"
   },
@@ -29629,6 +31577,18 @@
     "say_otherwise": []
    },
    "name": "Palo de Mayo"
+  },
+  "palo-rd": {
+   "said": {
+    "statements": 7,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 7,
+    "waits": "nothing was gathered to read it against: it was researched from one text"
+   },
+   "name": "Palo (Baile de palo)"
   },
   "pambiche": {
    "said": {
@@ -30084,6 +32044,15 @@
    "name": "Pasillo"
   },
   "paso-doble": {
+   "said": {
+    "statements": 7,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 7,
+    "waits": "to be read against the other sources gathered for it"
+   },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 4,
@@ -30098,6 +32067,24 @@
       "count": 4
      }
     ],
+    "say_otherwise": []
+   },
+   "tempo": {
+    "says": "its music runs at 120",
+    "beats_a_minute": [
+     120,
+     120
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "120"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
     "say_otherwise": []
    },
    "name": "Paso Doble"
@@ -31534,6 +33521,18 @@
    },
    "name": "Pom Squad"
   },
+  "pontic-greek-folk-dance": {
+   "said": {
+    "statements": 7,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 7,
+    "waits": "nothing was gathered to read it against: it was researched from one text"
+   },
+   "name": "Pontic Greek Folk Dance"
+  },
   "pony": {
    "said": {
     "statements": 7,
@@ -32559,6 +34558,22 @@
      }
     ]
    },
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "John C. Campbell Folk School",
+      "lesson": "_wuKtnlD580",
+      "says": "5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
+   },
    "tempo": {
     "says": "its music runs at 140",
     "beats_a_minute": [
@@ -32626,6 +34641,15 @@
    "name": "Baladi (Raqs Baladi)"
   },
   "raqs-sharqi": {
+   "said": {
+    "statements": 8,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 8,
+    "waits": "to be read against the other sources gathered for it"
+   },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 8,
@@ -34486,6 +36510,18 @@
    },
    "name": "Sangini"
   },
+  "sanjuanero": {
+   "said": {
+    "statements": 8,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 8,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "name": "Sanjuanero"
+  },
   "sanjuanito": {
    "said": {
     "statements": 7,
@@ -34872,6 +36908,22 @@
     "on_one_source": 7,
     "read_on": "2026-12-21",
     "found": []
+   },
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Jenni Angeles",
+      "lesson": "1gVHEs0dGT4",
+      "says": "5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
    },
    "name": "Schottische"
   },
@@ -35587,8 +37639,7 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 8,
-    "read_on": "2026-12-21",
-    "found": []
+    "waits": "to be read against the other sources gathered for it"
    },
    "name": "Set Dance"
   },
@@ -38105,6 +40156,18 @@
    },
    "name": "Tambu"
   },
+  "tammurriata": {
+   "said": {
+    "statements": 7,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 7,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "name": "Tammurriata"
+  },
   "tamunangue": {
    "said": {
     "statements": 7,
@@ -39540,6 +41603,18 @@
    },
    "name": "Theyyannam"
   },
+  "thidambu-nritham": {
+   "said": {
+    "statements": 8,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 8,
+    "waits": "nothing was gathered to read it against: it was researched from one text"
+   },
+   "name": "Thidambu Nritham"
+  },
   "thirra": {
    "said": {
     "statements": 6,
@@ -39809,6 +41884,22 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
     "waits": "nothing was gathered to read it against: it was researched from one text"
+   },
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Atas Nama Cinta",
+      "lesson": "KrJJlocEdSU",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
    },
    "tempo": {
     "says": "its music runs at 40-120",
@@ -40955,6 +43046,18 @@
    },
    "name": "Twoubadou"
   },
+  "ugros": {
+   "said": {
+    "statements": 8,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 8,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "name": "Ugros"
+  },
   "ukrainian-dance": {
    "said": {
     "statements": 7,
@@ -41225,6 +43328,18 @@
     "say_otherwise": []
    },
    "name": "Uzundara"
+  },
+  "vallja-e-tropojes": {
+   "said": {
+    "statements": 8,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 8,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "name": "Vallja e Tropojës"
   },
   "valse-a-deux-temps": {
    "said": {
@@ -42583,13 +44698,19 @@
    "counted": {
     "says": "teachers count it aloud to three or six",
     "count": 3,
-    "held_by": 1,
+    "held_by": 2,
     "against": 0,
-    "held": false,
+    "held": true,
     "witnesses": [
      {
       "teacher": "Ascom UFPE",
       "lesson": "v31obeZx0-E",
+      "says": "1-2-3",
+      "count": 3
+     },
+     {
+      "teacher": "Pisada do Sertão",
+      "lesson": "3HXKQ9TVNo8",
       "says": "1-2-3",
       "count": 3
      }
@@ -43134,6 +45255,22 @@
     "on_one_source": 7,
     "waits": "to be read against the other sources gathered for it"
    },
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 4,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Cultura PUCP",
+      "lesson": "2e-faja40ys",
+      "says": "1-2-3 / 1-2-3-4",
+      "count": 4
+     }
+    ],
+    "say_otherwise": []
+   },
    "tempo": {
     "says": "its music runs at 100",
     "beats_a_minute": [
@@ -43153,6 +45290,18 @@
     "say_otherwise": []
    },
    "name": "Zamacueca"
+  },
+  "zamba": {
+   "said": {
+    "statements": 6,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 6,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "name": "Zamba"
   },
   "zamba-music": {
    "said": {
@@ -43269,6 +45418,53 @@
     ]
    },
    "name": "Zambra"
+  },
+  "zaouli": {
+   "said": {
+    "statements": 9,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 1,
+    "on_one_source": 9,
+    "read_on": "2026-12-24",
+    "found": [
+     {
+      "says": "The Zaouli mask was created in Zrabi Séhifla in the 1950s by Ouinnaila.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Zaouli",
+        "kind": "encyclopedia",
+        "quote": "Claudie Haxaire traces its origin to the village of Zougounéfla."
+       }
+      ]
+     }
+    ]
+   },
+   "tempo": {
+    "says": "its music runs at 200+ steps per minute",
+    "beats_a_minute": [
+     200,
+     200
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "200+ steps per minute"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Zaouli"
   },
   "zaouli-cote-divoire": {
    "said": {
@@ -43593,6 +45789,15 @@
    "name": "Zepol"
   },
   "zeybek": {
+   "said": {
+    "statements": 9,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 9,
+    "waits": "to be read against the other sources gathered for it"
+   },
    "tempo": {
     "says": "its music runs at 60-140 BPM depending on variant (Ağır vs Kıvrak)",
     "beats_a_minute": [
@@ -43625,6 +45830,36 @@
     "waits": "to be read against the other sources gathered for it"
    },
    "name": "Zonaradiko"
+  },
+  "zouk": {
+   "said": {
+    "statements": 6,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 6,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "tempo": {
+    "says": "its music runs at 120-145 (zouk béton)",
+    "beats_a_minute": [
+     120,
+     145
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "120-145 (zouk béton)"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Zouk"
   },
   "zouk-french-antilles": {
    "said": {
@@ -43675,6 +45910,36 @@
    },
    "name": "Zouk"
   },
+  "zwiefacher": {
+   "said": {
+    "statements": 7,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 7,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "tempo": {
+    "says": "its music runs at 160-200",
+    "beats_a_minute": [
+     160,
+     200
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "160-200"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Zwiefacher"
+  },
   "zydeco": {
    "said": {
     "statements": 7,
@@ -43716,5 +45981,5 @@
    "name": "Zydeco (dance)"
   }
  },
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }

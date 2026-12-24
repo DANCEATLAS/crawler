@@ -226,32 +226,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 7,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "study_video",
@@ -261,8 +241,80 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "lxvUfgAKZi8",
+   "url": "https://www.youtube.com/watch?v=lxvUfgAKZi8",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "outdoor public plaza and indoor dance studio",
+    "dancers": "group of 6 young women",
+    "formation_and_space": "lines and staggered formation, moving forward and across the space",
+    "posture": "upright torso, knees bent in plié, weight centered over the toes",
+    "footwork": "ballet-based steps performed on pointe, including jumps, turns, and small, rapid steps",
+    "arms_and_hands": "varied, including ballet-style port de bras and more relaxed, expressive movements",
+    "hips_and_torso": "torso isolations and rhythmic movement, more fluid than traditional ballet",
+    "partnering": "none",
+    "levels_jumps_turns": "frequent jumps, turns, and level changes, including pliés and jumps on pointe",
+    "costume_and_props": "casual clothing (jeans, jackets, sweaters) and pointe shoes",
+    "cannot_infer": "the exact weight transfer and speed of the footwork is difficult to determine due to the low-resolution sampled frames",
+    "music_heard": {
+     "instruments": [
+      "electronic beat"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 2,
+      "what": "a group of dancers performing a series of jumps on pointe in unison"
+     },
+     {
+      "start_s": 10,
+      "end_s": 12,
+      "what": "a group of dancers performing a synchronized jump with arms extended upwards"
+     },
+     {
+      "start_s": 104,
+      "end_s": 106,
+      "what": "a solo dancer performing a jump on pointe with arms extended"
+     },
+     {
+      "start_s": 108,
+      "end_s": 110,
+      "what": "a close-up of a dancer's feet performing a series of small, rapid steps on pointe"
+     },
+     {
+      "start_s": 112,
+      "end_s": 114,
+      "what": "a solo dancer performing a jump on pointe with arms raised"
+     },
+     {
+      "start_s": 202,
+      "end_s": 204,
+      "what": "a group of dancers performing a synchronized movement with arms extended upwards while moving forward"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -272,6 +324,6 @@
   "polished": false,
   "file": "episodes/hiplet-dance-style.json"
  },
- "fingerprint": "7bcde8d400823abe",
- "updated": "2026-12-22"
+ "fingerprint": "6e7b117c14747ce7",
+ "updated": "2026-12-24"
 }

@@ -2,7 +2,7 @@
  "slug": "casino-cuban",
  "version": 4,
  "fingerprint": "3d03335f43f65ef2",
- "asked_at": "2026-12-17T10:25:55Z",
+ "asked_at": "2026-12-24T19:38:44Z",
  "human_verified": false,
  "read_against": [
   {
@@ -41,80 +41,143 @@
    "chars": 4277
   },
   {
-   "url": "https://doi.org/10.69649/pachyderm.v57i.394",
-   "kind": "study",
-   "chars": 3000,
-   "index": "doaj"
-  },
-  {
-   "url": "https://shs.hal.science/halshs-01766015v1",
-   "kind": "study",
-   "chars": 1305,
-   "index": "hal"
-  },
-  {
    "url": "https://doi.org/10.1371/journal.pone.0121465",
    "kind": "study",
    "chars": 1609,
-   "index": "doaj"
+   "index": "doaj",
+   "title": "Psychophysiological responses to Salsa dance."
   },
   {
    "url": "https://media.hal.science/medihal-00560656v1",
    "kind": "study",
    "chars": 648,
-   "index": "hal"
+   "index": "hal",
+   "title": "La Pampille : chanson danse créée par Gabrielle Lange, Janette Denarber, Dearly-Nett, Gibert, Marius Reybas [illustration H. Armengol (Henri Armengol 1884-1944)]"
   },
   {
-   "url": "https://doi.org/10.35562/voix-contemporaines.662",
+   "url": "https://mendive.upr.edu.cu/index.php/MendiveUPR/article/view/4006",
    "kind": "study",
-   "chars": 525,
-   "index": "doaj"
+   "chars": 1664,
+   "index": "doaj",
+   "title": "El proceso de enseñanza del casino cubano en el intercambio cultural China-Cuba"
+  },
+  {
+   "url": "https://shs.hal.science/halshs-01766015v1",
+   "kind": "study",
+   "chars": 1305,
+   "index": "hal",
+   "title": "« La vie musicale dans les stations balnéaires et thermales (1880-1960). Jalons pour une histoire de la musique dans les casinos » / Musical Life in French Seaside and Thermal Towns (1880-1960). Towar"
+  },
+  {
+   "url": "https://doi.org/10.19179/rdf.v57i57.1215",
+   "kind": "study",
+   "chars": 863,
+   "index": "doaj",
+   "title": "O JOGO/LÚDICO, O ERRO E A DANÇA: ENSINANDO E APRENDENDO COM A RUEDA DE CASINO"
   }
  ],
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "stated by a source: the reading is thrown away"
+  "came_out": "not stated by any source"
  },
  "readers": [
   "gemini-3.1-flash-lite",
   "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Casino takes its name from casinos deportivos, the dance halls popular among better-off, white Cubans during the mid-1950s and onwards where the style was first created and popularised.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cuban_salsa",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Salsa_cubana",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Il nome Casino deriva dal termine spagnolo per le sale da ballo, \"Casinos Deportivos\" dove si facevano molti balli di società tra i cubani bianchi più agiati durante la metà del 20º secolo in poi."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Casino traces its roots as a partner dance from Son Cubano, which was fused with partner figures borrowed from Cuban Mambo, Cuban Cha Cha Cha, Rumba Guaguancó, and North American Jive.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cuban_salsa",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Casino is a 'circular' salsa, in which the dancers turn around each other, recalling the East Coast Swing.",
+   "stands_on": "https://it.wikipedia.org/wiki/Salsa_cubana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Casino is closely intertwined with Afro-Cuban dance traditions, and dancers frequently integrate movements, gestures, and extended passages from Orisha and Rumba",
+   "stands_on": "https://en.wikipedia.org/wiki/Cuban_salsa",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Salsa_cubana",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "essere addizionata di elementi danziari quali passi e movimenti di rumba cubana o, addirittura, relativi a riti religiosi afrocubani, come le pratiche di adorazione delle divinità Orisha."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "One of them, known as guapea (also known as pausa or swagger) among other attested names, involves the leader lead performing a more or less pronounced dragging of his left foot backward",
+   "stands_on": "https://en.wikipedia.org/wiki/Cuban_salsa",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Rueda de Casino is a lively dance in the round featuring called dance moves and frequent changes of partner.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cuban_salsa",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Salsa_cubana",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Negli anni '50 Salsa Rueda o più precisamente Rueda de Casino è stata sviluppata a Cuba, presso L'Avana. Coppie di ballerini formano un cerchio (\"Rueda\" in spagnolo significa \"Ruota\"), con mosse di danza pronunciate da una persona. Molte delle figure comportano lo scambio rapido di partner."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 7,
   "names_nothing": 0,
   "from_its_own_source": 1,
-  "not_in_the_source": 0,
-  "reached_the_second_reader": 7,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 6,
   "same": 3,
   "otherwise": 0,
   "part": 0,
-  "no": 1,
+  "no": 0,
   "the_two_differed": 1,
   "not_judged": 0,
   "in_the_same_words": 0
  },
  "refused": [
   {
+   "statement": 4,
+   "source": "https://it.wikipedia.org/wiki/Salsa_cubana",
+   "quote": "Una delle principali differenze dello stile di Miami dagli altri stili nordamericani è l'\"Atras\" o \"Diagonal\", passaggi di rottura della schiena eseguiti all'indietro in diagonale invece di spostarsi avanti e indietro come si vede nello sti",
+   "why": "not in the source word for word"
+  },
+  {
    "statement": 1,
    "source": "https://it.wikipedia.org/wiki/Salsa_cubana",
    "quote": "Storicamente, Casino fa risalire la sua origine come ballo di coppia da Cuban Son, Cha Cha Cha, Danzón e Guaracha.",
    "why": "the two readers differed"
-  },
-  {
-   "statement": 4,
-   "source": "https://it.wikipedia.org/wiki/Salsa_cubana",
-   "quote": "La principale differenza dello stile di Miami dagli altri stili nordamericani è l'\"Atras\" o \"Diagonal\", passaggi di rottura della schiena eseguiti all'indietro in diagonale invece di spostarsi avanti e indietro come si vede nello stile di N",
-   "why": "no"
   }
  ],
- "verdict": "control_failed",
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",
-  "doaj": 8,
-  "hal": 8,
+  "doaj": 5,
+  "hal": 3,
   "eric": 0
  }
 }

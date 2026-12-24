@@ -1,6 +1,6 @@
 # Walking Boston — episode pack
 
-*Status: draft · built 2026-12-21 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-24 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed reference footage; the costume & setting section; notable figures
 
@@ -325,6 +325,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 61 tutorial(s) of the ballroom-partner family studied · videos studied: 61
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: side close side; 1-2-3; side together side; side step; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; schritt schrg zurck; doppel vorwrts
+Cues: side close side; 1-2-3; side together side; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; schritt schrg zurck; doppel vorwrts; schritt links
 
 Sources (2): https://en.wikipedia.org/wiki/Walking_Boston; https://www.wikidata.org/wiki/Q7962441

@@ -218,28 +218,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
+  "have": 10,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -258,8 +242,65 @@
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "F4hqHjaC4Gc",
+   "url": "https://www.youtube.com/watch?v=F4hqHjaC4Gc",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "outdoor mountainous landscape in Tanzania, dirt clearing amidst banana trees and vegetation, gathering of people watching and playing music",
+    "dancers": "group of mixed men, women, and children of various ages dancing in the clearing",
+    "formation_and_space": "semi-circular or ring formation around a seated group of drummers and percussionists",
+    "posture": "upright to slightly bent knees, weight shifting actively with the rhythm",
+    "footwork": "fast, rhythmic stepping and shifting of weight on the beat, kicking and sliding on dirt ground; precise foot placement obscured by dust",
+    "arms_and_hands": "arms held bent at elbows, moving up and down or waving with the rhythm",
+    "hips_and_torso": "lively hip movement and torso twisting accompanying the rhythmic steps",
+    "partnering": "none; solo or individual movement within the group setting",
+    "levels_jumps_turns": "low to moderate bouncing, occasional small hops, foot shuffling",
+    "costume_and_props": "casual modern everyday clothing such as t-shirts, shirts, shorts, trousers, skirts, and patterned wraps; some women in printed skirts and headwraps",
+    "cannot_infer": "exact foot placement and rapid weight transfers are obscured by dust kicked up from the dirt floor and distance of camera framing",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "xylophone"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 27,
+      "end_s": 38,
+      "what": "dancers in the circle moving with rapid rhythmic steps and arm gestures around the central musicians"
+     },
+     {
+      "start_s": 115,
+      "end_s": 128,
+      "what": "dancers bouncing and stepping energetically with arms raised while facing the circle center"
+     },
+     {
+      "start_s": 254,
+      "end_s": 268,
+      "what": "energetic fast stepping and body rotation in the center of the ring to the accelerating drumbeat"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -269,6 +310,6 @@
   "polished": false,
   "file": "episodes/mdundiko.json"
  },
- "fingerprint": "0b2f5c96261023b6",
- "updated": "2026-12-23"
+ "fingerprint": "83813afd6cc27114",
+ "updated": "2026-12-24"
 }

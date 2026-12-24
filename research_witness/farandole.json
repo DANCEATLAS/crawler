@@ -1,0 +1,181 @@
+{
+ "slug": "farandole",
+ "version": 4,
+ "fingerprint": "2e1c8b1cb78c8de5",
+ "asked_at": "2026-12-24T19:45:12Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Farandole",
+   "kind": "encyclopedia",
+   "chars": 10616
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Farandole",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Farandola_(danza)",
+   "kind": "encyclopedia",
+   "chars": 679
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Farandole",
+   "kind": "encyclopedia",
+   "chars": 1617
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Farandola",
+   "kind": "encyclopedia",
+   "chars": 7265
+  },
+  {
+   "url": "https://archive.org/details/31761122033863",
+   "kind": "book",
+   "chars": 1952
+  },
+  {
+   "url": "https://media.hal.science/medihal-02067279v1",
+   "kind": "study",
+   "chars": 1032,
+   "index": "hal",
+   "title": "Fonds Francine Lancelot - Les sociétés de farandole en Provence et en Languedoc : verso de la carte postale représentant la Farandole de Concours par le groupe folklorique \"Les Enfants d'Arausio\" dans"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The farandole is an open-chain community dance originating in Provence, France, with similarities to the gavotte, jig, and tarantella.",
+   "stands_on": "https://en.wikipedia.org/wiki/Farandole",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The carmagnole of the French Revolution is a direct derivative of the farandole.",
+   "stands_on": "https://en.wikipedia.org/wiki/Farandole",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Farandola",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Dalla farandola deriva la Carmagnola della Rivoluzione francese."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The earliest documented appearance of the name in French occurs in 1776 as 'farandoule'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Farandole",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Farandole",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Il est cité pour la première fois par Schmidlin, en 1776, sous la forme de farandoule"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers hold hands and skip at each beat, alternating single-foot landings on strong beats with both feet together on weak beats.",
+   "stands_on": "https://en.wikipedia.org/wiki/Farandole",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the village of Belvédère for the feast of Saint Blaise, the most recently married couple leads the farandole.",
+   "stands_on": "https://en.wikipedia.org/wiki/Farandole",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music of the dance is set in 6/8 time with an accentuated rhythm, played by a flute and drum.",
+   "stands_on": "https://en.wikipedia.org/wiki/Farandole",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1815, an angry mob in Toulouse used the farandole to encircle and assassinate General Jean-Pierre Ramel.",
+   "stands_on": "https://en.wikipedia.org/wiki/Farandole",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Farandola",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "nel 1815 il generale Jean-Pierre Ramel fu assassinato a Tolosa dalla popolazione infuriata, che si servì della loro danza nazionale per circondarlo e massacrarlo."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers and drummers traditionally wear white trousers tightened by a red wool taiole belt and a white shirt tied by a cord.",
+   "stands_on": "https://en.wikipedia.org/wiki/Farandole",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Farandola",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "I ballerini e il batterista indossano un costume quasi identico, composto da pantaloni bianchi stretti da una taiole, una tipica cintura provenzale formata da una striscia di tessuto di lana rossa, e da una camicia bianca legata al colletto da un cordone."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is traditionally performed today to tunes played by drummers accompanied by galoubets and tambourines.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Farandole",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 4,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://it.wikipedia.org/wiki/Farandola",
+   "quote": "Presenta somiglianze con la gavotta, la giga e la tarantella.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Farandola_(danza)",
+   "quote": "Los participantes se dan la mano para formar una cadena y marcan cada tiempo con saltitos.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://it.wikipedia.org/wiki/Farandola",
+   "quote": "Musicalmente questa danza è in 6/8, con un tempo variabile tra il moderato e il presto, suonata da un flauto e un tamburo.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 7,
+  "eric": 0
+ }
+}

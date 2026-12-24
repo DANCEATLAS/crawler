@@ -1,0 +1,426 @@
+{
+ "slug": "aati-kalenja",
+ "name": "Aati Kalenja",
+ "pack_version": "e2",
+ "built_at": "2026-12-24T19:36:58Z",
+ "researched_at": "2026-12-24T17:19:59Z",
+ "qc_score": 9.7,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Aati Kalenja",
+   "Ati Kalenja",
+   "Aati Kalanja",
+   "Aatikalenja",
+   "Kalenja"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Aati Kalenja",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Monsoon Spirit of Tulu Nadu",
+     "This is Aati Kalenja. Ancient."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (U-ByIfD1OL4)",
+     "Title card: Aati Kalenja · India · Ancient"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Aati Kalenja is an ancient traditional folk art form practiced by the Tulu people of Tulu Nadu in India, including coastal Karnataka and Kasaragod district in Kerala.",
+     "In agrarian Tulu Nadu, the monsoon month of Aati (July and August) historically brought severe destruction to crops and an rise in sickness due to pests and insects.",
+     "Facing a lack of agricultural work and seasonal disasters, villagers sought to appease nature."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The performance takes place exclusively during the monsoon month of Aati (July–August).",
+     "It serves as a protective ritual to ward off evil spirits, disasters, and illnesses associated with the monsoon season.",
+     "In addition to performing the dance and ritual purification with turmeric, charcoal, and tamarind water, the performer acts as a traditional healer who may dispense medicinal herbs to householders.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Aati Kalenja Netanige Grama, Kasaragod.webm (https://upload.wikimedia.org/wikipedia/commons/5/5c/Aati_Kalenja_Netanige_Grama%2C_Kasaragod.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Watch for water sprinkling ritual."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (U-ByIfD1OL4)",
+     "Captions name each signature move as it appears",
+     "Formation: solo house-to-house ritual processional movement in villages"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The ritual performance relies on the beating of the tembere, a traditional drum of great cultural significance in Tulu Nadu.",
+     "An accompanist beats the tembere drum while reciting traditional Tulu narrative songs known as paddana, specifically singing 'Aateek Baththe Aati Kalenja' to tell the narrative of the spirit.",
+     "Listen for the tembere drum.",
+     "The music consists of vocal recitations of Tulu paddana songs accompanied by rhythmic beats on the traditional tembere drum."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: tembere drum beats accompanying paddana recitation"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dancer wears an eco-friendly costume constructed from leaves and flowers.",
+     "The headgear (mudi) is made using stems of Ixora coccinea (kepula), adorned with flowers, and combined with a long cap made of areca spate.",
+     "The skirt is crafted from tender fronds of the coconut tree interlaced with banana sheath strands."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Vaman Nandavara, former president of the Karnataka Tulu Sahitya Academy, is noted for documenting the social context of the Nalike community members and the impact of urbanization and modern education on the continuity of the tradition.",
+     "In the Sullia region of Tulu Nadu, the Aati Kalenja dancer wears a face mask made directly from the spathe of an areca nut branch rather than applying full face paint.",
+     "Aati Kalenja is practiced by the Tulu people, traditionally performed by members of the Nalike community."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Aati Kalenja is same region of Bhuta Kola: Shared ritual tradition of spirit impersonation in Tulu Nadu.",
+     "Aati Kalenja is same region of Yakshagana: Traditional performance art form originating from coastal Karnataka."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Aati Kalenja is a sacred ritual performance invoking the nature spirit Kalenja to ward off evil spirits and disease. Outsiders should respect the sacred role of the Nalike community ritualists."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "During the heavy monsoon, a spirit impersonator in fronds and floral headgear dances through Tulu villages to ward off disease and evil.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "tembere drum beats accompanying paddana recitation",
+  "instruments": [
+   "tembere drum"
+  ],
+  "vocal_style": "recitation of Tulu paddana narrative folk songs",
+  "musical_form": "narrative folk recitation with drum accompaniment",
+  "mood": [
+   "sacred",
+   "ritualistic",
+   "protective",
+   "agrarian"
+  ],
+  "sound_description": "The music consists of vocal recitations of Tulu paddana songs accompanied by rhythmic beats on the traditional tembere drum.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Aati Kalenja (India). Rhythm pattern: tembere drum beats accompanying paddana recitation. Instruments: tembere drum. Vocal style: recitation of Tulu paddana narrative folk songs. Form: narrative folk recitation with drum accompaniment. Mood: sacred, ritualistic, protective, agrarian. It should sound like this: The music consists of vocal recitations of Tulu paddana songs accompanied by rhythmic beats on the traditional tembere drum. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "U-ByIfD1OL4",
+   "checked_by_vision_model": false,
+   "title": "Aati Kalenja - Gradually Disappearing Tradition of Tulunadu"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The dancer wears an eco-friendly costume constructed from leaves and flowers. The headgear (mudi) is made using stems of Ixora coccinea (kepula), adorned with flowers, and combined with a long cap made of areca spate. The skirt is crafted from tender fronds of the coconut tree interlaced with banana sheath strands. Performers wear anklets, colorful clothes, and paint their face and hands with various colors and designs. In regional variations such as Sullia, dancers wear a face mask crafted from the spathe of an areca nut branch. The dancer carries a characteristic umbrella made of dry palm leaves.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AAati_Kalenja_01.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AAati_kalenja_2_%28%E0%B2%86%E0%B2%9F%E0%B2%BF%E0%B2%95%E0%B2%B3%E0%B3%86%E0%B2%82%E0%B2%9C%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AAati_kalenja_01.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Aati_Kalenja_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Aati_Kalenja_01.JPG/1280px-Aati_Kalenja_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Vishwanatha Badikana / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAati_Kalenja_01.JPG",
+    "description": "Aati Kalenja, a folk performance from coastal Karnataka"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Aati_kalenja_2_%28%E0%B2%86%E0%B2%9F%E0%B2%BF%E0%B2%95%E0%B2%B3%E0%B3%86%E0%B2%82%E0%B2%9C%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Aati_kalenja_2_%28%E0%B2%86%E0%B2%9F%E0%B2%BF%E0%B2%95%E0%B2%B3%E0%B3%86%E0%B2%82%E0%B2%9C%29.jpg/1280px-Aati_kalenja_2_%28%E0%B2%86%E0%B2%9F%E0%B2%BF%E0%B2%95%E0%B2%B3%E0%B3%86%E0%B2%82%E0%B2%9C%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Vishwanatha Badikana / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAati_kalenja_2_%28%E0%B2%86%E0%B2%9F%E0%B2%BF%E0%B2%95%E0%B2%B3%E0%B3%86%E0%B2%82%E0%B2%9C%29.jpg",
+    "description": "This photo has been taken in the country: India"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Aati_kalenja_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Aati_kalenja_01.jpg/1280px-Aati_kalenja_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "SamrudhKottary / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAati_kalenja_01.jpg",
+    "description": "Aati Kalenja is an ancient traditional folk art form practiced by Tulu people from the region of Tulu Nadu, India which is believed to bring prosperity during Aati which is one of the months in Tulu calendar. It normally comes in the months of July and August."
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Aati Kalenja Netanige Grama, Kasaragod.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Aati_Kalenja_Netanige_Grama%2C_Kasaragod.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Karavali WIkimedians User Group / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Vedan, Marda, Aati Kalenja Karadka Grama Mudolu Temple, Kasaragod.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Vedan%2C_Marda%2C_Aati_Kalenja_Karadka_Grama_Mudolu_Temple%2C_Kasaragod.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Karavali WIkimedians User Group / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Aati Kalenja, Kasaragod.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Aati_Kalenja%2C_Kasaragod.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Karavali Wikimedians User Group / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Mugerara Aati Kalenja, Belthangady.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Mugerara_Aati_Kalenja%2C_Belthangady.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Karavali Wikimedians User Group / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Aati Kalanja, Khandige.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Aati_Kalanja%2C_Khandige.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Karavali Wikimedians User Group / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "motifs": [
+   "mudi headgear crafted from red Ixora coccinea flowers and green fronds",
+   "painted face designs with tender coconut frond skirt",
+   "dry palm-leaf umbrella carried during house visits",
+   "tembere drum being struck during paddana recitation"
+  ],
+  "costume_notes": "The dancer wears an eco-friendly costume constructed from leaves and flowers. The headgear (mudi) is made using stems of Ixora coccinea (kepula), adorned with flowers, and combined with a long cap made of areca spate. The skirt is crafted from tender fronds of the coconut tree interlaced with banana sheath strands. Performers wear anklets, colorful clothes, and paint their face and hands with various colors and designs. In regional variations such as Sullia, dancers wear a face mask crafted from the spathe of an areca nut branch. The dancer carries a characteristic umbrella made of dry palm leaves.",
+  "setting_notes": "The performance takes place exclusively during the monsoon month of Aati (July–August). It serves as a protective ritual to ward off evil spirits, disasters, and illnesses associated with the monsoon season. In addition to performing the dance and ritual purification with turmeric, charcoal, and tamarind water, the performer acts as a traditional healer who may dispense medicinal herbs to householders. In return for driving away evil, households reward the artist with rice, vegetables, and money.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "120 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 120,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "one two three",
+   "uno dos",
+   "paso uno",
+   "deong-ttakki-deongtta-eolssu",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "the how-it-is-danced section"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Aati_kalenja",
+  "https://www.wikidata.org/wiki/Q4662783"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "d2ebeed9adc6f0704706251df0da4b1e0bef8260a0deac2d1be488ba9e6a247b",
+ "hero_checked": null
+}

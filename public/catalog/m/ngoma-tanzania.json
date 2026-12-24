@@ -6,14 +6,14 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 10,
-  "missing": 19
+  "one_witness": 7,
+  "missing": 22
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
    "state": "missing",
-   "the_catalogues_were_asked": false
+   "the_catalogues_were_asked": true
   },
   "tradition": {
    "state": "one witness",
@@ -45,13 +45,7 @@
    "state": "missing"
   },
   "counted": {
-   "state": "one witness",
-   "value": "teachers count it aloud to three or six",
-   "witnesses": [
-    "the teacher Ndomupeishe Chipendo , in a filmed lesson"
-   ],
-   "count": 3,
-   "say_otherwise": 0
+   "state": "missing"
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -64,30 +58,7 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
-   "value": [
-    {
-     "step": "Jeketera Basic",
-     "counts": "1-2 (forward) 1-2-3 (back)",
-     "teacher": "Ndomupeishe Chipendo ",
-     "lesson": "p-84m_Fv1gQ"
-    },
-    {
-     "step": "Jeketera with Hop",
-     "counts": "1-2 gi-ta-ta gi-ta",
-     "teacher": "Ndomupeishe Chipendo ",
-     "lesson": "p-84m_Fv1gQ"
-    },
-    {
-     "step": "Mujibha Closing",
-     "counts": "1-2 mujibha",
-     "teacher": "Ndomupeishe Chipendo ",
-     "lesson": "p-84m_Fv1gQ"
-    }
-   ],
-   "witnesses": [
-    "the teacher Ndomupeishe Chipendo , in a filmed lesson"
-   ]
+   "state": "missing"
   },
   "beat_grids": {
    "state": "missing"
@@ -152,33 +123,12 @@
   },
   "free_recordings": {
    "state": "missing",
-   "candidates_not_read": 0
+   "candidates_not_read": 5
   }
  },
  "teaching": {
   "calls": {
-   "state": "one witness",
-   "value": [
-    {
-     "call": "Gi-ta-ta gi-ta",
-     "teachers": 1
-    },
-    {
-     "call": "Mujibha",
-     "teachers": 1
-    },
-    {
-     "call": "One, two",
-     "teachers": 1
-    },
-    {
-     "call": "One, two, three",
-     "teachers": 1
-    }
-   ],
-   "witnesses": [
-    "teachers, in filmed lessons"
-   ]
+   "state": "missing"
   },
   "own_called_instruction": {
    "state": "missing"
@@ -202,5 +152,5 @@
   "the_tradition_is_named": "Tanzania, Africa",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }

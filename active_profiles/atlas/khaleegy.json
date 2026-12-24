@@ -1,13 +1,87 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy jewelry that may fall off",
+          "Over-straining the neck during hair tosses"
+        ],
+        "counts": "Basic 4-count patterns",
+        "duration_minutes": "10",
+        "game_version": "A 'follow the leader' game where children mimic different sea creatures using their hands."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid circular hair tosses",
+          "Long periods of standing without support"
+        ],
+        "counts": "Simple 1-2 counts for hand gestures.",
+        "seated_version": "Perform the hair sways and hand gestures while seated, focusing on the upper body and thobe manipulation.",
+        "standing_version": "Maintain the shuffling step but reduce the intensity of hair tosses to protect the neck.",
+        "tempo_and_range": "Slower tempo; smaller range of motion for head tilts."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands make figures representing sea creatures (fish, turtles) or feelings; arms manipulate the thobe fabric",
+      "difficulty": "beginner",
+      "footwork": "Slow, shuffling fashion",
+      "formation_and_space": "Rows of young girls in close proximity; often starts with one dancer alone before others join",
+      "hips_and_torso": "Hips mainly remain stationary",
+      "levels_and_jumps": "None; grounded shuffling",
+      "partnering": "None; communal row formation",
+      "posture": "Upright with stationary hips",
+      "signature_moves": [
+        {
+          "description": "Moving long hair from side to side, back and forth, or in circles",
+          "name": "Hair Sway"
+        },
+        {
+          "description": "Moving the thobe fabric to create figures resembling sea waves",
+          "name": "Wave Undulation"
+        }
+      ],
+      "tempo_feel": "Slow and rhythmic",
+      "what_to_avoid": "Avoid excessive hip movement or modern 'sharqi' style hip isolations"
+    },
+    "music_profile": {
+      "instruments": [
+        "Hand clapping"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "happy",
+        "celebratory",
+        "feminine",
+        "rhythmical"
+      ],
+      "musical_form": "Traditional Arabian Peninsula folk songs",
+      "reference_recordings": [],
+      "rhythm_pattern": "Adani, Nagazy",
+      "sound_description": "The music is characterized by distinct Peninsula rhythms like Adani, heavily punctuated by rhythmic hand clapping and melodic vocals that dictate the dancer's expressive gestures.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Lyric-driven songs with specific meanings for interpretation"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Slow shuffling step while moving in a row",
+        "Rhythmic hair sway (side to side or circular)",
+        "Thobe undulation (lifting the fabric to mimic waves)",
+        "Hand gestures (mimicking fish or turtles)"
+      ],
+      "formation": "Rows of dancers in close proximity",
+      "level_notes": "Focus on neck flexibility for hair tosses and wrist fluidity for gestures.",
+      "rhythm": "2/4 (implied by Khaliji music context) with Adani or Nagazy patterns"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "90abcf6e60751e8566ce2e365d9519f02d7df0276d3a98469a3b8c93916b3508",
+  "fingerprint": "247e41ffae25dcfa34d3e54b99cc1b486c831814c1c06f23f00929e80f3ba121",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +89,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific hand gestures for 'feelings' mentioned in the sources that can be codified? Evidence needed: https://en.wikipedia.org/wiki/Khaleegy_(dance)"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +106,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the precise arc and speed of the 'circular' hair toss to ensure safety and authenticity? Evidence needed: https://en.wikipedia.org/wiki/Khaleegy_(dance)"
     ]
   },
   "id": "atlas:khaleegy",
@@ -43,8 +117,27 @@
     "Video model observations are candidates, not motion capture or expert verification."
   ],
   "music_options": [],
-  "name": "Khaleegy (Khaliji)",
-  "open_questions": [],
+  "name": "Khaleegy",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "a3a552d444f69d9f",
+      "next_evidence": "https://en.wikipedia.org/wiki/Khaleegy_(dance)",
+      "question": "What is the precise arc and speed of the 'circular' hair toss to ensure safety and authenticity?",
+      "source": "https://en.wikipedia.org/wiki/Khaleegy_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instruction for the signature hair movement without causing neck strain."
+    },
+    {
+      "domain": "research",
+      "id": "c164a3540e12955e",
+      "next_evidence": "https://en.wikipedia.org/wiki/Khaleegy_(dance)",
+      "question": "Are there specific hand gestures for 'feelings' mentioned in the sources that can be codified?",
+      "source": "https://en.wikipedia.org/wiki/Khaleegy_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions gestures for feelings but does not describe their physical form."
+    }
+  ],
   "research_file": "research_results/khaleegy.json",
   "runtime_active": false,
   "scope": {
@@ -57,7 +150,8 @@
   "slug": "khaleegy",
   "sources": [
     "https://en.wikipedia.org/wiki/Khaleegy_(dance)",
-    "https://www.bellydancegeek.com/2013/03/the-big-5-khaleegy/"
+    "https://www.wikidata.org/wiki/Q17081998",
+    "https://es.wikipedia.org/wiki/Khaleegy_(danza)"
   ],
   "state": "researching",
   "video_evidence": [

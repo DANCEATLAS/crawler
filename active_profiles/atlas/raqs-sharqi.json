@@ -1,13 +1,83 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "Turns and travelling patterns performed on relevé; moving through circles and figure-eight trajectories; historically barefoot, modernly in shoes or high heels.",
+      "formation_and_space": "Solo stage performance traversing broad stage areas along circular and figure-eight spatial tracks.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Upright performance with elevation onto relevé; floor work is strictly prohibited by Egyptian government regulations.",
+      "partnering": "Solo dance, interacting dynamically with an audience and live orchestra.",
+      "posture": "Upright theatrical posture adapted for stage projection, incorporating lifted carriage influenced by Western classical ballet.",
+      "signature_moves": [
+        {
+          "description": "Turning and travelling through circular or figure-eight floor patterns while elevated on the balls of the feet.",
+          "name": "Relevé travelling turns"
+        },
+        {
+          "description": "A theatrical entrance using a flowing veil that is manipulated briefly before being removed on stage.",
+          "name": "Veil entrée"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Avoid floor work and exposed midriff during public Egyptian performances, both of which violate statutory performance regulations."
+    },
+    "music_profile": {
+      "instruments": [
+        "live orchestra",
+        "vocals"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "theatrical",
+        "dynamic",
+        "expressive",
+        "orchestral"
+      ],
+      "musical_form": "Extended instrumental suite composed for large ensemble, modernised by figures such as Mohammed Abdel Wahab and Farid el Atrache",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A full orchestral sound combining traditional Middle Eastern instruments with expanded Western brass, strings, and modern instrumentation, featuring instrumental and vocal compositions that maintain distinct Egyptian rhythmic and melodic character.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Orchestral accompaniment with vocals, occasionally featuring vocal lines sung directly by the dancer"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Solo performance on stage or cabaret floor",
+      "level_notes": "Modern classical performance incorporates elevated footwork on relevé for turns and travelling paths, requiring core control and familiarity with live orchestral interplay.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "38bd7c015c5d3740ac37dce7e93bd4374126f43afe12dd86ae1316a210b12dca",
+  "fingerprint": "59cc306e752be64965641394577a4259ae3d4b2a15d9fc1e8125c09b624fd731",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +85,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What standard musical rhythms (i.e. iqa'at) and tempos govern the typical sections of an Egyptian classical live orchestral routine? Evidence needed: Musicological literature on Egyptian orchestral sharqi suites and percussive rhythm classifications."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +102,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific arm positions and hip isolation patterns are standardly taught for beginners entering classical Raqs Sharqi? Evidence needed: Instructional movement analysis and foundational video syllabi from Egyptian dance academies documenting core hip and torso isolations."
     ]
   },
   "id": "atlas:raqs-sharqi",
@@ -44,8 +114,27 @@
   ],
   "music_options": [],
   "name": "Raqs Sharqi",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "aa2a3c02fa4e8636",
+      "next_evidence": "Instructional movement analysis and foundational video syllabi from Egyptian dance academies documenting core hip and torso isolations.",
+      "question": "What specific arm positions and hip isolation patterns are standardly taught for beginners entering classical Raqs Sharqi?",
+      "source": "https://en.wikipedia.org/wiki/Raqs_sharqi",
+      "status": "candidate_unreviewed",
+      "why_needed": "The provided sources identify relevé turns and veil entrances but omit technical breakdowns of basic hip isolations and arm positions necessary for interactive movement coaching."
+    },
+    {
+      "domain": "research",
+      "id": "9962c6c2f0571dd4",
+      "next_evidence": "Musicological literature on Egyptian orchestral sharqi suites and percussive rhythm classifications.",
+      "question": "What standard musical rhythms (i.e. iqa'at) and tempos govern the typical sections of an Egyptian classical live orchestral routine?",
+      "source": "https://de.wikipedia.org/wiki/Klassisch-orientalischer_Tanz",
+      "status": "candidate_unreviewed",
+      "why_needed": "Composers and students need exact metrical and rhythmic frameworks beyond general references to live orchestras and golden-era composers."
+    }
+  ],
+  "research_file": "research_results/raqs-sharqi.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +146,8 @@
   "slug": "raqs-sharqi",
   "sources": [
     "https://en.wikipedia.org/wiki/Raqs_sharqi",
-    "https://worlddanceheritage.org/birth-raqs-sharqi/"
+    "https://www.wikidata.org/wiki/Q1744658",
+    "https://de.wikipedia.org/wiki/Klassisch-orientalischer_Tanz"
   ],
   "state": "researching",
   "video_evidence": [

@@ -120,7 +120,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-22T19:06:51Z",
+  "asked_at": "2026-12-24T18:42:13Z",
   "window": {
    "start_s": 25,
    "end_s": 505,
@@ -128,6 +128,23 @@
   },
   "human_verified": false,
   "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6",
+    "steps": [
+     {
+      "t": "0:47",
+      "name": "Basic step",
+      "counts": "1-2-3-4-5-6",
+      "feet": "1: Right foot out, 2: Left foot cross over, 3: Right foot, 4: Kick left foot, 5: Step back, 6: Kick right foot",
+      "body": "hands held in a circle"
+     }
+    ],
+    "pattern": "six counts, repeats continuously moving in a circle",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
    {
     "teaches_steps": true,
     "counts_aloud": true,
@@ -144,7 +161,7 @@
       "t": "0:51",
       "name": "Step 2",
       "counts": "2",
-      "feet": "Left foot crosses over in front of the right",
+      "feet": "Left foot crosses over the right",
       "body": "Hands held, facing forward"
      },
      {
@@ -177,10 +194,11 @@
      }
     ],
     "pattern": "The six steps repeat continuously in a circle.",
-    "cannot_tell": "The speed of the music is not specified, and the dancers' feet are sometimes partially obscured by their clothing.",
+    "cannot_tell": "The speed of the dance is not specified, and the language of the song is not identified.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "differ",
+  "likeness": 0.0
  }
 }

@@ -2,9 +2,8 @@
  "contract": "da_dance_v1",
  "slug": "concheros",
  "name": "Concheros",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
- "same_as": "concheros-mexico",
  "countries": [
   "MX"
  ],
@@ -12,12 +11,20 @@
   "slug": "concheros",
   "name": "Concheros",
   "country": "Mexico",
+  "country_code": "MX",
+  "flag_emoji": "🇲🇽",
   "region": "central",
+  "family": "ritual-sacred",
   "era": "post-conquest",
   "tagline": "Feathered armadillo-lute ritual dance",
   "profile": "Feathered armadillo-lute ritual dance — Concheros (Mexico, central). Full sourced 9-field profile in research artifact; concise schema stub pending text expansion.",
   "aliases": [
-   "Concheros"
+   "Concheros",
+   "Danza Azteca",
+   "Danza Conchera",
+   "Chichimecas",
+   "Mexicas",
+   "Huehuenches"
   ],
   "related": [
    "salsa",
@@ -25,14 +32,120 @@
    "lindy-hop",
    "hip-hop"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Concheros",
+   "https://www.wikidata.org/wiki/Q5158628",
+   "https://es.wikipedia.org/wiki/Concheros"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Concheros",
+  "wikidata_qid": "Q5158628",
   "unesco": false,
   "hero_video_youtube_id": "pXaE7cFzhEQ",
   "image_significance": "Feathered armadillo-lute ritual dance. A representative image shows a social-floor or street setting in contemporary dress — central, Mexico.",
   "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-24T16:58:19Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Concheros dance emerged in central Mexico shortly after the Spanish conquest of the Aztec Empire as an adaptation of the old indigenous mitote ceremony. When Spanish authorities attempted to eliminate indigenous spiritual practices, ritual dances were modified to incorporate Catholic symbolism as a strategy for evangelization and preservation. Early dancers frequently concealed pre-Hispanic idols beneath Christian altars or within sacred dance sites. The roots of the tradition extend into the northern Chichimeca, Otomi, Jonaz, and Caxcan cultures, incorporating selenic and stellar cosmologies and midnight ancestral invocations. Following the Mexican Revolution, government anti-Church policies prohibited public worship in the 1920s. Ironically, Concheros groups—originally established to save indigenous traditions from Spanish suppression—became active defenders of the Catholic Church during the Cristero War, going into hiding when their shrines and dance grounds were threatened.\n\nPerformance of the dance takes place within structured hierarchical organizations called mesas. Each mesa is led by a captain or chief whose home preserves an altar housing the group's patron saint and standard banner. Hierarchy includes lieutenants, sergeants to maintain order, and women appointed as malinches who handle censers to purify the sacred dance area. Traditional ceremonies begin with invocations of deity, ancestral spirits, and a blessing of the four cardinal directions linked to the cardinal winds and the Four Evangelists. In performance, dancers arrange themselves into two concentric circles surrounding central musicians and leaders. The inner circle of elders and officers moves at a slower pace, while the outer circle of younger dancers executes active movements, leaps, and turns. Dancers orient their gaze inward toward the mesa's banner, enveloped in copal incense smoke.\n\nMusic for the dance features a fusion of indigenous percussive instruments and European-derived stringed instruments. The central rhythmic foundation is provided by pre-Hispanic drums, specifically the upright huehuetl and the horizontal wooden teponaztli, accompanied by conch shell trumpets. The signature instrument that gives the tradition its name is the concha, a lute or mandolin with a soundbox crafted from an armadillo shell. Dancers wear leg rattles such as ayoyotes or chachayotes and hold handheld gourd rattles (ayacaxtli) or wooden bows, singing sacred praises while dancing to the driving beat of the drums.\n\nRegalia in Conchero performance reflects social rank, regional heritage, and historical evolution. Traditional dancers wear tunics known as naguillas, decorated capes, and elaborate headdresses (copilli) adorned with dyed ostrich or pheasant feathers, accented with gold and silver trim. In regional variants like the Apaches of San Luis Potosí, dancers wear brightly colored shirts and trousers trimmed with sequins, beads, and mirrors. Since the mid-20th century, the Mexica or Azteca offshoots have discarded colonial tunics and armadillo lutes in favor of minimal codex-inspired regalia, loincloths, and pure percussion, performing in public spaces such as the Zócalo in Mexico City and ancient temple plazas.\n\nConchero dances take place during key annual religious feast days and pilgrimages. Significant dates in the ritual cycle include the feast of Sacromonte, the Santa Cruz at Chalma, Santiago Apóstol at Tlatelolco, San Miguel, and the culmination at the Basilica of Our Lady of Guadalupe on December 12. Modern calpulli groups also conduct workshops on Nahuatl language and Mesoamerican philosophy alongside dance instruction, preserving the tradition as both a sacred ceremony and a movement for cultural reclamation.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Indigenous_dancers_in_Mexico_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Indigenous_dancers_in_Mexico_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1000,
+    "height": 1500,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Diego Lema from Miami Florida - USA / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIndigenous_dancers_in_Mexico_City.jpg",
+    "description": "Indigenous dancers in the Plaza de la Constitución  (El Zócalo) in Mexico City"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/DanceDoctores7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/DanceDoctores7.JPG/1280px-DanceDoctores7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1761,
+    "height": 2786,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Thelmadatter / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADanceDoctores7.JPG",
+    "description": "Aztec dancer with banner dancing in honor of the Virgin of San Juan de los Lagos in Colonia Doctores, Mexico City"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/ConcheroMAPDF.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/ConcheroMAPDF.JPG/1280px-ConcheroMAPDF.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2592,
+    "height": 3872,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AConcheroMAPDF.JPG",
+    "description": "Feathered headdress for the concheros dance on display at the Museum of Artes Populares in Mexico City"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/ConchShellAmeca.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/ConchShellAmeca.JPG/1280px-ConchShellAmeca.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2592,
+    "height": 3872,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AConchShellAmeca.JPG",
+    "description": "Dancer in Aztec garb blowing a conch shell at the Feast of the Señor del Sacromonte in Amecameca, Mexico State"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/DancerGuitarAmeca.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/DancerGuitarAmeca.JPG/1280px-DancerGuitarAmeca.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2061,
+    "height": 3494,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADancerGuitarAmeca.JPG",
+    "description": "Dancer in Aztec garb playing a mandolin or mandolina conchera at the Feast of the Señor del Sacromonte in Amecameca, Mexico State"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/DancersVirginLagosDoctores201111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/DancersVirginLagosDoctores201111.jpg/1280px-DancersVirginLagosDoctores201111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3018,
+    "height": 2592,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADancersVirginLagosDoctores201111.jpg",
+    "description": "Dancers at the Feast of the Virgin of San Juan de los Lagos in Colonia Doctores, Mexico City"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/AztecDanceRitualAsbaje04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/AztecDanceRitualAsbaje04.jpg/1280px-AztecDanceRitualAsbaje04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3872,
+    "height": 2592,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAztecDanceRitualAsbaje04.jpg",
+    "description": "Aztec dance/ritual at Juana de Asbaje Park in Tlalpan, Mexico City"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/AztecDanceRitualAsbaje20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/AztecDanceRitualAsbaje20.jpg/1280px-AztecDanceRitualAsbaje20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1768,
+    "height": 3509,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAztecDanceRitualAsbaje20.jpg",
+    "description": "Aztec dance/ritual at Juana de Asbaje Park in Tlalpan, Mexico City"
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Sacred syncretic dance and ancestral ritual. Performers undergo ritual cleansings, call on ancestors and the four cardinal directions, and maintain sacred circles.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "teaching_held": {
-   "why": "same_dance",
-   "with": "concheros-mexico"
+   "why": "own"
   },
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
@@ -49,7 +162,221 @@
    "hip-hop"
   ]
  },
- "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Concheros): the story is told, the dance is not taught under any of its entries.",
- "fingerprint": "b1703c1db68a1687",
- "updated": "2026-12-22"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The Concheros dance emerged shortly after the Spanish conquest of the Aztec Empire as an adaptation of the ancient indigenous mitote dance. Designed to incorporate Catholic symbolism to facilitate evangelization, early dancers often hid pre-Hispanic idols beneath altars to preserve their ancestral rites. The tradition's deepest roots lie in the Chichimeca, Otomi, Jonaz, and Caxcan cultures of the north, which practiced selenic and stellar cosmology and midnight ancestor worship. Migrant workers brought the dance to Mexico City by the late 19th century, creating prominent lineages such as the one associated with Jesús González from San Miguel de Allende. During the 1920s Cristero War, Concheros became ardent defenders of the Catholic Church when anti-Church laws prohibited public worship and destroyed sacred dance sites.",
+   "how_it_is_danced": "Dancers organize into hierarchical groups called mesas, consisting of captains, lieutenants, sergeants, and women known as malinches who handle incense censers for spatial purification. Before dancing, participants perform ritual cleansings and invoke deity, ancestors, and the four cardinal directions. Performance takes place in two concentric circles surrounding central drummers: an inner circle where elders move slowly and an outer circle where younger dancers execute dynamic leaps and turns. Movements focus on feet and torsos while hands remain free to play instruments or hold rattles; dancers do not touch one another and maintain an inward gaze toward the group banner.",
+   "music_and_instruments": "Music relies on a combination of pre-Hispanic percussion and colonial stringed instruments. Central instruments include the upright huehuetl drum, the horizontal wooden teponaztli, conch shell trumpets, and the concha, a lute made from an armadillo shell. Dancers wear ayoyote shell rattles on their ankles and hold handheld gourd rattles called ayacaxtli, accompanying their movement with sacred songs and praises.",
+   "costume_and_setting": "Traditional regalia includes tunics called naguillas, capes, and feathered headdresses (copilli) made with dyed ostrich or pheasant feathers, often decorated with gold and silver trim. Mexica and Azteca variants wear codex-inspired attire, loincloths, and headbands (izcualmecatl). Performance settings range from church atriums and pilgrimage shrines such as Chalma and the Basilica of Guadalupe to historical plazas like the Zócalo and Templo Mayor in Mexico City.",
+   "occasions_and_meaning": "Dances are tied to annual religious feast cycles and spiritual pilgrimages, including Sacromonte, Santa Cruz in Chalma, Santiago Apóstol in Tlatelolco, San Miguel, and the Virgin of Guadalupe on December 12. For traditional Concheros, the ceremony is a sacred obligation to honor patron saints and ancestors; for modern Mexica subgroups, it represents cultural recovery and political assertion.",
+   "notable_figures": "Historical and contemporary leaders include Jesús González, who established a major lineage in Mexico City prior to the Mexican Revolution, as well as modern captains such as Andrés Segura and Florencio Yescas, who introduced the Conchero and Azteca dance tradition to Mexican American communities in the United States during the 1970s.",
+   "regional_variants": "Regional expressions include the traditional Concheros of Querétaro and the Bajío, the 'Apaches' of San Luis Potosí who wear sequined skirts, beadwork, and Hollywood-influenced shirts, and the urban Mexica or Azteca groups who discard European lutes to perform exclusively with indigenous percussion and codex-style dress.",
+   "lineage": "The tradition claims historical lineage tracing back centuries through named dance forefathers listed on each mesa's standard. Broad sub-traditions exist between traditional Catholic-syncretic Concheros registered with the Association of Concheros and autonomous Mexica/Azteca calpulli groups focused on pre-Columbian cultural recovery."
+  },
+  "claims": [
+   {
+    "text": "The dance emerged shortly after the Spanish conquest of the Aztec Empire as an adaptation of the ancient mitote dance.",
+    "source": "https://en.wikipedia.org/wiki/Concheros"
+   },
+   {
+    "text": "The name Concheros comes from a lute made with an armadillo shell.",
+    "source": "https://en.wikipedia.org/wiki/Concheros"
+   },
+   {
+    "text": "Concheros became defenders of the Catholic Church during the 1920s Cristero War.",
+    "source": "https://en.wikipedia.org/wiki/Concheros"
+   },
+   {
+    "text": "The basic dance group is called a mesa and has officers including captains and malinches.",
+    "source": "https://en.wikipedia.org/wiki/Concheros"
+   },
+   {
+    "text": "Before dancing, the four cardinal directions are blessed.",
+    "source": "https://es.wikipedia.org/wiki/Concheros"
+   },
+   {
+    "text": "Dancers do not touch each other and movement is restricted to feet and torso.",
+    "source": "https://en.wikipedia.org/wiki/Concheros"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Indigenous dancers in Mexico City.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Indigenous_dancers_in_Mexico_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Indigenous_dancers_in_Mexico_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1000,
+    "height": 1500,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Diego Lema from Miami Florida - USA",
+    "description": "Indigenous dancers in the Plaza de la Constitución  (El Zócalo) in Mexico City",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIndigenous_dancers_in_Mexico_City.jpg",
+    "attribution": "Diego Lema from Miami Florida - USA / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:DanceDoctores7.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/DanceDoctores7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/DanceDoctores7.JPG/1280px-DanceDoctores7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1761,
+    "height": 2786,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Thelmadatter",
+    "description": "Aztec dancer with banner dancing in honor of the Virgin of San Juan de los Lagos in Colonia Doctores, Mexico City",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADanceDoctores7.JPG",
+    "attribution": "Thelmadatter / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:ConcheroMAPDF.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/ConcheroMAPDF.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/ConcheroMAPDF.JPG/1280px-ConcheroMAPDF.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2592,
+    "height": 3872,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "AlejandroLinaresGarcia",
+    "description": "Feathered headdress for the concheros dance on display at the Museum of Artes Populares in Mexico City",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AConcheroMAPDF.JPG",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:ConchShellAmeca.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/ConchShellAmeca.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/ConchShellAmeca.JPG/1280px-ConchShellAmeca.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2592,
+    "height": 3872,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "AlejandroLinaresGarcia",
+    "description": "Dancer in Aztec garb blowing a conch shell at the Feast of the Señor del Sacromonte in Amecameca, Mexico State",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AConchShellAmeca.JPG",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:DancerGuitarAmeca.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/DancerGuitarAmeca.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/DancerGuitarAmeca.JPG/1280px-DancerGuitarAmeca.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2061,
+    "height": 3494,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "AlejandroLinaresGarcia",
+    "description": "Dancer in Aztec garb playing a mandolin or mandolina conchera at the Feast of the Señor del Sacromonte in Amecameca, Mexico State",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADancerGuitarAmeca.JPG",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:DancersVirginLagosDoctores201111.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/DancersVirginLagosDoctores201111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/DancersVirginLagosDoctores201111.jpg/1280px-DancersVirginLagosDoctores201111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3018,
+    "height": 2592,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "AlejandroLinaresGarcia",
+    "description": "Dancers at the Feast of the Virgin of San Juan de los Lagos in Colonia Doctores, Mexico City",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADancersVirginLagosDoctores201111.jpg",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:AztecDanceRitualAsbaje04.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/AztecDanceRitualAsbaje04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/AztecDanceRitualAsbaje04.jpg/1280px-AztecDanceRitualAsbaje04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3872,
+    "height": 2592,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "AlejandroLinaresGarcia",
+    "description": "Aztec dance/ritual at Juana de Asbaje Park in Tlalpan, Mexico City",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAztecDanceRitualAsbaje04.jpg",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:AztecDanceRitualAsbaje20.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/AztecDanceRitualAsbaje20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/AztecDanceRitualAsbaje20.jpg/1280px-AztecDanceRitualAsbaje20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1768,
+    "height": 3509,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "AlejandroLinaresGarcia",
+    "description": "Aztec dance/ritual at Juana de Asbaje Park in Tlalpan, Mexico City",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAztecDanceRitualAsbaje20.jpg",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 3.0"
+   }
+  ],
+  "gaps": [
+   "Detailed technical step-by-step count-based footwork breakdowns are not described in the sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "4/4",
+   "rhythm_pattern": "Repetitive driving percussive pulse anchored by huehuetl bass drum beats and high teponaztli wooden rhythms, accented by armadillo-shell strumming and ankle rattles.",
+   "instruments": [
+    "huehuetl",
+    "teponaztli",
+    "concha (armadillo shell lute)",
+    "conch shell trumpet",
+    "ayoyotes",
+    "ayacaxtli"
+   ],
+   "vocal_style": "Resonant group singing of devotional praises and ancestral calls.",
+   "musical_form": "Strophic sacred praises interspersed with percussive dance sequences.",
+   "mood_keywords": [
+    "devotional",
+    "ancestral",
+    "rhythmic",
+    "solemn",
+    "energetic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A continuous acoustic landscape marked by deep, resonant huehuetl drum strikes, rhythmic scraping and clicking of armadillo-shell lutes, metallic or shell ankle rattles shaking in sync with footwork, and piercing conch shell calls."
+  },
+  "episode_brief": {
+   "title_hook": "The Dance of the Armadillo Shield",
+   "logline": "Explore how Mexican ritual dancers used armadillo-shell lutes and secret sacred circles to keep ancestral traditions alive across five centuries.",
+   "beats": [
+    "Midnight invocation and purification of the sacred space using copal incense.",
+    "The blessing of the four cardinal directions with conch shell blasts.",
+    "Formation of concentric circles around the central huehuetl and teponaztli drums.",
+    "Comparison between traditional syncretic Conchero regalia and modern Mexica codex outfits.",
+    "Final slowing of the tempo as group captains enter the center to complete the ritual."
+   ],
+   "visual_motifs": [
+    "Feathered copilli headdresses swaying against cathedral walls",
+    "Armadillo-shell concha lutes held in strumming position",
+    "Ayoyote ankle seed pods shaking with each foot strike",
+    "Clouds of white copal incense smoke enveloping dancers"
+   ],
+   "music_cue": "Deep huehuetl drum beats starting at midnight, layered with rapid armadillo-shell strumming and ankle rattle shivers."
+  },
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-24T16:58:19Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
+ },
+ "teaching_withheld": "Sacred syncretic dance and ancestral ritual. Performers undergo ritual cleansings, call on ancestors and the four cardinal directions, and maintain sacred circles.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 4,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/concheros.json"
+ },
+ "fingerprint": "b7488087da8b9197",
+ "updated": "2026-12-24"
 }

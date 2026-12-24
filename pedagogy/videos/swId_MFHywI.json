@@ -145,5 +145,88 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-24T18:43:28Z",
+  "window": {
+   "start_s": 15,
+   "end_s": 495,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5",
+    "steps": [
+     {
+      "t": "0:35",
+      "name": "Backspin to Cricket",
+      "counts": "",
+      "feet": "legs split wide, kicking over",
+      "body": "lying on back, turning onto left hand into cricket position on the floor"
+     },
+     {
+      "t": "1:20",
+      "name": "Windmill from Cricket",
+      "counts": "",
+      "feet": "legs split, kicking right leg into backspin",
+      "body": "turning on hands and shoulder to backspin and back to cricket"
+     },
+     {
+      "t": "3:00",
+      "name": "Continuous Windmill Practice",
+      "counts": "1-2-3-4-5",
+      "feet": "legs split wide in continuous rotation",
+      "body": "rotating continuously from back to hands and back to back for five reps"
+     }
+    ],
+    "pattern": "Start in cricket position, kick into backspin, transition back to cricket, and repeat continuously.",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5",
+    "steps": [
+     {
+      "t": "0:35",
+      "name": "Backspin",
+      "counts": "",
+      "feet": "legs extended in a V-shape, rotating on the floor",
+      "body": "back on the floor, arms out for balance"
+     },
+     {
+      "t": "0:58",
+      "name": "Cricket position",
+      "counts": "",
+      "feet": "legs bent, one foot on the floor, the other tucked",
+      "body": "weight on hands, torso low"
+     },
+     {
+      "t": "1:19",
+      "name": "Windmill",
+      "counts": "",
+      "feet": "legs in a V-shape, rotating",
+      "body": "shoulders tucked, transitioning from back to hands"
+     },
+     {
+      "t": "3:01",
+      "name": "Windmill repetition",
+      "counts": "1-2-3-4-5",
+      "feet": "legs in a V-shape, rotating",
+      "body": "shoulders tucked, transitioning from back to hands"
+     }
+    ],
+    "pattern": "The windmill is a continuous rotation where the dancer transitions from their back to their hands, repeating the movement in a cycle.",
+    "cannot_tell": "The exact speed of the movement as it is demonstrated in slow motion for the tutorial.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
  }
 }

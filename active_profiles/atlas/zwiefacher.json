@@ -1,13 +1,97 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Over-spinning to prevent dizziness"
+        ],
+        "counts": "Call out 'Waltz-2-3' and 'Pivot-2'",
+        "duration_minutes": "15",
+        "game_version": "Sing mnemonic lyrics out loud while switching step types on musical cues."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid rapid spinning",
+          "Tight torsos twists"
+        ],
+        "counts": "Count 1-2-3 for waltz bars, 1-2 for Dreher bars",
+        "seated_version": "Perform arm framing and foot tapping in place, alternating 3 counts (waltz) and 2 counts (Dreher).",
+        "standing_version": "Perform slow turning in pairs with reduced pivot speed and supported hold.",
+        "tempo_and_range": "Slower tempo, smaller rotational steps"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Transition between 3/4 waltz step and 2/4 Dreher pivot step in closed couple hold.",
+          "source": "https://en.wikipedia.org/wiki/Zwiefacher"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Closed couple turning dance.",
+          "source": "https://en.wikipedia.org/wiki/Zwiefacher"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Closed waltz hold; lead's hands on partner's back, follow's hands on partner's shoulders",
+      "difficulty": "intermediate",
+      "footwork": "Alternating between 3-beat waltz steps (Walzerschritte) and 2-beat walking pivot steps (Dreherschritte)",
+      "formation_and_space": "Couples turning on place or moving counterclockwise around the room",
+      "hips_and_torso": "Torso aligned closely with partner to maintain balance during rapid spinning",
+      "levels_and_jumps": "Grounded turning steps; no jumps",
+      "partnering": "Tightly closed couple hold, rotating continuously as a single unit",
+      "posture": "Upright, tightly closed couple stance",
+      "signature_moves": [
+        {
+          "description": "Rapid walking pivot step executed in 2/4 time bars to spin the couple tightly.",
+          "name": "Dreher pivot"
+        },
+        {
+          "description": "Fluid 3/4 time turning step matching odd-meter bars.",
+          "name": "Waltz turn"
+        }
+      ],
+      "tempo_feel": "Quick and agile with abrupt shifts in rotational speed",
+      "what_to_avoid": "Losing hold during meter transitions or miscounting beat patterns."
+    },
+    "music_profile": {
+      "instruments": [
+        "accordion",
+        "fiddle",
+        "brass",
+        "clarinet"
+      ],
+      "meter": "Alternating 3/4 and 2/4",
+      "mood_keywords": [
+        "lively",
+        "brisk",
+        "playful",
+        "rhythmic"
+      ],
+      "musical_form": "Sectional with alternating metric phrases",
+      "reference_recordings": [],
+      "rhythm_pattern": "Shifting pattern of 3/4 waltz measures and 2/4 Dreher measures (e.g. W W D D or D D D W W)",
+      "sound_description": "Bright folk ensemble music featuring sudden, crisp shifts between fluid 3/4 waltz feel and driving 2/4 march/pivot rhythm, frequently supported by vocal mnemonic rhymes.",
+      "tempo_bpm": "160-200",
+      "vocal_style": "Mnemonic song texts sung by dancers or performers to track rhythmic changes"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Walzerschritt: Smooth three-beat step used during 3/4 meter bars, executing turning movement.",
+        "Dreherschritt: Flat walking pivot step executed on every beat during 2/4 meter bars to accelerate couple rotation."
+      ],
+      "formation": "Couples in closed waltz hold, turning on the spot or moving counterclockwise along the outer edge of the room.",
+      "level_notes": "Requires rapid adaptability to meter changes and seamless transitions between smooth 3/4 waltzing and fast 2/4 pivoting.",
+      "rhythm": "Alternating odd (3/4) and even (2/4) time signatures within the same phrase, changing regularly or irregularly."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "e5ad2f5da9f2ce65e67e5d8f3fbc13ff0cc1596b76d615d087c6c900d39a1ecf",
+  "fingerprint": "b430f7bdf6814c8caffd09d53cfee08fa04e5e1a7a3763af14cedcbc640a3c10",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +99,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -46,7 +127,7 @@
   "music_options": [],
   "name": "Zwiefacher",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/zwiefacher.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +139,9 @@
   "slug": "zwiefacher",
   "sources": [
     "https://en.wikipedia.org/wiki/Zwiefacher",
-    "https://sfdh.us/encyclopedia/zwiefacher.html"
+    "https://www.wikidata.org/wiki/Q244630",
+    "https://de.wikipedia.org/wiki/Zwiefacher",
+    "https://fr.wikipedia.org/wiki/Zwiefacher"
   ],
   "state": "researching",
   "video_evidence": []

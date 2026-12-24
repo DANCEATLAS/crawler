@@ -1,13 +1,68 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Coupled non-contact format where two dancers circle each other with sweeping arms, or group arrangements in a circle or line.",
+          "source": "https://de.wikipedia.org/wiki/K’cimi_i_Tropojës"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Expansive, sweeping swinging movements mimicking the soaring flight of an eagle",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Group arrangements in closed circles or lines, or couples circling each other; in northern traditions, dancers may dance freely in the center",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Couples circle each other without touching",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Expansive arm swinging while circling a partner without making physical contact.",
+          "name": "Eagle Arm Swings"
+        }
+      ],
+      "tempo_feel": "Dynamic and rhythmic",
+      "what_to_avoid": "Do not initiate physical touch with partners during paired non-contact circling figures."
+    },
+    "music_profile": {
+      "instruments": [
+        "Lodra",
+        "Tupan",
+        "Çiftelia",
+        "Flute"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "dynamic",
+        "rhythmic",
+        "festive",
+        "uplifting"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic percussive framework anchored by large drums",
+      "sound_description": "A booming rhythmic base driven by the double-headed lodra or tupan drum, overlaid with bright, buzzing plucks from the two-string çiftelia and breathy melodies from traditional folk flutes.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Closed circle, line, or non-contact circling couples",
+      "level_notes": "Partners circle one another without touching while swinging arms expansively.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "910d08d562ac5ac871ef0b75a55ebf0a6869bcb3b192b22a1d2bdf37a5935d49",
+  "fingerprint": "2acf98eb820e480e9e87384449c4831b5c091eba0e1654be943b0566685b48e5",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +70,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What is the standard musical meter and rhythmic subdivision played on the lodra/tupan for K'cimi? Evidence needed: Ethnomusicological field recordings and analyses of Tropojë drumming."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +89,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What exact footwork patterns and step counts correspond to the sweeping arm movements in K'cimi i Tropojës? Evidence needed: Instructional or archival dance video from the Gjirokastra National Folklore Festival or UNESCO nomination dossier documentation."
     ]
   },
   "id": "atlas:vallja-e-tropojes",
@@ -45,8 +101,27 @@
   ],
   "music_options": [],
   "name": "Vallja e Tropojës",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "3f2b6df4b743b7c8",
+      "next_evidence": "Instructional or archival dance video from the Gjirokastra National Folklore Festival or UNESCO nomination dossier documentation.",
+      "question": "What exact footwork patterns and step counts correspond to the sweeping arm movements in K'cimi i Tropojës?",
+      "source": "https://de.wikipedia.org/wiki/K’cimi_i_Tropojës",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork counts and basic steps cannot be derived without video or technical notation."
+    },
+    {
+      "domain": "research",
+      "id": "4428f95b4711271e",
+      "next_evidence": "Ethnomusicological field recordings and analyses of Tropojë drumming.",
+      "question": "What is the standard musical meter and rhythmic subdivision played on the lodra/tupan for K'cimi?",
+      "source": "https://de.wikipedia.org/wiki/K’cimi_i_Tropojës",
+      "status": "candidate_unreviewed",
+      "why_needed": "Accurate musical instruction requires verified meter (such as 2/4, 7/8, or irregular highland meters)."
+    }
+  ],
+  "research_file": "research_results/vallja-e-tropojes.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +133,8 @@
   "slug": "vallja-e-tropojes",
   "sources": [
     "https://en.wikipedia.org/wiki/Vallja_e_Tropoj%C3%ABs",
-    "https://ich.unesco.org/en/RL/k-cimi-dancing-of-tropoje-01881"
+    "https://www.wikidata.org/wiki/Q31670602",
+    "https://de.wikipedia.org/wiki/K’cimi_i_Tropojës"
   ],
   "state": "researching",
   "video_evidence": []

@@ -1,8 +1,8 @@
 {
  "slug": "cajun-music",
  "version": 4,
- "fingerprint": "872434c942880f8c",
- "asked_at": "2026-12-18T19:17:34Z",
+ "fingerprint": "ee560bbd7eaa6b34",
+ "asked_at": "2026-12-24T19:41:49Z",
  "human_verified": false,
  "read_against": [
   {
@@ -34,28 +34,11 @@
    "url": "https://archive.org/details/1983festivalofam00fest",
    "kind": "book",
    "chars": 4402
-  },
-  {
-   "url": "https://archive.org/details/ERIC_ED296931",
-   "kind": "book",
-   "chars": 4325
-  },
-  {
-   "url": "https://univ-tlse2.hal.science/hal-04363022v1",
-   "kind": "study",
-   "chars": 1468,
-   "index": "hal",
-   "title": "Dix jours d’un concert à l’autre à La Nouvelle-Orléans"
-  },
-  {
-   "url": "https://hal.science/hal-05117672v1",
-   "kind": "study",
-   "chars": 1288,
-   "index": "hal",
-   "title": "Aux sources de la chanson réaliste folk punk de François Hadji-Lazaro : échos d’Irlande, d’Écosse et d’Amérique / On the Sources of François Hadji-Lazaro's folk punk \"chanson réaliste\": echoes from Ir"
   }
  ],
- "not_fetched": [],
+ "not_fetched": [
+  "https://archive.org/details/ERIC_ED296931"
+ ],
  "control": {
   "how": "a statement of this dance with its year changed",
   "came_out": "not stated by any source"
@@ -66,69 +49,118 @@
  ],
  "statements": [
   {
-   "text": "The first commercial recording of Cajun music, 'Lafayette', was cut on April 27, 1928, by Joe Falcon and Cléoma Breaux.",
+   "text": "The first commercial recording of Cajun music, 'Lafayette', was made by Joe Falcon and Cléoma Breaux on April 27, 1928.",
    "stands_on": "https://en.wikipedia.org/wiki/Cajun_music",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "The waltz and two-step represent the primary social dances associated with traditional Cajun music.",
+   "text": "The diatonic accordion was introduced to southwest Louisiana during the mid-to-late nineteenth century and grew popular due to its volume.",
    "stands_on": "https://en.wikipedia.org/wiki/Cajun_music",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "A Cajun dancer circulates across the dance floor, contrasting with zydeco dancers who remain in a more confined area.",
+   "text": "Unaccompanied French narrative ballads known as complaintes were the earliest musical form of the Acadians before instruments were introduced.",
    "stands_on": "https://en.wikipedia.org/wiki/Cajun_music",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "The diatonic accordion entered south Louisiana in the mid- to late-19th century and became central because its volume could carry over dance halls.",
+   "text": "Cajun dancing covers the entire floor while zydeco dancers dance primarily in a smaller area.",
    "stands_on": "https://en.wikipedia.org/wiki/Cajun_music",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "Early home social dance gatherings were called bals de maison, while large community public halls became known as fais do-dos.",
+   "text": "The waltz, two-step, and one-step or jig represent the primary social dance variations in Cajun music.",
    "stands_on": "https://en.wikipedia.org/wiki/Cajun_music",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "In 1948, Iry LeJeune recorded 'La Valse du Pont d'Amour', catalyzing a post-war revival of traditional accordion dancehall styles.",
-   "stands_on": "https://es.wikipedia.org/wiki/Música_cajún",
+   "text": "Dewey Balfa, Gladius Thibodeaux, and Louis Lejeune brought national awareness to Cajun music at the 1964 Newport Folk Festival.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cajun_music",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "Performances by Gladius Thibodeaux, Louis Lejeune, and Dewey Balfa at the 1964 Newport Folk Festival proved pivotal in reviving external recognition for Cajun music.",
+   "text": "The term fais do-do is traditionally associated with putting children to sleep during dance hall events.",
    "stands_on": "https://en.wikipedia.org/wiki/Cajun_music",
    "said_too": [],
    "said_otherwise": []
   }
  ],
  "tally": {
-  "offered": 1,
+  "offered": 9,
   "names_nothing": 0,
-  "from_its_own_source": 0,
+  "from_its_own_source": 1,
   "not_in_the_source": 0,
-  "reached_the_second_reader": 1,
+  "reached_the_second_reader": 9,
   "same": 0,
   "otherwise": 0,
-  "part": 0,
+  "part": 7,
   "no": 0,
-  "the_two_differed": 0,
+  "the_two_differed": 1,
   "not_judged": 0,
   "in_the_same_words": 0
  },
- "refused": [],
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Música_cajún",
+   "quote": "La primera grabación comercial de música cajún, «Lafayette», hoy conocida como «Allons à Lafayette», la realizaron en Nueva Orleans el acordeonista Joe Falcon y su futura esposa, la guitarrista Cléoma Breaux, para Columbia Records el 27 de ",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://pt.wikipedia.org/wiki/Música_cajun",
+   "quote": "A primeira gravação de cajun foi a Allons à Lafayette em 1928 por Joe Falcon e Cléoma Breaux.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Música_cajún",
+   "quote": "El acordeón diatónico llegó a Luisiana en la segunda mitad del siglo XIX, aunque los cajunes no lo adoptaron de forma generalizada hasta finales de ese siglo; se impuso sobre todo por su volumen, que permitía oír la música por encima del bu",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Cajun-Musik",
+   "quote": "Deutsche Einwanderer brachten um 1880 das deutsche Melodeon (Handharmonika, diatonisches Knopfakkordeon) mit, das heute Cajun Accordion heißt. Das wurde um 1920 nach Umstellung auf die zu den Fiddles besser passenden Tonarten C-Dur und D-Du",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Música_cajún",
+   "quote": "Es poco probable que los instrumentos musicales llegaran a la Luisiana colonial antes de 1780 aproximadamente, pero sí había canciones: las familias cantaban canciones tradicionales francesas, llamadas complaintes, que los cajunes adaptaron",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Música_cajún",
+   "quote": "En 1964, Gladius Thibodeaux, Louis «Vinesse» Lejeune y Dewey Balfa representaron a Luisiana en el Festival de Música Folk de Newport, en Rhode Island.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://es.wikipedia.org/wiki/Música_cajún",
+   "quote": "Según la explicación más difundida, la expresión, que en el francés de los niños equivale a «duérmete», procedería de la costumbre de llevar a los niños al baile y acostarlos en una sala aparte para que se durmieran.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://de.wikipedia.org/wiki/Cajun-Musik",
+   "quote": "Dessen Übersetzung bedeutet „schlaf ein“ und meint, dass früher der abendliche Ball den Erwachsenen vorbehalten blieb, während die Kinder nebenan schlafen gelegt wurden.",
+   "why": "part"
+  }
+ ],
  "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",
   "doaj": 0,
-  "hal": 2,
+  "hal": 0,
   "eric": 0
  }
 }

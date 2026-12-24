@@ -1,0 +1,163 @@
+{
+ "slug": "khon",
+ "version": 4,
+ "fingerprint": "410ca943820c8613",
+ "asked_at": "2026-12-24T19:47:09Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Khon",
+   "kind": "encyclopedia",
+   "chars": 5480
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Khon",
+   "kind": "encyclopedia",
+   "chars": 3136
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Khon",
+   "kind": "encyclopedia",
+   "chars": 2028
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Khon",
+   "kind": "encyclopedia",
+   "chars": 2248
+  },
+  {
+   "url": "https://archive.org/details/ERIC_EJ1135105",
+   "kind": "book",
+   "chars": 3437
+  },
+  {
+   "url": "https://hujmsu.msu.ac.th/pdfsplit.php?p=MTYyMzIzMzc4MS5wZGZ8NTYtNjQ=",
+   "kind": "study",
+   "chars": 3000,
+   "index": "doaj",
+   "title": "The Kalasin Transmission Method of Mor Lam Kalasin style, Wiraphong Wongsin"
+  },
+  {
+   "url": "https://doi.org/10.1108/JHR-05-2018-0009",
+   "kind": "study",
+   "chars": 1373,
+   "index": "doaj",
+   "title": "Effect of modified Khon dance performance on functional fitness in older Thai persons"
+  },
+  {
+   "url": "https://www.dovepress.com/physical-performance-in-recently-aged-adults-after-6-weeks-traditional-peer-reviewed-article-CIA",
+   "kind": "study",
+   "chars": 2200,
+   "index": "doaj",
+   "title": "Physical performance in recently aged adults after 6 weeks traditional Thai dance: a randomized controlled trial"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Khon has been performed in Thailand since the period of the Ayutthaya Kingdom.",
+   "stands_on": "https://en.wikipedia.org/wiki/Khon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1687, King Louis XIV's diplomat Simon de la Loubère observed and recorded a Khon performance in the Siamese kingdom.",
+   "stands_on": "https://en.wikipedia.org/wiki/Khon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "La Loubère noted that Cone dancers wore hideous masks of beasts and devils and staged combat scenes.",
+   "stands_on": "https://en.wikipedia.org/wiki/Khon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Khon was inscribed by UNESCO on the Representative List of the Intangible Cultural Heritage of Humanity in 2018.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Khon",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Khon",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "2018 wurde Khon in die UNESCO-Liste des immateriellen Kulturerbes der Menschheit aufgenommen."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "A classical piphat ensemble accompanied by the klong khon barrel drum provides the musical backing for the dance.",
+   "stands_on": "https://de.wikipedia.org/wiki/Khon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Khon language uses bodily gestures and head movements such as head-shaking to express refusal without speaking.",
+   "stands_on": "https://en.wikipedia.org/wiki/Khon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Queen Sirikit mandated royal revivals of Khon by decree in 2007 to safeguard the art form.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Khon",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 1,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Khon",
+   "quote": "Ha sido representado desde los tiempos del reino de Ayutthaya.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Khon",
+   "quote": "En 1687, Luis XIV de Francia envió al diplomático Simon de la Loubère a registrar todo lo que vio en el reino de Siam.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Khon",
+   "quote": "En 2018 en su 13º reunión, fue inscrito como patrimonio cultural inmaterial de la humanidad por la UNESCO.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Khon",
+   "quote": "Tradicionalmente es interpretado sólo en la corte real por hombres enmascarados acompañados por narradores y un conjunto tradicional de piphat.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 3,
+  "hal": 0,
+  "eric": 0
+ }
+}

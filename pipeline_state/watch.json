@@ -59,7 +59,12 @@
     "https://europepmc.org/article/MED/42903335",
     "https://europepmc.org/article/MED/42824285",
     "https://europepmc.org/article/MED/42719705",
-    "https://europepmc.org/article/MED/42718450"
+    "https://europepmc.org/article/MED/42718450",
+    "https://europepmc.org/article/MED/42920643",
+    "https://europepmc.org/article/MED/42582688",
+    "https://europepmc.org/article/MED/42539384",
+    "https://europepmc.org/article/MED/41605164",
+    "https://europepmc.org/article/MED/42293876"
    ],
    "children_and_devices": [
     "https://arxiv.org/abs/2611.07218",
@@ -94,7 +99,7 @@
    "makers_of_motion": "2026-12-21",
    "why_people_stay": "2026-12-22",
    "teaching_with_devices": "2026-12-23",
-   "makers_of_music": "2026-12-16",
+   "makers_of_music": "2026-12-24",
    "children_and_devices": "2026-12-17",
    "natural_behaviour_with_a_person": "2026-12-18",
    "machines_that_befriend": "2026-12-19",
@@ -104,7 +109,7 @@
    "makers_of_motion": 10,
    "why_people_stay": 10,
    "teaching_with_devices": 10,
-   "makers_of_music": 5,
+   "makers_of_music": 10,
    "children_and_devices": 5,
    "natural_behaviour_with_a_person": 5,
    "machines_that_befriend": 5,
@@ -114,7 +119,7 @@
    "makers_of_motion": 6,
    "why_people_stay": 8,
    "teaching_with_devices": 5,
-   "makers_of_music": 3,
+   "makers_of_music": 6,
    "children_and_devices": 2,
    "natural_behaviour_with_a_person": 1,
    "machines_that_befriend": 4,
@@ -632,6 +637,54 @@
      "read": "gemini-3.5-flash-lite",
      "confirmed": "gemini-3.1-flash-lite"
     }
+   },
+   {
+    "on": "2026-12-24",
+    "subject": "makers_of_music",
+    "title": "Building music AI in Nigeria: Korin AI and the contradictions of GenAI futures",
+    "published": "2026-08-12",
+    "journal": "AI & society",
+    "address": "https://europepmc.org/article/MED/42920643",
+    "says": "Korin AI in Nigeria shows how music GenAI in the Global South combines decolonial ambitions for local sounds with unequal dependencies on global capital and legal structures.",
+    "touches": "C4",
+    "how": "supports",
+    "why": "Highlights the complex legal and infrastructural realities of securing music rights and data in developing regions.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-24",
+    "subject": "makers_of_music",
+    "title": "A study on the emotional accuracy of generative AI music from the perspective of the \"Emotion Wheel\" theory",
+    "published": "2026-07-17",
+    "journal": "Frontiers in psychology",
+    "address": "https://europepmc.org/article/MED/42539384",
+    "says": "Human-composed music has higher emotional expression accuracy than Suno AI for high-arousal emotions like rage, ecstasy, and terror, but not for grief.",
+    "touches": "M4",
+    "how": "supports",
+    "why": "Demonstrates current limitations of AI-generated music in accurately conveying specific high-arousal emotional states.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-24",
+    "subject": "makers_of_music",
+    "title": "Exploring Security Vulnerabilities in Multilingual Speech Translation Systems via Deceptive Inputs",
+    "published": "2026-06-01",
+    "journal": "IEEE transactions on pattern analysis and machine intelligence",
+    "address": "https://europepmc.org/article/MED/41605164",
+    "says": "Speech translation systems have systemic vulnerabilities to imperceptible audio perturbations and adversarial music, misleading models into harmful outputs.",
+    "touches": "E4",
+    "how": "supports",
+    "why": "Exposes technical vulnerabilities in processing audio and speech securely in neural systems.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
    }
   ],
   "nights": [
@@ -794,8 +847,23 @@
     ],
     "how": "read",
     "kept": 2
+   },
+   {
+    "day": "2026-12-24",
+    "subject": "makers_of_music",
+    "index_away": "arXiv",
+    "in_the_index": 25,
+    "given_newest_first": false,
+    "new": 5,
+    "readings": 5,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "how": "read",
+    "kept": 3
    }
   ],
-  "turn": 11
+  "turn": 12
  }
 }

@@ -1,0 +1,810 @@
+{
+ "slug": "zwiefacher",
+ "name": "Zwiefacher",
+ "pack_version": "e2",
+ "built_at": "2026-12-24T19:37:25Z",
+ "researched_at": "2026-12-24T17:49:46Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced Bavarian folk dancer who explains complex meter changes through simple rhythmic song mnemonics.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Zwiefacher",
+   "Bairischer",
+   "Grad und Ungrad",
+   "Ubern Fuass",
+   "Schweinauer"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Zwiefacher",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance That Switches Time",
+     "This is Zwiefacher. Documented from 1740 to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (W4Kan3M-ypc)",
+     "Title card: Zwiefacher · Germany · Documented from 1740 to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [],
+    "on_screen": [
+     "Map: Germany · Europe",
+     "Image — MISSING"
+    ],
+    "music": "underscore",
+    "needs": [
+     "origins_and_history"
+    ]
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore",
+    "needs": [
+     "occasions_and_meaning"
+    ]
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Watch for Dreher pivot, Waltz turn."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (W4Kan3M-ypc)",
+     "Captions name each signature move as it appears",
+     "Formation: Couples turning on place or moving counterclockwise around the room"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Listen for the accordion, fiddle, brass, clarinet.",
+     "The pulse is Alternating 3/4 and 2/4 at about 180 beats a minute.",
+     "Bright folk ensemble music featuring sudden, crisp shifts between fluid 3/4 waltz feel and driving 2/4 march/pivot rhythm, frequently supported by vocal mnemonic rhymes."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Shifting pattern of 3/4 waltz measures and 2/4 Dreher measures (e.g. W W D D or D D D W W)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "music_and_instruments"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting",
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Names on screen as they are spoken"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures",
+     "lineage"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Zwiefacher is influence of waltz: Provides the 3/4 time steps and closed turning hold used in Zwiefacher.",
+     "Zwiefacher is influence of Dreher: Provides the 2/4 walking pivot steps integrated into meter shifts.",
+     "Zwiefacher is variant of Furiant: Bohemian dance variant built on alternating 2/4 and 3/4 accents."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Walzerschritt: Smooth three-beat step used during 3/4 meter bars, executing turning movement.",
+     "Dreherschritt: Flat walking pivot step executed on every beat during 2/4 meter bars to accelerate couple rotation.",
+     "Count it: count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the Bavarian couple dance where music and footwork suddenly shift between 3/4 waltz and 2/4 pivot rhythms.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master basic Dreher pivot steps in 2/4 time",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master basic Dreher pivot steps in 2/4 time.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Bavarian folk dancer who explains complex meter changes through simple rhythmic song mnemonics."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, tightly closed couple stance",
+      "Closed waltz hold; lead's hands on partner's back, follow's hands on partner's shoulders",
+      "Torso aligned closely with partner to maintain balance during rapid spinning"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars. The meter is Alternating 3/4 and 2/4.",
+      "Rhythm pattern: Shifting pattern of 3/4 waltz measures and 2/4 Dreher measures (e.g. W W D D or D D D W W).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 125 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Walzerschritt: Smooth three-beat step used during 3/4 meter bars, executing turning movement.",
+      "Step 2: Dreherschritt: Flat walking pivot step executed on every beat during 2/4 meter bars to accelerate couple rotation.",
+      "Footwork from the sources: Alternating between 3-beat waltz steps (Walzerschritte) and 2-beat walking pivot steps (Dreherschritte)",
+      "Drill: Solo walking pivot steps in 2/4 count"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Partnered turning in 2/4 closed hold"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Losing hold during meter transitions or miscounting beat patterns."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform arm framing and foot tapping in place, alternating 3 counts (waltz) and 2 counts (Dreher). · For children: Sing mnemonic lyrics out loud while switching step types on musical cues."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform arm framing and foot tapping in place, alternating 3 counts (waltz) and 2 counts (Dreher).",
+      "For children: Sing mnemonic lyrics out loud while switching step types on musical cues."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 180 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master basic Dreher pivot steps in 2/4 time.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Seamless transition between 3/4 waltz and 2/4 Dreher",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Seamless transition between 3/4 waltz and 2/4 Dreher.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Bavarian folk dancer who explains complex meter changes through simple rhythmic song mnemonics."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, tightly closed couple stance",
+      "Closed waltz hold; lead's hands on partner's back, follow's hands on partner's shoulders",
+      "Torso aligned closely with partner to maintain balance during rapid spinning"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars. The meter is Alternating 3/4 and 2/4.",
+      "Rhythm pattern: Shifting pattern of 3/4 waltz measures and 2/4 Dreher measures (e.g. W W D D or D D D W W).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 125 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Walzerschritt: Smooth three-beat step used during 3/4 meter bars, executing turning movement.",
+      "Step 2: Dreherschritt: Flat walking pivot step executed on every beat during 2/4 meter bars to accelerate couple rotation.",
+      "Drill: Counting mnemonic patterns out loud while stepping"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Dreher pivot: Rapid walking pivot step executed in 2/4 time bars to spin the couple tightly.",
+      "Waltz turn: Fluid 3/4 time turning step matching odd-meter bars.",
+      "Drill: Executing 2 bars of waltz followed by 2 bars of Dreher with a partner"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Losing hold during meter transitions or miscounting beat patterns."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform arm framing and foot tapping in place, alternating 3 counts (waltz) and 2 counts (Dreher). · For children: Sing mnemonic lyrics out loud while switching step types on musical cues."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform arm framing and foot tapping in place, alternating 3 counts (waltz) and 2 counts (Dreher).",
+      "For children: Sing mnemonic lyrics out loud while switching step types on musical cues."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Couples turning on place or moving counterclockwise around the room"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 180 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Seamless transition between 3/4 waltz and 2/4 Dreher.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Zwiefacher",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Zwiefacher.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Bavarian folk dancer who explains complex meter changes through simple rhythmic song mnemonics."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, tightly closed couple stance",
+      "Closed waltz hold; lead's hands on partner's back, follow's hands on partner's shoulders",
+      "Torso aligned closely with partner to maintain balance during rapid spinning"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars. The meter is Alternating 3/4 and 2/4.",
+      "Rhythm pattern: Shifting pattern of 3/4 waltz measures and 2/4 Dreher measures (e.g. W W D D or D D D W W).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 125 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Walzerschritt: Smooth three-beat step used during 3/4 meter bars, executing turning movement.",
+      "Step 2: Dreherschritt: Flat walking pivot step executed on every beat during 2/4 meter bars to accelerate couple rotation."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Dreher pivot: Rapid walking pivot step executed in 2/4 time bars to spin the couple tightly.",
+      "Waltz turn: Fluid 3/4 time turning step matching odd-meter bars."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Losing hold during meter transitions or miscounting beat patterns."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform arm framing and foot tapping in place, alternating 3 counts (waltz) and 2 counts (Dreher). · For children: Sing mnemonic lyrics out loud while switching step types on musical cues."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform arm framing and foot tapping in place, alternating 3 counts (waltz) and 2 counts (Dreher).",
+      "For children: Sing mnemonic lyrics out loud while switching step types on musical cues."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Couples turning on place or moving counterclockwise around the room"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 180 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Zwiefacher.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 180,
+  "meter": "Alternating 3/4 and 2/4",
+  "rhythm_pattern": "Shifting pattern of 3/4 waltz measures and 2/4 Dreher measures (e.g. W W D D or D D D W W)",
+  "instruments": [
+   "accordion",
+   "fiddle",
+   "brass",
+   "clarinet"
+  ],
+  "vocal_style": "Mnemonic song texts sung by dancers or performers to track rhythmic changes",
+  "musical_form": "Sectional with alternating metric phrases",
+  "mood": [
+   "lively",
+   "brisk",
+   "playful",
+   "rhythmic"
+  ],
+  "sound_description": "Bright folk ensemble music featuring sudden, crisp shifts between fluid 3/4 waltz feel and driving 2/4 march/pivot rhythm, frequently supported by vocal mnemonic rhymes.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Zwiefacher (Germany). Meter Alternating 3/4 and 2/4. Tempo about 180 bpm. Rhythm pattern: Shifting pattern of 3/4 waltz measures and 2/4 Dreher measures (e.g. W W D D or D D D W W). Instruments: accordion, fiddle, brass, clarinet. Vocal style: Mnemonic song texts sung by dancers or performers to track rhythmic changes. Form: Sectional with alternating metric phrases. Mood: lively, brisk, playful, rhythmic. It should sound like this: Bright folk ensemble music featuring sudden, crisp shifts between fluid 3/4 waltz feel and driving 2/4 march/pivot rhythm, frequently supported by vocal mnemonic rhymes. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 125
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 180
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "W4Kan3M-ypc",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress: the sources do not describe the costume yet",
+   "dress_the_narrator": false,
+   "restricted_attire": false,
+   "from_sources": null,
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Couples spinning continuously on tavern dance floors",
+   "Close-up of footwork switching instantly from 3-beat to 2-beat patterns",
+   "Musicians playing accordion and brass while singers call mnemonic lyrics"
+  ],
+  "costume_notes": null,
+  "setting_notes": null,
+  "map": {
+   "country": "Germany",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "508 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 508,
+  "counting": "count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "remate",
+   "right left right",
+   "hop back",
+   "un dos",
+   "let's go",
+   "putar"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "the origins & history section",
+  "the occasions & meaning section",
+  "the how-it-is-danced section",
+  "the music & instruments section",
+  "the costume & setting section",
+  "notable figures",
+  "lineage",
+  "teaching steps written out"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Zwiefacher",
+  "https://www.wikidata.org/wiki/Q244630",
+  "https://de.wikipedia.org/wiki/Zwiefacher",
+  "https://fr.wikipedia.org/wiki/Zwiefacher"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "13f648fe94cc12886c42bbd719299382b60fdc94e8af2d7cbe68de6faed43286",
+ "hero_checked": "pass"
+}

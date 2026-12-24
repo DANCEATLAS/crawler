@@ -240,7 +240,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -250,14 +250,14 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -283,12 +283,16 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "improvisational footwork",
+     "second": "quick foot placements"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -337,13 +341,13 @@
   },
   "counts": {
    "held": 1,
-   "general": 0,
+   "general": 1,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 6,
+   "read": 3,
+   "not_compared": 2,
    "one": 6
   }
  },
  "more": "d/gwoka.json",
- "updated": "2026-12-22"
+ "updated": "2026-12-24"
 }
