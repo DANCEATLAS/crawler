@@ -1,12 +1,12 @@
 # Limbo (dance) — episode pack
 
-*Status: complete · built 2026-12-24 · judge 9.5 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-25 · judge 9.5 · 6/6 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic Trinidadian cultural historian and master dancer.
 **Say it:** Limbo (dance)
 
-## Episode 1 · Meet Limbo (dance) · 9 min
+## Episode 1 · Meet Limbo (dance) · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: How Low Can You Go? The Story of Limbo
@@ -73,14 +73,10 @@ NARRATION: Limbo (dance) is shares music of Mento: Jamaican mento bands in the 1
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Stand facing the horizontal bar with feet planted wider than hip-width (akimbo).
-NARRATION: Bend knees forward while leaning the torso and head directly backward with chest facing upward.
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: While historically performed at funeral wakes and symbolizing life overcoming death, limbo is widely practiced today as a secular public dance, folkloric display, and competitive game.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore how an 19th-century Tobago wake ritual transformed into Trinidad's world-record-breaking national game.
@@ -88,219 +84,7 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master high-bar back clearance. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master high-bar back clearance..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Trinidadian cultural historian and master dancer.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Torso arched deeply backward with chest facing upward toward the sky, knees bent sharply forward over feet akimbo.
-NARRATION: Arms held extended outward or along the sides to maintain balance without touching the floor.
-NARRATION: Hips pushed forward and up while torso arches backward into maximum thoracic and lumbar extension.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
-NARRATION: Rhythm pattern: Afro-Caribbean calypso beat or Jamaican mento clave rhythm..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stand facing the horizontal bar with feet planted wider than hip-width (akimbo).
-NARRATION: Step 2: Bend knees forward while leaning the torso and head directly backward with chest facing upward.
-NARRATION: Footwork from the sources: Small shuffling forward steps taken on the soles of feet akimbo with knees extended outward.
-NARRATION: Drill: Practice wide stance akimbo with forward knee bend.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Shuffle feet slowly forward, advancing the hips under the bar without letting knees, hands, or back touch the floor.
-NARRATION: Step 4: Pass chest and face completely under the bar without turning the neck to the side.
-NARRATION: Drill: Execute chest-up backward lean leaning against a wall.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Shuffle forward under a bar at chest height.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid touching the floor with hands, back, or knees; avoid twisting the head or neck to the side.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Sit upright in a chair and practice leaning the upper back against a cushion while extending arms forward. · For children: Set up a soft pool noodle bar held by two leaders, lowering it slightly after each child takes a turn passing under.
-MUSIC: silence
-OPTIONS: Seated or supported option: Sit upright in a chair and practice leaning the upper back against a cushion while extending arms forward. · For children: Set up a soft pool noodle bar held by two leaders, lowering it slightly after each child takes a turn passing under. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master high-bar back clearance..
-NARRATION: Originally reflecting the cycle of life and death at funeral wakes, limbo transformed into Trinidad and Tobago's unofficial national game alongside steelpan and calypso.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Clear mid-level bar height. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Clear mid-level bar height..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Trinidadian cultural historian and master dancer.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Torso arched deeply backward with chest facing upward toward the sky, knees bent sharply forward over feet akimbo.
-NARRATION: Arms held extended outward or along the sides to maintain balance without touching the floor.
-NARRATION: Hips pushed forward and up while torso arches backward into maximum thoracic and lumbar extension.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
-NARRATION: Rhythm pattern: Afro-Caribbean calypso beat or Jamaican mento clave rhythm..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Return torso to an upright standing position once clear of the bar.
-NARRATION: Drill: Lower bar to waist height while sustaining backward arch.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Limbo Arch: Bending knees forward and leaning the chest fully backward to clear a horizontal pole.
-NARRATION: Drill: Maintain rhythm while shuffling feet under low clearance.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid touching the floor with hands, back, or knees; avoid twisting the head or neck to the side.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Sit upright in a chair and practice leaning the upper back against a cushion while extending arms forward. · For children: Set up a soft pool noodle bar held by two leaders, lowering it slightly after each child takes a turn passing under.
-MUSIC: silence
-OPTIONS: Seated or supported option: Sit upright in a chair and practice leaning the upper back against a cushion while extending arms forward. · For children: Set up a soft pool noodle bar held by two leaders, lowering it slightly after each child takes a turn passing under. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Single-file approach along a linear path passing directly beneath a horizontal bar.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Clear mid-level bar height..
-NARRATION: Julia Edwards ('First Lady of Limbo') introduced fire bars and human-limb obstacles while touring globally in the 1950s and 1960s.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Clear low-clearance bar under 18 inches. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Clear low-clearance bar under 18 inches..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Trinidadian cultural historian and master dancer.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Torso arched deeply backward with chest facing upward toward the sky, knees bent sharply forward over feet akimbo.
-NARRATION: Arms held extended outward or along the sides to maintain balance without touching the floor.
-NARRATION: Hips pushed forward and up while torso arches backward into maximum thoracic and lumbar extension.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
-NARRATION: Rhythm pattern: Afro-Caribbean calypso beat or Jamaican mento clave rhythm..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Pass chest and face completely under the bar without turning the neck to the side.
-NARRATION: Step 2: Return torso to an upright standing position once clear of the bar.
-NARRATION: Drill: Deep quadriceps drop with spine parallel to ground.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Limbo Arch: Bending knees forward and leaning the chest fully backward to clear a horizontal pole.
-NARRATION: Drill: Controlled low shuffle without touching hands or knees to ground.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid touching the floor with hands, back, or knees; avoid twisting the head or neck to the side.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Sit upright in a chair and practice leaning the upper back against a cushion while extending arms forward. · For children: Set up a soft pool noodle bar held by two leaders, lowering it slightly after each child takes a turn passing under.
-MUSIC: silence
-OPTIONS: Seated or supported option: Sit upright in a chair and practice leaning the upper back against a cushion while extending arms forward. · For children: Set up a soft pool noodle bar held by two leaders, lowering it slightly after each child takes a turn passing under. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Single-file approach along a linear path passing directly beneath a horizontal bar.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Clear low-clearance bar under 18 inches..
-NARRATION: Originating from traditional West African movement roots such as the legba or legua game, limbo developed in 19th-century Tobago wakes, transitioned through 1940s Trinidadian revivals, and expanded into global popular culture and resort recreation.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 
@@ -327,9 +111,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 508 tutorial(s) of the folk-circle family studied · videos studied: 508
+Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; right left right; hop back; un dos; let's go; putar
+Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (6): https://en.wikipedia.org/wiki/Limbo_(dance); https://www.wikidata.org/wiki/Q1756379; https://es.wikipedia.org/wiki/Limbo_(juego); https://fr.wikipedia.org/wiki/Limbo_(danse); https://de.wikipedia.org/wiki/Limbo_(Tanz); https://it.wikipedia.org/wiki/Limbo_(ballo)

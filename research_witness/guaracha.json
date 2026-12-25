@@ -1,0 +1,175 @@
+{
+ "slug": "guaracha",
+ "version": 4,
+ "fingerprint": "8f3215681707da0d",
+ "asked_at": "2026-12-25T18:08:38Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Guaracha",
+   "kind": "encyclopedia",
+   "chars": 11237
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Guaracha",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Guaracha",
+   "kind": "encyclopedia",
+   "chars": 2987
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Guaracha",
+   "kind": "encyclopedia",
+   "chars": 737
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Guaracha",
+   "kind": "encyclopedia",
+   "chars": 1005
+  },
+  {
+   "url": "http://www.flamencoinvestigacion.es/070804-2014/musica-historia-zapateado.pdf",
+   "kind": "study",
+   "chars": 796,
+   "index": "doaj",
+   "title": "Música e historia del Zapateado"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The guaracha is a genre of rapid tempo and comic or picaresque lyrics.",
+   "stands_on": "https://en.wikipedia.org/wiki/Guaracha",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Guaracha",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La guaracha cubana o simplemente guaracha es un género de música y baile que se originó en Cuba, de tempo rápido y letra cómica o picaresca."
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Guaracha",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "A guaracha é um gênero de música popular de Cuba, de ritmo rápido e letras cômicas ou picarescas."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "It was historically described as a dance for the lower classes or 'rabble'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Guaracha",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Guaracha was one of the first Cuban dances performed by independent couples.",
+   "stands_on": "https://en.wikipedia.org/wiki/Guaracha",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The genre uses a soloist-choro structure with improvised daily references.",
+   "stands_on": "https://en.wikipedia.org/wiki/Guaracha",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Guaracha",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La guaracha empleaba la estructura de solista y coro, es decir, que los versos eran distribuidos entre el solista y el coro, se improvisaba, y se hacían referencias a sucesos cotidianos, salpicados de ingeniosas agudezas."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1869, a bufo theatre performance was attacked by Spanish volunteers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Guaracha",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music often combines 6/8 and 2/4 rhythmic meters.",
+   "stands_on": "https://en.wikipedia.org/wiki/Guaracha",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Guaracha",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le genre est satirique, burlesque, et composé de chœurs (córo-pregón) et des paroles improvisées sur rythme 3/4, 6/8 ou 2/4."
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Guaracha",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Die Stücke stehen meist im 3/4-, 6/8- oder 2/4-Takt"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The guaracha is considered a living tradition within salsa and trova.",
+   "stands_on": "https://en.wikipedia.org/wiki/Guaracha",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 10,
+  "same": 5,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Guaracha",
+   "quote": "Las guarachas se tocaban y cantaban en teatros musicales y en salones de baile de clase baja.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Guaracha",
+   "quote": "Die Guaracha war lange Zeit Musik der benachteiligten sozialen Schichten",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://de.wikipedia.org/wiki/Guaracha",
+   "quote": "Die häufig zweideutigen, satirischen oder anzüglichen Texte werden von einem Chor und einem Solisten vorgetragen und oft improvisiert.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://fr.wikipedia.org/wiki/Guaracha",
+   "quote": "Aujourd'hui, la guaracha constitue un des éléments de la salsa et devient un signe de l'identité culturelle cubaine.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

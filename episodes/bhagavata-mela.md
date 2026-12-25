@@ -1,6 +1,6 @@
 # Bhagavata Mela — episode pack
 
-*Status: withheld-chapters · built 2026-12-24 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -113,9 +113,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 120 tutorial(s) of the ritual-sacred family studied · videos studied: 120
+Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
 Counting: count the Carnatic tala metric cycles bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side; you have to smile
+Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
 
 Sources (5): https://en.wikipedia.org/wiki/Bhagavata_Mela; https://www.wikidata.org/wiki/Q15788442; https://es.wikipedia.org/wiki/Bhagavata_Mela; https://de.wikipedia.org/wiki/Bhagavata_Mela; https://it.wikipedia.org/wiki/Bhagavata_Mela

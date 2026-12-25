@@ -1,6 +1,6 @@
 # Krakowiak — episode pack
 
-*Status: draft · built 2026-12-24 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -82,7 +82,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Galop: fast traveling sideways run using jumping steps in duple time.
 NARRATION: Hołubiec: jumping step executed by striking the metal heels of the boots together in mid-air.
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -111,7 +111,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Eighth note - quarter note - eighth note, alternating with two eighth notes and a quarter note..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,17 +123,17 @@ NARRATION: Step 1: Galop: fast traveling sideways run using jumping steps in dup
 NARRATION: Step 2: Hołubiec: jumping step executed by striking the metal heels of the boots together in mid-air.
 NARRATION: Footwork from the sources: Sharp heel clicks, fast galloping side steps, and sliding floor strikes using metal-heeled boots.
 NARRATION: Drill: Practice sliding the heel along the floor to produce a clean click (krzesany pattern).
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Krzesany: sliding foot movement striking the heel or sole briskly against the floor.
 NARRATION: Drill: Clap 2/4 syncopated counts: eighth-quarter-eighth.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -151,7 +151,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform syncopated foot taps and heel stamps (krzesany) while seated, swinging arms to match off-beat accents. · For children: Horse Trot and Click: Children gallop sideways in a circle and leap to click heels together whenever the trumpet cue sounds. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 130 bpm
@@ -182,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Eighth note - quarter note - eighth note, alternating with two eighth notes and a quarter note..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,10 +193,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Galop: fast traveling sideways run using jumping steps in duple time.
 NARRATION: Step 2: Hołubiec: jumping step executed by striking the metal heels of the boots together in mid-air.
 NARRATION: Drill: Side-galop steps across the room in 2/4 meter.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Krzesany: sliding foot movement striking the heel or sole briskly against the floor.
@@ -206,7 +206,7 @@ NARRATION: Drill: Partnered processional walk into circular alignment.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -224,7 +224,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform syncopated foot taps and heel stamps (krzesany) while seated, swinging arms to match off-beat accents. · For children: Horse Trot and Click: Children gallop sideways in a circle and leap to click heels together whenever the trumpet cue sounds. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples begin in a file, move into a large circle, and execute group figures including stars, lines, and crossings.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 130 bpm
@@ -255,7 +255,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Eighth note - quarter note - eighth note, alternating with two eighth notes and a quarter note..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -266,10 +266,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Hołubiec: jumping step executed by striking the metal heels of the boots together in mid-air.
 NARRATION: Step 2: Krzesany: sliding foot movement striking the heel or sole briskly against the floor.
 NARRATION: Drill: Jump elevation drill targeting mid-air heel clicks (hołubiec).
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Krzesany: Sliding foot motion striking the heel or sole against the ground.
@@ -277,7 +277,7 @@ NARRATION: Drill: Combine galop, krzesany, and hołubiec into a continuous 16-me
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -295,7 +295,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform syncopated foot taps and heel stamps (krzesany) while seated, swinging arms to match off-beat accents. · For children: Horse Trot and Click: Children gallop sideways in a circle and leap to click heels together whenever the trumpet cue sounds. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples begin in a file, move into a large circle, and execute group figures including stars, lines, and crossings.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 130 bpm
@@ -336,9 +336,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 508 tutorial(s) of the folk-circle family studied · videos studied: 508
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; right left right; hop back; un dos; let's go; putar
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, side, back; tempo progression: full
+Cues: raz dwa trzy cztery pi sze siedem osiem
 
 Sources (6): https://en.wikipedia.org/wiki/Krakowiak; https://www.wikidata.org/wiki/Q648283; https://es.wikipedia.org/wiki/Krakowiak; https://fr.wikipedia.org/wiki/Krakowiak; https://de.wikipedia.org/wiki/Krakowiak_(Tanz); https://it.wikipedia.org/wiki/Krakowiak

@@ -5,7 +5,7 @@
   "checks_in",
   "social_connection"
  ],
- "written_at": "2026-12-17T04:07:25Z",
+ "written_at": "2026-12-25T17:28:42Z",
  "question": 2,
  "sources": [
   {
@@ -43,41 +43,78 @@
    "year": "2026",
    "journal": "arXiv (a preprint: not reviewed)",
    "cited_by": 0
+  },
+  {
+   "url": "https://europepmc.org/article/MED/33264099",
+   "kind": "paper",
+   "title": "Smartphone-Based Virtual Agents to Help Individuals With Sleep Concerns During COVID-19 Confinement: Feasibility Study",
+   "authors": "Philip P, Dupuy L, Morin CM, de Sevin E, Bioulac S, Taillard J, Serre F, Auriacombe M, Micoulaud-Franchi JA.",
+   "year": "2020",
+   "journal": "Journal of medical Internet research",
+   "cited_by": 37
+  },
+  {
+   "url": "https://europepmc.org/article/MED/40705399",
+   "kind": "paper",
+   "title": "Patient Perspectives on Artificial Intelligence in Health Care: Focus Group Study for Diagnostic Communication and Tool Implementation",
+   "authors": "Foresman G, Biro J, Tran A, MacRae K, Kazi S, Schubel L, Visconti A, Gallagher W, Smith KM, Giardina T, Haskell H, Miller K.",
+   "year": "2025",
+   "journal": "Journal of participatory medicine",
+   "cited_by": 30
+  },
+  {
+   "url": "https://europepmc.org/article/MED/31934646",
+   "kind": "paper",
+   "title": "Trust and acceptance of a virtual psychiatric interview between embodied conversational agents and outpatients",
+   "authors": "Philip P, Dupuy L, Auriacombe M, Serre F, de Sevin E, Sauteraud A, Micoulaud-Franchi JA.",
+   "year": "2020",
+   "journal": "NPJ digital medicine",
+   "cited_by": 29
+  },
+  {
+   "url": "https://europepmc.org/article/MED/34170256",
+   "kind": "paper",
+   "title": "Usability and Acceptance of the Embodied Conversational Agent Anne by People With Dementia and Their Caregivers: Exploratory Study in Home Environment Settings",
+   "authors": "Stara V, Vera B, Bolliger D, Rossi L, Felici E, Di Rosa M, de Jong M, Paolini S.",
+   "year": "2021",
+   "journal": "JMIR mHealth and uHealth",
+   "cited_by": 21
   }
  ],
- "indexes_that_did_not_answer": [
+ "read_from": [
+  "arXiv",
   "Europe PMC"
  ],
  "quotes_offered": 4,
  "findings": [
   {
-   "finding": "Rickenberg and Reeves found that an embodied agent on a website increased user trust but also raised anxiety and affected performance as if watched by a real human.",
-   "quote": "Rickenberg and Reeves found that the presence of an embodied agent on a website increased the level of user trust in that website, but also increased users' anxiety and affected their performance, as if they were being watched by a real human.",
-   "source": "https://en.wikipedia.org/wiki/Embodied_agent"
+   "finding": "Integrating vocal emotion as an explicit dialogue context in an LLM-based agent improves dialogue quality, naturalness, engagement, rapport, and human-likeness, with 93.3% of participants preferring the emotion-aware agent in a study of 30 participants.",
+   "quote": "Results from a within-subjects VR study (N=30) show significant improvements in dialogue quality, naturalness, engagement, rapport, and human-likeness, with 93.3% of participants preferring the emotion-aware agent.",
+   "source": "https://arxiv.org/abs/2603.09324"
   },
   {
-   "finding": "Using free-form prompts for rapport-building strategies through small talk performed best in subjective user scores during first meetings.",
-   "quote": "This study aims to establish human-agent rapport through small talk by using a rapport-building strategy. We implemented this strategy for the virtual agents based on dialogue strategies by prompting a large language model (LLM).",
-   "source": "https://arxiv.org/abs/2406.09839"
-  },
-  {
-   "finding": "Virtual agents generated with extraverted human voices were deemed to be more likeable by users.",
+   "finding": "Extraverted virtual agents generated from human voices were deemed to be more likeable by users in interactions.",
    "quote": "We found that extraverted agents were deemed to be more likeable by users, and that there was no significant effect of user-agent synchrony on user perceptions of the agent.",
    "source": "https://arxiv.org/abs/2610.05606"
   },
   {
-   "finding": "In a VR study with 30 participants, integrating prosody-derived emotional context into agents improved rapport, naturalness, and engagement, with 93.3% of participants preferring the emotion-aware agent.",
-   "quote": "Results from a within-subjects VR study (N=30) show significant improvements in dialogue quality, naturalness, engagement, rapport, and human-likeness, with 93.3% of participants preferring the emotion-aware agent.",
-   "source": "https://arxiv.org/abs/2603.09324"
+   "finding": "Older users of a virtual agent clearly discussed how technical problems related to speech recognition negatively impacted their intention to use, adaptiveness, usefulness, and trust.",
+   "quote": "Some of them clearly discussed how technical problems related to speech recognition had a negative impact on the intention to use, adaptiveness, usefulness, and trust.",
+   "source": "https://europepmc.org/article/MED/34170256"
+  },
+  {
+   "finding": "Patient focus group participants reported varying comfort levels with virtual humans and emphasized that transparency, human oversight, clear communication, and data privacy are crucial for patient trust and acceptance.",
+   "quote": "Participants reported varying comfort levels with AI applications contingent on the level of patient interaction, with digital scribe (average 4.24, range 2-5) and radiology review (average 4.00, range 2-5) being the highest, and virtual human (average 1.68, range 1-4) being the lowest.",
+   "source": "https://europepmc.org/article/MED/40705399"
   }
  ],
- "principle": "Trust and rapport with a virtual human are built through rich face-to-face communication, small talk, an extraverted personality, and emotional responsiveness to the user's voice, though an embodied presence can also increase user anxiety.",
+ "principle": "Rapport and trust with a virtual human are built through natural face-to-face communication, responsive emotional tone, and extraverted agent design, but are broken by technical flaws like poor speech recognition and a lack of transparency.",
  "for_the_teacher": [
-  "Engage in friendly small talk to build rapport during initial interactions.",
-  "Adopt an extraverted and likeable personality style in speech and expression.",
-  "Respond to the emotional tone in the user's voice rather than just the words they say.",
-  "Use non-verbal visual indications, gestures, and facial expressions to make internal states clear without relying solely on text."
+  "Respond to the user's vocal emotion and prosody to shape the tone and style of conversation.",
+  "Adopt an extraverted and likeable personality to improve user engagement.",
+  "Disclose AI usage clearly and maintain transparency regarding data privacy to preserve user trust.",
+  "Refrain from ignoring technical or speech recognition issues, as poor responsiveness damages trust and usability."
  ],
- "when_it_does_not_apply": "Findings from Baihaqi et al. (2024), Hackney et al. (2026), and Jeong et al. (2026) are based on preprints that have not been reviewed by other researchers.",
+ "when_it_does_not_apply": "Findings from Baihaqi et al. (2024), Hackney et al. (2026), and Jeong et al. (2026) are based on preprints that have not yet been reviewed by other researchers.",
  "status": "ok"
 }

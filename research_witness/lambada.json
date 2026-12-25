@@ -1,0 +1,144 @@
+{
+ "slug": "lambada",
+ "version": 4,
+ "fingerprint": "4c2ca5b9882a044c",
+ "asked_at": "2026-12-25T18:18:37Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Lambada_(dance)",
+   "kind": "encyclopedia",
+   "chars": 13603
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Lambada",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Lambada",
+   "kind": "encyclopedia",
+   "chars": 5840
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Lambada",
+   "kind": "encyclopedia",
+   "chars": 3207
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Lambada",
+   "kind": "encyclopedia",
+   "chars": 317
+  },
+  {
+   "url": "https://hal.science/hal-03689566v1",
+   "kind": "study",
+   "chars": 2832,
+   "index": "hal",
+   "title": "Origines et ramifications diasporiques de la culture zouk aux Amériques / The Diasporic Ramifications of Zouk in the Americas"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Lambada originated in the state of Pará in Brazil.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lambada_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The word lambada means strong slap or hit in Portuguese.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lambada_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Lambada",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "lambada significa \"golpe fuerte\", en portugués"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1976 Pinduca recorded Lambada (Sambão), the first Brazilian track released under the lambada label.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lambada_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Mestre Vieira recorded Lambada das Quebradas in 1976, released officially in 1978.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lambada_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The French group Kaoma sold five million singles of Lambada in 1989.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lambada_(dance)",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Lambada",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La Lambada est, en France, dans le Top-10 des chansons les plus vendues de tous les temps (1 735 000 exemplaires)."
+    }
+   ]
+  },
+  {
+   "text": "Lambada contests at Lambateria UM disqualified contestants if they separated during the dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lambada_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 1,
+  "otherwise": 1,
+  "part": 2,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://pt.wikipedia.org/wiki/Lambada",
+   "quote": "A lambada é um gênero musical com origens na Região Norte do Brasil, mais especificamente no estado do Pará nos anos 1970.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://pt.wikipedia.org/wiki/Lambada",
+   "quote": "O nome \"lambada\" e a mistura do carimbó com a música metálica e eletrônica do Caribe caíram no gosto popular e se disseminaram, numa primeira fase, até a Região Nordeste do Brasil.",
+   "why": "no"
+  },
+  {
+   "statement": 3,
+   "source": "https://pt.wikipedia.org/wiki/Lambada",
+   "quote": "Porém, em 1978 foi lançado \"Lambada das Quebradas\" (gravadora Continental), álbum do guitarrista paraense Mestre Vieira, o qual foi o primeiro LP com temas musicais desenvolvidos exclusivamente para o gênero.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 1,
+  "eric": 0
+ }
+}

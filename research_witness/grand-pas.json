@@ -1,0 +1,116 @@
+{
+ "slug": "grand-pas",
+ "version": 4,
+ "fingerprint": "7c933984842274ab",
+ "asked_at": "2026-12-25T18:08:34Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Grand_pas",
+   "kind": "encyclopedia",
+   "chars": 2065
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Grand_pas",
+   "kind": "encyclopedia",
+   "chars": 2677
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "A Grand pas, or Grand pas classique is a suite of pure dance numbers that is devoid of dramatic action.",
+   "stands_on": "https://en.wikipedia.org/wiki/Grand_pas",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Grand pas traditionally consists of a combination of particular dances: an Entrée, a Grand adage, variations, and finally the Coda.",
+   "stands_on": "https://en.wikipedia.org/wiki/Grand_pas",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Marius Petipa created a famous Grand pas for his 1881 revival of the ballet Paquita.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Grand_pas",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Grand_pas",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "A well-known example of such a piece is the grand pas created by Marius Petipa in 1881 for his revival of the ballet Paquita, known today as Paquita Grand Pas Classique."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "When a Grand Pas is called a Grand pas classique, it means classical technique prevails and there is no character dance.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Grand_pas",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Grand pas is considered a pièce de résistance in the context of a full-length ballet.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Grand_pas",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Grand_pas",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "serving strictly as the pièce de résistance in the context of a full-length ballet performance"
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 2,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Grand_pas",
+   "quote": "Il est simplement une exhibition de danse et ne contribue en aucune manière à l'intrigue.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Grand_pas",
+   "quote": "Un Grand pas consiste habituellement en une Entrée, un Grand Adage (voir Adage) et, occasionnellement, une danse pour le corps de ballet (la danse porte parfois le nom de Ballabile). Le Grand Pas peut inclure, de façon optionnelle, des vari",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Grand_pas",
+   "quote": "In a grand pas classique, classical ballet technique prevails and the piece itself does not carry the action of the ballet forward.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,13 +1,58 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "A couple dance where the man circles the woman, maintaining a strict physical distance.",
+      "hips_and_torso": "The man's upper torso and hips must remain strictly rigid and motionless.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Non-contact couple dance; the man must never touch the woman at any point.",
+      "posture": "The man maintains a completely motionless upper body throughout the dance; the woman holds a modest, soft posture with eyes kept downcast.",
+      "signature_moves": [
+        {
+          "description": "The female dancer glides smoothly over the floor, giving the appearance of floating like a swan.",
+          "name": "Gliding step"
+        }
+      ],
+      "tempo_feel": "Smooth and gliding for the female; controlled and precise for the male.",
+      "what_to_avoid": "Physical contact between partners, upper body movement by the male dancer, or breaking eye contact."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "romantic",
+        "dignified",
+        "courtly",
+        "restrained"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Couple dance consisting of one man and one woman.",
+      "level_notes": "Extremely high technical demand requiring perfect upper-body stillness from the male dancer and smooth gliding footwork from the female dancer.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "53f7c0c5dc28751f9e1134b189b6869263acc32480489566f97708e996ad13db",
+  "fingerprint": "c41a65e7a2bd8687b612941bdb52d65f4ddb90c357cd0eec59c8063f82c273aa",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,8 +60,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: footwork",
       "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
@@ -33,7 +77,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific footwork technique produces the gliding motion of the female dancer in Kartuli? Evidence needed: Video analysis or pedagogical manuals detailing female Kartuli step mechanics."
     ]
   },
   "id": "atlas:kartuli",
@@ -44,7 +89,17 @@
   ],
   "music_options": [],
   "name": "Kartuli",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "65ffccce5f3e2ffd",
+      "next_evidence": "Video analysis or pedagogical manuals detailing female Kartuli step mechanics.",
+      "question": "What specific footwork technique produces the gliding motion of the female dancer in Kartuli?",
+      "source": "https://en.wikipedia.org/wiki/Georgian_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork mechanics are absent from text sources, preventing step-by-step instructional breakdowns."
+    }
+  ],
   "research_file": "research_results/kartuli.json",
   "runtime_active": false,
   "scope": {
@@ -57,7 +112,8 @@
   "slug": "kartuli",
   "sources": [
     "https://en.wikipedia.org/wiki/Georgian_dance",
-    "https://georgia.travel/why-georgia-georgian-dance"
+    "https://www.wikidata.org/wiki/Q4216273",
+    "https://fr.wikipedia.org/wiki/Tsekva_kartouli"
   ],
   "state": "researching",
   "video_evidence": [

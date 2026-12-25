@@ -1,0 +1,823 @@
+{
+ "slug": "pentozali",
+ "name": "Pentozali",
+ "pack_version": "e2",
+ "built_at": "2026-12-25T18:06:04Z",
+ "researched_at": "2026-12-25T17:20:21Z",
+ "qc_score": 9.7,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced Cretan folk dancer who demonstrates both the rigid strength needed for the supporting anchor role and the athletic precision of the lead leaps.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Pentozali",
+   "Pentozalis",
+   "five-steps dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Pentozali",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The War Dance of Crete",
+     "This is Pentozali. 18th century (1770–1771)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (b-GKxQHVNQk)",
+     "Title card: Pentozali · Greece · 18th century (1770–1771)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Pentozali is rooted in the island culture of Crete as a traditional war dance associated with resistance and military readiness.",
+     "Its name combines the Greek word for five (pente) with the Cretan word for step (zalos), while playing on the word 'zali' (dizziness).",
+     "Despite the name translating to 'five-steps', the complete dance pattern comprises ten steps."
+    ],
+    "on_screen": [
+     "Map: Greece · Europe",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Historically viewed as a war dance to build morale and project strength, Pentozali retains symbolic links to solidarity, courage, and leadership succession.",
+     "Today, it functions as an everyday staple of social and cultural life across the Aegean islands, with distinct local variations and regional styles.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers execute Pentozali in an incomplete, counterclockwise-rotating circle or line.",
+     "The main line of dancers links by placing their arms over each other's shoulders.",
+     "The movement alternates between moderate pacing and rapid acceleration, with much of the vigorous footwork occurring semi-stationarily as the line turns slowly.",
+     "Watch for Lead Acrobatics."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (b-GKxQHVNQk)",
+     "Captions name each signature move as it appears",
+     "Formation: Incomplete open circle or line moving slowly counterclockwise."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical performance of Pentozali is strictly instrumental.",
+     "The lead melody is carried by either the pear-shaped, bowed Cretan lyra or the violin.",
+     "Listen for the Cretan lyra, Violin, Laouto.",
+     "Pentozali music is strictly instrumental, led by a pear-shaped bowed Cretan lyra or violin playing a driving, soaring melodic line. The melody is supported by a laouto strummed percussively for rhythmic impact rather than harmonic filler. The musical composition starts at a moderate or fast pace and steadily accelerates, with the lead musician improvising solos to signal step changes and acrobatic leaps."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Movement choices in Pentozali historically intersected with traditional dress.",
+     "Male dancers wore traditional Cretan breeches known as the black vraka, which fit tightly around the waist and thighs while remaining exceptionally loose around the hips, facilitating high jumping and acrobatic maneuvers.",
+     "Female dancers traditionally performed more restrained steps, as long dresses limited high jumping."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The violin player Stefanos Triantafillakis (1715–1800) is historically credited with setting the music for the dance during 1770–1771.",
+     "The lead dancer in any performance takes on a temporary soloist role, demonstrating strength and athletic balance.",
+     "While Pentozali is distinctly the trademark dance of Crete, localized variations and styles exist throughout different islands, including a popular version performed in the Dodecanese archipelago in the Aegean Sea.",
+     "Classified as a traditional Greek folk dance, Pentozali belongs to the family of circle and line dances native to the eastern Mediterranean, preserving elements of historic martial physical culture."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [],
+    "on_screen": [
+     "Connections — MISSING"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover Pentozali, the high-leaping Cretan line dance where community support anchors dynamic physical improvisation.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "the first steps of Pentozali",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: the first steps of Pentozali.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: An experienced Cretan folk dancer who demonstrates both the rigid strength needed for the supporting anchor role and the athletic precision of the lead leaps."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, rigid stability for supporting dancers; dynamic and airborne for the soloist.",
+      "Main line links arms over shoulders; lead dancer and second dancer link hands directly.",
+      "Loose hips enabled by baggy traditional breeches (vraka) allowing high leaping movements."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid unstable support when acting as the second anchor dancer; maintain tight line cohesion.",
+      "Teachers of this dance warn against: just going up and down on the toe instead of hopping"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the first steps of Pentozali.",
+      "Historically viewed as a war dance to build morale and project strength, Pentozali retains symbolic links to solidarity, courage, and leadership succession.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Pentozali",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Pentozali.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: An experienced Cretan folk dancer who demonstrates both the rigid strength needed for the supporting anchor role and the athletic precision of the lead leaps."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, rigid stability for supporting dancers; dynamic and airborne for the soloist.",
+      "Main line links arms over shoulders; lead dancer and second dancer link hands directly.",
+      "Loose hips enabled by baggy traditional breeches (vraka) allowing high leaping movements."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Lead Acrobatics: High leaps and physical improvisation executed by the first dancer while anchored by the second dancer's hand grip."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid unstable support when acting as the second anchor dancer; maintain tight line cohesion.",
+      "Teachers of this dance warn against: just going up and down on the toe instead of hopping"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3.",
+      "Full tempo, the whole sequence, twice. Formation: Incomplete open circle or line moving slowly counterclockwise."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Pentozali.",
+      "The violin player Stefanos Triantafillakis (1715–1800) is historically credited with setting the music for the dance during 1770–1771.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Pentozali",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Pentozali.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: An experienced Cretan folk dancer who demonstrates both the rigid strength needed for the supporting anchor role and the athletic precision of the lead leaps."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, rigid stability for supporting dancers; dynamic and airborne for the soloist.",
+      "Main line links arms over shoulders; lead dancer and second dancer link hands directly.",
+      "Loose hips enabled by baggy traditional breeches (vraka) allowing high leaping movements."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Lead Acrobatics: High leaps and physical improvisation executed by the first dancer while anchored by the second dancer's hand grip."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid unstable support when acting as the second anchor dancer; maintain tight line cohesion.",
+      "Teachers of this dance warn against: just going up and down on the toe instead of hopping"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3.",
+      "Full tempo, the whole sequence, twice. Formation: Incomplete open circle or line moving slowly counterclockwise."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Pentozali.",
+      "Classified as a traditional Greek folk dance, Pentozali belongs to the family of circle and line dances native to the eastern Mediterranean, preserving elements of historic martial physical culture.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "Cretan lyra",
+   "Violin",
+   "Laouto"
+  ],
+  "vocal_style": "instrumental (no vocals)",
+  "musical_form": "Instrumental melody with accelerating tempo directed by the lead musician's improvisations.",
+  "mood": [
+   "vigorous",
+   "intense",
+   "accelerating",
+   "ferocious"
+  ],
+  "sound_description": "Pentozali music is strictly instrumental, led by a pear-shaped bowed Cretan lyra or violin playing a driving, soaring melodic line. The melody is supported by a laouto strummed percussively for rhythmic impact rather than harmonic filler. The musical composition starts at a moderate or fast pace and steadily accelerates, with the lead musician improvising solos to signal step changes and acrobatic leaps.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Pentozali (Greece). Instruments: Cretan lyra, Violin, Laouto. Vocal style: instrumental (no vocals). Form: Instrumental melody with accelerating tempo directed by the lead musician's improvisations.. Mood: vigorous, intense, accelerating, ferocious. It should sound like this: Pentozali music is strictly instrumental, led by a pear-shaped bowed Cretan lyra or violin playing a driving, soaring melodic line. The melody is supported by a laouto strummed percussively for rhythmic impact rather than harmonic filler. The musical composition starts at a moderate or fast pace and steadily accelerates, with the lead musician improvising solos to signal step changes and acrobatic leaps. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "b-GKxQHVNQk",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Movement choices in Pentozali historically intersected with traditional dress. Male dancers wore traditional Cretan breeches known as the black vraka, which fit tightly around the waist and thighs while remaining exceptionally loose around the hips, facilitating high jumping and acrobatic maneuvers. Female dancers traditionally performed more restrained steps, as long dresses limited high jumping. Today, the dance remains a widespread staple of celebration across Crete and regions like the Dodecanese islands.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Black traditional Cretan vraka breeches moving during high leaps.",
+   "Hand-to-hand grip between the soloist and the supporting anchor dancer.",
+   "The pear-shaped Cretan lyra being played with intensity."
+  ],
+  "costume_notes": "Movement choices in Pentozali historically intersected with traditional dress. Male dancers wore traditional Cretan breeches known as the black vraka, which fit tightly around the waist and thighs while remaining exceptionally loose around the hips, facilitating high jumping and acrobatic maneuvers. Female dancers traditionally performed more restrained steps, as long dresses limited high jumping. Today, the dance remains a widespread staple of celebration across Crete and regions like the Dodecanese islands.",
+  "setting_notes": "Historically viewed as a war dance to build morale and project strength, Pentozali retains symbolic links to solidarity, courage, and leadership succession. Today, it functions as an everyday staple of social and cultural life across the Aegean islands, with distinct local variations and regional styles.",
+  "map": {
+   "country": "Greece",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 2"
+  ],
+  "cues": [
+   "hop onto one",
+   "the foot goes forward",
+   "bring your heel up towards your shin",
+   "one big stamp"
+  ],
+  "common_mistakes": [
+   "just going up and down on the toe instead of hopping"
+  ],
+  "segment_order": [
+   "intro",
+   "slow_practice",
+   "context",
+   "breakdown",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "basic step",
+    "counts": "1-2-3",
+    "description": "A hop on the left foot, followed by a step forward and a change of weight."
+   },
+   {
+    "name": "psalidi",
+    "counts": "1-2-3",
+    "description": "A faster version of the basic step."
+   },
+   {
+    "name": "pause",
+    "counts": "1-2-3",
+    "description": "A variation of the basic step that includes a pause."
+   },
+   {
+    "name": "stamp",
+    "counts": "1-2-3",
+    "description": "A variation of the basic step that includes a stamp."
+   },
+   {
+    "name": "double stamp",
+    "counts": "1-2-3",
+    "description": "A variation of the basic step that includes two stamps."
+   },
+   {
+    "name": "curl",
+    "counts": "1-2-3",
+    "description": "A variation of the basic step that includes a curl."
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "two or more connections",
+  "teaching steps written out"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pentozali",
+  "https://www.wikidata.org/wiki/Q3374954"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "b2398bff48578e669156cc3f95fff030b7983d74cb05f264ff0161bc1ba1aeb5",
+ "hero_checked": "pass"
+}

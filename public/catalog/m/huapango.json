@@ -5,17 +5,18 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 13,
-  "missing": 16
+  "held": 3,
+  "one_witness": 12,
+  "missing": 14
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "one witness",
+   "state": "held",
    "value": "Huapango",
    "witnesses": [
-    "one catalogue"
+    "works that Wikidata files under this name",
+    "a work's own title"
    ]
   },
   "tradition": {
@@ -142,10 +143,36 @@
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Cielo rojo",
+     "by": "Hermanos Záizar",
+     "year": "1957",
+     "wikidata": "Q17509584",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Hermanos Záizar",
+     "musicbrainz": "df90db6f-8ae2-48b3-9b09-a98282806d54",
+     "made_a_work_filed_under_the_style": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
    "state": "missing"
@@ -197,5 +224,5 @@
   "the_tradition_is_named": "Mexico, Huasteca",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

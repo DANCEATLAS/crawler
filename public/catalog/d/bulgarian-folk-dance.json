@@ -1,26 +1,29 @@
 {
  "contract": "da_dance_v1",
  "slug": "bulgarian-folk-dance",
- "name": "Bulgarian folk dance",
- "state": "listed",
+ "name": "Bulgarian Folk Dance",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BG"
  ],
  "card": {
   "slug": "bulgarian-folk-dance",
-  "name": "Bulgarian folk dance",
+  "name": "Bulgarian Folk Dance",
   "country": "Bulgaria",
   "country_code": "BG",
+  "flag_emoji": "🇧🇬",
   "region": "Europe",
+  "family": "folk-circle",
   "era": "Pre-Christian/Thracian roots; systematically collected from the 19th century",
-  "tagline": "The umbrella tradition of Bulgarian chain/line dancing.",
-  "profile": "The broad category of Bulgarian folk dance, overwhelmingly built on the horo (хоро) chain/line dance plus the solo/couple rachenitsa. Defined by asymmetrical 'Bulgarian rhythms' (short=2, long=3 units) producing 5/8, 7/8, 9/8, 11/16, 13/16 and 15/16 meters across seven ethnographic regions. Handholds include the V (down), W (shoulder height), shoulder hold and belt-hold (na lesa). Instruments: gaida, gadulka, kaval, tambura and tapan. Danced at weddings, holidays and village gatherings (English Wikipedia; Britannica).",
-  "insight": "Ethnomusicologist Timothy Rice's fieldwork found each generic dance name is tied to a unique repeating pattern of unequal short and long beats; the national repertoire is commonly cited at ~300 chain dances (Radio Bulgaria/BNR, quoting the Taratanci Foundation).",
+  "tagline": "Asymmetrical line and circle dances built on intricate footwork and complex Balkan meters.",
+  "profile": "Bulgarian folk dance encompasses a vibrant tradition of chain and line dances, known generically as horo, along with solo and couple forms like rachenitsa. The hallmark of the tradition is its asymmetrical rhythmic structure, combining short and long beats into complex time signatures ranging from simple 2/4 and 5/16 to intricate 11/16, 15/16, and 25/16 meters. Dancers execute precise footwork patterns while holding hands, arms, shoulders, or sashes across seven recognized ethnographic regions. Historically segregated by gender, lines are now typically mixed, led by a designated leader who guides spatial directions and announces variations.",
+  "insight": "Dancers navigate complex Balkan meters like 11/16, 15/16, and even 25/16 by relying on intuitive counts of quick and slow beats rather than standard metronomic counts.",
   "aliases": [
    "Horo (хоро)",
    "Bulgarian dances",
-   "Bulgarian chain dance"
+   "Bulgarian chain dance",
+   "Хоро"
   ],
   "related": [
    "Pravo",
@@ -29,7 +32,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
-   "https://www.britannica.com/art/horo"
+   "https://www.britannica.com/art/horo",
+   "https://www.wikidata.org/wiki/Q3015619",
+   "https://fr.wikipedia.org/wiki/Danse_bulgare"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
   "wikidata_qid": "Q3015619",
@@ -37,7 +42,7 @@
   "hero_video_youtube_id": "YS0FnrVvOT8",
   "lat": 42.73,
   "lng": 25.49,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_albums": [
    {
@@ -51,6 +56,59 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-25T17:06:15Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Bulgarian folk dance encompasses the traditional line, circle, and partner dances of Bulgaria, defined above all by its intricate relationship with traditional Balkan music. The tradition's defining feature is its use of asymmetrical meters composed of varying combinations of short (\"quick\") and long (\"slow\") beats. Rather than adhering solely to standard even meters, Bulgarian music and dance frequently employ compound structures such as 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, and even compound multi-meter structures reaching 25/16.\n\n### Origins and History\nBulgarian dances reflect deep regional roots across seven distinct ethnographic zones: Northern Bulgaria, Dobruja, Shopluk, Thrace, Strandzha, Macedonia, and the Rhodopes. Each area maintains distinct stylistic nuances, to the extent that an observer can often identify a dancer's home region by their performance of a standard dance like the pravo. Historically, men and women danced in separate lines or held opposite ends of a handkerchief between the last woman and first man to prevent direct contact. Today, lines are generally mixed, though specific gendered holds and traditions persist in staged and village contexts alike.\n\n### How It Is Danced\nMost Bulgarian dances take the form of line or circle dances facing toward the center of the space. In moving lines, the dancer at the right-hand head of the line acts as the leader, tasked with directing the line clear of obstacles and calling step variations in called dances. Joining a line at the head in front of the leader is considered bad manners; new participants join at the tail. Dancers employ specific handholds tailored to the dance's energy and origin: the down-stretched \"V\" hold; the shoulder-height \"W\" hold; the \"teacup hold\" with left hand on the stomach and right arm looped through; the rigid horizontal shoulder hold; and the belt-hold (*na lesa*), where dancers grasp the front of their neighbors' belts left-arm-over-right.\n\n### Music and Instruments\nMusic provides the precise rhythmic foundation for every dance. Regional dances are frequently performed to traditional instruments such as the *gaida* (bagpipe), *tŭpan* (bass drum), *kaval* (flute), *gadulka* (bowed lute), and *tambura* (plucked lute). The musical structure often presents complex sub-divisions where accents are felt in grouped beat counts, such as 2+2+3+2+2 for the 11/16 meter of *kopanitsa*, or 4+2+3 for the 9/16 *daychovo horo*. In practical dance instruction, teachers often use quick and slow beat counts rather than rigid numerical meters to help dancers internalize the asymmetric timing.\n\n### Occasions and Meaning\nBulgarian folk dances are central to community life, performed at village gatherings, weddings, and public holidays, as well as on stage by modern cultural ensembles such as Ensemble Zora in Paris. While some dances retain fixed footwork sequences, others invite step variations, stamps, and foot slaps. In called dances, the leader directs variations, while in open line formats, individuals may introduce subtle personal improvisations while remaining in sync with the line's unified path.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jan_Mrkvi%C4%8Dka-Shopsko_horo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jan_Mrkvi%C4%8Dka-Shopsko_horo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 600,
+    "height": 405,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Ivan Mrkvička / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJan_Mrkvi%C4%8Dka-Shopsko_horo.jpg",
+    "description": "Ivan Mrkvicka. \"Shoppe dance\"."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/CampesinosBailandoElHoroBulgaria1906--neareastpresents00lequuoft.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0c/CampesinosBailandoElHoroBulgaria1906--neareastpresents00lequuoft.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 895,
+    "height": 726,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Le Queux, William, 1864-1927 / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACampesinosBailandoElHoroBulgaria1906--neareastpresents00lequuoft.png",
+    "description": "Bulgarian peasants dancing the horo c. 1906."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/CampesinosB%C3%BAlgarosBailanElHoro--czarferdinandhis00macdrich.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/64/CampesinosB%C3%BAlgarosBailanElHoro--czarferdinandhis00macdrich.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 854,
+    "height": 554,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "MacDonald, John / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACampesinosB%C3%BAlgarosBailanElHoro--czarferdinandhis00macdrich.png",
+    "description": "Bulgarian peasants ready to dance the horo, c 1913."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Children_from_Bulgaria_perform_folk_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Children_from_Bulgaria_perform_folk_dance.jpg/1280px-Children_from_Bulgaria_perform_folk_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3648,
+    "height": 5472,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Biser Todorov / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChildren_from_Bulgaria_perform_folk_dance.jpg",
+    "description": "Children from Bulgaria perform folk dance"
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -71,6 +129,250 @@
    "rachenitsa",
    "kopanitsa"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Bulgaria is divided into seven ethnographic regions: Northern Bulgaria, Dobruja, Shopluk, Thrace, Strandzha, Macedonia, and the Rhodopes. Each region maintains its own distinct dance style, enabling knowledgeable observers to identify regional origins through specific performance nuances. Historically, men and women danced in separate lines or used a handkerchief between the last woman and first man to avoid physical contact, though modern lines are typically mixed.",
+   "how_it_is_danced": "Dancers form straight or curved lines facing the center of the dance space, led by a designated leader at the head of the line who directs spatial movement and calls out variations. Formations utilize several classic holds: the low \"V\" handhold, the shoulder-level \"W\" hold, the \"teacup hold\" (left arm forming a handle on the stomach while looping the right arm), the horizontal shoulder hold, and the left-over-right belt-hold (*na lesa*). Step patterns range from simple repetitive phrases to complex called sequences and improvised variations like stamps and foot slaps.",
+   "music_and_instruments": "Bulgarian dance music is renowned for asymmetrical meters created by combinations of short (quick) and long (slow) beats. Musical accompaniment traditionally features instruments such as the *gaida* (bagpipe) and *tŭpan* (drum). Meter signatures vary from 2/4 and 6/8 up to compound asymmetrical structures like 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 22/16, and 25/16.",
+   "costume_and_setting": "Setting and costume features are tied to community events and traditional village life. Dancers wear regional belts or sashes worn loosely around the waist to facilitate movement during the belt-hold (*na lesa*). Dances are performed in open village squares, community halls, and on theatrical exhibition stages.",
+   "occasions_and_meaning": "Danced during celebrations, village gatherings, social holidays, and stage exhibitions. The tradition serves as a shared expression of regional identity, social unity, and community connection across Bulgarian communities worldwide.",
+   "notable_figures": "Choreographers Kiril Haralmpiev and Ivan Donev created key regional dance routines and choreographies that preserve traditional Bulgarian folklore.",
+   "regional_variants": "Variants reflect specific towns and villages across the seven ethnographic regions, often indicated by geographical suffixes such as *pravo plovdivsko horo* from Plovdiv. Key dance forms include *Pravo*, *Tropanka*, *Opas*, *Shopsko*, *Paydushko*, *Chetvorno*, *Rachenitsa*, *Lesnoto*, *Ginka*, *Svornato*, *Varnensko*, *Elenino*, *Petrunino*, *Daychovo*, *Grancharsko*, *Kopanitsa*, *Krivo plovdivsko*, *Ispaychi*, *Elbasansko*, *Buchimish*, *Yove male mome*, *Sandansko*, *Sedi Donka*, and *Dunavsko*.",
+   "lineage": "A branch of Slavic folk dance traditions rooted in Bulgaria and the broader Balkan peninsula, maintained today through local social practice, regional festivals, and international folk dance ensembles."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Paydushko step-hop: perform a series of four hop-steps moving to the right",
+    "Paydushko cross-step: step right foot across in front of left foot on the quick beat, then transfer weight onto right foot to push left on the slow beat",
+    "Paydushko line retreat: move backward using four hop-steps"
+   ],
+   "rhythm": "Asymmetrical meters characterized by combinations of quick (2 units) and slow (3 units) beats across simple and complex compound time signatures.",
+   "formation": "Straight line, curved line, or concentric broken circles.",
+   "level_notes": "Beginners start with basic repetitive 2/4 or 7/8 line dances using the V-hold or belt-hold before progressing to fast called asymmetrical line dances."
+  },
+  "claims": [
+   {
+    "text": "Bulgarian folk dances are characterized by asymmetrical meters built from combinations of quick and slow beats.",
+    "source": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance"
+   },
+   {
+    "text": "Many Bulgarian dances are line dances where dancers hold hands in straight or curved lines facing the center.",
+    "source": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance"
+   },
+   {
+    "text": "Dancers use the belt hold (na lesa) by holding the front of the belt of adjacent dancers left arm over right.",
+    "source": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance"
+   },
+   {
+    "text": "Bulgaria is divided into seven ethnographic regions with distinct dance styles.",
+    "source": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance"
+   },
+   {
+    "text": "It is bad manners for new dancers to join a dance line at the head in front of the leader.",
+    "source": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance"
+   },
+   {
+    "text": "The basic paydushko horo consists of four hop-steps right, four cross steps left, and four hop-steps backward.",
+    "source": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance"
+   },
+   {
+    "text": "Ensemble Zora in Paris performs choreographies by renowned Bulgarian folk figures Kiril Haralmpiev and Ivan Donev.",
+    "source": "https://fr.wikipedia.org/wiki/Danse_bulgare"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Jan Mrkvička-Shopsko horo.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jan_Mrkvi%C4%8Dka-Shopsko_horo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jan_Mrkvi%C4%8Dka-Shopsko_horo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 600,
+    "height": 405,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Ivan Mrkvička",
+    "description": "Ivan Mrkvicka. \"Shoppe dance\".",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJan_Mrkvi%C4%8Dka-Shopsko_horo.jpg",
+    "attribution": "Ivan Mrkvička / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:CampesinosBailandoElHoroBulgaria1906--neareastpresents00lequuoft.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/CampesinosBailandoElHoroBulgaria1906--neareastpresents00lequuoft.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0c/CampesinosBailandoElHoroBulgaria1906--neareastpresents00lequuoft.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 895,
+    "height": 726,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Le Queux, William, 1864-1927",
+    "description": "Bulgarian peasants dancing the horo c. 1906.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACampesinosBailandoElHoroBulgaria1906--neareastpresents00lequuoft.png",
+    "attribution": "Le Queux, William, 1864-1927 / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:CampesinosBúlgarosBailanElHoro--czarferdinandhis00macdrich.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/CampesinosB%C3%BAlgarosBailanElHoro--czarferdinandhis00macdrich.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/64/CampesinosB%C3%BAlgarosBailanElHoro--czarferdinandhis00macdrich.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 854,
+    "height": 554,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "MacDonald, John",
+    "description": "Bulgarian peasants ready to dance the horo, c 1913.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACampesinosB%C3%BAlgarosBailanElHoro--czarferdinandhis00macdrich.png",
+    "attribution": "MacDonald, John / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Children from Bulgaria perform folk dance.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Children_from_Bulgaria_perform_folk_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Children_from_Bulgaria_perform_folk_dance.jpg/1280px-Children_from_Bulgaria_perform_folk_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3648,
+    "height": 5472,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Biser Todorov",
+    "description": "Children from Bulgaria perform folk dance",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChildren_from_Bulgaria_perform_folk_dance.jpg",
+    "attribution": "Biser Todorov / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Specific traditional music album titles are not directly named in the sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "60-180",
+   "meter": "Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16)",
+   "rhythm_pattern": "Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2)",
+   "instruments": [
+    "gaida",
+    "tŭpan"
+   ],
+   "vocal_style": "Traditional folk singing, often alternating with instrumental musical sections.",
+   "musical_form": "Sectional structure alternating vocal melodies with faster instrumental phrases.",
+   "mood_keywords": [
+    "energetic",
+    "intricate",
+    "rhythmic",
+    "lively"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Distinctive Balkan traditional folk sound driven by bagpipe melodies, deep bass drum accents, and intricate asymmetrical rhythm patterns."
+  },
+  "movement_profile": {
+   "posture": "Upright torso with arms configured in specific structured holds to maintain uniform spacing along the dance line.",
+   "footwork": "Intricate footwork including hop-steps, cross steps in front or behind, stamps, foot slaps, and scissor steps.",
+   "arms_and_hands": "Configured in low V-hold, shoulder W-hold, teacup hold, straight horizontal shoulder hold, or left-over-right belt-hold (na lesa).",
+   "hips_and_torso": "Torso remains stable and upright, turning modestly to match line direction and phalanx movements.",
+   "formation_and_space": "Straight or curved lines and broken circles moving counterclockwise or laterally under the guidance of a leader.",
+   "partnering": "Line-based group connections using hand, arm, shoulder, or belt grips; occasional single or couple dancing in rachenitsa.",
+   "tempo_feel": "Subtle time-bending feel defined by quick and slow beat ratios.",
+   "signature_moves": [
+    {
+     "name": "Na lesa belt hold",
+     "description": "Each dancer holds the front of the belt of adjacent dancers, left arm crossed over right."
+    },
+    {
+     "name": "Paydushko cross step",
+     "description": "Right foot crosses in front of the left on a quick beat followed by a weight transfer on the slow beat."
+    }
+   ],
+   "levels_and_jumps": "Low ground-focused footwork with occasional hop-steps, lifts, and scissor steps.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid cutting in at the head of the dance line in front of the line leader."
+  },
+  "episode_brief": {
+   "title_hook": "Rhythms in Asymmetry: The Line Dances of Bulgaria",
+   "logline": "Discover how Bulgarian dancers navigate intricate asymmetrical meters and fast footwork through unified community line dancing.",
+   "beats": [
+    "Introduction to the seven ethnographic dance regions of Bulgaria",
+    "Demonstration of traditional line handholds including the belt-hold (na lesa)",
+    "Breaking down asymmetrical rhythms through quick and slow counting",
+    "Exploring the leader's role in directing lines and calling step variations",
+    "Ensemble performance of rapid line dancing to gaida and tŭpan"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic line movement and step-hop pattern of Paydushko horo",
+     "drills": [
+      "Practice four hop-steps moving laterally to the right",
+      "Practice crossing right foot over left on quick beats and pushing left on slow beats",
+      "Execute four hop-steps retreating backward to complete the phrase"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Close-up of interlocking belt-holds (na lesa)",
+    "Wide overhead shot of curving dance lines",
+    "Detail of intricate foot stamps and cross-steps"
+   ],
+   "instructor_persona": "An experienced Bulgarian folk dance master who breaks down complex asymmetrical meters into intuitive quick-and-slow beat patterns.",
+   "music_cue": "Traditional gaida and tŭpan playing an asymmetrical 5/16 or 11/16 meter."
+  },
+  "connections": [
+   {
+    "name": "Pravo",
+    "relation": "variant",
+    "note": "A fundamental Bulgarian line dance in 2/4 or 6/8 meter."
+   },
+   {
+    "name": "Rachenitsa",
+    "relation": "variant",
+    "note": "A single or couple Bulgarian folk dance in 7/16 meter."
+   },
+   {
+    "name": "Kopanitsa",
+    "relation": "variant",
+    "note": "A fast line dance performed in 11/16 meter."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform handhold positions (V, W, and chest holds) and upper-body rhythms while seated, tapping footwork patterns softly on the floor.",
+    "standing_version": "Execute step patterns in place or with gentle side steps using a stationary support bar while maintaining handholds.",
+    "tempo_and_range": "Reduce tempo using slowed-down audio playbacks and limit step distance.",
+    "counts": "Count rhythm clearly using quick-slow verbal cues.",
+    "avoid": [
+     "Jumps",
+     "rapid backward hop-steps",
+     "sudden directional shifts"
+    ]
+   },
+   "children": {
+    "game_version": "Play 'Follow the Leader' horo where children take turns leading the curved line and calling out fun foot slaps or stamps.",
+    "duration_minutes": "15",
+    "counts": "Use simple quick and slow calls.",
+    "avoid": [
+     "Tight waist belts",
+     "complex 25/16 meter sequences"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-25T17:06:15Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -234,6 +536,15 @@
    }
   }
  ],
- "fingerprint": "97fc2899c3dcb61f",
- "updated": "2026-12-22"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 1,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/bulgarian-folk-dance.json"
+ },
+ "fingerprint": "621f64e3c29c7a10",
+ "updated": "2026-12-25"
 }

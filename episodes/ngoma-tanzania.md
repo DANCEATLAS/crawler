@@ -1,8 +1,8 @@
 # Ngoma — episode pack
 
-*Status: draft · built 2026-12-24 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-25 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced master teacher from the Bagamoyo Arts and Cultural Institute grounded in Tanzanian regional rhythms.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Beat That Built a Nation
 NARRATION: This is Ngoma. Pre-colonial to present.
-ON SCREEN: Hero video, first 10 seconds (e-HKfb9M6Us)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Title card: Ngoma · Tanzania · Pre-colonial to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Ngoma dance technique divides broadly between instrumented traditions
 NARRATION: In instrumented styles, choreographies feature prominent, rapid movements of the hips and waist coordinated with complex drum rhythms.
 NARRATION: In non-instrumented forms, dancers perform without drums or stringed instruments, utilizing high vertical jumping, rhythmic foot stomping, and vocal polyphony.
 NARRATION: Watch for Hip articulation, Rhythmic stomping and jumping.
-ON SCREEN: Hero video full screen, 30–45 s (e-HKfb9M6Us)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Group formations ranging from open ritual spaces to stage settings and competitive lines.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -295,7 +295,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'e-HKfb9M6Us', 'checked_by_vision_model': True, 'title': None}
+Hero video: MISSING
 Images: 1 licensed — Frank / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: Traditional Dance and Music from Tanzania — https://archive.org/details/dni.ncaa.ICCR-453-VHS
 Motifs: Carved wooden ngoma drums being struck in unison, Fast hip isolations in synchronized group formations, Dancers performing high vertical leaps during uninstrumented routines, Vibrant traditional and modern stage costumes on community performers
@@ -305,9 +305,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 508 tutorial(s) of the folk-circle family studied · videos studied: 508
+Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; right left right; hop back; un dos; let's go; putar
+Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Ngoma_music; https://www.wikidata.org/wiki/Q109589714

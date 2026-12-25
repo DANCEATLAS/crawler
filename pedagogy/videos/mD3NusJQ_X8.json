@@ -1,0 +1,137 @@
+{
+ "youtube_id": "mD3NusJQ_X8",
+ "slug": "festejo",
+ "dance": "Festejo",
+ "title": "Primer tutorial: Paso básico de festejo 💃🕺",
+ "channel": "Elenco San Juan de Dios Cusco",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-25T17:43:33Z",
+ "url": "https://www.youtube.com/watch?v=mD3NusJQ_X8",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The male lead teacher explains the posture and counts clearly while demonstrating facing the camera alongside two female assistants. He breaks down the footwork and arm movements separately before combining them.",
+  "language": "Spanish",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:02",
+    "segment": "intro",
+    "note": "Teacher introduces the dance group and tutorial."
+   },
+   {
+    "t": "0:13",
+    "segment": "breakdown",
+    "note": "Teacher explains and demonstrates basic posture."
+   },
+   {
+    "t": "0:29",
+    "segment": "breakdown",
+    "note": "Teacher breaks down forward and backward footwork steps."
+   },
+   {
+    "t": "0:43",
+    "segment": "breakdown",
+    "note": "Teacher introduces the kimba hip movement."
+   },
+   {
+    "t": "0:56",
+    "segment": "breakdown",
+    "note": "Teacher explains arm movements in circles."
+   },
+   {
+    "t": "1:22",
+    "segment": "breakdown",
+    "note": "Teacher puts together footwork, kimba, and arms."
+   },
+   {
+    "t": "1:38",
+    "segment": "music_practice",
+    "note": "Teacher and assistants practice the steps with music."
+   },
+   {
+    "t": "2:25",
+    "segment": "recap",
+    "note": "Closing remarks and goodbye."
+   }
+  ],
+  "counting_scheme": "3-2-1",
+  "cues": [
+   "adelante",
+   "atrás",
+   "kimba"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Paso básico de festejo",
+    "counts": "3-2-1",
+    "description": "Basic festejo step with forward and backward movement and kimba hip action"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear step-by-step progression from posture to footwork to arms and music"
+   ],
+   "what_hinders": [
+    "Lack of back view demonstrations makes complex arm circles harder to mirror precisely"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:15",
+    "text": "lo primero que tenemos que hacer es ponernos en postura básica de festejo"
+   },
+   {
+    "t": "0:43",
+    "text": "lo que tenemos que hacer es darle una pequeña kimba"
+   },
+   {
+    "t": "1:22",
+    "text": "ensamblando todo lo que acabamos de aprender"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 16,
+    "end_s": 22,
+    "topic": "movement",
+    "observation": "Teacher demonstrates feet shoulder-width apart and slightly flexed",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact muscle tension",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 29,
+    "end_s": 38,
+    "topic": "movement",
+    "observation": "Teacher steps forward and backward marking rhythm with right foot",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "weight distribution details",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down the upper body arm circles separately for men and women due to costume differences."
+ },
+ "attempts": 1
+}

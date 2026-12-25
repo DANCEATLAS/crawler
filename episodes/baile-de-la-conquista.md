@@ -1,6 +1,6 @@
 # Baile de la Conquista — episode pack
 
-*Status: withheld-chapters · built 2026-12-24 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-25 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); signature moves; two or more connections
 
@@ -110,9 +110,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 120 tutorial(s) of the ritual-sacred family studied · videos studied: 120
+Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side; you have to smile
+Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
 
 Sources (4): https://en.wikipedia.org/wiki/Baile_de_la_Conquista; https://www.wikidata.org/wiki/Q2385688; https://es.wikipedia.org/wiki/Baile_de_la_Conquista; https://de.wikipedia.org/wiki/Baile_de_la_Conquista

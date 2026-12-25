@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-24T20:01:17Z_
+_Generated 2026-12-25T18:31:32Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -452,10 +452,15 @@ _Generated 2026-12-24T20:01:17Z_
 | zimbabwe | retire |  | judge: country — This is a sovereign nation, not a dance. |
 | zuvedra | retire |  | judge: group_or_company — Lithuanian dancesport formation dance team. |
 
-## Screened out before research: dance moves, steps, figures (233) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
+## Screened out before research: dance moves, steps, figures (238) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
 
 | candidate | why |
 |---|---|
+| sirajul-islam | not a dance: Bangladeshi historian, writer, and professor |
+| ol-identifier | not a dance: online project for book information |
+| oclc-identifier | not a dance: nonprofit cooperative library organization |
+| mahfuza-khanam | not a dance: Bangladeshi academic and social activist |
+| asiatic-society-of-bangladesh | not a dance: non political research organisation |
 | break-dance | not a dance: a 1984 rhythm game |
 | hide-painting-of-the-sun-dance | not a dance: a late 19th-century painting |
 | malwa-punjab | not a dance: geographical region in Punjab, India |
@@ -658,11 +663,6 @@ A step on |
 | cabbage-patch-dance | dance move/step/figure: The Cabbage Patch is a hip-hop dance move that involves moving one's clenched fists to |
 | dab-dance | dance move/step/figure: Dab, or dabbing, is a gesture in which a person leans forward into the bent crook of a |
 | dancer-s-delight | dance move/step/figure: type of dance |
-| graham-technique | dance move/step/figure: type of dance |
-| the-thistle | dance move/step/figure: Scottish ladies' solo step dance |
-| gothic-belly-dance | dance move/step/figure: a modern variant of belly dance |
-| bogle-dance | dance move/step/figure: Jamaican dance |
-| mashed-potato | dance move/step/figure: dance |
 
 ## Possible duplicates found in discovery
 

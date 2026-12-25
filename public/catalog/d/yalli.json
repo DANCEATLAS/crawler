@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "yalli",
  "name": "Yalli",
- "state": "listed",
+ "state": "not_published",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IR"
@@ -46,6 +46,10 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "review",
+  "qc_score": 9.1,
+  "last_researched_at": "2026-12-25T17:07:19Z",
+  "pipeline_version": "v3.3",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -64,9 +68,31 @@
   "related_slugs": [
    "halay",
    "kochari",
-   "azerbaijani-folk-dance",
-   "govend"
+   "azerbaijani-folk-dance"
   ]
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "published",
+    "label": "passed every quality gate and the independent judge"
+   },
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   }
+  ],
+  "via": {
+   "sound": "performance",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -158,6 +184,6 @@
    }
   }
  ],
- "fingerprint": "a434f0ca7967bfe3",
- "updated": "2026-12-23"
+ "fingerprint": "8112aa6f3a65cbeb",
+ "updated": "2026-12-25"
 }

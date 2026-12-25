@@ -1,13 +1,137 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex handwraps",
+          "Lifting partner off the floor",
+          "Overly rigid ballroom frame"
+        ],
+        "counts": "Step, step, tap (1, 2, 3).",
+        "duration_minutes": "20",
+        "game_version": "'Traffic Light Tap': Children dance the step-step-tap pattern in pairs; when the leader signals red, both must freeze precisely on the tap with knee bent."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Multiple fast spins",
+          "Acrobatic drops",
+          "Deep knee bends on the tap",
+          "Sudden direction changes"
+        ],
+        "counts": "Counts 1, 2, 3 with a clear pause on 3.",
+        "seated_version": "Dancers sit upright facing a partner or mirror, tapping left toe forward, right toe forward, and tapping left toe in place on count 3.",
+        "standing_version": "Perform the basic forward-forward-tap sequence holding onto a chair back or ballet barre to maintain balance.",
+        "tempo_and_range": "Reduce music tempo to 90-100 BPM and limit step size to small 6-inch steps."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Visible error: Shifting full body weight onto the tapping foot on beat 3 instead of keeping it unweighted with a bent knee.",
+          "source": "https://de.wikipedia.org/wiki/Discofox"
+        },
+        {
+          "description": "Visible error: Taking large, room-spanning steps rather than maintaining a stationary footprint suitable for confined spaces.",
+          "source": "https://de.wikipedia.org/wiki/Discofox"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Learn the 3-beat basic footwork (Herr: step forward left, step forward right, tap left toe parallel without weight transfer; Dame: step back right, step back left, tap right toe parallel without weight transfer; reverse cycle follows).",
+          "source": "https://de.wikipedia.org/wiki/Discofox"
+        },
+        {
+          "description": "Establish proper ballroom-style couple frame: Herr left hand holding Dame right hand at shoulder height, Herr right hand flat between Dame shoulder blade and hip, Dame left hand resting on Herr upper arm.",
+          "source": "https://de.wikipedia.org/wiki/Discofox"
+        },
+        {
+          "description": "Transition from beginner 3er-Schritt to 4er-Schritt split-beat timing (1, 2, & 3 or 1, 2, a3) over three beats of music.",
+          "source": "https://en.wikipedia.org/wiki/Discofox"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to maintain an upright posture and execute small, controlled steps while synchronizing three-beat physical sequences to a continuous 4/4 musical tempo.",
+          "source": "https://de.wikipedia.org/wiki/Discofox"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Partner couple dancing executed in closed or open hold primarily on the spot in discothèques, dance schools, and social venues.",
+          "source": "https://de.wikipedia.org/wiki/Discofox"
+        },
+        {
+          "description": "Competitive couple dancing regulated by the IDO featuring acrobatic figures and multi-beat spins.",
+          "source": "https://de.wikipedia.org/wiki/Discofox"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Standard-style hold: leader's left hand holds follower's right at shoulder height; leader's right hand sits between follower's shoulder blade and hip; follower's left hand rests on leader's upper arm.",
+      "difficulty": "beginner",
+      "footwork": "Leader begins forward left, forward right, left tap beside right; follower steps back right, back left, right tap beside left. Reverse cycle follows.",
+      "formation_and_space": "Partner couple dancing primarily on the spot, designed for crowded club floors.",
+      "hips_and_torso": "Upright torso remaining aligned to partner, supporting quick pivots, salsa-derived wraps, and rotational movement.",
+      "levels_and_jumps": "Primarily grounded level dancing; competitive levels introduce drops, poses, and acrobatic lifts.",
+      "partnering": "Closed dance frame alternating with single and double handholds for turns and wraps.",
+      "posture": "Upright, facing partner closely with parallel feet.",
+      "signature_moves": [
+        {
+          "description": "Two weighted traveling steps followed by an unweighted tap with a bent knee over three beats.",
+          "name": "3er-Schritt (Three-Step Basic)"
+        },
+        {
+          "description": "Four steps executed over three musical beats using syncopations like 1, 2, & 3 or 1, 2, a3.",
+          "name": "4er-Schritt (Split-Beat Basic)"
+        },
+        {
+          "description": "Salsa-inspired rotational arm wraps and unraveling figures maintaining hand connection.",
+          "name": "Wickelfiguren (Handwraps)"
+        }
+      ],
+      "tempo_feel": "Fast, driving disco rhythm requiring compact, controlled foot placement.",
+      "what_to_avoid": "Avoid taking wide, traveling steps that collide in restricted discothèque spaces, and avoid shifting weight onto the tap foot."
+    },
+    "music_profile": {
+      "instruments": [
+        "Synthesizer",
+        "Drum machine",
+        "Electric bass",
+        "Sequencer",
+        "Electronic percussion"
+      ],
+      "meter": "4/4 or 2/4",
+      "mood_keywords": [
+        "energetic",
+        "upbeat",
+        "driving",
+        "celebratory",
+        "rhythmic"
+      ],
+      "musical_form": "Verse-chorus pop and commercial dance arrangements with steady driving tempo.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Even, repetitive four-on-the-floor pulse with prominent snare or clap accents on 2 and 4.",
+      "sound_description": "Steady electronic four-on-the-floor kick drums paired with synthesized melodic hooks, electronic hi-hats, and commercial pop/disco vocals.",
+      "tempo_bpm": "112-144 BPM (roughly 120 BPM typical)",
+      "vocal_style": "Polished pop, Eurodisco, and Schlager vocal lines."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Leader steps forward with the left foot as follower steps back with the right foot (Beat 1).",
+        "Leader steps forward with the right foot as follower steps back with the left foot (Beat 2).",
+        "Leader taps the left toe parallel beside the right foot with bent knee as follower taps the right toe parallel beside the left foot without weight transfer (Beat 3).",
+        "Leader steps backward with the left foot as follower steps forward with the right foot (Beat 4 / new 1).",
+        "Leader steps backward with the right foot as follower steps forward with the left foot (Beat 2).",
+        "Leader taps the left toe parallel beside the right foot as follower taps the right toe parallel beside the left foot without weight transfer (Beat 3)."
+      ],
+      "formation": "Couple in close facing frame, mostly stationary on the spot.",
+      "level_notes": "Beginners learn the three-beat 'step-step-tap' basic; advanced dancers incorporate split-beat four-step cycles (1, 2, & 3) and wrap turns.",
+      "rhythm": "Three beats per basic figure over 4/4 or 2/4 music (asymmetrical phrasing)."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "953439ab22936f758ec1b5c40d005f30d48de01b926261dc5041266b31a9b108",
+  "fingerprint": "d7f1777064b589fdd33d75f639f5770aa76626d64d35aa0eaca0d3f141026353",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +139,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "Investigate: How do regional styling variations like 'Carree', 'Rockfox', and 'Discoswing' differ in footwork timing or syncopation from the standard 3-step basic? Evidence needed: Regional curricula documentation or competition rulebooks from Swiss and German dance federations describing styling variants."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +154,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact hand grip transitions used when initiating Latin-style Wickelfiguren (handwraps) from the standard closed dance hold? Evidence needed: Instructional dance syllabus footage from TAF Germany or ÖTF Austria illustrating hand changes during basic wrap figures."
     ]
   },
   "id": "atlas:discofox",
@@ -44,7 +166,26 @@
   ],
   "music_options": [],
   "name": "Discofox",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "6eb821b1181dc60c",
+      "next_evidence": "Instructional dance syllabus footage from TAF Germany or ÖTF Austria illustrating hand changes during basic wrap figures.",
+      "question": "What are the exact hand grip transitions used when initiating Latin-style Wickelfiguren (handwraps) from the standard closed dance hold?",
+      "source": "https://de.wikipedia.org/wiki/Discofox",
+      "status": "candidate_unreviewed",
+      "why_needed": "Automated motion tracking and interactive instructional modules need exact handhold switch points to evaluate partner coordination without sensor occlusion errors."
+    },
+    {
+      "domain": "research",
+      "id": "2871355d07391c5f",
+      "next_evidence": "Regional curricula documentation or competition rulebooks from Swiss and German dance federations describing styling variants.",
+      "question": "How do regional styling variations like 'Carree', 'Rockfox', and 'Discoswing' differ in footwork timing or syncopation from the standard 3-step basic?",
+      "source": "https://de.wikipedia.org/wiki/Discofox",
+      "status": "candidate_unreviewed",
+      "why_needed": "Interactive teaching systems must recognize whether alternative counts or shapes represent legitimate regional styling rather than learner errors."
+    }
+  ],
   "research_file": "research_results/discofox.json",
   "runtime_active": false,
   "scope": {
@@ -57,7 +198,9 @@
   "slug": "discofox",
   "sources": [
     "https://en.wikipedia.org/wiki/Discofox",
-    "https://www.danceflavors.com/en/dancing-discofox/"
+    "https://www.wikidata.org/wiki/Q1228530",
+    "https://de.wikipedia.org/wiki/Discofox",
+    "https://fr.wikipedia.org/wiki/Discofox"
   ],
   "state": "researching",
   "video_evidence": [

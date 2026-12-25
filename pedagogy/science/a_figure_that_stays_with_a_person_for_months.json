@@ -6,7 +6,7 @@
   "long_road",
   "checks_in"
  ],
- "written_at": "2026-12-17T04:07:19Z",
+ "written_at": "2026-12-25T17:28:37Z",
  "question": 2,
  "sources": [
   {
@@ -35,35 +35,71 @@
    "year": "2023",
    "journal": "arXiv (a preprint: not reviewed)",
    "cited_by": 0
+  },
+  {
+   "url": "https://europepmc.org/article/MED/24001030",
+   "kind": "paper",
+   "title": "A randomized controlled trial of an automated exercise coach for older adults",
+   "authors": "Bickmore TW, Silliman RA, Nelson K, Cheng DM, Winter M, Henault L, Paasche-Orlow MK.",
+   "year": "2013",
+   "journal": "Journal of the American Geriatrics Society",
+   "cited_by": 152
+  },
+  {
+   "url": "https://europepmc.org/article/MED/20377663",
+   "kind": "paper",
+   "title": "Internet and information technology use in treatment of diabetes",
+   "authors": "Kaufman N.",
+   "year": "2010",
+   "journal": "International journal of clinical practice. Supplement",
+   "cited_by": 62
+  },
+  {
+   "url": "https://europepmc.org/article/MED/31117129",
+   "kind": "paper",
+   "title": "Assistive Conversational Agent for Health Coaching: A Validation Study",
+   "authors": "Fadhil A, Wang Y, Reiterer H.",
+   "year": "2019",
+   "journal": "Methods of information in medicine",
+   "cited_by": 45
+  },
+  {
+   "url": "https://europepmc.org/article/MED/34870611",
+   "kind": "paper",
+   "title": "Conversational Agent for Healthy Lifestyle Behavior Change: Web-Based Feasibility Study",
+   "authors": "Dhinagaran DA, Sathish T, Soong A, Theng YL, Best J, Tudor Car L.",
+   "year": "2021",
+   "journal": "JMIR formative research",
+   "cited_by": 25
   }
  ],
- "indexes_that_did_not_answer": [
+ "read_from": [
+  "arXiv",
   "Europe PMC"
  ],
  "quotes_offered": 3,
  "findings": [
   {
-   "finding": "In a three-week study with 169 participants, chatbots that referenced previous conversations either verbatim or through paraphrases were perceived as more intelligent and engaging, but verbatim referencing also raised privacy concerns.",
+   "finding": "In a 12-month randomized controlled trial with 263 older adults (mean age 71.3), participants interacting with an automated virtual exercise coach walked significantly more steps than controls at 2 months, but this effect waned by 12 months.",
+   "quote": "ECA participants walked significantly more steps than control participants at 2 months (adjusted mean 4,041 vs 3,499 steps/day, P = .01), but this effect waned by 12 months (3,861 vs 3,383, P = .09).",
+   "source": "https://europepmc.org/article/MED/24001030"
+  },
+  {
+   "finding": "When 169 participants talked about their habits to a chatbot across three weeks, chatbots that referenced previous utterances verbatim or by paraphrase were perceived as more intelligent and engaging, but verbatim referencing also raised privacy concerns.",
    "quote": "Participants perceived Verbatim and Paraphrase chatbots as more intelligent and engaging. However, the Verbatim chatbot also raised privacy concerns with participants.",
    "source": "https://arxiv.org/abs/2308.04879"
   },
   {
-   "finding": "In a study of 92 participants examining learning over time, instant-answer LLM-based chatbots outperformed books in immediate conceptual understanding while avoiding feared long-term knowledge inferiority.",
-   "quote": "while LLM-based chatbots and search engines validated perceived benefits on learning efficiency by outperforming book-based search in immediate conceptual understanding, they did not result in a long-term inferiority as feared.",
-   "source": "https://arxiv.org/abs/2410.01396"
-  },
-  {
-   "finding": "Field research with a robo-barista highlights that maintaining engagement and usefulness beyond initial adoption and the novelty effect depends heavily on perceived trust and prior attitudes.",
-   "quote": "Studying Human-Robot Interaction over time can provide insights into what really happens when a robot becomes part of people's everyday lives. 'In the Wild' studies inform the design of social robots, such as for the service industry, to enable them to remain engaging and useful beyond the novelty effect and initial ad",
-   "source": "https://arxiv.org/abs/2309.02942"
+   "finding": "In a 1-month validation study of a health coaching conversational agent with 60 participants completing the study, users who were highly engaged were also more adherent to conversational-agent activities.",
+   "quote": "The findings revealed that users who were highly engaged were also more adherent to conversational-agent activities.",
+   "source": "https://europepmc.org/article/MED/31117129"
   }
  ],
- "principle": "Longitudinal agent interactions show that referencing past conversations increases engagement and perceived intelligence, though verbatim recall can trigger privacy concerns, and initial novelty wears off unless supported by trust, adaptability, and balance of efficiency with deep retention.",
+ "principle": "Longitudinal companion agents can successfully increase activity and engagement in the short term, but maintaining these behaviors over many months requires careful handling of conversational memory, health literacy, and privacy trade-offs.",
  "for_the_teacher": [
-  "Reference past conversations using paraphrases rather than exact verbatim repetitions to maintain engagement while avoiding privacy concerns.",
-  "Balance immediate instruction efficiency with mechanisms that encourage deep cognitive processing and long-term retention.",
-  "Build perceived trust and adaptability to sustain engagement once the initial novelty effect wears off."
+  "Reference past conversations using paraphrases rather than exact verbatim repetitions to maintain engagement while avoiding user privacy concerns.",
+  "Keep new content and check-ins frequent to support short-term adherence, while actively planning for how to sustain the relationship over months as novelty wanes."
  ],
- "when_it_does_not_apply": "The referenced studies are preprints that have not been reviewed by other researchers.",
+ "when_it_does_not_apply": "Long-term walking behavior maintenance differed by health literacy: participants with adequate health literacy maintained significant walking increases at 12 months, whereas those with inadequate health literacy did not show significant differences from controls at either time point.",
  "status": "ok"
 }

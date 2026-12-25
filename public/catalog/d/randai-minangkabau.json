@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "randai-minangkabau",
  "name": "Randai",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -485,15 +485,10 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "rhythm": "lesson",
    "study_video": "lesson"
@@ -586,6 +581,130 @@
      "observation": "Group forming a large circle and practicing circular travel.",
      "viewpoint": "front",
      "cannot_infer": "full spatial layout",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "dBJyj_6z1G4",
+   "url": "https://www.youtube.com/watch?v=dBJyj_6z1G4",
+   "title": "Tutorial Gerak Dasar Randai Part. 5 (Teknik Galembong)",
+   "channel": "MAK MANGGUANG",
+   "analysed_on": "2026-12-25",
+   "level": "intermediate",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Teacher introduces Part 5 of the Randai tutorial focusing on galembong techniques"
+    },
+    {
+     "t": "0:28",
+     "seconds": 28,
+     "segment": "context",
+     "note": "Teacher explains what galembong trousers are and the types available"
+    },
+    {
+     "t": "1:39",
+     "seconds": 99,
+     "segment": "other",
+     "note": "Teacher introduces his assistant Diki"
+    },
+    {
+     "t": "2:00",
+     "seconds": 120,
+     "segment": "breakdown",
+     "note": "Demonstration and breakdown of the first galembong striking technique"
+    },
+    {
+     "t": "3:18",
+     "seconds": 198,
+     "segment": "breakdown",
+     "note": "Explanation and demonstration of the second technique"
+    },
+    {
+     "t": "5:04",
+     "seconds": 304,
+     "segment": "breakdown",
+     "note": "Explanation and demonstration of the third technique moving backward"
+    },
+    {
+     "t": "5:46",
+     "seconds": 346,
+     "segment": "breakdown",
+     "note": "Explanation and demonstration of the fourth technique using two hands"
+    },
+    {
+     "t": "6:30",
+     "seconds": 390,
+     "segment": "breakdown",
+     "note": "Explanation and demonstration of the fifth technique with one hand on face and leg raised"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Teknik Galembong 1",
+     "counts": "1-2-3",
+     "description": "Natural standing position with alternating single-hand strikes on the galembong trousers"
+    },
+    {
+     "name": "Teknik Galembong 2",
+     "counts": "1-2-3",
+     "description": "Striking galembong by lifting one leg with a flat back posture and side striking"
+    },
+    {
+     "name": "Teknik Galembong 3",
+     "counts": "1-2-3",
+     "description": "Striking galembong while stepping backward from a crossed position"
+    },
+    {
+     "name": "Teknik Galembong 4",
+     "counts": "1-2-3",
+     "description": "Striking galembong using both hands simultaneously while lifting one leg"
+    },
+    {
+     "name": "Teknik Galembong 5",
+     "counts": "1-2-3",
+     "description": "Striking galembong with one hand while the other hand forms a face guard (balabe) and one leg is raised"
+    }
+   ],
+   "cues": [
+    "1-2-3",
+    "Hop"
+   ],
+   "images": [
+    "membentuk kuda-kuda (forming horse stance)"
+   ],
+   "common_mistakes": [
+    "Striking too high on the galembong which reduces sound volume",
+    "Bending the body or spine incorrectly instead of keeping it flat",
+    "Bending the raised leg incorrectly instead of keeping it sideways and flat"
+   ],
+   "teacher_style": "The teacher explains the terminology and mechanics of each movement variation while demonstrating with an assistant. He breaks down the physical posture, hand placement, and striking technique for each step.",
+   "distinctive_method": "Using an on-screen assistant to demonstrate simultaneous execution from slightly different angles while the lead instructor details body mechanics.",
+   "what_works": [
+    "Clear visual demonstration with two instructors showing the movement side by side",
+    "Detailed verbal explanation of body angles and hand positions"
+   ],
+   "what_hinders": [
+    "Fast pacing without slow counts during execution"
+   ],
+   "evidence": [
+    {
+     "start_s": 200,
+     "end_s": 222,
+     "topic": "movement",
+     "observation": "Two instructors in traditional attire demonstrate rhythmic striking of wide trousers in a low stance",
+     "viewpoint": "front view, outdoors",
+     "cannot_infer": "exact audio-to-movement timing",
      "verification": "model_candidate"
     }
    ],
@@ -784,6 +903,6 @@
   "polished": false,
   "file": "episodes/randai-minangkabau.json"
  },
- "fingerprint": "efd73944b8a201e1",
- "updated": "2026-12-22"
+ "fingerprint": "c736af5b029f0faf",
+ "updated": "2026-12-25"
 }

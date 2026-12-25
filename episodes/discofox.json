@@ -1,0 +1,846 @@
+{
+ "slug": "discofox",
+ "name": "Discofox",
+ "pack_version": "e2",
+ "built_at": "2026-12-25T18:06:03Z",
+ "researched_at": "2026-12-25T17:10:41Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced European social dance instructor who emphasizes relaxed frame stability, rhythm discipline, and practical floorcraft.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Discofox",
+   "Disco Fox",
+   "Disco Hustle",
+   "Swing Fox",
+   "Disco Swing"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Discofox",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance That Conquered the European Discothèque",
+     "This is Discofox. Mid-1970s to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (QHGZANeBYlw)",
+     "Title card: Discofox · Germany · Mid-1970s to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Discofox emerged from the foxtrot in the mid-1970s after European clubgoers revived the closed partner hold within the solo-dominated disco scene, having seen television couples adapt foxtrot to disco music on Beat-Club around 1967.",
+     "Dancers infused foxtrot patterns with elements from swing, boogie-woogie, two-step, and Latin dances.",
+     "It was accepted into the German Welttanzprogramm in 1979."
+    ],
+    "on_screen": [
+     "Map: Germany · Europe",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Discofox is an accessible social fixture across Central Europe and Poland, rivaling salsa in popularity in German-speaking regions.",
+     "It features in social nightlife, instructional curricula, broadcast dance marathons on television, and formal IDO-sanctioned European and World Championships.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: DANCING WITH THE LOCAL STARS - Joe Babkiewicz & Meghan Green: Disco Hustle - May 2024 - WHHITV (https://archive.org/details/whhisc-DANCING_WITH_THE_LOCAL_STARS_Joe_Babkiewicz_Meghan_Green_-_Disco_Hustle_May_2024_WHHITV)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Couples dance in close upright alignment facing one another.",
+     "The leader's left hand holds the follower's right at shoulder height; the leader's right hand rests between the follower's shoulder blade and hip, while the follower's left rests on the leader's upper arm.",
+     "In the classic three-beat basic step, the leader steps forward left, forward right, and taps the left toe parallel next to the right toe without weight, while the follower steps back right, back left, and taps the right toe parallel next to the left.",
+     "Watch for 3er-Schritt (Three-Step Basic), 4er-Schritt (Split-Beat Basic), Wickelfiguren (Handwraps)."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (QHGZANeBYlw)",
+     "Captions name each signature move as it appears",
+     "Formation: Partner couple dancing primarily on the spot, designed for crowded club floors."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Danced to 4/4 and 2/4 music typically played between 112 and 144 BPM (roughly 28 to 36 measures per minute, centering near 120 BPM).",
+     "It uses 1970s disco, 1980s Eurodisco, Italo disco, Eurodance, pop, disco polo, and techno, characterized by steady electronic percussion, drum machines, basslines, and synthesizers.",
+     "Listen for the Synthesizer, Drum machine, Electric bass, Sequencer.",
+     "The pulse is 4/4 or 2/4 at about 128 beats a minute.",
+     "Steady electronic four-on-the-floor kick drums paired with synthesized melodic hooks, electronic hi-hats, and commercial pop/disco vocals."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Even, repetitive four-on-the-floor pulse with prominent snare or clap accents on 2 and 4."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performed casually in discothèques, dance academies, Schlager gatherings, and weddings on limited floor space, as well as on competitive stages governed by international dance associations where performers wear Latin- and ballroom-style performance dress for acrobatic maneuvers."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Variants and regional names include Disco Swing, Rock Fox, Swing Fox, Disco Hustle, Beat Fox, Rockfox, Tipp Fox, Carree, Together Fox, and Philadelphia-rock, as well as close kinship with Three Count Hustle.",
+     "Derived from classical foxtrot and influenced by swing, boogie-woogie, salsa, two-step, mambo, and cha-cha-cha; parallel in evolution to the American hustle."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Discofox is parent of Foxtrot: Discofox emerged as a modified foxtrot adapted to contemporary pop and disco music.",
+     "Discofox is sibling of Hustle: Developed concurrently in the United States during the mid-1970s disco explosion.",
+     "Discofox is influence of Salsa: Contributed intricate handwrap figures and turning patterns to Discofox.",
+     "Discofox is influence of Swing: Provided improvisational freedom and open-hold variations."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Leader steps forward with the left foot as follower steps back with the right foot (Beat 1).",
+     "Leader steps forward with the right foot as follower steps back with the left foot (Beat 2).",
+     "Count it: 5-6-7-8 / 1-2-tap.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how European dancers reclaimed partner dancing from the solo disco era by transforming the classical foxtrot into an electrifying three-beat staple.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the 3-beat basic footwork and upright ballroom hold without drifting across the floor.",
+   "level": "Level 1: The Stationary Foundation",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the 3-beat basic footwork and upright ballroom hold without drifting across the floor..",
+      "Level: Level 1: The Stationary Foundation. Difficulty of the dance overall: beginner.",
+      "Your instructor: An experienced European social dance instructor who emphasizes relaxed frame stability, rhythm discipline, and practical floorcraft."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, facing partner closely with parallel feet.",
+      "Standard-style hold: leader's left hand holds follower's right at shoulder height; leader's right hand sits between follower's shoulder blade and hip; follower's left hand rests on leader's upper arm.",
+      "Upright torso remaining aligned to partner, supporting quick pivots, salsa-derived wraps, and rotational movement."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8 / 1-2-tap. The meter is 4/4 or 2/4.",
+      "Rhythm pattern: Even, repetitive four-on-the-floor pulse with prominent snare or clap accents on 2 and 4..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 89 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Leader steps forward with the left foot as follower steps back with the right foot (Beat 1).",
+      "Step 2: Leader steps forward with the right foot as follower steps back with the left foot (Beat 2).",
+      "Footwork from the sources: Leader begins forward left, forward right, left tap beside right; follower steps back right, back left, right tap beside left. Reverse cycle follows.",
+      "Drill: Solo tap drill: stepping forward-forward-tap and backward-backward-tap counting 1-2-3."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 / 1-2-tap",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Leader taps the left toe parallel beside the right foot with bent knee as follower taps the right toe parallel beside the left foot without weight transfer (Beat 3).",
+      "Step 4: Leader steps backward with the left foot as follower steps forward with the right foot (Beat 4 / new 1).",
+      "Drill: Partner frame alignment: locking leader-follower handhold at shoulder height with upright posture."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 / 1-2-tap",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Continuous 3-beat cycle: dancing 12 consecutive bars to a 120 BPM steady disco track."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid taking wide, traveling steps that collide in restricted discothèque spaces, and avoid shifting weight onto the tap foot.",
+      "Teachers of this dance warn against: loud stomping",
+      "Teachers of this dance warn against: follower leaning on the leader"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Dancers sit upright facing a partner or mirror, tapping left toe forward, right toe forward, and tapping left toe in place on count 3. · For children: 'Traffic Light Tap': Children dance the step-step-tap pattern in pairs; when the leader signals red, both must freeze precisely on the tap with knee bent."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Dancers sit upright facing a partner or mirror, tapping left toe forward, right toe forward, and tapping left toe in place on count 3.",
+      "For children: 'Traffic Light Tap': Children dance the step-step-tap pattern in pairs; when the leader signals red, both must freeze precisely on the tap with knee bent."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8 / 1-2-tap.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 128 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the 3-beat basic footwork and upright ballroom hold without drifting across the floor..",
+      "Discofox is an accessible social fixture across Central Europe and Poland, rivaling salsa in popularity in German-speaking regions.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Integrate basic single and double handholds with an outside turn.",
+   "level": "Level 2: Open Figures and Rotations",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Integrate basic single and double handholds with an outside turn..",
+      "Level: Level 2: Open Figures and Rotations. Difficulty of the dance overall: beginner.",
+      "Your instructor: An experienced European social dance instructor who emphasizes relaxed frame stability, rhythm discipline, and practical floorcraft."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, facing partner closely with parallel feet.",
+      "Standard-style hold: leader's left hand holds follower's right at shoulder height; leader's right hand sits between follower's shoulder blade and hip; follower's left hand rests on leader's upper arm.",
+      "Upright torso remaining aligned to partner, supporting quick pivots, salsa-derived wraps, and rotational movement."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8 / 1-2-tap. The meter is 4/4 or 2/4.",
+      "Rhythm pattern: Even, repetitive four-on-the-floor pulse with prominent snare or clap accents on 2 and 4..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 89 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Leader steps backward with the right foot as follower steps forward with the left foot (Beat 2).",
+      "Step 2: Leader taps the left toe parallel beside the right foot as follower taps the right toe parallel beside the left foot without weight transfer (Beat 3).",
+      "Drill: Transition drill from closed ballroom hold to open single-hand connection."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 / 1-2-tap",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "3er-Schritt (Three-Step Basic): Two weighted traveling steps followed by an unweighted tap with a bent knee over three beats.",
+      "4er-Schritt (Split-Beat Basic): Four steps executed over three musical beats using syncopations like 1, 2, & 3 or 1, 2, a3.",
+      "Drill: Follower underarm turn executing the basic count over 3 beats."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 / 1-2-tap",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Return to closed hold seamlessly without dropping the rhythm."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid taking wide, traveling steps that collide in restricted discothèque spaces, and avoid shifting weight onto the tap foot.",
+      "Teachers of this dance warn against: loud stomping",
+      "Teachers of this dance warn against: follower leaning on the leader"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Dancers sit upright facing a partner or mirror, tapping left toe forward, right toe forward, and tapping left toe in place on count 3. · For children: 'Traffic Light Tap': Children dance the step-step-tap pattern in pairs; when the leader signals red, both must freeze precisely on the tap with knee bent."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Dancers sit upright facing a partner or mirror, tapping left toe forward, right toe forward, and tapping left toe in place on count 3.",
+      "For children: 'Traffic Light Tap': Children dance the step-step-tap pattern in pairs; when the leader signals red, both must freeze precisely on the tap with knee bent."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8 / 1-2-tap.",
+      "Full tempo, the whole sequence, twice. Formation: Partner couple dancing primarily on the spot, designed for crowded club floors."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 128 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate basic single and double handholds with an outside turn..",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Introduce the four-step split-beat variation and simple handwrap combinations.",
+   "level": "Level 3: Syncopation and Salsa Wraps",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Introduce the four-step split-beat variation and simple handwrap combinations..",
+      "Level: Level 3: Syncopation and Salsa Wraps. Difficulty of the dance overall: beginner.",
+      "Your instructor: An experienced European social dance instructor who emphasizes relaxed frame stability, rhythm discipline, and practical floorcraft."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, facing partner closely with parallel feet.",
+      "Standard-style hold: leader's left hand holds follower's right at shoulder height; leader's right hand sits between follower's shoulder blade and hip; follower's left hand rests on leader's upper arm.",
+      "Upright torso remaining aligned to partner, supporting quick pivots, salsa-derived wraps, and rotational movement."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8 / 1-2-tap. The meter is 4/4 or 2/4.",
+      "Rhythm pattern: Even, repetitive four-on-the-floor pulse with prominent snare or clap accents on 2 and 4..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 89 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Leader steps backward with the right foot as follower steps forward with the left foot (Beat 2).",
+      "Step 2: Leader taps the left toe parallel beside the right foot as follower taps the right toe parallel beside the left foot without weight transfer (Beat 3).",
+      "Drill: Split-beat syncopation drill counting 1, 2, & 3 with intermediate foot placement."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 / 1-2-tap",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Wickelfiguren (Handwraps): Salsa-inspired rotational arm wraps and unraveling figures maintaining hand connection.",
+      "Drill: Two-hand wrap figure (Wickelfigur) passing follower under the leader's arms."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 / 1-2-tap",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Musical phrasing drill maintaining the three-count figure over changing 4/4 song choruses."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid taking wide, traveling steps that collide in restricted discothèque spaces, and avoid shifting weight onto the tap foot.",
+      "Teachers of this dance warn against: loud stomping",
+      "Teachers of this dance warn against: follower leaning on the leader"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Dancers sit upright facing a partner or mirror, tapping left toe forward, right toe forward, and tapping left toe in place on count 3. · For children: 'Traffic Light Tap': Children dance the step-step-tap pattern in pairs; when the leader signals red, both must freeze precisely on the tap with knee bent."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Dancers sit upright facing a partner or mirror, tapping left toe forward, right toe forward, and tapping left toe in place on count 3.",
+      "For children: 'Traffic Light Tap': Children dance the step-step-tap pattern in pairs; when the leader signals red, both must freeze precisely on the tap with knee bent."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8 / 1-2-tap.",
+      "Full tempo, the whole sequence, twice. Formation: Partner couple dancing primarily on the spot, designed for crowded club floors."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 128 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Introduce the four-step split-beat variation and simple handwrap combinations..",
+      "Derived from classical foxtrot and influenced by swing, boogie-woogie, salsa, two-step, mambo, and cha-cha-cha; parallel in evolution to the American hustle.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 128,
+  "meter": "4/4 or 2/4",
+  "rhythm_pattern": "Even, repetitive four-on-the-floor pulse with prominent snare or clap accents on 2 and 4.",
+  "instruments": [
+   "Synthesizer",
+   "Drum machine",
+   "Electric bass",
+   "Sequencer",
+   "Electronic percussion"
+  ],
+  "vocal_style": "Polished pop, Eurodisco, and Schlager vocal lines.",
+  "musical_form": "Verse-chorus pop and commercial dance arrangements with steady driving tempo.",
+  "mood": [
+   "energetic",
+   "upbeat",
+   "driving",
+   "celebratory",
+   "rhythmic"
+  ],
+  "sound_description": "Steady electronic four-on-the-floor kick drums paired with synthesized melodic hooks, electronic hi-hats, and commercial pop/disco vocals.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Discofox (Germany). Meter 4/4 or 2/4. Tempo about 128 bpm. Rhythm pattern: Even, repetitive four-on-the-floor pulse with prominent snare or clap accents on 2 and 4.. Instruments: Synthesizer, Drum machine, Electric bass, Sequencer, Electronic percussion. Vocal style: Polished pop, Eurodisco, and Schlager vocal lines.. Form: Verse-chorus pop and commercial dance arrangements with steady driving tempo.. Mood: energetic, upbeat, driving, celebratory, rhythmic. It should sound like this: Steady electronic four-on-the-floor kick drums paired with synthesized melodic hooks, electronic hi-hats, and commercial pop/disco vocals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 89
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 128
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "QHGZANeBYlw",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Performed casually in discothèques, dance academies, Schlager gatherings, and weddings on limited floor space, as well as on competitive stages governed by international dance associations where performers wear Latin- and ballroom-style performance dress for acrobatic maneuvers.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [
+   {
+    "title": "DANCING WITH THE LOCAL STARS - Joe Babkiewicz & Meghan Green: Disco Hustle - May 2024 - WHHITV",
+    "url": "https://archive.org/details/whhisc-DANCING_WITH_THE_LOCAL_STARS_Joe_Babkiewicz_Meghan_Green_-_Disco_Hustle_May_2024_WHHITV",
+    "year": 2024,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Pounding four-on-the-floor strobe lighting in a packed dance hall.",
+   "Close-up overhead angles of feet shifting forward, back, and tapping in tight sync.",
+   "Tightly wrapped arm figures pivoting smoothly under disco lights."
+  ],
+  "costume_notes": "Performed casually in discothèques, dance academies, Schlager gatherings, and weddings on limited floor space, as well as on competitive stages governed by international dance associations where performers wear Latin- and ballroom-style performance dress for acrobatic maneuvers.",
+  "setting_notes": "Discofox is an accessible social fixture across Central Europe and Poland, rivaling salsa in popularity in German-speaking regions. It features in social nightlife, instructional curricula, broadcast dance marathons on television, and formal IDO-sanctioned European and World Championships.",
+  "map": {
+   "country": "Germany",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
+  "counting": "5-6-7-8 / 1-2-tap",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, mirror",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "brezel",
+   "platzwechsel",
+   "schn die knie benutzen",
+   "fe schn anheben",
+   "nicht zu laut stampfen",
+   "immer schn entspannt",
+   "immer schn weitermachen"
+  ],
+  "common_mistakes": [
+   "loud stomping",
+   "follower leaning on the leader"
+  ],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "music_practice"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Grundschritt",
+    "counts": "",
+    "description": "Basic step principle of Discofox"
+   },
+   {
+    "name": "Platzwechsel",
+    "counts": "",
+    "description": "Changing places with partner"
+   },
+   {
+    "name": "Drehungen im Paar",
+    "counts": "",
+    "description": "Turns in partner connection"
+   },
+   {
+    "name": "Grundschritt",
+    "counts": "1-2-tap",
+    "description": "A basic step consisting of two steps followed by a tap."
+   },
+   {
+    "name": "Tanzhaltung",
+    "counts": "",
+    "description": "Closed dance hold with leader's left hand holding follower's right, and leader's right hand on follower's back."
+   }
+  ]
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "notable figures"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Discofox",
+  "https://www.wikidata.org/wiki/Q1228530",
+  "https://de.wikipedia.org/wiki/Discofox",
+  "https://fr.wikipedia.org/wiki/Discofox"
+ ],
+ "claims_verified": 10,
+ "claims": 10,
+ "polished": false,
+ "input_fingerprint": "7ff3b2045fea0e7ea8ac25184c49c1c2f8e657270036a643cb2f33f4d11b5a98",
+ "hero_checked": "pass"
+}

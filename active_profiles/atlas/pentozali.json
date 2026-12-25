@@ -1,13 +1,67 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Dancers form an incomplete circle rotating slowly counterclockwise while holding shoulders; the lead soloist links hands directly with an anchor dancer.",
+          "source": "https://en.wikipedia.org/wiki/Pentozali"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Main line links arms over shoulders; lead dancer and second dancer link hands directly.",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Incomplete open circle or line moving slowly counterclockwise.",
+      "hips_and_torso": "Loose hips enabled by baggy traditional breeches (vraka) allowing high leaping movements.",
+      "levels_and_jumps": "High athletic jumps performed primarily by the lead dancer.",
+      "partnering": "The second dancer holds position as a rigid physical anchor while hand-linked with the lead improvising dancer.",
+      "posture": "Upright, rigid stability for supporting dancers; dynamic and airborne for the soloist.",
+      "signature_moves": [
+        {
+          "description": "High leaps and physical improvisation executed by the first dancer while anchored by the second dancer's hand grip.",
+          "name": "Lead Acrobatics"
+        }
+      ],
+      "tempo_feel": "Starts moderate or fast and steadily accelerates.",
+      "what_to_avoid": "Avoid unstable support when acting as the second anchor dancer; maintain tight line cohesion."
+    },
+    "music_profile": {
+      "instruments": [
+        "Cretan lyra",
+        "Violin",
+        "Laouto"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "vigorous",
+        "intense",
+        "accelerating",
+        "ferocious"
+      ],
+      "musical_form": "Instrumental melody with accelerating tempo directed by the lead musician's improvisations.",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Pentozali music is strictly instrumental, led by a pear-shaped bowed Cretan lyra or violin playing a driving, soaring melodic line. The melody is supported by a laouto strummed percussively for rhythmic impact rather than harmonic filler. The musical composition starts at a moderate or fast pace and steadily accelerates, with the lead musician improvising solos to signal step changes and acrobatic leaps.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "instrumental (no vocals)"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Incomplete circle (open line) rotating counterclockwise, with dancers holding shoulders while the lead pair connects via linked hands.",
+      "level_notes": "Requires significant stamina and upper-body stability from supporting partners, while the lead dancer executes improvisational leaps.",
+      "rhythm": "Accelerating meter played in instrumental style, starting moderate or fast."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "0d681399edf730c32bd7a43485a931f014e89125f438564dd934a7685d14fdb6",
+  "fingerprint": "94531cce8625195434f14f8cb60f0f1345f914f0058d5eaf3dd33d0b86696011",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +69,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +86,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the exact ten-step movement pattern performed by line dancers in Pentozali? Evidence needed: Video recording or instructional manual showing step-by-step breakdown of the ten counts of Pentozali."
     ]
   },
   "id": "atlas:pentozali",
@@ -44,8 +98,18 @@
   ],
   "music_options": [],
   "name": "Pentozali",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "a4b7012b3701b0a6",
+      "next_evidence": "Video recording or instructional manual showing step-by-step breakdown of the ten counts of Pentozali.",
+      "question": "What is the exact ten-step movement pattern performed by line dancers in Pentozali?",
+      "source": "https://en.wikipedia.org/wiki/Pentozali",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork mechanics are required to generate actionable teaching steps and visual breakdown models."
+    }
+  ],
+  "research_file": "research_results/pentozali.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +121,7 @@
   "slug": "pentozali",
   "sources": [
     "https://en.wikipedia.org/wiki/Pentozali",
-    "https://en.wikipedia.org/wiki/Music_of_Crete"
+    "https://www.wikidata.org/wiki/Q3374954"
   ],
   "state": "researching",
   "video_evidence": [

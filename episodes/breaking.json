@@ -2,7 +2,7 @@
  "slug": "breaking",
  "name": "Breaking",
  "pack_version": "e2",
- "built_at": "2026-12-23T18:45:01Z",
+ "built_at": "2026-12-25T18:06:03Z",
  "researched_at": "2026-12-23T17:50:22Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -850,8 +850,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4-5",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -862,7 +862,11 @@
   "cues": [
    "tuck your shoulder in",
    "kick your leg out",
-   "turn to your left hand"
+   "turn to your left hand",
+   "tighten your core",
+   "bring your knees to your chest",
+   "keep your legs tight",
+   "pop your hips"
   ],
   "common_mistakes": [
    "landing on shoulder causing windmill burns",
@@ -870,7 +874,9 @@
   ],
   "segment_order": [
    "intro",
+   "warmup",
    "context",
+   "full_demo",
    "breakdown",
    "mistakes",
    "slow_practice"
@@ -885,6 +891,26 @@
     "name": "Windmill Beginner Entry",
     "counts": "1-5",
     "description": "Transitioning from backspin through cricket position back into windmill"
+   },
+   {
+    "name": "Clock / Direction",
+    "counts": "",
+    "description": "Choosing the direction of the spin."
+   },
+   {
+    "name": "Butt Spin",
+    "counts": "",
+    "description": "Basic kick and push motion on the floor."
+   },
+   {
+    "name": "Back Spin",
+    "counts": "",
+    "description": "Rolling on the back diagonally to upper shoulders."
+   },
+   {
+    "name": "Turtle Freeze",
+    "counts": "",
+    "description": "Arm tuck and balance position on the ground."
    }
   ]
  },
@@ -905,6 +931,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "426571bc3420062f36cfe74c7c0aed59bd4d394e0c8b26f4b9f393651939ba6d",
+ "input_fingerprint": "22dc417a3332146346a379e90c5dd971dd70256c46f5fa0c069a77d2aec54b9b",
  "hero_checked": null
 }

@@ -5,15 +5,18 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 2,
-  "one_witness": 9,
-  "missing": 18
+  "held": 3,
+  "one_witness": 10,
+  "missing": 16
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "one witness",
+   "value": "Cha Cha Cha",
+   "witnesses": [
+    "one catalogue"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -177,7 +180,27 @@
    "state": "missing"
   },
   "recordings": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "La engañadora",
+     "performer": "Orquesta América",
+     "musicbrainz": "795424ea-5020-4580-b1ac-ea3e0e76b145",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    },
+    {
+     "title": "Silver Star",
+     "performer": "Orquesta América",
+     "musicbrainz": "6e1b117c-b1e6-404c-8619-73f02d7f86b5",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
   },
   "free_recordings": {
    "state": "missing",
@@ -239,5 +262,5 @@
   "the_tradition_is_named": "Cuba, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

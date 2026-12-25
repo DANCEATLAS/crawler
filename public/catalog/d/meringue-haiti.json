@@ -78,6 +78,15 @@
     "not_vertical"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "B9DlnOvYZlw",
+    "title": "StepFlix Kompa Merengue, Level 1, class 5: music interpretation",
+    "channel": "StepFlix",
+    "level": "beginner",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "karabinye",
    "calinda",
@@ -434,6 +443,99 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "cMLl40z9ssw",
+   "url": "https://www.youtube.com/watch?v=cMLl40z9ssw",
+   "title": "StepFlix Merengue dance classes, level 1, class 1: merengue technique",
+   "channel": "StepFlix",
+   "analysed_on": "2026-12-25",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2 / 1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "intro",
+     "note": "Teacher introduces herself and explains the lesson topic."
+    },
+    {
+     "t": "1:19",
+     "seconds": 79,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the basic technique and knee/hip coordination."
+    },
+    {
+     "t": "4:49",
+     "seconds": 289,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates technique from the back."
+    },
+    {
+     "t": "5:15",
+     "seconds": 315,
+     "segment": "breakdown",
+     "note": "Teacher explains traveling forward and back."
+    },
+    {
+     "t": "7:04",
+     "seconds": 424,
+     "segment": "breakdown",
+     "note": "Teacher explains rotation technique."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Merengue Basic Technique",
+     "counts": "1-2",
+     "description": "Continuous weight shifts combining knee bends and opposite hip raises."
+    }
+   ],
+   "cues": [
+    "One, two",
+    "Bend your right knee, raise your left hip"
+   ],
+   "images": [
+    "It's almost like clapping"
+   ],
+   "common_mistakes": [
+    "Doing the hip movements opposite of what they should be"
+   ],
+   "teacher_style": "The teacher breaks down the technique step by step with clear verbal explanations and repeated demonstrations from multiple angles. She emphasizes foundational body mechanics, such as knee bending and hip coordination.",
+   "distinctive_method": "Isolating knee bending and opposite hip raising before combining them into continuous motion.",
+   "what_works": [
+    "Clear step-by-step breakdowns",
+    "Demonstrating from both front and back views"
+   ],
+   "what_hinders": [
+    "Lack of musical accompaniment during early breakdowns"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 5,
+     "topic": "teaching",
+     "observation": "Title graphic overlay introducing Merengue Level 1 Merengue Technique.",
+     "viewpoint": "unknown",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 120,
+     "end_s": 130,
+     "topic": "movement",
+     "observation": "Teacher stands facing front, demonstrating subtle weight shifts and explaining hip and knee movement.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -498,6 +600,6 @@
   "polished": false,
   "file": "episodes/meringue-haiti.json"
  },
- "fingerprint": "88fe7ef3866adaf5",
- "updated": "2026-12-24"
+ "fingerprint": "ec9657d29eb1836d",
+ "updated": "2026-12-25"
 }

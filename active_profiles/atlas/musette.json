@@ -1,13 +1,87 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Couples dance in close embrace within restricted dance hall floors, handing over a stamped metal dance token midway through the dance.",
+          "source": "https://fr.wikipedia.org/wiki/Bal_musette"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Compact space, small rooms, bistro backrooms; turning continuously on the spot",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Closed pair embrace",
+      "posture": "Very close embrace between partners, adapted for cramped dance floors",
+      "signature_moves": [
+        {
+          "description": "Variation of valse-musette where partners hold a very close embrace and turn rapidly and regularly around themselves.",
+          "name": "la toupie"
+        }
+      ],
+      "tempo_feel": "Fast, continuous rotation",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "accordion",
+        "cabrette (bagpipe)",
+        "vielle à roue (hurdy-gurdy)",
+        "guitar",
+        "double bass",
+        "drums",
+        "synthesizer",
+        "electric bass",
+        "alto saxophone"
+      ],
+      "meter": "3/4 time (valse-musette) or 6/8 time feel; also 2/4 or 4/4 time depending on the dance style",
+      "mood_keywords": [
+        "lively",
+        "joyful",
+        "nostalgic",
+        "upbeat",
+        "urban"
+      ],
+      "musical_form": "Sectional dance waltzes, polkas, tangos, and javas with repeating melodiic themes",
+      "reference_recordings": [
+        {
+          "artist": "Richard Galliano",
+          "title": "New Musette"
+        },
+        {
+          "artist": "Gus Viseur and Baro Ferret",
+          "title": "Swing Valse"
+        },
+        {
+          "artist": "Tony Muréna and Joseph Colombo",
+          "title": "Indifférence"
+        }
+      ],
+      "rhythm_pattern": "Waltz pulse in 3/4 time; binary or ternary syncopated eighth notes with occasional heavy stress on the fourth eighth note in modern variants",
+      "sound_description": "Bright, piercing accordion lead produced by slightly detuned metallic reeds, rhythmically supported by acoustic guitar, bass, and drums playing quick 3/4 waltz or syncopated dance patterns.",
+      "tempo_bpm": "technique not described in sources",
+      "vocal_style": "Pop song vocals or instrumental accordion lead"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Closed partner hold dancing in restricted spaces or rotating tightly on the spot.",
+      "level_notes": "Requires strong balance control for fast turning in close contact within small floor spaces.",
+      "rhythm": "3/4 time for valse-musette; 2/4 or 4/4 time for polka, paso-musette, and tango-musette."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "42b50046325c5452606863b4f8d5f190a7497b1d5244efa1be5f722db79bd32b",
+  "fingerprint": "dd603ecc4ea49205a54a4cc72126d19f85405cbd4016925c27d1f46c21aee8a5",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +89,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, what_to_avoid",
+      "interaction: learning_units, feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +105,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific footwork and weight transfer mechanics distinguish valse-musette and la toupie from standard rotary waltz? Evidence needed: Archival or instructional dance video recordings of Parisian valse-musette dancers executing la toupie."
     ]
   },
   "id": "atlas:musette",
@@ -44,7 +117,17 @@
   ],
   "music_options": [],
   "name": "Musette (bal-musette)",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "f1036195b460d745",
+      "next_evidence": "Archival or instructional dance video recordings of Parisian valse-musette dancers executing la toupie.",
+      "question": "What specific footwork and weight transfer mechanics distinguish valse-musette and la toupie from standard rotary waltz?",
+      "source": "https://en.wikipedia.org/wiki/Bal-musette",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profile footwork is not detailed in text sources, preventing step-by-step instruction."
+    }
+  ],
   "research_file": "research_results/musette.json",
   "runtime_active": false,
   "scope": {
@@ -57,7 +140,9 @@
   "slug": "musette",
   "sources": [
     "https://en.wikipedia.org/wiki/Bal-musette",
-    "https://fresques.ina.fr/danses-sans-visa-en/fiche-media/Dasavi00705/history-of-the-bals-musette-dances-with-accordion-music.html"
+    "https://www.wikidata.org/wiki/Q7770873",
+    "https://fr.wikipedia.org/wiki/Bal_musette",
+    "https://de.wikipedia.org/wiki/Musette_(Walzer)"
   ],
   "state": "researching",
   "video_evidence": [

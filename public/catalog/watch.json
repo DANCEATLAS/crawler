@@ -161,10 +161,10 @@
    "found_at": [],
    "studies": {
     "index": "Europe PMC and arXiv (preprints)",
-    "last_read": "2026-12-17",
+    "last_read": "2026-12-25",
     "current": true,
-    "read": 5,
-    "kept": 2
+    "read": 10,
+    "kept": 5
    }
   },
   "natural_behaviour_with_a_person": {
@@ -214,6 +214,54 @@
   }
  },
  "read_outside": [
+  {
+   "on": "2026-12-25",
+   "subject": "children_and_devices",
+   "title": "Psychoeducational Chatbot (Demetra) for Preventing Childhood Overweight: Development and Usability Study",
+   "published": "2026-11-26",
+   "journal": "JMIR pediatrics and parenting",
+   "address": "https://europepmc.org/article/MED/43108562",
+   "says": "A hybrid scripted and generative AI chatbot prototype aimed at preventing childhood overweight in 2 to 3-year-olds was evaluated for acceptability and usability by 32 stakeholders.",
+   "touches": "P4",
+   "how": "supports",
+   "why": "Provides usability insights for very young children's health interventions.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-25",
+   "subject": "children_and_devices",
+   "title": "An ethical analysis of commercial artificial intelligence companions, loneliness and nursing care",
+   "published": "2026-11-28",
+   "journal": "Nursing ethics",
+   "address": "https://europepmc.org/article/MED/43106173",
+   "says": "Commercial AI companions can reduce loneliness temporarily, but observational studies link heavier use with later feelings of isolation, and business models reward continued engagement.",
+   "touches": "R5",
+   "how": "supports",
+   "why": "Highlights the line between inspiring a person and unhealthy dependence on an AI companion.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-25",
+   "subject": "children_and_devices",
+   "title": "Eliciting Community Voice in Generative AI Conversational Agent Design for Parent-Child Interaction Therapy Among Low-Income Hispanic Caregivers: Focus Group Study",
+   "published": "2026-12-10",
+   "journal": "JMIR formative research",
+   "address": "https://europepmc.org/article/MED/43165859",
+   "says": "Focus groups with 31 predominantly low-income Hispanic caregivers of children aged 2 to 7 examined preferences for AI-powered conversational agents supporting parenting practices.",
+   "touches": "P14",
+   "how": "supports",
+   "why": "Informs how AI parenting and support tools fit diverse family needs.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
   {
    "on": "2026-12-24",
    "subject": "makers_of_music",
@@ -775,8 +823,8 @@
    }
   }
  ],
- "studies_read": 60,
- "readings_kept": 35,
+ "studies_read": 65,
+ "readings_kept": 38,
  "subjects_no_open_index_answers": [
   "glasses",
   "assistants",
@@ -805,5 +853,5 @@
  },
  "answered": 0,
  "current": 0,
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

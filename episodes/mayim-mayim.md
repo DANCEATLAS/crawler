@@ -1,14 +1,14 @@
 # Mayim Mayim — episode pack
 
-*Status: withheld-chapters · built 2026-12-24 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An enthusiastic folk dance historian focused on community building and accessible circle footwork.
 **Say it:** Mayim Mayim, Ushavtem Mayim, Mayim, U'sh'avtem Mayim
 
-## Episode 1 · Meet Mayim Mayim · 8 min
+## Episode 1 · Meet Mayim Mayim · 9 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Choreographed in 1937 for a water festival at Kibbutz Na'an, Mayim Mayim was later introduced by American post-war authorities to Japanese nursery school gym classes and labor recruitment meetings.
@@ -77,10 +77,14 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
-### 9. A respectful note (30 s) · `first_step`
-NARRATION: Mayim Mayim is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
-ON SCREEN: Calm wide shot, no demonstration
-MUSIC: underscore
+### 9. Try one step (60 s) · `first_step`
+NARRATION: Before we go, one step. Mayim step: four-count crossing step (grapevine variation) traveling laterally in a circle
+NARRATION: Advance to center: steps moving inward toward the middle of the circle to represent flowing water
+NARRATION: Count it: 1-2-3-4.
+NARRATION: Chapter 1 takes it slowly from here.
+ON SCREEN: Instructor, front view, slow
+ON SCREEN: Count on screen
+MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: How a kibbutz water celebration in 1937 became a foundational Israeli circle dance and a Japanese gaming soundtrack staple.
@@ -88,7 +92,207 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapters — withheld: sacred or restricted dance — Episode 1 only
+## Chapter 1 · First steps — the first steps of Mayim Mayim · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 1 — First steps. Today: the first steps of Mayim Mayim.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: An enthusiastic folk dance historian focused on community building and accessible circle footwork.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright circle formation facing center
+NARRATION: Holding hands during circle movement; releasing hands to clap during central exclamations
+NARRATION: Torso facing center of circle throughout primary phases
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: 1-2-3-4.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Mayim step: four-count crossing step (grapevine variation) traveling laterally in a circle
+NARRATION: Step 2: Advance to center: steps moving inward toward the middle of the circle to represent flowing water
+NARRATION: Footwork from the sources: Four-count crossing Mayim step (grapevine variation) laterally; inward steps to center; smooth walking steps without mandatory jumps in original version
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Clap and retreat: releasing hands to clap on rhythmic exclamations before returning to circle formation
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+MUSIC: silence
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: 1-2-3-4.
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: the first steps of Mayim Mayim.
+NARRATION: Originally choreographed as a ceremonial celebration for striking water in an arid environment, Mayim Mayim carries themes of life, relief, and communal joy.
+NARRATION: Next: Chapter 2.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 2 · Building the dance — the building the dance of Mayim Mayim · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Mayim Mayim.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: An enthusiastic folk dance historian focused on community building and accessible circle footwork.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright circle formation facing center
+NARRATION: Holding hands during circle movement; releasing hands to clap during central exclamations
+NARRATION: Torso facing center of circle throughout primary phases
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: 1-2-3-4.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Mayim step: four-count crossing step (grapevine variation) traveling laterally in a circle
+NARRATION: Step 2: Advance to center: steps moving inward toward the middle of the circle to represent flowing water
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Clap and retreat: releasing hands to clap on rhythmic exclamations before returning to circle formation
+NARRATION: Mayim step: Four-count crossing step (grapevine step variation) moving laterally in the circle.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+MUSIC: silence
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: 1-2-3-4.
+NARRATION: Full tempo, the whole sequence, twice. Formation: Concentric circles facing center, moving laterally and collapsing/expanding radially
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: the building the dance of Mayim Mayim.
+NARRATION: Else Jeanette Dublon choreographed the original dance in 1937.
+NARRATION: Next: Chapter 3.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 3 · Dancing it fully — the dancing it fully of Mayim Mayim · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Mayim Mayim.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: An enthusiastic folk dance historian focused on community building and accessible circle footwork.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright circle formation facing center
+NARRATION: Holding hands during circle movement; releasing hands to clap during central exclamations
+NARRATION: Torso facing center of circle throughout primary phases
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: 1-2-3-4.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Advance to center: steps moving inward toward the middle of the circle to represent flowing water
+NARRATION: Step 2: Clap and retreat: releasing hands to clap on rhythmic exclamations before returning to circle formation
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Mayim step: Four-count crossing step (grapevine step variation) moving laterally in the circle.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+MUSIC: silence
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: 1-2-3-4.
+NARRATION: Full tempo, the whole sequence, twice. Formation: Concentric circles facing center, moving laterally and collapsing/expanding radially
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: the dancing it fully of Mayim Mayim.
+NARRATION: Mayim Mayim belongs to the early Israeli folk dance tradition developed within the secular kibbutz movement.
+NARRATION: You know the dance. Go and dance it with people.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 

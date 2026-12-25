@@ -1,0 +1,127 @@
+{
+ "slug": "kullawada",
+ "version": 4,
+ "fingerprint": "7e4ed25ac7995951",
+ "asked_at": "2026-12-25T18:18:26Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kullawada",
+   "kind": "encyclopedia",
+   "chars": 3917
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Kullawada",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kullawa",
+   "kind": "encyclopedia",
+   "chars": 2896
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The name Kullawada is derived from the Aymara word for sister.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kullawada",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Kullawada",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Una hipótesis sostiene que el nombre de la danza deriva de la palabra del idioma aimara kullaka (“hermana” en castellano), en referencia a sus bailarinas."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance represents the pre-Hispanic textile activity of the Andean region.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kullawada",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Bolivia, the dance is legally recognized as cultural heritage.",
+   "stands_on": "https://es.wikipedia.org/wiki/Kullawada",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The costume features a distinctive rectangular hat.",
+   "stands_on": "https://es.wikipedia.org/wiki/Kullawada",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Kullawada",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "... the characteristic hat of that time had a rectangular shape, there was the Kullawa Achachi, later these embroiderers went to Lima and not I know more about them"
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kullawa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "... le chapeau caractéristique de cette époque avait une forme rectangulaire, il y avait le Kullawa Achachi, plus tard ces brodeurs sont allés à Lima et non je sais plus sur eux"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Waphuri character satirizes Spanish or Criollo men.",
+   "stands_on": "https://es.wikipedia.org/wiki/Kullawada",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed in blocks of women and men emulating spinning.",
+   "stands_on": "https://es.wikipedia.org/wiki/Kullawada",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Waphuri Galán is a modern LGBT transformation of the lead character.",
+   "stands_on": "https://es.wikipedia.org/wiki/Kullawada",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 3,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Kullawa",
+   "quote": "Le nom de la danse dérive du mot kullawa («sœur» en francais), en référence à ses danseurs.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

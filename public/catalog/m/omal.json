@@ -1,13 +1,13 @@
 {
  "contract": "da_music_card_v1",
- "slug": "limbo-dance",
- "name": "Limbo (dance)",
+ "slug": "omal",
+ "name": "Omal",
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 10,
-  "missing": 19
+  "one_witness": 9,
+  "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -24,14 +24,14 @@
   },
   "belongs_to": {
    "state": "one witness",
-   "value": "Trinidad and Tobago, Caribbean",
+   "value": "Greece, Europe",
    "witnesses": [
     "the dance's research"
    ]
   },
   "described": {
    "state": "one witness",
-   "value": "Bright steelpan melodies and driven Afro-Caribbean hand drum syncopation anchored by steady percussion, frequently accompanied by call-and-response chants.",
+   "value": "A melodic line driven by the bowing of the Pontic lyra or reed tones of the zurna and dankiyo, underpinned by the resonant, steady cadence of the daouli drum.",
    "witnesses": [
     "the dance's research"
    ]
@@ -40,20 +40,20 @@
  "time": {
   "tempo": {
    "state": "one witness",
-   "value": "its music runs at 100",
+   "value": "its music runs at 104-120 bpm depending on regional variant (104 bpm for Kars omal garasaris; 120 ",
    "witnesses": [
     "the dance's research"
    ],
    "beats_a_minute": [
-    100,
-    100
+    104,
+    120
    ],
    "measured": [],
    "say_otherwise": 0
   },
   "meter": {
    "state": "one witness",
-   "value": "4/4",
+   "value": "2/4 or 9/8 depending on regional variant",
    "witnesses": [
     "the dance's research"
    ]
@@ -63,7 +63,7 @@
   },
   "rhythm_cell": {
    "state": "one witness",
-   "value": "Afro-Caribbean calypso beat or Jamaican mento clave rhythm.",
+   "value": "Even, unhurried pulse without abrupt tempo drops",
    "witnesses": [
     "the dance's research"
    ]
@@ -82,9 +82,12 @@
   "instruments": {
    "state": "one witness",
    "value": [
-    "Steelpan drums",
-    "Hand drums",
-    "Percussion"
+    "Pontic lyra",
+    "Daouli",
+    "Zurna",
+    "Dankiyo",
+    "Tulum",
+    "Oud"
    ],
    "witnesses": [
     "the dance's research"
@@ -93,7 +96,7 @@
   },
   "voice": {
    "state": "one witness",
-   "value": "Upbeat call-and-response vocal chants and lively calypso singing.",
+   "value": "May be played purely instrumentally or accompanied by traditional Pontian singing",
    "witnesses": [
     "the dance's research"
    ]
@@ -111,7 +114,7 @@
  "form": {
   "form": {
    "state": "one witness",
-   "value": "Strophic song structure with repeating rhythmic chorus sections.",
+   "value": "Continuous cyclical folk phrasing accompanying repeating communal step cycles",
    "witnesses": [
     "the dance's research"
    ]
@@ -131,23 +134,11 @@
    "state": "missing"
   },
   "recordings": {
-   "state": "one witness",
-   "value": [
-    {
-     "title": "Limbo Rock",
-     "performer": "Chubby Checker",
-     "musicbrainz": "6af3013b-8c0a-400c-9bd8-25324fdb40cf",
-     "named_by": "the dance's research",
-     "the_name_stands_in_a_checked_source": false
-    }
-   ],
-   "witnesses": [
-    "MusicBrainz, where each was found"
-   ]
+   "state": "missing"
   },
   "free_recordings": {
    "state": "missing",
-   "candidates_not_read": 0
+   "candidates_not_read": 1
   }
  },
  "teaching": {
@@ -173,8 +164,8 @@
   }
  },
  "care": {
-  "the_tradition_is_named": "Trinidad and Tobago, Caribbean",
+  "the_tradition_is_named": "Greece, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-13"
+ "updated": "2026-12-25"
 }

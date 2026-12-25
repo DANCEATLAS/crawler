@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "limbo",
  "name": "Limbo",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "calypso-dance",
  "countries": [
   "TT"
  ],
@@ -11,7 +12,10 @@
   "slug": "limbo",
   "name": "Limbo",
   "country": "Trinidad and Tobago",
+  "country_code": "TT",
+  "flag_emoji": "🇹🇹",
   "region": "Caribbean",
+  "family": "folk-circle",
   "era": "Trinidadian post-emancipation · 19th-20th century",
   "tagline": "Trinidad's iconic backbend-under-the-bar dance — born from funeral wake tradition, conquered global beach resorts worldwide.",
   "profile": "Limbo is Trinidad and Tobago's most internationally famous dance — the contortionist art of bending backwards to pass beneath a horizontal bar that is progressively lowered. Originating in the 19th century post-emancipation Trinidad as part of African-Caribbean funeral wake celebrations (some scholars trace it to the symbolic passage of souls through the underworld), limbo was popularised worldwide by Trinidadian dancer Julia Edwards in the 1950s and 1960s. Today limbo is a fixture of Caribbean cultural performance, Carnival celebrations, and global beach resort entertainment, though the form retains its serious Trinidadian roots.",
@@ -29,7 +33,10 @@
    "Limbo (Tanz)",
    "Limbo (juego)",
    "Limbo (danse)",
-   "Limbo (ballo)"
+   "Limbo (ballo)",
+   "fire limbo",
+   "limbo competition",
+   "limbo game"
   ],
   "related": [
    "calypso",
@@ -39,9 +46,15 @@
    "rumba"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Limbo_(dance)"
+   "https://en.wikipedia.org/wiki/Limbo_(dance)",
+   "https://www.wikidata.org/wiki/Q1756379",
+   "https://es.wikipedia.org/wiki/Limbo_(juego)",
+   "https://fr.wikipedia.org/wiki/Limbo_(danse)",
+   "https://de.wikipedia.org/wiki/Limbo_(Tanz)",
+   "https://it.wikipedia.org/wiki/Limbo_(ballo)"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Limbo_(dance)",
+  "wikidata_qid": "Q1756379",
   "unesco": false,
   "hero_video_youtube_id": "pkROlqVj1HM",
   "video_stack": [
@@ -113,6 +126,96 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-25T16:58:48Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Limbo is a traditional game dance that originated in Trinidad and Tobago, dating back to the mid-to-late nineteenth century in Tobago. Historical accounts trace its earliest practice to wakes and post-funeral rituals—traditionally performed one week after a burial—symbolizing a journey from death into life. Scholars such as Dr. Alan Rice note conjectures connecting its spatial constraints to the extreme physical limitations experienced by enslaved Africans aboard transatlantic slave ships, where individuals bonded through remembered movements in confined decks. Over time, the movement became tied to Afro-Caribbean spiritual traditions and funerary ceremonies celebrating the life cycle.\n\nDuring the 1940s and 1950s, limbo shifted into mainstream entertainment and popular performance. According to a 1956 news report, Edric Connor revived the game in 1944, and it quickly gained traction among American troops stationed in Trinidad. Choreographer Julia Edwards, widely remembered as the 'First Lady of Limbo,' transformed the contest into an international stage spectacle. She introduced theatrical adaptations including flaming limbo bars and human supports formed by performers' limbs, featuring her troupe in films such as Fire Down Below (1957) and touring globally through the 1960s.\n\nParticipants navigate under a horizontal bar supported by two vertical uprights, facing forward with their chest and torso facing upward toward the sky. Dancers bend their knees forward while leaning the back and trunk deeply backward, balancing exclusively on feet akimbo. Standard rules dictate that no part of the body other than the feet may touch the ground, nor may any part touch the bar or knock it down. Turning the head or neck to the side is forbidden. Dancers queue in single file, and after all contestants complete a pass, the bar is lowered slightly for subsequent rounds until a single winner remains.\n\nLimbo performance is driven by Afro-Caribbean drum patterns, soca, and calypso rhythms, alongside mid-century Caribbean pop adaptations. In Jamaica, 1950s limbo music incorporated clave rhythms and mento recordings such as Lord Tickler's 'Limbo' and Denzil Laing & the Wrigglers' 'Limbo'. Popular hits like Chubby Checker's 'Limbo Rock' and Calypsonian Brigo's 'Limbo Break' established the ubiquitous accompaniment for commercial venues. Today, the tradition maintains dual expression: celebrated as an unofficial national game in Trinidad and Tobago at the Prime Minister's Best Village Competition and Carnival, while serving worldwide as an interactive resort icebreaker.",
+  "albums": [
+   {
+    "title": "Limbo Rock",
+    "artist": "Chubby Checker",
+    "year": "1962",
+    "mbid": "688c0c76-3664-3341-8d34-326b40983eaa",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/688c0c76-3664-3341-8d34-326b40983eaa",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Limbo_(dance)",
+    "verified": true
+   }
+  ],
+  "album_candidates": [
+   {
+    "title": "Limbo Break",
+    "artist": "Calypsonian Brigo (Samuel Abrahams)",
+    "source": "https://en.wikipedia.org/wiki/Limbo_(dance)",
+    "verified": false
+   },
+   {
+    "title": "Limbo",
+    "artist": "Lord Tickler and Calypsonians",
+    "source": "https://en.wikipedia.org/wiki/Limbo_(dance)",
+    "verified": false
+   },
+   {
+    "title": "Limbo",
+    "artist": "Denzil Laing & the Wrigglers",
+    "source": "https://en.wikipedia.org/wiki/Limbo_(dance)",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Limbo2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Limbo2.JPG/1280px-Limbo2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1632,
+    "height": 1224,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Mariegriffiths at English Wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALimbo2.JPG",
+    "description": "Limbo Dancer attempting a lowered pole."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Folk_Music_%26_Limbo_Dance_C_IMG_2636.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Folk_Music_%26_Limbo_Dance_C_IMG_2636.JPG/1280px-Folk_Music_%26_Limbo_Dance_C_IMG_2636.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Anneli Salo / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFolk_Music_%26_Limbo_Dance_C_IMG_2636.JPG",
+    "description": "Folk Music and Limbo Dance Performance at The Cityhall of Port of Spain in Trinidad"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Street_limbo_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Street_limbo_3.jpg/1280px-Street_limbo_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2816,
+    "height": 2112,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Endlisnis / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AStreet_limbo_3.jpg",
+    "description": "Street limbo 3"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Fairfax_County_School_sports_-_31.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Fairfax_County_School_sports_-_31.JPG/1280px-Fairfax_County_School_sports_-_31.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2461,
+    "height": 2592,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "attribution": "Jarek Tuszyński / Wikimedia Commons / CC BY 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFairfax_County_School_sports_-_31.JPG",
+    "description": "Day of sports and games at elementary school in Fairfax County, Virginia."
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "movie_ready": false,
+  "tradition_status": "living",
+  "teaching_held": {
+   "why": "unread"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -121,15 +224,6 @@
     "hd"
    ]
   },
-  "tutorials": [
-   {
-    "youtube_id": "9YeUWCLG5WA",
-    "title": "Limbo lessons for Geoff Kirbyson",
-    "channel": "WinnipegFreePress",
-    "level": "general",
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "calypso",
    "soca",
@@ -138,53 +232,217 @@
    "cuban-rumba"
   ]
  },
- "performances": [
-  {
-   "youtube_id": "pkROlqVj1HM",
-   "url": "https://www.youtube.com/watch?v=pkROlqVj1HM",
-   "analysed_on": "2026-12-10",
-   "observation": {
-    "setting": "outdoor or tented stage performance at night with theatrical lighting, smoke effects, and a seated audience visible in the background",
-    "dancers": "mixed group of approximately 10 to 12 male and female dancers",
-    "formation_and_space": "dancers move in lines, semi-circles, and individual turns across the stage space, passing beneath limbo bars",
-    "posture": "upright during high-energy steps and deep extreme backbends while passing under bars",
-    "footwork": "fast rhythmic stepping, hopping, and shuffling on the balls of the feet in sync with percussion beats; precise foot placement when balancing or shuffling under low bars cannot be fully discerned in lower-res shots",
-    "arms_and_hands": "arms held high, extended outwards, or used to balance during backbends; some dancers hold bottles or balanced objects on their heads",
-    "hips_and_torso": "frequent hip shakes, torso isolations, and extreme backward spinal bends",
-    "partnering": "group coordination around limbo bars; no direct physical partnering holds other than group support and holding props",
-    "levels_jumps_turns": "frequent jumps, leaps, deep crouching limbo passes close to the floor, and turns",
-    "costume_and_props": "red and white carnival-style performance costumes with fringe, feathered headpieces, wristbands; props include limbo bars and a bar with flames",
-    "cannot_infer": "exact footwork details during rapid group sequences and low-light smoke-filled segments are obscured by video resolution and camera motion",
-    "music_heard": {
-     "instruments": [
-      "drums",
-      "percussion",
-      "metal percussion"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 52,
-      "end_s": 57,
-      "what": "dancers line up side-by-side performing simultaneous deep backbends under a low horizontal bar"
-     },
-     {
-      "start_s": 240,
-      "end_s": 256,
-      "what": "solo dancer passing underneath a low bar with arms spread wide while bending backwards close to the floor"
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "Limbo originated on the island of Tobago in Trinidad and Tobago, dating back to the mid-to-late 1800s. It was initially practiced at wakes and traditionally danced one week after a funeral. Scholars such as Dr. Alan Rice suggest a connection to enslaved Africans on slave ships who bonded by dancing in tight deck spaces, reflecting the limited room and the spirit to overcome it. The term itself is conjectured to derive from Trinidadian English 'limber' or the Latin 'limbus'. In 1944, Edric Connor revived the game, which was subsequently adopted by American troops stationed in Trinidad during World War II.",
+   "how_it_is_danced": "Contestants line up in single file and approach a horizontal bar held by two vertical supports. The dancer moves forward while leaning their trunk backward toward the ground, knees bent forward and balancing on feet akimbo. Dancers must pass under the bar without turning their head or neck to the side. Only the feet are permitted to touch the floor; touching the bar or contacting the ground with hands, knees, or shoulders results in elimination. After each successful single-file round, the bar is lowered progressively until one final dancer clears it.",
+   "music_and_instruments": "Limbo is performed to Afro-Caribbean drum patterns, calypso, and soca. In 1950s Jamaica, limbo songs were frequently built upon clave rhythms and recorded by mento artists like Lord Tickler and Denzil Laing & the Wrigglers. Commercial popularization brought mainstream hits including Samuel Abrahams' (Calypsonian Brigo) soca track 'Limbo Break' and Chubby Checker's 1962 charting song 'Limbo Rock'.",
+   "costume_and_setting": "Stage performances introduced by Julia Edwards featured theatrical elements such as horizontal bars engulfed in fire and human bars created by fellow troupe members' limbs. Historically performed outdoors or in community spaces during wakes, modern settings include theatrical venues like Trinidad's Queen's Hall, regional cultural stages during Carnival, tourist resorts, and roller-skating rinks.",
+   "occasions_and_meaning": "Originally a funerary ritual reflecting the cycle of life and triumph over death, limbo symbolized emerging from darkness into life as dancers passed under a bar raised from low to high. In theatrical and modern contexts, this order was reversed, lowering the bar to increase competitive difficulty. It remains a key cultural symbol featured at Trinidad and Tobago's Prime Minister's Best Village Competition and Carnival season, as well as a social icebreaker game globally.",
+   "notable_figures": "Julia Edwards, known as the 'First Lady of Limbo', popularized the dance globally with her troupe, appearing in the 1957 film Fire Down Below and touring internationally. Edric Connor is credited with reviving the game in 1944. Calypsonian Brigo (Samuel Abrahams) brought the dance into mainstream soca music with 'Limbo Break'. World record holders include Dennis Walston (15 cm bar, 1991) and Shemika Charles-Campbell (8.5 inch / 21.5 cm bar, 2010; and 12.67 ft distance limbo under 12 inches under vehicles, 2020).",
+   "regional_variants": "While originating in Trinidad and Tobago, limbo spread across the Caribbean tourist circuit to Barbados and Jamaica in the 1950s. In Jamaica, it merged with mento music forms. Globally, it adapted into commercial icebreaker games at tropical resorts and cruise ships, as well as specialized leisure activities in roller-skating rinks.",
+   "lineage": "Limbo is linked to West African game and movement traditions, specifically proposed antecedents such as the legba or legua game. It developed in Tobago wakes in the 19th century, evolved through mid-20th century Trinidadian stage revivals led by Julia Edwards, and branched into global resort recreation and competitive world-record athletics."
+  },
+  "claims": [
+   {
+    "text": "Limbo originated as an event at wakes in Tobago.",
+    "source": "https://en.wikipedia.org/wiki/Limbo_(dance)"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "Julia Edwards popularized limbo internationally in the 1950s.",
+    "source": "https://en.wikipedia.org/wiki/Limbo_(dance)"
+   },
+   {
+    "text": "Dancers must pass under a horizontal bar with their backs facing the floor without touching the bar or ground.",
+    "source": "https://en.wikipedia.org/wiki/Limbo_(dance)"
+   },
+   {
+    "text": "Shemika Charles set a female world record by passing under an 8.5-inch bar on September 16, 2010.",
+    "source": "https://en.wikipedia.org/wiki/Limbo_(dance)"
+   },
+   {
+    "text": "Dennis Walston holds the male world record clearing a 15 cm bar in March 1991.",
+    "source": "https://en.wikipedia.org/wiki/Limbo_(dance)"
+   },
+   {
+    "text": "Limbo dates back to the mid-to-late 1800s in Tobago.",
+    "source": "https://en.wikipedia.org/wiki/Limbo_(dance)"
+   },
+   {
+    "text": "Julia Edwards introduced fire and human bars to limbo performances.",
+    "source": "https://en.wikipedia.org/wiki/Limbo_(dance)"
    }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Limbo Rock",
+    "artist": "Chubby Checker",
+    "year": "1962",
+    "mbid": "688c0c76-3664-3341-8d34-326b40983eaa",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/688c0c76-3664-3341-8d34-326b40983eaa",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Limbo_(dance)",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:Limbo2.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Limbo2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Limbo2.JPG/1280px-Limbo2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1632,
+    "height": 1224,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Mariegriffiths at English Wikipedia",
+    "description": "Limbo Dancer attempting a lowered pole.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALimbo2.JPG",
+    "attribution": "Mariegriffiths at English Wikipedia / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Folk Music & Limbo Dance C IMG 2636.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Folk_Music_%26_Limbo_Dance_C_IMG_2636.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Folk_Music_%26_Limbo_Dance_C_IMG_2636.JPG/1280px-Folk_Music_%26_Limbo_Dance_C_IMG_2636.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Anneli Salo",
+    "description": "Folk Music and Limbo Dance Performance at The Cityhall of Port of Spain in Trinidad",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFolk_Music_%26_Limbo_Dance_C_IMG_2636.JPG",
+    "attribution": "Anneli Salo / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Street limbo 3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Street_limbo_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Street_limbo_3.jpg/1280px-Street_limbo_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2816,
+    "height": 2112,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Endlisnis",
+    "description": "Street limbo 3",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AStreet_limbo_3.jpg",
+    "attribution": "Endlisnis / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Fairfax County School sports - 31.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Fairfax_County_School_sports_-_31.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Fairfax_County_School_sports_-_31.JPG/1280px-Fairfax_County_School_sports_-_31.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2461,
+    "height": 2592,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Jarek Tuszyński",
+    "description": "Day of sports and games at elementary school in Fairfax County, Virginia.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFairfax_County_School_sports_-_31.JPG",
+    "attribution": "Jarek Tuszyński / Wikimedia Commons / CC BY 4.0"
+   }
+  ],
+  "gaps": [
+   "Specific musical tempo BPM and exact meter counts are not specified in the sources.",
+   "Detailed technical step-by-step count breakdown of footwork is not described in sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Afro-Caribbean drum patterns; clave rhythm in 1950s Jamaican mento variants.",
+   "instruments": [
+    "drums",
+    "steelpan"
+   ],
+   "vocal_style": "Calypsonian call-and-response chants and soca vocals.",
+   "musical_form": "Continuous drum driven or verse-chorus calypso/soca arrangement.",
+   "mood_keywords": [
+    "festive",
+    "rhythmic",
+    "energetic",
+    "competitive"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Limbo Break",
+     "artist": "Calypsonian Brigo (Samuel Abrahams)"
+    },
+    {
+     "title": "Limbo",
+     "artist": "Lord Tickler and Calypsonians"
+    },
+    {
+     "title": "Limbo",
+     "artist": "Denzil Laing & the Wrigglers"
+    },
+    {
+     "title": "Limbo Rock",
+     "artist": "Chubby Checker"
+    }
+   ],
+   "sound_description": "Percussive Afro-Caribbean drumming anchored by steady calypso, soca, or mento rhythms, often punctuated by vocal chants."
+  },
+  "episode_brief": {
+   "title_hook": "How Low Can You Go? The Story of Limbo",
+   "logline": "Discover how a 19th-century Tobagonian wake ritual transformed into an iconic Caribbean dance and global test of flexibility.",
+   "beats": [
+    "Opening on the island of Tobago exploring 19th-century wake traditions.",
+    "Archive spotlight on Julia Edwards pioneering fire limbo and human bars in the 1950s.",
+    "Demonstration of proper body clearance under a lowering horizontal bar.",
+    "Highlighting Trinidad's Prime Minister's Best Village Competition and Carnival performances.",
+    "Record-breaking spotlight on Shemika Charles clearing extreme bar heights."
+   ],
+   "visual_motifs": [
+    "A flaming horizontal bar held by troupe members.",
+    "Dancers leaning backward with chests to the sky clearing low clearance gaps.",
+    "Afro-Caribbean drummers providing percussive beats."
+   ],
+   "music_cue": "Upbeat Afro-Caribbean drum patterns driving into a calypso beat."
+  },
+  "connections": [
+   {
+    "name": "calypso",
+    "relation": "shares_music",
+    "note": "Calypso music frequently accompanies limbo performances in Trinidad and Tobago."
+   },
+   {
+    "name": "soca",
+    "relation": "shares_music",
+    "note": "Soca tracks like Brigo's 'Limbo Break' provide modern rhythmic backing."
+   },
+   {
+    "name": "mento",
+    "relation": "shares_music",
+    "note": "1950s Jamaican mento recordings frequently featured limbo-specific tracks using clave rhythms."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-25T16:58:48Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
+  "via": {
+   "rhythm": "performance"
   }
- ],
- "fingerprint": "46b03335f888fc39",
- "updated": "2026-12-22"
+ },
+ "teaching_withheld": "Marked as possibly sacred or restricted and not yet read: the story is told, the dance is not taught until it has been read.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 3,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/limbo.json"
+ },
+ "fingerprint": "1bf78c6e8fa0aab4",
+ "updated": "2026-12-25"
 }

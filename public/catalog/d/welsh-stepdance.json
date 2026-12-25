@@ -307,29 +307,109 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "rhythm": "performance",
-   "sound": "performance"
+   "rhythm": "lesson",
+   "sound": "performance",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "kP2fCx3-EX0",
+   "url": "https://www.youtube.com/watch?v=kP2fCx3-EX0",
+   "title": "Clocsio | Welsh Clogging - Lesson 3",
+   "channel": "Trac Cymru",
+   "analysed_on": "2026-12-25",
+   "level": "intermediate",
+   "language": "Welsh",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "intro",
+     "note": "Introduction to lesson 3 combining previous steps"
+    },
+    {
+     "t": "1:01",
+     "seconds": 61,
+     "segment": "full_demo",
+     "note": "Demonstration of the combined sequence"
+    },
+    {
+     "t": "2:51",
+     "seconds": 171,
+     "segment": "breakdown",
+     "note": "Breaking down heel-and-toe step and scissors step"
+    },
+    {
+     "t": "4:43",
+     "seconds": 283,
+     "segment": "breakdown",
+     "note": "Adding front tap, hop, and pitter-patter steps"
+    }
+   ],
+   "steps": [
+    {
+     "name": "heelan to",
+     "counts": "1-2-3-4",
+     "description": "Heel and toe step"
+    },
+    {
+     "name": "scissors",
+     "counts": "1-2-3-4",
+     "description": "Scissors step crossing feet"
+    },
+    {
+     "name": "backstep",
+     "counts": "1-2-3-4",
+     "description": "Back step with tap and click"
+    }
+   ],
+   "cues": [
+    "heelan to",
+    "scissors",
+    "backstep",
+    "pitter patter"
+   ],
+   "teacher_style": "The teacher introduces combinations clearly by speaking in both Welsh and English, breaking down sequences step by step. She demonstrates footwork up close on a board while explaining rhythm and counts.",
+   "distinctive_method": "Integrating traditional Welsh verbal counts directly into complex percussive footwork combinations.",
+   "what_works": [
+    "Clear breakdown of steps",
+    "Dual angle view showing feet close up"
+   ],
+   "what_hinders": [
+    "Fast transitions between Welsh and English explanation"
+   ],
+   "evidence": [
+    {
+     "start_s": 152,
+     "end_s": 162,
+     "topic": "movement",
+     "observation": "Teacher demonstrates stepping pattern on a wooden board with leopard-print clogs",
+     "viewpoint": "front view zoomed in on feet, mirrored",
+     "cannot_infer": "exact weight distribution between heels and toes",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "qIQ-nz4W4ks",
@@ -379,6 +459,6 @@
   "polished": false,
   "file": "episodes/welsh-stepdance.json"
  },
- "fingerprint": "2b8ac8b163a961f2",
- "updated": "2026-12-23"
+ "fingerprint": "cd76f05d94d39862",
+ "updated": "2026-12-25"
 }

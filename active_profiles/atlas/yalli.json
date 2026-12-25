@@ -1,13 +1,67 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Group chain or circle led by a mürşid where participants hold hands or shoulders.",
+          "source": "https://it.wikipedia.org/wiki/Yall%C4%B1"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Dancers hold hands or shoulders, raising and lowering hands in synchronous rhythmic movements.",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Closed or open circle and line chain following a lead dancer (mürşid).",
+      "hips_and_torso": "Controlled torso during initial solemn steps, dynamic squatting and bodily movement during high jumps.",
+      "levels_and_jumps": "Transitions from ground-level solemn steps to low squats and high vertical leaps.",
+      "partnering": "Group chain connectivity with shared hand or shoulder contact following the mürşid.",
+      "posture": "Upright line or circle formation, connected through hand-holds or shoulder-holds.",
+      "signature_moves": [
+        {
+          "description": "The entire collective mirrors synchronized arm and step gestures led by the front dancer.",
+          "name": "Mürşid leadership follow"
+        },
+        {
+          "description": "Squatting and mock-butting actions followed by explosive high leaps.",
+          "name": "Goat pantomime jump"
+        }
+      ],
+      "tempo_feel": "Starts solemn and moderate, builds to high-speed jumps, resolves into a soft march.",
+      "what_to_avoid": "Breaking line synchronization or dropping hand/shoulder holds during sudden accelerations."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "cheerful",
+        "jovial",
+        "triumphant",
+        "festive"
+      ],
+      "musical_form": "Three-part dynamic structure starting solemn and building to high-energy jumps before settling into a march",
+      "reference_recordings": [],
+      "rhythm_pattern": "Three-part acceleration structure",
+      "sound_description": "A group choral melody accompanied by rhythmic footwork that accelerates over three distinct movements from solemn steps to energetic jumps and a final march.",
+      "tempo_bpm": "Accelerating from moderate to fast",
+      "vocal_style": "Choral singing accompanied by dancers"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Circle or chain, holding hands or shoulders, led by a mürşid.",
+      "level_notes": "Requires coordination for synchronized hand lifting and group jump timing.",
+      "rhythm": "Accelerating structure progressing from slow/solemn to fast jumps and ending in a soft march."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4f6a040421ac3dd332170d4fab0d92f647ec37e907d5285f4ce47bd7fcfba0f3",
+  "fingerprint": "8b8d31a359e3e2522e0c6c2604c645d8cbf21da3cab163394a2952d1fd3080ce",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +69,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +87,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact step counts and footwork patterns performed during the solemn first phase of Nakhchivan Yalli variants? Evidence needed: Field video analysis or instructional manual documenting Nakhchivan folklore ensemble footwork."
     ]
   },
   "id": "atlas:yalli",
@@ -45,7 +99,17 @@
   ],
   "music_options": [],
   "name": "Yalli",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "165a5587b0b710a1",
+      "next_evidence": "Field video analysis or instructional manual documenting Nakhchivan folklore ensemble footwork.",
+      "question": "What are the exact step counts and footwork patterns performed during the solemn first phase of Nakhchivan Yalli variants?",
+      "source": "https://en.wikipedia.org/wiki/Kochari",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork counts are absent from available texts, preventing the construction of an interactive lesson ladder."
+    }
+  ],
   "research_file": "research_results/yalli.json",
   "runtime_active": false,
   "scope": {
@@ -57,8 +121,9 @@
   },
   "slug": "yalli",
   "sources": [
-    "https://ich.unesco.org/en/USL/yalli-kochari-tenzere-traditional-group-dances-of-nakhchivan-01190",
-    "https://en.wikipedia.org/wiki/Yalli"
+    "https://en.wikipedia.org/wiki/Kochari",
+    "https://www.wikidata.org/wiki/Q61895801",
+    "https://it.wikipedia.org/wiki/Yallı"
   ],
   "state": "researching",
   "video_evidence": [

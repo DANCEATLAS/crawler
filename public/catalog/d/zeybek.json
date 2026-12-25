@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "zeybek",
  "name": "Zeybek",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "TR"
@@ -423,19 +423,225 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
-   }
-  ]
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "C0zlA59qbE0",
+   "url": "https://www.youtube.com/watch?v=C0zlA59qbE0",
+   "title": "HARMANDALI ZEYBEĞİ HALK OYUNLARI ÖĞRENİYORUM ''DENİZLİ ZEYBEK OYUNLARI''",
+   "channel": "Denizli Büyükşehir Belediyesi Konservatuvarı",
+   "analysed_on": "2026-12-25",
+   "level": "beginner",
+   "language": "Turkish",
+   "counting_scheme": "9/4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title screen introducing Harmandali Zeybegi folk dances"
+    },
+    {
+     "t": "0:08",
+     "seconds": 8,
+     "segment": "full_demo",
+     "note": "Full demonstration by two dancers in traditional attire"
+    },
+    {
+     "t": "2:28",
+     "seconds": 148,
+     "segment": "context",
+     "note": "Historical background and origins of Harmandali Zeybeigi"
+    },
+    {
+     "t": "2:51",
+     "seconds": 171,
+     "segment": "breakdown",
+     "note": "List of dance steps and 9/4 rhythm structure"
+    },
+    {
+     "t": "3:08",
+     "seconds": 188,
+     "segment": "breakdown",
+     "note": "Instruction for Ucleme movement"
+    },
+    {
+     "t": "3:30",
+     "seconds": 210,
+     "segment": "breakdown",
+     "note": "Instruction for Bas-Cek movement"
+    },
+    {
+     "t": "3:47",
+     "seconds": 227,
+     "segment": "breakdown",
+     "note": "Instruction for Kol Sallama movement"
+    },
+    {
+     "t": "4:01",
+     "seconds": 241,
+     "segment": "breakdown",
+     "note": "Instruction for Gezinleme movement"
+    },
+    {
+     "t": "4:24",
+     "seconds": 264,
+     "segment": "breakdown",
+     "note": "Instruction for Hazirlik movement"
+    },
+    {
+     "t": "4:45",
+     "seconds": 285,
+     "segment": "breakdown",
+     "note": "Instruction for Duz adim movement"
+    },
+    {
+     "t": "5:14",
+     "seconds": 314,
+     "segment": "breakdown",
+     "note": "Instruction for Selam movement"
+    },
+    {
+     "t": "5:45",
+     "seconds": 345,
+     "segment": "breakdown",
+     "note": "Instruction for Esme-1 movement"
+    },
+    {
+     "t": "6:18",
+     "seconds": 378,
+     "segment": "breakdown",
+     "note": "Instruction for Esme-2 movement"
+    },
+    {
+     "t": "6:51",
+     "seconds": 411,
+     "segment": "breakdown",
+     "note": "Instruction for Atik movement"
+    },
+    {
+     "t": "7:47",
+     "seconds": 467,
+     "segment": "breakdown",
+     "note": "Instruction for Duz adimla bitiris movement"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Üçleme",
+     "counts": "9/4",
+     "description": "Three-part stepping movement starting with left foot pressing and right foot knee bending."
+    },
+    {
+     "name": "Bas - Çek",
+     "counts": "9/4",
+     "description": "Foot press and pull movement where one leg is pressed while the other is pulled to the knee and extended."
+    },
+    {
+     "name": "Kol Sallama",
+     "counts": "9/4",
+     "description": "Arm swinging movement coordinated with right foot press and alternating arm positions."
+    },
+    {
+     "name": "Gezinleme",
+     "counts": "9/4",
+     "description": "Free walking movement in a circular path."
+    },
+    {
+     "name": "Hazırlık",
+     "counts": "9/4",
+     "description": "Preparation movement where the male dancer kneels and touches the ground before rising."
+    },
+    {
+     "name": "Düz",
+     "counts": "9/4",
+     "description": "Straight step starting with ucleme and bas-cek movements in a circle."
+    },
+    {
+     "name": "Selam",
+     "counts": "9/4",
+     "description": "Greeting movement turning the body into the circle with bas-cek and kol sallama."
+    },
+    {
+     "name": "Eşme - 1",
+     "counts": "9/4",
+     "description": "Sweeping movement with the right foot across the left knee."
+    },
+    {
+     "name": "Eşme - 2",
+     "counts": "9/4",
+     "description": "Knee drop and rise movement combined with foot sweeping."
+    },
+    {
+     "name": "Atik",
+     "counts": "9/4",
+     "description": "Agile movement with knee drops and foot dragging in circular motion."
+    }
+   ],
+   "cues": [
+    "Üçleme",
+    "Bas - Çek",
+    "Kol Sallama",
+    "Gezinleme",
+    "Hazırlık",
+    "Düz",
+    "Selam",
+    "Eşme - 1",
+    "Eşme - 2",
+    "Atik"
+   ],
+   "teacher_style": "The instructors demonstrate traditional folk dance steps with text explanations and voiceover narration. They break down each movement component clearly for learners.",
+   "distinctive_method": "Structuring the tutorial entirely around named traditional zeybek movement vocabulary with on-screen text overlays and descriptive voiceover for each distinct phase.",
+   "what_works": [
+    "Clear on-screen text labels for each step name",
+    "Demonstrations paired with descriptive voiceover explanations"
+   ],
+   "what_hinders": [
+    "No slow motion breakdowns",
+    "No explicit spoken counts"
+   ],
+   "evidence": [
+    {
+     "start_s": 8,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "Two dancers performing traditional zeybek choreography on stage facing each other.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight transfer details due to stage lighting and wide angle",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 308,
+     "end_s": 322,
+     "topic": "teaching",
+     "observation": "Dancers demonstrate the ucleme step with synchronized foot and arm movements.",
+     "viewpoint": "front",
+     "cannot_infer": "exact rhythmic count mapping to footfalls",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 403,
+     "end_s": 414,
+     "topic": "movement",
+     "observation": "Demonstration of gezinleme walking step in a circular path.",
+     "viewpoint": "front",
+     "cannot_infer": "precise foot placement mechanics",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "ZD1y3FCa4gU",
@@ -497,6 +703,6 @@
   "polished": false,
   "file": "episodes/zeybek.json"
  },
- "fingerprint": "62a5e46e85d9c1a1",
- "updated": "2026-12-24"
+ "fingerprint": "52f1c7cef8975347",
+ "updated": "2026-12-25"
 }

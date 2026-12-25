@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "contra-dance",
  "name": "Contra Dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -432,19 +432,151 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "J4xvqmD64eg",
+   "url": "https://www.youtube.com/watch?v=J4xvqmD64eg",
+   "title": "How to Contra Dance, the basics",
+   "channel": "rfeldhaus",
+   "analysed_on": "2026-12-25",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Introduction to what is contra dance."
+    },
+    {
+     "t": "0:38",
+     "seconds": 38,
+     "segment": "context",
+     "note": "Discussion on shoes and attire."
+    },
+    {
+     "t": "0:59",
+     "seconds": 59,
+     "segment": "context",
+     "note": "Explanation of partners and grouping."
+    },
+    {
+     "t": "1:46",
+     "seconds": 106,
+     "segment": "breakdown",
+     "note": "Demonstration and explanation of the Do-Si-Do."
+    },
+    {
+     "t": "2:03",
+     "seconds": 123,
+     "segment": "breakdown",
+     "note": "Demonstration and explanation of the Gypsy."
+    },
+    {
+     "t": "2:20",
+     "seconds": 140,
+     "segment": "breakdown",
+     "note": "Demonstration and explanation of the Allemand."
+    },
+    {
+     "t": "2:38",
+     "seconds": 158,
+     "segment": "breakdown",
+     "note": "Demonstration and explanation of the Swing."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Do-Si-Do",
+     "counts": "uncounted",
+     "description": "Face your partner, walk toward them, pass over the right shoulder, and walk back."
+    },
+    {
+     "name": "Gypsy",
+     "counts": "1-2-3",
+     "description": "Stare deeply into each other's eyes while circling one another."
+    },
+    {
+     "name": "Allemand",
+     "counts": "uncounted",
+     "description": "Connection of hands with pressure between the two, circling your partner."
+    },
+    {
+     "name": "Swing",
+     "counts": "uncounted",
+     "description": "Male partner holds partner tight and close, female leans back, both do a staggered hopping."
+    }
+   ],
+   "cues": [
+    "Always keep eye contact",
+    "Hold your partner tight and close"
+   ],
+   "images": [
+    "A bad swinger can be as uncomfortable as Kanye West at the VMAs"
+   ],
+   "safety": [
+    "Contradancing may cause nausea, dizziness, injury, or in extreme cases, death."
+   ],
+   "teacher_style": "The instructors present foundational contra dance concepts through a lighthearted, humorous overview. They break down each basic move with clear verbal explanations and visual demonstrations.",
+   "distinctive_method": "Using humorous pop-culture comparisons to describe specific dance moves like the swing.",
+   "what_works": [
+    "Clear visual demonstrations of each specific move."
+   ],
+   "what_hinders": [
+    "Lack of structured counts or slow practice."
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 4,
+     "topic": "teaching",
+     "observation": "Two speakers talking directly to the camera introducing themselves.",
+     "viewpoint": "front",
+     "cannot_infer": "dance technique",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 39,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "Close up shot of feet wearing sandals.",
+     "viewpoint": "overhead",
+     "cannot_infer": "full body posture",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 115,
+     "end_s": 120,
+     "topic": "movement",
+     "observation": "Two dancers holding hands and walking around each other.",
+     "viewpoint": "front",
+     "cannot_infer": "exact footwork details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 241,
+     "end_s": 248,
+     "topic": "movement",
+     "observation": "Demonstrating a swing holding each other closely and spinning.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "lNatvaD9YKM",
    "url": "https://www.youtube.com/watch?v=lNatvaD9YKM",
@@ -679,6 +811,6 @@
   "polished": false,
   "file": "episodes/contra-dance.json"
  },
- "fingerprint": "d4f3e8975be0c69a",
- "updated": "2026-12-24"
+ "fingerprint": "4be154d14d744fec",
+ "updated": "2026-12-25"
 }

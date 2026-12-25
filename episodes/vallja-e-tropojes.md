@@ -1,6 +1,6 @@
 # Vallja e Tropojës — episode pack
 
-*Status: draft · built 2026-12-24 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-25 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section; notable figures; teaching steps written out
 
@@ -293,9 +293,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 508 tutorial(s) of the folk-circle family studied · videos studied: 508
+Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; right left right; hop back; un dos; let's go; putar
+Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (3): https://en.wikipedia.org/wiki/Vallja_e_Tropoj%C3%ABs; https://www.wikidata.org/wiki/Q31670602; https://de.wikipedia.org/wiki/K’cimi_i_Tropojës

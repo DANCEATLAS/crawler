@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 11,
-  "missing": 18
+  "one_witness": 12,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -152,7 +152,19 @@
    "state": "missing"
   },
   "recordings": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Paola",
+     "performer": "El Sayayín",
+     "musicbrainz": "4741d5af-f47b-4154-b849-71e65878da43",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
   },
   "free_recordings": {
    "state": "missing",
@@ -198,5 +210,5 @@
   "the_tradition_is_named": "Colombia, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

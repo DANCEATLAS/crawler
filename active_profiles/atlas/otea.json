@@ -1,13 +1,96 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy headpieces",
+          "Extended high-intensity shaking"
+        ],
+        "counts": "Simple 1-2-3-4 beats.",
+        "duration_minutes": "10",
+        "game_version": "The 'Butterfly Flight'—using hand gestures to mimic nature while keeping a steady beat."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid fa'arapu",
+          "Pa'oti (knee strain)",
+          "Fast level changes"
+        ],
+        "counts": "4-count sways.",
+        "seated_version": "Perform the 'ami and tamau hip movements while seated, focusing on upper body gestures.",
+        "standing_version": "Reduced speed hip sways with hand support available.",
+        "tempo_and_range": "Half-tempo; focus on gentle rotation rather than rapid vibration."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Gestures represent themes (sailing, hair combing, butterflies); movements are synchronized across the group.",
+      "difficulty": "advanced",
+      "footwork": "Flat-footed or on the balls of the feet; men use the pa'oti (opening/closing knees); women maintain constant hip vibration.",
+      "formation_and_space": "Multiple rows; dancers move in unison to create patterns like maps or symbols.",
+      "hips_and_torso": "Primary focus; rapid isolation of the pelvis (fa'arapu) while the upper body remains stable.",
+      "levels_and_jumps": "Mostly grounded, but men may incorporate low crouches or shifts in level.",
+      "partnering": "None (group dance), though mixed groups (amui) interact spatially.",
+      "posture": "Upright torso, knees slightly bent to allow hip mobility; men often in a wider stance.",
+      "signature_moves": [
+        {
+          "description": "The fastest hip rotation, intended to make the 'more' skirt blur.",
+          "name": "Fa'arapu"
+        },
+        {
+          "description": "A masculine step involving the rapid opening and closing of the knees like scissors.",
+          "name": "Pa'oti"
+        }
+      ],
+      "tempo_feel": "Extremely fast and driving.",
+      "what_to_avoid": "Excessive upper body movement; losing synchronization with the to'ere lead."
+    },
+    "music_profile": {
+      "instruments": [
+        "To'ere (slit-log drum)",
+        "Pahu (sharkskin drum)",
+        "Fa'atete (small drum)"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "energetic",
+        "powerful",
+        "rhythmic",
+        "intense"
+      ],
+      "musical_form": "Sectional, following the choreographic figures and thematic shifts.",
+      "reference_recordings": [
+        {
+          "artist": "Gilles Holande",
+          "title": "Iaora Tahiti"
+        }
+      ],
+      "rhythm_pattern": "Rapid, syncopated sixteenth-note patterns on the to'ere against a steady pahu beat.",
+      "sound_description": "A dense, high-speed percussive texture dominated by the sharp, wooden 'clack' of the to'ere, grounded by the deep, resonant thud of the pahu.",
+      "tempo_bpm": "120-160",
+      "vocal_style": "None (percussion only)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Fa'arapu (Rapid hip rotation)",
+        "Pa'oti (Scissor-kick knee movement for men)",
+        "Tamau (Side-to-side hip movement)",
+        "Varu (Figure-eight hip movement)",
+        "Ami (Large, slow hip circles)"
+      ],
+      "formation": "Several rows of dancers, often shifting into geometric figures.",
+      "level_notes": "Requires high cardiovascular endurance and specific muscle isolation in the hips and legs.",
+      "rhythm": "Fast, percussive, driven by the to'ere slit drum."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "166ac242c52074e76c0da54ac94cfd0b8df8cbc4cc379aed503f954fc2ce2c64",
+  "fingerprint": "c7106dbe228a793fa8259774a87b16f6ae5fa96d97edb7b16ba875f42e4b8ea9",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +98,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 23 steps mandated for men in the Heiva competition? Evidence needed: https://fr.wikipedia.org/wiki/Otea"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +114,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How are the 'map of Tahiti' formations transitioned between during a live performance? Evidence needed: https://en.wikipedia.org/wiki/%27ote%27a"
     ]
   },
   "id": "atlas:otea",
@@ -44,7 +126,26 @@
   ],
   "music_options": [],
   "name": "Otea",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "8d3c248f0f34a86b",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Otea",
+      "question": "What are the specific 23 steps mandated for men in the Heiva competition?",
+      "source": "https://fr.wikipedia.org/wiki/Otea",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a complete technical syllabus for the movement profile."
+    },
+    {
+      "domain": "video",
+      "id": "75a711d6cdbda7e4",
+      "next_evidence": "https://en.wikipedia.org/wiki/%27ote%27a",
+      "question": "How are the 'map of Tahiti' formations transitioned between during a live performance?",
+      "source": "https://en.wikipedia.org/wiki/%27ote%27a",
+      "status": "candidate_unreviewed",
+      "why_needed": "To understand the spatial logic and cues for complex group choreography."
+    }
+  ],
   "research_file": "research_results/otea.json",
   "runtime_active": false,
   "scope": {
@@ -56,8 +157,9 @@
   },
   "slug": "otea",
   "sources": [
-    "https://en.wikipedia.org/wiki/'ote'a",
-    "https://www.airtahitinui.com/en/tahitian-dance-cultural-treasure-french-polynesia"
+    "https://en.wikipedia.org/wiki/%27ote%27a",
+    "https://www.wikidata.org/wiki/Q3357584",
+    "https://fr.wikipedia.org/wiki/Otea"
   ],
   "state": "teaching_withheld",
   "video_evidence": [

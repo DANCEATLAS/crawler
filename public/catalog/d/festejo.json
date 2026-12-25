@@ -85,6 +85,15 @@
    "checked_at": "2026-11-02T21:16:47Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "PK2TbtquNr4",
+    "title": "Marita Flores Teaching Peruvian Festejo Dance in Cañete, Perú - Lesson 1",
+    "channel": "Evan Livingstone",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "marinera",
    "cachua",
@@ -421,6 +430,111 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "mD3NusJQ_X8",
+   "url": "https://www.youtube.com/watch?v=mD3NusJQ_X8",
+   "title": "Primer tutorial: Paso básico de festejo 💃🕺",
+   "channel": "Elenco San Juan de Dios Cusco",
+   "analysed_on": "2026-12-25",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "3-2-1",
+   "parts": [
+    {
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "intro",
+     "note": "Teacher introduces the dance group and tutorial."
+    },
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "breakdown",
+     "note": "Teacher explains and demonstrates basic posture."
+    },
+    {
+     "t": "0:29",
+     "seconds": 29,
+     "segment": "breakdown",
+     "note": "Teacher breaks down forward and backward footwork steps."
+    },
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "breakdown",
+     "note": "Teacher introduces the kimba hip movement."
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "breakdown",
+     "note": "Teacher explains arm movements in circles."
+    },
+    {
+     "t": "1:22",
+     "seconds": 82,
+     "segment": "breakdown",
+     "note": "Teacher puts together footwork, kimba, and arms."
+    },
+    {
+     "t": "1:38",
+     "seconds": 98,
+     "segment": "music_practice",
+     "note": "Teacher and assistants practice the steps with music."
+    },
+    {
+     "t": "2:25",
+     "seconds": 145,
+     "segment": "recap",
+     "note": "Closing remarks and goodbye."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso básico de festejo",
+     "counts": "3-2-1",
+     "description": "Basic festejo step with forward and backward movement and kimba hip action"
+    }
+   ],
+   "cues": [
+    "adelante",
+    "atrás",
+    "kimba"
+   ],
+   "teacher_style": "The male lead teacher explains the posture and counts clearly while demonstrating facing the camera alongside two female assistants. He breaks down the footwork and arm movements separately before combining them.",
+   "distinctive_method": "Breaking down the upper body arm circles separately for men and women due to costume differences.",
+   "what_works": [
+    "Clear step-by-step progression from posture to footwork to arms and music"
+   ],
+   "what_hinders": [
+    "Lack of back view demonstrations makes complex arm circles harder to mirror precisely"
+   ],
+   "evidence": [
+    {
+     "start_s": 16,
+     "end_s": 22,
+     "topic": "movement",
+     "observation": "Teacher demonstrates feet shoulder-width apart and slightly flexed",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact muscle tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 29,
+     "end_s": 38,
+     "topic": "movement",
+     "observation": "Teacher steps forward and backward marking rhythm with right foot",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "weight distribution details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -478,6 +592,6 @@
   "polished": false,
   "file": "episodes/festejo.json"
  },
- "fingerprint": "d500401dd1ccee8d",
- "updated": "2026-12-24"
+ "fingerprint": "12165592d50acc75",
+ "updated": "2026-12-25"
 }

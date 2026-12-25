@@ -1,6 +1,6 @@
 {
  "slug": "pontic-greek-folk-dance",
- "qc_at": "2026-12-24T18:20:02Z",
+ "qc_at": "2026-12-25T17:26:31Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'sacred', 'ceremon', 'spirit', 'religious', 'monastery'] read=None"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'sacred', 'ceremon', 'spirit', 'religious', 'monastery'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,12 @@
   "verdict": "publish",
   "notes": "Exceptionally detailed, fully verified profile on Pontic Greek folk dance covering historical context, musical structures, grips, and teaching guidance."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
- "restriction": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "sacred_handled",
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 7,

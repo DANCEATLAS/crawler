@@ -39,7 +39,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ngoma_music",
   "wikidata_qid": "Q109589714",
   "unesco": false,
-  "hero_video_youtube_id": "e-HKfb9M6Us",
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -66,23 +65,11 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-10T19:15:44Z",
-   "soft_fail": [
-    "named"
-   ]
+   "verdict": "fail",
+   "checked_at": "2026-12-24T19:09:37Z",
+   "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "p-84m_Fv1gQ",
-    "title": "Zimbabwean Traditional dance Tutorial (Mbakumba 01 - Basic Introduction)",
-    "channel": "Ndomupeishe Chipendo ",
-    "level": "general",
-    "lesson_status": "in_review"
-   }
-  ],
   "related_slugs": [
    "mganda-malawi"
   ]
@@ -274,7 +261,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 8,
+  "have": 7,
   "of": 15,
   "missing": [
    {
@@ -302,6 +289,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
@@ -312,11 +303,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/ngoma-tanzania.json"
  },
- "fingerprint": "3826dd691273fe34",
- "updated": "2026-12-24"
+ "fingerprint": "67b903331946a47f",
+ "updated": "2026-12-25"
 }

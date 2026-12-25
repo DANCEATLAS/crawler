@@ -1,8 +1,8 @@
 # Jenkka — episode pack
 
-*Status: draft · built 2026-12-24 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic Finnish folk dance veteran, precise but encouraging, emphasizing rhythm over formality.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Finnish Flash: Speed and Spirit in the Jenkka
 NARRATION: This is Jenkka. Mid-19th century to present.
-ON SCREEN: Hero video, first 10 seconds (5SsYz5wZs-E)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Title card: Jenkka · Finland · Mid-19th century to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Dancers begin side-by-side, facing the line of dance with inner arms 
 NARRATION: The sequence starts with a polka-like run: 'left-right-left-hop' followed by 'right-left-right-hop'.
 NARRATION: The couple then assumes a closed face-to-face position to perform a series of pivot turns using either 'left-right-left-right' steps or 'left-hop-right-hop' movements.
 NARRATION: Watch for Jenkka Run, Pivot Turn.
-ON SCREEN: Hero video full screen, 30–45 s (5SsYz5wZs-E)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couples move counter-clockwise around the room in the line of dance.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -327,7 +327,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: While now performed in modern social settings or folk festivals, the Jenkka was historically danced in rural community halls and outdoor platforms. In folk performance contexts, dancers wear traditional Finnish regional costumes, though as a social dance, it requires no specific attire beyond comfortable shoes for the fast-paced hops and turns.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '5SsYz5wZs-E', 'checked_by_vision_model': True, 'title': 'Letkis Jenka Dance 🇫🇮🇸🇪 #finland #swedish #danceshorts'}
+Hero video: MISSING
 Images: 1 licensed — Erkki Laitila / Lehtikuva / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Bouncing heels, Accordion bellows expanding, Circular floor patterns, Smiling partners in rapid rotation
@@ -337,9 +337,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 508 tutorial(s) of the folk-circle family studied · videos studied: 508
+Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; right left right; hop back; un dos; let's go; putar
+Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (4): https://en.wikipedia.org/wiki/Jenkka; https://www.wikidata.org/wiki/Q7127157; https://de.wikipedia.org/wiki/Jenkka; https://it.wikipedia.org/wiki/Jenkka

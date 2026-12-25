@@ -5933,17 +5933,17 @@
     "sha": "569e82cde749",
     "version": 3,
     "verdict": "one_reading",
-    "on": "2026-12-24",
+    "on": "2026-12-25",
     "readers": [
      "gemini-3.5-flash-lite",
      "gemini-3.1-flash-lite"
     ],
-    "tries": 1,
+    "tries": 2,
     "refused": [
      {
       "said": "same",
       "a_words": "Avoid blocking the lights with the palms",
-      "b_words": "palms facing outward to the sides instead of directly toward the viewer receiving the light show"
+      "b_words": "Having palms facing outward to the sides instead of directly toward the viewer receiving the light show"
      }
     ]
    }
@@ -6048,8 +6048,56 @@
    "steps|profile|lesson:V3SgXqNbYwM": {
     "sha": "4f1d2729e348",
     "version": 3,
+    "verdict": "general",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "circle",
+    "b_words": "circle"
+   },
+   "steps|profile|lesson:VcUR76prNVk": {
+    "sha": "150f0db99a02",
+    "version": 3,
+    "verdict": "differed",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "said": [
+     "apart",
+     "same"
+    ]
+   },
+   "steps|lesson:V3SgXqNbYwM|film:p1PSgAjqXEU": {
+    "sha": "84942e97b507",
+    "version": 3,
+    "verdict": "general",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "center of a circle",
+    "b_words": "Bouncy stepping"
+   },
+   "steps|lesson:VcUR76prNVk|film:p1PSgAjqXEU": {
+    "sha": "23ab722d1449",
+    "version": 3,
+    "verdict": "cannot",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   },
+   "instruments|profile|film:p1PSgAjqXEU": {
+    "sha": "f52d1cd157dd",
+    "version": 3,
     "verdict": "one_reading",
-    "on": "2026-12-24",
+    "on": "2026-12-25",
     "readers": [
      "gemini-3.5-flash-lite",
      "gemini-3.1-flash-lite"
@@ -6058,28 +6106,551 @@
     "refused": [
      {
       "said": "same",
-      "a_words": "Solo improvisation inside the lawonn",
-      "b_words": "Solo dancer in the center of a circle"
+      "a_words": "Boula (large bass ka drum), Makè (lead solo ka drum), Ti-bwa (wooden sticks), Chacha (shaken calabash rattle)",
+      "b_words": "percussion, drums"
      }
     ]
+   }
+  },
+  "hand-dancing": {
+   "steps|profile|lesson:o2Rl4Z_kyAo": {
+    "sha": "0a58c3a92e0c",
+    "version": 3,
+    "verdict": "apart",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   },
+   "mistakes|profile|lesson:o2Rl4Z_kyAo": {
+    "sha": "f92ae482b091",
+    "version": 3,
+    "verdict": "apart",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   }
+  },
+  "hand-jive": {
+   "occasion|profile|film:QvOuTInrue0": {
+    "sha": "c4ca14ca6519",
+    "version": 3,
+    "verdict": "apart",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   },
+   "dress|profile|film:QvOuTInrue0": {
+    "sha": "a5616765868f",
+    "version": 3,
+    "verdict": "apart",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   },
+   "formation|profile|film:QvOuTInrue0": {
+    "sha": "b4d7616ba6a1",
+    "version": 3,
+    "verdict": "general",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "in a line",
+    "b_words": "small line"
+   },
+   "partnering|profile|film:QvOuTInrue0": {
+    "sha": "2935f8a5bec9",
+    "version": 3,
+    "verdict": "general",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "no physical contact",
+    "b_words": "independent dancing"
+   },
+   "posture|profile|film:QvOuTInrue0": {
+    "sha": "15eddd00f22d",
+    "version": 3,
+    "verdict": "general",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "bent knee position",
+    "b_words": "knees slightly bent"
+   },
+   "arms|profile|film:QvOuTInrue0": {
+    "sha": "07ce1d778ba2",
+    "version": 3,
+    "verdict": "general",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "claps",
+    "b_words": "clapping"
+   },
+   "steps|profile|film:QvOuTInrue0": {
+    "sha": "46a63738b33a",
+    "version": 3,
+    "verdict": "cannot",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   },
+   "steps|profile|lesson:AsINOD9YjI0": {
+    "sha": "64b1a0a94415",
+    "version": 3,
+    "verdict": "cannot",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   },
+   "steps|profile|lesson:Lsz-iGL89so": {
+    "sha": "57881fdca214",
+    "version": 3,
+    "verdict": "one_reading",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "tries": 1,
+    "refused": [
+     {
+      "said": "same",
+      "a_words": "slap thighs twice.; Cross palms over and under.; Pound fists on top of each other twice.; Hitchhike over each shoulder twice.",
+      "b_words": "Two thigh slaps, two claps, two arm crosses, two fist stacks, and two thumb hitches."
+     }
+    ]
+   },
+   "steps|lesson:AsINOD9YjI0|film:QvOuTInrue0": {
+    "sha": "df8dfadad1ac",
+    "version": 3,
+    "verdict": "differed",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "said": [
+     "cannot",
+     "same"
+    ]
+   },
+   "steps|lesson:Lsz-iGL89so|film:QvOuTInrue0": {
+    "sha": "ec62efefc27f",
+    "version": 3,
+    "verdict": "cannot",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   },
+   "instruments|profile|film:QvOuTInrue0": {
+    "sha": "6fd650628251",
+    "version": 3,
+    "verdict": "same",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "Drums, Guitar, Bass",
+    "b_words": "guitar, drums, double bass"
+   }
+  },
+  "highland-dance": {
+   "occasion|profile|film:LWShyxXQecU": {
+    "sha": "684fb0a31f5a",
+    "version": 3,
+    "verdict": "general",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "Highland games",
+    "b_words": "Highland games"
+   },
+   "dress|profile|film:LWShyxXQecU": {
+    "sha": "311a80e7d504",
+    "version": 3,
+    "verdict": "same",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "ghillies",
+    "b_words": "ghillies"
+   },
+   "formation|profile|film:LWShyxXQecU": {
+    "sha": "3fa430c95a91",
+    "version": 3,
+    "verdict": "apart",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   },
+   "posture|profile|film:LWShyxXQecU": {
+    "sha": "6a10c057dcce",
+    "version": 3,
+    "verdict": "general",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "Upright spine",
+    "b_words": "upright torso"
+   },
+   "arms|profile|film:LWShyxXQecU": {
+    "sha": "1d5d02eb9459",
+    "version": 3,
+    "verdict": "same",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "raised above the shoulders",
+    "b_words": "held high above the head"
+   },
+   "steps|profile|film:LWShyxXQecU": {
+    "sha": "e1695a0cc7e2",
+    "version": 3,
+    "verdict": "same",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "balls of the feet",
+    "b_words": "balls of the feet"
+   },
+   "steps|profile|lesson:MHqVLBjJRts": {
+    "sha": "2c3dbb3fa1bf",
+    "version": 3,
+    "verdict": "apart",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   },
+   "steps|lesson:MHqVLBjJRts|film:LWShyxXQecU": {
+    "sha": "2254306b84d1",
+    "version": 3,
+    "verdict": "apart",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   },
+   "instruments|profile|film:LWShyxXQecU": {
+    "sha": "774b21527a58",
+    "version": 3,
+    "verdict": "same",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "Highland bagpipe",
+    "b_words": "bagpipes"
+   }
+  },
+  "hip-hop-dance": {
+   "steps|profile|lesson:Kd-Va1m4s1E": {
+    "sha": "a59f87b2541e",
+    "version": 3,
+    "verdict": "apart",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   }
+  },
+  "hora-dance": {
+   "steps|profile|lesson:H6mNUlrNZyk": {
+    "sha": "bc09047e3f52",
+    "version": 3,
+    "verdict": "apart",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   },
+   "steps|profile|lesson:ieuw8yFh-AU": {
+    "sha": "6729919d4cf6",
+    "version": 3,
+    "verdict": "cannot",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   },
+   "mistakes|profile|lesson:H6mNUlrNZyk": {
+    "sha": "e80833965016",
+    "version": 3,
+    "verdict": "apart",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   },
+   "mistakes|profile|lesson:ieuw8yFh-AU": {
+    "sha": "b895e2b60a77",
+    "version": 3,
+    "verdict": "apart",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   }
+  },
+  "hora-romania": {
+   "occasion|profile|film:27jABq105j4": {
+    "sha": "e545c9217b92",
+    "version": 3,
+    "verdict": "apart",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   },
+   "dress|profile|film:27jABq105j4": {
+    "sha": "f64a7406d587",
+    "version": 3,
+    "verdict": "general",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "traditional regional folk attire",
+    "b_words": "Traditional folk costumes"
+   },
+   "formation|profile|film:27jABq105j4": {
+    "sha": "5d9321305c03",
+    "version": 3,
+    "verdict": "unread",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "tries": 1,
+    "refused": [
+     {
+      "said": "same",
+      "a_words": "concentric circles or winding line",
+      "b_words": "long line... circles moving clockwise"
+     },
+     {
+      "said": "same",
+      "a_words": "concentric circles or winding line",
+      "b_words": "long line... circles... lines"
+     }
+    ]
+   },
+   "partnering|profile|film:27jABq105j4": {
+    "sha": "878fc341098d",
+    "version": 3,
+    "verdict": "general",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "hand or shoulder holds",
+    "b_words": "hold hands"
+   },
+   "posture|profile|film:27jABq105j4": {
+    "sha": "f0f942e5d911",
+    "version": 3,
+    "verdict": "general",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "Upright posture",
+    "b_words": "Upright torso, erect posture"
+   },
+   "arms|profile|film:27jABq105j4": {
+    "sha": "40f8c9d5f84e",
+    "version": 3,
+    "verdict": "general",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "shoulder level",
+    "b_words": "shoulder height"
+   },
+   "steps|profile|film:27jABq105j4": {
+    "sha": "c8f803a80c23",
+    "version": 3,
+    "verdict": "general",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "sideways",
+    "b_words": "side-to-side steps"
+   },
+   "steps|profile|lesson:dKZX8kuuiL8": {
+    "sha": "2bba87a181b2",
+    "version": 3,
+    "verdict": "cannot",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   },
+   "steps|lesson:dKZX8kuuiL8|film:27jABq105j4": {
+    "sha": "7bde9d710ccb",
+    "version": 3,
+    "verdict": "same",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "step behind close",
+    "b_words": "steps crossed behind"
+   },
+   "instruments|profile|film:27jABq105j4": {
+    "sha": "ad0a0027469c",
+    "version": 3,
+    "verdict": "same",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "cymbalom, accordion, violin",
+    "b_words": "violin, accordion, flute, cymbalom"
+   },
+   "mistakes|profile|lesson:dKZX8kuuiL8": {
+    "sha": "f82ace0e6735",
+    "version": 3,
+    "verdict": "apart",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   }
+  },
+  "an-dro": {
+   "occasion|profile|film:c929UzOos6c": {
+    "sha": "09c9b69247dd",
+    "version": 3,
+    "verdict": "apart",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   },
+   "dress|profile|film:c929UzOos6c": {
+    "sha": "032b6a815e14",
+    "version": 3,
+    "verdict": "general",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "everyday casual clothing",
+    "b_words": "Casual, everyday clothing"
+   },
+   "formation|profile|film:c929UzOos6c": {
+    "sha": "c5ac6f22c906",
+    "version": 3,
+    "verdict": "same",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "circle drifting clockwise",
+    "b_words": "form a circle, holding hands, and move in a clockwise direction"
+   },
+   "partnering|profile|film:c929UzOos6c": {
+    "sha": "0611d8e9331b",
+    "version": 3,
+    "verdict": "general",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "linking via hooked pinkies",
+    "b_words": "holding hands"
+   },
+   "posture|profile|film:c929UzOos6c": {
+    "sha": "8969bf157def",
+    "version": 3,
+    "verdict": "general",
+    "on": "2026-12-25",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "Erect torso with relaxed, resilient knees",
+    "b_words": "Upright torso, relaxed knees"
    }
   }
  },
  "controls": {
   "occasion": {
-   "read": 11,
+   "read": 13,
    "same": 0,
    "general": 2,
    "otherwise": 0
   },
   "steps": {
-   "read": 50,
+   "read": 53,
    "same": 0,
    "general": 12,
    "otherwise": 0
   },
   "dress": {
-   "read": 11,
+   "read": 12,
    "same": 2,
    "general": 0,
    "otherwise": 0
@@ -6097,9 +6668,9 @@
    "otherwise": 2
   },
   "formation": {
-   "read": 6,
+   "read": 7,
    "same": 0,
-   "general": 1,
+   "general": 2,
    "otherwise": 1
   },
   "arms": {
@@ -6109,7 +6680,7 @@
    "otherwise": 0
   },
   "mistakes": {
-   "read": 8,
+   "read": 9,
    "same": 0,
    "general": 0,
    "otherwise": 0
@@ -6122,8 +6693,8 @@
   }
  },
  "known": {
-  "asked": 111,
-  "right": 97,
+  "asked": 121,
+  "right": 106,
   "batches_thrown_away": 0
  },
  "nights": [
@@ -6356,71 +6927,55 @@
    "unread": 0,
    "on": "2026-12-24",
    "questions_day": "2026-12-24"
+  },
+  {
+   "batches": 11,
+   "batches_thrown_away_for_a_known_pair": 0,
+   "batches_of_a_model_that_was_not_examined": 0,
+   "batches_nobody_answered": 0,
+   "batches_no_second_reader_answered": 2,
+   "read": 41,
+   "controls_read": 7,
+   "controls_same": 0,
+   "controls_general": 1,
+   "known_asked": 9,
+   "known_right": 8,
+   "same": 7,
+   "general": 13,
+   "otherwise": 0,
+   "apart": 13,
+   "cannot": 6,
+   "differed": 2,
+   "one_reading": 3,
+   "unread": 1,
+   "on": "2026-12-25",
+   "questions_day": "2026-12-25"
+  },
+  {
+   "batches": 3,
+   "batches_thrown_away_for_a_known_pair": 0,
+   "batches_of_a_model_that_was_not_examined": 0,
+   "batches_nobody_answered": 0,
+   "batches_no_second_reader_answered": 2,
+   "read": 5,
+   "controls_read": 1,
+   "controls_same": 0,
+   "controls_general": 0,
+   "known_asked": 1,
+   "known_right": 1,
+   "same": 1,
+   "general": 3,
+   "otherwise": 0,
+   "apart": 1,
+   "cannot": 0,
+   "differed": 0,
+   "one_reading": 0,
+   "unread": 0,
+   "on": "2026-12-25",
+   "questions_day": "2026-12-25"
   }
  ],
  "controls_read": [
-  {
-   "on": "2026-12-21",
-   "subject": "steps",
-   "a_of": "bullerengue",
-   "b_of": "baladi",
-   "verdict": "apart"
-  },
-  {
-   "on": "2026-12-21",
-   "subject": "occasion",
-   "a_of": "candombe",
-   "b_of": "frevo",
-   "verdict": "apart"
-  },
-  {
-   "on": "2026-12-21",
-   "subject": "arms",
-   "a_of": "candombe",
-   "b_of": "chacarera",
-   "verdict": "cannot"
-  },
-  {
-   "on": "2026-12-21",
-   "subject": "occasion",
-   "a_of": "caporales",
-   "b_of": "french-cancan",
-   "verdict": "apart"
-  },
-  {
-   "on": "2026-12-21",
-   "subject": "steps",
-   "a_of": "caporales",
-   "b_of": "kaladja",
-   "verdict": "general",
-   "a_words": "rhythmic stepping",
-   "b_words": "rhythmic stepping"
-  },
-  {
-   "on": "2026-12-21",
-   "subject": "instruments",
-   "a_of": "caporales",
-   "b_of": "abbots-bromley-horn-dance",
-   "verdict": "apart"
-  },
-  {
-   "on": "2026-12-21",
-   "subject": "posture",
-   "a_of": "casino-cuban",
-   "b_of": "waacking",
-   "verdict": "general",
-   "a_words": "Upright",
-   "b_words": "upright torso"
-  },
-  {
-   "on": "2026-12-21",
-   "subject": "occasion",
-   "a_of": "castle-walk",
-   "b_of": "passamezzo",
-   "verdict": "general",
-   "a_words": "social dance programs",
-   "b_words": "seated audience"
-  },
   {
    "on": "2026-12-21",
    "subject": "arms",
@@ -6960,6 +7515,64 @@
    "a_of": "gwoka",
    "b_of": "one-step",
    "verdict": "apart"
+  },
+  {
+   "on": "2026-12-25",
+   "subject": "mistakes",
+   "a_of": "gloving",
+   "b_of": "viennese-waltz",
+   "verdict": "apart"
+  },
+  {
+   "on": "2026-12-25",
+   "subject": "formation",
+   "a_of": "hand-jive",
+   "b_of": "khorovod",
+   "verdict": "general",
+   "a_words": "in a line",
+   "b_words": "single line"
+  },
+  {
+   "on": "2026-12-25",
+   "subject": "steps",
+   "a_of": "hand-jive",
+   "b_of": "stiletto-dance",
+   "verdict": "apart"
+  },
+  {
+   "on": "2026-12-25",
+   "subject": "occasion",
+   "a_of": "highland-dance",
+   "b_of": "madison",
+   "verdict": "apart"
+  },
+  {
+   "on": "2026-12-25",
+   "subject": "steps",
+   "a_of": "highland-dance",
+   "b_of": "tondero",
+   "verdict": "cannot"
+  },
+  {
+   "on": "2026-12-25",
+   "subject": "dress",
+   "a_of": "hora-romania",
+   "b_of": "danza-de-tijeras",
+   "verdict": "cannot"
+  },
+  {
+   "on": "2026-12-25",
+   "subject": "steps",
+   "a_of": "hora-romania",
+   "b_of": "rebolation",
+   "verdict": "cannot"
+  },
+  {
+   "on": "2026-12-25",
+   "subject": "occasion",
+   "a_of": "an-dro",
+   "b_of": "amaggunju",
+   "verdict": "apart"
   }
  ],
  "known_not_right": [
@@ -7046,104 +7659,110 @@
    "id": "n28",
    "answer": "same",
    "said": "one_reading"
+  },
+  {
+   "on": "2026-12-25",
+   "id": "n37",
+   "answer": "same",
+   "said": "differed"
   }
  ],
  "counts": {
   "by_subject": {
    "occasion": {
     "same": 0,
-    "general": 6,
+    "general": 7,
     "otherwise": 0,
-    "apart": 36,
+    "apart": 39,
     "cannot": 1,
     "differed": 0,
-    "read": 43
+    "read": 47
    },
    "dress": {
-    "same": 14,
-    "general": 6,
+    "same": 15,
+    "general": 8,
     "otherwise": 0,
-    "apart": 12,
+    "apart": 13,
     "cannot": 6,
     "differed": 1,
-    "read": 39
+    "read": 43
    },
    "formation": {
-    "same": 14,
-    "general": 16,
+    "same": 15,
+    "general": 17,
     "otherwise": 0,
-    "apart": 3,
+    "apart": 4,
     "cannot": 4,
     "differed": 2,
-    "read": 39
+    "read": 42
    },
    "partnering": {
     "same": 6,
-    "general": 16,
+    "general": 19,
     "otherwise": 2,
     "apart": 2,
     "cannot": 3,
     "differed": 1,
-    "read": 30
+    "read": 33
    },
    "posture": {
     "same": 1,
-    "general": 28,
+    "general": 32,
     "otherwise": 0,
     "apart": 2,
     "cannot": 2,
     "differed": 0,
-    "read": 33
+    "read": 37
    },
    "arms": {
-    "same": 13,
-    "general": 15,
+    "same": 14,
+    "general": 17,
     "otherwise": 0,
     "apart": 3,
     "cannot": 0,
     "differed": 0,
-    "read": 31
+    "read": 34
    },
    "steps": {
-    "same": 37,
-    "general": 61,
+    "same": 39,
+    "general": 64,
     "otherwise": 0,
-    "apart": 22,
-    "cannot": 78,
-    "differed": 6,
-    "read": 204
+    "apart": 27,
+    "cannot": 84,
+    "differed": 8,
+    "read": 222
    },
    "instruments": {
-    "same": 21,
+    "same": 24,
     "general": 9,
     "otherwise": 0,
     "apart": 5,
     "cannot": 3,
     "differed": 0,
-    "read": 38
+    "read": 41
    },
    "mistakes": {
     "same": 0,
     "general": 4,
     "otherwise": 1,
-    "apart": 22,
+    "apart": 26,
     "cannot": 7,
     "differed": 1,
-    "read": 35
+    "read": 39
    }
   },
   "all": {
-   "read": 492,
-   "same": 106,
-   "general": 161,
+   "read": 538,
+   "same": 114,
+   "general": 177,
    "otherwise": 3,
-   "apart": 107,
-   "cannot": 104,
-   "differed": 11,
-   "in_the_library": 4399,
-   "waiting": 3907
+   "apart": 121,
+   "cannot": 110,
+   "differed": 13,
+   "in_the_library": 4491,
+   "waiting": 3953
   }
  },
  "rules": 2,
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

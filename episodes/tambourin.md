@@ -1,6 +1,6 @@
 # Tambourin — episode pack
 
-*Status: draft · built 2026-12-24 · judge 8.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-25 · judge 8.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Pulse of Provence
 NARRATION: This is Tambourin. 11th century to present.
-ON SCREEN: Hero video, first 10 seconds (gRvpNR5vU1s)
+ON SCREEN: Hero video, first 10 seconds (TuE46i-NQhs)
 ON SCREEN: Title card: Tambourin · France · 11th century to present
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video full screen, 30–45 s (gRvpNR5vU1s)
+ON SCREEN: Hero video full screen, 30–45 s (TuE46i-NQhs)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced, signature_moves
@@ -288,7 +288,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'gRvpNR5vU1s', 'checked_by_vision_model': False, 'title': 'VCFGM | Tambourine Steps'}
+Hero video: {'youtube_id': 'TuE46i-NQhs', 'checked_by_vision_model': False, 'title': 'Gossec - Tambourin'}
 Images: 3 licensed — Unknown early 1900s / Wikimedia Commons / Public domain (Public domain); Daderot / Wikimedia Commons / Public domain (Public domain); Finoskov / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: The cylindrical drum shape, The three-holed flute, The wooden massette beater
@@ -298,9 +298,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 508 tutorial(s) of the folk-circle family studied · videos studied: 508
+Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
 Counting: count the duple meter bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; right left right; hop back; un dos; let's go; putar
+Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (6): https://en.wikipedia.org/wiki/Tambourin; https://www.wikidata.org/wiki/Q19754610; https://fr.wikipedia.org/wiki/Tambourin_provençal; https://archive.org/details/b10024086; https://archive.org/details/birch_122up; https://archive.org/details/classicromanticp01unse

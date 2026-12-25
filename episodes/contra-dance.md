@@ -1,6 +1,6 @@
 # Contra Dance — episode pack
 
-*Status: draft · built 2026-12-23 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-25 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Smooth walking step placing ball of foot before heel in time with the music
 NARRATION: Oral walk-through of the 64-beat sequence led by the caller without music
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 4/4, or 6/8.
+NARRATION: Count: 1-2-3. The meter is 2/4, 4/4, or 6/8.
 NARRATION: Rhythm pattern: Driving regular 16-beat melodic strains structured AABB over 32 bars (64 counts total)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -125,7 +125,7 @@ NARRATION: Drill: Walk forward four counts placing the ball of the foot down bef
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute figures with partner and neighbor couple over eight 8-beat phrases
@@ -133,7 +133,7 @@ NARRATION: Step 4: Progress one position up or down the set at the end of the 64
 NARRATION: Drill: Walk forward four counts and back four counts in line to caller cadence
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -154,7 +154,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform walking figures by tapping feet on the floor in 8-beat counts while performing hand-joins, stars, and arm turns with seated neighbors across a narrow aisle. · For children: A moving puzzle game called 'Meet Your Neighbor,' where pairs follow caller commands along marked floor tracks to greet a new pair every 64 counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 117 bpm
@@ -185,7 +185,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 4/4, or 6/8.
+NARRATION: Count: 1-2-3. The meter is 2/4, 4/4, or 6/8.
 NARRATION: Rhythm pattern: Driving regular 16-beat melodic strains structured AABB over 32 bars (64 counts total)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -199,7 +199,7 @@ NARRATION: Drill: Circle left four hands around for eight beats, then circle bac
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute figures with partner and neighbor couple over eight 8-beat phrases
@@ -210,7 +210,7 @@ NARRATION: Drill: Right-hand star four dancers across for eight beats and revers
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -231,7 +231,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform walking figures by tapping feet on the floor in 8-beat counts while performing hand-joins, stars, and arm turns with seated neighbors across a narrow aisle. · For children: A moving puzzle game called 'Meet Your Neighbor,' where pairs follow caller commands along marked floor tracks to greet a new pair every 64 counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Two long facing lines (the set) traversing the length of the hall from stage to foot.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 117 bpm
@@ -262,7 +262,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 4/4, or 6/8.
+NARRATION: Count: 1-2-3. The meter is 2/4, 4/4, or 6/8.
 NARRATION: Rhythm pattern: Driving regular 16-beat melodic strains structured AABB over 32 bars (64 counts total)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -276,7 +276,7 @@ NARRATION: Drill: Combine four 8-beat figures in sequence without music
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Becket formation: Couples stand side-by-side in line facing another couple directly across the set.
@@ -284,7 +284,7 @@ NARRATION: Drill: Execute progression step shifting past neighboring couple on c
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -305,7 +305,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform walking figures by tapping feet on the floor in 8-beat counts while performing hand-joins, stars, and arm turns with seated neighbors across a narrow aisle. · For children: A moving puzzle game called 'Meet Your Neighbor,' where pairs follow caller commands along marked floor tracks to greet a new pair every 64 counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Two long facing lines (the set) traversing the length of the hall from stage to foot.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 117 bpm
@@ -342,10 +342,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3
 Demonstration: views used by most teachers: front; tempo progression: full
-Cues: do-si-do; see-saw; allemande right; allemande left; balance; swing; gypsy; promenade
+Cues: always keep eye contact; hold your partner tight and close; do-si-do; see-saw; allemande right; allemande left; balance; swing; gypsy; promenade
 Common mistakes the studied teachers name: clashing with your partner during a do-si-do; uncomfortable about going backwards while facing away from your partner
 
 Sources (7): https://en.wikipedia.org/wiki/Contra_dance; https://www.wikidata.org/wiki/Q747339; https://fr.wikipedia.org/wiki/Contredanse; https://es.wikipedia.org/wiki/Contra_danza_(Estados_Unidos); https://pt.wikipedia.org/wiki/Contradança; https://de.wikipedia.org/wiki/Contra_Dance; https://archive.org/details/danceman099

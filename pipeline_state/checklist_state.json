@@ -143,6 +143,18 @@
    "do_not_fit": 38,
    "the_owner_said": 179,
    "day": "2026-12-24"
+  },
+  {
+   "lines": 1340,
+   "by_hand": 603,
+   "by_the_machine": 16,
+   "questions": 808,
+   "questions_by_the_machine": 97,
+   "ties": 1146,
+   "hold": 12,
+   "do_not_fit": 38,
+   "the_owner_said": 179,
+   "day": "2026-12-25"
   }
  ],
  "states": {
@@ -810,7 +822,7 @@
   "N.stage.hero_qc": "partial",
   "N.stage.build": "nightly",
   "N.stage.teaching": "nightly",
-  "N.stage.pedagogy": "partial",
+  "N.stage.pedagogy": "nightly",
   "N.stage.footage": "nightly",
   "N.stage.pictures": "nightly",
   "N.stage.canon": "partial",
@@ -1186,7 +1198,7 @@
   "X.chair.competitive_dancer": "partial",
   "X.chair.teacher_of_thirty_years": "partial",
   "X.chair.glasses_engineer": "partial",
-  "X.chair.motion_engineer": "nothing",
+  "X.chair.motion_engineer": "partial",
   "X.chair.voice_agent_engineer": "nothing",
   "X.chair.childrens_safety_regulator": "nothing",
   "X.chair.rights_lawyer": "nothing",
@@ -1481,7 +1493,11 @@
   "A10.m1": "unknown",
   "X1.13.5.m1": "unknown",
   "W2.m1": "unknown",
-  "X1.13.8.m1": "unknown"
+  "X1.13.8.m1": "unknown",
+  "N15.m2": "unknown",
+  "A16.m1": "unknown",
+  "X8.m1": "unknown",
+  "M11.m1": "unknown"
  },
  "moved": [
   {
@@ -5529,6 +5545,48 @@
    "how": "better",
    "from": "nothing",
    "to": "partial"
+  },
+  {
+   "day": "2026-12-25",
+   "id": "N.stage.pedagogy",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-25",
+   "id": "X.chair.motion_engineer",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-25",
+   "id": "N15.m2",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-25",
+   "id": "A16.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-25",
+   "id": "X8.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-25",
+   "id": "M11.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
   }
  ]
 }

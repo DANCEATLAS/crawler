@@ -1,0 +1,144 @@
+{
+ "slug": "marinera-nortena",
+ "version": 4,
+ "fingerprint": "02f4f17aab30e059",
+ "asked_at": "2026-12-25T18:24:00Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Marinera",
+   "kind": "encyclopedia",
+   "chars": 8333
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Marinera",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Marinera",
+   "kind": "encyclopedia",
+   "chars": 3875
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Marinera",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Marinera",
+   "kind": "encyclopedia",
+   "chars": 1682
+  },
+  {
+   "url": "https://doi.org/10.20952/revtee.v11i24.7638",
+   "kind": "study",
+   "chars": 864,
+   "index": "doaj",
+   "title": "MARINERA NORTEÑA: TECNOLOGÍAS CORPORALES Y EDUCACIÓN ALTERNA"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The city of Trujillo has been recognized as the national birthplace of the marinera since 1986.",
+   "stands_on": "https://en.wikipedia.org/wiki/Marinera",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 2012, the Congress of Peru observed nationally October 7 as a commemorative day for the marinera.",
+   "stands_on": "https://en.wikipedia.org/wiki/Marinera",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Marinera",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "En 2012, el Congreso de la República del Perú declaró celebrar el Día de la Marinera el 7 de octubre"
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Marinera",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Em 2012, o Congresso da República do Peru determinou que o dia 7 de outubro, data de nascimento de Augusto Áscuez Villanueva – um dos principais intérpretes de marinera –, fosse oficializado como o \"Dia da Marinera\"."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Marinera Norteña female dancers perform strictly barefoot and develop thick calluses.",
+   "stands_on": "https://en.wikipedia.org/wiki/Marinera",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Abelardo Gamarra Rondó renamed the dance Marinera in March 1879.",
+   "stands_on": "https://es.wikipedia.org/wiki/Marinera",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The first sheet music score of a Marinera was transcribed in 1892 for La Concheperla.",
+   "stands_on": "https://en.wikipedia.org/wiki/Marinera",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "On January 30, 1986, marinera in all regional forms was declared Intangible Cultural Heritage of Peru.",
+   "stands_on": "https://es.wikipedia.org/wiki/Marinera",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Marinera",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Em 30 de janeiro de 1986, a marinera e todas suas variantes – coreográficas, musicais e regionais – foram declaradas Patrimônio Cultural Imaterial do Peru pelo Instituto Nacional de Cultura do Peru"
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 3,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Marinera",
+   "quote": "it was formally recognized as \"Marinera\" in honor of the Navy of Peru, or the Marina de Guerra del Peru in 1879 during the War of the Pacific.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://pt.wikipedia.org/wiki/Marinera",
+   "quote": "em 1879, o músico e político peruano Abelardo Gamarra Rondó (conhecido como \"el Tunante”) rebatizou a dança como \"marinera\".",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

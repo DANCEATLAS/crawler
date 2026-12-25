@@ -33924,7 +33924,7 @@
   "images": 2
  },
  "kalamatianos": {
-  "researched_at": "2026-11-30T12:13:03Z",
+  "researched_at": "2026-12-25T17:09:52Z",
   "status": "llm_failed",
   "kind": "enrich",
   "schema": null,
@@ -39698,17 +39698,21 @@
   "images": 0
  },
  "otea": {
-  "researched_at": "2026-12-04T18:58:23Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-25T17:10:12Z",
+  "status": "researched",
   "kind": "enrich",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
-  "footage": 0,
-  "citation_rate": null,
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 15,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "recordings",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 7,
+  "citation_rate": 0.833,
   "albums": 0,
   "images": 0
  },
@@ -45043,17 +45047,29 @@
   "images": 2
  },
  "kartuli": {
-  "researched_at": "2026-12-24T18:00:39Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-25T17:05:30Z",
+  "status": "researched",
   "kind": "enrich",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 7,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "arms_and_hands",
+   "tempo_or_meter",
+   "instruments",
+   "sound_description",
+   "lesson_ladder",
+   "costume",
+   "occasions",
+   "notable_figures",
+   "recordings",
+   "footage"
+  ],
+  "tradition_status": "living",
   "footage": 0,
-  "citation_rate": null,
+  "citation_rate": 1.0,
   "albums": 0,
   "images": 8
  },
@@ -45099,17 +45115,25 @@
   "images": 1
  },
  "yalli": {
-  "researched_at": "2026-12-24T18:04:14Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-25T17:07:19Z",
+  "status": "researched",
   "kind": "enrich",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 11,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "instruments",
+   "lesson_ladder",
+   "hooks",
+   "notable_figures",
+   "recordings",
+   "footage"
+  ],
+  "tradition_status": "living",
   "footage": 0,
-  "citation_rate": null,
+  "citation_rate": 0.5,
   "albums": 0,
   "images": 4
  },
@@ -46346,17 +46370,22 @@
   "images": 5
  },
  "discofox": {
-  "researched_at": "2026-12-10T01:07:10Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-25T17:10:41Z",
+  "status": "researched",
   "kind": "enrich",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
-  "footage": 0,
-  "citation_rate": null,
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 14,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "notable_figures",
+   "recordings",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 6,
+  "citation_rate": 1.0,
   "albums": 0,
   "images": 0
  },
@@ -46403,17 +46432,23 @@
   "images": 4
  },
  "corridinho": {
-  "researched_at": "2026-12-10T01:08:23Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-25T17:17:15Z",
+  "status": "researched",
   "kind": "enrich",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 13,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "notable_figures",
+   "recordings",
+   "images",
+   "footage"
+  ],
+  "tradition_status": "living",
   "footage": 0,
-  "citation_rate": null,
+  "citation_rate": 1.0,
   "albums": 0,
   "images": 0
  },
@@ -47648,18 +47683,23 @@
   "images": 1
  },
  "musette": {
-  "researched_at": "2026-12-11T03:41:11Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-25T17:19:37Z",
+  "status": "researched",
   "kind": "enrich",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
-  "footage": 0,
-  "citation_rate": null,
-  "albums": 0,
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 14,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "arms_and_hands",
+   "lesson_ladder",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 1,
+  "citation_rate": 1.0,
+  "albums": 1,
   "images": 1
  },
  "biguine": {
@@ -47682,17 +47722,23 @@
   "images": 1
  },
  "syrtos": {
-  "researched_at": "2026-12-11T03:42:05Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-25T17:21:01Z",
+  "status": "researched",
   "kind": "enrich",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 13,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "lesson_ladder",
+   "recordings",
+   "images",
+   "footage"
+  ],
+  "tradition_status": "living",
   "footage": 0,
-  "citation_rate": null,
+  "citation_rate": 1.0,
   "albums": 0,
   "images": 1
  },
@@ -49001,7 +49047,7 @@
   "images": 0
  },
  "hasapiko": {
-  "researched_at": "2026-12-12T03:24:36Z",
+  "researched_at": "2026-12-25T17:08:44Z",
   "status": "llm_failed",
   "kind": "enrich",
   "schema": null,
@@ -49016,18 +49062,21 @@
   "images": 0
  },
  "an-dro": {
-  "researched_at": "2026-12-12T03:24:57Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-25T17:12:06Z",
+  "status": "researched",
   "kind": "enrich",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 16,
+  "class_of": 18,
+  "class_missing": [
+   "images",
+   "footage"
+  ],
+  "tradition_status": "living",
   "footage": 0,
-  "citation_rate": null,
-  "albums": 0,
+  "citation_rate": 1.0,
+  "albums": 2,
   "images": 1
  },
  "kabasaran": {
@@ -56275,25 +56324,25 @@
   "images": 3
  },
  "varsovienne": {
-  "researched_at": "2026-12-16T20:46:17Z",
+  "researched_at": "2026-12-25T16:50:54Z",
   "status": "researched",
   "kind": "enrich",
   "schema": 5,
-  "movie_ready": false,
+  "movie_ready": true,
   "class_have": 12,
   "class_of": 18,
   "class_missing": [
    "footwork_with_counts",
    "posture",
    "arms_and_hands",
-   "lesson_ladder",
+   "recordings",
    "images",
    "footage"
   ],
   "tradition_status": "living",
   "footage": 0,
   "citation_rate": 1.0,
-  "albums": 1,
+  "albums": 0,
   "images": 1
  },
  "awa-odori-japan": {
@@ -63858,7 +63907,7 @@
   "footage": 0,
   "citation_rate": 1.0,
   "albums": 0,
-  "images": 0
+  "images": 2
  },
  "raqs-sharqi": {
   "researched_at": "2026-12-24T17:31:11Z",
@@ -64089,17 +64138,22 @@
   "images": 0
  },
  "juego-de-man": {
-  "researched_at": "2026-12-24T17:52:12Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-25T16:55:13Z",
+  "status": "researched",
   "kind": "enrich",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
-  "footage": 0,
-  "citation_rate": null,
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 14,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "tempo_or_meter",
+   "recordings",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 3,
+  "citation_rate": 1.0,
   "albums": 0,
   "images": 1
  },
@@ -64194,18 +64248,22 @@
   "images": 0
  },
  "limbo": {
-  "researched_at": "2026-12-24T17:57:05Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-25T16:58:48Z",
+  "status": "researched",
   "kind": "enrich",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
-  "footage": 0,
-  "citation_rate": null,
-  "albums": 0,
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 15,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "tempo_or_meter",
+   "lesson_ladder"
+  ],
+  "tradition_status": "living",
+  "footage": 2,
+  "citation_rate": 1.0,
+  "albums": 1,
   "images": 4
  },
  "thidambu-nritham": {
@@ -64277,32 +64335,42 @@
   "images": 4
  },
  "halay": {
-  "researched_at": "2026-12-24T18:00:14Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-25T16:59:46Z",
+  "status": "researched",
   "kind": "enrich",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
-  "footage": 0,
-  "citation_rate": null,
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 13,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "lesson_ladder",
+   "notable_figures",
+   "recordings",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 5,
+  "citation_rate": 1.0,
   "albums": 0,
-  "images": 0
+  "images": 3
  },
  "bulgarian-folk-dance": {
-  "researched_at": "2026-12-24T18:01:14Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-25T17:06:15Z",
+  "status": "researched",
   "kind": "enrich",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
-  "footage": 0,
-  "citation_rate": null,
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 15,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "lesson_ladder",
+   "recordings"
+  ],
+  "tradition_status": "living",
+  "footage": 5,
+  "citation_rate": 1.0,
   "albums": 0,
   "images": 4
  },
@@ -64432,6 +64500,68 @@
   "footage": 0,
   "citation_rate": 1.0,
   "albums": 0,
+  "images": 1
+ },
+ "arkan": {
+  "researched_at": "2026-12-25T17:18:35Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 15,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "instruments",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 2,
+  "citation_rate": 1.0,
+  "albums": 1,
+  "images": 1
+ },
+ "pentozali": {
+  "researched_at": "2026-12-25T17:20:21Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 10,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "tempo_or_meter",
+   "lesson_ladder",
+   "hooks",
+   "recordings",
+   "images",
+   "connections",
+   "footage"
+  ],
+  "tradition_status": "living",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 0
+ },
+ "rigodon": {
+  "researched_at": "2026-12-25T17:22:12Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 15,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "images",
+   "footage"
+  ],
+  "tradition_status": "living",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 2,
   "images": 1
  }
 }

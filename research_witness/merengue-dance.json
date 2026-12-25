@@ -1,0 +1,156 @@
+{
+ "slug": "merengue-dance",
+ "version": 4,
+ "fingerprint": "433cea257e18752c",
+ "asked_at": "2026-12-25T18:24:11Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Merengue_(dance)",
+   "kind": "encyclopedia",
+   "chars": 3445
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Merengue_(baile)",
+   "kind": "encyclopedia",
+   "chars": 2780
+  },
+  {
+   "url": "https://doi.org/10.5565/rev/periferia.487",
+   "kind": "study",
+   "chars": 1242,
+   "index": "doaj",
+   "title": "Bailando la diferencia: identidades culturales y música salsa en Barcelona"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED146720",
+   "kind": "study",
+   "chars": 721,
+   "index": "eric",
+   "title": "Dance for Physically Disabled Persons: A Manual for Teaching Ballroom, Square, and Folk Dances to Users of Wheelchairs and Crutches."
+  },
+  {
+   "url": "https://doi.org/10.25267/Hachetetepe.2019.v2.i19.11",
+   "kind": "study",
+   "chars": 947,
+   "index": "doaj",
+   "title": "FITGIPSY DANCE: Nueva disciplina deportiva y terapéutica"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.conctc.2025.101436",
+   "kind": "study",
+   "chars": 1927,
+   "index": "doaj",
+   "title": "C.E.R.E.B.R.O.: A home-based physical activity study for older Latino adults"
+  },
+  {
+   "url": "https://doi.org/10.3390/app112311540",
+   "kind": "study",
+   "chars": 1530,
+   "index": "doaj",
+   "title": "The Pattern of Affective Responses to Dance-Based Group Exercise Differs According to Physical Fitness, as Measured by a Smartwatch"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Merengue is the national dance of the Dominican Republic.",
+   "stands_on": "https://en.wikipedia.org/wiki/Merengue_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The basic step is often known as a danced walk.",
+   "stands_on": "https://en.wikipedia.org/wiki/Merengue_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Merengue music has three distinct structural sections.",
+   "stands_on": "https://en.wikipedia.org/wiki/Merengue_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Turns are typically performed over four beats.",
+   "stands_on": "https://en.wikipedia.org/wiki/Merengue_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Merengue_(baile)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Aunque el ritmo de la música puede ser frenético, la parte superior del cuerpo se mantiene majestuosa y los giros son lentos, típicamente cuatro compases y pasos por turno completo."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "During the 1940s and 1950s accordion replaced guitar as lead instrument in merengue típico.",
+   "stands_on": "https://en.wikipedia.org/wiki/Merengue_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dictator Rafael Trujillo popularized merengue cibaeño into a national symbol.",
+   "stands_on": "https://en.wikipedia.org/wiki/Merengue_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Upper body is kept steady during turns.",
+   "stands_on": "https://es.wikipedia.org/wiki/Merengue_(baile)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 1,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Merengue_(baile)",
+   "quote": "El merengue es un estilo de música y danza dominicana.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Merengue_(baile)",
+   "quote": "En la década de 1940 y 1950 se realizó con acordeones.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Merengue_(baile)",
+   "quote": "El merengue fue hecho por la música oficial de la República Dominicana por Rafael Trujillo.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 6,
+  "hal": 0,
+  "eric": 1
+ }
+}

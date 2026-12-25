@@ -1,25 +1,129 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Acrobatic lead drops",
+          "Over-stretching handkerchief grip"
+        ],
+        "counts": "1-2-3 (Slow-Quick-Quick)",
+        "duration_minutes": "15",
+        "game_version": "Leader Follower Chain: Children form a line holding a handkerchief between the leader and second child; when the music stops (Koftos style), everyone shouts 'Hey' and freezes."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "High leaps",
+          "Deep knee squats",
+          "Abrupt spinning turns"
+        ],
+        "counts": "Count 1 (slow), Count 2 (quick), Count 3 (quick).",
+        "seated_version": "Perform the rhythmic slow-quick-quick pattern using alternating foot taps while seated in a curve, raising arms in W-frame.",
+        "standing_version": "Dance the 6-step pattern moving right with reduced step width and gentle knee flexing, supported by holding a sturdy bar or chair back.",
+        "tempo_and_range": "Slower tempo (70-80 BPM) with small step range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Ensure steps are taken on the balls of the feet rather than landing flat on heels.",
+          "source": "https://de.wikipedia.org/wiki/Syrtos"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Mastering the fundamental 6-step line progression in 4/4 meter moving counterclockwise.",
+          "source": "https://de.wikipedia.org/wiki/Syrtos"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Basic single-leg balance and ankle flexibility for elevated ball-of-foot steps.",
+          "source": "https://de.wikipedia.org/wiki/Syrtos"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Open line or curving circle chain led by a soloist connected to the line via a handkerchief.",
+          "source": "https://en.wikipedia.org/wiki/Syrtos"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Joined hands raised to shoulder height in W-frame or lowered in V-frame; lead dancer holds a rolled handkerchief connected to the second dancer.",
+      "difficulty": "beginner",
+      "footwork": "Six small steps per two measure phrase taken on the balls of the feet, moving counterclockwise to the right, incorporating a springy rise-and-fall motion (sustarisma). Never danced as flat-footed sliding steps.",
+      "formation_and_space": "Open curving line or open circle moving counterclockwise; can break into pairs or dual parallel lines in specific regional variants.",
+      "hips_and_torso": "Torso faces moving direction (right) during traveling steps and turns slightly toward circle center during steps in place.",
+      "levels_and_jumps": "Line dancers maintain low-to-medium level elevation; lead solo dancer executes high leaps, deep squats, and twisting turns.",
+      "partnering": "Mainly line-based; lead dancer partners with second dancer via handkerchief support. Thrace and island variants feature un-touched open pair dancing.",
+      "posture": "Upright torso with weight centered over the balls of the feet; elbows bent high in W-frame or arms extended low in V-frame.",
+      "signature_moves": [
+        {
+          "description": "Characteristic springy high-low elevation movement on the balls of the feet.",
+          "name": "Sustarisma"
+        },
+        {
+          "description": "Improvised acrobatic turn or leap by the lead dancer while anchored by the second dancer holding a twisted handkerchief.",
+          "name": "Handkerchief Turn"
+        }
+      ],
+      "tempo_feel": "Stately yet buoyant, marked by continuous springy knee elevation.",
+      "what_to_avoid": "Avoid dancing flat on the heels or using wide side-chassé steps."
+    },
+    "music_profile": {
+      "instruments": [
+        "Cretan lyra",
+        "Violin",
+        "Laouto",
+        "Clarinet"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Stately",
+        "Joyful",
+        "Springy",
+        "Celebratory"
+      ],
+      "musical_form": "Strophic regional folk melodies played in repeated phrasing, occasionally features staccato musical cuts (in Koftos style).",
+      "reference_recordings": [
+        {
+          "artist": "Traditional (Bornova/Bournovalios Syrtos)",
+          "title": "Ti Tha Yino, Ego Me Sena"
+        },
+        {
+          "artist": "Traditional Cretan",
+          "title": "Protos Chaniotikos"
+        }
+      ],
+      "rhythm_pattern": "Slow (long beat) - Quick (short beat) - Quick (short beat)",
+      "sound_description": "A melodic folk ensemble led by lyra, violin, or clarinet over rhythmic laouto strumming, driving an even slow-quick-quick cadence.",
+      "tempo_bpm": "80-120",
+      "vocal_style": "Traditional Greek folk vocals, often structured in poetic verse couplets sung by line leaders or soloist."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step right foot to the right in moving direction on the ball of the foot (long beat).",
+        "Step left foot across or next to right foot on the ball of the foot (short beat).",
+        "Step right foot to the right on the ball of the foot (short beat).",
+        "Step left foot forward or across to the right (long beat).",
+        "Step right foot to the right (short beat).",
+        "Step left foot next to right or slightly back (short beat)."
+      ],
+      "formation": "Open curving line or open circle facing right (counterclockwise), holding hands in W-frame or V-frame, led by a single leader at the right end.",
+      "level_notes": "Beginners stay in the main line focusing on small steps on the balls of the feet and the springy sustarisma elevation, while advanced dancers lead the line and improvise turns.",
+      "rhythm": "Slow-quick-quick (noted in 4/4, 2/4, or 7/8 meter depending on region)."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "fccb2db146d0d1794b2713fc3bc0422049accc3ad8e8ccb7e97bc6f23a755fac",
+  "fingerprint": "a214afe7c6dc1d162f035de6385336c4bff97dfbd106b14ee31f80fae752676f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
       "Human BDF consent/matching, moderation and measured session synchronization",
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
-    "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
-    ],
+    "research": [],
     "review": [
       "practitioner: current human review with evidence and scope",
       "teaching: current human review with evidence and scope",
@@ -33,7 +137,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the precise foot angle variations between Cretan Syrtos and Aegean Nisiotikoi Syrtos during traveling steps? Evidence needed: Comparative multi-camera footage of regional master dancers."
     ]
   },
   "id": "atlas:syrtos",
@@ -44,7 +149,17 @@
   ],
   "music_options": [],
   "name": "Syrtos",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "a894cd684b532829",
+      "next_evidence": "Comparative multi-camera footage of regional master dancers.",
+      "question": "What are the precise foot angle variations between Cretan Syrtos and Aegean Nisiotikoi Syrtos during traveling steps?",
+      "source": "https://en.wikipedia.org/wiki/Syrtos",
+      "status": "candidate_unreviewed",
+      "why_needed": "To configure motion-capture validation for distinct island style modules."
+    }
+  ],
   "research_file": "research_results/syrtos.json",
   "runtime_active": false,
   "scope": {
@@ -57,7 +172,9 @@
   "slug": "syrtos",
   "sources": [
     "https://en.wikipedia.org/wiki/Syrtos",
-    "https://www.britannica.com/art/syrtos"
+    "https://www.wikidata.org/wiki/Q1419075",
+    "https://fr.wikipedia.org/wiki/Syrtos",
+    "https://de.wikipedia.org/wiki/Syrtos"
   ],
   "state": "researching",
   "video_evidence": [

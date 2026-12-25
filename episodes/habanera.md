@@ -1,6 +1,6 @@
 # Habanera — episode pack
 
-*Status: draft · built 2026-12-24 · judge 8.6 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-25 · judge 8.6 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed); the how-it-is-danced section
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Beat that Crossed the Atlantic
 NARRATION: This is Habanera. 19th century.
-ON SCREEN: Hero video, first 10 seconds (xkjwgWfhO4Y)
+ON SCREEN: Hero video, first 10 seconds (-Wo7tt3NEEI)
 ON SCREEN: Title card: Habanera · Cuba · 19th century
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Sway.
-ON SCREEN: Hero video full screen, 30–45 s (xkjwgWfhO4Y)
+ON SCREEN: Hero video full screen, 30–45 s (-Wo7tt3NEEI)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couple dance, moving through salons or dance halls.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -320,7 +320,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: In the 19th century, the habanera was performed in both concert halls and dance halls. In its modern Spanish context, it is frequently performed at coastal festivals (cantadas) and in taverns. While specific historical costumes are not detailed, the dance was associated with both the high-society salons of Europe and the 'low life clubs' of Buenos Aires during its evolution into the milonga.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'xkjwgWfhO4Y', 'checked_by_vision_model': False, 'title': 'Habanera Botoleña'}
+Hero video: {'youtube_id': '-Wo7tt3NEEI', 'checked_by_vision_model': False, 'title': 'Habanera from Carmen Scarf Tracing Video'}
 Images: 1 licensed — Étienne Carjat / Wikimedia Commons / Public domain (Public domain)
 Footage: 2. La Libertadora 1819. Silverio Añez. Arreglo: Blas Emilio Atehortua — https://archive.org/details/youtube-m-jd5Tyg_lA
 Motifs: 19th-century sheet music covers, Waves hitting the Cuban and Spanish coastlines, The contrast between a formal salon and a New Orleans street, A ticking metronome set to 60 BPM
@@ -330,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 508 tutorial(s) of the folk-circle family studied · videos studied: 508
+Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; right left right; hop back; un dos; let's go; putar
+Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (7): https://en.wikipedia.org/wiki/Contradanza; https://www.wikidata.org/wiki/Q835562; https://es.wikipedia.org/wiki/Habanera; https://fr.wikipedia.org/wiki/Habanera; https://pt.wikipedia.org/wiki/Habanera; https://de.wikipedia.org/wiki/Habanera_(Tanz); https://archive.org/details/modernpianocompo02unse

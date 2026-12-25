@@ -6,14 +6,17 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 12,
-  "missing": 17
+  "one_witness": 14,
+  "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "one witness",
+   "value": "Paso Doble",
+   "witnesses": [
+    "one catalogue"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -181,7 +184,26 @@
    "state": "missing"
   },
   "recordings": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "title": "El Gato Montes",
+     "performer": "Manuel Penella Moreno",
+     "musicbrainz": "43e58817-bc2e-48dc-b9d4-13db86f363b2",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Paquito el chocolatero",
+     "performer": "Gustavo Pascual Falcó",
+     "musicbrainz": "d3b3b035-44ac-4bb9-81ff-53d6040af358",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
   },
   "free_recordings": {
    "state": "missing",
@@ -235,5 +257,5 @@
   "the_tradition_is_named": "Spain, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

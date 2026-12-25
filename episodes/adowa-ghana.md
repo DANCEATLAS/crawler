@@ -1,6 +1,6 @@
 # Adowa — episode pack
 
-*Status: draft · built 2026-12-23 · judge 9.7 · 7/7 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-25 · judge 9.7 · 7/7 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -11,7 +11,7 @@
 ## Episode 1 · Meet Adowa · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: This is the antelope language of Ghana.
+NARRATION: The antelope language of Ghana.
 NARRATION: This is Adowa. Traditional Akan.
 ON SCREEN: Hero video, first 10 seconds (okmQbOkJ_II)
 ON SCREEN: Title card: Adowa · Ghana · Traditional Akan
@@ -44,7 +44,7 @@ NEEDS: signature_moves
 ### 5. Listen (70 s) · `music`
 NARRATION: An adowa ensemble includes a lead singer, a chorus of middle-aged women, and percussion instruments.
 NARRATION: The women accompany themselves with hand-clapping, a double bell, or a single bell.
-NARRATION: Listen for the atumpan, apentemma, petia, brenko.
+NARRATION: Listen for the atumpan, apentemma, petia, and brenko.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -76,7 +76,7 @@ NEEDS: connections
 NARRATION: Before we go, try one step.
 NARRATION: Apply pressure and move the right foot forward.
 NARRATION: Perform symbolic hand movements while holding a white cloth.
-NARRATION: Count it: 1, 2, 3, 4, 5, 6, 7, 8.
+NARRATION: Count it: one, two, three, four, five, six, seven, eight.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -98,13 +98,13 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Perform symbolic hand movements and gestures told through hands and arms, accentuated by holding a white cloth.
-NARRATION: Use movements of the torso, hands, arms, and feet.
+NARRATION: Use symbolic hand movements and gestures told through hands and arms, accentuated by holding a white cloth.
+NARRATION: Move the torso, hands, arms, and feet.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1, 2, 3, 4, 5, 6, 7, 8.
+NARRATION: Count: one, two, three, four, five, six, seven, eight.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -166,13 +166,13 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Perform symbolic hand movements and gestures told through hands and arms, accentuated by holding a white cloth.
-NARRATION: Use movements of the torso, hands, arms, and feet.
+NARRATION: Use symbolic hand movements and gestures told through hands and arms, accentuated by holding a white cloth.
+NARRATION: Move the torso, hands, arms, and feet.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1, 2, 3, 4, 5, 6, 7, 8.
+NARRATION: Count: one, two, three, four, five, six, seven, eight.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -231,13 +231,13 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Perform symbolic hand movements and gestures told through hands and arms, accentuated by holding a white cloth.
-NARRATION: Use movements of the torso, hands, arms, and feet.
+NARRATION: Use symbolic hand movements and gestures told through hands and arms, accentuated by holding a white cloth.
+NARRATION: Move the torso, hands, arms, and feet.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1, 2, 3, 4, 5, 6, 7, 8.
+NARRATION: Count: one, two, three, four, five, six, seven, eight.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse

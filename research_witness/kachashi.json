@@ -1,0 +1,122 @@
+{
+ "slug": "kachashi",
+ "version": 4,
+ "fingerprint": "3d28c314501d6f88",
+ "asked_at": "2026-12-25T18:16:19Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kach%C4%81sh%C4%AB",
+   "kind": "encyclopedia",
+   "chars": 1143
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Kachāshī",
+   "kind": "encyclopedia",
+   "chars": 652
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Kachāshī is a festive Okinawan folk dance used for weddings and victory celebrations.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kachāshī",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is characterized by specific hand positions for men and women.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kachāshī",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Kachāshī",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "A dança é executada com as mãos levantadas, com as mãos abertas para as mulheres e fechadas para os homens."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The hand movement follows an elliptical path of pushing and pulling.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kachāshī",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is accompanied by the sanshin, drums, and finger whistling.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Kachāshī",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The most famous song for this dance is Tooshin dooi.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kachāshī",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Kachāshī",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Tōshin dōi (唐船ドーイ) (\"Um navio chinês está vindo\"), a música de kachāshī mais famosa."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involves a bow-legged stance and rhythmic foot lifting.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kachāshī",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition is currently practiced as a living festive dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kachāshī",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 2,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://pt.wikipedia.org/wiki/Kachāshī",
+   "quote": "O kachāshī (カチャーシー) é uma dança festiva de Ryūkyū.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://pt.wikipedia.org/wiki/Kachāshī",
+   "quote": "As mãos alternam-se num movimento de puxar e empurrar, para cima e para baixo, com um lado da mão voltado para fora e outro para dentro acompanhando o ritmo da música.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

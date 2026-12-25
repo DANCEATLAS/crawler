@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "corridinho",
  "name": "Corridinho",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "corridinho-portugal",
  "countries": [
@@ -12,12 +12,18 @@
   "slug": "corridinho",
   "name": "Corridinho",
   "country": "Portugal",
+  "country_code": "PT",
+  "flag_emoji": "🇵🇹",
   "region": "Europe",
-  "tagline": "Portugal — form of Portuguese folk dance, namely in the Algarve region",
-  "profile": "The corridinho is a form of Portuguese folk dance, namely in the Algarve region. The origin of the dance itself is unclear and believed older, although it gained popularity in the 1800s. The name derives from correr, to run which partly describes this type of dance. The dance was performed in a round (dança de roda) in the open air. The oldest musical instruments recorded were small flutes or fifes (pífaro) and harmonicas, (harmónica) until the accordion was implemented and dominated ever since.",
-  "insight": "The corridinho is a form of Portuguese folk dance, namely in the Algarve region.",
+  "family": "folk-circle",
+  "era": "19th century",
+  "tagline": "Fast Algarve couple dance of rapid circular runs and stamped footwork.",
+  "profile": "The corridinho is a traditional Portuguese folk dance rooted in the southern region of the Algarve. Danced in couples arranged in a large open-air circle, partners hold each other close and travel side by side. The choreography transitions from a running motion into rapid turns and rhythmic foot-stamping. Historically accompanied by fifes and harmonicas before the accordion dominated its soundscape, it is today maintained by regional ranchos folclóricos.",
+  "insight": "The corridinho spread to former colonies, giving rise to Sri Lankan Baila and Kristang Branyo, which helped shape Malaysia's national Joget.",
   "aliases": [
-   "pífaro"
+   "pífaro",
+   "corridinho algarvio",
+   "corredinho"
   ],
   "related": [
    "fado",
@@ -28,14 +34,25 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Corridinho",
-   "Source: Corridinho on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Corridinho"
+   "Source: Corridinho on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Corridinho",
+   "https://www.wikidata.org/wiki/Q2997953",
+   "https://pt.wikipedia.org/wiki/Corridinho",
+   "https://fr.wikipedia.org/wiki/Corridinho"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Corridinho",
   "wikidata_qid": "Q2997953",
   "unesco": false,
   "hero_video_youtube_id": "a9klDOiiv4Q",
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-25T17:17:15Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The corridinho is a traditional Portuguese folk dance associated primarily with the southern region of the Algarve, particularly around Faro. The name derives from the Portuguese verb correr, meaning 'to run', describing the swift traveling motion of its participants. While the underlying form is believed by locals to be older, the dance gained broad public popularity during the 1800s. Over time, it spread across former Portuguese colonial territories, leaving traces in locations such as Goa, Daman and Diu, Dadra and Nagar Haveli, Mangalore, Sri Lanka (where it influenced Baila), Macau, and Malaysia, where it contributed to Kristang Branyo and the contemporary Malay Joget.\n\nPerformance of the corridinho is structured around a circle of partners moving together in close embrace. Couples align with one dancer on the inner boundary of the circle and the other on the outer perimeter, traveling laterally side by side as the entire formation rotates. The structure traditionally unfolds in distinct phases. It begins with 'o corrido' (the run), where pairs spin and travel as the music commences. When the tempo picks up, the dance transitions into 'o rodado' (the rotation), involving rapid, waltz-like spins in place. Dancers also execute 'a escovinha' (cropped or brushed movements), spinning rapidly on the spot before returning to the lateral circular run.\n\nMusically, the earliest documented instruments used for the corridinho were small flutes or fifes (pífaro) and harmonicas (harmónica). In later years, the accordion was introduced and became the dominant instrument driving the dance's rhythm and melody. The music features moments where the beat intensifies, prompting dynamic physical responses from the performers. Although sharing spatial traits with European couple dances such as the polka and mazurka, the corridinho remains a distinct social display of physical vigor and group entertainment.\n\nTraditional settings for the corridinho were open-air social gatherings where community members danced in large rounds (dança de roda). Dancers wore regional attire characteristic of Algarve life, reflecting rural historical contexts. Today, the tradition is maintained in Portugal by ranchos folclóricos (folk groups), particularly across the Faro municipality, where it functions both as a preserved cultural practice and as a performance for local festivals and tourist events.\n\nDuring key musical shifts—described in Portuguese tradition as when the music 'repica' (picks up or strikes)—the participants execute 'o bailho é rebatido'. The continuous lateral travel momentarily halts as dancers stamp their feet firmly into the ground with heightened vigor, before instantly resuming their circular progression, typically toward the right side.",
+  "publish_gate": "publish",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -55,6 +72,221 @@
    "coladeira",
    "flamenco",
    "waltz"
+  ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The corridinho is a Portuguese folk dance originating from the Algarve region, with origins believed to be older despite gaining widespread popularity during the 1800s. Its name stems from the verb correr, meaning 'to run'. The dance spread internationally through Portuguese trade and colonial routes, leaving historical legacies in Goa, Daman and Diu, Dadra and Nagar Haveli, Mangalore, Sri Lanka (as Baila), Macau, and Malaysia, where it evolved into Kristang Branyo and influenced the Malay Joget dance.",
+   "how_it_is_danced": "Couples perform the corridinho held close together in a circular round (dança de roda). One partner stands on the inside of the circle while the other stands on the outside, allowing the pair to move side by side as the whole circle rotates, typically to the right. The dance is composed of three main parts: o corrido (the run, where pairs travel in a circle), o rodado (a fast-paced, waltz-like rotation), and a escovinha (spinning rapidly in place). When the music intensifies ('repica'), dancers execute 'o bailho é rebatido', halting circular movement to stamp their feet with extra vigor against the ground before continuing.",
+   "music_and_instruments": "The oldest recorded accompaniment for the corridinho consisted of small flutes or fifes (pífaro) and harmonicas (harmónica). The accordion was later introduced and became the dominant instrument. The music features dynamic tempo shifts where the beat grows more lively and intense, prompting foot stamping and rapid rotations.",
+   "costume_and_setting": "Historically performed outdoors in open-air settings, the corridinho is strongly linked to Algarvian community life. In modern Portugal, it is regularly performed by ranchos folclóricos (folk performance groups) wearing regional traditional dress during local municipality events and cultural displays.",
+   "occasions_and_meaning": "The corridinho served as a social group dance where community members engaged in physical fitness and group entertainment. It is considered an expressive product of Algarvian history and rural life. Today, it is frequently featured at Algarve cultural festivals and tourist showcases in the Faro area.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "Regional and international adaptations include the Portuguese-Macaense folk dance in Macau, Baila in Sri Lanka, and Kristang Branyo in Malacca, Malaysia."
+  },
+  "teaching": {
+   "basic_steps": [
+    "O corrido: Travel side-by-side in a large circle while holding your partner close.",
+    "O bailho é rebatido: Pause the circular travel when the beat intensifies and stamp your feet forcefully into the ground.",
+    "O rodado / Escovinha: Spin rapidly in place with your partner in a fast-paced waltz-like rotation."
+   ],
+   "rhythm": "Duple meter characterized by lively tempo accelerations and intense accent beats.",
+   "formation": "Couples held close in a large round circle (dança de roda), rotating side by side.",
+   "level_notes": "Requires strong cardiovascular stamina for rapid circular running and precise partner coordination during fast rotations."
+  },
+  "claims": [
+   {
+    "text": "The corridinho originates from the Algarve region of Portugal and gained popularity in the 1800s.",
+    "source": "https://en.wikipedia.org/wiki/Corridinho"
+   },
+   {
+    "text": "The dance name comes from the word 'correr', meaning to run.",
+    "source": "https://en.wikipedia.org/wiki/Corridinho"
+   },
+   {
+    "text": "Early instruments included small flutes and harmonicas before the accordion dominated.",
+    "source": "https://en.wikipedia.org/wiki/Corridinho"
+   },
+   {
+    "text": "Corridinho influenced foreign traditional dances like Baila, Branyo, and Joget.",
+    "source": "https://en.wikipedia.org/wiki/Corridinho"
+   },
+   {
+    "text": "The dance features three parts: o corrido, o rodado, and a escovinha.",
+    "source": "https://en.wikipedia.org/wiki/Corridinho"
+   },
+   {
+    "text": "When the music intensifies, dancers stamp their feet firmly on the ground and halt circular movement.",
+    "source": "https://pt.wikipedia.org/wiki/Corridinho"
+   },
+   {
+    "text": "The dance is currently performed in Portugal by folk groups known as ranchos folclóricos.",
+    "source": "https://en.wikipedia.org/wiki/Corridinho"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific historically central albums or music recordings are not named in the sources.",
+   "Exact numerical BPM ranges or metric signatures are not explicitly specified in the sources."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "120-160",
+   "meter": "2/4",
+   "rhythm_pattern": "Driving duple pulse with sudden energetic accents and rhythmic repiques.",
+   "instruments": [
+    "Accordion",
+    "Pífaro (fife)",
+    "Harmonica"
+   ],
+   "vocal_style": "Plain sound and loud talking interspersed with instrumental melodies.",
+   "musical_form": "Sectional structure shifting between running themes, intensified stamping beats, and fast spinning sections.",
+   "mood_keywords": [
+    "Lively",
+    "Energetic",
+    "Festive",
+    "Rhythmic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Bright accordion melodies driving a continuous, fast-paced duple rhythm punctuated by sudden rhythmic intensifications that prompt dynamic foot-stamping."
+  },
+  "movement_profile": {
+   "posture": "Upright, embraced closely with partner side-by-side.",
+   "footwork": "Lateral running steps along a circular path, vigorous foot-stamping into the ground during music accents, and tight pivoting spins.",
+   "arms_and_hands": "Partners remain continuously embraced (agarrados) while traveling.",
+   "hips_and_torso": "Torso held compact and stable to support quick circular turns and partner balance.",
+   "formation_and_space": "Open-air circle (dança de roda) with women typically on one side of the circular boundary (e.g., inside or outside depending on variant) and men on the other, traveling side by side.",
+   "partnering": "Couples remain continuously embraced while rotating around the room and spinning on the spot.",
+   "tempo_feel": "Swift, continuous running tempo that accelerates into fast waltz-like spins.",
+   "signature_moves": [
+    {
+     "name": "O corrido",
+     "description": "The continuous lateral running step executed by embraced couples in a large circle."
+    },
+    {
+     "name": "O bailho é rebatido",
+     "description": "A sudden pause in circular travel marked by forceful foot-stamping into the ground when the music intensifies."
+    },
+    {
+     "name": "A escovinha",
+     "description": "A fast-paced, tight rotation performed by partners spinning in place."
+    }
+   ],
+   "levels_and_jumps": "Grounded footwork featuring heavy stamps; no high aerial jumps described.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid breaking partner embrace during fast turns or missing the music accent for the rebatido stamp."
+  },
+  "episode_brief": {
+   "title_hook": "The Fast Run of the Algarve",
+   "logline": "Explore how a rapid Portuguese circle dance traveled from southern open-air plazas across global trade routes to inspire dances around the world.",
+   "beats": [
+    "Show an accordion-led rancho folclórico performing in a sunny Algarve plaza.",
+    "Demonstrate the partner embrace and the lateral circular travel of 'o corrido'.",
+    "Break down the rhythmic shift of 'o bailho é rebatido' where dancers halt to stamp their feet.",
+    "Illustrate the rapid spinning motion of 'a escovinha'.",
+    "Highlight historical connections extending from Portugal to Goa, Macau, and Malaysia."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the lateral circular traveling step with a partner.",
+     "drills": [
+      "Practice side-by-side lateral step-runs along a line.",
+      "Form a circle with a partner maintaining a close embrace while stepping."
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute the stamped pause on musical accents.",
+     "drills": [
+      "Listen for the music intensification ('repica').",
+      "Practice halting circular travel to execute vigorous foot-stamping on count."
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Perform seamless transitions into rapid spins ('a escovinha').",
+     "drills": [
+      "Practice fast partner pivots on the spot without losing balance.",
+      "Combine running, stamping, and spinning into a fluid sequence."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Couples rotating in a large outdoor circle",
+    "Accordion keys moving rapidly",
+    "Feet stamping in unison on the ground"
+   ],
+   "instructor_persona": "An energetic Algarve folklorist focused on clear partner connection, sharp rhythmic timing, and high physical stamina.",
+   "music_cue": "A driving accordion melody in duple meter that suddenly increases in intensity for a stamping accent."
+  },
+  "connections": [
+   {
+    "name": "Baila",
+    "relation": "child",
+    "note": "Corridinho spread to Sri Lanka where it developed into the local Baila dance."
+   },
+   {
+    "name": "Branyo",
+    "relation": "child",
+    "note": "The Kristang folk dance Branyo in Malaysia derived directly from the Corridinho."
+   },
+   {
+    "name": "Joget",
+    "relation": "influence",
+    "note": "Branyo, derived from Corridinho, further developed into the popular Malay Joget."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform seated side-to-side torso sways to duple time, adding double foot-taps on the floor during music accent calls.",
+    "standing_version": "Walk side-by-side in a wide circle at a moderate walking tempo, holding hands rather than a tight embrace, and substituting gentle heel taps for hard stamps.",
+    "tempo_and_range": "Reduce tempo to 90-100 BPM; limit rapid spinning to simple half-turns.",
+    "counts": "Count in steady 2/4 rhythm (1-2, 1-2).",
+    "avoid": [
+     "Rapid continuous spinning",
+     "Heavy full-weight stamping impact on knees",
+     "Tight partner twisting"
+    ]
+   },
+   "children": {
+    "game_version": "Play 'Stop and Stamp': Children form a big circle holding hands, run sideways while music plays, and must freeze and stamp three times when the accordion strikes an accent.",
+    "duration_minutes": "15",
+    "counts": "Simple 1-2 running counts followed by 1-2 stamping beats.",
+    "avoid": [
+     "Complex partner embrace holds",
+     "High-velocity spinning in place"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-25T17:17:15Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
   ]
  },
  "performances": [
@@ -109,6 +341,15 @@
    }
   }
  ],
- "fingerprint": "147b73c4c7fda1fd",
- "updated": "2026-12-22"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/corridinho.json"
+ },
+ "fingerprint": "113cf87ae17a9b7e",
+ "updated": "2026-12-25"
 }

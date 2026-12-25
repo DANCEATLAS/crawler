@@ -563,6 +563,54 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-23"
+  },
+  {
+   "id": "N15.m2",
+   "parent": "N15",
+   "text": "The pipeline runs daily in GitHub Actions to crawl, audit, discover, research, and QC dance content automatically.",
+   "why": "The document specifies a scheduled morning run in GitHub Actions executing crawling and atlas_daily stages to grow and gate the catalogue.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-25",
+   "from": "PIPELINE.md"
+  },
+  {
+   "id": "A16.m1",
+   "parent": "A16",
+   "text": "Automated data-building passes ingest multi-source records, extract movement and music profiles, and compute class checklists.",
+   "why": "The research and discovery stages fetch external sources and generate structured profiles, music DNA, movement DNA, and lesson elements.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-25",
+   "from": "PIPELINE.md"
+  },
+  {
+   "id": "X8.m1",
+   "parent": "X8",
+   "text": "Quality control uses deterministic rules and model judges to gate publishing, review, or rejection of dance profiles.",
+   "why": "The QC stage enforces strict editorial standards, schema checks, source verification, and independent model scoring before publication.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-25",
+   "from": "PIPELINE.md"
+  },
+  {
+   "id": "M11.m1",
+   "parent": "M11",
+   "text": "Catalog outputs, episodes, and synchronized tables are published to public catalog directories and Supabase.",
+   "why": "The build and sync stages compile the website catalog files and mirror researched material into Supabase databases.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-25",
+   "from": "PIPELINE.md"
   }
  ],
  "ties": [
@@ -942,6 +990,84 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-24"
+  },
+  {
+   "between": [
+    "O3",
+    "O1"
+   ],
+   "kind": "needs",
+   "why": "Grants fund the known cost of one hour of BDF.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-25"
+  },
+  {
+   "between": [
+    "O3",
+    "O2"
+   ],
+   "kind": "needs",
+   "why": "Music licensing and streaming fees form part of the hour cost.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-25"
+  },
+  {
+   "between": [
+    "M6.1",
+    "M4"
+   ],
+   "kind": "needs",
+   "why": "The tracks depend on understanding what instruments, voices, and harmony make up the sound.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-25"
+  },
+  {
+   "between": [
+    "M6.1",
+    "M2"
+   ],
+   "kind": "needs",
+   "why": "Each instrument track must follow the exact time, speed, and rhythm of the music.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-25"
+  },
+  {
+   "between": [
+    "M6.1",
+    "M3"
+   ],
+   "kind": "needs",
+   "why": "Knowing where sections and instrument entries happen is needed to split the score into tracks.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-25"
+  },
+  {
+   "between": [
+    "M.go.1",
+    "O14"
+   ],
+   "kind": "needs",
+   "why": "The owner's standing limits on security and spending directly govern the policy state defined in this line.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-25"
   }
  ],
  "questions": [
@@ -1781,6 +1907,42 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-24"
+  },
+  {
+   "line": "O3",
+   "asks": "How much does compute infrastructure cost per hour of live model inference at scale?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-25"
+  },
+  {
+   "line": "O3",
+   "asks": "What portion of the hourly operating cost is consumed by real-time sensor processing?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-25"
+  },
+  {
+   "line": "M.go.1",
+   "asks": "What specific conditions trigger a change in the spending policy state?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-25"
+  },
+  {
+   "line": "M.go.1",
+   "asks": "How are emergency funds authorized when the policy state is empty?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-25"
   }
  ],
  "refused": [
@@ -2633,6 +2795,86 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "on": "2026-12-24"
+  },
+  {
+   "line": "W3",
+   "what": "Cloth weight and flexibility values defined for every outfit in the database.",
+   "said": "already on the list as W3. This is a technical implementation detail, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-25"
+  },
+  {
+   "line": "W3",
+   "what": "Color space coordinates and lighting response profiles for each garment.",
+   "said": "already on the list as W3. This is a technical implementation detail, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-25"
+  },
+  {
+   "line": "W3",
+   "what": "Collision boundaries separating the clothing mesh from the dancing figure's skin.",
+   "said": "already on the list as W3. This is a technical implementation detail, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-25"
+  },
+  {
+   "line": "W3",
+   "what": "How does the system calculate fabric drag against air when a person spins rapidly?",
+   "said": "This asks how to carry out a task, not a question about the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-25"
+  },
+  {
+   "line": "W3",
+   "what": "What defines the exact moment a clothing style transition completes during a dance shift?",
+   "said": "This asks how to carry out a task, not a question about the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-25"
+  },
+  {
+   "line": "M6.1",
+   "what": "How are mixed audio sources cleanly separated into individual instrument tracks without losing quality?",
+   "said": "This is a technical implementation question, not a question about the list's requirements.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-25"
+  },
+  {
+   "line": "M6.1",
+   "what": "What happens when an instrument's track has missing data or silence for a section?",
+   "said": "This is a technical implementation question, not a question about the list's requirements.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-25"
+  },
+  {
+   "line": "M.go.1",
+   "what": "The owner's explicit rule for what money may be spent before launch",
+   "said": "This is a task or rule, not a structural element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-25"
   }
  ],
  "nights": [
@@ -4356,6 +4598,122 @@
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "day": "2026-12-25",
+   "visited": [
+    {
+     "line": "W3",
+     "how": "gone over",
+     "needed": [
+      "Cloth texture and fabric properties described as parameters for the figure",
+      "Color palette and dye representation for each garment across lighting conditions",
+      "Movement rules for how fabric drapes, flows, and reacts to body acceleration",
+      "Mapping schema linking dress data to specific dance styles and regions",
+      "Storage format for clothing metadata that loads instantly without lag",
+      "Validation test ensuring dress rendering matches historical and cultural records"
+     ],
+     "returned": {
+      "children": 3,
+      "ties": 1,
+      "questions": 2
+     },
+     "offered": 5
+    },
+    {
+     "line": "O3",
+     "how": "gone over",
+     "needed": [
+      "Compute power cost per hour of model run",
+      "Cloud vendor pricing for inference at scale",
+      "Hardware memory footprint of active model state",
+      "Electricity cost per inference hour per device",
+      "Network bandwidth cost per streamed lesson hour",
+      "Storage cost per hour of archived session data"
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "M6.1",
+     "how": "gone over",
+     "needed": [
+      "A clear way to separate one instrument from another in a music track",
+      "The notes and rhythm written down for every individual instrument",
+      "A format that stores multiple synchronized audio channels for a single song",
+      "Rules to name and identify each instrument track without confusion",
+      "A method to verify that all instrument tracks play together correctly",
+      "Storage for the separate audio files associated with the score"
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 5
+    },
+    {
+     "line": "M.go.1",
+     "how": "gone over",
+     "needed": [
+      "The owner's intent for the budget",
+      "Limits on spending before launch",
+      "Rules for financial commitments",
+      "Approval mechanisms for funds",
+      "Records of authorized expenditures",
+      "The state of financial policy"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 1,
+      "questions": 2
+     },
+     "offered": 4
+    }
+   ],
+   "documents": [
+    {
+     "document": "PIPELINE.md",
+     "part": 1,
+     "of": 1,
+     "how": "read",
+     "depends_on": [
+      "Automated daily crawler and pipeline runs via GitHub Actions",
+      "Source research from Wikipedia, Wikidata, books, and Wikimedia Commons",
+      "Deterministic and model-based quality control gating for published profiles",
+      "Hero video validation and replacement workflow",
+      "Supabase catalog sync and multi-language episode generation",
+      "Pedagogy extraction from teacher tutorial videos",
+      "Model fallback handling for quota limits across Gemini and OpenAI",
+      "Editorial standard enforcing source support and concrete insights"
+     ],
+     "returned": 4,
+     "offered": 4
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R44",
+     "how": "known"
+    },
+    {
+     "candidate": "R45",
+     "how": "known"
+    }
+   ],
+   "proposed": 22,
+   "confirmed": 14,
+   "refused": 8,
+   "control_failed": 0,
+   "new_lines": 4,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "visited": {
@@ -4413,7 +4771,11 @@
   "B4": "2026-12-24",
   "B9": "2026-12-24",
   "M6.2": "2026-12-24",
-  "C7.2": "2026-12-24"
+  "C7.2": "2026-12-24",
+  "W3": "2026-12-25",
+  "O3": "2026-12-25",
+  "M6.1": "2026-12-25",
+  "M.go.1": "2026-12-25"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
@@ -4491,6 +4853,13 @@
    "parts_read": 1,
    "of": 1,
    "on": "2026-12-24",
+   "by": "gemini-3.5-flash-lite"
+  },
+  "PIPELINE.md": {
+   "mark": "1d4922c5b572",
+   "parts_read": 1,
+   "of": 1,
+   "on": "2026-12-25",
    "by": "gemini-3.5-flash-lite"
   }
  },
@@ -4683,19 +5052,33 @@
    "on": "2026-12-24",
    "why": "Already covered by line A15 under the library.",
    "as": "A15"
+  },
+  "R44": {
+   "verdict": "known",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-25",
+   "why": "Latencies, room delays, and spatial delivery issues are already covered under spatial delivery and device delay.",
+   "as": "L8.8"
+  },
+  "R45": {
+   "verdict": "known",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-25",
+   "why": "V6 explicitly covers roles (who leads, who follows, for each step) making gender-neutral translation a known element under the movement category.",
+   "as": "V6"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 242,
-   "refused": 79,
-   "confirmed": 161,
+   "proposed": 264,
+   "refused": 87,
+   "confirmed": 175,
    "thrown_out_by_a_session": 14,
    "checked": 13,
    "failed_the_control": 1
   },
   "gemini-3.1-flash-lite": {
-   "checked": 240,
+   "checked": 262,
    "failed_the_control": 1,
    "proposed": 32,
    "refused": 6,

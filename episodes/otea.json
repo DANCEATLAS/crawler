@@ -1,0 +1,379 @@
+{
+ "slug": "otea",
+ "name": "Otea",
+ "pack_version": "e2",
+ "built_at": "2026-12-25T18:06:04Z",
+ "researched_at": "2026-12-25T17:10:12Z",
+ "qc_score": 9.65,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A seasoned 'Ra'atira' (troupe leader) who emphasizes both the physical power and the cultural story.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Otea",
+   "ote'a",
+   "oteea",
+   "Tahitian drum dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Otea",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Heartbeat of the Hibiscus Skirt",
+     "This is Otea. Pre-European to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (jIAx1j0w6hU)",
+     "Title card: Otea · French Polynesia · Pre-European to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Otea is among the oldest documented Tahitian dances, existing well before European contact.",
+     "In 1928, Teuira Henry described it as a 'violent and jerky' dance, primarily performed by men as a display of martial prowess.",
+     "While other traditional dances like the hura disappeared or the upa'upa evolved into the tamure, the Otea survived by adapting."
+    ],
+    "on_screen": [
+     "Map: French Polynesia · Oceania",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Historically a war dance, the Otea now serves as a celebration of Tahitian identity and a medium for storytelling.",
+     "Themes are chosen from daily life, nature, or mythology.",
+     "The dance is the centerpiece of the Heiva i Tahiti, the annual cultural festival held in July, where troupes compete for prestige.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Otea grupo - dance - 2013 Nov 3.webm (https://upload.wikimedia.org/wikipedia/commons/3/35/Otea_grupo_-_dance_-_2013_Nov_3.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers stand in several rows and execute synchronized movements to drum cues.",
+     "For women, the primary technique is the rapid shaking of the hips (fa'arapu) while keeping the upper body relatively still.",
+     "Men perform the pa'oti, a rhythmic opening and closing of the knees in a scissor motion.",
+     "Watch for Fa'arapu, Pa'oti."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (jIAx1j0w6hU)",
+     "Captions name each signature move as it appears",
+     "Formation: Multiple rows; dancers move in unison to create patterns like maps or symbols."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is performed to percussion only, with no singing or melodic instruments.",
+     "The ensemble is led by the to'ere (slit-log drum), which provides the fast, intricate patterns.",
+     "Listen for the To'ere (slit-log drum), Pahu (sharkskin drum), Fa'atete (small drum).",
+     "The pulse is 4/4 at about 140 beats a minute.",
+     "A dense, high-speed percussive texture dominated by the sharp, wooden 'clack' of the to'ere, grounded by the deep, resonant thud of the pahu."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Iaora Tahiti — Gilles Holande",
+     "Waveform or rhythm-pattern graphic: Rapid, syncopated sixteenth-note patterns on the to'ere against a steady pahu beat."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The signature costume is the 'more', a skirt made of long plant fibers.",
+     "This is paired with a belt featuring tassels that accentuate hip movements.",
+     "Women wear bras often made of coconut shells or fabric, along with elaborate headpieces (fau) and hand-held plumes."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "While the sources mention the standardization of the dance in the 20th century, specific individual choreographers from the early era are not named in the sources, though the Heiva festival is cited as the primary venue for fixing the modern form.",
+     "The dance is categorized by the gender of the performers: Otea Tane (men), Otea Vahine (women), and Otea Amui (mixed).",
+     "The Otea is a primary form of 'Ori Tahiti."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Otea is parent of Tamure: The Tamure was inspired by the pa'oti and varu steps of the Otea.",
+     "Otea is sibling of Aparima: Often performed in the same recitals, but Aparima uses singing and literal gestures."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Otea is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Witness the transformation of an ancient war dance into Tahiti's most complex percussive spectacle.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 140,
+  "meter": "4/4",
+  "rhythm_pattern": "Rapid, syncopated sixteenth-note patterns on the to'ere against a steady pahu beat.",
+  "instruments": [
+   "To'ere (slit-log drum)",
+   "Pahu (sharkskin drum)",
+   "Fa'atete (small drum)"
+  ],
+  "vocal_style": "None (percussion only)",
+  "musical_form": "Sectional, following the choreographic figures and thematic shifts.",
+  "mood": [
+   "energetic",
+   "powerful",
+   "rhythmic",
+   "intense"
+  ],
+  "sound_description": "A dense, high-speed percussive texture dominated by the sharp, wooden 'clack' of the to'ere, grounded by the deep, resonant thud of the pahu.",
+  "listen_before_composing": [
+   "Iaora Tahiti — Gilles Holande"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Otea (French Polynesia). Meter 4/4. Tempo about 140 bpm. Rhythm pattern: Rapid, syncopated sixteenth-note patterns on the to'ere against a steady pahu beat.. Instruments: To'ere (slit-log drum), Pahu (sharkskin drum), Fa'atete (small drum). Vocal style: None (percussion only). Form: Sectional, following the choreographic figures and thematic shifts.. Mood: energetic, powerful, rhythmic, intense. It should sound like this: A dense, high-speed percussive texture dominated by the sharp, wooden 'clack' of the to'ere, grounded by the deep, resonant thud of the pahu. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 98
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 140
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "jIAx1j0w6hU",
+   "checked_by_vision_model": true,
+   "title": "Otea Tahiti Ora - Moemoea 1"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The signature costume is the 'more', a skirt made of long plant fibers. This is paired with a belt featuring tassels that accentuate hip movements. Women wear bras often made of coconut shells or fabric, along with elaborate headpieces (fau) and hand-held plumes. Men may wear shorter more skirts or maro (loincloths) and carry spears or paddles. Settings range from the massive outdoor stages of the Heiva festival to resort luaus.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [
+   {
+    "title": "File:Otea grupo - dance - 2013 Nov 3.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Otea_grupo_-_dance_-_2013_Nov_3.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Ariadna Martín Vega / Wikimedia Commons / CC BY 3.0"
+   }
+  ],
+  "motifs": [
+   "The blur of the more skirt tassels",
+   "Sweat on the skin of the drummers",
+   "Geometric lines of dancers",
+   "Sharkskin drum heads"
+  ],
+  "costume_notes": "The signature costume is the 'more', a skirt made of long plant fibers. This is paired with a belt featuring tassels that accentuate hip movements. Women wear bras often made of coconut shells or fabric, along with elaborate headpieces (fau) and hand-held plumes. Men may wear shorter more skirts or maro (loincloths) and carry spears or paddles. Settings range from the massive outdoor stages of the Heiva festival to resort luaus.",
+  "setting_notes": "Historically a war dance, the Otea now serves as a celebration of Tahitian identity and a medium for storytelling. Themes are chosen from daily life, nature, or mythology. The dance is the centerpiece of the Heiva i Tahiti, the annual cultural festival held in July, where troupes compete for prestige. It is also a staple of Polynesian cultural displays for visitors.",
+  "map": {
+   "country": "French Polynesia",
+   "region": "Oceania",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4-5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "keep your upper body still at all times",
+   "push those hips"
+  ],
+  "common_mistakes": [
+   "moving upper body",
+   "moving head"
+  ],
+  "segment_order": [
+   "intro",
+   "warmup",
+   "breakdown",
+   "follow_along"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Tamau",
+    "counts": "1-8",
+    "description": "Sway hips side to side keeping upper body still."
+   },
+   {
+    "name": "Ami",
+    "counts": "1-8",
+    "description": "Circular motion with hips making a big circle."
+   },
+   {
+    "name": "Varu",
+    "counts": "1-8",
+    "description": "Figure eight hip twist movement front and back."
+   },
+   {
+    "name": "Fa'arapu",
+    "counts": "1-8",
+    "description": "Small and faster hip circles."
+   }
+  ]
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/%27ote%27a",
+  "https://www.wikidata.org/wiki/Q3357584",
+  "https://fr.wikipedia.org/wiki/Otea"
+ ],
+ "claims_verified": 5,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "a6ae371064c3e331362357b19d2da5d5b72e112ea1c2b111ec2de0ceaf4cd791",
+ "hero_checked": "pass"
+}

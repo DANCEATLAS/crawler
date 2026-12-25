@@ -255,7 +255,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -265,42 +265,58 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "in a line",
+     "second": "small line"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "no physical contact",
+     "second": "independent dancing"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "bent knee position",
+     "second": "knees slightly bent"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "claps",
+     "second": "clapping"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson",
@@ -330,11 +346,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Drums, Guitar, Bass",
+     "second": "guitar, drums, double bass"
+    }
    },
    "songs": {
     "grade": "one",
@@ -354,14 +374,14 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 2,
+   "general": 4,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 9,
+   "read": 3,
+   "not_compared": 1,
    "one": 3
   }
  },
  "more": "d/hand-jive.json",
- "updated": "2026-12-21"
+ "updated": "2026-12-25"
 }

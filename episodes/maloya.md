@@ -1,6 +1,6 @@
 # maloya — episode pack
 
-*Status: withheld-chapters · built 2026-12-24 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-25 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; two or more connections
 
@@ -109,9 +109,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 120 tutorial(s) of the ritual-sacred family studied · videos studied: 120
+Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
 Counting: count the Ternary bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side; you have to smile
+Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
 
 Sources (6): https://en.wikipedia.org/wiki/Maloya; https://www.wikidata.org/wiki/Q496929; https://fr.wikipedia.org/wiki/Maloya; https://pt.wikipedia.org/wiki/Maloya; https://de.wikipedia.org/wiki/Maloya_(Tanz); https://ich.unesco.org/en/RL/00249

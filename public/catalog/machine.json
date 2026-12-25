@@ -1,39 +1,32 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-24T19:38:28Z",
+ "generated_at": "2026-12-25T18:07:05Z",
  "last_night": {
-  "date": "2026-12-24",
-  "started": "2026-12-24T16:36:35Z",
-  "finished": "2026-12-24T19:38:26Z",
-  "minutes": 182,
-  "questions": 523,
-  "unanswered": 14,
+  "date": "2026-12-25",
+  "started": "2026-12-25T16:40:19Z",
+  "finished": "2026-12-25T18:07:03Z",
+  "minutes": 87,
+  "questions": 195,
+  "unanswered": 7,
   "stages": 20,
   "errors": [],
   "trouble": [
    "crawl: tut stop: five searches in a row broke or gave nothing; the rest wait for tomorrow",
-   "pairs: model trouble: waited_seconds 42, overloaded 3, model_gone 1, timeout_or_network 1",
-   "research: model trouble: waited_seconds 45, overloaded 14, day_quota_used_up 5, unusable_answer 3, model_gone 2, timeout_or_network 1",
-   "qc: model trouble: timeout_or_network 2, model_gone 1",
-   "hero_qc: model trouble: model_gone 2, overloaded 1, timeout_or_network 1",
-   "teaching: model trouble: waited_seconds 26, rate_limited 1",
-   "for_whom: model trouble: waited_seconds 176, rate_limited 3, model_gone 1",
-   "pedagogy: model trouble: waited_seconds 684, overloaded 17, unusable_answer 6, timeout_or_network 4, model_gone 2, no_model_available 2",
-   "footage: model trouble: overloaded 2",
-   "pictures: model trouble: overloaded 2"
+   "pairs: model trouble: timeout_or_network 1, model_gone 1, overloaded 1",
+   "research: model trouble: overloaded 17, timeout_or_network 2, model_gone 1",
+   "qc: model trouble: timeout_or_network 1, model_gone 1",
+   "teaching: model trouble: waited_seconds 41, overloaded 6, unusable_answer 1, model_gone 1",
+   "for_whom: model trouble: waited_seconds 54, timeout_or_network 1, model_gone 1",
+   "pedagogy: model trouble: key_refused 5, overloaded 3, model_gone 2, day_quota_used_up 2, no_model_available 2, timeout_or_network 1",
+   "footage: model trouble: overloaded 1",
+   "pictures: model trouble: overloaded 1",
+   "episodes: model trouble: overloaded 2, timeout_or_network 1, model_gone 1, day_quota_used_up 1"
   ]
  },
  "nights": [
   {
-   "date": "2026-12-17",
-   "minutes": 231,
-   "questions": 726,
-   "unanswered": 9,
-   "errors": 0
-  },
-  {
    "date": "2026-12-18",
-   "minutes": 216,
+   "minutes": 215,
    "questions": 552,
    "unanswered": 5,
    "errors": 0
@@ -75,22 +68,29 @@
   },
   {
    "date": "2026-12-24",
-   "minutes": 182,
-   "questions": 523,
-   "unanswered": 14,
+   "minutes": 205,
+   "questions": 651,
+   "unanswered": 16,
+   "errors": 0
+  },
+  {
+   "date": "2026-12-25",
+   "minutes": 87,
+   "questions": 195,
+   "unanswered": 7,
    "errors": 0
   }
  ],
  "counts": {
   "listed": 1890,
-  "researched": 1800,
-  "published": 1600,
-  "active_ready": 238,
-  "one_short": 199,
-  "two_short": 181,
-  "three_to_five_short": 384,
-  "story_ready_teaching_withheld": 258,
-  "lessons_studied": 1194,
+  "researched": 1815,
+  "published": 1614,
+  "active_ready": 246,
+  "one_short": 202,
+  "two_short": 179,
+  "three_to_five_short": 387,
+  "story_ready_teaching_withheld": 262,
+  "lessons_studied": 1206,
   "performances_observed": 1100
  },
  "line": [
@@ -417,31 +417,40 @@
    "active_ready": 238,
    "lessons_studied": 1194,
    "performances_observed": 1100
+  },
+  {
+   "date": "2026-12-25",
+   "listed": 1890,
+   "researched": 1815,
+   "published": 1614,
+   "active_ready": 246,
+   "lessons_studied": 1206,
+   "performances_observed": 1100
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 21.4,
-   "published": 40.0,
-   "active_ready": 6.4
+   "listed": 20.9,
+   "published": 39.7,
+   "active_ready": 6.3
   }
  },
  "blockers": [
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 709
+   "profiles": 711
   },
   {
    "key": "study_video",
    "label": "a lesson the machine studied, with timestamps",
-   "profiles": 610
+   "profiles": 608
   },
   {
    "key": "mistakes",
    "label": "what to avoid: common mistakes or safety",
-   "profiles": 399
+   "profiles": 398
   },
   {
    "key": "lesson_plan",
@@ -451,47 +460,47 @@
   {
    "key": "picture",
    "label": "a licensed picture or licensed footage",
-   "profiles": 295
+   "profiles": 298
   },
   {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 228
+   "profiles": 231
   },
   {
    "key": "signature_moves",
    "label": "two or more signature moves",
-   "profiles": 174
+   "profiles": 175
   },
   {
    "key": "posture",
    "label": "posture",
-   "profiles": 131
+   "profiles": 130
   },
   {
    "key": "arms",
    "label": "arms and hands",
-   "profiles": 125
+   "profiles": 124
   },
   {
    "key": "rhythm",
    "label": "tempo, meter or the teacher's count",
-   "profiles": 118
+   "profiles": 119
   },
   {
    "key": "story",
    "label": "origins, meaning and occasions, dress and setting — written from sources",
-   "profiles": 115
+   "profiles": 116
   },
   {
    "key": "sound",
    "label": "the instruments and what the music sounds like",
-   "profiles": 89
+   "profiles": 90
   },
   {
    "key": "formation",
    "label": "formation and use of space",
-   "profiles": 56
+   "profiles": 55
   },
   {
    "key": "status",
@@ -538,6 +547,16 @@
    ],
    "need_keys": [
     "story"
+   ]
+  },
+  {
+   "slug": "arkan",
+   "name": "Arkan",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
    ]
   },
   {
@@ -741,6 +760,16 @@
    ]
   },
   {
+   "slug": "bulgarian-folk-dance",
+   "name": "Bulgarian Folk Dance",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
+   ]
+  },
+  {
    "slug": "cachimbo",
    "name": "Cachimbo",
    "needs": [
@@ -783,16 +812,6 @@
   {
    "slug": "cakewalk",
    "name": "Cakewalk",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
-  },
-  {
-   "slug": "calypso-dance",
-   "name": "Calypso (dance)",
    "needs": [
     "the steps with their counts"
    ],
@@ -889,16 +908,6 @@
    "need_keys": [
     "footwork_counts"
    ]
-  },
-  {
-   "slug": "classical-persian-dance",
-   "name": "Classical Persian Dance",
-   "needs": [
-    "a licensed picture or licensed footage"
-   ],
-   "need_keys": [
-    "picture"
-   ]
   }
  ],
  "owner": {
@@ -913,43 +922,37 @@
    "topics": 78,
    "read": 75
   },
-  "next": [
-   "taking_turns_with_a_machine",
-   "a_figure_that_stays_with_a_person_for_months",
-   "rapport_with_a_figure_on_a_screen"
-  ],
   "papers_read": 90,
-  "lessons_studied": 459,
-  "teachers_studied": 419,
-  "findings_checked": 658,
+  "lessons_studied": 469,
+  "teachers_studied": 426,
+  "findings_checked": 659,
   "practices": 43,
   "practices_in_dna": 39
  },
  "last_crawl": {
-  "at": "2026-12-24T15:40:47Z",
+  "at": "2026-12-25T15:41:43Z",
   "hero": {
-   "to_try": 13,
-   "tried": 13,
-   "found": 9,
+   "to_try": 9,
+   "tried": 9,
+   "found": 6,
    "once_more_under_the_new_search": 0,
    "still_waiting_for_it": 0,
-   "looked_for_with_a_name_in_its_own_language": 9,
-   "found_as_a_small_film": 2,
+   "looked_for_with_a_name_in_its_own_language": 7,
+   "found_as_a_small_film": 3,
    "videos_left_out_by_reason": {
-    "its title and description do not name the dance": 79,
+    "its title and description do not name the dance": 48,
     "too short or too long": 2,
-    "a music video, a song or a film": 9,
-    "fewer than 5 likes": 3,
-    "few likes for its views": 2,
-    "few likes or no comments, and its title does not name the dance": 3
+    "a music video, a song or a film": 16,
+    "few likes for its views": 6,
+    "fewer than 5 likes": 2
    }
   },
   "lessons": {
-   "due": 69,
-   "looked_at": 20,
-   "found": 13,
-   "second_looks": 17,
-   "one_more_lesson": 1,
+   "due": 65,
+   "looked_at": 21,
+   "found": 14,
+   "second_looks": 9,
+   "one_more_lesson": 10,
    "without_a_wider_articles_names": 0
   },
   "viral": {

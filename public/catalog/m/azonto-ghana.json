@@ -5,9 +5,9 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 1,
   "one_witness": 11,
-  "missing": 18
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -148,7 +148,27 @@
    "state": "missing"
   },
   "recordings": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Lapaz Toyota",
+     "performer": "Guru NKZ",
+     "musicbrainz": "fa60b529-6bbf-4328-958b-968bf43cb948",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Azonto",
+     "performer": "R2Bees",
+     "musicbrainz": "0c99658b-1dcf-43d6-914b-9494c72546c9",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
   },
   "free_recordings": {
    "state": "missing",
@@ -210,5 +230,5 @@
   "the_tradition_is_named": "Ghana, Africa",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

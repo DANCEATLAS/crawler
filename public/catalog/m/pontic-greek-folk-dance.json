@@ -1,19 +1,19 @@
 {
  "contract": "da_music_card_v1",
- "slug": "calypso-dance",
- "name": "Calypso (dance)",
+ "slug": "pontic-greek-folk-dance",
+ "name": "Pontic Greek Folk Dance",
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 10,
-  "missing": 19
+  "one_witness": 9,
+  "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
    "state": "missing",
-   "the_catalogues_were_asked": true
+   "the_catalogues_were_asked": false
   },
   "tradition": {
    "state": "one witness",
@@ -24,14 +24,14 @@
   },
   "belongs_to": {
    "state": "one witness",
-   "value": "Trinidad and Tobago, Caribbean",
+   "value": "Greece, Eastern Mediterranean",
    "witnesses": [
     "the dance's research"
    ]
   },
   "described": {
    "state": "one witness",
-   "value": "A drive of syncopated Afro-Caribbean drumming paired with steelpan percussion or clave rhythms, punctuated by vocal chants encouraging the dancer's descent under the bar.",
+   "value": "High-pitched bowed Pontic lyra melodies driven by rhythmic, heavy bass strikes from the daouli barrel drum and piercing zurna or tulum lines in asymmetric 5/8 or 7/16 meters.",
    "witnesses": [
     "the dance's research"
    ]
@@ -39,11 +39,21 @@
  },
  "time": {
   "tempo": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "its music runs at 90-580 bpm depending on dance variant",
+   "witnesses": [
+    "the dance's research"
+   ],
+   "beats_a_minute": [
+    90,
+    90
+   ],
+   "measured": [],
+   "say_otherwise": 0
   },
   "meter": {
    "state": "one witness",
-   "value": "4/4",
+   "value": "5/8, 7/16, 9/8, 2/4, 7/8",
    "witnesses": [
     "the dance's research"
    ]
@@ -53,7 +63,7 @@
   },
   "rhythm_cell": {
    "state": "one witness",
-   "value": "Specific Afro-Caribbean drum patterns and key Caribbean clave rhythms.",
+   "value": "Asymmetric quick-slow accents driving driving step-drop patterns",
    "witnesses": [
     "the dance's research"
    ]
@@ -72,8 +82,12 @@
   "instruments": {
    "state": "one witness",
    "value": [
-    "Afro-Caribbean drums",
-    "steelpan"
+    "Pontic lyra",
+    "daouli",
+    "zurna",
+    "dankiyo",
+    "tulum",
+    "oud"
    ],
    "witnesses": [
     "the dance's research"
@@ -82,7 +96,7 @@
   },
   "voice": {
    "state": "one witness",
-   "value": "Calypso and soca call-and-response vocal chants.",
+   "value": "Call-and-response or unison verse singing, often accompanied by instrumental syncopation",
    "witnesses": [
     "the dance's research"
    ]
@@ -100,7 +114,7 @@
  "form": {
   "form": {
    "state": "one witness",
-   "value": "Strophic rhythmic song structure with drum breaks.",
+   "value": "Sectional modal melodies with accelerating tempo phases",
    "witnesses": [
     "the dance's research"
    ]
@@ -120,41 +134,16 @@
    "state": "missing"
   },
   "recordings": {
-   "state": "one witness",
-   "value": [
-    {
-     "title": "Limbo Rock",
-     "performer": "Chubby Checker",
-     "musicbrainz": "6af3013b-8c0a-400c-9bd8-25324fdb40cf",
-     "named_by": "the dance's research",
-     "the_name_stands_in_a_checked_source": false
-    }
-   ],
-   "witnesses": [
-    "MusicBrainz, where each was found"
-   ]
+   "state": "missing"
   },
   "free_recordings": {
    "state": "missing",
-   "candidates_not_read": 5
+   "candidates_not_read": 0
   }
  },
  "teaching": {
   "calls": {
-   "state": "one witness",
-   "value": [
-    {
-     "call": "bend the back",
-     "teachers": 1
-    },
-    {
-     "call": "hands out",
-     "teachers": 1
-    }
-   ],
-   "witnesses": [
-    "teachers, in filmed lessons"
-   ]
+   "state": "missing"
   },
   "own_called_instruction": {
    "state": "missing"
@@ -175,8 +164,8 @@
   }
  },
  "care": {
-  "the_tradition_is_named": "Trinidad and Tobago, Caribbean",
+  "the_tradition_is_named": "Greece, Eastern Mediterranean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-13"
+ "updated": "2026-12-25"
 }

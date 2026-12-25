@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "varsovienne",
  "name": "Varsovienne",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 10,
-  "missing": 19
+  "one_witness": 11,
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -24,14 +24,14 @@
   },
   "belongs_to": {
    "state": "one witness",
-   "value": "Poland, Europe",
+   "value": "France, Europe",
    "witnesses": [
     "the dance's research"
    ]
   },
   "described": {
    "state": "one witness",
-   "value": "A graceful, rhythmic 3/4 melody characterized by strong emphasis on the second or third beat and a distinct pause that separates musical phrases.",
+   "value": "A slow, graceful 3/4 piece combining the lilt of a mazurka with a defined pause every two to four bars. The melody features emphatic accents on alternate measures that directly cue the dancer's toe or heel point.",
    "witnesses": [
     "the dance's research"
    ]
@@ -59,7 +59,7 @@
   },
   "rhythm_cell": {
    "state": "one witness",
-   "value": "Accent on the second or third beat",
+   "value": "Three-four meter with accents on the second or third beat of alternating measures, characterized by a periodic musical pause every two to four bars.",
    "witnesses": [
     "the dance's research"
    ]
@@ -95,9 +95,8 @@
   "instruments": {
    "state": "one witness",
    "value": [
-    "Orchestral instruments",
-    "Fiddle",
-    "Accordion"
+    "Piano",
+    "Ballroom orchestra instruments"
    ],
    "witnesses": [
     "the dance's research"
@@ -105,7 +104,11 @@
    "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
   },
   "voice": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Instrumental dance form; associated vocal song titles include Jan Pierewiet, Mascando Chicote, and Turkey Rhubarb.",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "key_and_mode": {
    "state": "missing"
@@ -120,7 +123,7 @@
  "form": {
   "form": {
    "state": "one witness",
-   "value": "Two-part structure",
+   "value": "Sixteen-bar structure composed of two distinct parts of eight bars each, structured around repeating four-bar phrases.",
    "witnesses": [
     "the dance's research"
    ]
@@ -179,8 +182,8 @@
   }
  },
  "care": {
-  "the_tradition_is_named": "Poland, Europe",
+  "the_tradition_is_named": "France, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-17"
+ "updated": "2026-12-25"
 }

@@ -2,13 +2,13 @@
  "slug": "limbo-dance",
  "name": "Limbo (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-24T19:37:24Z",
+ "built_at": "2026-12-25T18:06:04Z",
  "researched_at": "2026-12-08T21:59:06Z",
  "qc_score": 9.5,
- "status": "complete",
+ "status": "withheld-chapters",
  "release_status": "not_validated",
- "sacred": false,
- "chapters_note": null,
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
  "formula": {
   "episode_1": [
    "hook",
@@ -178,19 +178,15 @@
    },
    {
     "code": "first_step",
-    "title": "Try one step",
-    "duration_s": 60,
+    "title": "A respectful note",
+    "duration_s": 30,
     "narration": [
-     "Before we go, one step. Stand facing the horizontal bar with feet planted wider than hip-width (akimbo).",
-     "Bend knees forward while leaning the torso and head directly backward with chest facing upward.",
-     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
-     "Chapter 1 takes it slowly from here."
+     "While historically performed at funeral wakes and symbolizing life overcoming death, limbo is widely practiced today as a secular public dance, folkloric display, and competitive game."
     ],
     "on_screen": [
-     "Instructor, front view, slow",
-     "Count on screen"
+     "Calm wide shot, no demonstration"
     ],
-    "music": "lesson_slow"
+    "music": "underscore"
    },
    {
     "code": "close",
@@ -206,449 +202,9 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 555
+  "runtime_s": 525
  },
- "chapters": [
-  {
-   "chapter": 1,
-   "title": "First steps",
-   "goal": "Master high-bar back clearance.",
-   "level": "Beginner",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 1 — First steps. Today: Master high-bar back clearance..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Trinidadian cultural historian and master dancer."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Torso arched deeply backward with chest facing upward toward the sky, knees bent sharply forward over feet akimbo.",
-      "Arms held extended outward or along the sides to maintain balance without touching the floor.",
-      "Hips pushed forward and up while torso arches backward into maximum thoracic and lumbar extension."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
-      "Rhythm pattern: Afro-Caribbean calypso beat or Jamaican mento clave rhythm..",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)"
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Stand facing the horizontal bar with feet planted wider than hip-width (akimbo).",
-      "Step 2: Bend knees forward while leaning the torso and head directly backward with chest facing upward.",
-      "Footwork from the sources: Small shuffling forward steps taken on the soles of feet akimbo with knees extended outward.",
-      "Drill: Practice wide stance akimbo with forward knee bend."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Shuffle feet slowly forward, advancing the hips under the bar without letting knees, hands, or back touch the floor.",
-      "Step 4: Pass chest and face completely under the bar without turning the neck to the side.",
-      "Drill: Execute chest-up backward lean leaning against a wall."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Shuffle forward under a bar at chest height."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Avoid touching the floor with hands, back, or knees; avoid twisting the head or neck to the side."
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Sit upright in a chair and practice leaning the upper back against a cushion while extending arms forward. · For children: Set up a soft pool noodle bar held by two leaders, lowering it slightly after each child takes a turn passing under."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Sit upright in a chair and practice leaning the upper back against a cushion while extending arms forward.",
-      "For children: Set up a soft pool noodle bar held by two leaders, lowering it slightly after each child takes a turn passing under."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Master high-bar back clearance..",
-      "Originally reflecting the cycle of life and death at funeral wakes, limbo transformed into Trinidad and Tobago's unofficial national game alongside steelpan and calypso.",
-      "Next: Chapter 2."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "title": "Building the dance",
-   "goal": "Clear mid-level bar height.",
-   "level": "Intermediate",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 2 — Building the dance. Today: Clear mid-level bar height..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Trinidadian cultural historian and master dancer."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Torso arched deeply backward with chest facing upward toward the sky, knees bent sharply forward over feet akimbo.",
-      "Arms held extended outward or along the sides to maintain balance without touching the floor.",
-      "Hips pushed forward and up while torso arches backward into maximum thoracic and lumbar extension."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
-      "Rhythm pattern: Afro-Caribbean calypso beat or Jamaican mento clave rhythm..",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)"
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Return torso to an upright standing position once clear of the bar.",
-      "Drill: Lower bar to waist height while sustaining backward arch."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Limbo Arch: Bending knees forward and leaning the chest fully backward to clear a horizontal pole.",
-      "Drill: Maintain rhythm while shuffling feet under low clearance."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Avoid touching the floor with hands, back, or knees; avoid twisting the head or neck to the side."
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Sit upright in a chair and practice leaning the upper back against a cushion while extending arms forward. · For children: Set up a soft pool noodle bar held by two leaders, lowering it slightly after each child takes a turn passing under."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Sit upright in a chair and practice leaning the upper back against a cushion while extending arms forward.",
-      "For children: Set up a soft pool noodle bar held by two leaders, lowering it slightly after each child takes a turn passing under."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
-      "Full tempo, the whole sequence, twice. Formation: Single-file approach along a linear path passing directly beneath a horizontal bar."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Clear mid-level bar height..",
-      "Julia Edwards ('First Lady of Limbo') introduced fire bars and human-limb obstacles while touring globally in the 1950s and 1960s.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "Clear low-clearance bar under 18 inches.",
-   "level": "Advanced",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: Clear low-clearance bar under 18 inches..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Trinidadian cultural historian and master dancer."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Torso arched deeply backward with chest facing upward toward the sky, knees bent sharply forward over feet akimbo.",
-      "Arms held extended outward or along the sides to maintain balance without touching the floor.",
-      "Hips pushed forward and up while torso arches backward into maximum thoracic and lumbar extension."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
-      "Rhythm pattern: Afro-Caribbean calypso beat or Jamaican mento clave rhythm..",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)"
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Pass chest and face completely under the bar without turning the neck to the side.",
-      "Step 2: Return torso to an upright standing position once clear of the bar.",
-      "Drill: Deep quadriceps drop with spine parallel to ground."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Limbo Arch: Bending knees forward and leaning the chest fully backward to clear a horizontal pole.",
-      "Drill: Controlled low shuffle without touching hands or knees to ground."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Avoid touching the floor with hands, back, or knees; avoid twisting the head or neck to the side."
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Sit upright in a chair and practice leaning the upper back against a cushion while extending arms forward. · For children: Set up a soft pool noodle bar held by two leaders, lowering it slightly after each child takes a turn passing under."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Sit upright in a chair and practice leaning the upper back against a cushion while extending arms forward.",
-      "For children: Set up a soft pool noodle bar held by two leaders, lowering it slightly after each child takes a turn passing under."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
-      "Full tempo, the whole sequence, twice. Formation: Single-file approach along a linear path passing directly beneath a horizontal bar."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Clear low-clearance bar under 18 inches..",
-      "Originating from traditional West African movement roots such as the legba or legua game, limbo developed in 19th-century Tobago wakes, transitioned through 1940s Trinidadian revivals, and expanded into global popular culture and resort recreation.",
-      "You know the dance. Go and dance it with people."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  }
- ],
+ "chapters": [],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -794,8 +350,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "508 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 508,
+  "source": "523 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 523,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -811,11 +367,11 @@
    "5-6-7-8",
    "un dos tres",
    "remate",
+   "1 2 3",
    "right left right",
    "hop back",
    "un dos",
-   "let's go",
-   "putar"
+   "one two three four"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -842,6 +398,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f64ed4851c787e282ba442bb57c7f950cfd2e6958c4c74e370f32d9622217263",
+ "input_fingerprint": "56bcee8a612648d594ad70a96a520b3fe0dcb70ed334fa7f3ea94d11275490bc",
  "hero_checked": "pass"
 }

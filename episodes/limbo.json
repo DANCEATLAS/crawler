@@ -1,0 +1,406 @@
+{
+ "slug": "limbo",
+ "name": "Limbo",
+ "pack_version": "e2",
+ "built_at": "2026-12-25T18:06:04Z",
+ "researched_at": "2026-12-25T16:58:48Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced Trinidadian dance culturalist demonstrating posture alignment and rhythmic clearance techniques.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Limbo",
+   "fire limbo",
+   "limbo competition",
+   "limbo game"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Limbo",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "How Low Can You Go? The Story of Limbo",
+     "This is Limbo. Mid-to-late 1800s; popularized 1950s."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (pkROlqVj1HM)",
+     "Title card: Limbo · Trinidad and Tobago · Mid-to-late 1800s; popularized 1950s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Limbo originated on the island of Tobago in Trinidad and Tobago, dating back to the mid-to-late 1800s.",
+     "It was initially practiced at wakes and traditionally danced one week after a funeral.",
+     "Scholars such as Dr. Alan Rice suggest a connection to enslaved Africans on slave ships who bonded by dancing in tight deck spaces, reflecting the limited room and the spirit to overcome it."
+    ],
+    "on_screen": [
+     "Map: Trinidad and Tobago · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a funerary ritual reflecting the cycle of life and triumph over death, limbo symbolized emerging from darkness into life as dancers passed under a bar raised from low to high.",
+     "In theatrical and modern contexts, this order was reversed, lowering the bar to increase competitive difficulty.",
+     "It remains a key cultural symbol featured at Trinidad and Tobago's Prime Minister's Best Village Competition and Carnival season, as well as a social icebreaker game globally.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Contestants line up in single file and approach a horizontal bar held by two vertical supports.",
+     "The dancer moves forward while leaning their trunk backward toward the ground, knees bent forward and balancing on feet akimbo.",
+     "Dancers must pass under the bar without turning their head or neck to the side.",
+     "Watch for Fire Limbo, Human Bar Pass."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (pkROlqVj1HM)",
+     "Captions name each signature move as it appears",
+     "Formation: Single-file queue approaching a horizontal bar supported by two vertical uprights."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Limbo is performed to Afro-Caribbean drum patterns, calypso, and soca.",
+     "In 1950s Jamaica, limbo songs were frequently built upon clave rhythms and recorded by mento artists like Lord Tickler and Denzil Laing & the Wrigglers.",
+     "Listen for the drums, steelpan.",
+     "Percussive Afro-Caribbean drumming anchored by steady calypso, soca, or mento rhythms, often punctuated by vocal chants."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Limbo Break — Calypsonian Brigo (Samuel Abrahams); Limbo — Lord Tickler and Calypsonians; Limbo — Denzil Laing & the Wrigglers",
+     "Waveform or rhythm-pattern graphic: Afro-Caribbean drum patterns; clave rhythm in 1950s Jamaican mento variants."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Stage performances introduced by Julia Edwards featured theatrical elements such as horizontal bars engulfed in fire and human bars created by fellow troupe members' limbs.",
+     "Historically performed outdoors or in community spaces during wakes, modern settings include theatrical venues like Trinidad's Queen's Hall, regional cultural stages during Carnival, tourist resorts, and roller-skating rinks."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Julia Edwards, known as the 'First Lady of Limbo', popularized the dance globally with her troupe, appearing in the 1957 film Fire Down Below and touring internationally.",
+     "Edric Connor is credited with reviving the game in 1944.",
+     "While originating in Trinidad and Tobago, limbo spread across the Caribbean tourist circuit to Barbados and Jamaica in the 1950s.",
+     "Limbo is linked to West African game and movement traditions, specifically proposed antecedents such as the legba or legua game."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Limbo is shares music of calypso: Calypso music frequently accompanies limbo performances in Trinidad and Tobago.",
+     "Limbo is shares music of soca: Soca tracks like Brigo's 'Limbo Break' provide modern rhythmic backing.",
+     "Limbo is shares music of mento: 1950s Jamaican mento recordings frequently featured limbo-specific tracks using clave rhythms."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Limbo is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a 19th-century Tobagonian wake ritual transformed into an iconic Caribbean dance and global test of flexibility.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Afro-Caribbean drum patterns; clave rhythm in 1950s Jamaican mento variants.",
+  "instruments": [
+   "drums",
+   "steelpan"
+  ],
+  "vocal_style": "Calypsonian call-and-response chants and soca vocals.",
+  "musical_form": "Continuous drum driven or verse-chorus calypso/soca arrangement.",
+  "mood": [
+   "festive",
+   "rhythmic",
+   "energetic",
+   "competitive"
+  ],
+  "sound_description": "Percussive Afro-Caribbean drumming anchored by steady calypso, soca, or mento rhythms, often punctuated by vocal chants.",
+  "listen_before_composing": [
+   "Limbo Break — Calypsonian Brigo (Samuel Abrahams)",
+   "Limbo — Lord Tickler and Calypsonians",
+   "Limbo — Denzil Laing & the Wrigglers",
+   "Limbo Rock — Chubby Checker",
+   "Limbo Rock — Chubby Checker (1962)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Limbo (Trinidad and Tobago). Rhythm pattern: Afro-Caribbean drum patterns; clave rhythm in 1950s Jamaican mento variants.. Instruments: drums, steelpan. Vocal style: Calypsonian call-and-response chants and soca vocals.. Form: Continuous drum driven or verse-chorus calypso/soca arrangement.. Mood: festive, rhythmic, energetic, competitive. It should sound like this: Percussive Afro-Caribbean drumming anchored by steady calypso, soca, or mento rhythms, often punctuated by vocal chants. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "pkROlqVj1HM",
+   "checked_by_vision_model": true,
+   "title": "North west Laventille dance group ,Limbo we thing"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Stage performances introduced by Julia Edwards featured theatrical elements such as horizontal bars engulfed in fire and human bars created by fellow troupe members' limbs. Historically performed outdoors or in community spaces during wakes, modern settings include theatrical venues like Trinidad's Queen's Hall, regional cultural stages during Carnival, tourist resorts, and roller-skating rinks.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ALimbo2.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AFolk_Music_%26_Limbo_Dance_C_IMG_2636.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AStreet_limbo_3.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Limbo2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Limbo2.JPG/1280px-Limbo2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Mariegriffiths at English Wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALimbo2.JPG",
+    "description": "Limbo Dancer attempting a lowered pole."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Folk_Music_%26_Limbo_Dance_C_IMG_2636.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Folk_Music_%26_Limbo_Dance_C_IMG_2636.JPG/1280px-Folk_Music_%26_Limbo_Dance_C_IMG_2636.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Anneli Salo / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFolk_Music_%26_Limbo_Dance_C_IMG_2636.JPG",
+    "description": "Folk Music and Limbo Dance Performance at The Cityhall of Port of Spain in Trinidad"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Street_limbo_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Street_limbo_3.jpg/1280px-Street_limbo_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Endlisnis / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AStreet_limbo_3.jpg",
+    "description": "Street limbo 3"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Fairfax_County_School_sports_-_31.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Fairfax_County_School_sports_-_31.JPG/1280px-Fairfax_County_School_sports_-_31.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Jarek Tuszyński / Wikimedia Commons / CC BY 4.0",
+    "license": "CC BY 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFairfax_County_School_sports_-_31.JPG",
+    "description": "Day of sports and games at elementary school in Fairfax County, Virginia."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "A flaming horizontal bar held by troupe members.",
+   "Dancers leaning backward with chests to the sky clearing low clearance gaps.",
+   "Afro-Caribbean drummers providing percussive beats."
+  ],
+  "costume_notes": "Stage performances introduced by Julia Edwards featured theatrical elements such as horizontal bars engulfed in fire and human bars created by fellow troupe members' limbs. Historically performed outdoors or in community spaces during wakes, modern settings include theatrical venues like Trinidad's Queen's Hall, regional cultural stages during Carnival, tourist resorts, and roller-skating rinks.",
+  "setting_notes": "Originally a funerary ritual reflecting the cycle of life and triumph over death, limbo symbolized emerging from darkness into life as dancers passed under a bar raised from low to high. In theatrical and modern contexts, this order was reversed, lowering the bar to increase competitive difficulty. It remains a key cultural symbol featured at Trinidad and Tobago's Prime Minister's Best Village Competition and Carnival season, as well as a social icebreaker game globally.",
+  "map": {
+   "country": "Trinidad and Tobago",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "523 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 523,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "remate",
+   "1 2 3",
+   "right left right",
+   "hop back",
+   "un dos",
+   "one two three four"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Limbo_(dance)",
+  "https://www.wikidata.org/wiki/Q1756379",
+  "https://es.wikipedia.org/wiki/Limbo_(juego)",
+  "https://fr.wikipedia.org/wiki/Limbo_(danse)",
+  "https://de.wikipedia.org/wiki/Limbo_(Tanz)",
+  "https://it.wikipedia.org/wiki/Limbo_(ballo)"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "cbdaae55c349c16e92e9d3f4c2d2ef4778e30db5d4837629e71b278f28019a43",
+ "hero_checked": "pass"
+}

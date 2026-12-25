@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 2,
   "one_witness": 8,
-  "missing": 21
+  "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Quadrille",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -118,7 +122,94 @@
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Debut-Quadrille",
+     "by": null,
+     "year": null,
+     "wikidata": "Q5248654",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Fledermaus-Quadrille, Op.363",
+     "by": null,
+     "year": null,
+     "wikidata": "Q3746557",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Künstler-Quadrille",
+     "by": null,
+     "year": null,
+     "wikidata": "Q64666693",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Lieder-Quadrille",
+     "by": null,
+     "year": null,
+     "wikidata": "Q64732259",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Orpheus-Quadrille",
+     "by": null,
+     "year": null,
+     "wikidata": "Q64710959",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Schützen-Quadrille",
+     "by": null,
+     "year": null,
+     "wikidata": "Q64768313",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Zigeunerin-Quadrille",
+     "by": null,
+     "year": null,
+     "wikidata": "Q64605234",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "L'Africaine Quadrille",
+     "by": null,
+     "year": "1865",
+     "wikidata": "Q64706599",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Neue Melodien-Quadrille",
+     "by": null,
+     "year": null,
+     "wikidata": "Q64732228",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
    "state": "missing"
@@ -160,5 +251,5 @@
   "the_tradition_is_named": "Guadeloupe, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

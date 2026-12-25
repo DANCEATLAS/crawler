@@ -1,0 +1,120 @@
+{
+ "slug": "mexican-cumbia",
+ "version": 4,
+ "fingerprint": "3954cc9eda3be69d",
+ "asked_at": "2026-12-25T18:24:17Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Mexican_cumbia",
+   "kind": "encyclopedia",
+   "chars": 8581
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Cumbia_mexicana",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Cumbia_mexicaine",
+   "kind": "encyclopedia",
+   "chars": 1920
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Luis Carlos Meyer emigrated to Mexico in the mid-1940s and collaborated with Rafael de Paz.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mexican_cumbia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Meyer and Rafael de Paz recorded early landmark songs including El gallo tuerto.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mexican_cumbia",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Cumbia_mexicana",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Entre sus primeros éxitos destacan el porro \"El gallo tuerto\", acompañado por la orquesta de Rafael de Paz"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Mexican cumbia incorporated Cuban wind instruments like trumpets into its orchestral sound.",
+   "stands_on": "https://es.wikipedia.org/wiki/Cumbia_mexicana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Carmen Rivero integrated timbales, güiro, and trumpet arrangements in the early 1960s.",
+   "stands_on": "https://es.wikipedia.org/wiki/Cumbia_mexicana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Cumbia norteña traditionally features accordion and slower tempos than original Colombian cumbia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mexican_cumbia",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Rigo Tovar blended cumbia with rock using electric guitars, synthesizers, and electric drums.",
+   "stands_on": "https://es.wikipedia.org/wiki/Cumbia_mexicana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Mexican cumbia remains an active part of national musical and cultural identity.",
+   "stands_on": "https://es.wikipedia.org/wiki/Cumbia_mexicana",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 5,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 1,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Cumbia_mexicana",
+   "quote": "Cuando el colombiano Luis Carlos Meyer migró a México, a mediados de la década de 1940, predominaban ritmos cubanos como el mambo, la rumba y el guaguancó, que alcanzaban gran difusión gracias al cine mexicano de la época.",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Cumbia_mexicaine",
+   "quote": "Lorsque le Colombien Luis Carlos Meyer émigre au Mexique au milieu des années 1940 et jusqu'à la fin des années 1950, les rythmes cubains comme le mambo, la rumba, le guaguancó entre autres qui ont obtenu le succès et la diffusion grâce au ",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

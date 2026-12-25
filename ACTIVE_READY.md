@@ -1,8 +1,8 @@
 # Active-ready — the starting line
 
-_Measured 2026-12-24 by `pipeline/readiness.py` (standard AR-2); no model calls. The goal: many thousands._
+_Measured 2026-12-25 by `pipeline/readiness.py` (standard AR-2); no model calls. The goal: many thousands._
 
-## 238 profiles are active-ready
+## 246 profiles are active-ready
 
 Active-ready means the machine has gathered and source-checked everything an AI teaching service needs to write the lesson for that dance. It is not human-reviewed, rights-cleared or platform-tested: that comes after this line (ACTIVE_PROFILE_STANDARD.md).
 
@@ -13,36 +13,36 @@ Since 30 November 2026 a studied video is read against what the dance is (`pipel
 | Step | Profiles |
 |---|---:|
 | In the atlas | 1,890 |
-| Researched from sources (in the atlas) | 1,800 |
-| Published (passed every gate) | 1,600 |
-| **Active-ready** | **238** |
-| One item short | 199 |
-| Two items short | 181 |
-| Three to five short | 384 |
-| Story-ready, teaching withheld (sacred or restricted) | 258 |
+| Researched from sources (in the atlas) | 1,815 |
+| Published (passed every gate) | 1,614 |
+| **Active-ready** | **246** |
+| One item short | 202 |
+| Two items short | 179 |
+| Three to five short | 387 |
+| Story-ready, teaching withheld (sacred or restricted) | 262 |
 
-Video studied so far: 1,194 lessons, 1,100 performances.
+Video studied so far: 1,206 lessons, 1,100 performances.
 
-Pace over the last two weeks: +45 active-ready a week.
-Pace over the last two weeks: +280 published a week.
+Pace over the last two weeks: +44 active-ready a week.
+Pace over the last two weeks: +278 published a week.
 
 ## What holds profiles back most
 
 | Missing item | Profiles |
 |---|---:|
-| the steps with their counts | 709 |
-| a lesson the machine studied, with timestamps | 610 |
-| what to avoid: common mistakes or safety | 399 |
+| the steps with their counts | 711 |
+| a lesson the machine studied, with timestamps | 608 |
+| what to avoid: common mistakes or safety | 398 |
 | ordered basic steps or a lesson ladder | 315 |
-| a licensed picture or licensed footage | 295 |
-| a hero video that passed the vision check | 228 |
-| two or more signature moves | 174 |
-| posture | 131 |
-| arms and hands | 125 |
-| tempo, meter or the teacher's count | 118 |
-| origins, meaning and occasions, dress and setting — written from sources | 115 |
-| the instruments and what the music sounds like | 89 |
-| formation and use of space | 56 |
+| a licensed picture or licensed footage | 298 |
+| a hero video that passed the vision check | 231 |
+| two or more signature moves | 175 |
+| posture | 130 |
+| arms and hands | 124 |
+| tempo, meter or the teacher's count | 119 |
+| origins, meaning and occasions, dress and setting — written from sources | 116 |
+| the instruments and what the music sounds like | 90 |
+| formation and use of space | 55 |
 | known to be living, revived or historical | 2 |
 
 ## Closest to the line
@@ -51,6 +51,7 @@ Pace over the last two weeks: +280 published a week.
 - **Agbadza** — needs: the steps with their counts
 - **Alegrías** — needs: the steps with their counts
 - **Allemande** — needs: origins, meaning and occasions, dress and setting — written from sources
+- **Arkan** — needs: the steps with their counts
 - **Attan** — needs: a hero video that passed the vision check
 - **Azonto** — needs: a hero video that passed the vision check
 - **Baladi** — needs: a hero video that passed the vision check
@@ -71,12 +72,12 @@ Pace over the last two weeks: +280 published a week.
 - **Bossa Nova** — needs: a hero video that passed the vision check
 - **Branle** — needs: a hero video that passed the vision check
 - **Brazilian Zouk** — needs: a licensed picture or licensed footage
+- **Bulgarian Folk Dance** — needs: the steps with their counts
 - **Cachimbo** — needs: a licensed picture or licensed footage
 - **Cachucha** — needs: what to avoid: common mistakes or safety
 - **Cajun music** — needs: the steps with their counts
 - **Cajun Waltz** — needs: a lesson the machine studied, with timestamps
 - **Cakewalk** — needs: the steps with their counts
-- **Calypso (dance)** — needs: the steps with their counts
 - **Candombe** — needs: a lesson the machine studied, with timestamps
 - **Carimbó** — needs: what to avoid: common mistakes or safety
 - **Cariñosa** — needs: what to avoid: common mistakes or safety
@@ -86,7 +87,6 @@ Pace over the last two weeks: +280 published a week.
 - **Cheraw (Bamboo dance)** — needs: the steps with their counts
 - **Cinta Sayang** — needs: a licensed picture or licensed footage
 - **Classical Ballet** — needs: the steps with their counts
-- **Classical Persian Dance** — needs: a licensed picture or licensed footage
 
 ## The fifteen items
 

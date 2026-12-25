@@ -1,28 +1,28 @@
 {
  "contract": "da_redteam_v1",
  "what_this_is": "The red team's nightly hunt for what nobody has named. Each night one chair (someone who would see what we do not) is seated before one part of the vision, shown what the library holds there and the gaps already known, and asked by two different free models what is missing. What a chair names is a candidate: it is not believed until a working session confirms it with a figure and enters it in the register (VULNERABILITIES.md). Nothing here reaches a learner.",
- "nights": 13,
+ "nights": 14,
  "tonight": {
   "sat": true,
-  "chair": "glasses_engineer",
-  "who": "an engineer who builds display glasses: what the sensors see, the field of view, the battery, the delay",
-  "part": "mentor",
+  "chair": "motion_engineer",
+  "who": "an engineer who makes a figure move from words and music",
+  "part": "music",
   "models": [
    "gemini-3.5-flash-lite",
    "gemini-3.1-flash-lite"
   ],
-  "named": 6,
-  "new": 6,
+  "named": 4,
+  "new": 4,
   "named_again": 0,
   "said_again_what_is_known": 0
  },
  "next": {
-  "chair": "motion_engineer",
-  "part": "music"
+  "chair": "voice_agent_engineer",
+  "part": "worlds"
  },
  "candidates": {
-  "named_so_far": 70,
-  "waiting_for_a_judgement": 37,
+  "named_so_far": 74,
+  "waiting_for_a_judgement": 41,
   "confirmed": 13,
   "already_known": 17,
   "dismissed": 3,
@@ -510,6 +510,45 @@
    "models": [
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "id": "R71",
+   "what": "The audio phase offset between the mentor's synthetic counting beat and the transient peaks of real acoustic percussion instruments.",
+   "why": "A learner trying to step on the beat will experience an unresolvable conflict between audio and visual cues, causing chronic mistiming.",
+   "fill": "A digital signal processing alignment script measuring onset detector variance against human dance stomps.",
+   "count": "0 of 1175 dances",
+   "chairs": [
+    "motion_engineer"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  {
+   "id": "R72",
+   "what": "The phase-shift between musical downbeat and the physical initiation of a movement in different cultural styles.",
+   "why": "If the mentor forces Western 'on the beat' timing, many world dances will feel robotic and incorrect to native practitioners.",
+   "fill": "Audio-kinesthetic synchronization studies for non-Western rhythm structures.",
+   "count": "1175 dance styles.",
+   "chairs": [
+    "motion_engineer"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R73",
+   "what": "The mapping of musical dynamics (crescendo/decrescendo) to corresponding dance intensity or movement volume.",
+   "why": "A dancer who moves with constant force regardless of music dynamics fails the aesthetic and emotional intent of the dance.",
+   "fill": "Volume and intensity modulation rules per dance style.",
+   "count": "1175 dance styles.",
+   "chairs": [
+    "motion_engineer"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "the_team_measures_itself": {
@@ -630,33 +669,36 @@
     "waiting": 6,
     "sat": 1,
     "to_replace": false
+   },
+   "motion_engineer": {
+    "named": 4,
+    "confirmed": 0,
+    "already_known": 0,
+    "dismissed": 0,
+    "waiting": 4,
+    "sat": 1,
+    "to_replace": false
    }
   },
   "models": {
    "gemini-3.5-flash-lite": {
-    "named": 28,
+    "named": 29,
     "confirmed": 4,
     "already_known": 6,
     "dismissed": 2,
-    "waiting": 16
+    "waiting": 17
    },
    "gemini-3.1-flash-lite": {
-    "named": 42,
+    "named": 45,
     "confirmed": 9,
     "already_known": 11,
     "dismissed": 1,
-    "waiting": 21
+    "waiting": 24
    }
   },
   "chairs_to_replace": []
  },
  "chairs_named_as_missing": [
-  {
-   "by": "blind_learner",
-   "model": "gemini-3.5-flash-lite",
-   "on": "2026-12-18",
-   "who": "An instructor of partner dances focusing on tactile connection and weight-sharing."
-  },
   {
    "by": "blind_learner",
    "model": "gemini-3.1-flash-lite",
@@ -722,6 +764,12 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-24",
    "who": "An ergonomist specializing in wearable weight distribution and long-term sensory immersion."
+  },
+  {
+   "by": "motion_engineer",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-25",
+   "who": "A choreomusicologist who specializes in the intersection of indigenous rhythm notation and movement physics."
   }
  ],
  "said_to_be_wrong": [
@@ -750,5 +798,5 @@
    "says": "I6. The glasses cannot see the dancer. (Glasses with outward-facing depth sensors already see the user's lower body and feet through wide-angle stereo IR lenses.)"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

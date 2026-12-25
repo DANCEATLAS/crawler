@@ -52,6 +52,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-24"
+  },
+  {
+   "start": 1200,
+   "end": 1800,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 3,
+   "outside_the_stretch": 0,
+   "limits": "This stretch shows a continuous cardio and strength dance routine designed for pregnant women.",
+   "made_for": "pregnant women",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "said to anyone",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-25"
   }
  ],
  "moves": [
@@ -87,10 +108,43 @@
    "reader": "gemini-3.1-flash-lite",
    "checker": "gemini-3.5-flash-lite",
    "stretch": 600
+  },
+  {
+   "t": "24:56",
+   "who": "",
+   "kind": "pace_and_rest",
+   "says": "The teacher tells the learners to take a rest and drink some water.",
+   "cue": "Otro descansito, tomen agua",
+   "case": "These learners are pregnant.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "27:33",
+   "who": "",
+   "kind": "their_choice",
+   "says": "The teacher gives learners the choice to use very light dumbbells or do the exercise without any dumbbells.",
+   "cue": "pueden ser muy livianitas, si no, pueden hacerlo sin mancuernas",
+   "case": "These learners are pregnant.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "29:50",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher praises the learners for putting in effort and taking time to move during their pregnancy.",
+   "cue": "un aplauso enorme para ustedes en la casita por ese esfuerzo",
+   "case": "These learners are pregnant.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
   }
  ],
  "tries": {},
- "read_to": 1200,
+ "read_to": 1800,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "pregnant women"

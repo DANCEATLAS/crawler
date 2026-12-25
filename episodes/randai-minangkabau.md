@@ -1,6 +1,6 @@
 # Randai — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; notable figures
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Form a circle facing inward toward the center.
 NARRATION: Execute the galombang: a rhythmic, low-center-of-gravity walk following the circle's perimeter.
-NARRATION: Count it: 1-2-3-4.
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: 1-2-3.
 NARRATION: Rhythm pattern: Alternating percussive trouser slaps and melodic gong-chime cycles..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,7 +123,7 @@ NARRATION: Drill: Stand in a wide squat with galembong trousers.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform silat-based strikes and blocks in synchronization with the group.
@@ -131,7 +131,7 @@ NARRATION: Step 4: Slap the sides of the wide-legged trousers to create a percus
 NARRATION: Drill: Practice the rhythmic slap on the outer thigh to produce a sharp sound.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -144,15 +144,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid standing too upright; the power and rhythm come from the grounded silat stance.
-NARRATION: Teachers of this dance warn against: stepping out of alignment in the circular formation
-NARRATION: Teachers of this dance warn against: incorrect posture during low silat stances
+NARRATION: Teachers of this dance warn against: striking too high on the galembong which reduces sound volume
+NARRATION: Teachers of this dance warn against: bending the body or spine incorrectly instead of keeping it flat
+NARRATION: Teachers of this dance warn against: bending the raised leg incorrectly instead of keeping it sideways and flat
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the rhythmic hand-slapping and arm gestures of the silat blocks while seated in a circle. · For children: A 'follow the leader' game where children mimic the martial poses and trouser slaps in a circle.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic hand-slapping and arm gestures of the silat blocks while seated in a circle. · For children: A 'follow the leader' game where children mimic the martial poses and trouser slaps in a circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -183,7 +184,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: 1-2-3.
 NARRATION: Rhythm pattern: Alternating percussive trouser slaps and melodic gong-chime cycles..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -197,7 +198,7 @@ NARRATION: Drill: Maintain a low silat stance while walking in a circle.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Galombang: The circular movement sequence based on silat that transitions between story scenes.
@@ -205,7 +206,7 @@ NARRATION: Drill: Integrate hand blocks and strikes into the walking pattern.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -218,15 +219,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid standing too upright; the power and rhythm come from the grounded silat stance.
-NARRATION: Teachers of this dance warn against: stepping out of alignment in the circular formation
-NARRATION: Teachers of this dance warn against: incorrect posture during low silat stances
+NARRATION: Teachers of this dance warn against: striking too high on the galembong which reduces sound volume
+NARRATION: Teachers of this dance warn against: bending the body or spine incorrectly instead of keeping it flat
+NARRATION: Teachers of this dance warn against: bending the raised leg incorrectly instead of keeping it sideways and flat
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the rhythmic hand-slapping and arm gestures of the silat blocks while seated in a circle. · For children: A 'follow the leader' game where children mimic the martial poses and trouser slaps in a circle.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic hand-slapping and arm gestures of the silat blocks while seated in a circle. · For children: A 'follow the leader' game where children mimic the martial poses and trouser slaps in a circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Theater-in-the-round; performers move in a continuous circle.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -256,7 +258,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: 1-2-3.
 NARRATION: Rhythm pattern: Alternating percussive trouser slaps and melodic gong-chime cycles..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -271,7 +273,7 @@ NARRATION: Drill: Practice transitioning from the active galombang to a stationa
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Galombang: The circular movement sequence based on silat that transitions between story scenes.
@@ -279,7 +281,7 @@ NARRATION: Drill: Coordinate the group stop with a vocal cue from the singer.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -292,15 +294,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid standing too upright; the power and rhythm come from the grounded silat stance.
-NARRATION: Teachers of this dance warn against: stepping out of alignment in the circular formation
-NARRATION: Teachers of this dance warn against: incorrect posture during low silat stances
+NARRATION: Teachers of this dance warn against: striking too high on the galembong which reduces sound volume
+NARRATION: Teachers of this dance warn against: bending the body or spine incorrectly instead of keeping it flat
+NARRATION: Teachers of this dance warn against: bending the raised leg incorrectly instead of keeping it sideways and flat
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the rhythmic hand-slapping and arm gestures of the silat blocks while seated in a circle. · For children: A 'follow the leader' game where children mimic the martial poses and trouser slaps in a circle.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic hand-slapping and arm gestures of the silat blocks while seated in a circle. · For children: A 'follow the leader' game where children mimic the martial poses and trouser slaps in a circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Theater-in-the-round; performers move in a continuous circle.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -337,10 +340,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Counting: 1-2-3
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: ikuti saya; posisinya adalah; gerak gelek; jalan; belakang; tepuk; bawah
-Common mistakes the studied teachers name: stepping out of alignment in the circular formation; incorrect posture during low silat stances
+Cues: ikuti saya; posisinya adalah; gerak gelek; 1-2-3; hop; jalan; belakang; tepuk; bawah
+Common mistakes the studied teachers name: striking too high on the galembong which reduces sound volume; bending the body or spine incorrectly instead of keeping it flat; bending the raised leg incorrectly instead of keeping it sideways and flat; stepping out of alignment in the circular formation; incorrect posture during low silat stances
 
 Sources (3): https://en.wikipedia.org/wiki/Randai; https://www.wikidata.org/wiki/Q2737124; https://fr.wikipedia.org/wiki/Randai

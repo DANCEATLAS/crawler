@@ -135,6 +135,16 @@
     ]
    },
    {
+    "slug": "syrtos",
+    "name": "Syrtos",
+    "ready": false,
+    "why": [
+     "listed as related on Hora's page",
+     "same region",
+     "same family of dances"
+    ]
+   },
+   {
     "slug": "tresenica",
     "name": "Tresenica",
     "ready": false,
@@ -151,15 +161,6 @@
     "why": [
      "listed as related on Hora's page",
      "same family of dances"
-    ]
-   },
-   {
-    "slug": "hora-israeli",
-    "name": "Hora (Israeli folk dance)",
-    "ready": false,
-    "why": [
-     "same family of dances",
-     "shared instruments: accordion, cymbalom, double bas, pan pipe"
     ]
    }
   ]
@@ -199,7 +200,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -209,11 +210,15 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "traditional regional folk attire",
+     "second": "Traditional folk costumes"
+    }
    },
    "formation": {
     "grade": "not_compared",
@@ -223,33 +228,49 @@
     ]
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "hand or shoulder holds",
+     "second": "hold hands"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright posture",
+     "second": "Upright torso, erect posture"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "shoulder level",
+     "second": "shoulder height"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "step behind close",
+     "second": "steps crossed behind"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -274,14 +295,18 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "cymbalom, accordion, violin",
+     "second": "violin, accordion, flute, cymbalom"
+    }
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -293,14 +318,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 2,
+   "general": 4,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 10,
+   "read": 2,
+   "not_compared": 2,
    "one": 2
   }
  },
  "more": "d/hora-romania.json",
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

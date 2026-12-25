@@ -1,0 +1,117 @@
+{
+ "slug": "macarena-dance",
+ "version": 4,
+ "fingerprint": "adf20f1f031acc27",
+ "asked_at": "2026-12-25T18:21:44Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Macarena",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Macarena_(canción)",
+   "kind": "encyclopedia",
+   "chars": 5895
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Macarena_(chanson_de_Los_del_Río)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Macarena_(canção)",
+   "kind": "encyclopedia",
+   "chars": 6692
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Macarena_(Lied)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The song is written in the key of A♭ Mixolydian, moves at a tempo of 103 beats per minute, and follows the repeated chord progression A♭5–G♭5 throughout.",
+   "stands_on": "https://en.wikipedia.org/wiki/Macarena",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Bayside Boys mix enjoyed a significant resurgence when it reached No. 1 on the Billboard Hot 100 for 14 weeks between August and November 1996.",
+   "stands_on": "https://en.wikipedia.org/wiki/Macarena",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Macarena_(chanson_de_Los_del_Río)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Dès lors, aux États-Unis, et dans le monde entier, le single devient un succès planétaire dès le 3 août 1996, atteignant le Top 100 Billboard pendant une soixantaine de semaines consécutives."
+    }
+   ]
+  },
+  {
+   "text": "When filming the music video for the Bayside Boys Remix, Mia Frye choreographed a greatly simplified version of the Macarena dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Macarena",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Mia Frye and director Vincent Calvet drew inspiration from Mexican club video footage showing crowds dancing the original Macarena.",
+   "stands_on": "https://en.wikipedia.org/wiki/Macarena",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music video features ten women singing and dancing alongside Los del Río against a white background.",
+   "stands_on": "https://en.wikipedia.org/wiki/Macarena",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1994, Majo & Co performed a televised version of the song in Chile and Argentina featuring choreography elements.",
+   "stands_on": "https://es.wikipedia.org/wiki/Macarena_(canción)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The song's dance routine remains a popular novelty hit.",
+   "stands_on": "https://en.wikipedia.org/wiki/Macarena",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 1,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

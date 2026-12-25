@@ -2,9 +2,8 @@
  "contract": "da_dance_v1",
  "slug": "rigodon",
  "name": "Rigodon",
- "state": "listed",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
- "same_as": "rigaudon",
  "countries": [
   "FR"
  ],
@@ -15,13 +14,15 @@
   "country_code": "FR",
   "region": "Provence/Dauphine",
   "era": "17th-c. folk dance; court dance under Louis XIV; Baroque form 17th-18th c.",
-  "tagline": "Lively duple-time couple dance of Provence/Dauphine; also Baroque form.",
-  "profile": "The rigaudon (rigodon; anglicized rigadoon) is a French dance in lively duple metre, musically similar to the bourree but rhythmically simpler with regular (often eight-bar) phrases (Wikipedia). It originated as a sprightly 17th-century folk couple dance associated with the southern provinces of Vivarais, Languedoc, Dauphine and Provence, and became a court dance under Louis XIV, remaining fashionable in French and English courts through the 18th century before yielding to the minuet. The traditional couple choreography uses brisk hopping/skipping steps (pas de rigaudon), facing partners with raised arms and foot-stamps. In Provence it was played by the galoubet-and-tambourin; in Dauphine it persisted as a fiddle tradition and crossed to Quebec folklore. Campra, Rameau and Ravel ('Le Tombeau de Couperin') used it (Wikipedia; Wikipedia FR).",
-  "insight": "Like the bourree and gavotte, it spans a living southern-French folk tradition and a stylized Baroque suite movement; the Wikidata item explicitly flags itself 'different from' a separate genre/form-term entity (Wikidata).",
+  "tagline": "A sprightly duple-time dance of the French Alps, from courtly suites to mountain vigils.",
+  "profile": "The Rigodon is a lively French dance in duple meter that originated as a 17th-century folk tradition in Provence and the Dauphiné. It achieved high status as a Baroque court dance under Louis XIV, characterized by its distinctive hopping steps and regular eight-bar phrasing. While it faded from aristocratic ballrooms by the late 18th century, it remained the primary social dance of the French Alps until World War I. Today, it persists as a living tradition in the Occitan valleys and Quebec, and as a revived form in French folklore groups.",
+  "insight": "In the 18th century, mountain laborers from the Dauphiné migrated to Provence for the harvest, bringing back the Rigodon to their peaks where it became the region's defining folk tradition.",
   "aliases": [
    "rigodon",
    "rigadoon",
-   "rigadon"
+   "rigadon",
+   "rigadone",
+   "rigaudon"
   ],
   "related": [
    "bourree",
@@ -34,13 +35,64 @@
   "updated_at": "2026-06-08",
   "sources": [
    "https://en.wikipedia.org/wiki/Rigaudon",
-   "https://fr-academic.com/dic.nsf/frwiki/1435479"
+   "https://fr-academic.com/dic.nsf/frwiki/1435479",
+   "https://www.wikidata.org/wiki/Q383845",
+   "https://fr.wikipedia.org/wiki/Rigaudon",
+   "https://es.wikipedia.org/wiki/Rigodón",
+   "https://de.wikipedia.org/wiki/Rigaudon",
+   "https://it.wikipedia.org/wiki/Rigaudon",
+   "https://archive.org/details/danceman058"
   ],
   "unesco": false,
   "_is_sacred": false,
   "lat": 44.5,
   "lng": 5.5,
+  "flag_emoji": "🇫🇷",
+  "family": "folk-circle",
   "hero_video_youtube_id": "HXooMJRNybE",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-25T17:22:12Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Rigodon, also known as the Rigaudon, emerged in the 17th century as a vigorous folk dance within the southern French provinces of Provence, Languedoc, and the Dauphiné. Its early form was described as rustic, yet its infectious energy led to its adoption by the French nobility. By 1672, Madame de Sévigné noted its popularity in high society, and it eventually became a staple of the court of Louis XIV. In this courtly context, the dance was stylized into a 'galante' form, though it retained its characteristic brisk tempo and hopping movements. Musically, it became a standard optional movement in Baroque instrumental suites, utilized by composers such as Lully, Rameau, and Purcell.\n\nIn its home regions, particularly the Dauphiné, the Rigodon underwent a unique social evolution. During the late 18th and 19th centuries, it became the dominant social dance for all classes, from peasants and artisans to the local aristocracy. This popularity was fueled by seasonal migrations; mountain workers from the Gapençais and Dauphiné traveled to Provence for the summer harvests, where they encountered the dance and brought it back to their mountain villages. In these isolated communities, the Rigodon was the centerpiece of winter vigils, Sunday balls, and patronal festivals. It was often performed to the sound of a solo fiddle or simply to the voices of the dancers themselves.\n\nTechnically, the Rigodon is defined by the 'pas de rigaudon,' a hopping step that is executed on the spot without advancing, retreating, or moving sideways. This allows the dancer to focus on the agility of the legs while maintaining a stable position. In folk variants, the dance often takes a circular formation. In the Occitan valleys of Italy, modern versions involve dancers walking in a counter-clockwise circle and clapping their hands toward the center on specific beats. The dance reached North America in the late 18th century, becoming a foundational element of Quebecois traditional music and dance alongside the gigue and quadrille.\n\nThe decline of the Rigodon began in the late 19th century as closed-couple dances like the polka and waltz migrated from Paris to the provinces. World War I caused a definitive break in the oral tradition as the population of young men was decimated. However, the dance saw a revival starting in the 1930s through folklore groups and experienced a second surge of interest during World War II when public balls were banned, leading youth to seek out elders to teach them traditional steps. Today, it remains a symbol of regional identity in the French Alps and a recurring motif in neo-traditional folk music.",
+  "albums": [
+   {
+    "title": "L'Europe galante",
+    "artist": "André Campra, Les Nouveaux Caractères, Sébastien d’Hérin",
+    "year": "2018",
+    "mbid": "52294439-ed65-495f-99ec-5d43b1f317c1",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/52294439-ed65-495f-99ec-5d43b1f317c1",
+    "type": "Album",
+    "source": "https://de.wikipedia.org/wiki/Rigaudon",
+    "verified": true
+   },
+   {
+    "title": "Water Music",
+    "artist": "George Frideric Handel",
+    "year": null,
+    "mbid": "a515460b-b008-4775-b5d8-f46d6003211f",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/a515460b-b008-4775-b5d8-f46d6003211f",
+    "type": "Single",
+    "source": "https://de.wikipedia.org/wiki/Rigaudon",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Feuillet_notation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Feuillet_notation.jpg/1280px-Feuillet_notation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1804,
+    "height": 2519,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "baldwinn / Wikimedia Commons / CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFeuillet_notation.jpg",
+    "description": "Feuillet's dance notation for a rigadoon by Isaac, first published in Orchesography or the Art of Dancing ... an Exact and Just Translation from the French of Monsieur Feuillet. By John Weaver, Dancing Master. Second edition. London, ca. 1721."
+   }
+  ],
+  "tier": "content_ready",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -61,6 +113,252 @@
    "gavotte",
    "passepied-france"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originated in the 17th century in southern France, specifically Provence and Languedoc. While some attribute its name to a Parisian dancing master named Rigaud, others suggest etymological roots in the Latin 'gaudere' (to rejoice) or the Italian 'rigodone'. It spread to the French court under Louis XIV and was later carried to Quebec in the late 18th century. In the Dauphiné, it became the characteristic provincial dance throughout the 19th century, sustained by seasonal labor migrations between the mountains and the Mediterranean coast.",
+   "how_it_is_danced": "The Rigodon is a lively dance in duple time (2/2, 2/4, or 4/4). The primary step, the 'pas de rigaudon,' is a hopping movement performed on the spot. Dancers do not typically advance or retreat while executing these leg movements. In folk settings, it is frequently danced in a circle. In specific regional variants like those in the Occitan valleys, dancers move counter-clockwise in a circle of alternating men and women, clapping their hands toward the center before turning to perform a 'ballet' with the partner behind them and then the partner in front.",
+   "music_and_instruments": "Musically, the Rigodon is similar to the bourrée but rhythmically simpler, often featuring regular eight-measure phrases and starting with an upbeat (anacrusis). In Provence, it was traditionally accompanied by the galoubet (pipe) and tambourin (drum). In the Dauphiné, the fiddle was the primary instrument, though it was also frequently 'danced to the voice' (dansé à la voix) during winter gatherings. Baroque composers often used two or three half-note beats at the start of phrases to distinguish the Rigodon from the bourrée.",
+   "costume_and_setting": "In its folk context, the Rigodon was danced in domestic settings like kitchens during winter 'veillées' (vigils), in barns, or outdoors on the grass during village festivals. In the Baroque court, it was performed in formal attire as part of opera-ballets or instrumental suites. One specific historical variant mentioned involves a 'sword figure' where gentlemen in costume form a double line and raise their weapons to meet at the points.",
+   "occasions_and_meaning": "The dance was a versatile social tool used for Sunday balls, New Year's celebrations, weddings, and 'vogues' (patronal feasts). It represented a moment of collective joy and 'badinage' (lighthearted play). In the Dauphiné, it served as a vital link between generations, with grandfathers teaching the steps to their granddaughters. Since 2022, the Rigodon has been recognized as part of the Intangible Cultural Heritage of France.",
+   "notable_figures": "Jean-Jacques Rousseau documented the dance in his 1787 Dictionary of Music. Madame de Sévigné provided early accounts of its popularity in 1672. Composers who immortalized the form include Lully, Campra, Rameau, and Purcell, while 20th-century composers like Maurice Ravel and Edvard Grieg revived the form in their neo-classical suites.",
+   "regional_variants": "Variants range from the 'refined' courtly versions to the 'rude' or rustic versions of northern France. In Quebec, it is a staple of traditional folklore. In the Italian Occitan valleys, the group Lou Dalfin popularized a specific circular version. In Dunkerque, the term 'Rigodon' refers to the final hour of chaotic celebration at the end of carnival bands.",
+   "lineage": "The Rigodon is closely related to the bourrée and the gavotte. It influenced the development of the 18th-century contredanse, where the 'pas de rigaudon' was used as a concluding step for various figures. It is a precursor to certain elements of Quebecois folk dance."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Pas de rigaudon (hopping on the spot)",
+    "Counter-clockwise promenade in a circle",
+    "Hand clapping toward the center of the circle",
+    "Turning to face the partner behind",
+    "Turning to face the partner in front"
+   ],
+   "rhythm": "Lively duple meter (2/2 or 2/4) with a quarter-note upbeat.",
+   "formation": "Circle of alternating men and women, or couple-based figures.",
+   "level_notes": "Requires high energy and leg agility for the hopping steps."
+  },
+  "claims": [
+   {
+    "text": "The Rigodon is a traditional dance from Provence and the Dauphiné in duple time.",
+    "source": "https://fr.wikipedia.org/wiki/Rigaudon"
+   },
+   {
+    "text": "The dance was recognized as part of France's Intangible Cultural Heritage in 2022.",
+    "source": "https://fr.wikipedia.org/wiki/Rigaudon"
+   },
+   {
+    "text": "The pas de rigaudon is performed on the spot without moving in any direction.",
+    "source": "https://es.wikipedia.org/wiki/Rigodón"
+   },
+   {
+    "text": "The dance was popular among all social classes in the Dauphiné during the 19th century.",
+    "source": "https://fr.wikipedia.org/wiki/Rigaudon"
+   },
+   {
+    "text": "The Rigodon is rhythmically simpler than the bourrée, often using eight-measure phrases.",
+    "source": "https://en.wikipedia.org/wiki/Rigaudon"
+   },
+   {
+    "text": "In the Italian Occitan valleys, the dance involves a circle with hand clapping.",
+    "source": "https://it.wikipedia.org/wiki/Rigaudon"
+   },
+   {
+    "text": "The tradition suffered a major break during World War I.",
+    "source": "https://fr.wikipedia.org/wiki/Rigaudon"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "L'Europe galante",
+    "artist": "André Campra, Les Nouveaux Caractères, Sébastien d’Hérin",
+    "year": "2018",
+    "mbid": "52294439-ed65-495f-99ec-5d43b1f317c1",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/52294439-ed65-495f-99ec-5d43b1f317c1",
+    "type": "Album",
+    "source": "https://de.wikipedia.org/wiki/Rigaudon",
+    "verified": true
+   },
+   {
+    "title": "Water Music",
+    "artist": "George Frideric Handel",
+    "year": null,
+    "mbid": "a515460b-b008-4775-b5d8-f46d6003211f",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/a515460b-b008-4775-b5d8-f46d6003211f",
+    "type": "Single",
+    "source": "https://de.wikipedia.org/wiki/Rigaudon",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:Feuillet notation.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Feuillet_notation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Feuillet_notation.jpg/1280px-Feuillet_notation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1804,
+    "height": 2519,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "baldwinn",
+    "description": "Feuillet's dance notation for a rigadoon by Isaac, first published in Orchesography or the Art of Dancing ... an Exact and Just Translation from the French of Monsieur Feuillet. By John Weaver, Dancing Master. Second edition. London, ca. 1721.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFeuillet_notation.jpg",
+    "attribution": "baldwinn / Wikimedia Commons / CC0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "110",
+   "meter": "2/2",
+   "rhythm_pattern": "Regular 8-bar phrases starting with a quarter-note anacrusis.",
+   "instruments": [
+    "Fiddle",
+    "Galoubet",
+    "Tambourin",
+    "Harpsichord",
+    "Voice"
+   ],
+   "vocal_style": "Rhythmic singing used to accompany dancing in the absence of instruments.",
+   "musical_form": "Binary (A-B) or ternary (A-B-A), often paired as Rigodon I and II.",
+   "mood_keywords": [
+    "lively",
+    "cheerful",
+    "festive",
+    "sprightly"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Le Tombeau de Couperin: Rigaudon",
+     "artist": "Maurice Ravel"
+    },
+    {
+     "title": "Water Music: Rigaudon",
+     "artist": "George Frideric Handel"
+    }
+   ],
+   "sound_description": "A brisk, driving duple rhythm characterized by clear, regular phrasing. It often features two or three sustained half-notes at the beginning of a phrase followed by rapid eighth-note movement."
+  },
+  "movement_profile": {
+   "posture": "Upright and gallant in courtly versions; vigorous and grounded in folk versions.",
+   "footwork": "The 'pas de rigaudon' is a hopping step performed on the spot without lateral or forward travel.",
+   "arms_and_hands": "In folk circle versions, hands are clapped toward the center; in courtly versions, arms may be raised or held in formal positions.",
+   "hips_and_torso": "Stable torso to support the rapid movement of the legs.",
+   "formation_and_space": "Commonly a circle (ronde) or a double line of couples.",
+   "partnering": "Partners face each other for specific 'ballet' figures or interact within the circle.",
+   "tempo_feel": "Very lively and jumping (allegro).",
+   "signature_moves": [
+    {
+     "name": "Pas de rigaudon",
+     "description": "A jumping step executed on the spot with leg movements but no change in floor position."
+    }
+   ],
+   "levels_and_jumps": "Frequent small hops and jumps; folk versions encourage jumping 'as high as they can'.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid traveling during the pas de rigaudon; the step must remain centered."
+  },
+  "episode_brief": {
+   "title_hook": "The Mountain Jump: The Rigodon's Journey",
+   "logline": "From the glittering halls of Versailles to the snowy vigils of the Alps, discover the hopping dance that defined a province.",
+   "beats": [
+    "A 17th-century harvest in Provence where mountain migrants first see the dance.",
+    "The court of Louis XIV, where the 'rustic' jump is transformed into a royal fashion.",
+    "A winter 'veillée' in a Dauphiné kitchen, dancing to nothing but the sound of voices.",
+    "The crossing to Quebec: how the Rigodon became a pillar of New World folklore.",
+    "The modern revival: a village festival in the Occitan valleys today."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic duple pulse",
+     "drills": [
+      "Walking to a 2/2 beat with a quarter-note upbeat",
+      "Clapping on the internal beat of the circle"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute the pas de rigaudon",
+     "drills": [
+      "Hopping on the spot without moving the feet from the center point",
+      "Coordinating the hop with the 8-bar musical phrase"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Perform the circular figure",
+     "drills": [
+      "Transitioning from the promenade to the partner 'ballet'",
+      "Maintaining high-energy jumps throughout a full set"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Dust rising from a wooden barn floor",
+    "Fiddle bows moving in rapid synchronization",
+    "The contrast between silk court shoes and heavy mountain boots",
+    "A circle of dancers silhouetted against a winter fire"
+   ],
+   "instructor_persona": "A local 'animateur' from the Dauphiné who emphasizes the dance's role in community survival and joy.",
+   "music_cue": "A solo fiddle playing a traditional Dauphiné rigodon with a strong, driving 2/2 beat."
+  },
+  "connections": [
+   {
+    "name": "Bourree",
+    "relation": "sibling",
+    "note": "Musically similar but the Rigodon is rhythmically simpler with more regular phrases."
+   },
+   {
+    "name": "Gavotte",
+    "relation": "sibling",
+    "note": "Often paired with the Rigodon in suites; the Gavotte is generally slower and more graceful."
+   },
+   {
+    "name": "Contredanse",
+    "relation": "parent",
+    "note": "The pas de rigaudon became a standard concluding step in 18th-century contredanse choreography."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the hand-clapping patterns and rhythmic foot-tapping while seated.",
+    "standing_version": "Replace the hopping 'pas de rigaudon' with gentle weight shifts or heel taps.",
+    "tempo_and_range": "Reduce the tempo to a comfortable walking pace; minimize the height of any lifts.",
+    "counts": "Focus on the 1-2, 1-2 duple pulse.",
+    "avoid": [
+     "Jumping",
+     "Rapid turns",
+     "High-impact hopping"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' circle where children must freeze during the 'pas de rigaudon' beats.",
+    "duration_minutes": "3",
+    "counts": "Simple 1-2-3-4 counts.",
+    "avoid": [
+     "Complex Baroque arm positions",
+     "Long endurance sets"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-25T17:22:12Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -216,6 +514,15 @@
    }
   }
  ],
- "fingerprint": "77b4e3d0369054c7",
- "updated": "2026-12-24"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/rigodon.json"
+ },
+ "fingerprint": "7ab82ae4a736602a",
+ "updated": "2026-12-25"
 }

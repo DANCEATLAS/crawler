@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "pontic-greek-folk-dance",
  "name": "Pontic Greek Folk Dance",
- "state": "teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GR"
@@ -163,13 +163,8 @@
     "description": "Enosi Pontion Pierias, dance group"
    }
   ],
-  "is_sacred": true,
-  "needs_eyes_on": true,
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "unread"
-  },
   "related_slugs": [
    "sirtaki",
    "syrtos",
@@ -186,6 +181,17 @@
    "notable_figures": "Alexia Ioannidou, a Pontian Greek scholar whose research led to the inclusion of the Serra dance in Greece's National Index of Intangible Cultural Heritage in 2022. Mouzenidis, an author who wrote an analysis of the Serra war dance for the Greek periodical Pontiaki Estia in 1956.",
    "regional_variants": "Regional styles varied significantly across the historical Pontos region, contrasting coastal Trapezunta traditions with rural mountain styles from Gümüşhane. Variants include Tik diplon (a 10-step Kars variant in 5/8), Varyn tik (a slow 5/8 variant from Akdağmadeni), Tik monon (from Bafra), Shyton (a clockwise 5/8 variant from Imera), Apo pan ke kan (a back-crossed arm hold variant from Matsouka), Atsiapat (an Akçaabat men's/mixed 7/16 dance), Lafragka (a 6-step Sampsunta line dance preserved by refugees in Almaty, Kazakhstan), Letsina (a 16-step fast 7/8 dance from Kars using 'V' hand swings), and Seranitsa (a 16-step 2/4 dance from Cheriana).",
    "lineage": "Derived from Ancient Greek forms (including the 8th-century BC Pyrrhichios) alongside Byzantine, Laz, Caucasian (Armenian), and Turkish communal dances. Shared cross-cultural traditions include the Horon performed by Pontic Turks and the Kotsari shared with Armenian communities."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Tik diplon 10-step sequence: Form line or circle holding hands in 'W' grip with elbows bent.",
+    "Step laterally to the right while maintaining upper body frame.",
+    "Perform rhythmic bends of the knee (tik so gonaton) on designated counts in 5/8 meter.",
+    "Execute synchronized shoulder tremors (tromachton) during steady traveling steps."
+   ],
+   "rhythm": "Asymmetric meters predominantly in 5/8, 7/16, 9/8, and 2/4 time signature.",
+   "formation": "Closed or open lines and circles moving counterclockwise or clockwise.",
+   "level_notes": "Beginners start with basic 6-step Omal monon; intermediate dancers learn 10-step Tik diplon and 8-step Kotsari; advanced dancers master rapid 7/16 Tik tromachton shoulder tremors and Serra knees-to-floor drops."
   },
   "claims": [
    {
@@ -301,6 +307,28 @@
    "reference_recordings": [],
    "sound_description": "High-pitched bowed Pontic lyra melodies driven by rhythmic, heavy bass strikes from the daouli barrel drum and piercing zurna or tulum lines in asymmetric 5/8 or 7/16 meters."
   },
+  "movement_profile": {
+   "posture": "Upright spine with flexed knees, dynamic torso shimmying, and rapid controlled shoulder tremors.",
+   "footwork": "Precise lateral steps, rhythmic knee bends, short jumps, foot stamps, and quick direction shifts.",
+   "arms_and_hands": "Upper body grips including 'W' grip (elbows bent), 'T' grip (hands on shoulders), 'V' grip (arms down), or back-crossed arm holds.",
+   "hips_and_torso": "Flexion and rotation of the torso (shimmying) synchronized with step pauses.",
+   "formation_and_space": "Circle or chain formations moving counterclockwise or clockwise, expanding and contracting dynamically.",
+   "partnering": "Chain-linked shoulder or hand holds; rare face-to-face improvisational knife duels in specialized partner dances.",
+   "tempo_feel": "Varies from smooth, even cadence to hyper-fast driving pace with abrupt rhythmic pauses.",
+   "signature_moves": [
+    {
+     "name": "Tromachton",
+     "description": "Rapid, controlled trembling or shaking of the shoulders performed during continuous footwork."
+    },
+    {
+     "name": "Tik so gonaton",
+     "description": "Rhythmic, pronounced sinking and flexing of the knee on specific metric counts."
+    }
+   ],
+   "levels_and_jumps": "Ground-level knee bends and floor drops in Serra, interspersed with small energetic jumps in Tik lagefton.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid loose upper body grips; maintain continuous tension in 'W' or 'T' arm holds to keep line synchronization."
+  },
   "episode_brief": {
    "title_hook": "Echoes of the Black Sea: The Resilient Steps of Pontus",
    "logline": "Discover how displaced Pontic Greek communities preserved an ancient legacy through driving 5/8 rhythms, shoulder tremors, and martial circle dances.",
@@ -311,12 +339,39 @@
     "The narrative structure of the Serra war dance, showing the three phases from joy to injury and redemption.",
     "Closing circle dance bringing together young and old diaspora dancers."
    ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the Omal monon 6-step walking pattern and 'W' hand grip frame.",
+     "drills": [
+      "Practice holding the 'W' grip frame in a stationary line without collapsing elbows.",
+      "Step right in 2/4 meter, keeping footwork smooth and unhurried."
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute the 10-step Tik diplon with knee bends in 5/8 time.",
+     "drills": [
+      "Count 5/8 asymmetric meter while pulsing knees on key beats.",
+      "Perform lateral traveling steps counterclockwise with synchronized knee flexions."
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Perform fast-paced Tik tromachton shoulder shimmers and Serra kneeling shifts.",
+     "drills": [
+      "Isolate rapid shoulder trembling (tromachton) while maintaining steady foot counts.",
+      "Execute the Serra floor drop transition safely, rising dynamically on cue."
+     ]
+    }
+   ],
    "visual_motifs": [
     "Hands clasped tightly in an elevated 'W' frame against a mountain backdrop.",
     "Close-up of rapid, rhythmic shoulder shaking perfectly timed to lyra strokes.",
     "Aerial view of a massive concentric chain dance contracting and expanding.",
     "Dancers dropping to one knee in unison during the Serra war dance."
    ],
+   "instructor_persona": "An energetic diaspora master dancer focused on structural precision, rhythm retention, and expressive cultural pride.",
    "music_cue": "A driving 5/8 meter Pontic lyra melisma accelerating into a daouli drum crescendo at 300 bpm."
   },
   "connections": [
@@ -334,30 +389,61 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform seated upper-body movements: maintain 'W' grip arm frame, execute rhythmic torso shimmying, and practice shoulder tromachton tremors to 2/4 Omal music.",
+    "standing_version": "Perform Omal monon walking steps in a circle at a reduced tempo, maintaining gentle hand holds without sharp knee drops.",
+    "tempo_and_range": "Reduce tempo to 90-100 bpm; limit knee bends to comfortable shallow angles.",
+    "counts": "Simple 6-count linear walking cadence.",
+    "avoid": [
+     "Rapid knee drops",
+     "High-bpm 7/16 sudden pauses",
+     "Jumping steps"
+    ]
+   },
+   "children": {
+    "game_version": "'Follow the Serra Leader': Children form a chain using the shoulder 'T' grip, mimicking the leader's cues to walk, bend, or freeze like statues on abrupt musical pauses.",
+    "duration_minutes": "15",
+    "counts": "1-2-3-4 step count patterns in standard meter.",
+    "avoid": [
+     "Extreme shoulder isolation strain",
+     "Aggressive knife play miming"
+    ]
+   },
+   "derived": true
+  },
   "researched_at": "2026-12-24T17:05:18Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
-  "of": 6,
+  "have": 12,
+  "of": 15,
   "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "ritual_context": true
  },
- "teaching_withheld": "Marked as possibly sacred or restricted and not yet read: the story is told, the dance is not taught until it has been read.",
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
   "gaps": 4,
-  "runtime_min": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/pontic-greek-folk-dance.json"
  },
- "fingerprint": "184b47bd8ec6a622",
- "updated": "2026-12-24"
+ "fingerprint": "19aa16bd3c07fe40",
+ "updated": "2026-12-25"
 }

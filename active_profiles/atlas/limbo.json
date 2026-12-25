@@ -1,13 +1,99 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Positioned clear of the bar and floor without touching the ground.",
+      "difficulty": "intermediate",
+      "footwork": "Feet planted akimbo, stepping forward incrementally beneath the horizontal bar.",
+      "formation_and_space": "Single-file queue approaching a horizontal bar supported by two vertical uprights.",
+      "hips_and_torso": "Hips extended forward with torso bent back parallel or near-parallel to the ground.",
+      "levels_and_jumps": "Low level floor-proximity clearance with zero jumping.",
+      "partnering": "Solo movement under the bar; optional assistance where supporting bars are formed by limbs of other dancers.",
+      "posture": "Chest turned toward the sky, torso leaned backward, knees bent forward, balancing on feet akimbo.",
+      "signature_moves": [
+        {
+          "description": "Passing beneath a flaming horizontal bar introduced by Julia Edwards.",
+          "name": "Fire Limbo"
+        },
+        {
+          "description": "Navigating beneath a bar formed by the outstretched limbs of fellow performers.",
+          "name": "Human Bar Pass"
+        }
+      ],
+      "tempo_feel": "Steady percussive walk rhythm matching drum patterns.",
+      "what_to_avoid": "Do not touch the bar with any body part, do not touch the floor with hands, knees, or shoulders, and do not turn the head or neck to the side."
+    },
+    "music_profile": {
+      "instruments": [
+        "drums",
+        "steelpan"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "rhythmic",
+        "energetic",
+        "competitive"
+      ],
+      "musical_form": "Continuous drum driven or verse-chorus calypso/soca arrangement.",
+      "reference_recordings": [
+        {
+          "artist": "Calypsonian Brigo (Samuel Abrahams)",
+          "title": "Limbo Break"
+        },
+        {
+          "artist": "Lord Tickler and Calypsonians",
+          "title": "Limbo"
+        },
+        {
+          "artist": "Denzil Laing & the Wrigglers",
+          "title": "Limbo"
+        },
+        {
+          "artist": "Chubby Checker",
+          "title": "Limbo Rock"
+        }
+      ],
+      "rhythm_pattern": "Afro-Caribbean drum patterns; clave rhythm in 1950s Jamaican mento variants.",
+      "sound_description": "Percussive Afro-Caribbean drumming anchored by steady calypso, soca, or mento rhythms, often punctuated by vocal chants.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Calypsonian call-and-response chants and soca vocals."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Approach the horizontal bar in single file facing forward.",
+        "Bend knees forward while leaning torso backwards toward the floor.",
+        "Balance on feet akimbo with knees extended backwards while moving beneath the bar.",
+        "Pass completely under without touching the bar or dropping hands or body to the floor."
+      ],
+      "formation": "Single file line passing sequentially under a horizontal bar.",
+      "level_notes": "Beginners start with the bar at chest height and practice backward spine inclination while keeping balance on the feet.",
+      "rhythm": "Afro-Caribbean drum patterns, calypso, soca, or clave rhythm."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "fd8cc0e1c894d57f2fb2123e5d5177ddb2a2cf87e0324558fdb4dcc71984b8ad",
+  "fingerprint": "93c7d07f6c5e4a1c5e2dc984839971bd3e7fb9f9b2e9b0710b6d3efd5953daec",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +101,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "music_structure: meter",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +118,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What precise anatomical step cadence and weight distribution are used by traditional dancers during low-bar clearance? Evidence needed: High-frame-rate archival video analysis of Julia Edwards troupe performances or Prime Minister's Best Village Competition entries."
     ]
   },
   "id": "atlas:limbo",
@@ -45,7 +130,17 @@
   ],
   "music_options": [],
   "name": "Limbo",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "42186c95fa0b41db",
+      "next_evidence": "High-frame-rate archival video analysis of Julia Edwards troupe performances or Prime Minister's Best Village Competition entries.",
+      "question": "What precise anatomical step cadence and weight distribution are used by traditional dancers during low-bar clearance?",
+      "source": "https://en.wikipedia.org/wiki/Limbo_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork counts and micro-movements are not described in text sources, preventing precise computer-vision motion analysis."
+    }
+  ],
   "research_file": "research_results/limbo.json",
   "runtime_active": false,
   "scope": {
@@ -57,8 +152,13 @@
   },
   "slug": "limbo",
   "sources": [
-    "https://en.wikipedia.org/wiki/Limbo_(dance)"
+    "https://en.wikipedia.org/wiki/Limbo_(dance)",
+    "https://www.wikidata.org/wiki/Q1756379",
+    "https://es.wikipedia.org/wiki/Limbo_(juego)",
+    "https://fr.wikipedia.org/wiki/Limbo_(danse)",
+    "https://de.wikipedia.org/wiki/Limbo_(Tanz)",
+    "https://it.wikipedia.org/wiki/Limbo_(ballo)"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

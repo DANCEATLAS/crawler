@@ -1,0 +1,147 @@
+{
+ "slug": "hully-gully",
+ "version": 4,
+ "fingerprint": "9473eec48d35bfa3",
+ "asked_at": "2026-12-25T18:11:56Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Hully_Gully",
+   "kind": "encyclopedia",
+   "chars": 3308
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Hully-Gully",
+   "kind": "encyclopedia",
+   "chars": 4131
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Hully_Gully",
+   "kind": "encyclopedia",
+   "chars": 817
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Hully_gully",
+   "kind": "encyclopedia",
+   "chars": 3301
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Hully Gully is a type of unstructured line dance often considered to have originated in the 1960s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hully_Gully",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Hully_gully",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "L'Hully Gully è un tipo di danza che spesso si ritiene abbia avuto origine negli anni Sessanta"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is also mentioned as being common in black juke joints in the early twentieth century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hully_Gully",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Hully_gully",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "ma è anche menzionata una quarantina di anni prima come danza comune nei juke joint neri nella prima parte del XX secolo."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name comes from a folk game involving nuts or seeds.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hully_Gully",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Hully-Gully",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "L'expression « Hully Gully » ou « Hull da Gull » proviendrait d'un jeu populaire pour lequel un candidat secoue dans ses mains fermées une poignée de noix ou de graines et s'adresse à son adversaire en lui demandant « Hully Gully... Combien ? »."
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Hully_gully",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La frase \"Hully Gully\" o \"Hull da Gull\" deriva da un gioco popolare in cui un giocatore scuote una manciata di noci o semi e chiede al suo avversario \"Hully Gully, quanti?\"."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Frank Rocco started the dance at the Cadillac Hotel in Miami Beach.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hully_Gully",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involves no physical contact.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hully_Gully",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Hully_gully",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Nel 1959 la canzone è stata usata per le Olimpiadi, dato che non prevedeva alcun contatto fisico."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Frank Rocco taught the dance at a NATO base in Naples, Italy.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hully_Gully",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Hully_gully",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Rocco poi ha girato l'America (compreso il New York World's Fair 1964) e l'Europa, dove nel 1965 ha insegnato danza presso la Base NATO di Napoli, in Italia, poi a Roma e nel resto dell'Europa."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 6,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://it.wikipedia.org/wiki/Hully_gully",
+   "quote": "L'Hully Gully è stato lanciato da Frank Rocco al Cadillac Hotel di Miami Beach, in Florida.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

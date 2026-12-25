@@ -1,13 +1,104 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Tight shoulder grips",
+          "Excessive accelerations"
+        ],
+        "counts": "Simple 1-2-3-4 step and tap rhythm.",
+        "duration_minutes": "5",
+        "game_version": "Follow the leader line game where kids follow the halaybaşı waving a colorful cloth around obstacles."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Crouching jumps",
+          "Rapid accelerations",
+          "Deep knee bending"
+        ],
+        "counts": "Counts 1-3 step right, count 4 tap center, count 5 step back, count 6 reset.",
+        "seated_version": "Perform the arm swinging, shoulder shaking, and foot tapping patterns while seated in a row holding hands or ribbons.",
+        "standing_version": "Dance in a straight line holding a shared soft cord, executing reduced step sizes without intense bending.",
+        "tempo_and_range": "Maintain a steady slow to moderate tempo without sudden accelerations."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Six-count Anatolian basic footwork sequence",
+          "source": "https://en.wikipedia.org/wiki/Halay"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Open line, semi-circle, or circle formation linked by fingers, hands, or shoulders led by a halaybaşı.",
+          "source": "https://en.wikipedia.org/wiki/Halay"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Interlocked little fingers, joined hands, shoulder holds, or arm locks; arms extended downward, swung forward, or hands bounced with elbows bent.",
+      "difficulty": "beginner",
+      "footwork": "Diagonal steps to the right, center foot extensions, backward left steps with toe turned inward and heel outward.",
+      "formation_and_space": "Straight line, arc, circle, or spiral coil.",
+      "hips_and_torso": "Rhythmic bouncing of the bust and shoulder shaking.",
+      "levels_and_jumps": "Ground-level steps transitions into crouching jumps during leader solos.",
+      "partnering": "Group chain connectivity; led by halaybaşı with a mendil cloth.",
+      "posture": "Upright body posture with intense bending movements at key steps.",
+      "signature_moves": [
+        {
+          "description": "The line leader waves a cloth in rhythm to signal structural changes.",
+          "name": "Mendil waving"
+        },
+        {
+          "description": "The leader detaches from the line to perform bouncing jumps while squatting.",
+          "name": "Solo crouch jump"
+        }
+      ],
+      "tempo_feel": "Gradually accelerating from slow and grounded to fast and buoyant.",
+      "what_to_avoid": "Breaking the chain grip or failing to synchronize footwork tempo changes with the leader."
+    },
+    "music_profile": {
+      "instruments": [
+        "zurna",
+        "davul",
+        "saz",
+        "balaban",
+        "oud",
+        "violin",
+        "electronic instruments"
+      ],
+      "meter": "2/4, 4/4, 6/8",
+      "mood_keywords": [
+        "festive",
+        "energetic",
+        "communal",
+        "celebratory"
+      ],
+      "musical_form": "Sectional modal melodies with accelerating tempo.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Accelerating driving rhythm punctuated by bass drum hits.",
+      "sound_description": "Piercing double-reed zurna melodies driven by heavy, acoustic or electronic davul drum bass hits that steadily speed up in tempo.",
+      "tempo_bpm": "60-150",
+      "vocal_style": "Optional communal singing by dancers, particularly when performed by women."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Start with right foot, taking three steps diagonally to the right.",
+        "On the fourth step, extend feet toward the center of the circle.",
+        "Step backward with the left foot on the fifth step, placing the toe inward and the heel outward.",
+        "Return to the fourth step position on the sixth step."
+      ],
+      "formation": "Line, semi-circle, full circle, or spiral chain.",
+      "level_notes": "Beginners keep hands or fingers interlocked in line while following the footwork pattern set by the halaybaşı.",
+      "rhythm": "Begins slow and accelerates; 4/4 or 6/8 meter for slow tempos, 2/4 meter for fast tempos."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "09fb1927ff991b3eedd98178e6da941104358573b1f061bc40d93f6d7708497b",
+  "fingerprint": "9c82be5f68d5f7df34202efeaa2fc96447310eeb15685d6154975d75fe1662ad",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +106,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +121,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact regional micro-variations of footwork between Çorum, Kayseri, and Sivas halay forms? Evidence needed: Video recordings from provincial folk dance archives in Turkey."
     ]
   },
   "id": "atlas:halay",
@@ -44,7 +133,17 @@
   ],
   "music_options": [],
   "name": "Halay",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "f20cf364da156bd3",
+      "next_evidence": "Video recordings from provincial folk dance archives in Turkey.",
+      "question": "What are the exact regional micro-variations of footwork between Çorum, Kayseri, and Sivas halay forms?",
+      "source": "https://en.wikipedia.org/wiki/Halay",
+      "status": "candidate_unreviewed",
+      "why_needed": "To allow precise multi-variant teaching modules."
+    }
+  ],
   "research_file": "research_results/halay.json",
   "runtime_active": false,
   "scope": {
@@ -57,7 +156,10 @@
   "slug": "halay",
   "sources": [
     "https://en.wikipedia.org/wiki/Halay",
-    "Source: Halay on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Halay"
+    "https://www.wikidata.org/wiki/Q1940506",
+    "https://es.wikipedia.org/wiki/Halay",
+    "https://fr.wikipedia.org/wiki/Gowend",
+    "https://de.wikipedia.org/wiki/Halay"
   ],
   "state": "researching",
   "video_evidence": [

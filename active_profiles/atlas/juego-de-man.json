@@ -1,24 +1,137 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Closed-fist punches",
+          "Head-butts",
+          "Hard sweeps",
+          "Spiked wristbands",
+          "Grappling takedowns"
+        ],
+        "counts": "Simple 4-count stomping cadence.",
+        "duration_minutes": "15",
+        "game_version": "Play 'Tag in the Ring': one child stands in the center and attempts to gently tag an outer defender's palm using deceptive footwork without touching the body."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Cartwheels",
+          "Deep squats",
+          "Sweeps",
+          "Takedowns",
+          "Sudden twisting of the lumbar spine"
+        ],
+        "counts": "Standard 4-count or rhythmic pulse matching steady drum taps.",
+        "seated_version": "Perform rhythmic upper-body contortions and palm parries from a seated position, tapping feet alternately on the floor to the Palo beat.",
+        "standing_version": "Execute gentle stomping steps in place while performing deceptive torso turns and soft open-palm defensive blocks without drops or strikes.",
+        "tempo_and_range": "Perform at a reduced tempo with a narrow stance and restricted torso rotation."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Visible error occurs when body strikes or evasions fail to synchronize with live drum accents.",
+          "source": "https://en.wikipedia.org/wiki/Juego_de_man%C3%AD"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Learn the deceptive contortion strike by feigning toward an adjacent dancer while pivoting to execute an open strike toward an opposite defender.",
+          "source": "https://es.wikipedia.org/wiki/Mani_(danza_de_combate)"
+        },
+        {
+          "description": "Practice the stomping footwork cadence synchronized to Palo Monte drum accents.",
+          "source": "https://en.wikipedia.org/wiki/Juego_de_man%C3%AD"
+        },
+        {
+          "description": "Execute cartwheels and low evasive movements to slip out of a tightening circle.",
+          "source": "https://en.wikipedia.org/wiki/Juego_de_man%C3%AD"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to absorb ground-level impacts, execute low evasions, and perform acrobatic cartwheels.",
+          "source": "https://en.wikipedia.org/wiki/Juego_de_man%C3%AD"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Circling coro where defenders surround a central soloist who must surprise and drop one of them, or one-on-one central sparring.",
+          "source": "https://es.wikipedia.org/wiki/Mani_(danza_de_combate)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Closed fists, open palm strikes, elbow and forearm strikes, and protective guards; historically armed with cane staffs, knives, or machetes",
+      "difficulty": "advanced",
+      "footwork": "Earthy stomping motion related in principle to the Brazilian ginga, combined with foot sweeps",
+      "formation_and_space": "A narrowing circular ring of defensive participants surrounding a solo player, or two fighters sparring in the center",
+      "hips_and_torso": "Deceptive contortions, twisting torso feints, and low level-shifts for grappling and sweeps",
+      "levels_and_jumps": "Jumps and evasive aerial steps shifting into low sweeps, drops, and cartwheels",
+      "partnering": "Combative sparring with evasions, strikes, sweeps, grappling holds, and takedowns",
+      "posture": "Low, grounded, dynamic posture ready for contortions, rapid evasions, and sudden strikes",
+      "signature_moves": [
+        {
+          "description": "An acrobatic evasive cartwheel executed to slip beneath or away from an opponent's strike",
+          "name": "Cartwheel evasion"
+        },
+        {
+          "description": "Feigning a strike toward a nearby opponent while delivering a full closed-fist blow to an unguarded participant farther away",
+          "name": "Deceptive punch"
+        },
+        {
+          "description": "A grounded leg sweep intended to unbalance an opponent and end the bout with a takedown",
+          "name": "Low foot sweep"
+        }
+      ],
+      "tempo_feel": "Intense, reactive, and punctuated by drumming accents",
+      "what_to_avoid": "Avoid striking without synchrony to the drum rhythm; avoid uncontrolled physical contact during folkloric sparring; avoid spiked wristbands and edged weapons outside historical demonstration"
+    },
+    "music_profile": {
+      "instruments": [
+        "Palo Monte drums",
+        "Percussion"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "combative",
+        "taunting",
+        "urgent",
+        "ceremonial",
+        "percussive"
+      ],
+      "musical_form": "Call-and-response with improvised verses over repetitive drumming patterns",
+      "reference_recordings": [],
+      "rhythm_pattern": "Dynamic percussive Palo rhythm where drummers synchronize accents to physical attacks and evasions",
+      "sound_description": "A dense, percussive Palo Monte rhythm led by responsive hand drums that punctuate physical movements in real time. Over the continuous percussive pulse, a lead voice trades improvised taunts with a choral ring that repeats short, rhythmic phrases celebrating courage.",
+      "tempo_bpm": "",
+      "vocal_style": "Improvised call-and-response lead singing accompanied by repetitive boastful choral refrains"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stomping footwork base: ground the body with an earthy, continuous stomping cadence resembling the ginga",
+        "Deceptive contortion: twist the torso and feign a forward blow toward an adjacent dancer while shifting focus to another",
+        "Cartwheel evasion: drop hands to the ground to execute an evasive lateral wheel away from an incoming strike",
+        "Low kick and foot sweep: drop level and extend the leg along the ground to sweep an opponent's standing leg",
+        "Defensive clinch and takedown: close the distance to deliver an elbow, forearm, or palm strike leading to a takedown"
+      ],
+      "formation": "Corro (circle) of defensive participants surrounding one central fighter, or two matched combatants in the center",
+      "level_notes": "Demands strong cardiovascular endurance, spatial awareness of multiple surrounding opponents, and conditioning for sweeps and falls",
+      "rhythm": "Accented Palo Monte rhythmic meter synchronized directly to blows and evasions"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2f9047bdde65fb6a3a37313e2c8f7fb4a06433f4cab17880443bc012073e2478",
+  "fingerprint": "baf392b2a57aa3d0c098461718b54c3eb11a8e88ce0bf1f16f491a05a4b3f433",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
       "Human BDF consent/matching, moderation and measured session synchronization",
-      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+      "Tested camera/split-screen delivery; AR remains an optional future adapter",
+      "Investigate: How are drum accents communicated between Palo Monte drummers and the lead dancer to signal whether a feint or a full strike is occurring? Evidence needed: Musical transcriptions or ethnographies detailing cue exchange between manisero fighters and Palo drummers."
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +147,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact step counts and postural transitions connecting the stomping footwork to the cartwheel evasion in Juan de Dios Ramos Morejón's Raíces Profundas choreography? Evidence needed: Archival instructional footage or choreographic documentation of Conjunto Folklórico Nacional or Raíces Profundas performances."
     ]
   },
   "id": "atlas:juego-de-man",
@@ -45,7 +159,26 @@
   ],
   "music_options": [],
   "name": "Juego de mani",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "7a8d9814779c2eec",
+      "next_evidence": "Archival instructional footage or choreographic documentation of Conjunto Folklórico Nacional or Raíces Profundas performances.",
+      "question": "What are the exact step counts and postural transitions connecting the stomping footwork to the cartwheel evasion in Juan de Dios Ramos Morejón's Raíces Profundas choreography?",
+      "source": "https://en.wikipedia.org/wiki/Juego_de_man%C3%AD",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profiles specify a ginga-like stomp and cartwheels, but instructional ladders need clear counts and transition mechanics."
+    },
+    {
+      "domain": "platform",
+      "id": "f1de65e69af2da08",
+      "next_evidence": "Musical transcriptions or ethnographies detailing cue exchange between manisero fighters and Palo drummers.",
+      "question": "How are drum accents communicated between Palo Monte drummers and the lead dancer to signal whether a feint or a full strike is occurring?",
+      "source": "https://en.wikipedia.org/wiki/Juego_de_man%C3%AD",
+      "status": "candidate_unreviewed",
+      "why_needed": "Accurate real-time interactive assessment requires knowing whether drummer or dancer leads the accent cue."
+    }
+  ],
   "research_file": "research_results/juego-de-man.json",
   "runtime_active": false,
   "scope": {
@@ -58,7 +191,8 @@
   "slug": "juego-de-man",
   "sources": [
     "https://en.wikipedia.org/wiki/Juego_de_man%C3%AD",
-    "https://capoeirahistory.com/el-juego-de-mani/"
+    "https://www.wikidata.org/wiki/Q17002449",
+    "https://es.wikipedia.org/wiki/Mani_(danza_de_combate)"
   ],
   "state": "researching",
   "video_evidence": []

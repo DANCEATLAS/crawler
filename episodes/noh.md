@@ -1,6 +1,6 @@
 # Noh — episode pack
 
-*Status: draft · built 2026-12-24 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed reference footage
 
@@ -123,7 +123,7 @@ NARRATION: Step 1: Kamae: The basic standing posture with slightly bent knees an
 NARRATION: Step 2: Suriashi: The sliding walk where the heel and sole remain in contact with the floor.
 NARRATION: Footwork from the sources: Suriashi: Sliding steps where the feet maintain constant contact with the polished wood floor; the toes lift slightly at the end of a forward slide.
 NARRATION: Drill: Standing with knees flexed and back straight for 3 minutes.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Flexible/Free (governed by breath and drum calls rather than a fixed bar out loud, then in pairs of bars · repetitions: 3
@@ -195,7 +195,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Chū-no-mai: A medium-tempo dance sequence often performed by female or deity characters.
 NARRATION: Drill: Sliding one foot forward while keeping the heel down.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Flexible/Free (governed by breath and drum calls rather than a fixed bar out loud, then in pairs of bars · repetitions: 3
@@ -268,7 +268,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Sayu: A sequence of three steps used to change direction or focus.
 NARRATION: Step 2: Chū-no-mai: A medium-tempo dance sequence often performed by female or deity characters.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Flexible/Free (governed by breath and drum calls rather than a fixed bar out loud, then in pairs of bars · repetitions: 3
@@ -336,9 +336,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 87 tutorial(s) of the classical-court family studied · videos studied: 87
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: count the Flexible/Free (governed by breath and drum calls rather than a fixed bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 2; shoulders down; sindhet; 1 2 3 4; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui
+Demonstration: views used by most teachers: front, mirror; tempo progression: full
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (6): https://en.wikipedia.org/wiki/Noh; https://www.wikidata.org/wiki/Q226887; https://es.wikipedia.org/wiki/Nō; https://fr.wikipedia.org/wiki/Nô; https://pt.wikipedia.org/wiki/Noh; https://de.wikipedia.org/wiki/Nō

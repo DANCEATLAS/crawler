@@ -1,0 +1,853 @@
+{
+ "slug": "bulgarian-folk-dance",
+ "name": "Bulgarian Folk Dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-25T18:06:03Z",
+ "researched_at": "2026-12-25T17:06:15Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced Bulgarian folk dance master who breaks down complex asymmetrical meters into intuitive quick-and-slow beat patterns.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Bulgarian Folk Dance",
+   "Horo",
+   "Хоро",
+   "Bulgarian chain dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Bulgarian Folk Dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Rhythms in Asymmetry: The Line Dances of Bulgaria",
+     "This is Bulgarian Folk Dance. Pre-Christian roots; systematically collected from the 19th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (YS0FnrVvOT8)",
+     "Title card: Bulgarian Folk Dance · Bulgaria · Pre-Christian roots; systematically collected from the 19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Bulgaria is divided into seven ethnographic regions: Northern Bulgaria, Dobruja, Shopluk, Thrace, Strandzha, Macedonia, and the Rhodopes.",
+     "Each region maintains its own distinct dance style, enabling knowledgeable observers to identify regional origins through specific performance nuances.",
+     "Historically, men and women danced in separate lines or used a handkerchief between the last woman and first man to avoid physical contact, though modern lines are typically mixed."
+    ],
+    "on_screen": [
+     "Map: Bulgaria · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Danced during celebrations, village gatherings, social holidays, and stage exhibitions.",
+     "The tradition serves as a shared expression of regional identity, social unity, and community connection across Bulgarian communities worldwide.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Bulgarian Folk Dance | Shopski Tanc [ Nestini] (https://archive.org/details/bulgarian-folk-dance-shopski-tanc-nestini-www.-etoile.-app)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers form straight or curved lines facing the center of the dance space, led by a designated leader at the head of the line who directs spatial movement and calls out variations.",
+     "Formations utilize several classic holds: the low \"V\" handhold, the shoulder-level \"W\" hold, the \"teacup hold\" (left arm forming a handle on the stomach while looping the right arm), the horizontal shoulder hold, and the left-over-right belt-hold (*na lesa*).",
+     "Watch for Na lesa belt hold, Paydushko cross step."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (YS0FnrVvOT8)",
+     "Captions name each signature move as it appears",
+     "Formation: Straight or curved lines and broken circles moving counterclockwise or laterally under the guidance of a leader."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Bulgarian dance music is renowned for asymmetrical meters created by combinations of short (quick) and long (slow) beats.",
+     "Musical accompaniment traditionally features instruments such as the *gaida* (bagpipe) and *tŭpan* (drum).",
+     "Listen for the gaida, tŭpan.",
+     "The pulse is Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16) at about 120 beats a minute.",
+     "Distinctive Balkan traditional folk sound driven by bagpipe melodies, deep bass drum accents, and intricate asymmetrical rhythm patterns."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Setting and costume features are tied to community events and traditional village life.",
+     "Dancers wear regional belts or sashes worn loosely around the waist to facilitate movement during the belt-hold (*na lesa*).",
+     "Dances are performed in open village squares, community halls, and on theatrical exhibition stages."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Choreographers Kiril Haralmpiev and Ivan Donev created key regional dance routines and choreographies that preserve traditional Bulgarian folklore.",
+     "Variants reflect specific towns and villages across the seven ethnographic regions, often indicated by geographical suffixes such as *pravo plovdivsko horo* from Plovdiv.",
+     "A branch of Slavic folk dance traditions rooted in Bulgaria and the broader Balkan peninsula, maintained today through local social practice, regional festivals, and international folk dance ensembles."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Bulgarian Folk Dance is variant of Pravo: A fundamental Bulgarian line dance in 2/4 or 6/8 meter.",
+     "Bulgarian Folk Dance is variant of Rachenitsa: A single or couple Bulgarian folk dance in 7/16 meter.",
+     "Bulgarian Folk Dance is variant of Kopanitsa: A fast line dance performed in 11/16 meter."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Paydushko step-hop: perform a series of four hop-steps moving to the right",
+     "Paydushko cross-step: step right foot across in front of left foot on the quick beat, then transfer weight onto right foot to push left on the slow beat",
+     "Count it: 1-2-3-4.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how Bulgarian dancers navigate intricate asymmetrical meters and fast footwork through unified community line dancing.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic line movement and step-hop pattern of Paydushko horo",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic line movement and step-hop pattern of Paydushko horo.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Bulgarian folk dance master who breaks down complex asymmetrical meters into intuitive quick-and-slow beat patterns."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright torso with arms configured in specific structured holds to maintain uniform spacing along the dance line.",
+      "Configured in low V-hold, shoulder W-hold, teacup hold, straight horizontal shoulder hold, or left-over-right belt-hold (na lesa).",
+      "Torso remains stable and upright, turning modestly to match line direction and phalanx movements."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4. The meter is Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16).",
+      "Rhythm pattern: Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Paydushko step-hop: perform a series of four hop-steps moving to the right",
+      "Step 2: Paydushko cross-step: step right foot across in front of left foot on the quick beat, then transfer weight onto right foot to push left on the slow beat",
+      "Footwork from the sources: Intricate footwork including hop-steps, cross steps in front or behind, stamps, foot slaps, and scissor steps.",
+      "Drill: Practice four hop-steps moving laterally to the right"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Paydushko line retreat: move backward using four hop-steps",
+      "Drill: Practice crossing right foot over left on quick beats and pushing left on slow beats"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Execute four hop-steps retreating backward to complete the phrase"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid cutting in at the head of the dance line in front of the line leader."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform handhold positions (V, W, and chest holds) and upper-body rhythms while seated, tapping footwork patterns softly on the floor. · For children: Play 'Follow the Leader' horo where children take turns leading the curved line and calling out fun foot slaps or stamps."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform handhold positions (V, W, and chest holds) and upper-body rhythms while seated, tapping footwork patterns softly on the floor.",
+      "For children: Play 'Follow the Leader' horo where children take turns leading the curved line and calling out fun foot slaps or stamps."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic line movement and step-hop pattern of Paydushko horo.",
+      "Danced during celebrations, village gatherings, social holidays, and stage exhibitions.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Bulgarian Folk Dance",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Bulgarian Folk Dance.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Bulgarian folk dance master who breaks down complex asymmetrical meters into intuitive quick-and-slow beat patterns."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright torso with arms configured in specific structured holds to maintain uniform spacing along the dance line.",
+      "Configured in low V-hold, shoulder W-hold, teacup hold, straight horizontal shoulder hold, or left-over-right belt-hold (na lesa).",
+      "Torso remains stable and upright, turning modestly to match line direction and phalanx movements."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4. The meter is Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16).",
+      "Rhythm pattern: Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Paydushko step-hop: perform a series of four hop-steps moving to the right",
+      "Step 2: Paydushko cross-step: step right foot across in front of left foot on the quick beat, then transfer weight onto right foot to push left on the slow beat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Paydushko line retreat: move backward using four hop-steps",
+      "Na lesa belt hold: Each dancer holds the front of the belt of adjacent dancers, left arm crossed over right.",
+      "Paydushko cross step: Right foot crosses in front of the left on a quick beat followed by a weight transfer on the slow beat."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid cutting in at the head of the dance line in front of the line leader."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform handhold positions (V, W, and chest holds) and upper-body rhythms while seated, tapping footwork patterns softly on the floor. · For children: Play 'Follow the Leader' horo where children take turns leading the curved line and calling out fun foot slaps or stamps."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform handhold positions (V, W, and chest holds) and upper-body rhythms while seated, tapping footwork patterns softly on the floor.",
+      "For children: Play 'Follow the Leader' horo where children take turns leading the curved line and calling out fun foot slaps or stamps."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4.",
+      "Full tempo, the whole sequence, twice. Formation: Straight or curved lines and broken circles moving counterclockwise or laterally under the guidance of a leader."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Bulgarian Folk Dance.",
+      "Choreographers Kiril Haralmpiev and Ivan Donev created key regional dance routines and choreographies that preserve traditional Bulgarian folklore.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Bulgarian Folk Dance",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Bulgarian Folk Dance.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Bulgarian folk dance master who breaks down complex asymmetrical meters into intuitive quick-and-slow beat patterns."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright torso with arms configured in specific structured holds to maintain uniform spacing along the dance line.",
+      "Configured in low V-hold, shoulder W-hold, teacup hold, straight horizontal shoulder hold, or left-over-right belt-hold (na lesa).",
+      "Torso remains stable and upright, turning modestly to match line direction and phalanx movements."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4. The meter is Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16).",
+      "Rhythm pattern: Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Paydushko cross-step: step right foot across in front of left foot on the quick beat, then transfer weight onto right foot to push left on the slow beat",
+      "Step 2: Paydushko line retreat: move backward using four hop-steps"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Na lesa belt hold: Each dancer holds the front of the belt of adjacent dancers, left arm crossed over right.",
+      "Paydushko cross step: Right foot crosses in front of the left on a quick beat followed by a weight transfer on the slow beat."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid cutting in at the head of the dance line in front of the line leader."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform handhold positions (V, W, and chest holds) and upper-body rhythms while seated, tapping footwork patterns softly on the floor. · For children: Play 'Follow the Leader' horo where children take turns leading the curved line and calling out fun foot slaps or stamps."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform handhold positions (V, W, and chest holds) and upper-body rhythms while seated, tapping footwork patterns softly on the floor.",
+      "For children: Play 'Follow the Leader' horo where children take turns leading the curved line and calling out fun foot slaps or stamps."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4.",
+      "Full tempo, the whole sequence, twice. Formation: Straight or curved lines and broken circles moving counterclockwise or laterally under the guidance of a leader."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Bulgarian Folk Dance.",
+      "A branch of Slavic folk dance traditions rooted in Bulgaria and the broader Balkan peninsula, maintained today through local social practice, regional festivals, and international folk dance ensembles.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 120,
+  "meter": "Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16)",
+  "rhythm_pattern": "Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2)",
+  "instruments": [
+   "gaida",
+   "tŭpan"
+  ],
+  "vocal_style": "Traditional folk singing, often alternating with instrumental musical sections.",
+  "musical_form": "Sectional structure alternating vocal melodies with faster instrumental phrases.",
+  "mood": [
+   "energetic",
+   "intricate",
+   "rhythmic",
+   "lively"
+  ],
+  "sound_description": "Distinctive Balkan traditional folk sound driven by bagpipe melodies, deep bass drum accents, and intricate asymmetrical rhythm patterns.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Bulgarian Folk Dance (Bulgaria). Meter Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16). Tempo about 120 bpm. Rhythm pattern: Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2). Instruments: gaida, tŭpan. Vocal style: Traditional folk singing, often alternating with instrumental musical sections.. Form: Sectional structure alternating vocal melodies with faster instrumental phrases.. Mood: energetic, intricate, rhythmic, lively. It should sound like this: Distinctive Balkan traditional folk sound driven by bagpipe melodies, deep bass drum accents, and intricate asymmetrical rhythm patterns. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 84
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 120
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "YS0FnrVvOT8",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Setting and costume features are tied to community events and traditional village life. Dancers wear regional belts or sashes worn loosely around the waist to facilitate movement during the belt-hold (*na lesa*). Dances are performed in open village squares, community halls, and on theatrical exhibition stages.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AJan_Mrkvi%C4%8Dka-Shopsko_horo.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ACampesinosBailandoElHoroBulgaria1906--neareastpresents00lequuoft.png",
+    "https://commons.wikimedia.org/wiki/File%3ACampesinosB%C3%BAlgarosBailanElHoro--czarferdinandhis00macdrich.png"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jan_Mrkvi%C4%8Dka-Shopsko_horo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jan_Mrkvi%C4%8Dka-Shopsko_horo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Ivan Mrkvička / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJan_Mrkvi%C4%8Dka-Shopsko_horo.jpg",
+    "description": "Ivan Mrkvicka. \"Shoppe dance\"."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/CampesinosBailandoElHoroBulgaria1906--neareastpresents00lequuoft.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0c/CampesinosBailandoElHoroBulgaria1906--neareastpresents00lequuoft.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Le Queux, William, 1864-1927 / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACampesinosBailandoElHoroBulgaria1906--neareastpresents00lequuoft.png",
+    "description": "Bulgarian peasants dancing the horo c. 1906."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/CampesinosB%C3%BAlgarosBailanElHoro--czarferdinandhis00macdrich.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/64/CampesinosB%C3%BAlgarosBailanElHoro--czarferdinandhis00macdrich.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "MacDonald, John / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACampesinosB%C3%BAlgarosBailanElHoro--czarferdinandhis00macdrich.png",
+    "description": "Bulgarian peasants ready to dance the horo, c 1913."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Children_from_Bulgaria_perform_folk_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Children_from_Bulgaria_perform_folk_dance.jpg/1280px-Children_from_Bulgaria_perform_folk_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Biser Todorov / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChildren_from_Bulgaria_perform_folk_dance.jpg",
+    "description": "Children from Bulgaria perform folk dance"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Bulgarian Folk Dance | Shopski Tanc [ Nestini]",
+    "url": "https://archive.org/details/bulgarian-folk-dance-shopski-tanc-nestini-www.-etoile.-app",
+    "year": 2017,
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "1992 Houston International Folk Dancers Bulgarian TX Folklife Festival",
+    "url": "https://archive.org/details/1992HoustonInternationalFolkDancersBulgarian",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "2003 Houston International Folk Dancers Bulgarian TX Folklife Festival",
+    "url": "https://archive.org/details/2003HoustonInternationalFolkDancersBulgarianTxFolklifeFestival",
+    "year": 2003,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Zavilo Se Vito Horo [ 2020: 2021] [ Www. Etoile. App]",
+    "url": "https://archive.org/details/zavilo-se-vito-horo-2020-2021-www.-etoile.-app",
+    "year": 2020,
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Close-up of interlocking belt-holds (na lesa)",
+   "Wide overhead shot of curving dance lines",
+   "Detail of intricate foot stamps and cross-steps"
+  ],
+  "costume_notes": "Setting and costume features are tied to community events and traditional village life. Dancers wear regional belts or sashes worn loosely around the waist to facilitate movement during the belt-hold (*na lesa*). Dances are performed in open village squares, community halls, and on theatrical exhibition stages.",
+  "setting_notes": "Danced during celebrations, village gatherings, social holidays, and stage exhibitions. The tradition serves as a shared expression of regional identity, social unity, and community connection across Bulgarian communities worldwide.",
+  "map": {
+   "country": "Bulgaria",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "one two three four",
+   "and one two three four"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "full_demo",
+   "breakdown",
+   "follow_along",
+   "music_practice"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Basic Horo step",
+    "counts": "1-2-3-4",
+    "description": "A series of steps involving weight shifts and leg lifts in a circle."
+   }
+  ]
+ },
+ "gaps": [
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
+  "https://www.wikidata.org/wiki/Q3015619",
+  "https://fr.wikipedia.org/wiki/Danse_bulgare"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "2c9462db3ae97c78714a7277ef8ed9da89e5bd3fdac9496fce29d7dbdab980a5",
+ "hero_checked": "pass"
+}

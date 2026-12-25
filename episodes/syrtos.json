@@ -1,0 +1,810 @@
+{
+ "slug": "syrtos",
+ "name": "Syrtos",
+ "pack_version": "e2",
+ "built_at": "2026-12-25T18:06:05Z",
+ "researched_at": "2026-12-25T17:21:01Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic Greek folk dance master from Crete or the Aegean, passionate about historical footwork and community circle dynamics.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Syrtos",
+   "Syrto",
+   "Sirtos",
+   "Sirto",
+   "Syrtos choros"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Syrtos",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Dragging the Chain: Greece's Ancient Living Circle",
+     "This is Syrtos. Ancient (attested 1st c. AD)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (EtKfru3fEWc)",
+     "Title card: Syrtos · Greece · Ancient (attested 1st c. AD)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The syrtos derives its name from the ancient Greek verb syro (σύρω), meaning to pull, drag, or lead.",
+     "Historical evidence traces its heritage to antiquity; C. T. Dimaras recorded an inscription from the reign of the Roman Emperor Caligula indicating that even in ancient times, the syrtos was regarded as a long-established local Greek dance tradition."
+    ],
+    "on_screen": [
+     "Map: Greece · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "As a foundational social dance, the syrtos serves as a primary expression of community unity and cultural memory.",
+     "In certain historic contexts, it carried deep solemnity: according to tradition, the defenders of Constantinople from Western Crete sang the Chaniotikos melodies during battle pauses, introducing these archetypal syrtos tunes to Crete upon their return.",
+     "Historically, lines were often strictly gender-segregated, with men and women dancing in separate chains or parallel lines that merged during festivities.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers join in an open circle or a meandering line, facing to the right and moving counterclockwise.",
+     "Handholds vary by regional tradition: dancers may hold hands with elbows bent at shoulder height in a 'W-frame' or keep arms lowered in a 'V-frame' during traveling steps, raising them high when dancing in place.",
+     "Watch for Sustarisma, Handkerchief Turn."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (EtKfru3fEWc)",
+     "Captions name each signature move as it appears",
+     "Formation: Open curving line or open circle moving counterclockwise; can break into pairs or dual parallel lines in specific regional variants."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Musical accompaniment for the syrtos varies across regions.",
+     "On the Aegean islands and Crete, ensembles rely on instruments like the Cretan lyra, violin, and laouto (lute).",
+     "Listen for the Cretan lyra, Violin, Laouto, Clarinet.",
+     "The pulse is 4/4 at about 100 beats a minute.",
+     "A melodic folk ensemble led by lyra, violin, or clarinet over rhythmic laouto strumming, driving an even slow-quick-quick cadence."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Ti Tha Yino, Ego Me Sena — Traditional (Bornova/Bournovalios Syrtos); Protos Chaniotikos — Traditional Cretan",
+     "Waveform or rhythm-pattern graphic: Slow (long beat) - Quick (short beat) - Quick (short beat)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The syrtos is performed in everyday social gatherings, village square festivals (panegyria), and family celebrations such as weddings.",
+     "Dancers wear local regional traditional dress, which ranges from the island costumes of the Aegean to the layered wool and embroidered attire of the northern mainland."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Greek traditional music authority Domna Samiou documented the structural similarities between Cretan syrtoi and the dances of Constantinople, Asia Minor, and the Aegean.",
+     "Historical accounts also note 19th-century scholar Rennell Rodd and historian C. T. Dimaras for their research into ancient attestations and folk origin theories of the dance.",
+     "Virtually every region and island group in Greece maintains its own recognized syrtos variant.",
+     "Derived structurally from ancient Greek chain dances such as the Hormos, the syrtos has evolved over two millennia into a vast family of regional chain, circle, and partner dances across Greece, Cyprus, and the Asia Minor Greek diaspora."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Syrtos is variant of Kalamatianos: Shares identical step structure with syrtos but played in a 7/8 meter.",
+     "Syrtos is sibling of Sousta: Shares the springy 'sustarisma' rise-and-fall technique common to island dances."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Step right foot to the right in moving direction on the ball of the foot (long beat).",
+     "Step left foot across or next to right foot on the ball of the foot (short beat).",
+     "Count it: 1-2-3.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Travel from the Aegean islands to the rugged mountains of Crete to discover how a ancient Greek dragging dance connects centuries of community life.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the 6-step travel pattern moving to the right on the balls of the feet.",
+   "level": "Basic Line Step",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the 6-step travel pattern moving to the right on the balls of the feet..",
+      "Level: Basic Line Step. Difficulty of the dance overall: beginner.",
+      "Your instructor: An energetic Greek folk dance master from Crete or the Aegean, passionate about historical footwork and community circle dynamics."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright torso with weight centered over the balls of the feet; elbows bent high in W-frame or arms extended low in V-frame.",
+      "Joined hands raised to shoulder height in W-frame or lowered in V-frame; lead dancer holds a rolled handkerchief connected to the second dancer.",
+      "Torso faces moving direction (right) during traveling steps and turns slightly toward circle center during steps in place."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3. The meter is 4/4.",
+      "Rhythm pattern: Slow (long beat) - Quick (short beat) - Quick (short beat).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step right foot to the right in moving direction on the ball of the foot (long beat).",
+      "Step 2: Step left foot across or next to right foot on the ball of the foot (short beat).",
+      "Footwork from the sources: Six small steps per two measure phrase taken on the balls of the feet, moving counterclockwise to the right, incorporating a springy rise-and-fall motion (sustarisma). Never danced as flat-footed sliding steps.",
+      "Drill: Practice the slow-quick-quick weight transfer moving counterclockwise."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step right foot to the right on the ball of the foot (short beat).",
+      "Step 4: Step left foot forward or across to the right (long beat).",
+      "Drill: Drill small steps keeping heels slightly off the floor."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintain steady shoulder-height W-frame hand hold with adjacent dancers."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid dancing flat on the heels or using wide side-chassé steps."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the rhythmic slow-quick-quick pattern using alternating foot taps while seated in a curve, raising arms in W-frame. · For children: Leader Follower Chain: Children form a line holding a handkerchief between the leader and second child; when the music stops (Koftos style), everyone shouts 'Hey' and freezes."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rhythmic slow-quick-quick pattern using alternating foot taps while seated in a curve, raising arms in W-frame.",
+      "For children: Leader Follower Chain: Children form a line holding a handkerchief between the leader and second child; when the music stops (Koftos style), everyone shouts 'Hey' and freezes."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the 6-step travel pattern moving to the right on the balls of the feet..",
+      "As a foundational social dance, the syrtos serves as a primary expression of community unity and cultural memory.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Integrate the traditional springy knee flexing dynamic into the footwork.",
+   "level": "Sustarisma Elevation",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Integrate the traditional springy knee flexing dynamic into the footwork..",
+      "Level: Sustarisma Elevation. Difficulty of the dance overall: beginner.",
+      "Your instructor: An energetic Greek folk dance master from Crete or the Aegean, passionate about historical footwork and community circle dynamics."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright torso with weight centered over the balls of the feet; elbows bent high in W-frame or arms extended low in V-frame.",
+      "Joined hands raised to shoulder height in W-frame or lowered in V-frame; lead dancer holds a rolled handkerchief connected to the second dancer.",
+      "Torso faces moving direction (right) during traveling steps and turns slightly toward circle center during steps in place."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3. The meter is 4/4.",
+      "Rhythm pattern: Slow (long beat) - Quick (short beat) - Quick (short beat).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step right foot to the right (short beat).",
+      "Step 2: Step left foot next to right or slightly back (short beat).",
+      "Drill: Isolate ankle and knee flexing on count 1 (long beat)."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Sustarisma: Characteristic springy high-low elevation movement on the balls of the feet.",
+      "Handkerchief Turn: Improvised acrobatic turn or leap by the lead dancer while anchored by the second dancer holding a twisted handkerchief.",
+      "Drill: Combine flexed knee cushion with steps 2 through 6 in continuous motion."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid dancing flat on the heels or using wide side-chassé steps."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the rhythmic slow-quick-quick pattern using alternating foot taps while seated in a curve, raising arms in W-frame. · For children: Leader Follower Chain: Children form a line holding a handkerchief between the leader and second child; when the music stops (Koftos style), everyone shouts 'Hey' and freezes."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rhythmic slow-quick-quick pattern using alternating foot taps while seated in a curve, raising arms in W-frame.",
+      "For children: Leader Follower Chain: Children form a line holding a handkerchief between the leader and second child; when the music stops (Koftos style), everyone shouts 'Hey' and freezes."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3.",
+      "Full tempo, the whole sequence, twice. Formation: Open curving line or open circle moving counterclockwise; can break into pairs or dual parallel lines in specific regional variants."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate the traditional springy knee flexing dynamic into the footwork..",
+      "Greek traditional music authority Domna Samiou documented the structural similarities between Cretan syrtoi and the dances of Constantinople, Asia Minor, and the Aegean.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Syrtos",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Syrtos.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: An energetic Greek folk dance master from Crete or the Aegean, passionate about historical footwork and community circle dynamics."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright torso with weight centered over the balls of the feet; elbows bent high in W-frame or arms extended low in V-frame.",
+      "Joined hands raised to shoulder height in W-frame or lowered in V-frame; lead dancer holds a rolled handkerchief connected to the second dancer.",
+      "Torso faces moving direction (right) during traveling steps and turns slightly toward circle center during steps in place."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3. The meter is 4/4.",
+      "Rhythm pattern: Slow (long beat) - Quick (short beat) - Quick (short beat).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step right foot to the right (short beat).",
+      "Step 2: Step left foot next to right or slightly back (short beat)."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Sustarisma: Characteristic springy high-low elevation movement on the balls of the feet.",
+      "Handkerchief Turn: Improvised acrobatic turn or leap by the lead dancer while anchored by the second dancer holding a twisted handkerchief."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid dancing flat on the heels or using wide side-chassé steps."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the rhythmic slow-quick-quick pattern using alternating foot taps while seated in a curve, raising arms in W-frame. · For children: Leader Follower Chain: Children form a line holding a handkerchief between the leader and second child; when the music stops (Koftos style), everyone shouts 'Hey' and freezes."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rhythmic slow-quick-quick pattern using alternating foot taps while seated in a curve, raising arms in W-frame.",
+      "For children: Leader Follower Chain: Children form a line holding a handkerchief between the leader and second child; when the music stops (Koftos style), everyone shouts 'Hey' and freezes."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3.",
+      "Full tempo, the whole sequence, twice. Formation: Open curving line or open circle moving counterclockwise; can break into pairs or dual parallel lines in specific regional variants."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Syrtos.",
+      "Derived structurally from ancient Greek chain dances such as the Hormos, the syrtos has evolved over two millennia into a vast family of regional chain, circle, and partner dances across Greece, Cyprus, and the Asia Minor Greek diaspora.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 100,
+  "meter": "4/4",
+  "rhythm_pattern": "Slow (long beat) - Quick (short beat) - Quick (short beat)",
+  "instruments": [
+   "Cretan lyra",
+   "Violin",
+   "Laouto",
+   "Clarinet"
+  ],
+  "vocal_style": "Traditional Greek folk vocals, often structured in poetic verse couplets sung by line leaders or soloist.",
+  "musical_form": "Strophic regional folk melodies played in repeated phrasing, occasionally features staccato musical cuts (in Koftos style).",
+  "mood": [
+   "Stately",
+   "Joyful",
+   "Springy",
+   "Celebratory"
+  ],
+  "sound_description": "A melodic folk ensemble led by lyra, violin, or clarinet over rhythmic laouto strumming, driving an even slow-quick-quick cadence.",
+  "listen_before_composing": [
+   "Ti Tha Yino, Ego Me Sena — Traditional (Bornova/Bournovalios Syrtos)",
+   "Protos Chaniotikos — Traditional Cretan"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Syrtos (Greece). Meter 4/4. Tempo about 100 bpm. Rhythm pattern: Slow (long beat) - Quick (short beat) - Quick (short beat). Instruments: Cretan lyra, Violin, Laouto, Clarinet. Vocal style: Traditional Greek folk vocals, often structured in poetic verse couplets sung by line leaders or soloist.. Form: Strophic regional folk melodies played in repeated phrasing, occasionally features staccato musical cuts (in Koftos style).. Mood: Stately, Joyful, Springy, Celebratory. It should sound like this: A melodic folk ensemble led by lyra, violin, or clarinet over rhythmic laouto strumming, driving an even slow-quick-quick cadence. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 70
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 100
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "EtKfru3fEWc",
+   "checked_by_vision_model": true,
+   "title": "Πελοπόννησος - Καλαματιανός"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The syrtos is performed in everyday social gatherings, village square festivals (panegyria), and family celebrations such as weddings. Dancers wear local regional traditional dress, which ranges from the island costumes of the Aegean to the layered wool and embroidered attire of the northern mainland. A central prop used across almost all variants is the fabric handkerchief (mantili), held by its corners between the lead soloist and the second dancer in line, allowing the leader to perform dramatic balance-defying maneuvers without falling.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ADancing_Nymphs.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Dancing_Nymphs.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Dancing_Nymphs.JPG/1280px-Dancing_Nymphs.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Muriel Pécastaing-Boissière pour Cédric Boissière / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADancing_Nymphs.JPG",
+    "description": "Seven naked women dancing (nymphs ?), bronze, 8th century BCE"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Close-ups of embroidered traditional leather boots and soft shoes on cobblestone.",
+   "Tightly twisted cloth handkerchief joining two hands in mid-air.",
+   "Open circle of dancers curving against an island sea backdrop."
+  ],
+  "costume_notes": "The syrtos is performed in everyday social gatherings, village square festivals (panegyria), and family celebrations such as weddings. Dancers wear local regional traditional dress, which ranges from the island costumes of the Aegean to the layered wool and embroidered attire of the northern mainland. A central prop used across almost all variants is the fabric handkerchief (mantili), held by its corners between the lead soloist and the second dancer in line, allowing the leader to perform dramatic balance-defying maneuvers without falling.",
+  "setting_notes": "As a foundational social dance, the syrtos serves as a primary expression of community unity and cultural memory. In certain historic contexts, it carried deep solemnity: according to tradition, the defenders of Constantinople from Western Crete sang the Chaniotikos melodies during battle pauses, introducing these archetypal syrtos tunes to Crete upon their return. Historically, lines were often strictly gender-segregated, with men and women dancing in separate chains or parallel lines that merged during festivities. In pair variants found in Thrace or the islands, the dance functions as an improvised courtship ritual where partners dance opposite each other without physical touching.",
+  "map": {
+   "country": "Greece",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1 2 3"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Step to the right and left",
+    "counts": "1-2-3",
+    "description": "Stepping to the right and left with alternate footwork"
+   }
+  ]
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Syrtos",
+  "https://www.wikidata.org/wiki/Q1419075",
+  "https://fr.wikipedia.org/wiki/Syrtos",
+  "https://de.wikipedia.org/wiki/Syrtos"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "f2620ee6ada3a4bc4fa4abbeba56329f8b850c0a04c9318f7bec43f64856a45a",
+ "hero_checked": "pass"
+}

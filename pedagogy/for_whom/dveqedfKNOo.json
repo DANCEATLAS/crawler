@@ -31,6 +31,26 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-24"
+  },
+  {
+   "start": 600,
+   "end": 823,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 1,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any dancing steps as it is a closing check-in and outro.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said to anyone",
+    "said elsewhere",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-25"
   }
  ],
  "moves": [
@@ -110,10 +130,21 @@
    "reader": "gemini-3.1-flash-lite",
    "checker": "gemini-3.5-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "12:48",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher checks in with the learners to ask how they are feeling and if they managed to stay in meditation.",
+   "cue": "How are you feeling?",
+   "case": "These learners have just completed a dance meditation session.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {},
- "read_to": 600,
+ "read_to": 823,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "people seeking a dance meditation practice"

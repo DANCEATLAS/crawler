@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kuduro-angola",
  "name": "Kuduro",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AO"
@@ -42,34 +42,34 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kuduro",
   "wikidata_qid": "Q1191544",
   "unesco": false,
-  "hero_video_youtube_id": "HYhaQ5MGRZY",
+  "hero_video_youtube_id": "aUktyJiOlUw",
   "video_stack": [
    {
-    "youtube_id": "HYhaQ5MGRZY",
+    "youtube_id": "aUktyJiOlUw",
     "role": "hero",
-    "title": "Kuduro avec L'EVAZION ! FLASHMOB 2022",
-    "channel": "L'Effet des Faits",
+    "title": "Angola Afrohouse/Kuduro",
+    "channel": "AfroConex",
     "hd": true
    },
    {
-    "youtube_id": "Q_5JRE7aEX0",
+    "youtube_id": "CM6306XGPAU",
     "role": "rendition",
-    "title": "Jamie Borthwick & Michelle Tsiakkas Salsa to Danza Kuduro by Don Omar & Lucenzo  ✨ BBC Strictly 2024",
-    "channel": "BBC Strictly Come Dancing",
+    "title": "Afro house toques angolanos #tiktokangola #angola #dance #kuduro #afrohouse #mix #viral #short",
+    "channel": "Pyter No Beat ",
     "hd": true
    },
    {
-    "youtube_id": "44bK7OXmpRw",
+    "youtube_id": "jSwXVVQ1AVg",
     "role": "rendition",
-    "title": "GANGNAM KUDURO - DON OMAR X PSY / SPREEUFER MASHUP / DANCE FITNESS / BMC",
-    "channel": "BEAST MOVERS CREW",
+    "title": "2020 African dance Kuduro #angola uige",
+    "channel": "AfroKanza ",
     "hd": true
    },
    {
-    "youtube_id": "EFCOsf7aAmw",
+    "youtube_id": "UhSHOQEIp84",
     "role": "rendition",
-    "title": "DANZA KUDURO - Don Omar & Lucenzo Zumba Fitness Choreography- Cardio Dance Workout (Choreo by Susan)",
-    "channel": "Susan Kane",
+    "title": "KUDURO DANCE ANGOLA | HAPPY NEW YEAR 2025",
+    "channel": "AfroKanza ",
     "hd": true
    }
   ],
@@ -108,12 +108,21 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-24T18:22:45Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-25T17:27:20Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "KfMDxy5BWdg",
+    "title": "Danza Kuduro Reels Dance Trend Tutorial | Danza Kuduro Instagram Dance Trend Tutorial",
+    "channel": "DANCE MARINE",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "semba",
    "kizomba",
@@ -378,14 +387,8 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "study_video": "lesson"
@@ -521,17 +524,177 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "Q6LCJADfVCs",
+   "url": "https://www.youtube.com/watch?v=Q6LCJADfVCs",
+   "title": "Apprendre à DANSER LE KUDURO en 5 minutes",
+   "channel": "Kostas Markadas",
+   "analysed_on": "2026-12-25",
+   "level": "beginner",
+   "language": "French",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces the Kuduro tutorial."
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "breakdown",
+     "note": "Explains the structure of 4 sets of 8 counts."
+    },
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "breakdown",
+     "note": "First 8 counts: side-to-side steps with a hop."
+    },
+    {
+     "t": "1:01",
+     "seconds": 61,
+     "segment": "breakdown",
+     "note": "Second 8 counts: backward steps and weight shifts."
+    },
+    {
+     "t": "1:32",
+     "seconds": 92,
+     "segment": "breakdown",
+     "note": "Third 8 counts: forward and backward steps with a cross."
+    },
+    {
+     "t": "2:04",
+     "seconds": 124,
+     "segment": "breakdown",
+     "note": "Fourth 8 counts: turn sequence."
+    },
+    {
+     "t": "4:08",
+     "seconds": 248,
+     "segment": "follow_along",
+     "note": "Full routine practice with counts."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Premier Huit",
+     "counts": "1-8",
+     "description": "Step right, cross left, step right, hop on right while lifting left; repeat to the left."
+    },
+    {
+     "name": "Deuxième Huit",
+     "counts": "1-8",
+     "description": "Three steps back starting right, point left, weight shift forward to left, point right, step back right, point left."
+    },
+    {
+     "name": "Troisième Huit",
+     "counts": "1-8",
+     "description": "Weight shifts starting left, step left, hop/cross right behind, step back left, step back right."
+    },
+    {
+     "name": "Quatrième Huit",
+     "counts": "1-8",
+     "description": "Hop sequence followed by a full turn to the left in two half-turn increments."
+    }
+   ],
+   "cues": [
+    "On va partir de la jambe droite",
+    "On va sautiller",
+    "On recule la jambe droite",
+    "On va pointer",
+    "Un quart de tour à gauche"
+   ],
+   "images": [
+    "C'est une base de Bachata"
+   ],
+   "common_mistakes": [
+    "Forgetting to keep the left leg fixed during the turn sequence."
+   ],
+   "teacher_style": "The teacher uses a structured, count-based approach, breaking the routine into four sets of eight counts. He maintains a clear, instructional tone and demonstrates each segment slowly before combining them.",
+   "distinctive_method": "The teacher addresses a rhythmic 'particularity' by offering two different counting solutions (counting to 9 or repeating count 1) to handle a directional transition.",
+   "what_works": [
+    "The use of a large mirror allows students to see both the front and back of the movements simultaneously.",
+    "Clear segmentation into 'huit' (eights) makes the choreography manageable."
+   ],
+   "what_hinders": [
+    "A microphone failure occurs at 2:54, though on-screen text explains the issue.",
+    "The counting becomes complex during the turn transition (counting to 9 or repeating 1)."
+   ],
+   "evidence": [
+    {
+     "start_s": 20,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "Teacher demonstrates side steps with a cross and a back-leg lift hop.",
+     "viewpoint": "front and mirror",
+     "cannot_infer": "exact weight distribution during the hop",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 101,
+     "end_s": 131,
+     "topic": "movement",
+     "observation": "Teacher performs backward walking steps followed by toe points.",
+     "viewpoint": "front and mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 132,
+     "end_s": 203,
+     "topic": "movement",
+     "observation": "Teacher demonstrates a forward step followed by a cross-behind and backward steps.",
+     "viewpoint": "front and mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 204,
+     "end_s": 253,
+     "topic": "movement",
+     "observation": "Teacher executes a turn sequence using the balls of the feet to rotate.",
+     "viewpoint": "front and mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 315,
+     "end_s": 343,
+     "topic": "teaching",
+     "observation": "Teacher explains the timing offset at the end of the fourth set of eight.",
+     "viewpoint": "front and mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 408,
+     "end_s": 480,
+     "topic": "movement",
+     "observation": "Teacher performs the entire sequence continuously with vocal counts.",
+     "viewpoint": "front and mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 2,
+  "gaps": 1,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/kuduro-angola.json"
  },
- "fingerprint": "7a380b167d6a75a1",
- "updated": "2026-12-24"
+ "fingerprint": "d718e391d33699a2",
+ "updated": "2026-12-25"
 }

@@ -1,13 +1,98 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex Baroque arm positions",
+          "Long endurance sets"
+        ],
+        "counts": "Simple 1-2-3-4 counts.",
+        "duration_minutes": "3",
+        "game_version": "A 'follow the leader' circle where children must freeze during the 'pas de rigaudon' beats."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping",
+          "Rapid turns",
+          "High-impact hopping"
+        ],
+        "counts": "Focus on the 1-2, 1-2 duple pulse.",
+        "seated_version": "Perform the hand-clapping patterns and rhythmic foot-tapping while seated.",
+        "standing_version": "Replace the hopping 'pas de rigaudon' with gentle weight shifts or heel taps.",
+        "tempo_and_range": "Reduce the tempo to a comfortable walking pace; minimize the height of any lifts."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "In folk circle versions, hands are clapped toward the center; in courtly versions, arms may be raised or held in formal positions.",
+      "difficulty": "intermediate",
+      "footwork": "The 'pas de rigaudon' is a hopping step performed on the spot without lateral or forward travel.",
+      "formation_and_space": "Commonly a circle (ronde) or a double line of couples.",
+      "hips_and_torso": "Stable torso to support the rapid movement of the legs.",
+      "levels_and_jumps": "Frequent small hops and jumps; folk versions encourage jumping 'as high as they can'.",
+      "partnering": "Partners face each other for specific 'ballet' figures or interact within the circle.",
+      "posture": "Upright and gallant in courtly versions; vigorous and grounded in folk versions.",
+      "signature_moves": [
+        {
+          "description": "A jumping step executed on the spot with leg movements but no change in floor position.",
+          "name": "Pas de rigaudon"
+        }
+      ],
+      "tempo_feel": "Very lively and jumping (allegro).",
+      "what_to_avoid": "Avoid traveling during the pas de rigaudon; the step must remain centered."
+    },
+    "music_profile": {
+      "instruments": [
+        "Fiddle",
+        "Galoubet",
+        "Tambourin",
+        "Harpsichord",
+        "Voice"
+      ],
+      "meter": "2/2",
+      "mood_keywords": [
+        "lively",
+        "cheerful",
+        "festive",
+        "sprightly"
+      ],
+      "musical_form": "Binary (A-B) or ternary (A-B-A), often paired as Rigodon I and II.",
+      "reference_recordings": [
+        {
+          "artist": "Maurice Ravel",
+          "title": "Le Tombeau de Couperin: Rigaudon"
+        },
+        {
+          "artist": "George Frideric Handel",
+          "title": "Water Music: Rigaudon"
+        }
+      ],
+      "rhythm_pattern": "Regular 8-bar phrases starting with a quarter-note anacrusis.",
+      "sound_description": "A brisk, driving duple rhythm characterized by clear, regular phrasing. It often features two or three sustained half-notes at the beginning of a phrase followed by rapid eighth-note movement.",
+      "tempo_bpm": "110",
+      "vocal_style": "Rhythmic singing used to accompany dancing in the absence of instruments."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Pas de rigaudon (hopping on the spot)",
+        "Counter-clockwise promenade in a circle",
+        "Hand clapping toward the center of the circle",
+        "Turning to face the partner behind",
+        "Turning to face the partner in front"
+      ],
+      "formation": "Circle of alternating men and women, or couple-based figures.",
+      "level_notes": "Requires high energy and leg agility for the hopping steps.",
+      "rhythm": "Lively duple meter (2/2 or 2/4) with a quarter-note upbeat."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "d0261ed1aa710fd35881277cf1f5389ec8487a85ba80d624dfbfd17113a874cc",
+  "fingerprint": "8c90f1a0e09e097f1d6f34a5d11ac6235c6c822fd0e7f5c6df51ba93d1881574",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +100,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do the 'rude' northern versions of the Rigodon differ choreographically from the 'lighter' southern versions? Evidence needed: https://it.wikipedia.org/wiki/Rigaudon"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +117,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific leg movements executed during the 'pas de rigaudon' while the dancer remains on the spot? Evidence needed: https://fr.wikipedia.org/wiki/Rigaudon"
     ]
   },
   "id": "atlas:rigodon",
@@ -45,8 +129,27 @@
   ],
   "music_options": [],
   "name": "Rigodon",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "23bdad6c39c31f95",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Rigaudon",
+      "question": "What are the specific leg movements executed during the 'pas de rigaudon' while the dancer remains on the spot?",
+      "source": "https://fr.wikipedia.org/wiki/Rigaudon",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources state the legs move while the body stays stationary, but do not detail the specific kicks or flicks required for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "deafe4bd75fb2052",
+      "next_evidence": "https://it.wikipedia.org/wiki/Rigaudon",
+      "question": "How do the 'rude' northern versions of the Rigodon differ choreographically from the 'lighter' southern versions?",
+      "source": "https://it.wikipedia.org/wiki/Rigaudon",
+      "status": "candidate_unreviewed",
+      "why_needed": "The Italian source mentions this distinction but does not describe the specific physical differences in the steps."
+    }
+  ],
+  "research_file": "research_results/rigodon.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +161,12 @@
   "slug": "rigodon",
   "sources": [
     "https://en.wikipedia.org/wiki/Rigaudon",
-    "https://fr-academic.com/dic.nsf/frwiki/1435479"
+    "https://www.wikidata.org/wiki/Q383845",
+    "https://fr.wikipedia.org/wiki/Rigaudon",
+    "https://es.wikipedia.org/wiki/Rigodón",
+    "https://de.wikipedia.org/wiki/Rigaudon",
+    "https://it.wikipedia.org/wiki/Rigaudon",
+    "https://archive.org/details/danceman058"
   ],
   "state": "researching",
   "video_evidence": [

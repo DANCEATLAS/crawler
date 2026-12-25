@@ -5,9 +5,9 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 1,
   "one_witness": 12,
-  "missing": 17
+  "missing": 16
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -149,7 +149,20 @@
    "state": "missing"
   },
   "recordings": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Songs of the Country (medley): Come Lasses and Lads / Come All You Jolly Ploughboys / This Is My Poor Old Horse / Robin Spraggon's Auld Grey Mare",
+     "performer": "The Massed Bands of the Household Division & The Bach Choir",
+     "musicbrainz": "d7c61bb4-10b8-4002-88d0-7fd8a52cf7ab",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
   },
   "free_recordings": {
    "state": "missing",
@@ -191,5 +204,5 @@
   "the_tradition_is_named": "United Kingdom, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-22"
+ "updated": "2026-12-25"
 }

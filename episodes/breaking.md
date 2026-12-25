@@ -1,6 +1,6 @@
 # Breaking — episode pack
 
-*Status: draft · built 2026-12-23 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check
 
@@ -342,10 +342,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 5
-Cues: tuck your shoulder in; kick your leg out; turn to your left hand
+Cues: tuck your shoulder in; kick your leg out; turn to your left hand; tighten your core; bring your knees to your chest; keep your legs tight; pop your hips
 Common mistakes the studied teachers name: landing on shoulder causing windmill burns; not tucking the shoulder in
 
 Sources (9): https://en.wikipedia.org/wiki/Breakdancing; https://www.wikidata.org/wiki/Q169737; https://es.wikipedia.org/wiki/Breakdance; https://fr.wikipedia.org/wiki/Breakdance; https://pt.wikipedia.org/wiki/Breakdance; https://de.wikipedia.org/wiki/Breakdance; https://archive.org/details/OralLiteratureInAfrica; https://archive.org/details/smash-hits-1981-06-11

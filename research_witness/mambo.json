@@ -1,0 +1,159 @@
+{
+ "slug": "mambo",
+ "version": 4,
+ "fingerprint": "eea7a56c10ab46f8",
+ "asked_at": "2026-12-25T18:23:42Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Mambo_(dance)",
+   "kind": "encyclopedia",
+   "chars": 3754
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Mambo_(baile)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Mambo",
+   "kind": "encyclopedia",
+   "chars": 6123
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Mambo",
+   "kind": "encyclopedia",
+   "chars": 833
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Mambo",
+   "kind": "encyclopedia",
+   "chars": 3162
+  },
+  {
+   "url": "https://revista.amtap.md/wp-content/files_mf/162219376419.Ceausov_Dansurilesimfonicedinwestsidestory.pdf",
+   "kind": "study",
+   "chars": 770,
+   "index": "doaj",
+   "title": "SYMPHONIC DANCES FROM L. BERNSTEIN’S WEST SIDE STORY IN THE ASPECT OF CONDUCTING INTERPRETATION"
+  },
+  {
+   "url": "https://shs.hal.science/halshs-00082779v1",
+   "kind": "study",
+   "chars": 476,
+   "index": "hal",
+   "title": "L'esprit pantaï. Ou comment réanimer le carnaval de Nice"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED482843",
+   "kind": "study",
+   "chars": 756,
+   "index": "eric",
+   "title": "Dancetime! 500 Years of Social Dance. Volume II: 20th Century. [Videotape]."
+  },
+  {
+   "url": "https://doi.org/10.34096/cas.i11.4712",
+   "kind": "study",
+   "chars": 655,
+   "index": "doaj",
+   "title": "La reordenación urbana del disfrute"
+  },
+  {
+   "url": "https://hal.science/hal-05176416v1",
+   "kind": "study",
+   "chars": 1192,
+   "index": "hal",
+   "title": "La chanson congolaise de variétés et le bar-dancing comme terrain d'observation socio-anthropologique"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Mambo is a Latin dance of Cuba which was developed in the 1940s when the music genre of the same name became popular throughout Latin America.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mambo_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Mambo_(baile)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El mambo es un baile de Cuba que se desarrolló en la década de 1940 cuando el género musical del mismo nombre se popularizó en toda América."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The original mambo dance contains no breaking steps or basic steps at all.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mambo_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Mambo_(baile)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La danza del mambo original no contiene pasos de ruptura o pasos básicos en absoluto."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Pedro Aguilar was also nicknamed el cuchillo ('The knife') for his mambo dance style.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mambo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Le mambo se danse sur un rythme musical 4/4.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Mambo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "El nuevo estilo poseía una mayor influencia de las orquestas de jazz estadounidenses, y una instrumentación ampliada compuesta por cuatro o cinco trompetas",
+   "stands_on": "https://es.wikipedia.org/wiki/Mambo_(baile)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Mambo bezeichnet einen Musikstil, der sich nach 1930 in Kuba entwickelt hat, und den dazugehörigen Tanz",
+   "stands_on": "https://de.wikipedia.org/wiki/Mambo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "This style is sometimes danced to mambo music, but more often to salsa dura (old-school salsa).",
+   "stands_on": "https://en.wikipedia.org/wiki/Mambo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 2,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 4,
+  "hal": 2,
+  "eric": 3
+ }
+}

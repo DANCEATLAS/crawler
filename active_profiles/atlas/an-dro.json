@@ -1,13 +1,111 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Yanking partners' pinkies",
+          "Kicking or swinging feet forward",
+          "Breaking chain alignment while running"
+        ],
+        "counts": "8-beat musical motifs: 4 counts rolling forward, 4 counts rolling back.",
+        "duration_minutes": "10-15 minutes of structured chain dancing and vocal responsiveness.",
+        "game_version": "Dance the Chanj Tu variant where dancers listen for call words like 'haut' and 'bas' to raise or drop arms, followed by clapping and switching places."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid directional turns",
+          "Aggressive pulling on linked fingers",
+          "Deep knee bends"
+        ],
+        "counts": "Standard 8-count phrase: 1-4 leftward progression with arm roll up, 5-8 reset with arm sweep down.",
+        "seated_version": "Perform the 8-count sequence seated in a semicircle: tap left heel out, close right, tap left, pause on count 4; tap right, mark left, tap right, pause on count 8, coordinating with the arm roll.",
+        "standing_version": "Dance in an open line with supported balance, taking minimal lateral steps to the left and keeping feet close to the floor without jumps or knee strain.",
+        "tempo_and_range": "Perform at a reduced tempo of 75-80 bpm with smaller hand circles and narrow step width."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Adjacent dancers hook little fingers; hands wind inward and upward to horizontal forward extension on count 4, then unwind downward and backward along a wide curve through count 8.",
+      "difficulty": "beginner",
+      "footwork": "Polka-like branle double: counts 1-3 step left-right-left with lateral travel; count 4 hold; counts 5-7 step right-left-right almost in place; count 8 hold.",
+      "formation_and_space": "Open winding chain or circle drifting clockwise/leftward across the dance floor, led by the left-end dancer in spirals.",
+      "hips_and_torso": "Torso remains upright and oriented toward the center of the ring or angled slightly leftward throughout.",
+      "levels_and_jumps": "Strictly grounded flat-foot steps with light weight transfers; no kicks, jumps, or leg swings.",
+      "partnering": "Communal line; dancers alternate men and women by convention, linking via hooked pinkies without individual partnering.",
+      "posture": "Erect torso with relaxed, resilient knees.",
+      "signature_moves": [
+        {
+          "description": "Continuous circular winding of the arms reaching horizontal on count 4 and sweeping back on count 8.",
+          "name": "Enroulement des bras"
+        },
+        {
+          "description": "Three lateral progressive steps to the left followed by an unweighted pause on count 4.",
+          "name": "Branle double vers la gauche"
+        }
+      ],
+      "tempo_feel": "Steady, rolling, wave-like progression created by the contrast between wide leftward steps and in-place rightward steps.",
+      "what_to_avoid": "Kicking or swinging the unweighted resting foot forward, pulling aggressively on partners' pinky fingers, or turning the torso away from center."
+    },
+    "music_profile": {
+      "instruments": [
+        "Bombarde",
+        "Biniou",
+        "Accordion",
+        "Flute",
+        "Vocals"
+      ],
+      "meter": "2/4 or 4/4",
+      "mood_keywords": [
+        "driving",
+        "rhythmic",
+        "communal",
+        "steady",
+        "lively"
+      ],
+      "musical_form": "Regular repeating two-part strophic dance tune matching the eight-beat double branle motif.",
+      "reference_recordings": [
+        {
+          "artist": "Alan Stivell",
+          "title": "An-dro"
+        },
+        {
+          "artist": "Matmatah",
+          "title": "Lambé An Dro (La Ouache)"
+        },
+        {
+          "artist": "Carlos Núñez",
+          "title": "Saint-Patrick andro (Un Galicien en Bretagne)"
+        }
+      ],
+      "rhythm_pattern": "Even, binary pulse with equal rhythmic subdivisions across an eight-count phrasing structure.",
+      "sound_description": "A piercing, resonant dialogue between the reedy bombarde and biniou or a rhythmic call-and-response vocal delivery over an unwavering 90 bpm binary march, driving a perpetual leftward momentum.",
+      "tempo_bpm": "90",
+      "vocal_style": "Kan ha diskan call-and-response singing, featuring an alternating lead singer and answering chorus."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Starting with arms hanging down and little fingers linked, step side-left on the left foot (count 1)",
+        "Close the right foot next to the left while beginning to roll forearms forward (count 2)",
+        "Step side-left again on the left foot (count 3)",
+        "Hold weight on the left foot with right foot resting lightly unweighted, arms reaching horizontal forward extension (count 4)",
+        "Step right foot in place or slightly right as arms begin to unroll downward (count 5)",
+        "Mark pulse with left foot on the spot without taking weight (count 6)",
+        "Step right foot on the spot, arms sweeping back in an ample downward curve (count 7)",
+        "Hold weight on right foot with left foot resting lightly unweighted, resetting arms for the next cycle (count 8)"
+      ],
+      "formation": "Open chain or circular line, dancers facing center or slightly left, connected by hooked little fingers",
+      "level_notes": "Beginner accessible due to simple foot patterns, but requires coordinating the continuous arm winding cycle with lateral foot steps.",
+      "rhythm": "Binary 2/4 or 4/4 meter counted in repeating 8-beat phrases"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b0b4c8d2370baff947af7b8c9a40f64e2c54b0bd5bba9085c56a6c4d53e90d42",
+  "fingerprint": "3f141a59fb505a8b73a387b73d7ea5eba80fc9c6fa75ee7b2cbb8fe824c0ee8e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +113,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -57,7 +152,11 @@
   "slug": "an-dro",
   "sources": [
     "https://en.wikipedia.org/wiki/An_dro",
-    "https://en.wikipedia.org/wiki/Breton_dance"
+    "https://www.wikidata.org/wiki/Q482415",
+    "https://fr.wikipedia.org/wiki/An_dro",
+    "https://pt.wikipedia.org/wiki/An_Dro",
+    "https://de.wikipedia.org/wiki/An_Dro",
+    "https://it.wikipedia.org/wiki/An_Dro"
   ],
   "state": "researching",
   "video_evidence": [

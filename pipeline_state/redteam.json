@@ -1049,9 +1049,69 @@
      "on": "2026-12-24"
     }
    ]
+  },
+  {
+   "id": "R71",
+   "what": "The audio phase offset between the mentor's synthetic counting beat and the transient peaks of real acoustic percussion instruments.",
+   "why": "A learner trying to step on the beat will experience an unresolvable conflict between audio and visual cues, causing chronic mistiming.",
+   "fill": "A digital signal processing alignment script measuring onset detector variance against human dance stomps.",
+   "count": "0 of 1175 dances",
+   "named_by": [
+    {
+     "chair": "motion_engineer",
+     "part": "music",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "R72",
+   "what": "The phase-shift between musical downbeat and the physical initiation of a movement in different cultural styles.",
+   "why": "If the mentor forces Western 'on the beat' timing, many world dances will feel robotic and incorrect to native practitioners.",
+   "fill": "Audio-kinesthetic synchronization studies for non-Western rhythm structures.",
+   "count": "1175 dance styles.",
+   "named_by": [
+    {
+     "chair": "motion_engineer",
+     "part": "music",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "R73",
+   "what": "The mapping of musical dynamics (crescendo/decrescendo) to corresponding dance intensity or movement volume.",
+   "why": "A dancer who moves with constant force regardless of music dynamics fails the aesthetic and emotional intent of the dance.",
+   "fill": "Volume and intensity modulation rules per dance style.",
+   "count": "1175 dance styles.",
+   "named_by": [
+    {
+     "chair": "motion_engineer",
+     "part": "music",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "R74",
+   "what": "The 'musical call-and-response' lexicon for partner lead-follow signaling.",
+   "why": "Without knowing which musical cues trigger specific lead changes, the mentor cannot teach the dance as a conversation between partners.",
+   "fill": "Categorized list of musical cues linked to specific movement transitions.",
+   "count": "500 partner dances.",
+   "named_by": [
+    {
+     "chair": "motion_engineer",
+     "part": "music",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-25"
+    }
+   ]
   }
  ],
- "last_id": 70,
+ "last_id": 74,
  "chairs_named_as_missing": [
   {
    "by": "parent_of_a_small_child",
@@ -1184,6 +1244,12 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-24",
    "who": "An ergonomist specializing in wearable weight distribution and long-term sensory immersion."
+  },
+  {
+   "by": "motion_engineer",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-25",
+   "who": "A choreomusicologist who specializes in the intersection of indigenous rhythm notation and movement physics."
   }
  ],
  "said_to_be_wrong": [
@@ -1212,7 +1278,7 @@
    "says": "I6. The glasses cannot see the dancer. (Glasses with outward-facing depth sensors already see the user's lower body and feet through wide-angle stereo IR lenses.)"
   }
  ],
- "turn": 13,
+ "turn": 14,
  "sat": {
   "parent_of_a_small_child": 1,
   "kindergarten_teacher": 1,
@@ -1226,6 +1292,7 @@
   "ethnomusicologist": 1,
   "competitive_dancer": 1,
   "teacher_of_thirty_years": 1,
-  "glasses_engineer": 1
+  "glasses_engineer": 1,
+  "motion_engineer": 1
  }
 }

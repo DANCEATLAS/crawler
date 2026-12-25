@@ -1,25 +1,126 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Unsupervised performance near open fire",
+          "Excessive twisting while linked tightly at shoulders"
+        ],
+        "counts": "1-2-3-4 step count matching standard duple beat",
+        "duration_minutes": "5",
+        "game_version": "Follow-the-leader circle game where kids stay linked at the shoulders and react to shouted calls to hop or double-stamp."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping or hopping",
+          "Sudden tempo accelerations",
+          "Deep knee bending under load"
+        ],
+        "counts": "Count 1: step right; Count 2: cross left behind; Count 3: step right; Count 4: lift knee softly.",
+        "seated_version": "Perform side-tap right, cross-tap left behind, side-tap right, and seated knee lift while holding hand rails or maintaining shoulder contact.",
+        "standing_version": "Perform lateral steps without hopping, lifting the knee gently to low height while maintaining static hand support.",
+        "tempo_and_range": "Maintain slow steady 2/4 tempo without acceleration; limit leg lift height."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Verify thigh height reaches horizontal position during bent-knee front hop",
+          "source": "https://it.wikipedia.org/wiki/Arkan_(danza)"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Lateral root step sequence with knee lift hop",
+          "source": "https://en.wikipedia.org/wiki/Arkan_(dance)"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Basic single-leg balance and lateral hop capability",
+          "source": "https://it.wikipedia.org/wiki/Arkan_(danza)"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Group circle or semicircle formation connected shoulder-to-shoulder led by a caller",
+          "source": "https://it.wikipedia.org/wiki/Arkan_(danza)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms placed across neighbours' shoulders in a continuous chain",
+      "difficulty": "intermediate",
+      "footwork": "Right foot side step or double stamp, left foot cross-behind, right foot side step, hop on right foot while lifting bent left knee in front until thigh is parallel to ground",
+      "formation_and_space": "Closed circle or semicircle moving around a central point such as a bonfire",
+      "hips_and_torso": "Strong upright torso maintaining balance during rapid lateral shifts and hops",
+      "levels_and_jumps": "Hops on single leg with knee raised until thigh is parallel to the ground",
+      "partnering": "Group shoulder-hold connection in a unified circle",
+      "posture": "Upright, connected closely to adjacent dancers with arms extended over neighbours' shoulders",
+      "signature_moves": [
+        {
+          "description": "Side step right, cross left behind, side step right, hop right with bent left knee raised high",
+          "name": "Arkan root step"
+        },
+        {
+          "description": "Double stamping on the initial right side step as tempo accelerates",
+          "name": "Double stamp variation"
+        }
+      ],
+      "tempo_feel": "Accelerating and energetic",
+      "what_to_avoid": "Breaking the shoulder hold or losing synch with the leader's shouted rhythmic calls"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "2/4",
+      "mood_keywords": [
+        "energetic",
+        "intense",
+        "heroic",
+        "communal"
+      ],
+      "musical_form": "Accelerating repetitive Carpathian folk tune structure",
+      "reference_recordings": [
+        {
+          "artist": "The Ukrainians",
+          "title": "Arkan"
+        },
+        {
+          "artist": "Ruslana",
+          "title": "Arkan"
+        },
+        {
+          "artist": "Lemon Bucket Orkestra",
+          "title": "Arkan"
+        }
+      ],
+      "rhythm_pattern": "Driving 2/4 duple rhythm building in momentum",
+      "sound_description": "A driving 2/4 melody played at an accelerating tempo, punctuated by rhythmic shouts from the dance leader as momentum builds.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Shouted calls and signals from the leader during performance"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step right foot to the right side (or execute double stamp)",
+        "Cross left foot behind right foot",
+        "Step right foot to the right side again",
+        "Hop on right foot while lifting bent left knee in front until thigh is parallel to ground"
+      ],
+      "formation": "Circle or semicircle holding neighbours' shoulders",
+      "level_notes": "Begins with steady lateral root steps led by leader calls, increasing in speed and intensity.",
+      "rhythm": "2/4 duple meter with accelerating tempo"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "1ccc8141628c2846039fd1e14d3e1b2cb595c37fdec74cecbbcf8c0941f49477",
+  "fingerprint": "a604e3c754fd55a41d87d29752e927b3acd2f4419d7e8679d13dc89e0e23ca5e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
       "Human BDF consent/matching, moderation and measured session synchronization",
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
-    "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
-    ],
+    "research": [],
     "review": [
       "practitioner: current human review with evidence and scope",
       "teaching: current human review with evidence and scope",
@@ -34,7 +135,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific regional vocal commands are shouted by the lead dancer to trigger step variations during traditional performances? Evidence needed: Ethnomusicological field video recordings of rural Hutsul Arkan performances."
     ]
   },
   "id": "atlas:arkan",
@@ -45,8 +147,18 @@
   ],
   "music_options": [],
   "name": "Arkan",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "f1cf4a754126b66a",
+      "next_evidence": "Ethnomusicological field video recordings of rural Hutsul Arkan performances.",
+      "question": "What specific regional vocal commands are shouted by the lead dancer to trigger step variations during traditional performances?",
+      "source": "https://it.wikipedia.org/wiki/Arkan_(danza)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Interactive audio/video teaching models require exact vocal cue triggers to signal movement transitions."
+    }
+  ],
+  "research_file": "research_results/arkan.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +170,9 @@
   "slug": "arkan",
   "sources": [
     "https://en.wikipedia.org/wiki/Arkan_(dance)",
-    "Source: Arkan (dance) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Arkan_(dance)"
+    "https://www.wikidata.org/wiki/Q4791695",
+    "https://fr.wikipedia.org/wiki/Arkan_(danse)",
+    "https://it.wikipedia.org/wiki/Arkan_(danza)"
   ],
   "state": "researching",
   "video_evidence": [

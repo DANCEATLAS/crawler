@@ -1,0 +1,144 @@
+{
+ "slug": "an-dro",
+ "version": 4,
+ "fingerprint": "adf164d0a1362d1b",
+ "asked_at": "2026-12-25T18:07:50Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/An_dro",
+   "kind": "encyclopedia",
+   "chars": 848
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/An_dro",
+   "kind": "encyclopedia",
+   "chars": 5542
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/An_Dro",
+   "kind": "encyclopedia",
+   "chars": 2467
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/An_Dro",
+   "kind": "encyclopedia",
+   "chars": 5210
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/An_Dro",
+   "kind": "encyclopedia",
+   "chars": 2251
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "An Dro is a Breton folk dance in 4/4 or binary time originating in the Vannetais region.",
+   "stands_on": "https://en.wikipedia.org/wiki/An_dro",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://de.wikipedia.org/wiki/An_Dro",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Der An Dro (bretonisch: Die Drehung) ist ein bretonischer Reihen- oder Kreistanz im 2/4 Takt aus der Region von Vannes."
+    }
+   ]
+  },
+  {
+   "text": "Dancers link by hooking their little fingers and travel progressively to the left.",
+   "stands_on": "https://en.wikipedia.org/wiki/An_dro",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://it.wikipedia.org/wiki/An_Dro",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "In cerchio aperto (mod nevez) i ballerini si tengono per i mignoli e arrotolano e srotolano le braccia con ampi movimenti seguendo i passi (due a sinistra e due a destra) muovendosi in senso orario"
+    }
+   ]
+  },
+  {
+   "text": "An Dro derives directly from Renaissance branles doubles and older communal round dances.",
+   "stands_on": "https://fr.wikipedia.org/wiki/An_dro",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/An_Dro",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Wie der Pilé-menu entstand der An dro aus den Branles doubles der Renaissance, die ihrerseits von den alten Ronds abstammen."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The typical tempo of the music is played around 90 beats per minute.",
+   "stands_on": "https://de.wikipedia.org/wiki/An_Dro",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Couple figures appearing around World War I led directly to the creation of Kas a-barh as a separate dance.",
+   "stands_on": "https://fr.wikipedia.org/wiki/An_dro",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The arm movement characteristic of modern fest-noz dancing originated in the town of Baud.",
+   "stands_on": "https://fr.wikipedia.org/wiki/An_dro",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The step sequence takes eight beats broken into two halves, with feet resting on counts 4 and 8 without kicking.",
+   "stands_on": "https://pt.wikipedia.org/wiki/An_Dro",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Over 4,500 dancers gathered at the Festival Interceltique de Lorient in 2010 to dance the largest An Dro recorded.",
+   "stands_on": "https://fr.wikipedia.org/wiki/An_dro",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 1,
+  "otherwise": 2,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/An_Dro",
+   "quote": "Zur Zeit des Ersten Weltkriegs entstand der Kas a-barh.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

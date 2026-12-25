@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 4,
   "one_witness": 9,
-  "missing": 20
+  "missing": 16
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Zouk",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -123,13 +127,243 @@
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Kolé séré",
+     "by": "Jocelyne Béroard",
+     "year": null,
+     "wikidata": "Q109237161",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Laisse parler les gens",
+     "by": "Jocelyne Labylle",
+     "year": "2003",
+     "wikidata": "Q6474157",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Danse avec moi",
+     "by": "Les Déesses",
+     "year": "2007",
+     "wikidata": "Q3015596",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "On a changé",
+     "by": "Les Déesses",
+     "year": null,
+     "wikidata": "Q3352172",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Saveurs exotiques",
+     "by": "Les Déesses",
+     "year": null,
+     "wikidata": "Q3474534",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Kassav’",
+     "musicbrainz": "0efa01aa-2725-48af-a7df-273faa718ed6",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Jane Fostin",
+     "musicbrainz": "4315d6c1-12b0-491b-94a0-57ec83d2d170",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Jocelyne Béroard",
+     "musicbrainz": "21c48caf-4d15-4541-b7d3-103117c6db0b",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Jocelyne Labylle",
+     "musicbrainz": "71965988-92b8-4912-87a8-71823f5596f6",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "K‐Reen",
+     "musicbrainz": "b644b407-e8f0-4129-a4fd-44139596112d",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Les Déesses",
+     "musicbrainz": "f059ba4d-273b-4135-893b-38e73785ba94",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Tropical Family",
+     "musicbrainz": "41f95128-a546-46c6-899b-f9256d8c4cde",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "C4 Pedro",
+     "musicbrainz": "bd8badad-a9f6-43e7-a317-791d8a2c07b5",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Jacob Desvarieux",
+     "musicbrainz": "c8ecf6e0-9317-4b42-ad52-aa4dd1bf3df7",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Kaysha",
+     "musicbrainz": "2eecd1cd-31ae-42f3-9e30-300ffbd7f2ef",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Abysse",
+     "musicbrainz": "d0237d6f-3588-407c-bc26-d7897982ea2d",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Atim",
+     "musicbrainz": "e9f2ecf7-dd24-4917-a4aa-98947aca61fb",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Ayaman",
+     "musicbrainz": "437b7f0b-d548-480e-a66b-6957d7a6b4e9",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Battery Crémil",
+     "musicbrainz": "783c354c-64d6-433a-97fa-0fd583e29d54",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Camilo Domingos",
+     "musicbrainz": "f42c53fa-c2f0-4d24-9a79-8f56478b7a18",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Majestik Zouk",
+     "by": "Kassav'",
+     "year": "1989",
+     "wikidata": "Q3280487",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Tropical Family",
+     "by": "Tropical Family",
+     "year": "2013",
+     "wikidata": "Q14405717",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Vini Pou",
+     "by": "Kassav'",
+     "year": "1987",
+     "wikidata": "Q3560270",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "30 ans : Live au Stade de France",
+     "by": "Kassav'",
+     "year": "2009",
+     "wikidata": "Q2816051",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Alibi",
+     "by": "Jane Fostin",
+     "year": "2005",
+     "wikidata": "Q16020951",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "All U Need Is Zouk",
+     "by": "Kassav'",
+     "year": "2007",
+     "wikidata": "Q2837545",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "An ba chen'n la",
+     "by": "Kassav'",
+     "year": "1985",
+     "wikidata": "Q2844935",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ayé",
+     "by": "Kassav'",
+     "year": "1984",
+     "wikidata": "Q2875054",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Carnaval Tour 2005",
+     "by": "Kassav'",
+     "year": "2006",
+     "wikidata": "Q2939674",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Difé",
+     "by": "Kassav'",
+     "year": "1995",
+     "wikidata": "Q3027714",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
    "state": "missing"
@@ -165,5 +399,5 @@
   "the_tradition_is_named": "Guadeloupe, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

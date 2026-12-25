@@ -1,8 +1,8 @@
 {
  "slug": "varsovienne",
  "version": 4,
- "fingerprint": "309cc5141d54683b",
- "asked_at": "2026-12-20T17:46:28Z",
+ "fingerprint": "7099d183ac220f58",
+ "asked_at": "2026-12-25T18:07:42Z",
  "human_verified": false,
  "read_against": [
   {
@@ -31,9 +31,9 @@
    "chars": 2200
   },
   {
-   "url": "https://archive.org/details/winnerstunesofwo00winn",
+   "url": "https://archive.org/details/winnerstunesofwo00winn_0",
    "kind": "book",
-   "chars": 931
+   "chars": 1834
   }
  ],
  "not_fetched": [],
@@ -47,81 +47,87 @@
  ],
  "statements": [
   {
-   "text": "The Varsovienne premiered in Paris on November 2, 1852.",
+   "text": "The Varsovienne was premiered as a new ballroom dance at the Salle Paganini in Paris on 2 November 1852.",
    "stands_on": "https://en.wikipedia.org/wiki/Varsovienne",
    "said_too": [],
    "said_otherwise": [
     {
-     "source": "https://fr.wikipedia.org/wiki/Varsovienne",
+     "source": "https://it.wikipedia.org/wiki/Varsovienne",
      "kind": "encyclopedia",
      "the_same_encyclopedia": true,
-     "quote": "Apparue vers 1850, elle ne semble pas s'être maintenue au-delà de 1870."
+     "quote": "La danza ebbe origine intorno al 1850 a Varsavia, in Polonia."
     }
    ]
   },
   {
-   "text": "The dance is characterized by a signature pause motif.",
+   "text": "The original music and choreography were composed by Spanish musician Francisco Alonso.",
    "stands_on": "https://en.wikipedia.org/wiki/Varsovienne",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "The dance was composed by Francisco Alonso.",
+   "text": "Alphonse Leduc's 1853 sheet music published in London provided the first written dance instruction in English.",
    "stands_on": "https://en.wikipedia.org/wiki/Varsovienne",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "The Varsovienne is danced in 3/4 time.",
+   "text": "The dance combines the mazurka, polka, and polka redowa into a graceful sequence.",
    "stands_on": "https://archive.org/details/danceman067",
-   "said_too": [
+   "said_too": [],
+   "said_otherwise": [
     {
-     "source": "https://archive.org/details/danceman027",
-     "kind": "book",
+     "source": "https://it.wikipedia.org/wiki/Varsovienne",
+     "kind": "encyclopedia",
      "the_same_encyclopedia": false,
-     "quote": "STEP OF THE VARSOVIENNE.\nMusic in three-four time."
+     "quote": "Combina elementi del valzer, della mazurca e della polka."
     }
-   ],
+   ]
+  },
+  {
+   "text": "The first figure involves a polka redowa step to the left, pointing the right foot in second position on beat four, and resting on beats five and six.",
+   "stands_on": "https://archive.org/details/danceman027",
+   "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "The dance is known as 'Shoe the Donkey' in Ireland.",
+   "text": "The second part consists of two mazurka steps without turning, a turning polka redowa step, and a point in second position with rest.",
+   "stands_on": "https://archive.org/details/danceman027",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Henry Ford's Dance Orchestra recorded a piece titled Varsovienne as part of American Old Time dancing.",
    "stands_on": "https://en.wikipedia.org/wiki/Varsovienne",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "The dance was popular in 19th-century America.",
-   "stands_on": "https://it.wikipedia.org/wiki/Varsovienne",
+   "text": "In Ireland, the dance is known as 'Shoe the Donkey' and experiences revival in County Donegal.",
+   "stands_on": "https://en.wikipedia.org/wiki/Varsovienne",
    "said_too": [],
    "said_otherwise": []
   }
  ],
  "tally": {
-  "offered": 4,
+  "offered": 5,
   "names_nothing": 0,
-  "from_its_own_source": 0,
+  "from_its_own_source": 1,
   "not_in_the_source": 0,
   "reached_the_second_reader": 5,
-  "same": 1,
-  "otherwise": 1,
+  "same": 0,
+  "otherwise": 2,
   "part": 1,
-  "no": 1,
+  "no": 0,
   "the_two_differed": 0,
   "not_judged": 0,
   "in_the_same_words": 0
  },
  "refused": [
   {
-   "statement": 2,
-   "source": "https://it.wikipedia.org/wiki/Varsovienne",
-   "quote": "La danza ebbe origine intorno al 1850 a Varsavia, in Polonia.",
-   "why": "no"
-  },
-  {
-   "statement": 5,
-   "source": "https://archive.org/details/danceman067",
-   "quote": "It was introduced into America about five years ago, and is particularly essential for children",
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Varsovienne",
+   "quote": "Apparue vers 1850, elle ne semble pas s'être maintenue au-delà de 1870.",
    "why": "part"
   }
  ],

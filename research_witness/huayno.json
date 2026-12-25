@@ -1,0 +1,138 @@
+{
+ "slug": "huayno",
+ "version": 4,
+ "fingerprint": "6a3897c5d1fdd091",
+ "asked_at": "2026-12-25T18:11:49Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Huayno",
+   "kind": "encyclopedia",
+   "chars": 2126
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Huayno",
+   "kind": "encyclopedia",
+   "chars": 7989
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Huayno",
+   "kind": "encyclopedia",
+   "chars": 5945
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Huaino",
+   "kind": "encyclopedia",
+   "chars": 3021
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Huayno",
+   "kind": "encyclopedia",
+   "chars": 4228
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The dance begins with a specific invitation gesture called wayñukuy.",
+   "stands_on": "https://en.wikipedia.org/wiki/Huayno",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The rhythm is characterized by a stressed first beat followed by two short beats.",
+   "stands_on": "https://en.wikipedia.org/wiki/Huayno",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involves vigorous foot stamping and shoulder contact.",
+   "stands_on": "https://es.wikipedia.org/wiki/Huayno",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Huaino",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "e finalmente a dança, que consiste de sapateado ágil e vigoroso, durante o qual o cavalheiro aproxima-se da dama, frente a frente, tocando-a com seus ombros ao girar"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Huayno has roots in the pre-Columbian Inca era.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Huaino",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Huayno",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El huayno tiene sus orígenes en la época incaica"
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Huayno",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le huayno — huaino en espagnol d'Espagne ou huaiño en espagnol bolivien — est un genre musical et une danse traditionnelle ayant émergé de la Cordillère des Andes, au Pérou, qui remonte à l'époque précolombienne"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The musical structure is traditionally based on a pentatonic scale.",
+   "stands_on": "https://de.wikipedia.org/wiki/Huayno",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Huaino",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Sua estrutura musical surge de base pentatônica de ritmo binário"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Cusco, the dance is performed in a circle around the musicians.",
+   "stands_on": "https://de.wikipedia.org/wiki/Huayno",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 4,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Huayno",
+   "quote": "El huayno se toca en tiempo binario de dos por cuatro y se caracteriza en forma tradicional por la alternancia de una negra con dos corcheas.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "slug": "kolo-serbia",
+ "version": 4,
+ "fingerprint": "3dc0d4aa18ae99ff",
+ "asked_at": "2026-12-25T18:17:31Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kolo_(dance)",
+   "kind": "encyclopedia",
+   "chars": 2338
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kolo_(danse)",
+   "kind": "encyclopedia",
+   "chars": 1208
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kolo_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 4459
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Kolo_(danza)",
+   "kind": "encyclopedia",
+   "chars": 2574
+  },
+  {
+   "url": "https://doi.org/10.21301/EAP.v9i1.11",
+   "kind": "study",
+   "chars": 1472,
+   "index": "doaj",
+   "title": "Tourismological valorization of intangible cultural heritage of Serbia According to the Hilary du Cros method"
+  },
+  {
+   "url": "https://doi.org/10.26650/CONS2023-1266649",
+   "kind": "study",
+   "chars": 1493,
+   "index": "doaj",
+   "title": "Selena Rakočević’s Contributions to Southeastern Europe Dance and Music Studies"
+  },
+  {
+   "url": "https://scindeks-clanci.ceon.rs/data/pdf/0353-9008/2019/0353-90081949419S.pdf",
+   "kind": "study",
+   "chars": 1160,
+   "index": "doaj",
+   "title": "The significance of the Representative List of the Intangible Cultural Heritage for the preservation of Serbian cultural heritage"
+  },
+  {
+   "url": "https://doi.org/10.2298/GEI1202089Z",
+   "kind": "study",
+   "chars": 2189,
+   "index": "doaj",
+   "title": "Wedding, traditional women’s costume and identity discourses of the Serb community of southeast Kosovo"
+  },
+  {
+   "url": "https://doi.org/10.3986/Traditio2006350106",
+   "kind": "study",
+   "chars": 1295,
+   "index": "doaj",
+   "title": "Transformation of Folk Dances in Presentations for “Others”. Three Circle Dances from Bela krajina"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Kolo is a South Slavic circle dance practiced in Bosnia and Herzegovina, Croatia, and Serbia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolo_(dance)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kolo_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Kolo (en serbe cyrillique коло, en serbe romain, croate et bosnien kolo) désigne une famille de danses en rond de la Bosnie-Herzégovine, de la Croatie et de la Serbie."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was inscribed on UNESCO's Intangible Cultural Heritage List for Serbia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kolo dancers maintain almost no movement above the waist.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolo_(dance)",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Kolo_(danza)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Praticamente la parte del corpo sopra la vita non si muove."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the Yugoslav context, Kolo represented unity and brotherhood among the nation's peoples.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Kolo_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Groups of three to dozens of dancers hold each other by the hands, waist, or shoulders.",
+   "stands_on": "https://de.wikipedia.org/wiki/Kolo_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Silent Glamoč Kolo is traditionally danced without instrumental accompaniment.",
+   "stands_on": "https://de.wikipedia.org/wiki/Kolo_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Traditional leather footwear worn for the dance is known as opanci.",
+   "stands_on": "https://it.wikipedia.org/wiki/Kolo_(danza)",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Kolo_(Tanz)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Es wird dabei lediglich mit den Füßen (getragen werden traditionelle Opanci, Opanke) der Rhythmus „gestampft“."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 3,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://it.wikipedia.org/wiki/Kolo_(danza)",
+   "quote": "Kolo o Horo (in serbo-croato: Kolo, Коло, \"cerchio\", in bulgaro Horo, Xоро) è una danza tradizionale di gruppo, popolare soprattutto in  Bosnia ed Erzegovina, Croazia, Bulgaria, Macedonia del Nord, Montenegro e Serbia.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://scindeks-clanci.ceon.rs/data/pdf/0353-9008/2019/0353-90081949419S.pdf",
+   "quote": "The decision to inscribe Kolo, traditional folk dance was made on the December 4-9, 2017 session in South Korea.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Kolo_(danse)",
+   "quote": "Ces danses se pratiquent en cercle fermé, en demi-cercle ou en spirale ; les danseurs se tiennent généralement par la main ou par la ceinture.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://it.wikipedia.org/wiki/Kolo_(danza)",
+   "quote": "Si esegue fra gruppi di persone (generalmente alcune dozzine, ma in ogni caso almeno tre) che abbracciano la vita del vicino, formando idealmente un cerchio, da cui prende nome la danza.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 7,
+  "hal": 0,
+  "eric": 0
+ }
+}

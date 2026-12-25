@@ -1,6 +1,6 @@
 # Furlana — episode pack
 
-*Status: draft · built 2026-12-24 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-25 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; notable figures; lineage; teaching steps written out; what to avoid / common mistakes
 
@@ -21,7 +21,7 @@ MUSIC: theme (30 s)
 NARRATION: The furlana originates from Friuli-Venezia Giulia in northeastern Italy, deriving its name directly from the region (furlane meaning Friulian in the local language).
 NARRATION: Due to the historical presence of a Slavic minority in Friuli since the settlement of the Eastern Alps, scholars note it may have originated as a Slavonic dance.
 ON SCREEN: Map: Italy · Europe
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -58,7 +58,7 @@ NEEDS: tempo
 NARRATION: Originally performed in rural Friulian contadino settings and along Venetian canals, the furlana adapted to lavish 18th-century French court ballrooms and opera stages.
 NARRATION: In 1699 stage productions, dancers performed in theatrical costumes representing Slavs, Armenians, and Gypsies.
 NARRATION: By early 1914, high-society French salons and Riviera grand hotels adopted salon dress to instruct aristocratic dancers seeking a fashionable substitute for the controversial tango.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 2 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
@@ -290,7 +290,7 @@ Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric onl
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'jZETwl5PCjo', 'checked_by_vision_model': True, 'title': None}
-Images: 0 licensed
+Images: 2 licensed — "Pietro longhi, la furlana, 1750-55 ca" by Sailko is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. Source: https://commons.wikimedia.org/w/index.php?curid=78488917 (CC BY 3.0); "<div class='fn'> Fille de Barquerole, dansant la furlana, à l'opéra du Carnaval de Venize, représenté à Paris : [estampe]</div>" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. Source: https://commons.wikimedia.org/w/index.php?curid=154528845 (CC0 1.0)
 Footage: MISSING
 Motifs: Venetian gondolas and canals, 18th-century ballroom sheet music and violins, Parisian 1914 salon dance cards
 Costume notes: Originally performed in rural Friulian contadino settings and along Venetian canals, the furlana adapted to lavish 18th-century French court ballrooms and opera stages. In 1699 stage productions, dancers performed in theatrical costumes representing Slavs, Armenians, and Gypsies. By early 1914, high-society French salons and Riviera grand hotels adopted salon dress to instruct aristocratic dancers seeking a fashionable substitute for the controversial tango.
@@ -299,9 +299,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 508 tutorial(s) of the folk-circle family studied · videos studied: 508
+Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
 Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; right left right; hop back; un dos; let's go; putar
+Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (6): https://en.wikipedia.org/wiki/Furlana; https://www.wikidata.org/wiki/Q1475008; https://it.wikipedia.org/wiki/Furlana; https://es.wikipedia.org/wiki/Forlane; https://fr.wikipedia.org/wiki/Forlane; https://de.wikipedia.org/wiki/Furlana

@@ -1,0 +1,104 @@
+{
+ "youtube_id": "R_IurVQ-ROU",
+ "slug": "krakowiakk",
+ "dance": "Krakowiak",
+ "title": "Dance Class in Koszęcin- Krakowiak Comenius Kopernik",
+ "channel": "Comenius Poland Kopernik",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-25T17:43:42Z",
+ "url": "https://www.youtube.com/watch?v=R_IurVQ-ROU",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher leads the group through structured dance practice, counting aloud and demonstrating movements clearly. He guides students in pairs and solo formations while providing continuous verbal cues.",
+  "language": "Polish",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Title screen and group dancing in studio"
+   },
+   {
+    "t": "0:21",
+    "segment": "breakdown",
+    "note": "Teacher counts and demonstrates steps with students"
+   },
+   {
+    "t": "0:36",
+    "segment": "breakdown",
+    "note": "Solo demonstration of footwork by teacher"
+   },
+   {
+    "t": "1:01",
+    "segment": "breakdown",
+    "note": "Teacher demonstrates with student partner"
+   },
+   {
+    "t": "1:20",
+    "segment": "music_practice",
+    "note": "Full group dancing together to music"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "raz, dwa, trzy, cztery, pięć, sześć, siedem, osiem"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side",
+    "back"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Krakowiak basic step",
+    "counts": "1-8",
+    "description": "Syncopated step combining travel and turns in couples"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear counting and visual demonstration by teacher"
+   ],
+   "what_hinders": [
+    "Wide camera angle makes footwork hard to see closely"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:21",
+    "text": "raz, dwa, trzy, cztery, pięć, sześć, siedem, osiem"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 21,
+    "end_s": 35,
+    "topic": "teaching",
+    "observation": "Teacher counts aloud while students practice steps in couples",
+    "viewpoint": "front view, unknown mirror status",
+    "cannot_infer": "exact foot placement",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Integrating solo teacher demonstrations directly between group practice segments."
+ },
+ "attempts": 1
+}

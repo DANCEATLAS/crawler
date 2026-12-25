@@ -322,19 +322,96 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "R_IurVQ-ROU",
+   "url": "https://www.youtube.com/watch?v=R_IurVQ-ROU",
+   "title": "Dance Class in Koszęcin- Krakowiak Comenius Kopernik",
+   "channel": "Comenius Poland Kopernik",
+   "analysed_on": "2026-12-25",
+   "level": "intermediate",
+   "language": "Polish",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title screen and group dancing in studio"
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "breakdown",
+     "note": "Teacher counts and demonstrates steps with students"
+    },
+    {
+     "t": "0:36",
+     "seconds": 36,
+     "segment": "breakdown",
+     "note": "Solo demonstration of footwork by teacher"
+    },
+    {
+     "t": "1:01",
+     "seconds": 61,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates with student partner"
+    },
+    {
+     "t": "1:20",
+     "seconds": 80,
+     "segment": "music_practice",
+     "note": "Full group dancing together to music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Krakowiak basic step",
+     "counts": "1-8",
+     "description": "Syncopated step combining travel and turns in couples"
+    }
+   ],
+   "cues": [
+    "raz, dwa, trzy, cztery, pięć, sześć, siedem, osiem"
+   ],
+   "teacher_style": "The teacher leads the group through structured dance practice, counting aloud and demonstrating movements clearly. He guides students in pairs and solo formations while providing continuous verbal cues.",
+   "distinctive_method": "Integrating solo teacher demonstrations directly between group practice segments.",
+   "what_works": [
+    "Clear counting and visual demonstration by teacher"
+   ],
+   "what_hinders": [
+    "Wide camera angle makes footwork hard to see closely"
+   ],
+   "evidence": [
+    {
+     "start_s": 21,
+     "end_s": 35,
+     "topic": "teaching",
+     "observation": "Teacher counts aloud while students practice steps in couples",
+     "viewpoint": "front view, unknown mirror status",
+     "cannot_infer": "exact foot placement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "-5DEujpGqSA",
@@ -401,6 +478,6 @@
   "polished": false,
   "file": "episodes/krakowiakk.json"
  },
- "fingerprint": "b67ba4407e55c6ce",
- "updated": "2026-12-24"
+ "fingerprint": "ba5103b19702bf2a",
+ "updated": "2026-12-25"
 }

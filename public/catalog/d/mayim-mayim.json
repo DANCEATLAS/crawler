@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "mayim-mayim",
  "name": "Mayim Mayim",
- "state": "teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IL"
@@ -73,13 +73,17 @@
   "last_researched_at": "2026-12-24T17:50:33Z",
   "pipeline_version": "v3.3",
   "profile_long": "Mayim Mayim originated in June 1937 within the secular kibbutz movement of Mandate Palestine. Created for a water festival at Kibbutz Na'an following a seven-year search for a vital well, the dance was choreographed by Else Jeanette Dublon in collaboration with musician Yehuda Sharett. Dublon designed the routine for untrained dancers, consciously avoiding standard Hora steps to craft an expressive ceremony. Her original choreographic vision utilized concentric circles of dancers moving together to represent water: an opening crossover footwork pattern depicted rolling waves, while subsequent movements toward the center captured the physical flowing of water from a newly struck spring.\n\nThe dance gained broad regional exposure after Dublon and Sharett introduced it across various kibbutzim during the late 1930s. It achieved formal prominence at the first Israeli dance festival held at Kibbutz Dalia in July 1944. Performed early on in biblical fantasy costumes, Mayim Mayim served as a vivid expression of the agricultural connection between kibbutz pioneers and the land. Before the founding of the State of Israel, Jewish diaspora dance groups adopted the routine as a movement of solidarity.\n\nThe underlying song was composed by Emanuel Amiran (Pugashov), setting a single line from the biblical Book of Isaiah (12:3): \"Joyfully shall you draw water from the fountains of triumph.\" The melodic structure follows an upbeat, participatory continuous form that alternates between collective singing, designated hand claps, and shouted vocal exclamations (\"Hey!\"). Danced primarily while facing the center of the circle, the choreography requires dancers to maintain held hands during the lateral traveling phases and release them briefly during the central clapping sections.\n\nIn the post-World War II period, Mayim Mayim expanded globally through unexpected cultural channels. Following the surrender of Japan, the United States General Headquarters incorporated the dance into nursery school physical education curricula and labor recruitment meetings as a tool to rebuild community cohesion. Folk dance pioneer Ricky Holden further popularized the dance during his Asian instruction tours in the late 1950s after learning it in Israel in 1957. As a result, the melody became deeply embedded in Japanese popular consciousness, appearing in 8-bit and 16-bit arrangements across video games such as the Game Boy Camera's Ball minigame, ClockWerx on the Super Famicom, and Konami's Sexy Parodius. In Germany, the dance became a staple of Christian religious pedagogy focused on water symbolism.",
-  "is_sacred": true,
-  "needs_eyes_on": true,
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "unread"
-  },
+  "tutorials": [
+   {
+    "youtube_id": "PBhikgvqngA",
+    "title": "Mayim step #tutorial  |  #Israeli #Folk #Dancing   | #RikudeyAm for #beginners",
+    "channel": "Reut Segall",
+    "level": "beginner",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "hora",
    "israeli-folk-dance"
@@ -95,6 +99,16 @@
    "notable_figures": "Else Jeanette Dublon choreographed the original dance in 1937. Musician Yehuda Sharett collaborated on its initial staging and orchestrated the music at Kibbutz Na'an. Emanuel Amiran (Pugashov) composed the musical score. American folk dance educator Ricky Holden introduced the dance broadly across Asia during his international teaching tours following his 1957 visit to Israel.",
    "regional_variants": "In Israel, the dance is also known as Ushavtem Mayim or simply Mayim. While Else Dublon's original 1937 Na'an version consisted of smooth wave-like crossing steps without jumps, international and modern folk dance variations often feature jumping figures during the final section.",
    "lineage": "Mayim Mayim belongs to the early Israeli folk dance tradition developed within the secular kibbutz movement. Its opening cross-step introduced the basic grapevine pattern into the foundational vocabulary of Israeli circle dancing."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Mayim step: four-count crossing step (grapevine variation) traveling laterally in a circle",
+    "Advance to center: steps moving inward toward the middle of the circle to represent flowing water",
+    "Clap and retreat: releasing hands to clap on rhythmic exclamations before returning to circle formation"
+   ],
+   "rhythm": "Regular pulse with vocal exclamations ('Hey!')",
+   "formation": "Concentric circles facing center with held hands",
+   "level_notes": "Designed originally for untrained dancers using simple steps."
   },
   "claims": [
    {
@@ -155,6 +169,24 @@
    "reference_recordings": [],
    "sound_description": "A driving vocal tune setting biblical verse with structured rhythmic claps and shouted exclamations."
   },
+  "movement_profile": {
+   "posture": "Upright circle formation facing center",
+   "footwork": "Four-count crossing Mayim step (grapevine variation) laterally; inward steps to center; smooth walking steps without mandatory jumps in original version",
+   "arms_and_hands": "Holding hands during circle movement; releasing hands to clap during central exclamations",
+   "hips_and_torso": "Torso facing center of circle throughout primary phases",
+   "formation_and_space": "Concentric circles facing center, moving laterally and collapsing/expanding radially",
+   "partnering": "Non-partnered circle dance with joined hands",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Mayim step",
+     "description": "Four-count crossing step (grapevine step variation) moving laterally in the circle."
+    }
+   ],
+   "levels_and_jumps": "Original 1937 version contained no jumps; modern variations include jumping figures.",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "Water in the Desert",
    "logline": "How a kibbutz water celebration in 1937 became a foundational Israeli circle dance and a Japanese gaming soundtrack staple.",
@@ -164,11 +196,13 @@
     "Post-war Japan, late 1940s-1950s: US authorities and Ricky Holden introduce the dance to nursery schools and labor meetings.",
     "1990s Video Games: The melody is adapted into 8-bit and 16-bit chip tunes for Game Boy and Super Famicom releases."
    ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Concentric circles of dancers expanding and contracting",
     "Hands joining and releasing for rhythmic claps",
     "Biblical fantasy costumes from early kibbutz festivals"
    ],
+   "instructor_persona": "An enthusiastic folk dance historian focused on community building and accessible circle footwork.",
    "music_cue": "Emanuel Amiran's 'Ushavtem Mayim' starting with vocal verse and building to collective 'Hey!' shouts."
   },
   "connections": [
@@ -181,17 +215,45 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "0",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
   "researched_at": "2026-12-24T17:50:33Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 3,
-  "of": 6,
+  "have": 9,
+  "of": 15,
   "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
    },
    {
     "key": "hero_video",
@@ -205,18 +267,128 @@
   "via": {
    "rhythm": "lesson",
    "study_video": "lesson"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Marked as possibly sacred or restricted and not yet read: the story is told, the dance is not taught until it has been read.",
+ "lessons": [
+  {
+   "youtube_id": "PBhikgvqngA",
+   "url": "https://www.youtube.com/watch?v=PBhikgvqngA",
+   "title": "Mayim step #tutorial  |  #Israeli #Folk #Dancing   | #RikudeyAm for #beginners",
+   "channel": "Reut Segall",
+   "analysed_on": "2026-12-21",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the Mayim step and its cultural context."
+    },
+    {
+     "t": "1:02",
+     "seconds": 62,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the Mayim step from the front and back."
+    },
+    {
+     "t": "2:03",
+     "seconds": 123,
+     "segment": "music_practice",
+     "note": "The teacher practices the step with music."
+    },
+    {
+     "t": "3:36",
+     "seconds": 216,
+     "segment": "recap",
+     "note": "The teacher concludes the lesson and invites viewers to subscribe."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Mayim step",
+     "counts": "1-2-3-4",
+     "description": "A grapevine step consisting of crossing the right foot over the left, stepping to the side with the left, crossing the right behind the left, and stepping to the side with the left."
+    }
+   ],
+   "cues": [
+    "cross right over left",
+    "open left",
+    "cross right behind left",
+    "open left"
+   ],
+   "images": [
+    "The Mayim step is like water, which is everywhere around us."
+   ],
+   "teacher_style": "The teacher is friendly and encouraging, using a clear, step-by-step approach to break down the movements. She provides both front and back views to ensure the student can easily follow along.",
+   "distinctive_method": "The teacher uses a prop to explain the cultural meaning of the dance step before teaching the movement.",
+   "what_works": [
+    "The teacher provides both front and back views, which makes it easier to follow the steps.",
+    "The step-by-step breakdown is clear and easy to understand."
+   ],
+   "what_hinders": [
+    "The video is a bit short, and it would be helpful to have more practice time with the music."
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 5,
+     "topic": "teaching",
+     "observation": "The teacher uses a prop to explain the meaning of the word Mayim.",
+     "viewpoint": "front, not mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 102,
+     "end_s": 108,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the starting position with feet slightly apart.",
+     "viewpoint": "front, not mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 117,
+     "end_s": 124,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the first part of the Mayim step, crossing the right foot over the left.",
+     "viewpoint": "front, not mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 151,
+     "end_s": 158,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the Mayim step from the back view.",
+     "viewpoint": "back, not mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 203,
+     "end_s": 208,
+     "topic": "movement",
+     "observation": "The teacher practices the Mayim step with music, counting 1-2-3-4.",
+     "viewpoint": "front, not mirrored",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 8,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 9,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/mayim-mayim.json"
  },
- "fingerprint": "7adac905f7e72f63",
- "updated": "2026-12-24"
+ "fingerprint": "08e43053e8e9e454",
+ "updated": "2026-12-25"
 }

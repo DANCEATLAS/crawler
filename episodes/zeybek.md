@@ -1,6 +1,6 @@
 # Zeybek — episode pack
 
-*Status: draft · built 2026-12-24 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-25 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage; two or more connections
 
@@ -84,7 +84,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Gezinleme (Promenade): Walk forward with slow, deliberate, proud strides holding arms extended at shoulder height
 NARRATION: Kolları Açma: Raise arms to shoulder height with elbows slightly bent and open hands at head level
-NARRATION: Count it: count the 9/8 or 9/4 bar out loud, then in pairs of bars.
+NARRATION: Count it: 9/4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -113,7 +113,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 9/8 or 9/4 bar out loud, then in pairs of bars. The meter is 9/8 or 9/4.
+NARRATION: Count: 9/4. The meter is 9/8 or 9/4.
 NARRATION: Rhythm pattern: 2+2+2+3 or 3+2+2+2 asymmetrical 9-beat count.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -125,10 +125,10 @@ NARRATION: Step 1: Gezinleme (Promenade): Walk forward with slow, deliberate, pr
 NARRATION: Step 2: Kolları Açma: Raise arms to shoulder height with elbows slightly bent and open hands at head level
 NARRATION: Footwork from the sources: Large grounded steps, deep single-knee drops to the ground, deliberate pauses, dynamic turns, and energetic leaps in fast variants
 NARRATION: Drill: Count 1-2, 1-2, 1-2, 1-2-3 while clapping the main accents
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 9/8 or 9/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 9/4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Diz Çökme: Drop deeply onto one knee while keeping upper torso tall and proud
@@ -136,7 +136,7 @@ NARRATION: Step 4: Dönüş (Turn): Pivot slowly on one foot maintaining wide ar
 NARRATION: Drill: Practice holding arms broad at shoulder height with open hands for sustained periods
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the 9/8 or 9/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 9/4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -154,7 +154,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm extensions and open hand gestures at shoulder level from a chair, swaying torso to the 9-beat count · For children: Eagle Stance Game: children walk proudly with eagle arms to the 9-beat rhythm and freeze like statues on the 9th beat pause (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 9/8 or 9/4 bar out loud, then in pairs of bars.
+NARRATION: Count-in: 9/4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -185,7 +185,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 9/8 or 9/4 bar out loud, then in pairs of bars. The meter is 9/8 or 9/4.
+NARRATION: Count: 9/4. The meter is 9/8 or 9/4.
 NARRATION: Rhythm pattern: 2+2+2+3 or 3+2+2+2 asymmetrical 9-beat count.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -196,10 +196,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Gezinleme (Promenade): Walk forward with slow, deliberate, proud strides holding arms extended at shoulder height
 NARRATION: Step 2: Kolları Açma: Raise arms to shoulder height with elbows slightly bent and open hands at head level
 NARRATION: Drill: Walk slow grounded steps on counts 1, 3, 5, 7
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 9/8 or 9/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 9/4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Diz Çökme: Drop deeply onto one knee while keeping upper torso tall and proud
@@ -210,7 +210,7 @@ NARRATION: Drill: Practice holding dynamic one-leg balance pauses on the 9th bea
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 9/8 or 9/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 9/4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -228,7 +228,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm extensions and open hand gestures at shoulder level from a chair, swaying torso to the 9-beat count · For children: Eagle Stance Game: children walk proudly with eagle arms to the 9-beat rhythm and freeze like statues on the 9th beat pause (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 9/8 or 9/4 bar out loud, then in pairs of bars.
+NARRATION: Count-in: 9/4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or semi-circle facing inward; dancers move independently across open space without touching
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -259,7 +259,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 9/8 or 9/4 bar out loud, then in pairs of bars. The meter is 9/8 or 9/4.
+NARRATION: Count: 9/4. The meter is 9/8 or 9/4.
 NARRATION: Rhythm pattern: 2+2+2+3 or 3+2+2+2 asymmetrical 9-beat count.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -270,10 +270,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Diz Çökme: Drop deeply onto one knee while keeping upper torso tall and proud
 NARRATION: Step 2: Dönüş (Turn): Pivot slowly on one foot maintaining wide arm extension
 NARRATION: Drill: Lower down to a single knee drop on count 7 and recover by count 9
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 9/8 or 9/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 9/4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Gezinleme: Slow, majestic walking promenade establishing pride before main steps
@@ -282,7 +282,7 @@ NARRATION: Drill: Execute dynamic turns while maintaining arm height and open to
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 9/8 or 9/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 9/4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -300,7 +300,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm extensions and open hand gestures at shoulder level from a chair, swaying torso to the 9-beat count · For children: Eagle Stance Game: children walk proudly with eagle arms to the 9-beat rhythm and freeze like statues on the 9th beat pause (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 9/8 or 9/4 bar out loud, then in pairs of bars.
+NARRATION: Count-in: 9/4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or semi-circle facing inward; dancers move independently across open space without touching
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -342,9 +342,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 508 tutorial(s) of the folk-circle family studied · videos studied: 508
-Counting: count the 9/8 or 9/4 bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; right left right; hop back; un dos; let's go; putar
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 9/4
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: leme; bas - ek; kol sallama; gezinleme; hazrlk; dz; selam; eme - 1; eme - 2; atik
 
 Sources (4): https://en.wikipedia.org/wiki/Zeybek_(dance); https://www.wikidata.org/wiki/Q15861367; https://fr.wikipedia.org/wiki/Zeybek; https://de.wikipedia.org/wiki/Zeybek_(Tanz)

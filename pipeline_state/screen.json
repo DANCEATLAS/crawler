@@ -83,21 +83,33 @@
    "slug": "toneel",
    "expected": "not_a_dance",
    "got": "not_a_dance"
+  },
+  {
+   "at": "2026-12-25T16:43:57Z",
+   "slug": "lipsi",
+   "expected": "dance",
+   "got": "dance"
+  },
+  {
+   "at": "2026-12-25T16:45:57Z",
+   "slug": "tony-barrand",
+   "expected": "not_a_dance",
+   "got": "failed"
   }
  ],
  "totals": {
   "screen_dance": 75,
-  "screen_not_a_dance": 178,
+  "screen_not_a_dance": 183,
   "screen_listed_already": 34,
   "screen_unclear": 84,
   "screen_one_reading": 8,
   "screen_failed": 2,
   "screen_held": 0,
   "screen_researched_unread": 1,
-  "control_right": 12,
+  "control_right": 13,
   "control_wrong": 0,
   "control_unclear": 2,
-  "control_not_read": 0
+  "control_not_read": 1
  },
- "updated": "2026-12-24T16:43:00Z"
+ "updated": "2026-12-25T16:46:20Z"
 }

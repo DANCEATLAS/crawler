@@ -2,18 +2,18 @@
  "contract": "da_music_card_v1",
  "slug": "zeybek",
  "name": "Zeybek",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 9,
-  "missing": 20
+  "one_witness": 11,
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
    "state": "missing",
-   "the_catalogues_were_asked": false
+   "the_catalogues_were_asked": true
   },
   "tradition": {
    "state": "one witness",
@@ -72,7 +72,48 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Üçleme",
+     "counts": "9/4",
+     "teacher": "Denizli Büyükşehir Belediyesi Konservatuvarı",
+     "lesson": "C0zlA59qbE0"
+    },
+    {
+     "step": "Bas - Çek",
+     "counts": "9/4",
+     "teacher": "Denizli Büyükşehir Belediyesi Konservatuvarı",
+     "lesson": "C0zlA59qbE0"
+    },
+    {
+     "step": "Kol Sallama",
+     "counts": "9/4",
+     "teacher": "Denizli Büyükşehir Belediyesi Konservatuvarı",
+     "lesson": "C0zlA59qbE0"
+    },
+    {
+     "step": "Gezinleme",
+     "counts": "9/4",
+     "teacher": "Denizli Büyükşehir Belediyesi Konservatuvarı",
+     "lesson": "C0zlA59qbE0"
+    },
+    {
+     "step": "Hazırlık",
+     "counts": "9/4",
+     "teacher": "Denizli Büyükşehir Belediyesi Konservatuvarı",
+     "lesson": "C0zlA59qbE0"
+    },
+    {
+     "step": "Düz",
+     "counts": "9/4",
+     "teacher": "Denizli Büyükşehir Belediyesi Konservatuvarı",
+     "lesson": "C0zlA59qbE0"
+    }
+   ],
+   "witnesses": [
+    "the teacher Denizli Büyükşehir Belediyesi Konservatuvarı, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -142,7 +183,52 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Atik",
+     "teachers": 1
+    },
+    {
+     "call": "Bas - Çek",
+     "teachers": 1
+    },
+    {
+     "call": "Düz",
+     "teachers": 1
+    },
+    {
+     "call": "Eşme - 1",
+     "teachers": 1
+    },
+    {
+     "call": "Eşme - 2",
+     "teachers": 1
+    },
+    {
+     "call": "Gezinleme",
+     "teachers": 1
+    },
+    {
+     "call": "Hazırlık",
+     "teachers": 1
+    },
+    {
+     "call": "Kol Sallama",
+     "teachers": 1
+    },
+    {
+     "call": "Selam",
+     "teachers": 1
+    },
+    {
+     "call": "Üçleme",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -166,5 +252,5 @@
   "the_tradition_is_named": "Turkey, Aegean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

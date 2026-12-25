@@ -1,13 +1,111 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex partner embrace holds",
+          "High-velocity spinning in place"
+        ],
+        "counts": "Simple 1-2 running counts followed by 1-2 stamping beats.",
+        "duration_minutes": "15",
+        "game_version": "Play 'Stop and Stamp': Children form a big circle holding hands, run sideways while music plays, and must freeze and stamp three times when the accordion strikes an accent."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid continuous spinning",
+          "Heavy full-weight stamping impact on knees",
+          "Tight partner twisting"
+        ],
+        "counts": "Count in steady 2/4 rhythm (1-2, 1-2).",
+        "seated_version": "Perform seated side-to-side torso sways to duple time, adding double foot-taps on the floor during music accent calls.",
+        "standing_version": "Walk side-by-side in a wide circle at a moderate walking tempo, holding hands rather than a tight embrace, and substituting gentle heel taps for hard stamps.",
+        "tempo_and_range": "Reduce tempo to 90-100 BPM; limit rapid spinning to simple half-turns."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Executing lateral circular runs in partner embrace ('o corrido').",
+          "source": "https://en.wikipedia.org/wiki/Corridinho"
+        },
+        {
+          "description": "Executing stamped pauses on music accents ('o bailho é rebatido').",
+          "source": "https://pt.wikipedia.org/wiki/Corridinho"
+        },
+        {
+          "description": "Executing fast partner rotations in place ('a escovinha').",
+          "source": "https://pt.wikipedia.org/wiki/Corridinho"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Couples dancing in a large round circle (dança de roda).",
+          "source": "https://en.wikipedia.org/wiki/Corridinho"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Partners remain continuously embraced (agarrados) while traveling.",
+      "difficulty": "intermediate",
+      "footwork": "Lateral running steps along a circular path, vigorous foot-stamping into the ground during music accents, and tight pivoting spins.",
+      "formation_and_space": "Open-air circle (dança de roda) with women typically on one side of the circular boundary (e.g., inside or outside depending on variant) and men on the other, traveling side by side.",
+      "hips_and_torso": "Torso held compact and stable to support quick circular turns and partner balance.",
+      "levels_and_jumps": "Grounded footwork featuring heavy stamps; no high aerial jumps described.",
+      "partnering": "Couples remain continuously embraced while rotating around the room and spinning on the spot.",
+      "posture": "Upright, embraced closely with partner side-by-side.",
+      "signature_moves": [
+        {
+          "description": "The continuous lateral running step executed by embraced couples in a large circle.",
+          "name": "O corrido"
+        },
+        {
+          "description": "A sudden pause in circular travel marked by forceful foot-stamping into the ground when the music intensifies.",
+          "name": "O bailho é rebatido"
+        },
+        {
+          "description": "A fast-paced, tight rotation performed by partners spinning in place.",
+          "name": "A escovinha"
+        }
+      ],
+      "tempo_feel": "Swift, continuous running tempo that accelerates into fast waltz-like spins.",
+      "what_to_avoid": "Avoid breaking partner embrace during fast turns or missing the music accent for the rebatido stamp."
+    },
+    "music_profile": {
+      "instruments": [
+        "Accordion",
+        "Pífaro (fife)",
+        "Harmonica"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "Lively",
+        "Energetic",
+        "Festive",
+        "Rhythmic"
+      ],
+      "musical_form": "Sectional structure shifting between running themes, intensified stamping beats, and fast spinning sections.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Driving duple pulse with sudden energetic accents and rhythmic repiques.",
+      "sound_description": "Bright accordion melodies driving a continuous, fast-paced duple rhythm punctuated by sudden rhythmic intensifications that prompt dynamic foot-stamping.",
+      "tempo_bpm": "120-160",
+      "vocal_style": "Plain sound and loud talking interspersed with instrumental melodies."
+    },
+    "teaching": {
+      "basic_steps": [
+        "O corrido: Travel side-by-side in a large circle while holding your partner close.",
+        "O bailho é rebatido: Pause the circular travel when the beat intensifies and stamp your feet forcefully into the ground.",
+        "O rodado / Escovinha: Spin rapidly in place with your partner in a fast-paced waltz-like rotation."
+      ],
+      "formation": "Couples held close in a large round circle (dança de roda), rotating side by side.",
+      "level_notes": "Requires strong cardiovascular stamina for rapid circular running and precise partner coordination during fast rotations.",
+      "rhythm": "Duple meter characterized by lively tempo accelerations and intense accent beats."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2c883db7c08b45adc195d7798d68428ca4f514dfca905892d57ee020377f0286",
+  "fingerprint": "2b2382e38691c1ff6399cb818c40c5c9c3f88cb06b3cfae72e235c681b1e2f6c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +113,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +129,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific step patterns distinguish 'a escovinha' from standard waltz pivot turns during performance? Evidence needed: Video analysis of traditional ranchos folclóricos in Faro."
     ]
   },
   "id": "atlas:corridinho",
@@ -45,7 +141,17 @@
   ],
   "music_options": [],
   "name": "Corridinho",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "19a670e1c404eecf",
+      "next_evidence": "Video analysis of traditional ranchos folclóricos in Faro.",
+      "question": "What specific step patterns distinguish 'a escovinha' from standard waltz pivot turns during performance?",
+      "source": "https://pt.wikipedia.org/wiki/Corridinho",
+      "status": "candidate_unreviewed",
+      "why_needed": "To record precise instructional material for teaching the rotational section."
+    }
+  ],
   "research_file": "research_results/corridinho.json",
   "runtime_active": false,
   "scope": {
@@ -58,7 +164,9 @@
   "slug": "corridinho",
   "sources": [
     "https://en.wikipedia.org/wiki/Corridinho",
-    "Source: Corridinho on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Corridinho"
+    "https://www.wikidata.org/wiki/Q2997953",
+    "https://pt.wikipedia.org/wiki/Corridinho",
+    "https://fr.wikipedia.org/wiki/Corridinho"
   ],
   "state": "researching",
   "video_evidence": []

@@ -2177,16 +2177,14 @@
   "history": []
  },
  "tambourin": {
-  "checked_at": "2026-12-24T18:22:20Z",
-  "hero": "gRvpNR5vU1s",
+  "checked_at": "2026-12-25T17:27:08Z",
+  "hero": "TuE46i-NQhs",
   "verdict": "fail",
   "hard_fail": [
-   "not_poster",
+   "dance_visible",
    "looks_like_dance"
   ],
-  "soft_fail": [
-   "not_vertical"
-  ],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -2196,28 +2194,28 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": true,
+   "dance_visible": false,
    "not_talking_head": true,
-   "not_poster": false,
-   "not_vertical": false,
+   "not_poster": true,
+   "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 5
+   "vision_quality": 6
   },
   "vision": {
-   "dance_visible": true,
+   "dance_visible": false,
    "people_count": 2,
    "talking_head": false,
-   "text_poster_or_graphic": true,
-   "music_video_or_concert_crowd": false,
-   "vertical_phone_video": true,
-   "camera_quality": "steady_amateur",
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": true,
+   "vertical_phone_video": false,
+   "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 5,
-   "reason": "Shows modern church praise dancing with tambourines rather than the traditional French Provençal Tambourin dance."
+   "quality": 6,
+   "reason": "Thumbnail shows musicians performing a classical piece, no dance is visible."
   },
   "history": [],
   "remove_from_db": false
@@ -20016,13 +20014,15 @@
   "history": []
  },
  "zella": {
-  "checked_at": "2026-12-24T18:25:33Z",
-  "hero": "Wb2RG8ym9b8",
+  "checked_at": "2026-12-25T17:27:33Z",
+  "hero": "-LYYyXGKkc0",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
   ],
-  "soft_fail": [],
+  "soft_fail": [
+   "not_vertical"
+  ],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -20035,25 +20035,25 @@
    "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
-   "not_vertical": true,
+   "not_vertical": false,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 7
+   "vision_quality": 5
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 5,
+   "people_count": 2,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": false,
-   "camera_quality": "professional",
+   "vertical_phone_video": true,
+   "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 7,
-   "reason": "Pop song choreography video, shares name with the traditional Jamaican wake-dance."
+   "quality": 5,
+   "reason": "Title indicates Salsa social dancing in Korea, unrelated to Zella."
   },
   "history": [],
   "remove_from_db": false
@@ -29569,13 +29569,17 @@
   "history": []
  },
  "habanera": {
-  "checked_at": "2026-12-24T18:22:28Z",
-  "hero": "xkjwgWfhO4Y",
+  "checked_at": "2026-12-25T17:27:11Z",
+  "hero": "-Wo7tt3NEEI",
   "verdict": "fail",
   "hard_fail": [
+   "dance_visible",
+   "not_poster",
    "looks_like_dance"
   ],
-  "soft_fail": [],
+  "soft_fail": [
+   "camera_ok"
+  ],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -29585,28 +29589,28 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": true,
+   "dance_visible": false,
    "not_talking_head": true,
-   "not_poster": true,
+   "not_poster": false,
    "not_vertical": true,
-   "camera_ok": true,
+   "camera_ok": false,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 8
+   "vision_quality": 1
   },
   "vision": {
-   "dance_visible": true,
-   "people_count": 2,
+   "dance_visible": false,
+   "people_count": 0,
    "talking_head": false,
-   "text_poster_or_graphic": false,
+   "text_poster_or_graphic": true,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "professional",
-   "traditional_or_authentic_context": true,
+   "camera_quality": "unclear",
+   "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 8,
-   "reason": "Dancers in traditional Filipino costumes, but the title indicates a Philippine folk dance, not Cuban Habanera."
+   "quality": 1,
+   "reason": "The image shows a graphic element, not a dance or people."
   },
   "history": [],
   "remove_from_db": false
@@ -32402,12 +32406,10 @@
   "history": []
  },
  "kuduro-angola": {
-  "checked_at": "2026-12-24T18:22:45Z",
-  "hero": "HYhaQ5MGRZY",
-  "verdict": "fail",
-  "hard_fail": [
-   "looks_like_dance"
-  ],
+  "checked_at": "2026-12-25T17:27:20Z",
+  "hero": "aUktyJiOlUw",
+  "verdict": "pass",
+  "hard_fail": [],
   "soft_fail": [],
   "checks": {
    "exists": true,
@@ -32424,25 +32426,24 @@
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
-   "looks_like_dance": false,
-   "vision_quality": 5
+   "looks_like_dance": true,
+   "vision_quality": 8
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 5,
+   "people_count": 3,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": false,
+   "music_video_or_concert_crowd": true,
    "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
-   "traditional_or_authentic_context": false,
+   "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
-   "quality": 5,
-   "reason": "Shows a dance fitness class practicing choreography, not authentic Kuduro."
+   "looks_like_named_dance": "yes",
+   "quality": 8,
+   "reason": "Three dancers performing street dance outdoors in an urban setting."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": []
  },
  "kumi-odori-japan": {
   "checked_at": "2026-12-17T17:41:24Z",
@@ -37301,46 +37302,47 @@
   "history": []
  },
  "sanam-uyghur": {
-  "checked_at": "2026-12-24T18:23:03Z",
-  "hero": "ZzU8on4_xwY",
+  "checked_at": "2026-12-25T17:27:25Z",
+  "hero": "mknorMS1gY0",
   "verdict": "fail",
   "hard_fail": [
+   "dance_visible",
    "looks_like_dance"
   ],
   "soft_fail": [
-   "not_vertical"
+   "hd"
   ],
   "checks": {
    "exists": true,
    "embeddable": true,
    "duration_ok": true,
-   "hd": true,
+   "hd": false,
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": true,
+   "dance_visible": false,
    "not_talking_head": true,
    "not_poster": true,
-   "not_vertical": false,
+   "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 8
+   "vision_quality": 5
   },
   "vision": {
-   "dance_visible": true,
+   "dance_visible": false,
    "people_count": 2,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": true,
-   "vertical_phone_video": true,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
    "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 8,
-   "reason": "The video is a music video clip featuring Bollywood-style dancing, not the traditional Uyghur Sanam dance."
+   "quality": 5,
+   "reason": "Title refers to Dance India Dance finale, but thumbnail shows two men talking on stage, not dancing."
   },
   "history": [],
   "remove_from_db": false
@@ -73501,11 +73503,12 @@
   "history": []
  },
  "saang": {
-  "checked_at": "2026-12-24T18:25:16Z",
-  "hero": "Gf-s89L3CAA",
+  "checked_at": "2026-12-25T17:27:29Z",
+  "hero": "StS37BF_Mwo",
   "verdict": "fail",
   "hard_fail": [
-   "not_another_dance"
+   "dance_visible",
+   "looks_like_dance"
   ],
   "soft_fail": [],
   "checks": {
@@ -73517,10 +73520,29 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "not_another_dance": false,
-   "another_thing_of_the_name": "A Bollywood fitness dance workout to the song Nagada Sang Dhol."
+   "dance_visible": false,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": false,
+   "vision_quality": 6
   },
-  "vision": null,
+  "vision": {
+   "dance_visible": false,
+   "people_count": 2,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": true,
+   "vertical_phone_video": false,
+   "camera_quality": "professional",
+   "traditional_or_authentic_context": false,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "no",
+   "quality": 6,
+   "reason": "Singers performing on a TV show, not traditional Saang dance."
+  },
   "history": [],
   "remove_from_db": false
  },

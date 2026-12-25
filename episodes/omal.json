@@ -2,13 +2,13 @@
  "slug": "omal",
  "name": "Omal",
  "pack_version": "e2",
- "built_at": "2026-12-24T19:37:24Z",
+ "built_at": "2026-12-25T18:06:04Z",
  "researched_at": "2026-11-27T19:25:10Z",
  "qc_score": 10.0,
- "status": "withheld-chapters",
+ "status": "draft",
  "release_status": "not_validated",
- "sacred": true,
- "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "sacred": false,
+ "chapters_note": null,
  "formula": {
   "episode_1": [
    "hook",
@@ -185,15 +185,19 @@
    },
    {
     "code": "first_step",
-    "title": "A respectful note",
-    "duration_s": 30,
+    "title": "Try one step",
+    "duration_s": 60,
     "narration": [
-     "Omal is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
+     "Before we go, one step. Face into the circle and link hands with neighbors in a 'W' grip with elbows bent.",
+     "Execute the smooth six-step pattern of omal monon traveling along the line.",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
-     "Calm wide shot, no demonstration"
+     "Instructor, front view, slow",
+     "Count on screen"
     ],
-    "music": "underscore"
+    "music": "lesson_slow"
    },
    {
     "code": "close",
@@ -209,9 +213,456 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 525
+  "runtime_s": 555
  },
- "chapters": [],
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the 'W' grip hold and uniform group posture",
+   "level": "Level 1: The Circle Connection",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the 'W' grip hold and uniform group posture.",
+      "Level: Level 1: The Circle Connection. Difficulty of the dance overall: beginner.",
+      "Your instructor: An experienced Pontian diaspora community instructor whose calm, grounded coaching emphasizes precision of touch, collective rhythm, and ancestral reverence."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, balanced, connected posture with torso held steady",
+      "'W' grip with elbows bent, hands clasped with neighbors",
+      "Flexion and subtle torso rotation characteristic of Pontic dance, held in synchronized group alignment"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 9/8 depending on regional variant.",
+      "Rhythm pattern: Even, unhurried pulse without abrupt tempo drops.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 78 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Face into the circle and link hands with neighbors in a 'W' grip with elbows bent.",
+      "Step 2: Execute the smooth six-step pattern of omal monon traveling along the line.",
+      "Footwork from the sources: Six simple, smooth steps in basic variants (omal monon), kept low and even without high leaps or stomping",
+      "Drill: Establish elbow bend and secure hand clasp with partners on both sides"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Maintain a regular, unhurried cadence without jumping or forceful stomping.",
+      "Step 4: Coordinate slight, subtle knee flexions in unison with the group line.",
+      "Drill: Practice collective lateral swaying to the pulse of the lyra"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Synchronize subtle knee bends without releasing arm tension"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid aggressive stomping, erratic leaping, breaking arm tension in the 'W' grip, or rushing the smooth tempo."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the upper-body movements seated in a sturdy chair: maintain the bent-elbow 'W' grip posture and execute smooth foot taps alternating left and right across six counts. · For children: 'The Smooth River': Children link hands in a continuous circle with bent elbows, imagining they are a calm stream of water that must flow continuously without any splashes (jumps) or rocks (stomps)."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the upper-body movements seated in a sturdy chair: maintain the bent-elbow 'W' grip posture and execute smooth foot taps alternating left and right across six counts.",
+      "For children: 'The Smooth River': Children link hands in a continuous circle with bent elbows, imagining they are a calm stream of water that must flow continuously without any splashes (jumps) or rocks (stomps)."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 112 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the 'W' grip hold and uniform group posture.",
+      "Dance is essential to Pontic Greek social and commemorative life.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute the fundamental six-step pathway smoothly in 2/4 time",
+   "level": "Level 2: The Six-Step Omal Monon",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute the fundamental six-step pathway smoothly in 2/4 time.",
+      "Level: Level 2: The Six-Step Omal Monon. Difficulty of the dance overall: beginner.",
+      "Your instructor: An experienced Pontian diaspora community instructor whose calm, grounded coaching emphasizes precision of touch, collective rhythm, and ancestral reverence."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, balanced, connected posture with torso held steady",
+      "'W' grip with elbows bent, hands clasped with neighbors",
+      "Flexion and subtle torso rotation characteristic of Pontic dance, held in synchronized group alignment"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 9/8 depending on regional variant.",
+      "Rhythm pattern: Even, unhurried pulse without abrupt tempo drops.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 78 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Face into the circle and link hands with neighbors in a 'W' grip with elbows bent.",
+      "Step 2: Execute the smooth six-step pattern of omal monon traveling along the line.",
+      "Drill: Count out the six-step sequence slowly in place"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Maintain a regular, unhurried cadence without jumping or forceful stomping.",
+      "Step 4: Coordinate slight, subtle knee flexions in unison with the group line.",
+      "Omal Monon Step: Six-count smooth stepping sequence performed in connected 'W' hold without jumping.",
+      "W-Grip Hold: Elbows bent close to the torso with hands clasped firmly with adjacent dancers.",
+      "Drill: Travel laterally along a counterclockwise arc over six counts"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Smooth out all foot transitions to eliminate bounces and stomps"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid aggressive stomping, erratic leaping, breaking arm tension in the 'W' grip, or rushing the smooth tempo."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the upper-body movements seated in a sturdy chair: maintain the bent-elbow 'W' grip posture and execute smooth foot taps alternating left and right across six counts. · For children: 'The Smooth River': Children link hands in a continuous circle with bent elbows, imagining they are a calm stream of water that must flow continuously without any splashes (jumps) or rocks (stomps)."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the upper-body movements seated in a sturdy chair: maintain the bent-elbow 'W' grip posture and execute smooth foot taps alternating left and right across six counts.",
+      "For children: 'The Smooth River': Children link hands in a continuous circle with bent elbows, imagining they are a calm stream of water that must flow continuously without any splashes (jumps) or rocks (stomps)."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Closed circle or line, moving counterclockwise or clockwise, expanding and shrinking uniformly"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 112 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the fundamental six-step pathway smoothly in 2/4 time.",
+      "Valerie Liddle (anthropologist who documented Pontian dance practices and diasporic memory); Alexia Ioannidou (Pontian Greek scholar who documented Pontian traditions, securing national intangible heritage listing for dances like serra).",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Adapt the omal movement to asymmetrical 9/8 timing",
+   "level": "Level 3: Regional Flow & Meter",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Adapt the omal movement to asymmetrical 9/8 timing.",
+      "Level: Level 3: Regional Flow & Meter. Difficulty of the dance overall: beginner.",
+      "Your instructor: An experienced Pontian diaspora community instructor whose calm, grounded coaching emphasizes precision of touch, collective rhythm, and ancestral reverence."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, balanced, connected posture with torso held steady",
+      "'W' grip with elbows bent, hands clasped with neighbors",
+      "Flexion and subtle torso rotation characteristic of Pontic dance, held in synchronized group alignment"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 9/8 depending on regional variant.",
+      "Rhythm pattern: Even, unhurried pulse without abrupt tempo drops.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 78 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Maintain a regular, unhurried cadence without jumping or forceful stomping.",
+      "Step 2: Coordinate slight, subtle knee flexions in unison with the group line.",
+      "Drill: Internalize the 9/8 dipat meter with clapping and listening exercises"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Omal Monon Step: Six-count smooth stepping sequence performed in connected 'W' hold without jumping.",
+      "W-Grip Hold: Elbows bent close to the torso with hands clasped firmly with adjacent dancers.",
+      "Drill: Execute the small, relaxed steps of omal trapezountas at 120 bpm"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintain circle geometry during gradual expansion and contraction"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid aggressive stomping, erratic leaping, breaking arm tension in the 'W' grip, or rushing the smooth tempo."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the upper-body movements seated in a sturdy chair: maintain the bent-elbow 'W' grip posture and execute smooth foot taps alternating left and right across six counts. · For children: 'The Smooth River': Children link hands in a continuous circle with bent elbows, imagining they are a calm stream of water that must flow continuously without any splashes (jumps) or rocks (stomps)."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the upper-body movements seated in a sturdy chair: maintain the bent-elbow 'W' grip posture and execute smooth foot taps alternating left and right across six counts.",
+      "For children: 'The Smooth River': Children link hands in a continuous circle with bent elbows, imagining they are a calm stream of water that must flow continuously without any splashes (jumps) or rocks (stomps)."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Closed circle or line, moving counterclockwise or clockwise, expanding and shrinking uniformly"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 112 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Adapt the omal movement to asymmetrical 9/8 timing.",
+      "Part of the Pontic Greek folk dance family, belonging to the broader category of Greek and Black Sea regional chain dances.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -277,9 +728,9 @@
    "title": "Greek Dances of Pontos Region \"Omal, Kochari\" by National Dance Ensemble \"Romiosini\""
   },
   "wardrobe": {
-   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
-   "dress_the_narrator": false,
-   "restricted_attire": true,
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
    "from_sources": "Omal is danced at large family dinners, weddings, marriage celebrations, birthdays, diaspora club events, and public commemorations. In Greece, it is integrated into school gym classes and performed at prominent gatherings, including the annual Panayía Soumelá pilgrimage on August 15 in the Vermio Mountains, where thousands assemble at the monastery. Attire ranges from ordinary social clothing at family events to traditional regional Pontic dress worn during formal stage and festival presentations.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3ARilievo_con_danza_pirrica_di_guerrieri%2C_arte_neoattica_%28100-50_ac._ca.%29_da_modello_ateniese_forse_del_350-300_ac_ca..JPG",
@@ -348,8 +799,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "508 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 508,
+  "source": "523 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 523,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -365,11 +816,11 @@
    "5-6-7-8",
    "un dos tres",
    "remate",
+   "1 2 3",
    "right left right",
    "hop back",
    "un dos",
-   "let's go",
-   "putar"
+   "one two three four"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -395,6 +846,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "386dbf419e988dfcd1be476bf8e6613dc4f76fd0d1a0f66ad8119bcbcfc9a344",
+ "input_fingerprint": "17903d8c2dbbbebecd5612ff37e253ad33975ba5cad408f9b9cb3bd4044d9e03",
  "hero_checked": "pass"
 }

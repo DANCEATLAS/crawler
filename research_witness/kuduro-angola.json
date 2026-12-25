@@ -1,0 +1,203 @@
+{
+ "slug": "kuduro-angola",
+ "version": 4,
+ "fingerprint": "1d2707fe3efa2b5f",
+ "asked_at": "2026-12-25T18:18:20Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kuduro",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Kuduro",
+   "kind": "encyclopedia",
+   "chars": 2646
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Kuduro",
+   "kind": "encyclopedia",
+   "chars": 4678
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kuduro",
+   "kind": "encyclopedia",
+   "chars": 5677
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kuduro",
+   "kind": "encyclopedia",
+   "chars": 4058
+  },
+  {
+   "url": "https://doi.org/10.1590/1806-9983e0740603",
+   "kind": "study",
+   "chars": 1147,
+   "index": "doaj",
+   "title": "A batida do gueto: música e diáspora nas periferias de Lisboa"
+  },
+  {
+   "url": "https://dj.dancecult.net/index.php/dancecult/article/view/450",
+   "kind": "study",
+   "chars": 1169,
+   "index": "doaj",
+   "title": "Fruity Batidas: The Technologies and Aesthetics of Kuduro"
+  },
+  {
+   "url": "https://doi.org/10.4000/cea.706",
+   "kind": "study",
+   "chars": 781,
+   "index": "doaj",
+   "title": "Identidade e Estilo em Lisboa: Kuduro, juventude e imigração africana"
+  },
+  {
+   "url": "http://www.scielo.br/scielo.php?script=sci_arttext&pid=S0102-69922013000100005",
+   "kind": "study",
+   "chars": 2649,
+   "index": "doaj",
+   "title": "O kuduro como expressão da juventude em Portugal: estilos de vida e processos de identificação"
+  },
+  {
+   "url": "https://doi.org/10.21669/tomo.v0i21.899",
+   "kind": "study",
+   "chars": 806,
+   "index": "doaj",
+   "title": "KUDURO, JUVENTUDE E ESTILO DE VIDA: ESTÉTICA DA DIFERENÇA E CENÁRIO DE ESCASSEZ"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Kuduro was developed in Luanda, Angola, in the late 1980s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuduro",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kuduro",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Ce type de danse et de musique est apparu dans les années 1990"
+    },
+    {
+     "source": "http://www.scielo.br/scielo.php?script=sci_arttext&pid=S0102-69922013000100005",
+     "kind": "study",
+     "the_same_encyclopedia": false,
+     "quote": "O kuduro é um estilo de dança e música que surgiu em Luanda, nos anos 1990"
+    }
+   ]
+  },
+  {
+   "text": "Tony Amado got the idea for the dance after seeing Jean-Claude Van Damme in the 1989 film Kickboxer.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuduro",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kuduro",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Selon Tony Amado, un musicien angolais souvent présenté comme l’inventeur de ce type de danse et de musique, l'idée lui serait venue après avoir vu un film avec Jean-Claude Van Damme, Kickboxer, sorti en 1989, dans lequel l'acteur joue une scène dans un bar, ivre, en train de danser avec un style très nerveux et inhabi"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance moves often emulate the stature and movements of a disabled person.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuduro",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name Kuduro refers to a movement where dancers seem to have hard buttocks.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuduro",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Kuduro",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O nome da dança referia-se a um movimento peculiar em que os dançarinos parecem ter a \"bunda dura\""
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kuduro",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le nom fait référence à ses mouvements de danse particuliers dans lequel les danseurs semblent avoir un « cul dur »"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The second generation of Kuduro was characterized by a tempo of 140 beats per minute.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuduro",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kuduro is usually performed in the streets where groups gather in circles.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuduro",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music is predominantly loop-based and instrumental due to early technological limitations.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuduro",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 11,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 11,
+  "same": 3,
+  "otherwise": 2,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://pt.wikipedia.org/wiki/Kuduro",
+   "quote": "Segundo Tony Amado, auto-proclamado criador do Kuduro e conhecido como o \"Rei do Kuduro\", a ideia da dança surgiu depois de ver o filme de Jean Claude Van Damme, O Desafio do Dragão (1989), em que o actor aparece num bar, todo bêbado, a dan",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Kuduro",
+   "quote": "Comme l’un des danseurs du groupe est unijambiste, beaucoup des mouvements du reste du groupe de danseurs cherchent également à simuler de façon théâtrale un handicap.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "http://www.scielo.br/scielo.php?script=sci_arttext&pid=S0102-69922013000100005",
+   "quote": "A escola, a rua e a Internet tornaram-se os principais espaços de socialização do kuduro",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://pt.wikipedia.org/wiki/Kuduro",
+   "quote": "A música é peculiar no uso de breaks e funk muito utilizados nos anos 80 para criar melodias, mas utilizando loops",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 6,
+  "hal": 0,
+  "eric": 0
+ }
+}

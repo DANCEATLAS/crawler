@@ -195,24 +195,32 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
     ],
+    "in_their_words": {
+     "first": "Highland games",
+     "second": "Highland games"
+    },
     "grades": [
      "care.where_it_belongs"
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "ghillies",
+     "second": "ghillies"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -226,26 +234,38 @@
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright spine",
+     "second": "upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "raised above the shoulders",
+     "second": "held high above the head"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "balls of the feet",
+     "second": "balls of the feet"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -269,11 +289,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Highland bagpipe",
+     "second": "bagpipes"
+    }
    },
    "mistakes": {
     "grade": "one",
@@ -287,14 +311,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 4,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 8,
+   "read": 1,
+   "not_compared": 1,
    "one": 4
   }
  },
  "more": "d/highland-dance.json",
- "updated": "2026-12-23"
+ "updated": "2026-12-25"
 }
