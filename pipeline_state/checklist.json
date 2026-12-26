@@ -2676,6 +2676,23 @@
     "T1"
    ],
    "says": "I am not certain what I should do. Please recommend to me: you understand my needs better because you hold all my briefs in memory. Learn what I want."
+  },
+  {
+   "id": "W180",
+   "on": "2026-12-26",
+   "lines": [
+    "N12",
+    "X1",
+    "C7",
+    "O14.19",
+    "A20",
+    "A5.1",
+    "T1",
+    "M6",
+    "A11.18",
+    "O5.4"
+   ],
+   "says": "So from the analysis you did in a new chat about the stage of the vision of DA and BDF: fix all issues pending, and what you can't fix, identify why you can't solve it now and how you can solve it in the future. Deliver an update to the ledger about this matter. Be as encompassing as can be, targeted as possible, highest philosophical depth to learn the vision and most updated in technological capacity available to you now."
   }
  ],
  "items": [
@@ -3719,6 +3736,22 @@
    ],
    "added": "2026-12-23",
    "examined": "2026-12-23"
+  },
+  {
+   "id": "T1.4",
+   "parent": "T1",
+   "text": "No sentence about how to teach is typed into a pack: a pack names where the research stands and copies none of it",
+   "state": "partial",
+   "shown_by": "pipeline/episodes.py (INSTRUCTOR, STANDS, patterns_for); pipeline/test_withheld_packs.py (test_no_rule_of_teaching_is_typed_into_a_pack). Rehearsed 26 December: 1,622 packs rebuilt, none carries the typed instructor or the typed lists of cues and views.",
+   "not_understood": [
+    "26 December (J60): the chapters of a pack are still a typed template: nine scenes in a fixed order, 'clap it first, then step it', three repetitions. It stands until the mentor's research can give a chapter its order, or the packs are retired with the film phase they were written for. The list of practices the mentor's research counts by is typed too (the second reader, W7)."
+   ],
+   "with": [
+    "T1",
+    "O14"
+   ],
+   "added": "2026-12-26",
+   "examined": "2026-12-26"
   },
   {
    "id": "T2",
@@ -5268,9 +5301,11 @@
    "state": "nothing",
    "text": "A dance held back is opened by a reading against what its own community published; no such reading exists",
    "not_understood": [
-    "22 December: 191 entries are held for a reason that is not their own (family, twin, unread) and only a person's verdict opens them; nobody is asked (the owner, 2 December: automation only). Words a community published do exist for some: a nomination to the UNESCO lists is written with the community and says who may take part and what custom limits access; 46 entries carry such a reference. Nothing reads them for this. A lesson published by a teacher of the tradition is also a community's word that the dance is taught in the open, and the machine does not know who a teacher is."
+    "22 December: 191 entries are held for a reason that is not their own (family, twin, unread) and only a person's verdict opens them; nobody is asked (the owner, 2 December: automation only). Words a community published do exist for some: a nomination to the UNESCO lists is written with the community and says who may take part and what custom limits access; 46 entries carry such a reference. Nothing reads them for this. A lesson published by a teacher of the tradition is also a community's word that the dance is taught in the open, and the machine does not know who a teacher is.",
+    "26 December: still nothing. It is a session's work, not the night's: the nightly readers cannot search, and the text to read is the community's own (a nomination file's sections on how the dance is passed on and what is restricted). 36 held entries carry such a reference; twenty a sitting (open item 58)."
    ],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "examined": "2026-12-26"
   },
   {
    "id": "C7.3",
@@ -5287,6 +5322,22 @@
    ],
    "added": "2026-12-23",
    "examined": "2026-12-23"
+  },
+  {
+   "id": "C7.4",
+   "parent": "C7",
+   "text": "A withheld dance carries no teaching in any file: no formula in its pack, no pattern of its own in the study of lessons",
+   "state": "partial",
+   "shown_by": "pipeline/episodes.py (withheld, build_pack: no formula, no instructor); pipeline/pedagogy.py (aggregate: by_slug leaves it out); pipeline/door.py (the count withheld_with_a_teaching_formula fails the run); pipeline/test_withheld_packs.py. Rehearsed 26 December on a copy of the published files: 441 withheld packs, none with a formula or an instructor; 75 withheld dances left out of the patterns; 21 files of packs no longer published removed; the door's count zero.",
+   "not_understood": [
+    "26 December (J57): found by reading one pack. Before it, 446 withheld packs carried a formula and 44 the steps as teachers taught them on film, in a file the open door names. Not read on the night's machine yet. 135 studies of lessons of 67 withheld dances stay as working records: a hold can be lifted by a better reading, and nothing is built from them while it stands."
+   ],
+   "with": [
+    "C7.1",
+    "O14.19"
+   ],
+   "added": "2026-12-26",
+   "examined": "2026-12-26"
   },
   {
    "id": "C8",
@@ -5508,6 +5559,21 @@
    ],
    "added": "2026-12-23",
    "examined": "2026-12-23"
+  },
+  {
+   "id": "N1.10",
+   "parent": "N1",
+   "text": "A pack is rewritten only when what it carries changed: a lesson studied in a family moves no pack but the dance's own",
+   "state": "partial",
+   "shown_by": "pipeline/episodes.py (patterns_for: a pack that leans on its family names it and copies no number); pipeline/test_withheld_packs.py (two tests). Rehearsed 26 December: a second run rebuilt 0 of 1,622 packs; with two lessons added, 2.",
+   "not_understood": [
+    "26 December: measured on the night of 25 December, 2,056 of the 2,559 files a night changed were packs and their pages, 0.99 MB of the 1.96 MB the night added to the history, rewritten for a count no pack used. The first night after the change rewrites every pack once. The catalogue's large files are still rewritten whole each night (0.61 MB)."
+   ],
+   "with": [
+    "N1"
+   ],
+   "added": "2026-12-26",
+   "examined": "2026-12-26"
   },
   {
    "id": "N1.1",
@@ -10110,10 +10176,11 @@
    "not_understood": [
     "A row of the plan of 30 November; not re-read against what was built since.",
     "21 December (J49, open item 56): numbers can be taken only from a film that may be copied. 434 films the library lists on the open media archive carry an open licence; an open reader of the body's joints can run on the free machine; nothing measures a film yet. One film first, by hand.",
-    "22 December, later: the trial of close watching answered no for words (V3). Motion as numbers is now the only way to know from a picture which foot moves: a reader of joints, on the 434 films under an open licence, on the free machine. Not tried. What such a reader runs on without a graphics card, and how good it is at feet, is not known here."
+    "22 December, later: the trial of close watching answered no for words (V3). Motion as numbers is now the only way to know from a picture which foot moves: a reader of joints, on the 434 films under an open licence, on the free machine. Not tried. What such a reader runs on without a graphics card, and how good it is at feet, is not known here.",
+    "26 December, by search: a reader of joints that runs on an ordinary processor exists and is free (MediaPipe's pose model); what dance archives defeat in such readers is blur, and feet against a floor of the same tone. No film has been measured here. The wall is not the reader: only films free to reuse may be fetched, a session's shell reaches no archive, and the night would need a library beyond the standard one (open item 58)."
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-22"
+   "examined": "2026-12-26"
   },
   {
    "id": "A11.21",
@@ -13063,6 +13130,22 @@
    "examined": "2026-12-13"
   },
   {
+   "id": "M6.3",
+   "parent": "M6",
+   "text": "A tempo stands in a text the writer was given, beside a word of tempo, or the profile states none",
+   "state": "partial",
+   "shown_by": "pipeline/research.py (tempo_stands, keep_tempo_to_the_sources at the writing; tempo_pass: 60 stored profiles a night, no model asked); pipeline/test_withheld_packs.py, three tests. Read 26 December by a session: the articles of the Madison, the Pony and the Ländler give no tempo; their profiles stated 30-44, 115-130 and 60 to 180.",
+   "not_understood": [
+    "26 December (J59): 439 profiles state a tempo in figures and none has been held to its texts yet; the first night is not read. A figure that stands in a source may still be wrong for the dance as it is danced: of 83 dances with a measured free recording, the measure says otherwise for 23, and a measure of one recording can be at half or double time."
+   ],
+   "with": [
+    "M6",
+    "A5.1"
+   ],
+   "added": "2026-12-26",
+   "examined": "2026-12-26"
+  },
+  {
    "id": "M16",
    "parent": "M",
    "text": "Links to the real music, sent where the person listens or talks",
@@ -14473,6 +14556,21 @@
    ],
    "added": "2026-12-22",
    "shown_by": "pipeline/closed.py; the build cleans the stored files and the cards, the door is the last gate and counts what it wrote; pipeline/test_closed.py, 16 tests. A rehearsed copy of the library was searched for 870 learners' sentences by their own words: none in 16,115 files. Run 148 of the nightly service, by hand on 22 December after pull request 121, read on the real library: the door's three counts zero on the real files; the whole repository searched for 870 learners' sentences by their own words, none in 16,115 files; no lesson row with a sentence or a contact."
+  },
+  {
+   "id": "O14.25",
+   "parent": "O14",
+   "text": "The description of a film or a picture from an open archive keeps no address for mail; the door counts one and fails the run",
+   "state": "partial",
+   "shown_by": "pipeline/closed.py (no_mail, sweep_described, found: described); pipeline/sources.py (three places); pipeline/door.py (descriptions_with_an_address); pipeline/test_withheld_packs.py. Rehearsed 26 December: 21 stored records cleaned by the build, the door's count zero, 42 dance files rewritten.",
+   "not_understood": [
+    "26 December (J58): the name a picture's author is credited by stays as the archive gives it, also where it has the form of an address (one author): the licence asks for it. One record that is not published quotes a paper's heading with its author's address."
+   ],
+   "with": [
+    "O14.24"
+   ],
+   "added": "2026-12-26",
+   "examined": "2026-12-26"
   },
   {
    "id": "T21",
@@ -17281,9 +17379,11 @@
    "state": "nothing",
    "text": "The merge itself: what a second entry holds (lessons, films, music, pictures) is carried to the entry kept",
    "not_understood": [
-    "22 December: not designed. Every stage keeps its work by the entry's name; a merge needs one map from a retired name to the name kept, read by every stage that gathers by name, and a rule for two research records of one dance (the fuller one, or both read as two witnesses)."
+    "22 December: not designed. Every stage keeps its work by the entry's name; a merge needs one map from a retired name to the name kept, read by every stage that gathers by name, and a rule for two research records of one dance (the fuller one, or both read as two witnesses).",
+    "26 December: counted again on the published files: 248 entries repeat a dance (1,642 dances). In all but one both entries were researched and hold work of their own, so no entry can be retired with nothing lost. The road: the door, which already groups the entries of one dance, writes the kept entry's file from the lessons, films, music and pictures of all of them, and the others become pointers; then the stages that gather by name read the same map (open item 58)."
    ],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "examined": "2026-12-26"
   },
   {
    "id": "N.open.52",
@@ -17487,6 +17587,42 @@
    "added": "2026-12-23"
   },
   {
+   "id": "N.hole.J57",
+   "parent": "X1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J57"
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "N.hole.J58",
+   "parent": "X1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J58"
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "N.hole.J59",
+   "parent": "X1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J59"
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "N.hole.J60",
+   "parent": "X1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J60"
+   },
+   "added": "2026-12-26"
+  },
+  {
    "id": "N.hole.J54",
    "parent": "X1",
    "bound": {
@@ -17668,6 +17804,15 @@
     "ref": "open 57"
    },
    "added": "2026-12-22"
+  },
+  {
+   "id": "N.open.58",
+   "parent": "N12",
+   "bound": {
+    "kind": "ledger",
+    "ref": "open 58"
+   },
+   "added": "2026-12-26"
   },
   {
    "id": "T.topic.what_learners_find_hard_in_a_dance_class",
@@ -18590,6 +18735,16 @@
    ],
    "compared_on": "2026-12-23",
    "gist": "10:31. 'i am not certain what i should do - please reccomend to me - you understand my needs better becasue you hold all my breifs in memory -- learn what i want': the question put to him the day before was not one he could weigh; he asks to be told, and to be known by his briefs"
+  },
+  {
+   "n": 166,
+   "on": "2026-12-26",
+   "kind": "says",
+   "carried_by": [
+    "W180"
+   ],
+   "compared_on": "2026-12-26",
+   "gist": "09:52. 'fix all issue pending, and what you cant fix - identify why you can't solve now. identify how you can solve in the future - deliver update to ledger about this matter': the analysis he names is taken to be the second reader's report of 21 December (no other chat can be read from a session; searched, nothing found); every pending matter is to be mended or given its wall and its road, in the ledger (open item 58)"
   }
  ],
  "asked_of_the_owner": [
