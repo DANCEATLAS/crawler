@@ -12,7 +12,7 @@ polish the narration (EPISODE_POLISH calls a day); polished text is kept only wh
 capitalised name that the profile does not contain, otherwise the assembled text stands.
 Each pack also carries: the music brief (for an AI composer: original, copyright-free, the same DNA), the visual brief
 (licensed images, footage links, the checked hero video, motifs, costume notes), the voice (one narrator for the atlas,
-an instructor persona per style), the teaching formula taken from pedagogy/teaching_patterns.json (what the best online
+no instructor written by hand), the teaching formula of a dance whose own lessons were studied, taken from pedagogy/teaching_patterns.json (what the best online
 teachers do, see pipeline/pedagogy.py), and the gaps that keep the pack from being complete — they are handed back to the
 research queue through pipeline_state/episode_gaps.json.
 Outputs: episodes/<slug>.json, episodes/<slug>.md, public/catalog/episodes.json (index), pipeline_state/episode_gaps.json.
@@ -39,7 +39,14 @@ GAP_LABEL = {"origins_and_history": "the origins & history section", "occasions_
     "signature_moves": "signature moves", "tempo": "tempo (bpm)", "meter": "meter", "images": "licensed images (3 needed)", "connections": "two or more connections",
     "teaching steps": "teaching steps written out", "posture": "posture, arms and hands", "posture / arms": "posture, arms and hands", "what_to_avoid": "what to avoid / common mistakes", "signature moves": "signature moves"}
 
-INSTRUCTOR_DEFAULT = "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+# How a dance is taught is not written in this file by hand (the owner's limit: rules of teaching come from the research,
+# never from a hand). Until 26 December 2026 every pack carried a sentence typed here ("counts out loud, demonstrates
+# from the front and the back, repeats every step slowly three times") as its instructor, and typed lists of cues and
+# views wherever no lesson had been studied. A pack now names where the research stands and carries none of it.
+INSTRUCTOR = {"how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"}
+STANDS = {"family": "no lesson of this dance has been studied; what the studied teachers of its family ({family}) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
+          "atlas": "no lesson of this dance or of its family has been studied; what the studied teachers across the atlas do stands in pedagogy/teaching_patterns.json (global) and is not copied here",
+          "none": "no lesson of this dance, of its family or of any dance has been studied"}
 
 # ------------------------------------------------------------------ text helpers
 def ok(v, n=20):
@@ -105,6 +112,12 @@ def clean_list(xs, n=8):
     return out[:n]
 
 # ------------------------------------------------------------------ the pack
+def withheld(rec, qc, st):
+    """True when the teaching of this dance is held back: the sources' verdict, a restriction read in the profile's own
+    words (pipeline/restriction.py), or the catalogue holding the entry back. QC's cue flag alone only asks for a note."""
+    p = (rec or {}).get("profile") or {}
+    return bool(p.get("is_sacred")) or (qc or {}).get("restriction") == "restricted" or bool((st or {}).get("teaching_held"))
+
 def build_pack(rec, qc, st, patterns):
     """One episode pack from a research record (dict), its QC record, its catalogue entry and the pedagogy patterns."""
     p = rec.get("profile") or {}
@@ -112,7 +125,7 @@ def build_pack(rec, qc, st, patterns):
     secs, teach = p.get("sections") or {}, p.get("teaching") or {}
     mp, mv, eb = p.get("music_profile") or {}, p.get("movement_profile") or {}, p.get("episode_brief") or {}
     # the sources' verdict, or a restriction read in the profile's own words (pipeline/restriction.py); QC's cue flag alone only asks for a sacred note
-    sacred = bool(p.get("is_sacred")) or (qc or {}).get("restriction") == "restricted" or bool((st or {}).get("teaching_held"))   # or the catalogue holds the entry back (22 December 2026, pipeline/restriction.py)
+    sacred = withheld(rec, qc, st)
     images = [i for i in (rec.get("images") or []) if isinstance(i, dict) and i.get("url")]
     footage = [f for f in (rec.get("footage") or []) if isinstance(f, dict) and f.get("url")]
     albums = [a for a in (rec.get("albums") or []) if isinstance(a, dict)]
@@ -130,7 +143,7 @@ def build_pack(rec, qc, st, patterns):
     meter = re.sub(r"\s*\(?time signature\)?", "", mp.get("meter")).strip() if ok(mp.get("meter"), 2) else None
     pat = patterns or {}
     counting = counting_for(meter, pat)
-    persona = eb.get("instructor_persona") if ok(eb.get("instructor_persona")) else INSTRUCTOR_DEFAULT
+    instructor = None if sacred else dict(INSTRUCTOR)      # a withheld dance has no instructor
     pron = [name] + [a for a in (p.get("aliases") or []) if isinstance(a, str)][:4]
 
     # ---------- music brief (for an AI composer; never a copy)
@@ -197,13 +210,18 @@ def build_pack(rec, qc, st, patterns):
     if not footage: need("licensed reference footage")
 
     # ---------- teaching formula (from the studied teachers)
-    formula = {"source": pat.get("source") or "built-in defaults (no tutorial studied yet for this dance or family)",
-               "videos_studied": pat.get("videos") or 0, "counting": counting,
-               "counting_basis": "studied dance-specific tutorial" if pat.get("counting") else ("meter-derived practice pulse; step timing not validated" if meter else "missing"),
-               "demonstration": pat.get("demonstration") or ["front view, then back view (student's perspective)", "slow, then half tempo, then full tempo", "three repetitions of every step before moving on"],
-               "cues": pat.get("cues") or ["say the count before the move", "name the body part, then the direction", "one correction at a time"],
-               "common_mistakes": pat.get("mistakes") or [], "segment_order": pat.get("segment_order") or ["welcome", "body", "count", "step", "step", "combine", "mistakes", "music", "recap"],
-               "steps_as_taught": pat.get("steps_as_taught") or []}
+    # A withheld dance carries no formula at all (rule 3). Until 26 December 2026 the pack of every withheld dance carried
+    # one: a count, cues, and for 44 of them the steps as teachers taught them on film, in a public file the open door names.
+    basis = pat.get("basis") or "none"
+    if sacred:
+        formula = None
+    elif basis == "this dance":
+        formula = {"basis": basis, "source": pat.get("source"), "videos_studied": pat.get("videos") or 0, "counting": counting, "counting_basis": "studied dance-specific tutorial" if pat.get("counting") else ("meter-derived practice pulse; step timing not validated" if meter else "missing"),
+                   "demonstration": pat.get("demonstration") or [], "cues": pat.get("cues") or [], "common_mistakes": pat.get("mistakes") or [], "segment_order": pat.get("segment_order") or [],
+                   "steps_as_taught": pat.get("steps_as_taught") or []}
+    else:
+        formula = {"basis": basis, "source": STANDS[basis if basis in STANDS else "none"].format(family=pat.get("family") or ""), "counting": counting,
+                   "counting_basis": "meter-derived practice pulse; step timing not validated" if meter else "missing", "common_mistakes": [], "steps_as_taught": []}
 
     # ---------- Episode 1 · Meet the dance
     E = []
@@ -261,7 +279,7 @@ def build_pack(rec, qc, st, patterns):
             goal = L.get("goal") if ok(L.get("goal"), 8) else f"the {t['title'].lower()} of {name}"
             drills = clean_list(L.get("drills"), 6)
             nd = []
-            C.append(scene("welcome", "Welcome", 45, [f"Chapter {t['n']} — {t['title']}. Today: {goal}.", f"Level: {L.get('level') or ['beginner', 'intermediate', 'advanced'][t['n'] - 1]}. " + (f"Difficulty of the dance overall: {mv.get('difficulty')}." if ok(mv.get('difficulty'), 4) else ""), f"Your instructor: {persona}"],
+            C.append(scene("welcome", "Welcome", 45, [f"Chapter {t['n']} — {t['title']}. Today: {goal}.", f"Level: {L.get('level') or ['beginner', 'intermediate', 'advanced'][t['n'] - 1]}. " + (f"Difficulty of the dance overall: {mv.get('difficulty')}." if ok(mv.get('difficulty'), 4) else "")],
                            ["Instructor front view, name of the chapter, the three things you will learn"], "theme (10 s) then silence"))
             body = [x for x in [mv.get("posture") if ok(mv.get("posture")) else "", mv.get("arms_and_hands") if ok(mv.get("arms_and_hands")) else "", mv.get("hips_and_torso") if ok(mv.get("hips_and_torso")) else ""] if x]
             if not body: nd.append("posture / arms")
@@ -270,7 +288,7 @@ def build_pack(rec, qc, st, patterns):
                            needs=[x for x, c in (("tempo", bool(bpm)), ("meter", bool(meter))) if not c] or None))
             sa = t["steps"][:2]; sb = t["steps"][2:4]
             fw = mv.get("footwork") if ok(mv.get("footwork")) else ""
-            C.append(scene("step_a", "Step A — slowly", 150, ([f"Step {i + 1}: {s}" for i, s in enumerate(sa)] + ([f"Footwork from the sources: {fw}"] if fw and t["n"] == 1 else []) + ([f"Drill: {drills[0]}"] if drills else [])) or [], [f"Instructor front view, then back view (student's perspective); {formula['demonstration'][2] if len(formula['demonstration']) > 2 else 'three repetitions'}", "Counts on screen"], "lesson_slow",
+            C.append(scene("step_a", "Step A — slowly", 150, ([f"Step {i + 1}: {s}" for i, s in enumerate(sa)] + ([f"Footwork from the sources: {fw}"] if fw and t["n"] == 1 else []) + ([f"Drill: {drills[0]}"] if drills else [])) or [], [f"Instructor front view, then back view (student's perspective); {formula['demonstration'][2] if len(formula.get('demonstration') or []) > 2 else 'three repetitions'}", "Counts on screen"], "lesson_slow",
                            {"counts": counting, "repetitions": 3}, needs=["teaching steps"] if not sa else None))
             mv_lines = [f"{m.get('name')}: {m.get('description')}" for m in t["moves"] if m.get("description")]
             C.append(scene("step_b", "Step B — the next layer", 150, ([f"Step {i + 3}: {s}" for i, s in enumerate(sb)] + mv_lines + ([f"Drill: {drills[1]}"] if len(drills) > 1 else [])) or [], ["Instructor front and back view; slow, then half tempo", "Name of the signature move on screen" if t["moves"] else ""], "lesson_slow",
@@ -301,7 +319,7 @@ def build_pack(rec, qc, st, patterns):
     pack = {"slug": slug, "name": name, "pack_version": PACK_VERSION, "built_at": now_iso(), "researched_at": rec.get("researched_at"), "qc_score": (qc or {}).get("qc_score"),
             "status": status, "release_status": "not_validated", "sacred": sacred, "chapters_note": chapters_note,
             "formula": {"episode_1": [s["code"] for s in E], "chapter": ["welcome", "body", "count", "step_a", "step_b", "combine", "mistakes", "music_run", "close"]},
-            "voice": {"narrator": NARRATOR, "instructor": {"persona": persona, "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"}, "pronunciation": pron},
+            "voice": {"narrator": NARRATOR, "instructor": instructor, "pronunciation": pron},
             "episode_1": {"title": f"Meet {name}", "scenes": E, "runtime_s": sum(s["duration_s"] for s in E)},
             "chapters": chapters, "music_brief": music, "visual_brief": visual, "teaching_formula": formula,
             "gaps": gaps, "sources": rec.get("sources") or [], "claims_verified": (rec.get("citation") or {}).get("supported"), "claims": (rec.get("citation") or {}).get("claims"),
@@ -359,7 +377,7 @@ def render_md(pack):
     L = [f"# {pack['name']} — episode pack", "", f"*Status: {pack['status']} · built {pack['built_at'][:10]} · judge {pack.get('qc_score')} · {pack.get('claims_verified')}/{pack.get('claims')} claims verified · narration {'polished by the model and verified' if pack.get('polished') else 'assembled from the profile'}*", ""]
     if pack.get("gaps"):
         L += ["**Gaps** (handed to the research queue): " + "; ".join(pack["gaps"]), ""]
-    L += [f"**Narrator:** {pack['voice']['narrator']['voice']}", f"**Instructor:** {pack['voice']['instructor']['persona']}", f"**Say it:** {', '.join(pack['voice']['pronunciation'])}", ""]
+    L += [f"**Narrator:** {pack['voice']['narrator']['voice']}", f"**Instructor:** {(pack['voice'].get('instructor') or {}).get('how_it_teaches') or 'none: the teaching of this dance is withheld'}", f"**Say it:** {', '.join(pack['voice']['pronunciation'])}", ""]
     def block(title, scenes, runtime=None):
         L.append(f"## {title}" + (f" · {runtime // 60} min" if runtime else ""))
         L.append("")
@@ -394,26 +412,40 @@ def render_md(pack):
           f"Images: {len(v['images'])} licensed" + (" — " + "; ".join(f"{i.get('attribution') or ''} ({i.get('license') or ''})" for i in v["images"][:5]) if v["images"] else ""),
           f"Footage: " + ("; ".join(f"{f['title']} — {f['url']}" for f in v["footage"]) if v["footage"] else "MISSING"),
           f"Motifs: {', '.join(v['motifs'])}" if v["motifs"] else "", f"Costume notes: {v['costume_notes']}" if v.get("costume_notes") else "", "", "Rules: " + " ".join(v["generation_rules"]), ""]
-    f = pack["teaching_formula"]
-    L += ["## Teaching formula", "", f"Source: {f['source']} · videos studied: {f['videos_studied']}", f"Counting: {f['counting']}", "Demonstration: " + "; ".join(f["demonstration"]), "Cues: " + "; ".join(f["cues"])]
-    if f.get("common_mistakes"):
-        L.append("Common mistakes the studied teachers name: " + "; ".join(f["common_mistakes"]))
+    f = pack.get("teaching_formula")
+    if not f:
+        L += ["## Teaching formula", "", "None: the teaching of this dance is withheld."]
+    else:
+        L += ["## Teaching formula", "", f"Basis: {f.get('basis')}. {f.get('source')}" + (f" · videos studied: {f['videos_studied']}" if f.get("videos_studied") else ""), f"Counting: {f.get('counting')}"]
+        if f.get("demonstration"):
+            L.append("Demonstration: " + "; ".join(f["demonstration"]))
+        if f.get("cues"):
+            L.append("Cues: " + "; ".join(f["cues"]))
+        if f.get("common_mistakes"):
+            L.append("Common mistakes the studied teachers name: " + "; ".join(f["common_mistakes"]))
     L += ["", f"Sources ({len(pack['sources'])}): " + "; ".join(pack["sources"][:8]), ""]
     return "\n".join(L)
 
 # ------------------------------------------------------------------ run
 def patterns_for(slug, family, patterns):
+    """What the pack of one dance takes from the study of lessons.
+
+    Lessons of this dance itself: their number, cues, mistakes and steps, carried in the pack. Otherwise the pack names
+    the body it leans on (the dance's family, or the whole atlas) and carries none of its numbers or lists. Those move on
+    every night that a lesson anywhere in the family is studied, and until 26 December 2026 each such night rewrote every
+    pack of the family for a number no pack used: about a thousand packs a night, half of what a night added to the
+    repository's history.
+    """
     if not patterns:
         return {}
     by_slug = (patterns.get("by_slug") or {}).get(slug)
     if by_slug and by_slug.get("videos"):
-        return {"source": f"{by_slug['videos']} tutorial(s) of this dance studied", "videos": by_slug["videos"], "counting": by_slug.get("counting"), "cues": by_slug.get("cues"), "mistakes": by_slug.get("mistakes"), "demonstration": by_slug.get("demonstration"), "segment_order": by_slug.get("segment_order"), "steps_as_taught": by_slug.get("steps_as_taught")}
+        return {"basis": "this dance", "source": f"{by_slug['videos']} tutorial(s) of this dance studied", "videos": by_slug["videos"], "counting": by_slug.get("counting"), "cues": by_slug.get("cues"), "mistakes": by_slug.get("mistakes"), "demonstration": by_slug.get("demonstration"), "segment_order": by_slug.get("segment_order"), "steps_as_taught": by_slug.get("steps_as_taught")}
     fam = (patterns.get("by_family") or {}).get(family or "")
     if fam and fam.get("videos"):
-        return {"source": f"{fam['videos']} tutorial(s) of the {family} family studied", "videos": fam["videos"], "counting": None, "cues": fam.get("cues"), "mistakes": [], "demonstration": fam.get("demonstration"), "segment_order": fam.get("segment_order")}
-    g = patterns.get("global") or {}
-    if g.get("videos"):
-        return {"source": f"{g['videos']} tutorials across the atlas studied", "videos": g["videos"], "counting": None, "cues": g.get("cues"), "mistakes": [], "demonstration": g.get("demonstration"), "segment_order": g.get("segment_order")}
+        return {"basis": "family", "family": family, "counting": None}
+    if (patterns.get("global") or {}).get("videos"):
+        return {"basis": "atlas", "counting": None}
     return {}
 
 def input_fingerprint(rec, qc, style, patterns):
@@ -454,7 +486,8 @@ def run(polish_budget=0, only=None):
         rec = dict(rec, footage=footage_confirmed(slug, rec, fchecks))   # a pack cites only clips that were read and show the dance
         qc = jload(os.path.join(QC_DIR, slug + ".json"), {}) or {}
         prev = jload(os.path.join(EPISODE_DIR, slug + ".json"), None)
-        selected_patterns = patterns_for(slug, rec.get("family"), patterns)
+        # a withheld dance takes nothing from the study of lessons, so its pack does not move when a lesson is studied
+        selected_patterns = {} if withheld(rec, qc, cat.get(slug) or {}) else patterns_for(slug, rec.get("family"), patterns)
         fingerprint = input_fingerprint(rec, qc, cat.get(slug) or {}, selected_patterns)
         fresh = prev and prev.get("input_fingerprint") == fingerprint
         try:
@@ -485,6 +518,15 @@ def run(polish_budget=0, only=None):
     for s in list(packs):
         if s in retired or (qidx.get(s) or {}).get("publish_gate") != "publish":
             packs.pop(s, None)   # no longer published
+    # The file of a pack goes with its line in the index. Until 26 December 2026 it stayed: 21 files of dances no longer
+    # published stood for weeks, five of them of withheld dances and each with a teaching formula.
+    if not only:
+        for f in glob.glob(os.path.join(EPISODE_DIR, "*.json")):
+            if os.path.basename(f)[:-5] not in packs:
+                for g in (f, f[:-5] + ".md"):
+                    if os.path.exists(g):
+                        os.remove(g)
+                rep.inc("removed_no_longer_published")
     # A targeted build must retain the other published packs and their gaps.
     if only:
         previous_gaps = load_state("episode_gaps.json", {}) or {}

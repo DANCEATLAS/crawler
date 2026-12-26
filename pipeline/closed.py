@@ -12,6 +12,8 @@ So, from this day:
     closed in their own files; a test keeps the name of that question out of the code.
   * No sentence a learner wrote stands in a stored file: sweep() takes out what the crawl of earlier days stored.
   * A title is kept without a telephone number or an address for mail: no_contact().
+  * The description of a film or a picture from an open archive is kept without an address for mail: no_mail(), from
+    26 December 2026, when a reading of the open files found the addresses of five channels in such descriptions.
   * A lesson on a dance's card is its film, title, teacher, level and state, and nothing counted from comments:
     card_lesson(). A film in a dance's stack carries no score.
   * The open door looks at what it published, each night, with found(): a slip in any stage before it is seen that night.
@@ -51,6 +53,36 @@ def no_contact(text):
         return text
     out.append(text[last:])
     return re.sub(r"\s{2,}", " ", "".join(out)).strip(" -|/,;:")
+
+
+MAIL_LEAD = re.compile(r"(?:\b(?:e-?mail|mail|correo|contato comercial do canal|contact(?: us)?|catch us)\b\s*[:.\-–]?\s*)+$", re.I)
+
+
+def no_mail(text):
+    """A description as it may be kept (26 December 2026): an address for mail in it is taken out, with the word that led
+    to it. The numbers stay: the description of a film or a picture in an open archive carries years and shelf numbers
+    that are no telephone. Anything that is not text is given back as it came."""
+    if not isinstance(text, str) or not text or not MAIL.search(text):
+        return text
+    out, last = [], 0
+    for m in MAIL.finditer(text):
+        out.append(MAIL_LEAD.sub("", text[last:m.start()]))
+        last = m.end()
+    out.append(text[last:])
+    return re.sub(r"\|\s*\|", "|", re.sub(r"\s{2,}", " ", "".join(out))).strip(" -|/,;:")
+
+
+def sweep_described(rec):
+    """One research record: the description of each film and each picture it lists is kept without an address for mail.
+    The name a picture's author is credited by stays as the archive gives it, whatever its form: the licence asks for it.
+    Returns how many descriptions changed."""
+    n = 0
+    for key in ("footage", "images"):
+        for row in (rec.get(key) or []) if isinstance(rec, dict) else []:
+            if isinstance(row, dict) and isinstance(row.get("description"), str) and MAIL.search(row["description"]):
+                row["description"] = no_mail(row["description"])
+                n += 1
+    return n
 
 
 def has_contact(text):
@@ -151,6 +183,20 @@ def sweep(root="."):
                 save(path, rec, 1)
                 n += 1
     out["pedagogy"] = n
+    n = 0
+    for path in sorted(glob.glob(P("research_results", "*.json"))):     # an address a channel put in a film's description
+        try:
+            with open(path, encoding="utf-8") as f:
+                raw = f.read()
+        except OSError:
+            continue
+        if "@" not in raw:
+            continue
+        rec = load(path)
+        if isinstance(rec, dict) and sweep_described(rec):
+            save(path, rec, 1)
+            n += 1
+    out["research_results"] = n
     return out
 
 
@@ -158,7 +204,7 @@ def found(doc):
     """What the open door must not hold, counted in one dance's file as it was written: {"contact": films whose title or
     channel carries a telephone number or an address, "learners": films that carry something counted or copied from
     comments, "scores": films that carry a score}."""
-    seen = {"contact": 0, "learners": 0, "scores": 0}
+    seen = {"contact": 0, "learners": 0, "scores": 0, "described": 0}
 
     def walk(o):
         if isinstance(o, dict):
@@ -169,6 +215,9 @@ def found(doc):
                 seen["learners"] += 1
             if o.get("youtube_id") and any(k in o for k in SCORES):
                 seen["scores"] += 1
+            # a film or a picture of an open archive: its description, never the name its author is credited by
+            if isinstance(o.get("description"), str) and ("license" in o or "source" in o) and MAIL.search(o["description"]):
+                seen["described"] += 1
             for v in o.values():
                 walk(v)
         elif isinstance(o, list):

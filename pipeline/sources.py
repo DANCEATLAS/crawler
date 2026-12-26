@@ -6,6 +6,7 @@ verify quotes against exactly what the research stage saw.
 """
 import re, json, time, urllib.parse, os
 from .common import http, get_json, HttpError, norm, warn, log, jload, jsave, state_path, sha1
+from .closed import no_mail          # a description is kept without an address for mail (26 December 2026)
 
 WIKI_API = "https://en.wikipedia.org/w/api.php"
 WIKI_REST = "https://en.wikipedia.org/api/rest_v1"
@@ -337,7 +338,7 @@ def commons_file_info(file_titles, categories=False, strict=False):
             desc = re.sub(r"<[^>]+>", "", (em.get("ImageDescription") or {}).get("value") or "").strip()
             out.append({"title": p.get("title"), "url": ii.get("url"), "thumb": ii.get("thumburl") or ii.get("url"),
                         "width": w, "height": h, "license": lic, "license_url": (em.get("LicenseUrl") or {}).get("value"),
-                        "artist": artist[:200], "description": desc[:400],
+                        "artist": artist[:200], "description": no_mail(desc)[:400],
                         "source_page": "https://commons.wikimedia.org/wiki/" + urllib.parse.quote((p.get("title") or "").replace(" ", "_")),
                         "attribution": (artist + " / Wikimedia Commons / " + lic).strip(" /")})
             if categories:   # for a reader who has to tell what the picture shows (pipeline/pictures.py)
@@ -492,7 +493,7 @@ def commons_videos(name, limit=6):
                 continue
             artist = re.sub(r"<[^>]+>", "", (em.get("Artist") or {}).get("value") or "").strip()
             out.append({"title": pg.get("title"), "url": ii.get("url"), "license": lic, "license_url": (em.get("LicenseUrl") or {}).get("value"),
-                        "attribution": (artist + " / Wikimedia Commons / " + lic).strip(" /"), "description": desc[:300],
+                        "attribution": (artist + " / Wikimedia Commons / " + lic).strip(" /"), "description": no_mail(desc)[:300],
                         "source_page": "https://commons.wikimedia.org/wiki/" + urllib.parse.quote((pg.get("title") or "").replace(" ", "_")), "source": "commons"})
             if len(out) >= limit:
                 break
@@ -523,7 +524,7 @@ def archive_films(name, limit=6):
             lic = d.get("licenseurl") or ""
             out.append({"title": title[:200], "url": f"https://archive.org/details/{ident}", "year": d.get("year"),
                         "license": lic or "unknown (Internet Archive)", "license_url": lic or None, "attribution": "Internet Archive",
-                        "description": re.sub(r"\s+", " ", desc)[:300], "source": "archive"})
+                        "description": no_mail(re.sub(r"\s+", " ", desc))[:300], "source": "archive"})
             if len(out) >= limit:
                 break
         return out

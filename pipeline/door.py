@@ -637,6 +637,10 @@ def run(root=".", today=None):
             os.remove(f)
             removed += 1
     states = Counter(e["state"] for e in index.values())
+    # The file of a withheld dance names its episode pack, so the pack is looked at too (26 December 2026): until that day
+    # the pack of every withheld dance carried a teaching formula, and 44 of them the steps as teachers taught them on film.
+    formula_kept = sorted(s for s, e in index.items() if e.get("state") in WITHHELD_STATES
+                          and (_load(P("episodes", s + ".json"), {}) or {}).get("teaching_formula"))
     # The night looks at what it has just published (22 December 2026): no dance withheld under one entry and open under
     # another, nothing filed under ritual and sacred left open. Counted on the list itself, whatever the stages before did.
     readings = _load(P("pipeline_state", restriction.STATE), {}) or {}
@@ -693,6 +697,7 @@ def run(root=".", today=None):
                         "one_dance_two_rulings": len(seen["one_dance_two_rulings"]), "ritual_and_sacred_not_withheld": len(seen["ritual_and_sacred_not_withheld"]),
                         "taught_and_shown_as_sacred": len(shown_sacred), "read_as_open_and_family_not_shown": sum(1 for s in index if shown_family(styles[s]) is None and styles[s].get("family")),
                         "titles_with_a_contact": kept["contact"], "rows_with_something_from_comments": kept["learners"], "films_with_a_score": kept["scores"],
+                        "descriptions_with_an_address": kept["described"], "withheld_with_a_teaching_formula": len(formula_kept),
                         **{"state_" + k: v for k, v in states.items()}}}
     if seen["one_dance_two_rulings"] or seen["ritual_and_sacred_not_withheld"]:
         # everything is written; the run is marked failed so that it is seen (run "build" before "door": the build writes the ruling on each entry)
@@ -700,8 +705,12 @@ def run(root=".", today=None):
                         + json.dumps(seen["one_dance_two_rulings"][:5]) + "; ritual and sacred, not withheld " + json.dumps(seen["ritual_and_sacred_not_withheld"][:8]))
     if shown_sacred:
         out["error"] = (out.get("error", "") + " " if out.get("error") else "") + "a dance that is taught is shown under the family ritual and sacred: " + json.dumps(shown_sacred[:8])
-    if kept["contact"] or kept["learners"] or kept["scores"]:
+    if kept["contact"] or kept["learners"] or kept["scores"] or kept["described"]:
         out["error"] = (out.get("error", "") + " " if out.get("error") else "") + (
             f"the open files hold what they must not: {kept['contact']} titles with a telephone number or an address, "
-            f"{kept['learners']} rows with something counted or copied from comments, {kept['scores']} films with a score")
+            f"{kept['learners']} rows with something counted or copied from comments, {kept['scores']} films with a score, "
+            f"{kept['described']} descriptions of a film or a picture with an address for mail")
+    if formula_kept:
+        out["error"] = (out.get("error", "") + " " if out.get("error") else "") + (
+            "the episode pack of a withheld dance carries a teaching formula (run \"pedagogy\" and \"episodes\" before \"door\"): " + json.dumps(formula_kept[:8]))
     return out

@@ -610,17 +610,26 @@ def _aggregate(records):
 
 def aggregate():
     records = [jload(f, {}) or {} for f in glob.glob(os.path.join(VIDEOS_DIR, "*.json"))]
-    ridx = load_state("research_index.json", {}) or {}
+    styles = (jload(os.path.join("public", "catalog", "dances.app.json"), {}) or {}).get("styles") or {}
+    # The teaching of a withheld dance is not offered, so its lessons make no pattern of its own: no count, no cue, no
+    # step as a teacher taught it (rule 3). Until 26 December 2026 this file carried one for every withheld dance whose
+    # lessons had been studied before it was held back (67 dances, 44 of them with their steps), and the episode pack of
+    # the dance copied it. The lessons still count in what the teachers of a family, and of the whole atlas, do.
+    held = {s for s, v in styles.items() if isinstance(v, dict) and v.get("teaching_held")}
     fam_of = {}
     for r in records:
         s = r.get("slug")
         if s and s not in fam_of:
             rec = jload(os.path.join("research_results", s + ".json"), None)
-            fam_of[s] = (rec or {}).get("family") or ((jload(os.path.join("public", "catalog", "dances.app.json"), {}) or {}).get("styles") or {}).get(s, {}).get("family")
+            fam_of[s] = (rec or {}).get("family") or (styles.get(s) or {}).get("family")
     by_family, by_slug = {}, {}
     for fam in sorted({f for f in fam_of.values() if f}):
         by_family[fam] = _aggregate([r for r in records if fam_of.get(r.get("slug")) == fam])
+    left_out = 0
     for slug in sorted({r.get("slug") for r in records if r.get("slug")}):
+        if slug in held:
+            left_out += 1
+            continue
         rs = [r for r in records if r.get("slug") == slug]
         a = _aggregate(rs)
         a["steps_as_taught"] = [x for r in rs if r.get("status") == "ok" for x in (r["extraction"].get("steps_taught") or [])][:10]
@@ -628,6 +637,7 @@ def aggregate():
         by_slug[slug] = a
     out = {"generated_at": now_iso(), "videos_total": len(records), "videos_ok": sum(1 for r in records if r.get("status") == "ok"),
            "videos_not_lessons": sum(1 for r in records if r.get("status") == "not_a_lesson"), "videos_failed": sum(1 for r in records if r.get("status") == "failed"),
+           "withheld_dances_left_out": left_out,
            "global": _aggregate(records), "by_family": by_family, "by_slug": by_slug}
     jsave(PATTERNS, out)
     with open(PLAYBOOK, "w", encoding="utf-8") as f:

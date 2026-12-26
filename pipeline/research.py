@@ -5,7 +5,7 @@ is fetched first; the model may only write what the evidence supports and must
 attach a verbatim quote to every claim.  Quotes are then checked mechanically
 against the fetched text, so hallucinated facts are caught before QC.
 """
-import re, os, json, hashlib, unicodedata
+import re, os, json, glob, hashlib, unicodedata
 from .common import LLM, log, warn, norm, slugify, now_iso, jsave, jload, state_path, sha1, Report, load_state, save_state, Supabase
 from .catalog import load_catalog, NameIndex, completeness
 from .taxonomy import FAMILIES, REGIONS, country_lookup, sacred_hint
@@ -427,6 +427,81 @@ def keep_to_the_sources(c):
         took.append("adaptations")
     return took
 
+TEMPO_FIGURE = re.compile(r"(?<!\d)(\d{2,3})(?!\d)")
+TEMPO_WORD = re.compile(r"per minute|bpm|b\.p\.m|tempo|mpm|m\.p\.m|beats|bars|metronom|minut|мин|拍|分钟", re.I)
+NO_TEMPO = "not described in sources"
+
+
+def tempo_stands(tempo, texts):
+    """True when a figure of the stated tempo stands in a text the writer was given, beside a word of tempo; True also
+    when the tempo is given without a figure, since there is then no figure to look for."""
+    figures = TEMPO_FIGURE.findall(str(tempo or ""))
+    if not figures:
+        return True
+    for text in texts:
+        text = str(text or "")
+        for n in set(figures):
+            for m in re.finditer(r"(?<!\d)%s(?!\d)" % n, text):
+                if TEMPO_WORD.search(text[max(0, m.start() - 80): m.end() + 80]):
+                    return True
+    return False
+
+
+def keep_tempo_to_the_sources(c, texts):
+    """A tempo no source gives is not kept (26 December 2026; VULNERABILITIES.md, J59).
+
+    The contract asks the writer for a tempo "a composer needs", and a model asked for a figure writes one. On 26 December
+    439 profiles stated a tempo in figures. Three were read against their article that day (Madison "30-44", the Pony
+    "115-130", the Ländler "60 to 180 beats per minute"): none of the three articles gives any tempo. Of the 83 dances for
+    which a free recording had been measured, the measure said otherwise than the profile for 23. Such a figure would go
+    into a music order as if a source had given it. Returns the tempo that was taken out, or None."""
+    mp = c.get("music_profile") if isinstance(c, dict) and isinstance(c.get("music_profile"), dict) else None
+    if not mp or _said_not(mp.get("tempo_bpm")) or tempo_stands(mp.get("tempo_bpm"), texts):
+        return None
+    was = mp["tempo_bpm"]
+    mp["tempo_bpm"] = NO_TEMPO
+    return was
+
+
+def tempo_pass(rep, by, budget, results_dir=None):
+    """The stored profiles, a few each night: the texts of each are fetched again (no model is asked) and its tempo is held
+    to them. A record is looked at once; what was written is kept beside the verdict (tempo_check), not in the profile."""
+    import datetime as _dt
+    results_dir = results_dir or RESULTS_DIR
+    week_ago = (_dt.date.fromisoformat(now_iso()[:10]) - _dt.timedelta(days=7)).isoformat()
+    done = 0
+    for path in sorted(glob.glob(os.path.join(results_dir, "*.json"))):
+        if done >= budget:
+            break
+        rec = jload(path, None)
+        if not isinstance(rec, dict) or rec.get("status") != "researched" or "tempo_check" in rec:
+            continue
+        if str(rec.get("tempo_asked") or "") > week_ago:      # its texts were not reached this week: the others are not kept waiting behind it
+            continue
+        mp = (rec.get("profile") or {}).get("music_profile") or {}
+        if _said_not(mp.get("tempo_bpm")) or not TEMPO_FIGURE.search(str(mp.get("tempo_bpm") or "")):
+            continue
+        slug = rec.get("slug") or os.path.basename(path)[:-5]
+        try:
+            ev = gather_evidence(dict(by.get(slug) or {}, slug=slug, name=rec.get("name") or slug, wikipedia_url=rec.get("wikipedia_url") or (by.get(slug) or {}).get("wikipedia_url")))
+            texts = list(_source_texts(ev).values())
+        except Exception as e:
+            warn("tempo check", slug, e)
+            texts = []
+        done += 1
+        if not any(str(t or "").strip() for t in texts):
+            rep.inc("tempo_texts_not_reached")          # nothing was read: nothing is concluded, and the record is asked again in a week
+            rec["tempo_asked"] = now_iso()[:10]
+            jsave(path, rec)
+            continue
+        rec.pop("tempo_asked", None)
+        was = keep_tempo_to_the_sources(rec["profile"], texts)
+        rec["tempo_check"] = {"on": now_iso()[:10], "stands_in_the_sources": was is None, **({"was": was} if was is not None else {})}
+        jsave(path, rec)
+        rep.inc("tempo_stands_in_the_sources" if was is None else "tempo_taken_out")
+    return done
+
+
 def compose(d, ev, llm, prev_gaps=None):
     """Ask the model for the structured profile. Returns dict or None."""
     src_blocks = []
@@ -527,6 +602,7 @@ def research_one(d, llm, sb=None):
             jsave(out_path, rec)
         return rec
     claims, cstats = verify_claims(comp.get("claims"), ev)
+    tempo_was = keep_tempo_to_the_sources(comp, list(_source_texts(ev).values()))      # a figure no source gives is not kept
     from .readiness_research import questions, REVISION
     questions_reviewed = isinstance(comp.get("activation_questions"), list)
     comp["activation_questions"] = questions(comp.get("activation_questions"), allowed_sources=set(ev.get("sources") or []), limit=4)
@@ -561,6 +637,7 @@ def research_one(d, llm, sb=None):
         "unesco_related": None if (ev.get("unesco") or {}).get("exact", True) else {k: (ev.get("unesco") or {}).get(k) for k in ("ref", "title", "url")},
         "coords": next(iter((ev.get("wikidata") or {}).get("facts", {}).get("coordinates", [])), None),
         "llm_calls": llm.calls,
+        "tempo_check": {"on": now_iso()[:10], "stands_in_the_sources": tempo_was is None, **({"was": tempo_was} if tempo_was is not None else {})},
     })
     jsave(out_path, rec)
     return rec
@@ -848,5 +925,12 @@ def run(budget_new=20, budget_enrich=20, only=None):
             index[slug] = {"researched_at": now_iso(), "status": "error", "error": str(e)[:200]}
         save_state("research_index.json", index)
         save_state("candidates.json", cands)
+    if not only:        # the stored profiles are held to their texts too, a few each night; no model is asked (26 December 2026, J59)
+        budget_tempo = int(os.environ.get("TEMPO_CHECK", "60") or 0)
+        if budget_tempo > 0:
+            try:
+                tempo_pass(rep, {d["slug"]: d for d in catalog if isinstance(d, dict) and d.get("slug")}, budget_tempo)
+            except Exception as e:
+                rep.error(f"tempo check: {e}")
     llm.record(rep)
     return rep.finish()
