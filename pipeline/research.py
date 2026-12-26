@@ -432,19 +432,27 @@ TEMPO_WORD = re.compile(r"per minute|bpm|b\.p\.m|tempo|mpm|m\.p\.m|beats|bars|me
 NO_TEMPO = "not described in sources"
 
 
+def tempo_where(tempo, texts):
+    """Where a figure of the stated tempo stands in a text the writer was given, beside a word of tempo: the address of the
+    text and the words around the figure, so that a reader can see it for himself. `texts` is {address: text}, or a list of
+    texts. None when no figure stands anywhere; {} when the tempo is given without a figure (nothing to look for)."""
+    figures = TEMPO_FIGURE.findall(str(tempo or ""))
+    if not figures:
+        return {}
+    pairs = texts.items() if isinstance(texts, dict) else enumerate(texts)
+    for address, text in pairs:
+        text = str(text or "")
+        for n in sorted(set(figures)):
+            for m in re.finditer(r"(?<!\d)%s(?!\d)" % n, text):
+                if TEMPO_WORD.search(text[max(0, m.start() - 80): m.end() + 80]):
+                    return {"in": address if isinstance(address, str) else None, "words": re.sub(r"\s+", " ", text[max(0, m.start() - 60): m.end() + 60]).strip()}
+    return None
+
+
 def tempo_stands(tempo, texts):
     """True when a figure of the stated tempo stands in a text the writer was given, beside a word of tempo; True also
     when the tempo is given without a figure, since there is then no figure to look for."""
-    figures = TEMPO_FIGURE.findall(str(tempo or ""))
-    if not figures:
-        return True
-    for text in texts:
-        text = str(text or "")
-        for n in set(figures):
-            for m in re.finditer(r"(?<!\d)%s(?!\d)" % n, text):
-                if TEMPO_WORD.search(text[max(0, m.start() - 80): m.end() + 80]):
-                    return True
-    return False
+    return tempo_where(tempo, texts) is not None
 
 
 def keep_tempo_to_the_sources(c, texts):
@@ -474,7 +482,11 @@ def tempo_pass(rep, by, budget, results_dir=None):
         if done >= budget:
             break
         rec = jload(path, None)
-        if not isinstance(rec, dict) or rec.get("status") != "researched" or "tempo_check" in rec:
+        if not isinstance(rec, dict) or rec.get("status") != "researched":
+            continue
+        seen = rec.get("tempo_check")
+        # looked at already, unless its figure was let stand before the place of a figure was kept (the first sixty, 26 December)
+        if isinstance(seen, dict) and not (seen.get("stands_in_the_sources") and "where" not in seen):
             continue
         if str(rec.get("tempo_asked") or "") > week_ago:      # its texts were not reached this week: the others are not kept waiting behind it
             continue
@@ -484,19 +496,20 @@ def tempo_pass(rep, by, budget, results_dir=None):
         slug = rec.get("slug") or os.path.basename(path)[:-5]
         try:
             ev = gather_evidence(dict(by.get(slug) or {}, slug=slug, name=rec.get("name") or slug, wikipedia_url=rec.get("wikipedia_url") or (by.get(slug) or {}).get("wikipedia_url")))
-            texts = list(_source_texts(ev).values())
+            texts = _source_texts(ev)
         except Exception as e:
             warn("tempo check", slug, e)
-            texts = []
+            texts = {}
         done += 1
-        if not any(str(t or "").strip() for t in texts):
+        if not any(str(t or "").strip() for t in texts.values()):
             rep.inc("tempo_texts_not_reached")          # nothing was read: nothing is concluded, and the record is asked again in a week
             rec["tempo_asked"] = now_iso()[:10]
             jsave(path, rec)
             continue
         rec.pop("tempo_asked", None)
+        where = tempo_where(mp.get("tempo_bpm"), texts)          # the place is kept with the verdict: a reader can see the figure for himself
         was = keep_tempo_to_the_sources(rec["profile"], texts)
-        rec["tempo_check"] = {"on": now_iso()[:10], "stands_in_the_sources": was is None, **({"was": was} if was is not None else {})}
+        rec["tempo_check"] = {"on": now_iso()[:10], "stands_in_the_sources": was is None, **({"was": was} if was is not None else {"where": where or {}})}
         jsave(path, rec)
         rep.inc("tempo_stands_in_the_sources" if was is None else "tempo_taken_out")
     return done
@@ -602,7 +615,8 @@ def research_one(d, llm, sb=None):
             jsave(out_path, rec)
         return rec
     claims, cstats = verify_claims(comp.get("claims"), ev)
-    tempo_was = keep_tempo_to_the_sources(comp, list(_source_texts(ev).values()))      # a figure no source gives is not kept
+    tempo_place = tempo_where(((comp.get("music_profile") or {}) if isinstance(comp.get("music_profile"), dict) else {}).get("tempo_bpm"), _source_texts(ev))
+    tempo_was = keep_tempo_to_the_sources(comp, _source_texts(ev))      # a figure no source gives is not kept
     from .readiness_research import questions, REVISION
     questions_reviewed = isinstance(comp.get("activation_questions"), list)
     comp["activation_questions"] = questions(comp.get("activation_questions"), allowed_sources=set(ev.get("sources") or []), limit=4)
@@ -637,7 +651,7 @@ def research_one(d, llm, sb=None):
         "unesco_related": None if (ev.get("unesco") or {}).get("exact", True) else {k: (ev.get("unesco") or {}).get(k) for k in ("ref", "title", "url")},
         "coords": next(iter((ev.get("wikidata") or {}).get("facts", {}).get("coordinates", [])), None),
         "llm_calls": llm.calls,
-        "tempo_check": {"on": now_iso()[:10], "stands_in_the_sources": tempo_was is None, **({"was": tempo_was} if tempo_was is not None else {})},
+        "tempo_check": {"on": now_iso()[:10], "stands_in_the_sources": tempo_was is None, **({"was": tempo_was} if tempo_was is not None else {"where": tempo_place or {}})},
     })
     jsave(out_path, rec)
     return rec

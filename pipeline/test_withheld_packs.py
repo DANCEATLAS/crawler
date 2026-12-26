@@ -94,6 +94,20 @@ class AWithheldDanceCarriesNoTeaching(TemporaryProject):
         self.assertNotIn("held", json.dumps(jload("pedagogy/teaching_patterns.json")["by_slug"]))
 
 
+class TheBuildTakesANewlyHeldDanceOutOfThePatterns(TemporaryProject):
+    def test_the_same_night_and_only_when_there_is_one(self):
+        self.save("pedagogy/teaching_patterns.json", {"videos_total": 3, "global": {"videos": 3}, "by_family": {}, "by_slug": {"held": {"videos": 2, "steps_as_taught": [{"name": "a step"}]}, "open": {"videos": 1}}})
+        self.assertEqual(pedagogy.leave_out({"held", "another"}), 1)
+        kept = jload("pedagogy/teaching_patterns.json")
+        self.assertEqual((sorted(kept["by_slug"]), kept["withheld_dances_left_out"]), (["open"], 1))
+        self.assertNotIn("a step", open(pedagogy.PLAYBOOK, encoding="utf-8").read())
+        before = os.path.getmtime("pedagogy/teaching_patterns.json")
+        self.assertEqual(pedagogy.leave_out({"held"}), 0)                    # nothing to take: the file is not written again
+        self.assertEqual(before, os.path.getmtime("pedagogy/teaching_patterns.json"))
+        os.remove("pedagogy/teaching_patterns.json")
+        self.assertEqual(pedagogy.leave_out({"held"}), 0)                    # no file: nothing to do
+
+
 class TheDoorLooksAtThePackItNames(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
@@ -121,6 +135,21 @@ class TheDoorLooksAtThePackItNames(unittest.TestCase):
         out = door.run(self.root, DAY)
         self.assertEqual(out["counters"]["withheld_with_a_teaching_formula"], 1)
         self.assertIn(held[0], out["error"])
+
+    def test_a_pattern_of_its_own_in_the_study_of_lessons_fails_the_night(self):
+        s = json.loads(json.dumps(STYLES))
+        s["holy"]["teaching_held"] = {"why": "own"}
+        library(self.root, s)
+        path = os.path.join(self.root, "pedagogy", "teaching_patterns.json")
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump({"by_slug": {"salsa": {"videos": 2}}}, f)
+        out = door.run(self.root, DAY)
+        self.assertEqual(out["counters"]["withheld_with_a_pattern_of_its_own"], 0)
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump({"by_slug": {"salsa": {"videos": 2}, "holy": {"videos": 1, "steps_as_taught": [{"name": "a secret step"}]}}}, f)
+        out = door.run(self.root, DAY)
+        self.assertEqual(out["counters"]["withheld_with_a_pattern_of_its_own"], 1)
+        self.assertIn("holy", out["error"])
 
 
 class APackCopiesNothingThatMovesEveryNight(TemporaryProject):
@@ -236,7 +265,9 @@ class ATempoNoSourceGivesIsNotKept(TemporaryProject):
             self.assertEqual(research.tempo_pass(rep, {}, 10, "research_results"), 3)           # the silent one is not looked at
             self.assertEqual(jload("research_results/invented.json")["tempo_check"], {"on": jload("research_results/invented.json")["tempo_check"]["on"], "stands_in_the_sources": False, "was": "30-44"})
             self.assertEqual(jload("research_results/invented.json")["profile"]["music_profile"]["tempo_bpm"], research.NO_TEMPO)
-            self.assertTrue(jload("research_results/given.json")["tempo_check"]["stands_in_the_sources"])
+            given = jload("research_results/given.json")["tempo_check"]
+            self.assertTrue(given["stands_in_the_sources"])
+            self.assertEqual(given["where"], {"in": "https://en.wikipedia.org/wiki/given", "words": "It is danced at 30-32 bars per minute."})      # the place is kept with the verdict
             self.assertEqual(jload("research_results/given.json")["profile"]["music_profile"]["tempo_bpm"], "30-32 bars per minute")
             self.assertNotIn("tempo_check", jload("research_results/unreached.json"))            # nothing was read: nothing is concluded
             self.assertEqual(jload("research_results/unreached.json")["profile"]["music_profile"]["tempo_bpm"], "88")
@@ -246,6 +277,20 @@ class ATempoNoSourceGivesIsNotKept(TemporaryProject):
             self.assertEqual(research.tempo_pass(rep, {}, 10, "research_results"), 1)           # a later week it is asked again, and now it is read
             self.assertEqual((jload("research_results/unreached.json")["tempo_check"]["stands_in_the_sources"], "tempo_asked" in jload("research_results/unreached.json")), (True, False))
         self.assertEqual((rep.counters.get("tempo_taken_out"), rep.counters.get("tempo_stands_in_the_sources"), rep.counters.get("tempo_texts_not_reached")), (1, 2, 1))
+
+    def test_a_figure_let_stand_before_its_place_was_kept_is_read_once_more(self):
+        rec = dict(record("early"), wikipedia_url="https://en.wikipedia.org/wiki/early", tempo_check={"on": "2026-12-26", "stands_in_the_sources": True},
+                   profile=dict(record("early")["profile"], music_profile={"tempo_bpm": "90"}))
+        self.save("research_results/early.json", rec)
+        self.save("research_results/out.json", dict(record("out"), tempo_check={"on": "2026-12-26", "stands_in_the_sources": False, "was": "120"},
+                                                    profile=dict(record("out")["profile"], music_profile={"tempo_bpm": research.NO_TEMPO})))
+        rep = Report("research")
+        with patch.object(research, "gather_evidence", return_value={"wikipedia": {"url": "https://en.wikipedia.org/wiki/early", "text": "A chain dance in 4/4. Ninety people danced."}}):
+            self.assertEqual(research.tempo_pass(rep, {}, 10, "research_results"), 1)           # only the one that stood without a place
+            self.assertEqual(jload("research_results/early.json")["tempo_check"], {"on": jload("research_results/early.json")["tempo_check"]["on"], "stands_in_the_sources": False, "was": "90"})
+            self.assertEqual(research.tempo_pass(rep, {}, 10, "research_results"), 0)
+        self.assertEqual(research.tempo_where("moderate", {"a": "text"}), {})
+        self.assertIsNone(research.tempo_where("90", {"a": "Ninety people danced in 1990."}))
 
 
 if __name__ == "__main__":
