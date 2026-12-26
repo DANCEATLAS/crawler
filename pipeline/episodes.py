@@ -134,7 +134,7 @@ def build_pack(rec, qc, st, patterns):
     conns = [c for c in (p.get("connections") or []) if isinstance(c, dict) and c.get("name")]
     moves = [m for m in (mv.get("signature_moves") or []) if isinstance(m, dict) and m.get("name")]
     steps = [s for s in (teach.get("basic_steps") or []) if ok(s, 8)]
-    ladder = [l for l in (eb.get("lesson_ladder") or []) if isinstance(l, dict)]
+    ladder = []        # the writer's ladder of lessons is used for no pack (26 December 2026, J62): no source taught it
     gaps = []
     def need(what, where=None):
         if what not in gaps:
@@ -295,9 +295,7 @@ def build_pack(rec, qc, st, patterns):
                            {"counts": counting, "repetitions": 3}, needs=["signature moves" if t["n"] > 1 else "teaching steps"] if not (sb or mv_lines) else None))
             C.append(scene("combine", "Put it together", 120, ["Step A, then Step B, without stopping. Slow first.", "Now half tempo. Now full tempo.", "Mirror: the instructor faces you and mirrors, so your right is your right."] + ([f"Drill: {drills[2]}"] if len(drills) > 2 else []), ["Split screen: front view / back view", "Tempo label changes: slow → half → full"], "lesson_slow then lesson_full"))
             mistakes = ([mv.get("what_to_avoid")] if ok(mv.get("what_to_avoid")) else []) + [f"Teachers of this dance warn against: {m}" for m in (formula["common_mistakes"] or [])[:3]]
-            adapt = p.get("adaptations") or {}
-            se, ch = adapt.get("seniors") or {}, adapt.get("children") or {}
-            opts = [x for x in [f"Seated or supported option: {se.get('seated_version')}" if ok(se.get('seated_version'), 12) else "", f"For children: {ch.get('game_version')}" if ok(ch.get('game_version'), 12) else ""] if x]
+            opts = []          # the writer's own versions for seniors and children are offered in no pack (26 December 2026, J62)
             C.append(scene("mistakes", "Common mistakes and what to avoid", 60, mistakes, ["Side-by-side: source-supported correction" if mistakes else "Correction withheld until evidence is available", "Options card: " + " · ".join(opts) if opts else ""], "silence",
                            {"options": opts, "derived_note": "options are derived teaching suggestions, not facts from the sources"}, needs=["what_to_avoid"] if not mistakes else None))
             C.append(scene("music_run", "Dance it to the music", 120, [f"Count-in: {counting}.", "Full tempo, the whole sequence, twice." + (f" Formation: {mv.get('formation_and_space')}" if ok(mv.get("formation_and_space")) and t["n"] >= 2 else "")], ["Wide shot, instructor and two students", f"Track: lesson_full at {bpm} bpm" if bpm else "Track: lesson_full (tempo MISSING)"], "lesson_full"))

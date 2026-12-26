@@ -95,7 +95,10 @@ def evaluate(style, rec, qc, lessons=(), shows=()):
     # section says "not described in sources": the list is the writer filling a gap, and it filled the lesson-plan item
     # of 25 dances counted as ready. Where the sources are silent, only a lesson that was watched fills these items.
     silent = _said_not(mv.get("footwork"))
-    ladder = [] if silent else (eb.get("lesson_ladder") or [])
+    # 26 December 2026 (J62): the ladder of lessons was the writer's own composition for every dance, asked for by the
+    # contract and taught by no source; it fills the lesson-plan item of no dance. The steps the sources describe, or a
+    # lesson that was watched, fill it.
+    ladder = []
     if silent:
         steps = []
     # From a lesson: two or more steps with the counts the teacher gave. Or one: a lesson of a dance that is one step

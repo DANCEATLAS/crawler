@@ -293,5 +293,203 @@ class ATempoNoSourceGivesIsNotKept(TemporaryProject):
         self.assertIsNone(research.tempo_where("90", {"a": "Ninety people danced in 1990."}))
 
 
+class NothingAWriterComposedFromNothing(unittest.TestCase):
+    """26 December 2026, J62: a census of every open file found, in the file of every taught dance, a ladder of lessons with
+    drills, "a credible instructor" and a seated version for seniors: each asked for by the contract, each taught by no source."""
+    STORED = {"episode_brief": {"logline": "A story.", "lesson_ladder": [{"level": "Beginner", "drills": ["weight shifts"]}], "instructor_persona": "An energetic, precise instructor."},
+              "adaptations": {"seniors": {"seated_version": "Tap the counts from a sturdy chair.", "tempo_and_range": "Reduce the tempo to 120 BPM."}, "children": {"game_version": "A game."}, "derived": True}}
+
+    def test_a_stored_profile_loses_them_once(self):
+        c = json.loads(json.dumps(self.STORED))
+        self.assertEqual(research.no_compositions(c), ["lesson_ladder", "instructor_persona", "adaptations"])
+        self.assertEqual(c, {"episode_brief": {"logline": "A story.", "lesson_ladder": [], "instructor_persona": ""}, "adaptations": {"withheld": research.WRITER_ALONE, "derived": True}})
+        self.assertEqual(research.no_compositions(c), [])
+        self.assertEqual(research.no_compositions({"adaptations": {"withheld": "sacred or restricted dance: no teaching adaptations", "derived": True}}), [])
+        self.assertEqual(research.no_compositions(None), [])
+
+    def test_the_contract_no_longer_asks_for_them(self):
+        for asked in ("credible instructor", "lesson ladder with", "seated_version", "game_version", "instructor_persona", "allowed to go beyond the sources"):
+            self.assertNotIn(asked, research.EDITORIAL)
+        self.assertIn("NO LADDER OF LESSONS, NO INSTRUCTOR, NO VERSION FOR SENIORS OR CHILDREN", research.EDITORIAL)
+
+    def test_a_dance_held_back_for_any_reason_keeps_no_step_list_in_its_record(self):
+        c = {"is_sacred": False, "movement_profile": {"footwork": "Three steps to four beats."}, "teaching": {"basic_steps": ["Step to the side", "Close"]},
+             "episode_brief": {"lesson_ladder": [{"level": "Beginner"}], "instructor_persona": "A teacher."}, "adaptations": {"seniors": {"seated_version": "From a chair."}}}
+        self.assertEqual(research.keep_to_the_sources(json.loads(json.dumps(c))), [])                        # described and not held: the steps stay
+        held = json.loads(json.dumps(c))
+        self.assertEqual(research.keep_to_the_sources(held, withheld=True), ["basic_steps", "lesson_ladder", "instructor_persona", "adaptations"])
+        self.assertEqual((held["teaching"]["basic_steps"], held["episode_brief"]["instructor_persona"], held["adaptations"]["withheld"][:6]), ([], "", "sacred"))
+
+
+class TheDoorPassesNoComposition(unittest.TestCase):
+    def test_a_deep_profile_that_still_came_with_one_is_counted_refused_and_not_passed(self):
+        with tempfile.TemporaryDirectory() as root:
+            library(root, STYLES)
+            path = os.path.join(root, "public", "catalog", "profiles_v2.json")
+            with open(path, encoding="utf-8") as f:
+                deep = json.load(f)
+            deep["profiles"]["salsa"]["adaptations"] = {"seniors": {"seated_version": "From a chair."}, "derived": True}
+            deep["profiles"]["salsa"]["episode_brief"] = {"logline": "A story.", "lesson_ladder": [{"level": "basic"}], "instructor_persona": "An energetic instructor."}
+            with open(path, "w", encoding="utf-8") as f:
+                json.dump(deep, f)
+            closed.set_aside_for_withheld(root, {"holy"})
+            out = door.run(root, DAY)
+            self.assertEqual(out["counters"]["profiles_that_came_with_a_writers_composition"], 1)
+            self.assertIn("a writer composed", out["error"])
+            with open(os.path.join(root, "public", "catalog", "d", "salsa.json"), encoding="utf-8") as f:
+                prof = json.load(f)["profile"]
+            self.assertNotIn("adaptations", prof)
+            self.assertEqual(prof["episode_brief"], {"logline": "A story."})
+            self.assertEqual(prof["teaching"]["basic_steps"], ["Step forward on one"])             # what the sources describe stays
+
+
+class WhatTheRepositoryHoldsOfAWithheldDance(unittest.TestCase):
+    def test_its_lesson_studies_are_set_aside_and_listed_and_its_found_lessons_emptied(self):
+        with tempfile.TemporaryDirectory() as root:
+            def put(rel, obj):
+                path = os.path.join(root, rel)
+                os.makedirs(os.path.dirname(path), exist_ok=True)
+                with open(path, "w", encoding="utf-8") as f:
+                    json.dump(obj, f)
+            put("pedagogy/videos/L1.json", lesson("L1", "held"))
+            put("pedagogy/videos/L2.json", lesson("L2", "open"))
+            put("tutorial_results.json", {"held": {"lessons": [{"youtube_id": "L1"}]}, "open": {"lessons": [{"youtube_id": "L2"}]}})
+            put("research_results/held.json", {"slug": "held", "profile": {"teaching": {"basic_steps": ["Step to the side"]}}})
+            put("public/catalog/crossref.json", {"dances": {"held": {"counted": {"count": 8}}, "open": {"counted": {"count": 8}}}})
+            self.assertEqual(closed.withheld_holds(root, {"held"}), {"records_with_steps": 1, "lesson_studies": 1, "found_lessons": 1, "counts_set_side_by_side": 1})
+            self.assertEqual(closed.set_aside_for_withheld(root, {"held"}), {"lesson_studies_set_aside": 1, "dances_whose_found_lessons_were_emptied": 1, "counts_no_longer_set_side_by_side": 1})
+            self.assertFalse(os.path.exists(os.path.join(root, "pedagogy/videos/L1.json")))
+            self.assertTrue(os.path.exists(os.path.join(root, "pedagogy/videos/L2.json")))
+            with open(os.path.join(root, "pipeline_state/set_aside.json"), encoding="utf-8") as f:
+                self.assertEqual(list(json.load(f)), ["pedagogy/videos/L1.json"])
+            with open(os.path.join(root, "tutorial_results.json"), encoding="utf-8") as f:
+                self.assertEqual(json.load(f), {"held": {"lessons": []}, "open": {"lessons": [{"youtube_id": "L2"}]}})
+            with open(os.path.join(root, "public/catalog/crossref.json"), encoding="utf-8") as f:
+                self.assertEqual(json.load(f), {"dances": {"held": {}, "open": {"counted": {"count": 8}}}})
+            self.assertEqual(closed.withheld_holds(root, {"held"}), {"records_with_steps": 1, "lesson_studies": 0, "found_lessons": 0, "counts_set_side_by_side": 0})   # the record is the build's own to clean
+            self.assertEqual(closed.set_aside_for_withheld(root, {"held"}), {"lesson_studies_set_aside": 0, "dances_whose_found_lessons_were_emptied": 0, "counts_no_longer_set_side_by_side": 0})   # a second night changes nothing
+            self.assertEqual(closed.withheld_holds(root, set()), {"records_with_steps": 0, "lesson_studies": 0, "found_lessons": 0, "counts_set_side_by_side": 0})
+
+
+class APageAboutSomethingElse(unittest.TestCase):
+    def rec(self, name, title, kinds=(), says="", aliases=(), cats=(), page_item=None, item="Q1"):
+        return {"slug": name.lower().replace(" ", "-"), "name": name, "profile": {"aliases": list(aliases)},
+                "evidence": {"wikipedia": {"title": title, "url": "https://en.wikipedia.org/wiki/" + title.replace(" ", "_"), "qid": page_item or item, "categories": list(cats)},
+                             "wikidata": {"qid": item, "description": says, "facts": {"instance_of": list(kinds)}}}}
+
+    def test_a_person_a_song_an_album_an_award_are_named(self):
+        for name, title, kinds, says in (("Gagá", "Just Dance (song)", ["single", "song"], "2008 song by Lady Gaga"), ("Makaya", "Grammy Award for Best Alternative Jazz Album", [], "award presented by the Recording Academy"),
+                                         ("Katrilli", "Värttinä (album)", ["album"], "album by Värttinä"), ("Akogo", "James Makubuya", ["human"], "Ugandan musician"),
+                                         ("Danza Prima", "Dance First", ["film"], "2023 film by James Marsh"), ("Galala dance", "Dina (belly dancer)", [], "Egyptian belly dancer")):
+            found = research.wrong_page(self.rec(name, title, kinds, says))
+            self.assertTrue(found and found["title"] == title and found["qid"] == "Q1", (name, found))
+
+    def test_the_articles_own_categories_name_it_when_the_facts_kept_are_of_another_item(self):
+        # the record of Pryvit keeps the facts of the dance's own item ("type of dance") beside the article of a choreographer
+        virsky = self.rec("Pryvit", "Pavlo Virsky", [], "type of dance", cats=["1905 births", "1975 deaths", "Ballet choreographers"], page_item="Q2")
+        self.assertIn("a person", research.wrong_page(virsky)["is"])
+        self.assertIn("singles", research.wrong_page(self.rec("Shmoney dance", "Hot Nigga", cats=["2014 debut singles", "Internet memes"]))["is"])
+        self.assertIn("football clubs", research.wrong_page(self.rec("Çayda Çıra", "Elazığspor", cats=["Football clubs in Turkey"]))["is"])
+        # and facts of another item are not read as facts of the article
+        self.assertIsNone(research.wrong_page(self.rec("Kaerajaan", "Folk dances of Estonia", ["human"], "Estonian folklorist", cats=["Estonian dances"], page_item="Q2")))
+
+    def test_a_wider_article_about_dance_and_an_article_that_shares_the_name_are_not(self):
+        for name, title, kinds, says, aliases, cats in (("Soeng", "Dance in Thailand", [], "main dramatic art form in Thailand", (), ["Dance in Thailand", "Thai culture"]),
+                                                        ("Acharuli", "Georgian dance", [], "type of dance", (), ["Georgian dances"]),
+                                                        ("Macarena", "Macarena (song)", ["single", "song"], "1993 song by Los del Río", (), ["1993 singles", "Novelty and fad dances"]),
+                                                        ("Sipi Tau", "Kailao", [], "Tongan war dance", (), ["Tongan dances"]),
+                                                        ("Rock and Roll dance", "Rock and Roll (dance)", [], "dance style", (), []),
+                                                        ("Hustle", "Do the Hustle", ["song"], "song", ("Do the Hustle",), ["1975 songs"]),
+                                                        ("Monkey", "Twist (dance)", [], "dance", (), ["Dance crazes"])):       # another dance: a reading can tell, this rule cannot
+            self.assertIsNone(research.wrong_page(self.rec(name, title, kinds, says, aliases, cats)), name)
+        self.assertIsNone(research.wrong_page({"slug": "x", "name": "X"}))
+        self.assertIsNone(research.wrong_page(None))
+
+    def test_a_page_is_looked_at_when_it_is_fetched(self):
+        long = "Kalela is a dance of the Copperbelt. " * 30
+        page = lambda title, cats, qid="Q9": {"title": title, "url": "https://en.wikipedia.org/wiki/" + title.replace(" ", "_"), "qid": qid, "categories": cats, "text": long, "length": len(long)}
+        names = ["Kalela", "kalela"]
+        with patch.object(research.S, "wikidata_entity", side_effect=AssertionError("the item is asked for only when the categories do not say")):
+            self.assertTrue(research.about_the_dance(page("Kalela dance", ["Zambian dances"]), "Kalela", names))
+            self.assertFalse(research.about_the_dance(page("J. Clyde Mitchell", ["1918 births", "British sociologists"]), "Kalela", names))
+            self.assertFalse(research.about_the_dance(page("Kalela dance", ["Zambian dances"]), "Kalela", names, refused={"https://en.wikipedia.org/wiki/Kalela_dance"}))
+            self.assertFalse(research.about_the_dance(page("Kalela dance", ["Zambian dances"]), "Kalela", names, refused={"Q9"}))
+        with patch.object(research.S, "wikidata_entity", return_value={"claims": {"instance_of": ["Q5"]}, "description": "British anthropologist"}), \
+                patch.object(research.S, "wikidata_labels", return_value={"Q5": "human"}):
+            self.assertFalse(research.about_the_dance(page("J. Clyde Mitchell", []), "Kalela", names))
+        with patch.object(research.S, "wikidata_entity", return_value={"claims": {"instance_of": ["Q1"]}, "description": "dances of the Copperbelt"}), \
+                patch.object(research.S, "wikidata_labels", return_value={"Q1": "type of dance"}):
+            self.assertTrue(research.about_the_dance(page("Dances of the Copperbelt", []), "Kalela", names))
+        with patch.object(research.S, "wikidata_entity", side_effect=OSError("no answer")):            # a lookup that did not answer names nothing
+            self.assertTrue(research.about_the_dance(page("Dances of the Copperbelt", []), "Kalela", names))
+
+
+class TheBuildLooksAtEveryRecord(TemporaryProject):
+    def test_compositions_leave_every_record_and_a_page_about_a_person_closes_the_gate(self):
+        from . import build_catalog
+        self.save("app_catalog.json", {"styles": {s: {"slug": s, "name": s.title(), "tagline": "The old catalogue's own line."} for s in ("kalela", "salsa")}})
+        q = {"publish_gate": "publish", "qc_score": 9}
+        self.save("pipeline_state/qc_index.json", {"kalela": q, "salsa": q})
+        for slug, title, cats in (("kalela", "J. Clyde Mitchell", ["1918 births"]), ("salsa", "Salsa (dance)", ["Salsa"]), ("unjudged", "Dances of the Copperbelt", ["Zambian dances"])):
+            r = record(slug)
+            r["profile"].update(name=slug.title(), movement_profile={"footwork": "Three steps to four beats, the weight changing on one, two and three."},
+                                teaching={"basic_steps": ["Step to the side on count one"]}, sections={"how_in_is_danced": "In a line.", "origins_and_history": "Old."},
+                                episode_brief={"logline": "A story.", "lesson_ladder": [{"level": "Beginner", "drills": ["walk"]}], "instructor_persona": "An energetic instructor."},
+                                adaptations={"seniors": {"seated_version": "From a chair."}, "derived": True})
+            r["evidence"] = {"wikipedia": {"title": title, "url": "https://en.wikipedia.org/wiki/" + title.replace(" ", "_"), "qid": "Q" + str(len(slug)), "categories": cats}}
+            self.save(f"research_results/{slug}.json", r)
+            if slug != "unjudged":
+                self.save(f"qc_results/{slug}.json", dict(q, is_sacred=False))
+        build_catalog.run()
+        counters = jload("public/catalog/stats.json")["counters"]
+        self.assertEqual((counters["records_whose_compositions_were_taken_out"], counters["written_from_a_page_about_something_else"], counters["pages_a_rule_cannot_judge_waiting_for_a_reading"]), (3, 1, 1))
+        for slug in ("kalela", "salsa", "unjudged"):          # every record, judged or not
+            p = jload(f"research_results/{slug}.json")["profile"]
+            self.assertEqual((p["episode_brief"], p["adaptations"]), ({"logline": "A story.", "lesson_ladder": [], "instructor_persona": ""}, {"withheld": research.WRITER_ALONE, "derived": True}))
+            self.assertEqual(p["teaching"]["basic_steps"], ["Step to the side on count one"])
+        deep = jload("public/catalog/profiles_v2.json")["profiles"]
+        self.assertEqual(list(deep), ["salsa"])                                                   # the profile written from a person's article is not published
+        self.assertEqual((deep["salsa"]["episode_brief"], "adaptations" in deep["salsa"]), ({"logline": "A story."}, False))
+        self.assertEqual(sorted(deep["salsa"]["sections"]), ["how_it_is_danced", "origins_and_history"])       # a misspelt section name is put under its own
+        styles = jload("public/catalog/dances.app.json")["styles"]
+        self.assertEqual((styles["kalela"]["research_gate"], styles["kalela"]["tagline"]), ("reject", "The old catalogue's own line."))
+        self.assertEqual(jload("pipeline_state/wrong_pages.json")["kalela"]["title"], "J. Clyde Mitchell")
+        self.assertEqual(jload("pipeline_state/refused_pages.json"), {"kalela": ["https://en.wikipedia.org/wiki/J._Clyde_Mitchell", "J. Clyde Mitchell", "Q6"]})
+        self.assertEqual(list(jload("pipeline_state/pages_to_read.json")["pages"]), ["unjudged"])
+        qi = jload("pipeline_state/qc_index.json")
+        self.assertEqual((qi["kalela"]["publish_gate"], qi["kalela"]["gate_before"], qi["salsa"]["publish_gate"]), ("reject", "publish", "publish"))
+        # written again from an article of its own: the judge's gate stands again, and the page stays refused for this dance
+        r = jload("research_results/kalela.json")
+        r["evidence"]["wikipedia"] = {"title": "Kalela dance", "url": "https://en.wikipedia.org/wiki/Kalela_dance", "qid": "Q77", "categories": ["Zambian dances"]}
+        self.save("research_results/kalela.json", r)
+        build_catalog.run()
+        self.assertEqual(jload("pipeline_state/qc_index.json")["kalela"], q)
+        self.assertEqual((jload("pipeline_state/wrong_pages.json"), sorted(jload("public/catalog/profiles_v2.json")["profiles"])), ({}, ["kalela", "salsa"]))
+        self.assertEqual(list(jload("pipeline_state/refused_pages.json")), ["kalela"])
+        self.assertNotIn("records_whose_compositions_were_taken_out", jload("public/catalog/stats.json")["counters"])      # a second build finds nothing to take out
+
+
+class ATelephoneNumberInADescription(unittest.TestCase):
+    def test_a_number_a_word_leads_to_goes_and_other_numbers_stay(self):
+        self.assertEqual(closed.no_contact_in_a_description("Vogue class in the studio. Tel: +7 495 123-45-67 Join us"), "Vogue class in the studio. Join us")
+        self.assertEqual(closed.no_contact_in_a_description("Call 0812 3456 7890 for the band"), "for the band")
+        self.assertEqual(closed.no_contact_in_a_description("Site: example.tv +44 20 7946 0958 more"), "Site: example.tv more")
+        for same in ("A film of 1987, reel 0012345678, 24 frames", "Filmed 1960-1965 at the festival (3,000 dancers)", "Filmed at +37.774929 -122.419416 in the park", "", None):
+            self.assertEqual(closed.no_contact_in_a_description(same), same)
+        rec = {"footage": [{"license": "cc", "description": "Studio. Phone: +7 495 123-45-67"}]}
+        self.assertEqual((closed.found(rec)["described"], closed.sweep_described(rec), closed.found(rec)["described"]), (1, 1, 0))
+
+    def test_the_sweep_finds_it_in_a_stored_record_where_a_new_line_stands_before_the_word(self):
+        with tempfile.TemporaryDirectory() as root:
+            os.makedirs(os.path.join(root, "research_results"))
+            path = os.path.join(root, "research_results", "voguing.json")
+            with open(path, "w", encoding="utf-8") as f:
+                json.dump({"slug": "voguing", "footage": [{"license": "cc", "source": "commons", "description": "Official Website: example.ru\nTel: 8 (312) 291-25-16\nJoin the studio"}]}, f)
+            self.assertEqual(closed.sweep(root)["research_results"], 1)
+            with open(path, encoding="utf-8") as f:
+                self.assertEqual(json.load(f)["footage"][0]["description"], "Official Website: example.ru Join the studio")
+            self.assertEqual(closed.sweep(root)["research_results"], 0)
+
+
 if __name__ == "__main__":
     unittest.main()

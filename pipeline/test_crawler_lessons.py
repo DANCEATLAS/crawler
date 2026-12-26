@@ -464,5 +464,17 @@ class HeroRuleTests(TemporaryProject):
         self.assertEqual(tried[3:], [("far", {})])                # the one left of the wave; its address is a wider article, whose names are not the dance's; nobody is asked twice under one rule
 
 
+class OneRulingForTheCrawl(unittest.TestCase):
+    def test_a_held_dance_is_not_looked_for_and_a_dance_read_as_open_is(self):
+        look = crawler.lessons_looked_for
+        self.assertIn("capoeira", crawler.SACRED)
+        self.assertFalse(look({"slug": "capoeira"}))                                   # on the typed list and nobody has read it
+        self.assertTrue(look({"slug": "capoeira", "ruled": "open"}))                   # two readers read it as open: the catalogue teaches it
+        self.assertFalse(look({"slug": "capoeira", "ruled": "held"}))
+        self.assertFalse(look({"slug": "salsa", "ruled": "held"}))                     # held for its family, its twin or unread: not on the typed list, not looked for
+        self.assertFalse(look({"slug": "salsa", "is_sacred": True, "ruled": "open"}))
+        self.assertTrue(look({"slug": "salsa"}))
+
+
 if __name__ == "__main__":
     unittest.main()
