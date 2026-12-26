@@ -72,6 +72,22 @@ def no_mail(text):
     return re.sub(r"\|\s*\|", "|", re.sub(r"\s{2,}", " ", "".join(out))).strip(" -|/,;:")
 
 
+PHONE_LED = re.compile(r"(?:\b(?:tel|telephone|phone|ph|call|whats?app|contact|mob|mobile|cell)\b\.?\s*[:\-–]?\s*)\+?\d[\d\s().\-]{7,}\d|(?<![\w/=.])\+\d[\d\s()\-]{9,}\d(?![\d.])", re.I)
+
+
+PHONE_HINT = re.compile(r"(?:tel|telephone|phone|ph|call|whats?app|contact|mob|mobile|cell)\b\.?\s*[:\-–]?\s*\+?\d|\+\d[\d\s()\-]{9,}\d", re.I)
+
+
+def no_contact_in_a_description(text):
+    """A description as it may be kept: no address for mail, and no telephone number that a word leads to ("tel", "call",
+    "WhatsApp") or that begins with the sign of a country's code. Other numbers stay (26 December 2026: a census of every
+    file found a studio's number in the description of a film, in three records and one open file)."""
+    text = no_mail(text)
+    if not isinstance(text, str) or not PHONE_LED.search(text):
+        return text
+    return re.sub(r"\s{2,}", " ", PHONE_LED.sub(" ", text)).strip(" -|/,;:")
+
+
 def sweep_described(rec):
     """One research record: the description of each film and each picture it lists is kept without an address for mail.
     The name a picture's author is credited by stays as the archive gives it, whatever its form: the licence asks for it.
@@ -79,8 +95,8 @@ def sweep_described(rec):
     n = 0
     for key in ("footage", "images"):
         for row in (rec.get(key) or []) if isinstance(rec, dict) else []:
-            if isinstance(row, dict) and isinstance(row.get("description"), str) and MAIL.search(row["description"]):
-                row["description"] = no_mail(row["description"])
+            if isinstance(row, dict) and isinstance(row.get("description"), str) and (MAIL.search(row["description"]) or PHONE_LED.search(row["description"])):
+                row["description"] = no_contact_in_a_description(row["description"])
                 n += 1
     return n
 
@@ -190,7 +206,7 @@ def sweep(root="."):
                 raw = f.read()
         except OSError:
             continue
-        if "@" not in raw:
+        if "@" not in raw and not PHONE_HINT.search(raw):      # the file as text, where a line's end is the letters \n: no word boundary can be asked for
             continue
         rec = load(path)
         if isinstance(rec, dict) and sweep_described(rec):
@@ -216,7 +232,7 @@ def found(doc):
             if o.get("youtube_id") and any(k in o for k in SCORES):
                 seen["scores"] += 1
             # a film or a picture of an open archive: its description, never the name its author is credited by
-            if isinstance(o.get("description"), str) and ("license" in o or "source" in o) and MAIL.search(o["description"]):
+            if isinstance(o.get("description"), str) and ("license" in o or "source" in o) and (MAIL.search(o["description"]) or PHONE_LED.search(o["description"])):
                 seen["described"] += 1
             for v in o.values():
                 walk(v)
@@ -232,3 +248,95 @@ def _segments(value):
     """A lesson at the door has "evidence" of another kind: the moments of the film the reader points to (dicts with
     seconds), written by the library's own reader of the film. That is not a learner's sentence."""
     return isinstance(value, list) and all(isinstance(x, dict) for x in value)
+
+
+# ------------------------------------------------------------------ what the repository holds of a withheld dance
+SET_ASIDE = os.path.join("pipeline_state", "set_aside.json")
+
+
+def _load(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return None
+
+
+def _save(path, obj, indent):
+    tmp = path + ".tmp"
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=indent)
+    os.replace(tmp, path)
+
+
+def set_aside_for_withheld(root, held):
+    """While a dance is held back, the files of the repository carry none of its teaching (26 December 2026, J61).
+
+    The open door took the teaching out of the file of a withheld dance, and a census of every file found it elsewhere:
+    135 studies of lessons of such dances (91 with the steps as taught), and the lessons found for 81 of them, kept by the
+    lesson search, and how teachers count 5 of them aloud. The studies are taken out of the tree and listed in
+    pipeline_state/set_aside.json with the day; the history of the repository keeps them, so a dance whose hold a better
+    reading lifts can have them back. The lessons found are emptied and the counts taken out. A film of a performance and
+    what was seen in it stay: that is the dance described, as its story is. Returns how many of each."""
+    P = lambda *a: os.path.join(root, *a)
+    out = {"lesson_studies_set_aside": 0, "dances_whose_found_lessons_were_emptied": 0, "counts_no_longer_set_side_by_side": 0}
+    if not held:
+        return out
+    listed = _load(P(SET_ASIDE)) or {}
+    listed = listed if isinstance(listed, dict) else {}
+    today = __import__("datetime").date.today().isoformat()
+    for path in sorted(glob.glob(P("pedagogy", "videos", "*.json"))):
+        rec = _load(path)
+        if isinstance(rec, dict) and rec.get("slug") in held:
+            listed[os.path.relpath(path, root).replace(os.sep, "/")] = {"dance": rec.get("slug"), "on": today}
+            os.remove(path)
+            out["lesson_studies_set_aside"] += 1
+    if out["lesson_studies_set_aside"]:
+        _save(P(SET_ASIDE), listed, 1)
+    path = P("tutorial_results.json")
+    doc = _load(path)
+    if isinstance(doc, dict):
+        for slug in sorted(held):
+            row = doc.get(slug)
+            if isinstance(row, dict) and row.get("lessons"):
+                row["lessons"] = []
+                out["dances_whose_found_lessons_were_emptied"] += 1
+        if out["dances_whose_found_lessons_were_emptied"]:
+            _save(path, doc, 1)
+    path = P("public", "catalog", "crossref.json")       # the stage that sets teachers' counts side by side runs after the door: tonight's file follows here
+    doc = _load(path)
+    dances = doc.get("dances") if isinstance(doc, dict) else None
+    if isinstance(dances, dict):
+        for slug in sorted(held):
+            if isinstance(dances.get(slug), dict) and dances[slug].pop("counted", None) is not None:
+                out["counts_no_longer_set_side_by_side"] += 1
+        if out["counts_no_longer_set_side_by_side"]:
+            _save(path, doc, 1)
+    return out
+
+
+def withheld_holds(root, held):
+    """What the files of the repository still carry of the teaching of withheld dances: the door counts it every night and
+    fails the run on any of it. {place: number of dances or files}."""
+    P = lambda *a: os.path.join(root, *a)
+    out = {"records_with_steps": 0, "lesson_studies": 0, "found_lessons": 0, "counts_set_side_by_side": 0}
+    if not held:
+        return out
+    for slug in held:
+        rec = _load(P("research_results", slug + ".json"))
+        teach = ((rec or {}).get("profile") or {}).get("teaching") if isinstance(rec, dict) else None
+        if isinstance(teach, dict) and any("not described" not in str(x).lower() for x in (teach.get("basic_steps") or [])):
+            out["records_with_steps"] += 1
+    for path in glob.glob(P("pedagogy", "videos", "*.json")):
+        rec = _load(path)
+        if isinstance(rec, dict) and rec.get("slug") in held:
+            out["lesson_studies"] += 1
+    doc = _load(P("tutorial_results.json"))
+    if isinstance(doc, dict):
+        out["found_lessons"] = sum(1 for s in held if isinstance(doc.get(s), dict) and doc[s].get("lessons"))
+    cr = _load(P("public", "catalog", "crossref.json"))
+    dances = (cr or {}).get("dances") if isinstance(cr, dict) else None
+    if isinstance(dances, dict):
+        out["counts_set_side_by_side"] = sum(1 for s in held if isinstance(dances.get(s), dict) and dances[s].get("counted"))
+    return out

@@ -69,6 +69,9 @@ def music_cleared(track, today):
             and all((track.get("uses") or {}).get(k) is True for k in MUSIC_USES))
 
 
+NOT_FOR_A_WITHHELD_DANCE = ("movement_profile", "interaction_profile", "teaching")
+
+
 def build_profile(kind, slug, entry, research, videos, supplement, approvals, today, discovered_questions=None, ruling=None):
     profile = research.get("profile") or {}
     material = {"entry": entry, "research": research, "videos": videos, "supplement": supplement}
@@ -133,10 +136,12 @@ def build_profile(kind, slug, entry, research, videos, supplement, approvals, to
             "name": entry.get("name") or profile.get("name") or slug, "fingerprint": fingerprint,
             "state": state, "runtime_active": False, "gaps": gaps, "sources": sources, "open_questions": open_questions,
             "research_file": ("research_results/" + slug + ".json" if kind == "atlas" else "pipeline_state/activation_inputs.json") if research else None,
-            "video_evidence": [{"url": v.get("url"), "file": "pedagogy/videos/" + v.get("youtube_id", "") + ".json",
-                                "status": "candidate_unreviewed"} for v in teaching],
-            "candidate_material": {k: supplement.get(k) or profile.get(k) or {} for k in
-                                   ("movement_profile", "music_profile", "interaction_profile", "teaching", "adaptations")},
+            # 26 December 2026 (J61, J62): a dance whose teaching is withheld offers no lesson and nothing to teach from here
+            # either; and the versions for seniors and children a writer composed are offered for no dance
+            "video_evidence": [] if restricted else [{"url": v.get("url"), "file": "pedagogy/videos/" + v.get("youtube_id", "") + ".json",
+                                                      "status": "candidate_unreviewed"} for v in teaching],
+            "candidate_material": {k: ({} if (restricted and k in NOT_FOR_A_WITHHELD_DANCE) else supplement.get(k) or profile.get(k) or {}) for k in
+                                   ("movement_profile", "music_profile", "interaction_profile", "teaching")},
             "music_options": supplement.get("music_options") or [],
             "scope": supplement.get("scope") or {"languages": ["unreviewed"], "audiences": [], "session_modes": []},
             "limitations": ["Presence of data does not establish teaching accuracy or permission.",

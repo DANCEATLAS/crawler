@@ -23,9 +23,9 @@ STYLES = {
 }
 DEEP = {
     "salsa": {"sections": {"origins_and_history": "Born in New York."}, "teaching": {"basic_steps": ["Step forward on one"]}, "movement_profile": {"posture": "upright"},
-              "music_profile": {"meter": "4/4"}, "adaptations": {"derived": True}, "episode_brief": {"logline": "A story.", "lesson_ladder": [{"level": "basic"}]}, "claims": []},
+              "music_profile": {"meter": "4/4"}, "episode_brief": {"logline": "A story."}, "claims": []},
     "holy": {"sections": {"origins_and_history": "Old."}, "teaching": {"basic_steps": ["A secret step"]}, "movement_profile": {"posture": "bowed"},
-             "adaptations": {"derived": True}, "episode_brief": {"logline": "A rite.", "lesson_ladder": [{"level": "basic"}], "instructor_persona": "x"}},
+             "episode_brief": {"logline": "A rite."}},
 }
 READY = {"standard": "AR-1", "counts": {"listed": 3, "published": 2, "active_ready": 0},
          "profiles": {"salsa": {"have": 14, "of": 15, "missing": ["mistakes"], "via": {"rhythm": "lesson"}, "state": "building"},

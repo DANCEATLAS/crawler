@@ -80,8 +80,10 @@ class TheWriterIsHeldToIt(unittest.TestCase):
         self.assertEqual(out["adaptations"], {"withheld": research.SILENT, "derived": True})
         kept = research.normalize({"name": "Salsa", "is_sacred": False, "movement_profile": {"footwork": "Three steps to four beats, the weight changing on one, two and three."},
                                    "teaching": {"basic_steps": STEPS}, "episode_brief": {"lesson_ladder": LADDER}, "adaptations": VERSIONS})
-        self.assertEqual((kept["teaching"]["basic_steps"], len(kept["episode_brief"]["lesson_ladder"])), (STEPS, 3))
-        self.assertTrue(kept["adaptations"]["seniors"]["seated_version"])
+        # 26 December 2026: steps the sources describe stay; the ladder, the instructor and the versions for seniors and
+        # children are the writer's own for every dance, and a profile written from now carries none of them
+        self.assertEqual((kept["teaching"]["basic_steps"], kept["episode_brief"]["lesson_ladder"]), (STEPS, []))
+        self.assertEqual(kept["adaptations"], {"withheld": research.WRITER_ALONE, "derived": True})
 
 
 class TheStoredRecords(TemporaryProject):
@@ -102,7 +104,7 @@ class TheStoredRecords(TemporaryProject):
         self.assertEqual(salsa["profile"]["teaching"]["basic_steps"], STEPS)
         self.assertEqual(jload("public/catalog/stats.json")["counters"]["research_records_held_to_their_sources"], 1)
         deep = jload("public/catalog/profiles_v2.json")["profiles"]
-        self.assertEqual(deep["soca"]["adaptations"], {"withheld": research.SILENT, "derived": True})
+        self.assertNotIn("adaptations", deep["soca"])              # shown for no dance since 26 December 2026
         self.assertNotIn("Step to the side", str(deep["soca"]))
         build_catalog.run()
         self.assertNotIn("research_records_held_to_their_sources", jload("public/catalog/stats.json")["counters"])     # a second build finds nothing to do

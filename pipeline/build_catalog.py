@@ -19,17 +19,34 @@ Refuses to publish if the catalogue would shrink by more than 10 % (ALLOW_SHRINK
 """
 import os, json
 from collections import Counter
-from .common import log, warn, norm, now_iso, jload, jsave, load_state, Report, PIPELINE_VERSION
+from .common import log, warn, norm, now_iso, jload, jsave, load_state, save_state, Report, PIPELINE_VERSION
 from .catalog import load_app_catalog, NameIndex
 from .taxonomy import country_lookup, FAMILIES
-from .research import RESULTS_DIR, keep_to_the_sources
+from .research import RESULTS_DIR, keep_to_the_sources, wrong_page, no_compositions, _name_words
 from .qc import QC_DIR
 from .sync import build_payload
 from .footage import confirmed as footage_confirmed
 from . import closed, restriction
 
+WRONG_PAGE = "written from a page about something else"
 HELD_BACK = ("teaching", "movement_profile", "adaptations")     # what the deep profile of a withheld dance never carries (the same keys the open door removes)
 NOT_SHOWN = "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
+
+
+SECTIONS = ("origins_and_history", "how_it_is_danced", "music_and_instruments", "costume_and_setting", "occasions_and_meaning", "notable_figures", "regional_variants", "lineage")
+
+
+def good_sections(deep):
+    """The eight sections under their own names: a name a model misspelt ("how_in_is_danced", "costume-and_setting") is put
+    under the name it meant when one is plainly nearest; True when something was renamed (26 December 2026)."""
+    import difflib
+    sec, changed = deep.get("sections") or {}, False
+    for k in [k for k in sec if k not in SECTIONS]:
+        near = difflib.get_close_matches(str(k).replace("-", "_"), SECTIONS, n=1, cutoff=0.8)
+        if near and near[0] not in sec:
+            sec[near[0]] = sec.pop(k)
+            changed = True
+    return changed
 
 
 def honest_steps(deep):
@@ -133,6 +150,43 @@ def run(include_review=False):
         styles[slug] = st
     # 2. researched profiles (existing or new)
     own, readings = {}, load_state(restriction.STATE, {}) or {}       # what each entry earns alone about its teaching, and the readings it rests on
+    wrong, qindex_changed, today_iso = {}, False, now_iso()[:10]
+    wrong_before = load_state("wrong_pages.json", {}) or {}
+    refused = load_state("refused_pages.json", {}) or {}                  # lasting: a page refused for a dance stays refused for it
+    refused_changed, to_read = False, {}
+    # every researched record, published or not: what a writer composed from nothing is taken out of it (J62), and the article
+    # it was written from is looked at (J63)
+    for path in sorted(glob.glob(os.path.join(RESULTS_DIR, "*.json"))):
+        rec = jload(path)
+        if not isinstance(rec, dict):
+            continue
+        slug = rec.get("slug") or os.path.basename(path)[:-5]
+        if isinstance(rec.get("profile"), dict):
+            # a profile written before 22 December 2026 is held to what the writer may not fill (pipeline/research.py, rule 13):
+            # no steps where its sources do not describe the footwork, none at all for a dance it calls sacred; and since
+            # 26 December no profile keeps what a writer composed from nothing
+            a, b = keep_to_the_sources(rec["profile"]), no_compositions(rec["profile"])
+            if a:
+                counters["research_records_held_to_their_sources"] += 1
+            if b:
+                counters["records_whose_compositions_were_taken_out"] += 1
+            if a or b:
+                jsave(path, rec)
+        other = wrong_page(rec)
+        if other:
+            wrong[slug] = dict(other, name=rec.get("name"), found=(wrong_before.get(slug) or {}).get("found") or today_iso)
+            counters["written_from_a_page_about_something_else"] += 1
+            had = list(refused.get(slug) or [])
+            now_ = had + [u for u in (other.get("url"), other.get("title"), other.get("qid")) if u and u not in had]
+            if now_ != had:
+                refused[slug], refused_changed = now_, True
+        else:
+            title = (((rec.get("evidence") or {}).get("wikipedia") or {}).get("title")) if isinstance(rec.get("evidence"), dict) else None
+            prof = rec.get("profile") if isinstance(rec.get("profile"), dict) else {}
+            names = [rec.get("name"), slug.replace("-", " ")] + [a for a in (prof.get("aliases") or []) if isinstance(a, str)][:8]
+            if title and not (_name_words(title) & set().union(*[_name_words(n) for n in names if n])):
+                to_read[slug] = {"name": rec.get("name"), "title": title, "url": ((rec.get("evidence") or {}).get("wikipedia") or {}).get("url")}
+    counters["pages_a_rule_cannot_judge_waiting_for_a_reading"] = len(to_read)
     read_open = set()                                                 # entries whose profile, as it stands, two readers read as open: the family's hold ends for these
     for slug, q in qindex.items():
         gate = q.get("publish_gate")
@@ -140,11 +194,17 @@ def run(include_review=False):
         qc = jload(os.path.join(QC_DIR, slug + ".json"))
         if not rec or not qc:
             continue
-        # a profile written before 22 December 2026 is held to what the writer may not fill (pipeline/research.py, rule 13):
-        # no steps, drills, seated version or game where its sources do not describe the footwork, none at all for a dance it calls sacred
-        if isinstance(rec.get("profile"), dict) and keep_to_the_sources(rec["profile"]):
-            jsave(os.path.join(RESULTS_DIR, slug + ".json"), rec)
-            counters["research_records_held_to_their_sources"] += 1
+        # a profile written from the article of a person, a song, an album or an award is not a profile of this dance: it is
+        # not published, whatever its judge said, and the research writes it again with that page refused (26 December 2026, J63)
+        if slug in wrong:
+            counters["published_gate_closed_for_a_page_about_something_else"] += 1
+            if q.get("held_for") != WRONG_PAGE:
+                q["gate_before"], q["publish_gate"], q["held_for"], qindex_changed = q.get("publish_gate"), "reject", WRONG_PAGE, True
+            gate, qc = "reject", dict(qc, publish_gate="reject", reasons=list(qc.get("reasons") or []) + [WRONG_PAGE])
+        elif q.get("held_for") == WRONG_PAGE:        # written again from another page, or the rule no longer names it: the judge's own gate stands again
+            q.pop("held_for", None)
+            q["publish_gate"] = q.pop("gate_before", None) or q.get("publish_gate")
+            gate, qindex_changed = q.get("publish_gate"), True
         p = rec.get("profile") or {}
         existing = styles.get(slug)
         if slug in gone:
@@ -217,6 +277,7 @@ def run(include_review=False):
         if slug not in own:
             own[slug] = restriction.own_ruling(st, None, None, readings.get(slug))
     held = restriction.holds(styles, own, readings, read_open)
+    save_state("read_as_open.json", sorted(s for s in read_open if s not in held))      # the crawl is told: one ruling (26 December 2026, J64)
     for slug, st in styles.items():
         if slug in held:
             st[restriction.HELD] = held[slug]
@@ -235,8 +296,44 @@ def run(include_review=False):
             counters["deep_profile_teaching_withheld"] += 1
         elif slug in v2 and honest_steps(v2[slug]):
             counters["deep_profile_steps_not_shown"] += 1
+        if slug in v2:
+            deep = v2[slug]
+            eb = deep.get("episode_brief")
+            composed = False
+            if isinstance(eb, dict) and ("lesson_ladder" in eb or "instructor_persona" in eb):
+                deep["episode_brief"] = {k: v for k, v in eb.items() if k not in ("lesson_ladder", "instructor_persona")}
+                composed = True
+            if deep.pop("adaptations", None) is not None:
+                composed = True
+            if composed:        # what a writer composed from nothing is shown for no dance (26 December 2026, J62)
+                counters["deep_profile_compositions_not_shown"] += 1
+            if isinstance(deep.get("sections"), dict) and good_sections(deep):
+                counters["deep_profile_section_names_corrected"] += 1
     for why in restriction.ORDER:
         counters["teaching_held_" + why] = sum(1 for h in held.values() if h.get("why") == why)
+    # the working record of a dance that is held back for any reason keeps no step list either, and what the repository
+    # still holds of its lessons is set aside (26 December 2026, J61)
+    for slug in sorted(held):
+        path = os.path.join(RESULTS_DIR, slug + ".json")
+        rec = jload(path)
+        if isinstance(rec, dict) and isinstance(rec.get("profile"), dict) and keep_to_the_sources(rec["profile"], withheld=True):
+            jsave(path, rec)
+            counters["records_of_withheld_dances_held_to_the_rule"] += 1
+    try:
+        for k, n in closed.set_aside_for_withheld(".", set(held)).items():
+            if n:
+                counters["withheld_" + k] += n
+    except Exception as e:
+        warn("set aside for withheld dances", e)
+    save_state("wrong_pages.json", wrong)
+    if refused_changed:
+        save_state("refused_pages.json", refused)
+    # the title shares no word with the dance's name and no rule can say what the article is about: these wait for a reading
+    save_state("pages_to_read.json", {"what_this_is": "Records whose article's title shares no word with the dance's name, and which the rule about persons and works "
+                                                      "does not name. Most are wider articles that cover the dance; some are articles of another dance. A reading decides, not a rule.",
+                                      "count": len(to_read), "pages": to_read})
+    if qindex_changed:
+        save_state("qc_index.json", qindex)
     try:        # a dance held back tonight has no pattern of its own in the study's file when the door looks (26 December 2026, J57)
         from . import pedagogy
         counters["patterns_of_withheld_dances_taken_out"] = pedagogy.leave_out(set(held))
@@ -291,6 +388,7 @@ def regen_dance_list():
         warn("no catalogue to build dance_list from"); return 0
     cache = jload("crawler_cache.json", {}) or {}
     hq = load_state("hero_qc.json", {})
+    read_open = set(load_state("read_as_open.json", []) or [])
     rows, reset = [], 0
     for slug, s in sorted(styles.items()):
         # "has a hero" means a video that did not fail the check. Until 30 November 2026 a failed video still counted, so the
@@ -299,7 +397,11 @@ def regen_dance_list():
         has_hero = bool(s.get("hero_video_youtube_id")) and (s.get("hero_qc") or {}).get("verdict") != "fail"
         rows.append({"slug": slug, "name": s.get("name") or slug, "aliases": [a for a in (s.get("aliases") or []) if isinstance(a, str)][:8],
                      "wikipedia": s.get("wikipedia_url") or "", "country": s.get("country") or "", "publish": s.get("publish_gate") != "reject",
-                     "has_hero": has_hero, "is_sacred": bool(s.get("_is_sacred") or s.get("is_sacred"))})
+                     "has_hero": has_hero, "is_sacred": bool(s.get("_is_sacred") or s.get("is_sacred")),
+                     # one ruling (26 December 2026, J64): the crawl looked for no lesson of 45 dances on a list typed into it
+                     # in November, 8 of which the catalogue has since read as open and teaches; and it looked for lessons of
+                     # 46 dances the catalogue holds back for their family, their twin, or because nobody has read them yet
+                     "ruled": "held" if s.get(restriction.HELD) else "open" if slug in read_open else None})
         if not has_hero and (hq.get(slug) or {}).get("remove_from_db") and slug in cache:
             cache.pop(slug, None); reset += 1
     jsave("dance_list.json", rows)

@@ -30,6 +30,7 @@ BASE = "https://raw.githubusercontent.com/DANCEATLAS/crawler/main/public/catalog
 LIGHT = ("slug", "name", "aliases", "tagline", "country", "country_code", "flag_emoji", "region", "family", "era", "hero_video_youtube_id",
          "tier", "publish_gate", "research_gate", "unesco", "lat", "lng", "tradition_status")
 WITHHELD = ("teaching", "movement_profile", "adaptations")          # never in the door for a sacred or restricted dance
+COMPOSED = {"lesson_ladder", "instructor_persona", "adaptations"}    # what a writer composed from nothing: in the door for no dance (26 December 2026, J62)
 WITHHELD_STATES = ("story_ready_teaching_withheld", "teaching_withheld")
 EMPTY = (None, "", [], {})
 TEACHES = re.compile(r"\b(tutorial|lessons?|how to|learn(?:ing)?|step by step|basic steps?|beginners?|class(?:es)?|master ?class|workshop|teach(?:ing|es)?"
@@ -276,8 +277,11 @@ def dance(slug, style, deep, ready, lessons, shows, pack, names=None, same_as=No
         if sacred:
             for k in WITHHELD:
                 prof.pop(k, None)
-            if isinstance(prof.get("episode_brief"), dict):
-                prof["episode_brief"] = {k: v for k, v in prof["episode_brief"].items() if k not in ("lesson_ladder", "instructor_persona")}
+        # what a writer composed from nothing (a ladder of lessons, an instructor, versions for seniors and children) leaves
+        # with no dance (26 December 2026, J62); the build takes it out, and the door does not pass it if it comes anyway
+        prof.pop("adaptations", None)
+        if isinstance(prof.get("episode_brief"), dict):
+            prof["episode_brief"] = {k: v for k, v in prof["episode_brief"].items() if k not in COMPOSED}
         out["profile"] = prof
     if ready:
         out["readiness"] = _full({"standard": STANDARD, "have": ready["have"], "of": ready["of"],
@@ -624,7 +628,10 @@ def run(root=".", today=None):
             continue
         st = styles[slug]
         names[slug] = st.get("name") or slug
-        doc = dance(slug, st, deep.get(slug), ready.get(slug), lessons.get(slug), shows.get(slug), packs.get(slug), every_name, again.get(slug))
+        d0 = deep.get(slug)
+        if isinstance(d0, dict) and (COMPOSED & set(d0) or (isinstance(d0.get("episode_brief"), dict) and COMPOSED & set(d0["episode_brief"]))):
+            kept["composed"] += 1          # the build takes these out of every deep profile; one that still came with them is counted, and not passed
+        doc = dance(slug, st, d0, ready.get(slug), lessons.get(slug), shows.get(slug), packs.get(slug), every_name, again.get(slug))
         kept.update(closed.found(doc))
         fp, updated, new = write_dance(C("d", slug + ".json"), doc, today)
         written += new
@@ -644,6 +651,9 @@ def run(root=".", today=None):
     # and the study's own file: a dance the catalogue holds back has no pattern of its own there (the build takes it out)
     patterns_kept = sorted(s for s in ((_load(P("pedagogy", "teaching_patterns.json"), {}) or {}).get("by_slug") or {})
                            if (styles.get(s) or {}).get(restriction.HELD))
+    # and every other place a census of the whole repository found it (26 December 2026, J61): the working record, the
+    # studies of lessons, the lessons found, the counts set side by side
+    still = closed.withheld_holds(root, {s for s, v in styles.items() if isinstance(v, dict) and v.get(restriction.HELD)})
     # The night looks at what it has just published (22 December 2026): no dance withheld under one entry and open under
     # another, nothing filed under ritual and sacred left open. Counted on the list itself, whatever the stages before did.
     readings = _load(P("pipeline_state", restriction.STATE), {}) or {}
@@ -702,6 +712,9 @@ def run(root=".", today=None):
                         "titles_with_a_contact": kept["contact"], "rows_with_something_from_comments": kept["learners"], "films_with_a_score": kept["scores"],
                         "descriptions_with_an_address": kept["described"], "withheld_with_a_teaching_formula": len(formula_kept),
                         "withheld_with_a_pattern_of_its_own": len(patterns_kept),
+                        "profiles_that_came_with_a_writers_composition": kept["composed"],
+                        "withheld_and_its_record_lists_steps": still["records_with_steps"], "withheld_and_a_lesson_of_it_is_studied": still["lesson_studies"],
+                        "withheld_and_lessons_found_are_kept": still["found_lessons"], "withheld_and_its_count_is_set_side_by_side": still["counts_set_side_by_side"],
                         **{"state_" + k: v for k, v in states.items()}}}
     if seen["one_dance_two_rulings"] or seen["ritual_and_sacred_not_withheld"]:
         # everything is written; the run is marked failed so that it is seen (run "build" before "door": the build writes the ruling on each entry)
@@ -717,6 +730,12 @@ def run(root=".", today=None):
     if formula_kept:
         out["error"] = (out.get("error", "") + " " if out.get("error") else "") + (
             "the episode pack of a withheld dance carries a teaching formula (run \"build\" and \"episodes\" before \"door\"): " + json.dumps(formula_kept[:8]))
+    if kept["composed"]:
+        out["error"] = (out.get("error", "") + " " if out.get("error") else "") + (
+            "%d deep profiles came to the door with a ladder of lessons, an instructor or versions a writer composed (run \"build\" before \"door\")" % kept["composed"])
+    if any(still.values()):
+        out["error"] = (out.get("error", "") + " " if out.get("error") else "") + (
+            "the repository still carries teaching of withheld dances (run \"build\" before \"door\"): " + json.dumps(still))
     if patterns_kept:
         out["error"] = (out.get("error", "") + " " if out.get("error") else "") + (
             "the study of lessons keeps a pattern of its own for a withheld dance (run \"build\" before \"door\"): " + json.dumps(patterns_kept[:8]))

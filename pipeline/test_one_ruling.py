@@ -10,7 +10,7 @@ import os
 import tempfile
 import unittest
 
-from . import activation, build_catalog, door, episodes, readiness, restriction, run
+from . import activation, build_catalog, closed, door, episodes, readiness, restriction, run
 from .common import jload
 from .test_door import DEEP, LESSON, READY, STYLES, library, read
 from .test_foundation import TemporaryProject, record
@@ -233,6 +233,10 @@ class TheDoor(unittest.TestCase):
         s["salsa"][HELD] = {"why": "same_dance", "with": "holy"}
         s["salsa-cuba"][HELD] = {"why": "same_dance", "with": "holy"}
         library(self.root, s)
+        before = door.run(self.root, DAY)                                                     # before the build has set its lessons aside, the door refuses
+        self.assertEqual(before["counters"]["withheld_and_a_lesson_of_it_is_studied"], 1)
+        self.assertIn("still carries teaching", before["error"])
+        closed.set_aside_for_withheld(self.root, {"salsa", "salsa-cuba", "holy"})            # what the build does the same night
         out = door.run(self.root, DAY)
         self.assertNotIn("error", out)
         d = read(self.root, "d/salsa.json")
@@ -295,6 +299,7 @@ class TheDoor(unittest.TestCase):
         os.makedirs(os.path.join(self.root, "pipeline_state"), exist_ok=True)
         with open(os.path.join(self.root, "pipeline_state", restriction.STATE), "w", encoding="utf-8") as f:
             json.dump({"salsa-cuba": {"person": {"verdict": "open"}}}, f)
+        closed.set_aside_for_withheld(self.root, {"salsa"})                                 # what the build does the same night
         self.assertNotIn("error", door.run(self.root, DAY))
 
 
@@ -343,7 +348,7 @@ class TheCatalogueIsBuiltWithTheRuling(TemporaryProject):
                 self.assertNotIn(k, deep[s], (s, k))
             self.assertEqual(deep[s]["episode_brief"], {"logline": "A story."})
         self.assertEqual(deep["salsa"]["teaching"]["basic_steps"], ["Step to the side on count one"])
-        self.assertIn("lesson_ladder", deep["salsa"]["episode_brief"])
+        self.assertNotIn("lesson_ladder", deep["salsa"]["episode_brief"])        # the writer's ladder is shown for no dance (26 December 2026)
         self.assertNotIn("Step to the side", json.dumps({s: deep[s] for s in ("kathak", "kathak-india", "rite")}))
 
     def test_a_profile_filed_under_ritual_and_sacred_and_read_as_open_is_taught_again(self):

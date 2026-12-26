@@ -33,7 +33,6 @@ SECTIONS = [("origins_and_history", "Origins & history", "history"), ("how_it_is
 TOPICS = [
     *[(lab, code, "Story", True) for key, lab, code in SECTIONS],
     ("Teaching: basic steps written out (3+)", "steps", "Teaching", True),
-    ("Teaching: lesson ladder, 3 levels", "ladder", "Teaching", True),
     ("Teaching: what to avoid / safety", "avoid", "Teaching", True),
     ("Music DNA: tempo or meter", "tempo|meter", "Music", False),
     ("Music DNA: tempo and meter", "tempo+meter", "Music", True),
@@ -48,14 +47,12 @@ TOPICS = [
     ("Movement DNA: signature moves", "signature", "Movement", True),
     ("Episode: hook & insight", "hook", "Episode", True),
     ("Episode: story beats (5+)", "beats", "Episode", True),
-    ("Episode: instructor persona", "persona", "Episode", True),
     ("Episode: music cue", "cue", "Episode", True),
     ("Media: hero video passed the vision check", "hero", "Media", True),
     ("Media: licensed images (3+)", "images", "Media", True),
     ("Media: tutorial videos (1+)", "tutorials", "Media", True),
     ("Media: reference footage (1+)", "footage", "Media", True),
     ("Context: tradition status known", "status", "Context", True),
-    ("Context: seniors & children versions", "adaptations", "Context", True),
     ("Context: typed connections (2+)", "connections", "Context", True),
     ("Accuracy: every claim verified, 8+ claims", "claims", "Accuracy", True),
     ("Accuracy: 3+ sources incl. a book, archive or scholar", "sources", "Accuracy", True),
@@ -97,7 +94,6 @@ def eval_record(slug, rec, qc, st, approvals, notes, extra):
     for key, lab, _code in SECTIONS:
         t[lab] = said(secs.get(key))
     t["Teaching: basic steps written out (3+)"] = len([s for s in (teach.get("basic_steps") or []) if _real(s)]) >= 3
-    t["Teaching: lesson ladder, 3 levels"] = "lesson_ladder" in have
     t["Teaching: what to avoid / safety"] = _said(mv.get("what_to_avoid"))
     t["Music DNA: tempo or meter"] = "tempo_or_meter" in have
     t["Music DNA: tempo and meter"] = (not _said_not(mp.get("tempo_bpm"))) and (not _said_not(mp.get("meter")))
@@ -112,14 +108,12 @@ def eval_record(slug, rec, qc, st, approvals, notes, extra):
     t["Movement DNA: signature moves"] = "signature_moves" in have
     t["Episode: hook & insight"] = "hooks" in have
     t["Episode: story beats (5+)"] = "story_beats" in have
-    t["Episode: instructor persona"] = _said(eb.get("instructor_persona"))
     t["Episode: music cue"] = _said(eb.get("music_cue"))
     t["Media: hero video passed the vision check"] = ((st or {}).get("hero_qc") or {}).get("verdict") == "pass"
     t["Media: licensed images (3+)"] = "images" in have
     t["Media: tutorial videos (1+)"] = bool((st or {}).get("tutorials"))
     t["Media: reference footage (1+)"] = "footage" in have
     t["Context: tradition status known"] = p.get("tradition_status") in ("living", "revived", "historical")
-    t["Context: seniors & children versions"] = adaptations_ok(p)
     t["Context: typed connections (2+)"] = len(p.get("connections") or []) >= 2
     t["Accuracy: every claim verified, 8+ claims"] = (cit.get("claims") or 0) >= 8 and (cit.get("supported") or 0) == (cit.get("claims") or 0)
     t["Accuracy: 3+ sources incl. a book, archive or scholar"] = len(sources) >= 3 and scholarly

@@ -5,7 +5,7 @@ is fetched first; the model may only write what the evidence supports and must
 attach a verbatim quote to every claim.  Quotes are then checked mechanically
 against the fetched text, so hallucinated facts are caught before QC.
 """
-import re, os, json, glob, hashlib, unicodedata
+import re, os, json, glob, hashlib, unicodedata, urllib.parse
 from .common import LLM, log, warn, norm, slugify, now_iso, jsave, jload, state_path, sha1, Report, load_state, save_state, Supabase
 from .catalog import load_catalog, NameIndex, completeness
 from .taxonomy import FAMILIES, REGIONS, country_lookup, sacred_hint
@@ -30,14 +30,14 @@ RULES
 9. ACTIVE PROFILE DEPTH. The goal is an interactive platform, not a movie. Episode briefs remain reusable presentation assets. Capture music and movement as precisely as the sources allow:
    music_profile = what a composer needs to recreate the sound without copying any recording (tempo, meter, rhythm pattern, instruments, vocal style, form, mood, a 2-4 sentence sound description of what makes it recognisable);
    movement_profile = what a choreographer or instructor needs (posture, footwork with counts, arms and hands, hips and torso, formation and spatial path, partnering, tempo feel, named signature moves with one-line descriptions, levels and jumps, difficulty, what to avoid for cultural or safety reasons);
-   episode_brief = how a 5-minute introduction episode would run (a title hook, a one-sentence logline, 5-8 ordered story beats that are concrete scenes, a 3-level lesson ladder with 3-5 drills each, visual motifs to show, a credible instructor persona, the music cue the soundtrack must follow);
+   episode_brief = how a 5-minute introduction episode would run (a title hook, a one-sentence logline, 5-8 ordered story beats that are concrete scenes, visual motifs to show, the music cue the soundtrack must follow);
    connections = named links to other dances with a relation (parent, child, sibling, variant, influence, shares_music, same_region) and a short note.
    Where the sources do not describe a detail, write exactly "not described in sources" for that field rather than inventing it (that exact phrase; never "the provided sources", never a sentence about the sources inside prose). Numbers (tempo, counts) only when a source gives them or the meter makes them unambiguous.
 10. LIVING OR HISTORICAL. tradition_status = "living" (practised today by a community), "revived" (reconstructed or kept alive by folklore groups after a break), "historical" (documented but no longer practised) or "unknown" — from the sources, with the deciding sentence quoted in claims.
-11. ADAPTATIONS FOR SENIORS AND CHILDREN (the owner's long-term audiences). These are teaching material you DERIVE from the movement_profile and teaching fields, not facts about the dance, so they are allowed to go beyond the sources — but only as cautious, generic, physically safe adjustments of what the sources describe: for seniors a seated or supported version, reduced tempo and range, what to avoid (balance, knees, spine, jumps); for children a game version, a shorter duration, simplified counts, what to avoid. Be concrete (counts, body parts), never medical. If movement_profile.footwork is "not described in sources", write "not derivable yet" for every adaptation field. Never adapt a sacred or restricted dance: write "withheld (sacred or restricted dance)".
+11. NO LADDER OF LESSONS, NO INSTRUCTOR, NO VERSION FOR SENIORS OR CHILDREN. Do not write a ladder of lessons with drills, an instructor, a seated version or a game. None of your sources teaches them, and what a writer composes from nothing is not knowledge of the dance. How a dance is taught, and to whom, is learned from lessons that were watched, in another place than this profile.
 12. INTERACTION PREPARATION. Also return interaction_profile with learning_units[], prerequisites[], feedback_rules[], social_formats[]. Each item is {{description, source}} using an exact URL from the supplied evidence. Learning units identify a movement, objective, counts and source-supported correction; prerequisites name physical/technical demands; feedback rules distinguish visible error from expressive variation and state what a camera cannot establish; social_formats describe supported solo/pair/group roles, spatial formation and shared rhythm. Empty arrays if unsupported. Never invent an optimal method, sensor tolerances, an adaptation, music rights or human validation. These are unreviewed candidates, not activation approval.
-13. WHAT YOU MAY NOT FILL. Where the sources do not describe the footwork (movement_profile.footwork is "not described in sources"), teaching.basic_steps is an empty list, episode_brief.lesson_ladder is an empty list, and adaptations holds no version for seniors or children: a step, a drill, a seated version or a game that no source describes is an invention, and this encyclopedia publishes none. Rules 9 and 11 ask for these only when the sources carry them. Where the dance is sacred or restricted (is_sacred true), the same holds whatever the sources describe, and episode_brief.instructor_persona is an empty string: a dance that is not taught gets no step list, no drill, no game and no instructor. An empty list here is the right answer, not a gap to close.
-Output JSON with keys: name, tagline (<=90 chars), insight (<=220 chars), profile (3-5 sentences), profile_long (600-1200 words of continuous prose using the sections), sections{{origins_and_history, how_it_is_danced, music_and_instruments, costume_and_setting, occasions_and_meaning, notable_figures, regional_variants, lineage}}, era (short, e.g. "19th century"), country, region, family, aliases[], related[] (names of other dances), is_sacred (bool), sacred_note, unesco (bool), teaching{{basic_steps[] (ordered, each one movement), rhythm, formation, level_notes}}, music_profile{{tempo_bpm, meter, rhythm_pattern, instruments[], vocal_style, musical_form, mood_keywords[], reference_recordings[] ({{title, artist}}), sound_description}}, movement_profile{{posture, footwork, arms_and_hands, hips_and_torso, formation_and_space, partnering, tempo_feel, signature_moves[] ({{name, description}}), levels_and_jumps, difficulty (beginner|intermediate|advanced), what_to_avoid}}, episode_brief{{title_hook, logline, beats[], lesson_ladder[] ({{level, goal, drills[]}}), visual_motifs[], instructor_persona, music_cue}}, connections[] ({{name, relation, note}}), tradition_status (living|revived|historical|unknown), adaptations{{seniors{{seated_version, standing_version, tempo_and_range, counts, avoid[]}}, children{{game_version, duration_minutes, counts, avoid[]}}}}, albums[] ({{title, artist, source}}), claims[] ({{text, source, quote}}), confidence (0-1), gaps[]."""
+13. WHAT YOU MAY NOT FILL. Where the sources do not describe the footwork (movement_profile.footwork is "not described in sources"), teaching.basic_steps is an empty list: a step that no source describes is an invention, and this encyclopedia publishes none. Where the dance is sacred or restricted (is_sacred true), teaching.basic_steps is an empty list whatever the sources describe: a dance that is not taught gets no step list. An empty list here is the right answer, not a gap to close.
+Output JSON with keys: name, tagline (<=90 chars), insight (<=220 chars), profile (3-5 sentences), profile_long (600-1200 words of continuous prose using the sections), sections{{origins_and_history, how_it_is_danced, music_and_instruments, costume_and_setting, occasions_and_meaning, notable_figures, regional_variants, lineage}}, era (short, e.g. "19th century"), country, region, family, aliases[], related[] (names of other dances), is_sacred (bool), sacred_note, unesco (bool), teaching{{basic_steps[] (ordered, each one movement), rhythm, formation, level_notes}}, music_profile{{tempo_bpm, meter, rhythm_pattern, instruments[], vocal_style, musical_form, mood_keywords[], reference_recordings[] ({{title, artist}}), sound_description}}, movement_profile{{posture, footwork, arms_and_hands, hips_and_torso, formation_and_space, partnering, tempo_feel, signature_moves[] ({{name, description}}), levels_and_jumps, difficulty (beginner|intermediate|advanced), what_to_avoid}}, episode_brief{{title_hook, logline, beats[], visual_motifs[], music_cue}}, connections[] ({{name, relation, note}}), tradition_status (living|revived|historical|unknown), albums[] ({{title, artist, source}}), claims[] ({{text, source, quote}}), confidence (0-1), gaps[]."""
 
 def _trim(txt, n):
     txt = re.sub(r"\n{3,}", "\n\n", txt or "")
@@ -107,9 +107,13 @@ def gather_evidence(d):
     name = d.get("name") or d.get("slug")
     wp = None
     own_page_rejected = False
-    if d.get("wikipedia_url"):
+    refused = {str(u) for u in (d.get("refused_pages") or []) if u}       # pages, titles and items a profile of this dance was wrongly written from (J63)
+    names = [name, str(d.get("slug") or "").replace("-", " ")] + [a for a in (d.get("aliases") or [])[:8] if isinstance(a, str)]
+    if d.get("wikipedia_url") and d["wikipedia_url"] in refused:
+        own_page_rejected = True
+    elif d.get("wikipedia_url"):
         wp = S.wiki_page(d["wikipedia_url"])
-        if wp and not page_fits(wp, name):
+        if wp and not about_the_dance(wp, name, names, refused):
             log(f"evidence {d.get('slug')}: own page '{wp.get('title')}' is not an article about the dance; searching instead")
             own_page_rejected, wp = True, None
     if not page_fits(wp, name):
@@ -118,7 +122,7 @@ def gather_evidence(d):
         for q in queries:
             for r in S.wiki_search(q, limit=4):
                 cand = S.wiki_page(r["title"])
-                if page_fits(cand, name) and re.search(r"danc", (cand.get("text") or "")[:3000], re.I):
+                if about_the_dance(cand, name, names, refused) and re.search(r"danc", (cand.get("text") or "")[:3000], re.I):
                     wp = cand; break
             if wp:
                 break
@@ -128,6 +132,8 @@ def gather_evidence(d):
         ev["sources"].append(wp["url"])
     # the entry's own QID is trusted unless its own page was rejected (then it probably points at the same wrong subject)
     qid = ((wp or {}).get("qid") or d.get("wikidata_qid")) if own_page_rejected else (d.get("wikidata_qid") or (wp or {}).get("qid"))
+    if qid and qid in refused:        # the entry's own item is the one a wrong page belonged to
+        qid = (wp or {}).get("qid") if (wp or {}).get("qid") not in refused else None
     wd = S.wikidata_entity(qid) if qid else None
     if wd:
         labels = S.wikidata_labels([v for k in ("country_of_origin", "country", "heritage_designation", "instance_of", "subclass_of", "genre", "influenced_by", "location") for v in wd["claims"].get(k, []) if isinstance(v, str)])
@@ -390,13 +396,14 @@ def normalize(comp):
         out_ad = {"withheld": "sacred or restricted dance: no teaching adaptations", "derived": True}
     c["adaptations"] = out_ad
     keep_to_the_sources(c)
+    no_compositions(c)
     return c
 
 
 SILENT = "the sources do not describe the footwork: no version for older people or for children is derived"
 
 
-def keep_to_the_sources(c):
+def keep_to_the_sources(c, withheld=False):
     """What the writer may not fill, taken out of a profile in place (22 December 2026; VULNERABILITIES.md, J45 and J51).
 
     A second reader of the library found 203 profiles that list "basic steps" while their own movement section says the
@@ -409,13 +416,18 @@ def keep_to_the_sources(c):
         return []
     mv = c.get("movement_profile") if isinstance(c.get("movement_profile"), dict) else {}
     teach, eb, ad = c.get("teaching"), c.get("episode_brief"), c.get("adaptations")
-    sacred, silent = bool(c.get("is_sacred")), _said_not(mv.get("footwork"))
+    # withheld: the catalogue holds this dance back for any reason (its own mark, a reading, its family, its twin): the
+    # working record of such a dance keeps no step list either (26 December 2026, J61: 36 records did)
+    sacred, silent = bool(c.get("is_sacred")) or bool(withheld), _said_not(mv.get("footwork"))
     if not (sacred or silent):
         return []
     took = []
     if isinstance(teach, dict) and teach.get("basic_steps"):
         teach["basic_steps"] = []
         took.append("basic_steps")
+    if sacred and isinstance(teach, dict) and isinstance(teach.get("level_notes"), str) and not _said_not(teach.get("level_notes")):
+        teach["level_notes"] = ""             # "Beginners should focus on the landing before attempting maximum height": advice to a learner of a dance that is not taught
+        took.append("level_notes")
     if isinstance(eb, dict) and eb.get("lesson_ladder"):
         eb["lesson_ladder"] = []
         took.append("lesson_ladder")
@@ -426,6 +438,138 @@ def keep_to_the_sources(c):
         c["adaptations"] = {"withheld": "sacred or restricted dance: no teaching adaptations" if sacred else SILENT, "derived": True}
         took.append("adaptations")
     return took
+
+WRITER_ALONE = "not written: nothing in the sources teaches it"
+
+
+def no_compositions(c):
+    """What a writer composed from nothing, taken out of a profile in place (26 December 2026; VULNERABILITIES.md, J62).
+
+    The contract asked every profile for a ladder of lessons with drills, "a credible instructor" and versions for seniors
+    and for children that "are allowed to go beyond the sources". On 22 December these were taken out where the sources
+    do not describe the footwork. They stood in the open file of every other dance: an instructor nobody met, drills no
+    teacher gave, a seated version with a tempo, each marked "derived" and offered beside what the sources say. The
+    contract no longer asks for them and a profile written from now carries none. Returns what it took out."""
+    if not isinstance(c, dict):
+        return []
+    took = []
+    eb, ad = c.get("episode_brief"), c.get("adaptations")
+    if isinstance(eb, dict):
+        if eb.get("lesson_ladder"):
+            eb["lesson_ladder"] = []
+            took.append("lesson_ladder")
+        if str(eb.get("instructor_persona") or "").strip():
+            eb["instructor_persona"] = ""
+            took.append("instructor_persona")
+    if isinstance(ad, dict) and not ad.get("withheld"):
+        c["adaptations"] = {"withheld": WRITER_ALONE, "derived": True}
+        took.append("adaptations")
+    return took
+
+
+NOT_A_DANCE = re.compile(r"\b(song|single|album|extended play|EP|remix|band|musical group|music group|girl group|boy band|duo|film|movie|television|tv series|"
+                         r"video game|award|prize|school|university|college|football|sports? club|given name|surname|family name|"
+                         r"singer|musician|rapper|composer|actor|actress|dancer|choreographer|anthropologist|kickboxer|skater|politician|writer|model)\b", re.I)
+PERSON_OR_WORK = {"human", "song", "single", "album", "extended play", "remix album", "musical group", "band", "film", "video game", "award", "given name", "family name",
+                  "school", "high school", "association football club", "television series", "musical duo", "studio album", "live album", "compilation album"}
+PERSON_CATEGORY = re.compile(r"^(?:\d{3,4}s? (?:BC )?births|\d{3,4}s? (?:BC )?deaths|living people|possibly living people|year of (?:birth|death) (?:missing|unknown|uncertain).*)$", re.I)
+WORK_CATEGORY = re.compile(r"\b(songs|singles|albums|EPs|films|video games|television (?:series|shows|programmes|programs)|awards|award categories|football clubs|"
+                           r"high schools|musical groups|music groups|musical duos|given names|surnames)\b", re.I)
+NAME_WORDS_LEFT_OUT = {"dance", "dances", "the", "of", "in", "and", "de", "la", "el", "folk", "style", "a", "du", "des", "le"}
+
+
+def _name_words(text):
+    text = urllib.parse.unquote(str(text or "")).replace("_", " ").lower()
+    text = re.sub(r"\([^)]*\)", " ", text)
+    return {w for w in re.sub(r"[^\w ]+", " ", text).split() if w not in NAME_WORDS_LEFT_OUT}
+
+
+def other_subject(title, names, categories=(), kinds=(), said=""):
+    """What an article is about, when it is not about the dance: a person, a song, an album, a band, a film, an award, a
+    school, a club. None when its title shares a word with one of the dance's names, or when nothing says so.
+
+    categories: the article's own categories ("1918 births", "2008 songs"). kinds and said: what the article's own item
+    says it is, when the caller has them. An article about a wider subject (Dance in Thailand) or about another dance is
+    not named here: a rule cannot tell those from the right article, a reading can."""
+    ours = set()
+    for n in names or []:
+        ours |= _name_words(n)
+    if not title or (_name_words(title) & ours):
+        return None
+    for c in categories or []:
+        c = str(c)
+        if PERSON_CATEGORY.match(c.strip()):
+            return "a person (category: %s)" % c
+        m = WORK_CATEGORY.search(c)
+        if m:
+            return "%s (category: %s)" % (m.group(1).lower(), c)
+    hit = sorted({str(k).lower() for k in (kinds or [])} & PERSON_OR_WORK)
+    said = str(said or "")
+    if hit:
+        return ", ".join(hit) + (": " + said if said else "")
+    m = NOT_A_DANCE.search(said)
+    if not m or (re.search(r"\bdances?\b", said, re.I) and m.group(0).lower() not in ("dancer", "choreographer")):
+        return None
+    return m.group(0).lower() + ": " + said
+
+
+def wrong_page(rec):
+    """The article a profile was written from is about something else: a person, a song, an album, a band, a film, an award,
+    a school (26 December 2026; VULNERABILITIES.md, J63).
+
+    Found when the place of a tempo was kept: the 124 of American Rhythm stood in the article of a song. A count of every
+    researched record found 305 whose article's title shares no word with the dance's name; read by name, most are wider
+    articles that speak of the dance (Dance in Thailand, Georgian dance), and some are not about a dance at all: Gagá of
+    the Dominican Republic was written from the article of a Lady Gaga song, Makaya from a Grammy award, Katrilli from an
+    album, Kalela from the article of the anthropologist who studied it. The test that let them in (page_fits) takes any
+    article that says the name in its opening. This rule names only what the record itself can show: the article's own
+    categories, and what the article's own item says it is. Returns {"title", "url", "qid", "is"} or None."""
+    if not isinstance(rec, dict):
+        return None
+    ev = rec.get("evidence") if isinstance(rec.get("evidence"), dict) else {}
+    wp = ev.get("wikipedia") if isinstance(ev.get("wikipedia"), dict) else {}
+    title = wp.get("title") or ""
+    if not title:
+        return None
+    prof = rec.get("profile") if isinstance(rec.get("profile"), dict) else {}
+    names = [rec.get("name"), str(rec.get("slug") or "").replace("-", " ")] + [a for a in (prof.get("aliases") or rec.get("aliases") or []) if isinstance(a, str)][:8]
+    wd = ev.get("wikidata") if isinstance(ev.get("wikidata"), dict) else {}
+    own_item = bool(wd) and (not wp.get("qid") or not wd.get("qid") or wp.get("qid") == wd.get("qid"))       # the facts kept are of the article's own item
+    what = other_subject(title, names, wp.get("categories") or [], ((wd.get("facts") or {}).get("instance_of") or []) if own_item else (), wd.get("description") if own_item else "")
+    return {"title": title, "url": wp.get("url"), "qid": wp.get("qid"), "is": what} if what else None
+
+
+def _kinds_of(qid):
+    """What an article's own item says it is: (names of what it is an instance of, its description). ([], "") when the
+    item cannot be read: a lookup that did not answer names nothing."""
+    try:
+        wd = S.wikidata_entity(qid) if qid else None
+        if not wd:
+            return [], ""
+        ids = [v for v in ((wd.get("claims") or {}).get("instance_of") or []) if isinstance(v, str)]
+        labels = S.wikidata_labels(ids) if ids else {}
+        return [labels.get(v, v) for v in ids], wd.get("description") or ""
+    except Exception:
+        return [], ""
+
+
+def about_the_dance(cand, name, names, refused=()):
+    """A fetched article may be the one a dance is researched from: it fits (page_fits), it was not refused for this dance
+    before, and it is not the article of a person or a work that happens to say the name in its opening."""
+    if not cand or not page_fits(cand, name):
+        return False
+    if cand.get("url") in refused or cand.get("title") in refused or (cand.get("qid") and cand.get("qid") in refused):
+        return False
+    ours = set()
+    for n in names or []:
+        ours |= _name_words(n)
+    if _name_words(cand.get("title")) & ours:
+        return True
+    if other_subject(cand.get("title"), names, cand.get("categories") or []):
+        return False
+    kinds, said = _kinds_of(cand.get("qid"))
+    return not other_subject(cand.get("title"), names, (), kinds, said)
+
 
 TEMPO_FIGURE = re.compile(r"(?<!\d)(\d{2,3})(?!\d)")
 TEMPO_WORD = re.compile(r"per minute|bpm|b\.p\.m|tempo|mpm|m\.p\.m|beats|bars|metronom|minut|мин|拍|分钟", re.I)
@@ -592,7 +736,7 @@ def research_one(d, llm, sb=None):
             return prev
         jsave(out_path, rec)
         return rec
-    prev_gaps = list(((prev.get("profile") or {}).get("gaps") or [])[:8]) + [("class is missing: " + m) for m in ((prev.get("class_checklist") or {}).get("missing") or [])[:8]]
+    prev_gaps = list(((prev.get("profile") or {}).get("gaps") or [])[:8]) + [("class is missing: " + m) for m in ((prev.get("class_checklist") or {}).get("missing") or []) if m in CHECKLIST][:8]
     active_gaps = (((load_state("activation_gaps.json", {}) or {}).get("profiles") or {}).get("atlas:" + slug) or {}).get("gaps") or {}
     new_questions = [g for g in active_gaps.get("research", []) if g.startswith("Investigate:")]
     known_needs = [g for g in active_gaps.get("research", []) if not g.startswith("Investigate:")]
@@ -657,7 +801,9 @@ def research_one(d, llm, sb=None):
     return rec
 
 CHECKLIST = ("footwork_with_counts", "posture", "arms_and_hands", "formation", "tempo_or_meter", "instruments", "sound_description",
-             "signature_moves", "lesson_ladder", "story_beats", "hooks", "costume", "occasions", "notable_figures", "recordings", "images", "connections", "footage")
+             "signature_moves", "story_beats", "hooks", "costume", "occasions", "notable_figures", "recordings", "images", "connections", "footage")
+# 26 December 2026 (J62): "lesson_ladder" was an item of this list. No source teaches a ladder of lessons: the item asked the
+# writer for one at every deepening pass ("class is missing: lesson_ladder") and counted a composition as something the class has.
 
 def has_count_sequence(text):
     """A conservative structural check, not proof of pedagogical correctness.
@@ -682,7 +828,7 @@ def class_checklist(comp, rec_images=(), albums=(), footage=()):
         "posture": _said(mv.get("posture")), "arms_and_hands": _said(mv.get("arms_and_hands")), "formation": _said(mv.get("formation_and_space")),
         "tempo_or_meter": (not _said_not(mp.get("tempo_bpm"))) or (not _said_not(mp.get("meter"))),
         "instruments": bool(mp.get("instruments")), "sound_description": _said(mp.get("sound_description")),
-        "signature_moves": bool(mv.get("signature_moves")), "lesson_ladder": len(eb.get("lesson_ladder") or []) >= 3,
+        "signature_moves": bool(mv.get("signature_moves")),
         "story_beats": len(eb.get("beats") or []) >= 5, "hooks": _said(comp.get("insight")) and _said(eb.get("title_hook")),
         "costume": _said(secs.get("costume_and_setting")), "occasions": _said(secs.get("occasions_and_meaning")),
         "notable_figures": _said(secs.get("notable_figures")), "recordings": bool(albums),
@@ -705,7 +851,7 @@ def movie_ready(comp):
     mp, mv, eb = comp.get("music_profile") or {}, comp.get("movement_profile") or {}, comp.get("episode_brief") or {}
     music = _said(mp.get("sound_description")) and (bool(mp.get("instruments")) or _said(mp.get("rhythm_pattern")))
     move = _said(mv.get("footwork")) and (_said(mv.get("posture")) or _said(mv.get("arms_and_hands")) or bool(mv.get("signature_moves")))
-    story = len(eb.get("beats") or []) >= 5 and len(eb.get("lesson_ladder") or []) >= 2
+    story = len(eb.get("beats") or []) >= 5          # the writer's ladder of lessons is no part of it (26 December 2026, J62)
     return bool(music and move and story)
 
 def pick_enrichment_targets(catalog, n):
@@ -889,6 +1035,18 @@ def run(budget_new=20, budget_enrich=20, only=None):
         if spare:
             rep.inc("places_given_to_listed_dances", spare)
         targets += [("enrich", d) for d in pick_enrichment_targets(catalog, budget_enrich + spare)]
+        # a profile written from a page about something else is written again first, with that page refused (J63)
+        wrong = load_state("wrong_pages.json", {}) or {}
+        if wrong and budget_enrich > 0:
+            by_slug = {d["slug"]: d for d in catalog if isinstance(d, dict) and d.get("slug")}
+            redo = [dict(by_slug.get(s) or {"slug": s, "name": (w.get("name") or s.replace("-", " "))})
+                    for s, w in sorted(wrong.items(), key=lambda kv: (str((kv[1] or {}).get("found")), kv[0])) if isinstance(w, dict)][:min(10, budget_enrich)]
+            again = {d["slug"] for d in redo}
+            targets = [("enrich", d) for d in redo] + [t for t in targets if t[1].get("slug") not in again]
+            rep.inc("written_again_with_a_page_refused", len(redo))
+    # the pages a profile of a dance was wrongly written from are refused for that dance from then on, whoever researches it
+    refused_pages = load_state("refused_pages.json", {}) or {}
+    targets = [(kind, dict(d, refused_pages=refused_pages[d["slug"]]) if isinstance(d, dict) and refused_pages.get(d.get("slug")) else d) for kind, d in targets]
     rep.note(f"targets: {len(targets)} (llm enabled={llm.enabled})")
     import time
     deadline = time.time() + 60 * int(os.environ.get("RESEARCH_MAX_MINUTES", "180"))
@@ -940,7 +1098,8 @@ def run(budget_new=20, budget_enrich=20, only=None):
         save_state("research_index.json", index)
         save_state("candidates.json", cands)
     if not only:        # the stored profiles are held to their texts too, a few each night; no model is asked (26 December 2026, J59)
-        budget_tempo = int(os.environ.get("TEMPO_CHECK", "60") or 0)
+        # a run that was asked for no research (both budgets at zero) does only this, so it does all of it
+        budget_tempo = int(os.environ.get("TEMPO_CHECK", "500" if (budget_new == 0 and budget_enrich == 0) else "60") or 0)
         if budget_tempo > 0:
             try:
                 tempo_pass(rep, {d["slug"]: d for d in catalog if isinstance(d, dict) and d.get("slug")}, budget_tempo)

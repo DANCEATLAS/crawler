@@ -160,7 +160,7 @@ def make(doc, near=None, music=None, held=None, started=None, films=None, studie
                              "named_by": "the open catalogues, under the style" if by else "the dance's research", "two_sources": bool((r.get("named") or {}).get("two_sources")) if by else None,
                              "links": (r.get("listen") or {}).get("search")})
     n = near or {}
-    seniors = (p.get("adaptations") or {}).get("seniors")
+    seniors = None      # the writer's own seated version is offered to no agent (26 December 2026, J62): no source and no teacher gave it
     hero = c.get("hero_video_youtube_id")
     return {"contract": CONTRACT, "slug": doc.get("slug"), "name": doc.get("name"), "state": doc.get("state"), "note": doc.get("note"),
             "is": {"country": c.get("country"), "region": c.get("region"), "family": c.get("family"), "era": c.get("era"), "tradition": p.get("tradition_status") or c.get("tradition_status")},
@@ -179,8 +179,9 @@ def make(doc, near=None, music=None, held=None, started=None, films=None, studie
             "next": {"entry": n.get("entry"), "near": [{"slug": r["slug"], "name": r["name"], "ready": bool(r.get("ready")), "why": r["why"][:3]} for r in (n.get("near") or [])[:5]]},
             "care": {"taught": True, "where_it_belongs": str((p.get("sections") or {}).get("occasions_and_meaning") or "")[:260],
                      "seated_version": str(seniors.get("seated_version") or "")[:220] or None if isinstance(seniors, dict) else None,
-                     # 13 December 2026: said beside it, so that no agent offers it as knowledge (LEDGER.md, rule 12)
-                     "seated_version_is": "proposed by the writer of the profile from the dance's description; no teacher's lesson and no published source stands behind it; not to be offered as advice"},
+                     # 13 December 2026: what the writer of a profile proposed was carried here with a warning beside it.
+                     # 26 December 2026 (J62): it is carried for no dance. A way to dance seated has to come from a teacher's lesson or a published source.
+                     "seated_version_is": "none is held: no lesson made for seated dancers was looked for yet, and what the writer of a profile proposed by itself is carried for no dance"},
             "held": dict(held or {}, clock_started=started),
             **({"grades": grades} if grades else {}),
             "more": "d/" + str(doc.get("slug")) + ".json"}
