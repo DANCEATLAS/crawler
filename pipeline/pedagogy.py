@@ -644,6 +644,24 @@ def aggregate():
         f.write(render_playbook(out))
     return out
 
+def leave_out(held):
+    """The build has just held dances back: any of them that still has a pattern of its own in the study's file is taken
+    out of it the same night, before the door looks (26 December 2026). The study writes the file again later in the
+    night without them (aggregate). Returns how many were taken out; the file is written only when one was."""
+    pt = jload(PATTERNS, None)
+    if not isinstance(pt, dict) or not isinstance(pt.get("by_slug"), dict):
+        return 0
+    gone = sorted(s for s in pt["by_slug"] if s in held)
+    if not gone:
+        return 0
+    for s in gone:
+        del pt["by_slug"][s]
+    pt["withheld_dances_left_out"] = (pt.get("withheld_dances_left_out") or 0) + len(gone)
+    jsave(PATTERNS, pt)
+    with open(PLAYBOOK, "w", encoding="utf-8") as f:
+        f.write(render_playbook(pt))
+    return len(gone)
+
 # ------------------------------------------------------------------ the playbook
 def render_playbook(pt):
     g = pt.get("global") or {}

@@ -641,6 +641,9 @@ def run(root=".", today=None):
     # the pack of every withheld dance carried a teaching formula, and 44 of them the steps as teachers taught them on film.
     formula_kept = sorted(s for s, e in index.items() if e.get("state") in WITHHELD_STATES
                           and (_load(P("episodes", s + ".json"), {}) or {}).get("teaching_formula"))
+    # and the study's own file: a dance the catalogue holds back has no pattern of its own there (the build takes it out)
+    patterns_kept = sorted(s for s in ((_load(P("pedagogy", "teaching_patterns.json"), {}) or {}).get("by_slug") or {})
+                           if (styles.get(s) or {}).get(restriction.HELD))
     # The night looks at what it has just published (22 December 2026): no dance withheld under one entry and open under
     # another, nothing filed under ritual and sacred left open. Counted on the list itself, whatever the stages before did.
     readings = _load(P("pipeline_state", restriction.STATE), {}) or {}
@@ -698,6 +701,7 @@ def run(root=".", today=None):
                         "taught_and_shown_as_sacred": len(shown_sacred), "read_as_open_and_family_not_shown": sum(1 for s in index if shown_family(styles[s]) is None and styles[s].get("family")),
                         "titles_with_a_contact": kept["contact"], "rows_with_something_from_comments": kept["learners"], "films_with_a_score": kept["scores"],
                         "descriptions_with_an_address": kept["described"], "withheld_with_a_teaching_formula": len(formula_kept),
+                        "withheld_with_a_pattern_of_its_own": len(patterns_kept),
                         **{"state_" + k: v for k, v in states.items()}}}
     if seen["one_dance_two_rulings"] or seen["ritual_and_sacred_not_withheld"]:
         # everything is written; the run is marked failed so that it is seen (run "build" before "door": the build writes the ruling on each entry)
@@ -712,5 +716,8 @@ def run(root=".", today=None):
             f"{kept['described']} descriptions of a film or a picture with an address for mail")
     if formula_kept:
         out["error"] = (out.get("error", "") + " " if out.get("error") else "") + (
-            "the episode pack of a withheld dance carries a teaching formula (run \"pedagogy\" and \"episodes\" before \"door\"): " + json.dumps(formula_kept[:8]))
+            "the episode pack of a withheld dance carries a teaching formula (run \"build\" and \"episodes\" before \"door\"): " + json.dumps(formula_kept[:8]))
+    if patterns_kept:
+        out["error"] = (out.get("error", "") + " " if out.get("error") else "") + (
+            "the study of lessons keeps a pattern of its own for a withheld dance (run \"build\" before \"door\"): " + json.dumps(patterns_kept[:8]))
     return out

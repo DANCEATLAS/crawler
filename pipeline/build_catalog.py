@@ -237,6 +237,11 @@ def run(include_review=False):
             counters["deep_profile_steps_not_shown"] += 1
     for why in restriction.ORDER:
         counters["teaching_held_" + why] = sum(1 for h in held.values() if h.get("why") == why)
+    try:        # a dance held back tonight has no pattern of its own in the study's file when the door looks (26 December 2026, J57)
+        from . import pedagogy
+        counters["patterns_of_withheld_dances_taken_out"] = pedagogy.leave_out(set(held))
+    except Exception as e:
+        warn("patterns of withheld dances", e)
     # Final pass: new and original entries receive the same media treatment.
     for slug, st in styles.items():
         attach_media(slug, st, heroes, hq, tutorials, studied)
