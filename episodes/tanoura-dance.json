@@ -2,7 +2,7 @@
  "slug": "tanoura-dance",
  "name": "Tanoura (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:05Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-27T19:05:13Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "An exacting, warm master folk performer from Cairo who learned the turning art from his father.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Tanoura (dance)",
    "el-tanoura",
@@ -362,43 +359,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
-  "counting": "",
-  "counting_basis": "missing",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
-  "steps_as_taught": []
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "meter",
@@ -416,6 +377,6 @@
  "claims_verified": 10,
  "claims": 10,
  "polished": false,
- "input_fingerprint": "ca7278d2aa764ee82cb02d3cd6a0fc9a668173a99d8254be47a25debc9b4342d",
+ "input_fingerprint": "7c2467de02e00f70f366a6ae577e49f839d9639a39def1a40cc911db0cef48f5",
  "hero_checked": null
 }

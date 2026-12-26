@@ -2,7 +2,7 @@
  "slug": "rigodon",
  "name": "Rigodon",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-25T17:22:12Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A local 'animateur' from the Dauphiné who emphasizes the dance's role in community survival and joy.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Rigodon",
@@ -231,8 +230,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic duple pulse.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A local 'animateur' from the Dauphiné who emphasizes the dance's role in community survival and joy."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -378,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute the pas de rigaudon.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A local 'animateur' from the Dauphiné who emphasizes the dance's role in community survival and joy."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -523,8 +520,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Perform the circular figure.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A local 'animateur' from the Dauphiné who emphasizes the dance's role in community survival and joy."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -771,6 +767,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4",
@@ -817,6 +814,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "1b37439a81ea31f697e08bd12a294d81b76c5025ccfd070d73f610818bafc7dc",
+ "input_fingerprint": "3d67a8fc20c73287900aea3abbc87ce73bf7a253f905b2e3f1c3323871ba0532",
  "hero_checked": "pass"
 }

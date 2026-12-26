@@ -2,7 +2,7 @@
  "slug": "polka",
  "name": "Polka",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-10T01:04:48Z",
  "qc_score": 9.65,
  "status": "complete",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic cultural historian who isn't afraid to break a sweat demonstrating the 'Schnellpolka'.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Polka",
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic chassis step.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic cultural historian who isn't afraid to break a sweat demonstrating the 'Schnellpolka'."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -377,8 +375,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate the hop and rotation.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic cultural historian who isn't afraid to break a sweat demonstrating the 'Schnellpolka'."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -529,8 +526,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Speed and regional styling.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic cultural historian who isn't afraid to break a sweat demonstrating the 'Schnellpolka'."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -833,6 +829,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-and-2 / 3-and-4 / triple-1 / triple-2",
@@ -889,6 +886,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "988bd2c216c5ccf2e006d90457c7d781a21fdbb7b673cba67951df07356a2077",
+ "input_fingerprint": "f5a540c3ae8a100dd51f80fed07d08030562251f30f6a3eeb6b1edbe5dcf025b",
  "hero_checked": "pass"
 }

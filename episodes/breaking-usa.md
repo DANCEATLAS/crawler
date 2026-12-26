@@ -1,11 +1,11 @@
 # Breaking (B-boying) — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An elder 'pioneer' who emphasizes history and 'flavor' over just athletic tricks.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Breaking (B-boying), b-boying, b-girling, breaking, breakdance
 
 ## Episode 1 · Meet Breaking (B-boying) · 9 min
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Traditionally danced to funk, soul, and hip-hop records.
 NARRATION: DJs use two copies of a record to loop the drum 'break.' Iconic tracks include 'Apache' (Incredible Bongo Band) and 'The Mexican' (Babe Ruth).
 NARRATION: Listen for the Drums, Bass guitar, Turntables, Synthesizer.
-NARRATION: The pulse is 4/4 at about 110 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A driving, percussion-heavy sound characterized by extended drum solos (breaks) looped by a DJ. It features funky basslines and often incorporates brass stabs or scratching.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Apache — Incredible Bongo Band; The Mexican — Babe Ruth
 ON SCREEN: Waveform or rhythm-pattern graphic: Heavy syncopated drum breaks with emphasis on the 'one' and the 'backbeat'.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Originally performed on street corners and at block parties, often on cardboard to facilitate spins.
@@ -96,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the Toprock and the Drop.
 NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An elder 'pioneer' who emphasizes history and 'flavor' over just athletic tricks.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,8 +112,9 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Heavy syncopated drum breaks with emphasis on the 'one' and the 'backbeat'..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Toprock (Indian Step or 2-step)
@@ -156,7 +157,7 @@ OPTIONS: Seated or supported option: Perform toprock arm movements and 'burns' w
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -172,7 +173,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: The Foundation of Footwork.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An elder 'pioneer' who emphasizes history and 'flavor' over just athletic tricks.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,8 +188,9 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Heavy syncopated drum breaks with emphasis on the 'one' and the 'backbeat'..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Toprock (Indian Step or 2-step)
@@ -234,7 +235,7 @@ OPTIONS: Seated or supported option: Perform toprock arm movements and 'burns' w
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular (cypher); dancers move from the edge to the center for their set.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -250,7 +251,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Introduction to Power.
 NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An elder 'pioneer' who emphasizes history and 'flavor' over just athletic tricks.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,8 +266,9 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Heavy syncopated drum breaks with emphasis on the 'one' and the 'backbeat'..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: 6-Step (foundational footwork circle)
@@ -309,7 +310,7 @@ OPTIONS: Seated or supported option: Perform toprock arm movements and 'burns' w
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular (cypher); dancers move from the edge to the center for their set.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -322,9 +323,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Breaking (B-boying) (United States). Meter 4/4. Tempo about 110 bpm. Rhythm pattern: Heavy syncopated drum breaks with emphasis on the 'one' and the 'backbeat'.. Instruments: Drums, Bass guitar, Turntables, Synthesizer. Vocal style: Often instrumental; may include MC shouting or rhythmic rapping.. Form: Looped sections (breaks) of funk or soul tracks.. Mood: Energetic, Aggressive, Rhythmic, Competitive. It should sound like this: A driving, percussion-heavy sound characterized by extended drum solos (breaks) looped by a DJ. It features funky basslines and often incorporates brass stabs or scratching. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Breaking (B-boying) (United States). Meter 4/4. Rhythm pattern: Heavy syncopated drum breaks with emphasis on the 'one' and the 'backbeat'.. Instruments: Drums, Bass guitar, Turntables, Synthesizer. Vocal style: Often instrumental; may include MC shouting or rhythmic rapping.. Form: Looped sections (breaks) of funk or soul tracks.. Mood: Energetic, Aggressive, Rhythmic, Competitive. It should sound like this: A driving, percussion-heavy sound characterized by extended drum solos (breaks) looped by a DJ. It features funky basslines and often incorporates brass stabs or scratching. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 77 bpm); lesson_full (chapters: dance it to the music, 240 s, 110 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Apache — Incredible Bongo Band; The Mexican — Babe Ruth
 
@@ -345,7 +346,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
 Cues: kick your leg forward; step down; step over; step back; kick up and around; roll to your shoulders; pull your knees to your chest

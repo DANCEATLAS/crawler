@@ -1,11 +1,11 @@
 # Cat Daddy — episode pack
 
-*Status: draft · built 2026-12-23 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** High-energy street dance instructor rooted in West Coast hip-hop history.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Cat Daddy
 
 ## Episode 1 · Meet Cat Daddy · 9 min
@@ -90,7 +90,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: the first steps of Cat Daddy.
 NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: High-energy street dance instructor rooted in West Coast hip-hop history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -155,7 +154,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Cat Daddy.
 NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: High-energy street dance instructor rooted in West Coast hip-hop history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -222,7 +220,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Cat Daddy.
 NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: High-energy street dance instructor rooted in West Coast hip-hop history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -309,7 +306,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: full
 Cues: just roll it; like you in a wheelchair; roll the wheel

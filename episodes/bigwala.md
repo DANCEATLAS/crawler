@@ -1,11 +1,11 @@
 # Bigwala — episode pack
 
-*Status: withheld-chapters · built 2026-12-25 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Bigwala
 
 ## Episode 1 · Meet Bigwala · 8 min
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music is produced by a set of five monotone side-blown gourd trumpets (*Bigwala*) tuned to a pentatonic scale (F, G, A, C, D).
 NARRATION: The ensemble features *Enhana* (lead/deepest tone in triple or quadruple meter), *Empala*, *Endhasasi*, *Endesi*, and *Endumirizi* (highest tone).
 NARRATION: Listen for the Enhana (gourd trumpet), Empala (gourd trumpet), Endhasasi (gourd trumpet), Endesi (gourd trumpet).
-NARRATION: The pulse is 4/4 or 3/4 at about 103 beats a minute.
+NARRATION: The pulse is 4/4 or 3/4.
 NARRATION: A dense, interlocking texture of five single-note side-blown gourd trumpets playing rapid pentatonic hocket patterns over a heavy, layered five-drum rhythmic foundation, accompanied by call-and-response vocals and high-pitched ululations.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Syncopated interlocking hocket aerophone patterns over a steady deep drum beat.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Bigwala is performed in open palace courtyards (*Lubiri*) or village meeting spaces.
@@ -92,9 +93,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Bigwala (Uganda). Meter 4/4 or 3/4. Tempo about 103 bpm. Rhythm pattern: Syncopated interlocking hocket aerophone patterns over a steady deep drum beat.. Instruments: Enhana (gourd trumpet), Empala (gourd trumpet), Endhasasi (gourd trumpet), Endesi (gourd trumpet), Endumirizi (gourd trumpet), Engoma enene (deep drum), Omuugabe (long drum), Endyanga (short drum). Vocal style: Call-and-response with yodeling and female ululations.. Form: Sequential additive form starting with solo trumpet, adding hocket trumpets, drums, chorus, and processional dancers.. Mood: regal, ceremonial, rhythmic, joyful, communal. It should sound like this: A dense, interlocking texture of five single-note side-blown gourd trumpets playing rapid pentatonic hocket patterns over a heavy, layered five-drum rhythmic foundation, accompanied by call-and-response vocals and high-pitched ululations. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Bigwala (Uganda). Meter 4/4 or 3/4. Rhythm pattern: Syncopated interlocking hocket aerophone patterns over a steady deep drum beat.. Instruments: Enhana (gourd trumpet), Empala (gourd trumpet), Endhasasi (gourd trumpet), Endesi (gourd trumpet), Endumirizi (gourd trumpet), Engoma enene (deep drum), Omuugabe (long drum), Endyanga (short drum). Vocal style: Call-and-response with yodeling and female ululations.. Form: Sequential additive form starting with solo trumpet, adding hocket trumpets, drums, chorus, and processional dancers.. Mood: regal, ceremonial, rhythmic, joyful, communal. It should sound like this: A dense, interlocking texture of five single-note side-blown gourd trumpets playing rapid pentatonic hocket patterns over a heavy, layered five-drum rhythmic foundation, accompanied by call-and-response vocals and high-pitched ululations. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 72 bpm); lesson_full (chapters: dance it to the music, 240 s, 103 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 
@@ -113,9 +114,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
+None: the teaching of this dance is withheld.
 
 Sources (5): https://en.wikipedia.org/wiki/Bigwala; https://www.wikidata.org/wiki/Q28154356; https://fr.wikipedia.org/wiki/Bigwala; https://it.wikipedia.org/wiki/Bigwala; https://ich.unesco.org/en/USL/00749

@@ -1,11 +1,11 @@
 # Zydeco (dance) — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed images (3 needed); notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An encouraging instructor focusing on rhythm, weight tracking, and grounded stability.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Zydeco (dance)
 
 ## Episode 1 · Meet Zydeco (dance) · 9 min
@@ -88,7 +88,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the 8-beat weight transfer pattern (slow, quick, quick)..
 NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An encouraging instructor focusing on rhythm, weight tracking, and grounded stability.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,7 +111,7 @@ NARRATION: Step 1: Leader transfers weight onto the left foot for counts 1-2 (sl
 NARRATION: Step 2: Leader shifts weight onto the right foot on count 3 (quick).
 NARRATION: Footwork from the sources: Small sidewise steps, shuffles in place, weight transfers, and fill-in accents such as kicks, toe/heel taps, flicks, brushes, or foot twists.
 NARRATION: Drill: Practice weight shift on counts 1-2 (slow), 3 (quick), 4 (quick) in place.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -160,7 +159,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Incorporate small lateral movements and directional turns..
 NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An encouraging instructor focusing on rhythm, weight tracking, and grounded stability.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,7 +181,7 @@ NEEDS: tempo
 NARRATION: Step 1: Leader shifts weight onto the left foot on count 7 (quick).
 NARRATION: Step 2: Leader shifts weight back onto the right foot on count 8 (quick).
 NARRATION: Drill: Execute the 8-beat step while shuffling slightly sideways.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -230,7 +228,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Apply eat-a-beat accents on counts 2 and 6..
 NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An encouraging instructor focusing on rhythm, weight tracking, and grounded stability.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -253,7 +250,7 @@ NEEDS: tempo
 NARRATION: Step 1: Leader shifts weight onto the left foot on count 7 (quick).
 NARRATION: Step 2: Leader shifts weight back onto the right foot on count 8 (quick).
 NARRATION: Drill: Insert heel/toe taps or brushes on count 2 and count 6.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -319,9 +316,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 65 tutorial(s) of the ballroom-partner family studied · videos studied: 65
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ballroom-partner) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: 1-2-3; side close side; side together side; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; schritt schrg zurck; doppel vorwrts; schritt links
 
 Sources (2): https://en.wikipedia.org/wiki/Zydeco_(dance); https://www.wikidata.org/wiki/Q8075739

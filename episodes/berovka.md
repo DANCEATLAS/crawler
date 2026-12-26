@@ -1,11 +1,11 @@
 # Berovka — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the occasions & meaning section; the costume & setting section; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An exacting, warm Macedonian folklore specialist focused on communal precision and light footwork.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Berovka, Dance from Berovo, Беровка
 
 ## Episode 1 · Meet Berovka · 9 min
@@ -91,7 +91,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master posture and line cohesion in a half-circle..
 NARRATION: Level: Foundations. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An exacting, warm Macedonian folklore specialist focused on communal precision and light footwork.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +114,7 @@ NARRATION: Step 1: Form an open half-circle while holding hands with neighboring
 NARRATION: Step 2: Rise onto the half-feet (balls of the feet) to establish a lifted posture.
 NARRATION: Footwork from the sources: Fast steps danced on the half-feet combined with frequent vertical jumps.
 NARRATION: Drill: Join hands in an open half-circle and practice steady walking on the balls of the feet.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -163,7 +162,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Introduce the fast tempo and vertical springs..
 NARRATION: Level: Rhythm and Elevation. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An exacting, warm Macedonian folklore specialist focused on communal precision and light footwork.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +184,7 @@ NEEDS: tempo
 NARRATION: Step 1: Form an open half-circle while holding hands with neighboring dancers.
 NARRATION: Step 2: Rise onto the half-feet (balls of the feet) to establish a lifted posture.
 NARRATION: Drill: Practice small ankle bounces in place on counts 1 and 2 of 2/4 meter.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -237,7 +235,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Perform the complete sequence with continuous jumps..
 NARRATION: Level: Full Dance Execution. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An exacting, warm Macedonian folklore specialist focused on communal precision and light footwork.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -260,7 +257,7 @@ NEEDS: tempo
 NARRATION: Step 1: Execute rapid travel steps along the curve of the half-circle in 2/4 time.
 NARRATION: Step 2: Incorporate light, springing vertical jumps off the half-feet while maintaining line connection.
 NARRATION: Drill: Execute full-speed steps on the half-feet over repeated 2/4 bars.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -329,9 +326,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Berovka; https://www.wikidata.org/wiki/Q4894655

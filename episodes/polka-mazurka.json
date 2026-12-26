@@ -2,7 +2,7 @@
  "slug": "polka-mazurka",
  "name": "polka-mazurka",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-06T17:53:29Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A dance historian with a focus on 19th-century social etiquette.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "polka-mazurka"
@@ -224,8 +223,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 3/4 timing.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A dance historian with a focus on 19th-century social etiquette."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -274,7 +272,7 @@
       "Drill: Clapping the 1-2-3 beat"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -370,8 +368,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute the six-count step.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A dance historian with a focus on 19th-century social etiquette."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -418,7 +415,7 @@
       "Drill: Glide-draw-hop sequence"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -514,8 +511,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of polka-mazurka.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A dance historian with a focus on 19th-century social etiquette."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -562,7 +558,7 @@
       "Step 2: Repeat sequence with opposite foot for counts five and six"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -750,40 +746,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "65 tutorial(s) of the ballroom-partner family studied",
-  "videos_studied": 65,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (ballroom-partner) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2-3, 2-2-3 (three counts a bar)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full",
-   "repetitions per step: about 3"
-  ],
-  "cues": [
-   "1-2-3",
-   "side close side",
-   "side together side",
-   "1 2 3",
-   "side",
-   "slow slow quick quick",
-   "triple step",
-   "man starts with right foot forward",
-   "lady starts with left foot back",
-   "schritt schrg zurck",
-   "doppel vorwrts",
-   "schritt links"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "recap",
-   "music_practice"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -806,6 +773,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "7d06068564ade59401d3f4b4cb3cee38b750806777c064bca0b5495cba97a6cf",
+ "input_fingerprint": "c98e265dee510b8d0774a453b2086afb867d58c63b24b36d30d6ad3dffc0537c",
  "hero_checked": "pass"
 }

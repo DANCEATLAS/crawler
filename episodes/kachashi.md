@@ -1,11 +1,11 @@
 # kachāshī — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic Okinawan elder who emphasizes 'feeling the mix' over rigid technique.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** kachāshī, katcharsee, Kachashi
 
 ## Episode 1 · Meet kachāshī · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the rhythmic bounce.
 NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Okinawan elder who emphasizes 'feeling the mix' over rigid technique.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: The Elliptical Hand Path.
 NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Okinawan elder who emphasizes 'feeling the mix' over rigid technique.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -243,7 +241,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Full Coordination.
 NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Okinawan elder who emphasizes 'feeling the mix' over rigid technique.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -337,10 +334,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4 / 1-2 / right-left
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
 Common mistakes the studied teachers name: letting elbows swim or come too close to the body; men doing fists incorrectly or women using fists instead of flat palms
 
 Sources (3): https://en.wikipedia.org/wiki/Kach%C4%81sh%C4%AB; https://www.wikidata.org/wiki/Q6149547; https://pt.wikipedia.org/wiki/Kachāshī

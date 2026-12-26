@@ -1,11 +1,11 @@
 # Calypso (dance) — episode pack
 
-*Status: withheld-chapters · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** Dynamic Trinidadian cultural historian and master dancer focused on precision, endurance, and cultural respect.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Calypso (dance), limbo, limbo dance, limbo game
 
 ## Episode 1 · Meet Calypso (dance) · 8 min
@@ -116,9 +116,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side; tempo progression: slow
-Cues: spread the legs apart; hands out; bend the back; take it one foot at a time
+None: the teaching of this dance is withheld.
 
 Sources (6): https://en.wikipedia.org/wiki/Limbo_(dance); https://www.wikidata.org/wiki/Q1756379; https://es.wikipedia.org/wiki/Limbo_(juego); https://fr.wikipedia.org/wiki/Limbo_(danse); https://de.wikipedia.org/wiki/Limbo_(Tanz); https://it.wikipedia.org/wiki/Limbo_(ballo)

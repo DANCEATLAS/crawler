@@ -1,11 +1,11 @@
 # Buchaechum (Fan dance) — episode pack
 
-*Status: draft · built 2026-12-24 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An encouraging master of traditional Korean dance who emphasizes precision wrist technique and serene posture.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Buchaechum (Fan dance), Fan dance, Korean fan dance, Buchae chum, Pucaechum
 
 ## Episode 1 · Meet Buchaechum (Fan dance) · 9 min
@@ -39,13 +39,13 @@ NEEDS: how_it_is_danced
 
 ### 5. Listen (70 s) · `music`
 NARRATION: Listen for the Gayageum, Janggu, Haegeum, Daegeum.
-NARRATION: The pulse is 3/4 or 6/8 compound folk meter at about 80 beats a minute.
+NARRATION: The pulse is 3/4 or 6/8 compound folk meter.
 NARRATION: Bright, resonant plucked gayageum zither notes accompanied by the characteristic thud and slap of the janggu drum, framed by soaring transverse flute melodies and the distinct snapping crack of mulberry paper fans opening in unison.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Arirang / Minyo Accompaniment — Traditional Korean Music Ensemble
 ON SCREEN: Waveform or rhythm-pattern graphic: Traditional Korean minyo rhythmic cycles (semachi or gutgeori jangdan) starting moderately slow and building to light, buoyant cadences.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
-NEEDS: music_and_instruments
+NEEDS: music_and_instruments, tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 ON SCREEN: Image gallery: 1 licensed images with attribution
@@ -84,7 +84,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master fan grip, wrist snap, and face-reveal timing.
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An encouraging master of traditional Korean dance who emphasizes precision wrist technique and serene posture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -100,8 +99,9 @@ NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8 com
 NARRATION: Rhythm pattern: Traditional Korean minyo rhythmic cycles (semachi or gutgeori jangdan) starting moderately slow and building to light, buoyant cadences..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 56 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Tippelnde Schritt (light pattering tiptoe step moving smoothly while keeping upper body level)
@@ -139,7 +139,7 @@ OPTIONS: Seated or supported option: Performers remain seated in sturdy chairs, 
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 80 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -154,7 +154,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute floating pattering steps with smooth posture.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An encouraging master of traditional Korean dance who emphasizes precision wrist technique and serene posture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -170,8 +169,9 @@ NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8 com
 NARRATION: Rhythm pattern: Traditional Korean minyo rhythmic cycles (semachi or gutgeori jangdan) starting moderately slow and building to light, buoyant cadences..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 56 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Tippelnde Schritt (light pattering tiptoe step moving smoothly while keeping upper body level)
@@ -211,7 +211,7 @@ OPTIONS: Seated or supported option: Performers remain seated in sturdy chairs, 
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Group line, circle, wave, and floral geometric formations executed collectively in stage space.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 80 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -226,7 +226,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Build dynamic ensemble formations and connected wave motions.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An encouraging master of traditional Korean dance who emphasizes precision wrist technique and serene posture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -242,8 +241,9 @@ NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8 com
 NARRATION: Rhythm pattern: Traditional Korean minyo rhythmic cycles (semachi or gutgeori jangdan) starting moderately slow and building to light, buoyant cadences..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 56 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Fan Unfurling (holding mulberry paper fan closed near face, snapping it open in unison to reveal face)
@@ -282,7 +282,7 @@ OPTIONS: Seated or supported option: Performers remain seated in sturdy chairs, 
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Group line, circle, wave, and floral geometric formations executed collectively in stage space.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 80 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -294,9 +294,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Buchaechum (Fan dance) (South Korea). Meter 3/4 or 6/8 compound folk meter. Tempo about 80 bpm. Rhythm pattern: Traditional Korean minyo rhythmic cycles (semachi or gutgeori jangdan) starting moderately slow and building to light, buoyant cadences.. Instruments: Gayageum, Janggu, Haegeum, Daegeum. Vocal style: Clear, melodious folk minyo vocal styling or pure instrumental accompaniment.. Form: Sectional, beginning with quiet atmospheric introduction that shifts into rhythmic triple-meter melodies.. Mood: elegant, celebratory, buoyant, graceful, festive. It should sound like this: Bright, resonant plucked gayageum zither notes accompanied by the characteristic thud and slap of the janggu drum, framed by soaring transverse flute melodies and the distinct snapping crack of mulberry paper fans opening in unison. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Buchaechum (Fan dance) (South Korea). Meter 3/4 or 6/8 compound folk meter. Rhythm pattern: Traditional Korean minyo rhythmic cycles (semachi or gutgeori jangdan) starting moderately slow and building to light, buoyant cadences.. Instruments: Gayageum, Janggu, Haegeum, Daegeum. Vocal style: Clear, melodious folk minyo vocal styling or pure instrumental accompaniment.. Form: Sectional, beginning with quiet atmospheric introduction that shifts into rhythmic triple-meter melodies.. Mood: elegant, celebratory, buoyant, graceful, festive. It should sound like this: Bright, resonant plucked gayageum zither notes accompanied by the characteristic thud and slap of the janggu drum, framed by soaring transverse flute melodies and the distinct snapping crack of mulberry paper fans opening in unison. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 56 bpm); lesson_full (chapters: dance it to the music, 240 s, 80 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Arirang / Minyo Accompaniment — Traditional Korean Music Ensemble
 
@@ -317,7 +317,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, back; tempo progression: full
 Cues: v

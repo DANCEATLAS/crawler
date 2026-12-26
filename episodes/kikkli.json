@@ -2,7 +2,7 @@
  "slug": "kikkli",
  "name": "Kikkli",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-25T19:29:25Z",
  "qc_score": 9.65,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic cultural guide focusing on partner trust, physical balance, and athletic coordination.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Kikkli",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Establish grip and back-lean balance with a partner..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic cultural guide focusing on partner trust, physical balance, and athletic coordination."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -380,8 +378,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Initiate slow circular wheeling while maintaining counterweight..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic cultural guide focusing on partner trust, physical balance, and athletic coordination."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -530,8 +527,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Achieve high-speed spinning while responding to rhythmic vocal acceleration..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic cultural guide focusing on partner trust, physical balance, and athletic coordination."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -772,6 +768,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "",
@@ -779,11 +776,7 @@
   "demonstration": [
    "views used by most teachers: front"
   ],
-  "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
-  ],
+  "cues": [],
   "common_mistakes": [],
   "segment_order": [
    "intro",
@@ -826,6 +819,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "73e8f3b1e3121fe362ed86b4ad2164ccc9df75d73472d94e61bec8de706baca7",
+ "input_fingerprint": "5e28e1c39d421cadcd680fb0bf5e7fc8db81cc48adab20dee127266772045890",
  "hero_checked": "pass"
 }

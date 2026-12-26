@@ -2,7 +2,7 @@
  "slug": "circassian-dance",
  "name": "Circassian dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-03T12:15:11Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A rigorous, precise master of traditional Adyghe dance emphasizing etiquette, posture, and cultural dignity.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Circassian dance",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master upright posture and basic half-toe gliding steps.",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A rigorous, precise master of traditional Adyghe dance emphasizing etiquette, posture, and cultural dignity."
+      "Level: Beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -382,8 +380,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute partner tracking and introductory arm positioning.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A rigorous, precise master of traditional Adyghe dance emphasizing etiquette, posture, and cultural dignity."
+      "Level: Intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -536,8 +533,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Attempt male toe-balance endurance and rhythmic foot shuffles.",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A rigorous, precise master of traditional Adyghe dance emphasizing etiquette, posture, and cultural dignity."
+      "Level: Advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -822,6 +818,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
@@ -886,6 +883,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b13c61e48538c474128ff9059208031c78439482ded9c7bc96b84e3f5d7bcc62",
+ "input_fingerprint": "b85208e73864c2f7a6c644e4d5726a027722834c0b5c2e20144255aa7052f0c1",
  "hero_checked": "pass"
 }

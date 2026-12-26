@@ -1,11 +1,11 @@
 # Apache — episode pack
 
-*Status: draft · built 2026-12-24 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A professional dancer with a background in stage combat and historical dance.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Apache, La Danse Apache, Bowery Waltz, Apache Turn, Apache Dance
 
 ## Episode 1 · Meet Apache · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic waltz step.
 NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A professional dancer with a background in stage combat and historical dance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +119,7 @@ NARRATION: Step 1: Waltz step sequence
 NARRATION: Step 2: Mock slap/punch sequence
 NARRATION: Footwork from the sources: Waltz-based steps interrupted by lunges and combat footwork
 NARRATION: Drill: Waltz box step
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -168,7 +167,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrate dramatic gestures.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A professional dancer with a background in stage combat and historical dance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +189,7 @@ NEEDS: tempo
 NARRATION: Step 1: Waltz step sequence
 NARRATION: Step 2: Mock slap/punch sequence
 NARRATION: Drill: Mock slap timing
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -242,7 +240,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute controlled lifts.
 NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A professional dancer with a background in stage combat and historical dance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +262,7 @@ NEEDS: tempo
 NARRATION: Step 1: Controlled lift or throw
 NARRATION: Step 2: Struggle and recovery
 NARRATION: Drill: Safe lifting mechanics
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -334,9 +331,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 42 tutorial(s) of the stage-contemporary family studied · videos studied: 42
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (stage-contemporary) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: split your legs; lets start with arms; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; tight core; strong arms; push to the ceiling; rounded back over; up to your knees; stand all the way up
 
 Sources (8): https://en.wikipedia.org/wiki/Apache_(dance); https://www.wikidata.org/wiki/Q3702326; https://es.wikipedia.org/wiki/Apache_(baile); https://fr.wikipedia.org/wiki/Valse_chaloupée; https://it.wikipedia.org/wiki/Danse_Apache; https://archive.org/details/ghostdancerelig01moongoog; https://archive.org/details/landofpocotiempo00lummrich; https://archive.org/details/ERIC_ED128107

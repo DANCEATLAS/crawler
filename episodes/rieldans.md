@@ -1,11 +1,11 @@
 # Rieldans — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic cultural preserver and experienced riel dancer grounded in Karoo traditions.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Rieldans, Riel, Ikhapara
 
 ## Episode 1 · Meet Rieldans · 9 min
@@ -95,7 +95,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master basic rapid footwork and circle positioning.
 NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An energetic cultural preserver and experienced riel dancer grounded in Karoo traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -167,7 +166,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute signature courtship gestures and prop work.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An energetic cultural preserver and experienced riel dancer grounded in Karoo traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -241,7 +239,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Perform narrative occupational moves at full speed.
 NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An energetic cultural preserver and experienced riel dancer grounded in Karoo traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -330,7 +327,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3
 Demonstration: views used by most teachers: front; tempo progression: slow → full
 Cues: kick out and step; have a little bit of bounce; one two three

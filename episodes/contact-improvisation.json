@@ -2,7 +2,7 @@
  "slug": "contact-improvisation",
  "name": "Contact Improvisation",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-22T17:34:09Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Calm, observational, somatic, and deeply grounded in physical mechanics and weight sharing.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Contact Improvisation",
@@ -221,8 +220,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Contact Improvisation.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Calm, observational, somatic, and deeply grounded in physical mechanics and weight sharing."
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -364,8 +362,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Contact Improvisation.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Calm, observational, somatic, and deeply grounded in physical mechanics and weight sharing."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -508,8 +505,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Contact Improvisation.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Calm, observational, somatic, and deeply grounded in physical mechanics and weight sharing."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -769,6 +765,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "4 tutorial(s) of this dance studied",
   "videos_studied": 4,
   "counting": "",
@@ -869,6 +866,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b92572053f2c2b6c7ce4840a7553612c8e20e421014adc164b879867ed76e967",
+ "input_fingerprint": "35f6a8fef6b7c3bc494cf9e9fdec08ba7c5a01381a7b1602c4ad73df9a177730",
  "hero_checked": "pass"
 }

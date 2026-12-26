@@ -2,7 +2,7 @@
  "slug": "batusi",
  "name": "Batusi",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-11-16T19:58:09Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "High-energy, charismatic retro-pop dance historian.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Batusi",
@@ -124,7 +123,7 @@
      "As a novelty go-go style, the Batusi is danced to 1960s rock and roll, surf guitar, pop, or go-go discothèque music.",
      "Its namesake roots tie directly to early-1960s hit singles, notably 'The Wah-Watusi' recorded by The Orlons in 1962 (and later covered by Chubby Checker), as well as Ray Barretto's 1963 Latin jazz hit 'El Watusi'.",
      "Listen for the Electric guitar, Bass guitar, Drums, Brass section.",
-     "The pulse is 4/4 at about 120 beats a minute.",
+     "The pulse is 4/4.",
      "Mid-tempo 1960s pop and go-go music characterized by electric surf guitar, steady drum kits, and lively brass accents."
     ],
     "on_screen": [
@@ -132,7 +131,10 @@
      "Listen later: The Wah-Watusi — The Orlons; El Watusi — Ray Barretto; The Wah-Watusi — The Orlons (1962)",
      "Waveform or rhythm-pattern graphic: Standard 1960s 4/4 go-go pop beat with driving snare drum and steady bassline."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -225,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the eye-swipe finger gesture.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: High-energy, charismatic retro-pop dance historian."
+      "Level: Beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -258,9 +259,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -340,7 +344,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -373,8 +377,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Combine upper body gesture with go-go footwork.",
-      "Level: Intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: High-energy, charismatic retro-pop dance historian."
+      "Level: Intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -406,9 +409,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -489,7 +495,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -522,8 +528,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Batusi.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: High-energy, charismatic retro-pop dance historian."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -555,9 +560,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -634,7 +642,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -660,7 +668,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Standard 1960s 4/4 go-go pop beat with driving snare drum and steady bassline.",
   "instruments": [
@@ -685,7 +693,7 @@
    "El Watusi / Ritmo sabroso — Ray Barretto (1963)",
    "Let’s Go! — The Ventures (1963)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Batusi (United States). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Standard 1960s 4/4 go-go pop beat with driving snare drum and steady bassline.. Instruments: Electric guitar, Bass guitar, Drums, Brass section. Vocal style: Instrumental or pop/rock vocals. Form: Verse-chorus pop/rock structure. Mood: playful, retro, energetic, campy. It should sound like this: Mid-tempo 1960s pop and go-go music characterized by electric surf guitar, steady drum kits, and lively brass accents. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Batusi (United States). Meter 4/4. Rhythm pattern: Standard 1960s 4/4 go-go pop beat with driving snare drum and steady bassline.. Instruments: Electric guitar, Bass guitar, Drums, Brass section. Vocal style: Instrumental or pop/rock vocals. Form: Verse-chorus pop/rock structure. Mood: playful, retro, energetic, campy. It should sound like this: Mid-tempo 1960s pop and go-go music characterized by electric surf guitar, steady drum kits, and lively brass accents. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -701,13 +709,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -757,6 +765,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
@@ -798,6 +807,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -809,6 +819,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "84940db37afd7f8c737894c6faf05a81949b10bb0e572b3323bdd765e2ca4894",
+ "input_fingerprint": "dbd590d0fc525e20f40925952e963cc96b1f39653c34cd75d2b72b348c35db53",
  "hero_checked": "pass"
 }

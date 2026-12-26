@@ -1,11 +1,11 @@
 # Agwara — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A respected Alur elder or cultural leader who emphasizes the connection between hard work (mud-smearing) and royal grace.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Agwara, Rwot, agwara horns
 
 ## Episode 1 · Meet Agwara · 9 min
@@ -94,7 +94,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the waist twist.
 NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respected Alur elder or cultural leader who emphasizes the connection between hard work (mud-smearing) and royal grace.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +116,7 @@ NARRATION: Step 1: Stand in a linear or circular formation with ankle bells atta
 NARRATION: Step 2: Initiate a rhythmic twisting motion of the waist.
 NARRATION: Footwork from the sources: Twisting of the legs, emphasized by the sound of ankle bells.
 NARRATION: Drill: Isolate the waist and practice side-to-side twisting while keeping shoulders still.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -163,7 +162,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Coordinate legs and bells.
 NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respected Alur elder or cultural leader who emphasizes the connection between hard work (mud-smearing) and royal grace.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,7 +182,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain the twisting motion while moving along the circular or linear path.
 NARRATION: Drill: Step in place while maintaining the waist twist.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -230,7 +228,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Formation movement.
 NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respected Alur elder or cultural leader who emphasizes the connection between hard work (mud-smearing) and royal grace.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -252,7 +249,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Step firmly to sound the ankle bells in time with the agwara horns.
 NARRATION: Step 2: Maintain the twisting motion while moving along the circular or linear path.
 NARRATION: Drill: Execute the twist while walking in a slow circle.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -316,9 +313,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Agwara_(dance); https://www.wikidata.org/wiki/Q124485431

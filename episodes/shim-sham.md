@@ -1,11 +1,11 @@
 # Shim Sham — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** Knowledgeable swing dance historian
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Shim Sham, Goofus, Shim Sham Shimmy, Sham
 
 ## Episode 1 · Meet Shim Sham · 9 min
@@ -91,7 +91,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Learn the four basic steps.
 NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: Knowledgeable swing dance historian
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -162,7 +161,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrate the break and rhythm.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: Knowledgeable swing dance historian
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -235,7 +233,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Improvisation and style.
 NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: Knowledgeable swing dance historian
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -325,7 +322,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: back, front, mirror; tempo progression: slow → full; repetitions per step: about 3
 Cues: stomp spank step; stomp spank ball change; step heel step heel step; 5-6-7-8; keep going; and stop; right back left back double right; step touch step touch walk walk walk walk; step return step return step kick across and back; stomp off touch step touch step touch step

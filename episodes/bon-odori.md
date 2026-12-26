@@ -1,11 +1,11 @@
 # Bon Odori — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A local community leader or 'Ondo' master who emphasizes joy and community over technical perfection.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Bon Odori, Bon dance, Obon dance, Nenbutsu odori, Urabon'e
 
 ## Episode 1 · Meet Bon Odori · 9 min
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music is performed by singers and musicians on the yagura.
 NARRATION: Key instruments include the taiko (drum), shamisen (lute), and kachi-kachi (wooden clappers).
 NARRATION: Listen for the Taiko, Shamisen, Fue (flute), Kachi-kachi (clappers).
-NARRATION: The pulse is 2/4 or 4/4 at about 100 beats a minute.
+NARRATION: The pulse is 2/4 or 4/4.
 NARRATION: A driving taiko drum beat provides the pulse, layered with the percussive pluck of the shamisen and high-pitched flute melodies. Singers perform regional folk lyrics, often interrupted by rhythmic shouts from the crowd.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Tokyo Ondo — Various; Tankō Bushi — Various
 ON SCREEN: Waveform or rhythm-pattern graphic: Strong downbeat on the first count, often punctuated by taiko strikes and rhythmic chanting (kakegoe).
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dancers wear yukata (light cotton kimonos) due to the summer heat.
@@ -97,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic rhythmic walk.
 NARRATION: Level: The Pulse. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A local community leader or 'Ondo' master who emphasizes joy and community over technical perfection.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,15 +113,16 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Strong downbeat on the first count, often punctuated by taiko strikes and rhythmic chanting (kakegoe)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step forward with the right foot while clapping hands
 NARRATION: Step 2: Step forward with the left foot while mimicking a digging or rowing motion (regional)
 NARRATION: Footwork from the sources: Rhythmic walking steps in a circle; feet stay close to the ground, often sliding or stepping firmly on the beat.
 NARRATION: Drill: Step-touch in time with the taiko downbeat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -154,7 +155,7 @@ OPTIONS: Seated or supported option: Perform the arm gestures (digging, hauling,
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -170,7 +171,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Learn the mimetic arm gestures.
 NARRATION: Level: The Story. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A local community leader or 'Ondo' master who emphasizes joy and community over technical perfection.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,13 +186,14 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Strong downbeat on the first count, often punctuated by taiko strikes and rhythmic chanting (kakegoe)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Repeat the sequence in unison with the group
 NARRATION: Drill: The 'digging' motion (two counts)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -226,7 +227,7 @@ OPTIONS: Seated or supported option: Perform the arm gestures (digging, hauling,
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Most commonly a large circle (bon-odori-wa) around a central tower (yagura).
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -242,7 +243,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Combine steps and gestures in a continuous loop.
 NARRATION: Level: The Unison. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A local community leader or 'Ondo' master who emphasizes joy and community over technical perfection.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,14 +258,15 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Strong downbeat on the first count, often punctuated by taiko strikes and rhythmic chanting (kakegoe)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step back or continue the circular path
 NARRATION: Step 2: Repeat the sequence in unison with the group
 NARRATION: Drill: Full sequence of Tankō Bushi at half speed
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -299,7 +300,7 @@ OPTIONS: Seated or supported option: Perform the arm gestures (digging, hauling,
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Most commonly a large circle (bon-odori-wa) around a central tower (yagura).
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -312,9 +313,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Bon Odori (Japan). Meter 2/4 or 4/4. Tempo about 100 bpm. Rhythm pattern: Strong downbeat on the first count, often punctuated by taiko strikes and rhythmic chanting (kakegoe).. Instruments: Taiko, Shamisen, Fue (flute), Kachi-kachi (clappers). Vocal style: Min'yō style; robust, nasal, and melodic with call-and-response elements.. Form: Strophic; repeating verses with a consistent rhythmic refrain.. Mood: joyful, rhythmic, communal, festive. It should sound like this: A driving taiko drum beat provides the pulse, layered with the percussive pluck of the shamisen and high-pitched flute melodies. Singers perform regional folk lyrics, often interrupted by rhythmic shouts from the crowd. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Bon Odori (Japan). Meter 2/4 or 4/4. Rhythm pattern: Strong downbeat on the first count, often punctuated by taiko strikes and rhythmic chanting (kakegoe).. Instruments: Taiko, Shamisen, Fue (flute), Kachi-kachi (clappers). Vocal style: Min'yō style; robust, nasal, and melodic with call-and-response elements.. Form: Strophic; repeating verses with a consistent rhythmic refrain.. Mood: joyful, rhythmic, communal, festive. It should sound like this: A driving taiko drum beat provides the pulse, layered with the percussive pluck of the shamisen and high-pitched flute melodies. Singers perform regional folk lyrics, often interrupted by rhythmic shouts from the crowd. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 70 bpm); lesson_full (chapters: dance it to the music, 240 s, 100 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Tokyo Ondo — Various; Tankō Bushi — Various
 
@@ -335,9 +336,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (6): https://en.wikipedia.org/wiki/Obon; https://www.wikidata.org/wiki/Q1154888; https://es.wikipedia.org/wiki/O-bon; https://fr.wikipedia.org/wiki/O_bon; https://de.wikipedia.org/wiki/Obon; https://it.wikipedia.org/wiki/Bon_Festival

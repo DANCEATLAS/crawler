@@ -2,7 +2,7 @@
  "slug": "pandanggo",
  "name": "Pandanggo",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-17T17:12:46Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "A seasoned community elder from Mindoro who emphasizes both the joy of the rhythm and the discipline of the flame.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Pandanggo",
    "pandanggo sa ilaw",
@@ -332,81 +329,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
-  "counting": "1-and-2-and-3-and-4-and-5-and-6-and-7-and-8",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front, back",
-   "tempo progression: slow → full",
-   "repetitions per step: about 8"
-  ],
-  "cues": [
-   "good job",
-   "right and left",
-   "make a circle",
-   "1-2-3-4-5-6-7-8",
-   "1-2-3-4-5-6-7-8 and turn",
-   "1-2-3-4-5-6-7-8 and spin"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "full_demo",
-   "slow_practice",
-   "breakdown",
-   "music_practice",
-   "recap"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Basic Footwork",
-    "counts": "1 to 8",
-    "description": "Stepping alternating right and left feet"
-   },
-   {
-    "name": "Arm Movement",
-    "counts": "1 to 8",
-    "description": "Circular motion of arms from chest outward"
-   },
-   {
-    "name": "Waltz",
-    "counts": "1-8",
-    "description": "A basic waltz step moving front, side, and back."
-   },
-   {
-    "name": "Waltz with hand sway",
-    "counts": "1-3",
-    "description": "Waltz step combined with a swaying hand motion."
-   },
-   {
-    "name": "Cross step with spin",
-    "counts": "1-8",
-    "description": "Eight cross steps followed by two waltz steps with a spin."
-   },
-   {
-    "name": "Point turning wrist",
-    "counts": "1-4",
-    "description": "A step involving pointing and turning the wrist while holding a candle."
-   },
-   {
-    "name": "Sliding and turning wrist",
-    "counts": "1-4",
-    "description": "A step involving sliding and turning the wrist while holding a candle."
-   },
-   {
-    "name": "Kneel and turn candle",
-    "counts": "1-2",
-    "description": "A kneeling step with a turning motion while holding a candle."
-   },
-   {
-    "name": "Waltz with turn",
-    "counts": "1-4",
-    "description": "A waltz step with a turn and sway."
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
@@ -421,6 +344,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "5a17fca106e1f34e164ea7b17d4f96bf4cc3a458d108e6056088940a1a0ee084",
+ "input_fingerprint": "bae4312232e5e0b36445f410a7c2b798461596f39cbb6a5952556e74220cc045",
  "hero_checked": "pass"
 }

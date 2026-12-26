@@ -2,7 +2,7 @@
  "slug": "zamba",
  "name": "Zamba",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:05Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-24T18:10:33Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An experienced Argentine folk dancer with a focus on traditional elegance.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Zamba",
@@ -223,8 +222,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic walking step..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced Argentine folk dancer with a focus on traditional elegance."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -272,7 +270,7 @@
       "Drill: Practice simple lateral displacement."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -367,8 +365,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Learn the vuelta entera..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced Argentine folk dancer with a focus on traditional elegance."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -415,7 +412,7 @@
       "Drill: Practice circular pathing."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -513,8 +510,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Zamba.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced Argentine folk dancer with a focus on traditional elegance."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -560,7 +556,7 @@
       "Step 2: Pointed step: three movements within half a bar."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -777,40 +773,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2-3, 2-2-3 (three counts a bar)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -830,6 +797,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c526ed3b9b8e6f71cf3c696d2fe84295e724200883dd856dd069029ccd588e20",
+ "input_fingerprint": "76f5ee166efbb9b8d892bcaa0b30c1e009120175b76f665da16fc9e433418412",
  "hero_checked": "pass"
 }

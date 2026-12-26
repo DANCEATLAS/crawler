@@ -1,11 +1,11 @@
 # Legong — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A master Balinese dancer and conservatory instructor with lifelong lineage training in classical court repertoire.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Legong, Legong Kraton, Legong Keraton, Tari Legong
 
 ## Episode 1 · Meet Legong · 9 min
@@ -99,7 +99,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master basic posture and hand positioning.
 NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A master Balinese dancer and conservatory instructor with lifelong lineage training in classical court repertoire.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +121,7 @@ NARRATION: Step 1: Condong solo opening entrance
 NARRATION: Step 2: Presentation of fans by the condong to the legong dancers
 NARRATION: Footwork from the sources: Complicated footwork closely tied to the percussive structure of the accompanying gamelan.
 NARRATION: Drill: Low stance holding with engaged core
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Coordinate footwork with percussive gamelan cues.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A master Balinese dancer and conservatory instructor with lifelong lineage training in classical court repertoire.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +188,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Avian character portrayal movements by the condong
 NARRATION: Drill: Complicated footwork steps aligned to slow beats
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -238,7 +236,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Perform narrative pantomime and character excerpts.
 NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A master Balinese dancer and conservatory instructor with lifelong lineage training in classical court repertoire.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -260,7 +257,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Expressive pantomime sequences with hand fan manipulation
 NARRATION: Step 2: Avian character portrayal movements by the condong
 NARRATION: Drill: Condong introductory solo movement sequence
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -326,9 +323,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ritual-sacred) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
 
 Sources (7): https://en.wikipedia.org/wiki/Legong; https://www.wikidata.org/wiki/Q1209720; https://es.wikipedia.org/wiki/Legong; https://fr.wikipedia.org/wiki/Legong; https://de.wikipedia.org/wiki/Legong_(Tanz); https://it.wikipedia.org/wiki/Legong; https://archive.org/details/20131117program

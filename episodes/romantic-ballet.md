@@ -1,11 +1,11 @@
 # Romantic ballet — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** Dance historian or classical ballet master
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Romantic ballet
 
 ## Episode 1 · Meet Romantic ballet · 9 min
@@ -92,7 +92,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Understand the Romantic posture.
 NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: Dance historian or classical ballet master
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -159,7 +158,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Romantic ballet.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: Dance historian or classical ballet master
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -226,7 +224,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Romantic ballet.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: Dance historian or classical ballet master
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -312,7 +309,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
 Cues: add the legs; use your back; reach to the wall

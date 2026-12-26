@@ -1,11 +1,11 @@
 # Scottish sword dances — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A certified Highland dance judge
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Scottish sword dances, Gille Chaluim, Ghillie Callum, The Swords
 
 ## Episode 1 · Meet Scottish sword dances · 9 min
@@ -92,7 +92,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic Pas de Basque.
 NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A certified Highland dance judge
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +113,7 @@ NARRATION: Step 1: Addressing the Swords
 NARRATION: Step 2: Open Pas de Basque
 NARRATION: Footwork from the sources: Steps include Pas de Basque, toe and heel taps, and points within the four quadrants.
 NARRATION: Drill: Foot placement
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -161,7 +160,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Scottish sword dances.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A certified Highland dance judge
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -181,7 +179,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Diagonal Points
 NARRATION: Step 2: Reverse Points
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -226,7 +224,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Scottish sword dances.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A certified Highland dance judge
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -246,7 +243,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Diagonal Points
 NARRATION: Step 2: Reverse Points
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -311,9 +308,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (3): https://en.wikipedia.org/wiki/Scottish_sword_dances; https://www.wikidata.org/wiki/Q117663; https://de.wikipedia.org/wiki/Gillie_Callum

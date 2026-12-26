@@ -1,11 +1,11 @@
 # Hula ʻauana — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; signature moves; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A kumu hula who emphasizes the connection between the lyrics and the movement.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Hula ʻauana, Modern hula, Hula dance
 
 ## Episode 1 · Meet Hula ʻauana · 8 min
@@ -120,9 +120,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3-4
-Demonstration: views used by most teachers: front, side; tempo progression: full
-Cues: makaukau; hoomakaukau; right left right left; kholo one two three four; four more; one more time; turn right; turn left; turn front
+None: the teaching of this dance is withheld.
 
 Sources (6): https://en.wikipedia.org/wiki/Hula; https://www.wikidata.org/wiki/Q866636; https://es.wikipedia.org/wiki/Hula_(danza); https://fr.wikipedia.org/wiki/Hula; https://pt.wikipedia.org/wiki/Hula; https://de.wikipedia.org/wiki/Hula_(Tanz)

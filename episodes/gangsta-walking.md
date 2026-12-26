@@ -1,11 +1,11 @@
 # Gangsta Walking — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced Memphis street dancer who grounds every step in club history, emphasizing musicality, weight distribution, and control.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Gangsta Walking, G-Walk, Memphis Jookin, Buckin', Tickin'
 
 ## Episode 1 · Meet Gangsta Walking · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the rhythmic march, heavy stepping, and pacman patterns on beat..
 NARRATION: Level: Level 1: Foundation. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An experienced Memphis street dancer who grounds every step in club history, emphasizing musicality, weight distribution, and control.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +121,7 @@ NARRATION: Step 1: Stepping: fundamental rhythmic weight transfers into the floo
 NARRATION: Step 2: Pacman: directional pivoting footwork maneuver
 NARRATION: Footwork from the sources: Quick jerking steps, stomps, pacmans, two-steps, low and elevated slides, glides, and spins or walks executed on the tips of the toes.
 NARRATION: Drill: Execute basic down-beat heavy stepping in place
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrate the buck jump and synchronized arm throws into circular travel..
 NARRATION: Level: Level 2: Elevation & Bounce. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An experienced Memphis street dancer who grounds every step in club history, emphasizing musicality, weight distribution, and control.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +192,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Toe stand: elevating and walking or spinning directly on the tips of the toes
 NARRATION: Drill: Practice controlled buck hops with upward arm swings
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -244,7 +242,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute smooth sliding, Icin' dual-foot mechanics, and controlled toe-stands..
 NARRATION: Level: Level 3: Jookin' & Glides. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An experienced Memphis street dancer who grounds every step in club history, emphasizing musicality, weight distribution, and control.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +265,7 @@ NEEDS: tempo
 NARRATION: Step 1: Two-step transition: intermediate connecting step used before initiating spins or toe-stands
 NARRATION: Step 2: Toe stand: elevating and walking or spinning directly on the tips of the toes
 NARRATION: Drill: Drill one-foot slide paired with opposite-foot glide
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -339,9 +336,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 214 tutorial(s) of the street-urban family studied · videos studied: 214
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (street-urban) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; let's go; cross; 5-6-7-8; bend your knees; 5 6 7 8; lean back; hit; 1 2 3 4; slow down; stop; shoulders back
 
 Sources (2): https://en.wikipedia.org/wiki/Gangsta_Walking; https://www.wikidata.org/wiki/Q5521235

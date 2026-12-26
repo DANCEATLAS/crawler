@@ -2,7 +2,7 @@
  "slug": "dikir-barat",
  "name": "Dikir barat",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-16T20:28:04Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A charismatic former 'tukang karut' who emphasizes wit, timing, and group unity.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Dikir barat",
@@ -234,8 +233,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic seated rhythm.",
-      "Level: The Pulse. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic former 'tukang karut' who emphasizes wit, timing, and group unity."
+      "Level: The Pulse. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -387,8 +385,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Learn responsorial singing.",
-      "Level: The Echo. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic former 'tukang karut' who emphasizes wit, timing, and group unity."
+      "Level: The Echo. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -538,8 +535,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Understand the competitive structure.",
-      "Level: The Duel. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic former 'tukang karut' who emphasizes wit, timing, and group unity."
+      "Level: The Duel. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -786,6 +782,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4",
@@ -837,6 +834,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "a3b5b62ce0b046f639546bb1225980a9a5827427f28664a7bad377b739b508fb",
+ "input_fingerprint": "f3519e03c8e89156a8e9334e49bb832f91a3cd6a5d5c6f06652ee98fc47b8823",
  "hero_checked": "pass"
 }

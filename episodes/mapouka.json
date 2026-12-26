@@ -2,7 +2,7 @@
  "slug": "mapouka",
  "name": "Mapouka",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-15T07:06:43Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Mapouka",
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Mapouka.",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -368,8 +366,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Mapouka.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -510,8 +507,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Mapouka.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -729,6 +725,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4 / devant-derrière",
@@ -787,6 +784,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "fb90921a5fe9e107bf158cebe89217175a0b96dd2bc73c8c22fc731237c8538a",
+ "input_fingerprint": "367f703994505747cb32ea70994d18d50be511071670d412b239b2dda38b4123",
  "hero_checked": null
 }

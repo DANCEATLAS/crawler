@@ -2,7 +2,7 @@
  "slug": "hit-dem-folks",
  "name": "Hit Dem Folks",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-03T12:08:53Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic urban street dance educator rooted in Atlanta hip-hop culture.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Hit Dem Folks"
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic arm cross and U-shape sequence.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic urban street dance educator rooted in Atlanta hip-hop culture."
+      "Level: Beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -378,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Add the signature hit and leg lift on the beat.",
-      "Level: Intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic urban street dance educator rooted in Atlanta hip-hop culture."
+      "Level: Intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -530,8 +527,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Improvise within a group dance circle format.",
-      "Level: Advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic urban street dance educator rooted in Atlanta hip-hop culture."
+      "Level: Advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -761,6 +757,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "4 tutorial(s) of this dance studied",
   "videos_studied": 4,
   "counting": "1-2-3-4-5-6-7-8",
@@ -861,6 +858,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "af3285893e7641961065797b75d2453499e90e1183deae8c59e2008d8ae9fd85",
+ "input_fingerprint": "e1290b35f24448fa43915d6a3a6ad10e69d351d81c2b3c6ab94d183c78d97c1f",
  "hero_checked": "pass"
 }

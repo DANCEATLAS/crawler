@@ -1,11 +1,11 @@
 # Drametse Ngacham — episode pack
 
-*Status: withheld-chapters · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Drametse Ngacham, Mask dance of the drums from Drametse, Nga Cham, Drametse Nga Cham
 
 ## Episode 1 · Meet Drametse Ngacham · 8 min
@@ -107,9 +107,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
+None: the teaching of this dance is withheld.
 
 Sources (6): https://en.wikipedia.org/wiki/Drametse_Ngacham; https://www.wikidata.org/wiki/Q2177108; https://es.wikipedia.org/wiki/Drametse_Ngacham; https://fr.wikipedia.org/wiki/Drametse_Ngacham; https://pt.wikipedia.org/wiki/Drametse_Ngacham; https://de.wikipedia.org/wiki/Drametse_Ngacham

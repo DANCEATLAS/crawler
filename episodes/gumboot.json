@@ -2,7 +2,7 @@
  "slug": "gumboot",
  "name": "Gumboot",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-13T01:52:22Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "High-energy, grounded, and culturally respectful, emphasizing precise rhythmic execution and historical context.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Gumboot",
@@ -229,8 +228,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master basic grounded stamps and single boot slaps..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: High-energy, grounded, and culturally respectful, emphasizing precise rhythmic execution and historical context."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -377,8 +375,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute syncopated polyrhythms using double boot slaps..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: High-energy, grounded, and culturally respectful, emphasizing precise rhythmic execution and historical context."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -526,8 +523,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Perform full speed group choreographies with vocal lead calls..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: High-energy, grounded, and culturally respectful, emphasizing precise rhythmic execution and historical context."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -773,6 +769,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "5-6-7-8",
@@ -837,6 +834,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "3e2f56478c979fd43fe9831f0bceeae3e000405fef9634ef63267d0e09a6df26",
+ "input_fingerprint": "7b8e64a2e5010279909f73da6085877a1be6f29550b41422fe9dfc35001c9eda",
  "hero_checked": null
 }

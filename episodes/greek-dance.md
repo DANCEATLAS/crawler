@@ -1,11 +1,11 @@
 # Greek dance — episode pack
 
-*Status: draft · built 2026-12-23 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; signature moves; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A knowledgeable folklorist specializing in regional Greek dance traditions.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Greek dance, Greek dances, dance in Greece
 
 ## Episode 1 · Meet Greek dance · 9 min
@@ -90,7 +90,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: the first steps of Greek dance.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A knowledgeable folklorist specializing in regional Greek dance traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -153,7 +152,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Greek dance.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A knowledgeable folklorist specializing in regional Greek dance traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -216,7 +214,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Greek dance.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A knowledgeable folklorist specializing in regional Greek dance traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -297,7 +294,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4 / 5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
 Cues: sit and stretch; step and leg lift; grapevine and leg lift; step step tap behind; stomp and draw a circle

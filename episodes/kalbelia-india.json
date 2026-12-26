@@ -2,7 +2,7 @@
  "slug": "kalbelia-india",
  "name": "Kalbelia",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-16T20:39:36Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A charismatic female elder from the Kalbelia community, proud and physically agile.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Kalbelia",
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Mastering the fluid arm undulations..",
-      "Level: The Serpent's Breath. Difficulty of the dance overall: advanced.",
-      "Your instructor: A charismatic female elder from the Kalbelia community, proud and physically agile."
+      "Level: The Serpent's Breath. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -375,8 +373,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Establishing the rhythmic footwork..",
-      "Level: The Desert Pulse. Difficulty of the dance overall: advanced.",
-      "Your instructor: A charismatic female elder from the Kalbelia community, proud and physically agile."
+      "Level: The Desert Pulse. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -523,8 +520,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Executing the signature spin..",
-      "Level: The Great Whirl. Difficulty of the dance overall: advanced.",
-      "Your instructor: A charismatic female elder from the Kalbelia community, proud and physically agile."
+      "Level: The Great Whirl. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -835,6 +831,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "1-2-3-4-5-6-7-8",
@@ -929,6 +926,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "7a23aa0a1f413775fb1a8801704b559b66e5c66bd67b5d7e67b06f0ccf54445a",
+ "input_fingerprint": "9e4438a71318c774b845540250d358638d89788e303bccbbd281cdc092429c42",
  "hero_checked": "pass"
 }

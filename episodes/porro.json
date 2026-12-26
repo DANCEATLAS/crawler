@@ -2,7 +2,7 @@
  "slug": "porro",
  "name": "Porro",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-08T22:22:28Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A seasoned 'maestro' from a Medellín dance school, blending technical ballroom precision with the warmth of Caribbean folklore.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Porro",
@@ -231,8 +230,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 2/2 compás partido.",
-      "Level: The Pulse. Difficulty of the dance overall: beginner.",
-      "Your instructor: A seasoned 'maestro' from a Medellín dance school, blending technical ballroom precision with the warmth of Caribbean folklore."
+      "Level: The Pulse. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -379,8 +377,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Basic couple travel.",
-      "Level: The Circle. Difficulty of the dance overall: beginner.",
-      "Your instructor: A seasoned 'maestro' from a Medellín dance school, blending technical ballroom precision with the warmth of Caribbean folklore."
+      "Level: The Circle. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -526,8 +523,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Introduction to turns.",
-      "Level: The Flair. Difficulty of the dance overall: beginner.",
-      "Your instructor: A seasoned 'maestro' from a Medellín dance school, blending technical ballroom precision with the warmth of Caribbean folklore."
+      "Level: The Flair. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -778,6 +774,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2",
@@ -868,6 +865,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b36aae92f58a796a5968d6d6bf6bbeb0f5bef2f12d1a415607d8ba8a4e3d4024",
+ "input_fingerprint": "b21900898f6e4f345ce211106d6f49c2be9537c61312139ab77e88a091a15619",
  "hero_checked": "pass"
 }

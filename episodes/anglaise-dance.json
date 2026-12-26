@@ -2,7 +2,7 @@
  "slug": "anglaise-dance",
  "name": "Anglaise (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-02T03:27:03Z",
  "qc_score": 9.7,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "An authoritative historical dance master emphasizing clarity of path, poise, and absolute rhythmic precision.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Anglaise (dance)",
    "anglois",
@@ -126,7 +123,7 @@
      "Music for the anglaise was strongly accented, specifically on the first beat of each measure.",
      "Compositions were set in duple or triple meter, using either simple or compound meter.",
      "Listen for the Harpsichord, Violin, Basso continuo, Strings.",
-     "The pulse is 2/4, 3/4, 6/8 at about 125 beats a minute.",
+     "The pulse is 2/4, 3/4, 6/8.",
      "Bright, strongly accented instrumental Baroque and Classical music marked by emphatic first beats, driving duple or triple rhythms, and clear binary structural phrasing."
     ],
     "on_screen": [
@@ -134,7 +131,10 @@
      "Listen later: Suite No. 3 in B minor, BWV 814: IV. Anglaise — Johann Sebastian Bach; Ouverture in F-sharp minor for strings and basso continuo: III. Anglaise — Georg Philipp Telemann; French Suites, BWV 812-817 — Johann Sebastian Bach, Andrew Arthur (2026)",
      "Waveform or rhythm-pattern graphic: Strong accent on the first beat of each measure in simple or compound meter"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -215,7 +215,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 125,
+  "tempo_bpm": null,
   "meter": "2/4, 3/4, 6/8",
   "rhythm_pattern": "Strong accent on the first beat of each measure in simple or compound meter",
   "instruments": [
@@ -238,7 +238,7 @@
    "Ouverture in F-sharp minor for strings and basso continuo: III. Anglaise — Georg Philipp Telemann",
    "French Suites, BWV 812-817 — Johann Sebastian Bach, Andrew Arthur (2026)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Anglaise (dance) (France). Meter 2/4, 3/4, 6/8. Tempo about 125 bpm. Rhythm pattern: Strong accent on the first beat of each measure in simple or compound meter. Instruments: Harpsichord, Violin, Basso continuo, Strings. Vocal style: Instrumental dance form (occasional adaptation of English ballad melodies). Form: Binary or suite movement form, often with metric shifts in regional variants. Mood: Lively, Accented, Spirited, Social. It should sound like this: Bright, strongly accented instrumental Baroque and Classical music marked by emphatic first beats, driving duple or triple rhythms, and clear binary structural phrasing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Anglaise (dance) (France). Meter 2/4, 3/4, 6/8. Rhythm pattern: Strong accent on the first beat of each measure in simple or compound meter. Instruments: Harpsichord, Violin, Basso continuo, Strings. Vocal style: Instrumental dance form (occasional adaptation of English ballad melodies). Form: Binary or suite movement form, often with metric shifts in regional variants. Mood: Lively, Accented, Spirited, Social. It should sound like this: Bright, strongly accented instrumental Baroque and Classical music marked by emphatic first beats, driving duple or triple rhythms, and clear binary structural phrasing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -254,13 +254,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 87
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 125
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -309,44 +309,9 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
-  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
-  "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
-  "steps_as_taught": []
- },
+ "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -357,6 +322,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "c20abc61e0622dd92868832d8316b82bab192171e3fc0df52789bcc6c138e6cb",
+ "input_fingerprint": "500cd2f13e91628bebb431977c4da7a2a806b66f2c6b74db605b999740d69c54",
  "hero_checked": "pass"
 }

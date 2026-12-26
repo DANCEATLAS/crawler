@@ -1,11 +1,11 @@
 # Toumblak — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A seasoned 'maître-ka' who emphasizes that the dance is 'instinct' and 'resistance.'
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Toumblak, Toumblack, Tumblak, Toumblak chire
 
 ## Episode 1 · Meet Toumblak · 9 min
@@ -100,7 +100,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Find the 2-beat pulse.
 NARRATION: Level: Basics. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned 'maître-ka' who emphasizes that the dance is 'instinct' and 'resistance.'
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -125,7 +124,7 @@ NARRATION: Step 1: Enter the lawonn (circle) and establish eye contact with the 
 NARRATION: Step 2: Initiate a 2-beat rhythmic step to match the boula drums.
 NARRATION: Footwork from the sources: Improvisational steps that dictate the rhythm for the lead drummer.
 NARRATION: Drill: Step-touch on the 1 and 2
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -174,7 +173,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: The Undulation.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned 'maître-ka' who emphasizes that the dance is 'instinct' and 'resistance.'
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -197,7 +195,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Exit the circle to allow the next dancer to enter.
 NARRATION: Drill: Vertical torso waves
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -246,7 +244,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: The Drummer Dialogue.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned 'maître-ka' who emphasizes that the dance is 'instinct' and 'resistance.'
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -270,7 +267,7 @@ NEEDS: tempo
 NARRATION: Step 1: Perform improvisational gestures or footwork 'phrases' for the makè to mimic.
 NARRATION: Step 2: Exit the circle to allow the next dancer to enter.
 NARRATION: Drill: Improvising a 4-count 'phrase' for a partner to clap back
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -339,9 +336,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (4): https://en.wikipedia.org/wiki/Gwo_ka; https://www.wikidata.org/wiki/Q2915789; https://fr.wikipedia.org/wiki/Gwoka; https://es.wikipedia.org/wiki/Gwoka

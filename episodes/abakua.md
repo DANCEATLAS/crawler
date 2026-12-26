@@ -1,11 +1,11 @@
 # Abakuá — episode pack
 
-*Status: withheld-chapters · built 2026-12-23 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the how-it-is-danced section; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Abakuá, Ñañiguismo, Naangos, Abakwa
 
 ## Episode 1 · Meet Abakuá · 8 min
@@ -106,9 +106,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front; tempo progression: full
-Cues: la primera; arriba; y un dos tres cuatro
+None: the teaching of this dance is withheld.
 
 Sources (6): https://en.wikipedia.org/wiki/Abaku%C3%A1; https://www.wikidata.org/wiki/Q305164; https://es.wikipedia.org/wiki/Abakuá; https://fr.wikipedia.org/wiki/Abakuá; https://pt.wikipedia.org/wiki/Abacua; https://de.wikipedia.org/wiki/Abakuá

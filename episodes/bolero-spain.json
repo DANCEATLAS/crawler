@@ -2,7 +2,7 @@
  "slug": "bolero-spain",
  "name": "Bolero (Spanish dance)",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-16T20:47:34Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A professional dancer from the escuela bolera tradition in Seville.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Bolero (Spanish dance)",
@@ -224,8 +223,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Bolero (Spanish dance).",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A professional dancer from the escuela bolera tradition in Seville."
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -265,7 +263,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -363,8 +361,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Bolero (Spanish dance).",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A professional dancer from the escuela bolera tradition in Seville."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -404,7 +401,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -502,8 +499,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Bolero (Spanish dance).",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A professional dancer from the escuela bolera tradition in Seville."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -543,7 +539,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -743,41 +739,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "88 tutorial(s) of the classical-court family studied",
-  "videos_studied": 88,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (classical-court) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2-3, 2-2-3 (three counts a bar)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, side, back",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "2",
-   "shoulders down",
-   "sindhet",
-   "1 2 3 4",
-   "one two",
-   "pull that belly button in",
-   "lift the chest",
-   "breathe inhale up",
-   "soft knees",
-   "5 6 7 8",
-   "phm thp thp",
-   "chui"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "warmup",
-   "breakdown",
-   "full_demo",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -798,6 +764,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "5717d1f11b598596eeb98623eda659dadd74ae67febea5b2e6a92a73d7d0f15e",
+ "input_fingerprint": "c0b3fc5caabc5aa7be6cf6f5782bee703df4413542d20cea45931ce32cfdf711",
  "hero_checked": null
 }

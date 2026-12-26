@@ -1,11 +1,11 @@
 # The Chicken — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.25 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.25 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A high-energy R&B historian who emphasizes the 'groove' over technical perfection.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** The Chicken, Funky Chicken, The Funky Chicken
 
 ## Episode 1 · Meet The Chicken · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the arm flapping rhythm.
 NARRATION: Level: The Basic Wing. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A high-energy R&B historian who emphasizes the 'groove' over technical perfection.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +119,7 @@ NARRATION: Step 1: Stand with feet shoulder-width apart
 NARRATION: Step 2: Flap both arms at the elbows in imitation of wings
 NARRATION: Footwork from the sources: Rhythmic backward kicks of the feet, alternating left and right, often described as 'kicking back their feet'.
 NARRATION: Drill: Isolate elbows and flap in 4/4 time
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Coordinate the backward kicks.
 NARRATION: Level: The Scratch Step. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A high-energy R&B historian who emphasizes the 'groove' over technical perfection.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +189,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate a slight forward lean of the torso
 NARRATION: Drill: Practice alternating backward kicks in place
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -241,7 +239,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Combine all elements with funk styling.
 NARRATION: Level: The Full Funky Chicken. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A high-energy R&B historian who emphasizes the 'groove' over technical perfection.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +261,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Alternate feet while maintaining lateral body movement
 NARRATION: Step 2: Incorporate a slight forward lean of the torso
 NARRATION: Drill: Combine wings and kicks simultaneously
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -334,9 +331,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 214 tutorial(s) of the street-urban family studied · videos studied: 214
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (street-urban) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; let's go; cross; 5-6-7-8; bend your knees; 5 6 7 8; lean back; hit; 1 2 3 4; slow down; stop; shoulders back
 
 Sources (2): https://en.wikipedia.org/wiki/Chicken_(dance); https://www.wikidata.org/wiki/Q7722408

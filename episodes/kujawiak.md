@@ -1,11 +1,11 @@
 # Kujawiak — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A traditional Polish folk dance expert with a focus on regional history.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Kujawiak, kujawiaki, kujaviak, Kuyavian dance, kolebany
 
 ## Episode 1 · Meet Kujawiak · 9 min
@@ -93,7 +93,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic triple-meter walk..
 NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A traditional Polish folk dance expert with a focus on regional history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +116,7 @@ NARRATION: Step 1: Walk gracefully in a triple-meter rhythm on slightly bent kne
 NARRATION: Step 2: Place toes on the floor first before the rest of the foot.
 NARRATION: Footwork from the sources: Small, flat steps; toes placed on the floor first before the rest of the foot.
 NARRATION: Drill: Walking on slightly bent knees.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Triple meter bar out loud, then in pairs of bars · repetitions: 3
@@ -165,7 +164,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kujawiak.
 NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A traditional Polish folk dance expert with a focus on regional history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,7 +185,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Walk gracefully in a triple-meter rhythm on slightly bent knees.
 NARRATION: Step 2: Place toes on the floor first before the rest of the foot.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Triple meter bar out loud, then in pairs of bars · repetitions: 3
@@ -236,7 +234,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kujawiak.
 NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A traditional Polish folk dance expert with a focus on regional history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,7 +255,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Place toes on the floor first before the rest of the foot.
 NARRATION: Step 2: Rotate in a circle with a partner using smooth, flowing turns.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Triple meter bar out loud, then in pairs of bars · repetitions: 3
@@ -326,9 +323,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the Triple meter bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (3): https://en.wikipedia.org/wiki/Kujawiak; https://www.wikidata.org/wiki/Q2360319; https://it.wikipedia.org/wiki/Kujawiak

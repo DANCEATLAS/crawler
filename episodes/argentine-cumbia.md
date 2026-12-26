@@ -1,11 +1,11 @@
 # Argentine cumbia — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A seasoned bailanta regular who knows the history of every regional style.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Argentine cumbia, cumbia argentina, movida tropical, bailanta
 
 ## Episode 1 · Meet Argentine cumbia · 9 min
@@ -43,12 +43,13 @@ NEEDS: how_it_is_danced, signature_moves
 NARRATION: Instrumentation varies by style and era.
 NARRATION: Early groups used accordions, guitars, and flutes.
 NARRATION: Listen for the Synthesizer keyboards, Electronic percussion, Accordion, Electric guitar.
-NARRATION: The pulse is 4/4 at about 90 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A dense mix of electronic synthesizers and traditional tropical percussion, often featuring a bright accordion or a sharp electric guitar lead over a steady, driving cumbia beat.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Corazón Valiente — Gilda; Para los pibes — Damas Gratis; Corazón valiente — Gilda (1995)
 ON SCREEN: Waveform or rhythm-pattern graphic: Constant güiro scrape and electronic percussion with syncopated basslines
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Clothing is a central characteristic; bands often wear matching, specialized costumes or exclusive clothes.
@@ -92,7 +93,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: the first steps of Argentine cumbia.
 NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A seasoned bailanta regular who knows the history of every regional style.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -106,11 +106,12 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Constant güiro scrape and electronic percussion with syncopated basslines.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -139,7 +140,7 @@ NEEDS: what_to_avoid
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -155,7 +156,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Argentine cumbia.
 NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A seasoned bailanta regular who knows the history of every regional style.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -169,11 +169,12 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Constant güiro scrape and electronic percussion with syncopated basslines.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -202,7 +203,7 @@ NEEDS: what_to_avoid
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Large dance halls (bailantas) and social party spaces
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -218,7 +219,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Argentine cumbia.
 NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A seasoned bailanta regular who knows the history of every regional style.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -232,11 +232,12 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Constant güiro scrape and electronic percussion with syncopated basslines.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -265,7 +266,7 @@ NEEDS: what_to_avoid
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Large dance halls (bailantas) and social party spaces
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -278,9 +279,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Argentine cumbia (Argentina). Meter 4/4. Tempo about 90 bpm. Rhythm pattern: Constant güiro scrape and electronic percussion with syncopated basslines. Instruments: Synthesizer keyboards, Electronic percussion, Accordion, Electric guitar, Güiro, Trumpets. Vocal style: Charged with vocal harmonies; ranges from romantic/sensual to aggressive/explicit. Form: Verse-chorus structure often featuring instrumental solos (accordion or keyboard). Mood: romantic, humorous, aggressive, festive, urban. It should sound like this: A dense mix of electronic synthesizers and traditional tropical percussion, often featuring a bright accordion or a sharp electric guitar lead over a steady, driving cumbia beat. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Argentine cumbia (Argentina). Meter 4/4. Rhythm pattern: Constant güiro scrape and electronic percussion with syncopated basslines. Instruments: Synthesizer keyboards, Electronic percussion, Accordion, Electric guitar, Güiro, Trumpets. Vocal style: Charged with vocal harmonies; ranges from romantic/sensual to aggressive/explicit. Form: Verse-chorus structure often featuring instrumental solos (accordion or keyboard). Mood: romantic, humorous, aggressive, festive, urban. It should sound like this: A dense mix of electronic synthesizers and traditional tropical percussion, often featuring a bright accordion or a sharp electric guitar lead over a steady, driving cumbia beat. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 62 bpm); lesson_full (chapters: dance it to the music, 240 s, 90 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Corazón Valiente — Gilda; Para los pibes — Damas Gratis; Corazón valiente — Gilda (1995); Para los pibes — Damas Gratis (2000)
 
@@ -301,9 +302,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (5): https://en.wikipedia.org/wiki/Argentine_cumbia; https://www.wikidata.org/wiki/Q4789437; https://es.wikipedia.org/wiki/Cumbia_argentina; https://fr.wikipedia.org/wiki/Cumbia_argentine; https://pt.wikipedia.org/wiki/Cúmbia_na_Argentina

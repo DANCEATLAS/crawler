@@ -1,11 +1,11 @@
 # Interpretive dance — episode pack
 
-*Status: draft · built 2026-12-24 · judge 8.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 8.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A focused, expressive choreographer who emphasizes 'feeling the movement' over 'hitting the mark'.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Interpretive dance
 
 ## Episode 1 · Meet Interpretive dance · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Finding natural movement.
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused, expressive choreographer who emphasizes 'feeling the movement' over 'hitting the mark'.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +121,7 @@ NARRATION: Step 1: Natural walking or running with fluid posture
 NARRATION: Step 2: Grandiloquent arm extensions to express emotion
 NARRATION: Footwork from the sources: Often barefoot; involves natural steps, runs, and grounded contact with the floor.
 NARRATION: Drill: Walking barefoot with awareness of weight
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrating floor and space.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused, expressive choreographer who emphasizes 'feeling the movement' over 'hitting the mark'.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +192,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Recovery from the floor to a standing position
 NARRATION: Drill: Rolling transitions between floor positions
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
@@ -244,7 +242,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Interpretive dance.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused, expressive choreographer who emphasizes 'feeling the movement' over 'hitting the mark'.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -267,7 +264,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Spontaneous turns and rotations
 NARRATION: Step 2: Recovery from the floor to a standing position
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
@@ -333,9 +330,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 42 tutorial(s) of the stage-contemporary family studied · videos studied: 42
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (stage-contemporary) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the Variable bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: split your legs; lets start with arms; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; tight core; strong arms; push to the ceiling; rounded back over; up to your knees; stand all the way up
 
 Sources (4): https://en.wikipedia.org/wiki/Interpretive_dance; https://www.wikidata.org/wiki/Q17081731; https://it.wikipedia.org/wiki/Danza_interpretativa; https://archive.org/details/ERIC_ED175547

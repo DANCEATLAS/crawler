@@ -1,11 +1,11 @@
 # Highland Fling — episode pack
 
-*Status: draft · built 2026-12-24 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An exacting, supportive Highland dance adjudicator who focuses on upright posture, absolute stillness of spatial position, and crisp musicality.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Highland Fling, The Fling
 
 ## Episode 1 · Meet Highland Fling · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the four-bar hopping rhythm and basic arm opposition.
 NARRATION: Level: Novice. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An exacting, supportive Highland dance adjudicator who focuses on upright posture, absolute stillness of spatial position, and crisp musicality.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the full First Step (Shedding) without drifting off the mark.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An exacting, supportive Highland dance adjudicator who focuses on upright posture, absolute stillness of spatial position, and crisp musicality.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -242,7 +240,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Complete the Shake and Turn with accurate quarter-rotations.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An exacting, supportive Highland dance adjudicator who focuses on upright posture, absolute stillness of spatial position, and crisp musicality.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -335,7 +332,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
 Cues: push that turnout; point in front; point behind; point out to second; hop and bring your foot to the back; hop bring your foot to the front; bring it back with a hop; turn all the way around once; place your toe in third; place it on the heel in the exact same spot

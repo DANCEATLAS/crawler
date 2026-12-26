@@ -2,7 +2,7 @@
  "slug": "skank",
  "name": "Skank",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:43Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-22T17:09:02Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Energetic, rhythm-focused documentary host knowledgeable in sound system culture and subcultural history",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Skank",
@@ -235,8 +234,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the offbeat forward stance and alternating fist punch.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Energetic, rhythm-focused documentary host knowledgeable in sound system culture and subcultural history"
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -386,8 +384,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Combine running-man leg motion with alternating punches.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Energetic, rhythm-focused documentary host knowledgeable in sound system culture and subcultural history"
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -538,8 +535,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute genre variants (Stroll swaying and DnB X-stepping).",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Energetic, rhythm-focused documentary host knowledgeable in sound system culture and subcultural history"
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -786,6 +782,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4-5",
@@ -866,6 +863,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "f999a7047f049ace624b1e8e0ba86864e8bbf8210e964885b11fe49158745ca5",
+ "input_fingerprint": "8ea4e01627b31cf25aa66928e4202ce3a02bf2b6b21902e21efbe1302ab24c0a",
  "hero_checked": "pass"
 }

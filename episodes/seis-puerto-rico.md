@@ -1,11 +1,11 @@
 # Seis — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the costume & setting section; lineage; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A traditional folkloric dance researcher and musician rooted in Puerto Rican Jíbaro culture.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Seis, Seis chorreao, Baile de los seis, Musica jibara seis
 
 ## Episode 1 · Meet Seis · 9 min
@@ -92,7 +92,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Learn the basic line formation and foot-tapping rhythm..
 NARRATION: Level: beginner. 
-NARRATION: Your instructor: A traditional folkloric dance researcher and musician rooted in Puerto Rican Jíbaro culture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +114,7 @@ NARRATION: Step 1: Form separate lines of men and women facing each other down a
 NARRATION: Step 2: Approach and cross the opposing line
 NARRATION: Footwork from the sources: tap out the rhythm with their feet at prescribed intervals
 NARRATION: Drill: Stand in facing lines with a partner group.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -159,7 +158,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Seis.
 NARRATION: Level: intermediate. 
-NARRATION: Your instructor: A traditional folkloric dance researcher and musician rooted in Puerto Rican Jíbaro culture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -180,7 +178,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Form separate lines of men and women facing each other down a hall or open space
 NARRATION: Step 2: Approach and cross the opposing line
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -224,7 +222,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Seis.
 NARRATION: Level: advanced. 
-NARRATION: Your instructor: A traditional folkloric dance researcher and musician rooted in Puerto Rican Jíbaro culture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -245,7 +242,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Approach and cross the opposing line
 NARRATION: Step 2: Tap out the rhythm with feet at prescribed intervals
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -307,9 +304,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ritual-sacred) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
 
 Sources (3): https://en.wikipedia.org/wiki/Seis; https://www.wikidata.org/wiki/Q7446911; https://archive.org/details/acuerdo_034_2019_res_059_2019

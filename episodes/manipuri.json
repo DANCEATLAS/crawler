@@ -2,7 +2,7 @@
  "slug": "manipuri",
  "name": "Manipuri",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-13T01:57:28Z",
  "qc_score": 9.5,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Manipuri",
    "Jagoi",
@@ -418,44 +415,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "88 tutorial(s) of the classical-court family studied",
-  "videos_studied": 88,
-  "counting": "count the Complex rhythmic cycles (Talas) bar out loud, then in pairs of bars",
-  "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, side, back",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "2",
-   "shoulders down",
-   "sindhet",
-   "1 2 3 4",
-   "one two",
-   "pull that belly button in",
-   "lift the chest",
-   "breathe inhale up",
-   "soft knees",
-   "5 6 7 8",
-   "phm thp thp",
-   "chui"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "warmup",
-   "breakdown",
-   "full_demo",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
-  "steps_as_taught": []
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to"
@@ -470,6 +430,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ce34c517d8edcc1ed8957ee6606020c459aa77c05aec72679408ccb9da961a0d",
+ "input_fingerprint": "b4f13e2c2cf8ed240d94503350fa2faeef107b5519e04dfda7d57d23046da169",
  "hero_checked": "pass"
 }

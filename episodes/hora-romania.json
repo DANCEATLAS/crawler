@@ -2,7 +2,7 @@
  "slug": "hora-romania",
  "name": "Hora",
  "pack_version": "e2",
- "built_at": "2026-12-24T19:37:24Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-23T17:21:15Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic Balkan folk dance leader focused on community connection and clear spatial alignment.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Hora",
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the core step sequence.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic Balkan folk dance leader focused on community connection and clear spatial alignment."
+      "Level: Beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -374,8 +372,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Hora.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic Balkan folk dance leader focused on community connection and clear spatial alignment."
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -521,8 +518,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Hora.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic Balkan folk dance leader focused on community connection and clear spatial alignment."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -799,6 +795,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4",
@@ -847,6 +844,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "21d33b06b7e715ee96357e4e0ac0f3e46cc645abaf6faaef56dad28e6c701e1d",
+ "input_fingerprint": "e009d06149ab1d9e5440c4c7718694e9630be713e76c4fbacf8fe7a1f2af13c8",
  "hero_checked": "pass"
 }

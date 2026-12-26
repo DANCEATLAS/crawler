@@ -1,11 +1,11 @@
 # Trata — episode pack
 
-*Status: draft · built 2026-12-23 · judge 8.8 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 8.8 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** Warm cultural ethnographer and Greek folk dance specialist
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Trata, Τράτα, Trata Arvanitiki
 
 ## Episode 1 · Meet Trata · 9 min
@@ -88,7 +88,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: the first steps of Trata.
 NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: Warm cultural ethnographer and Greek folk dance specialist
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -152,7 +151,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Trata.
 NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: Warm cultural ethnographer and Greek folk dance specialist
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -216,7 +214,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Trata.
 NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: Warm cultural ethnographer and Greek folk dance specialist
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -301,7 +298,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 4
 Cues: tirare e lasciare; fuori la rete dentro la rete; sei passi; kick 1 2 3; and 1 2 3

@@ -1,11 +1,11 @@
 # moshing — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An aging hardcore veteran with a background in physics, blending street-smarts with crowd dynamics theory.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** moshing, slam dancing, slamming, pogo, raging
 
 ## Episode 1 · Meet moshing · 9 min
@@ -95,7 +95,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the vertical pogo and basic pit awareness.
 NARRATION: Level: The Foundation. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An aging hardcore veteran with a background in physics, blending street-smarts with crowd dynamics theory.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Navigate the Circle Pit and the Two-Step.
 NARRATION: Level: The Flow. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An aging hardcore veteran with a background in physics, blending street-smarts with crowd dynamics theory.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -245,7 +243,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Safe collision and the Wall of Death.
 NARRATION: Level: The Interaction. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An aging hardcore veteran with a background in physics, blending street-smarts with crowd dynamics theory.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -338,7 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
 Cues: jump at the same time; play with your arms; hit other people

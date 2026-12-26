@@ -1,11 +1,11 @@
 # Lurish dances — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic cultural historian and traditional Lurish lead dancer who emphasizes rhythmic coordination and historical pride.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Lurish dances, Luri dances, Danse lori, Lurischer Tanz, Baile luro
 
 ## Episode 1 · Meet Lurish dances · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the Sangin-Samâ footwork pattern..
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic cultural historian and traditional Lurish lead dancer who emphasizes rhythmic coordination and historical pride.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +119,7 @@ NARRATION: Step 1: Cross the right foot over the left foot.
 NARRATION: Step 2: Take two steps forward.
 NARRATION: Footwork from the sources: Right foot crosses left, two steps forward, left toe touch to side, stepping forward right-left-right with knee flexion.
 NARRATION: Drill: Practice right-across-left cross steps in place.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute tempo transitions from Sepâ to Dopâ..
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic cultural historian and traditional Lurish lead dancer who emphasizes rhythmic coordination and historical pride.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +189,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Transition into three forward steps starting with the right foot (Sepâ phase).
 NARRATION: Drill: Three-step acceleration forward starting right foot.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -240,7 +238,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Perform the Čubâzi defense leap..
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic cultural historian and traditional Lurish lead dancer who emphasizes rhythmic coordination and historical pride.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +260,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Bring the left foot beside the right foot.
 NARRATION: Step 2: Transition into three forward steps starting with the right foot (Sepâ phase).
 NARRATION: Drill: Timed vertical leaps to dodge low horizontal stick sweeps.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -329,9 +326,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (6): https://en.wikipedia.org/wiki/Luri_dances; https://www.wikidata.org/wiki/Q30166378; https://es.wikipedia.org/wiki/Baile_luro; https://fr.wikipedia.org/wiki/Danse_lori; https://de.wikipedia.org/wiki/Lurischer_Tanz; https://it.wikipedia.org/wiki/Danza_luro

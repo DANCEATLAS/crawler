@@ -2,7 +2,7 @@
  "slug": "molly-dance",
  "name": "Molly dance",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-26T19:08:32Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Grounded, historical folk dancer highlighting community tradition over rigid codification",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Molly dance",
@@ -224,8 +223,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the grounded heavy step in longways formation.",
-      "Level: Basic. Difficulty of the dance overall: beginner.",
-      "Your instructor: Grounded, historical folk dancer highlighting community tradition over rigid codification"
+      "Level: Basic. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -272,7 +270,7 @@
       "Drill: Marching on the spot with heavy footfalls"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -370,8 +368,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Molly dance.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: Grounded, historical folk dancer highlighting community tradition over rigid codification"
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -416,7 +413,7 @@
       "Step 2: Simple social dance turns and figure shifts"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -516,8 +513,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Molly dance.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: Grounded, historical folk dancer highlighting community tradition over rigid codification"
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -562,7 +558,7 @@
       "Step 2: Sweeper clearance movements with a broom"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -799,40 +795,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -845,6 +812,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "971bcb85bef57d9c74466614c77b11d0fcdd3cb61ce30d7c044e16ff06461eba",
+ "input_fingerprint": "1a03880a95fa33a948d66d388a8a8f03e6c09dae9db02af814873724d2ccecec",
  "hero_checked": "pass"
 }

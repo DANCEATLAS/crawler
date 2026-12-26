@@ -1,9 +1,9 @@
 # Fandango Jarocho — episode pack
 
-*Status: complete · built 2026-12-22 · judge 9.65 · 5/6 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-26 · judge 9.65 · 5/6 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A seasoned 'sonero' who emphasizes that the feet are part of the band.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Fandango Jarocho, fandango veracruzano, son jarocho, zapateado jarocho, huapango
 
 ## Episode 1 · Meet Fandango Jarocho · 9 min
@@ -95,7 +95,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic 'café con pan' rhythm.
 NARRATION: Level: The Pulse. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned 'sonero' who emphasizes that the feet are part of the band.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Distinguish between mudanzas and redobles.
 NARRATION: Level: The Dialogue. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned 'sonero' who emphasizes that the feet are part of the band.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -242,7 +240,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Fandango Jarocho.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned 'sonero' who emphasizes that the feet are part of the band.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -333,7 +330,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 2-3 / pa-pa-pam
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 7
 Cues: pa pa pam; remate; mquinas; golpe; golpe sale tacn regresa punta; golpe tacn punta golpe; suena el tacn suena la punta

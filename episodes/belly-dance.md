@@ -1,11 +1,11 @@
 # Belly dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.65 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.65 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): the hero video's vision check
+**Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A seasoned Cairo-trained professional who emphasizes both technical precision and cultural history.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Belly dance, raqs sharqi, danse du ventre, Oriental dance, Arabic dance
 
 ## Episode 1 · Meet Belly dance · 9 min
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Traditionally accompanied by Middle Eastern instruments including the tablah (drum), riq (tambourine), oud (lute), qanun (zither), and ney (flute).
 NARRATION: Modern classical Arabic music (al-jadid) is the standard for professional performances.
 NARRATION: Listen for the tablah, riq, oud, qanun.
-NARRATION: The pulse is 4/4 at about 90 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A blend of intricate percussion (tablah) and melodic improvisation (taksim) on the oud or ney, characterized by sudden shifts between slow, fluid melodies and fast, rhythmic drum solos.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Ojos Así — Shakira; Whenever, Wherever — Shakira (2001)
 ON SCREEN: Waveform or rhythm-pattern graphic: Dum-tek-tek-dum-tek (Maqsum)
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The professional 'bedleh' costume consists of a beaded bra, a hip belt, and a skirt or harem pants.
@@ -96,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Mastering Isolations.
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned Cairo-trained professional who emphasizes both technical precision and cultural history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,8 +112,9 @@ NARRATION: Count: 4-3-2-1 / slow counting. The meter is 4/4.
 NARRATION: Rhythm pattern: Dum-tek-tek-dum-tek (Maqsum).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hip Drop: Lift one hip and release it sharply downward using the oblique muscles
@@ -156,7 +157,7 @@ OPTIONS: Seated or supported option: Focus on upper body isolations: chest slide
 NARRATION: Count-in: 4-3-2-1 / slow counting.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -172,7 +173,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Fluidity and Transitions.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned Cairo-trained professional who emphasizes both technical precision and cultural history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,8 +188,9 @@ NARRATION: Count: 4-3-2-1 / slow counting. The meter is 4/4.
 NARRATION: Rhythm pattern: Dum-tek-tek-dum-tek (Maqsum).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Snake Arms: Sinuous, undulating arm movements starting from the shoulder
@@ -231,7 +232,7 @@ OPTIONS: Seated or supported option: Focus on upper body isolations: chest slide
 NARRATION: Count-in: 4-3-2-1 / slow counting.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Professional is usually a solo center-stage performance; social is a communal space
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -247,7 +248,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Belly dance.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned Cairo-trained professional who emphasizes both technical precision and cultural history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,8 +263,9 @@ NARRATION: Count: 4-3-2-1 / slow counting. The meter is 4/4.
 NARRATION: Rhythm pattern: Dum-tek-tek-dum-tek (Maqsum).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Chest Lift: Isolate and lift the ribcage without moving the shoulders
@@ -304,7 +305,7 @@ OPTIONS: Seated or supported option: Focus on upper body isolations: chest slide
 NARRATION: Count-in: 4-3-2-1 / slow counting.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Professional is usually a solo center-stage performance; social is a communal space
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -317,9 +318,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Belly dance (Egypt). Meter 4/4. Tempo about 90 bpm. Rhythm pattern: Dum-tek-tek-dum-tek (Maqsum). Instruments: tablah, riq, oud, qanun, ney, zills. Vocal style: Melismatic, emotive, often following the 'tarab' tradition. Form: Taksim (improvisation) followed by structured rhythmic sections. Mood: sensual, joyful, dramatic, rhythmic. It should sound like this: A blend of intricate percussion (tablah) and melodic improvisation (taksim) on the oud or ney, characterized by sudden shifts between slow, fluid melodies and fast, rhythmic drum solos. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Belly dance (Egypt). Meter 4/4. Rhythm pattern: Dum-tek-tek-dum-tek (Maqsum). Instruments: tablah, riq, oud, qanun, ney, zills. Vocal style: Melismatic, emotive, often following the 'tarab' tradition. Form: Taksim (improvisation) followed by structured rhythmic sections. Mood: sensual, joyful, dramatic, rhythmic. It should sound like this: A blend of intricate percussion (tablah) and melodic improvisation (taksim) on the oud or ney, characterized by sudden shifts between slow, fluid melodies and fast, rhythmic drum solos. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 62 bpm); lesson_full (chapters: dance it to the music, 240 s, 90 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Ojos Así — Shakira; Whenever, Wherever — Shakira (2001)
 
@@ -340,7 +341,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 4-3-2-1 / slow counting
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: keep that belly up; bend the knees; shoulders back; stretch; keep the knees slightly bent; chest lifted lower abs in; push the hip up and release; shoulders up push back and drop down; tailbone tucked under; tailbone down pelvic floor up; chest lift and drop; chest glide side to side

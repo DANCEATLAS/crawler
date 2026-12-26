@@ -2,7 +2,7 @@
  "slug": "saman",
  "name": "Saman",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-12T03:20:39Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A respected Gayo elder or 'syekh' who emphasizes discipline and communal harmony.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Saman",
@@ -224,8 +223,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the seated posture and basic clap.",
-      "Level: The Foundation. Difficulty of the dance overall: advanced.",
-      "Your instructor: A respected Gayo elder or 'syekh' who emphasizes discipline and communal harmony."
+      "Level: The Foundation. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -272,7 +270,7 @@
       "Drill: Seiza sitting endurance (3 minutes)"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -372,8 +370,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Introduce torso swaying and alternating patterns.",
-      "Level: The Ripple. Difficulty of the dance overall: advanced.",
-      "Your instructor: A respected Gayo elder or 'syekh' who emphasizes discipline and communal harmony."
+      "Level: The Ripple. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -418,7 +415,7 @@
       "Drill: Left-right torso sway in 4 counts"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -518,8 +515,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute the full sequence at high speed.",
-      "Level: The Acceleration. Difficulty of the dance overall: advanced.",
-      "Your instructor: A respected Gayo elder or 'syekh' who emphasizes discipline and communal harmony."
+      "Level: The Acceleration. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -565,7 +561,7 @@
       "Drill: Tempo ramp-up from 80 to 140 BPM"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -819,40 +815,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -871,6 +838,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "be1fcc7ef39795447f0afe60783f5b9f7b96e56bb60bea81ec288e1cd04430eb",
+ "input_fingerprint": "dd618172e44675e4bd6125ced9a1ce747122edcfbb3200e9caacd8eef042c3e6",
  "hero_checked": null
 }

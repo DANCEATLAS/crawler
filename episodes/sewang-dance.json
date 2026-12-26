@@ -2,7 +2,7 @@
  "slug": "sewang-dance",
  "name": "Pendet dance",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-04T17:35:18Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "A patient Balinese dance teacher experienced in temple rituals and tourism performances.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Pendet dance",
    "Pendet dance"
@@ -364,89 +361,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "4 tutorial(s) of this dance studied",
-  "videos_studied": 4,
-  "counting": "1-2-3-4-5-6-7-8",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front, back",
-   "tempo progression: slow → full",
-   "repetitions per step: about 2"
-  ],
-  "cues": [
-   "agem kanan",
-   "agem kiri",
-   "tutup kaki",
-   "ngesah",
-   "lier",
-   "kaki bentuk v",
-   "posisi tangan sejajar dengan bahu",
-   "siku ditarik ke belakang",
-   "posisi kaki agem",
-   "pandangan mata ke depan"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "follow_along",
-   "breakdown",
-   "recap"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Agem Kanan",
-    "counts": "",
-    "description": "Right-side basic posture with left foot forward and specific arm placement."
-   },
-   {
-    "name": "Agem Kiri",
-    "counts": "",
-    "description": "Left-side basic posture with right foot forward and reversed arm placement."
-   },
-   {
-    "name": "Pendet movement with prop",
-    "counts": "1-8",
-    "description": "Walking and gesturing while holding a floral bowl."
-   },
-   {
-    "name": "Mejalan Ngegol",
-    "counts": "",
-    "description": "Basic swaying walking step"
-   },
-   {
-    "name": "Angsel Kiri",
-    "counts": "",
-    "description": "Left accented transition movement"
-   },
-   {
-    "name": "Ngiseh",
-    "counts": "",
-    "description": "Balinese torso and hip movement"
-   },
-   {
-    "name": "Agem Kanan",
-    "counts": "",
-    "description": "Right basic posture stance"
-   },
-   {
-    "name": "Ngelier",
-    "counts": "",
-    "description": "Gliding neck movement"
-   },
-   {
-    "name": "Seledet Kanan",
-    "counts": "",
-    "description": "Right eye dart"
-   },
-   {
-    "name": "Ngenjot",
-    "counts": "",
-    "description": "Vertical knee spring / bounce"
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "meter",
@@ -463,6 +378,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "c8bb6f610d42e3e4e7f52322fbc7f0a9ba70058a5a5993cdbd1e08f27f764bb1",
+ "input_fingerprint": "943138e724a32c6d7bfbe7e071352dac6c914b549e7c032e85f7489f3331b715",
  "hero_checked": "pass"
 }

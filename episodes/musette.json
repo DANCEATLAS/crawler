@@ -2,7 +2,7 @@
  "slug": "musette",
  "name": "Musette (bal-musette)",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-25T17:19:37Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An experienced Parisian dance historian and accordion lover who highlights urban cultural history and partner connection.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Musette (bal-musette)",
@@ -231,8 +230,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Musette (bal-musette).",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced Parisian dance historian and accordion lover who highlights urban cultural history and partner connection."
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -374,8 +372,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Musette (bal-musette).",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced Parisian dance historian and accordion lover who highlights urban cultural history and partner connection."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -517,8 +514,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Musette (bal-musette).",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced Parisian dance historian and accordion lover who highlights urban cultural history and partner connection."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -774,6 +770,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3",
@@ -826,6 +823,6 @@
  "claims_verified": 10,
  "claims": 10,
  "polished": false,
- "input_fingerprint": "80ca292b90eedb355db236377ac3113a13e9b46b9dd34bdbd47a6c1bf98491b0",
+ "input_fingerprint": "f44ff7b92ea1c3d2bf471880519913e76ea1a046a4bf792af92d05b71fdac3e1",
  "hero_checked": "pass"
 }

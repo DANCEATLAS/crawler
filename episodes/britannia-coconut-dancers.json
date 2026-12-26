@@ -2,7 +2,7 @@
  "slug": "britannia-coconut-dancers",
  "name": "Britannia Coconut Dancers",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-04T18:39:04Z",
  "qc_score": 9.6,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A respectful, detail-oriented Lancashire folklorist focused on processional endurance, percussive accuracy, and community history.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Britannia Coconut Dancers",
@@ -231,8 +230,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master basic body percussion with bobbin nuts.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A respectful, detail-oriented Lancashire folklorist focused on processional endurance, percussive accuracy, and community history."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -283,7 +281,7 @@
       "Drill: Practice striking wrist nuts against waist nuts in tempo"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -382,8 +380,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Combine clog stamping with nut-tapping.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A respectful, detail-oriented Lancashire folklorist focused on processional endurance, percussive accuracy, and community history."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -432,7 +429,7 @@
       "Drill: Execute basic clog stamp steps while tapping hand-to-knee rhythm"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -532,8 +529,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Full processional routine with garland weaving.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A respectful, detail-oriented Lancashire folklorist focused on processional endurance, percussive accuracy, and community history."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -583,7 +579,7 @@
       "Drill: Integrate listening/finger-wagging opening gesture into step pattern"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -805,40 +801,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "",
   "counting_basis": "missing",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -853,6 +820,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "5af60d9b6c0676c9467e1018286fa294439f43b0fc6ebe417120fbb5b0f07e47",
+ "input_fingerprint": "5653bccdd79f628c553873fa57a71dec26347551ccbf9c062adaa0c35d14d3d0",
  "hero_checked": "pass"
 }

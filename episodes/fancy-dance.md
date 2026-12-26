@@ -1,11 +1,11 @@
 # Fancy dance — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A seasoned Ponca roadman or champion dancer who emphasizes both the history of resilience and the physical demands of the sport.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Fancy dance, Fancy Feather Dance, Fancy War Dance, Pan-Indian dancing, Men's Fancy Dance
 
 ## Episode 1 · Meet Fancy dance · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic double step.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A seasoned Ponca roadman or champion dancer who emphasizes both the history of resilience and the physical demands of the sport.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +121,7 @@ NARRATION: Step 1: Double step: Two steps on each foot in a rhythmic pattern
 NARRATION: Step 2: High kicks: Lifting the knees and feet rapidly to the beat
 NARRATION: Footwork from the sources: Based on the standard double step of grass dances, involving the ball of the foot on beat 1 and the whole foot on beat 2
 NARRATION: Drill: Ball-flat footwork on a slow drum beat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Incorporate speed and spins.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A seasoned Ponca roadman or champion dancer who emphasizes both the history of resilience and the physical demands of the sport.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +191,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Double step: Two steps on each foot in a rhythmic pattern
 NARRATION: Step 2: High kicks: Lifting the knees and feet rapidly to the beat
 NARRATION: Drill: Increasing the double step to a fast war beat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -243,7 +241,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Competition-ready freestyle.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A seasoned Ponca roadman or champion dancer who emphasizes both the history of resilience and the physical demands of the sport.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -267,7 +264,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Spins: Rapid 360-degree rotations while maintaining the footwork
 NARRATION: Step 2: The Stop: Striking a frozen pose exactly on the final drum beat
 NARRATION: Drill: Reacting to 'confusion songs' with varying rhythms
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -333,9 +330,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (3): https://en.wikipedia.org/wiki/Fancy_dance; https://www.wikidata.org/wiki/Q5433706; https://archive.org/details/ERIC_ED451021

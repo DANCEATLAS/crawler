@@ -2,7 +2,7 @@
  "slug": "maypole-dance",
  "name": "Maypole dance",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-21T20:25:23Z",
  "qc_score": 9.65,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An enthusiastic folk dancer and historian who explains rhythmic counts clearly while bringing historic community customs to life.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Maypole dance",
@@ -222,8 +221,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master circle orientation while holding the ribbon taut..",
-      "Level: Level 1: Circle & Streamer Grip. Difficulty of the dance overall: beginner.",
-      "Your instructor: An enthusiastic folk dancer and historian who explains rhythmic counts clearly while bringing historic community customs to life."
+      "Level: Level 1: Circle & Streamer Grip. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -371,8 +369,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute basic touch-step timing to duple schottische music..",
-      "Level: Level 2: Single Touch-Step. Difficulty of the dance overall: beginner.",
-      "Your instructor: An enthusiastic folk dancer and historian who explains rhythmic counts clearly while bringing historic community customs to life."
+      "Level: Level 2: Single Touch-Step. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -522,8 +519,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Weave ribbons seamlessly into braided patterns around the pole..",
-      "Level: Level 3: Synchronized Plaiting. Difficulty of the dance overall: beginner.",
-      "Your instructor: An enthusiastic folk dancer and historian who explains rhythmic counts clearly while bringing historic community customs to life."
+      "Level: Level 3: Synchronized Plaiting. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -864,6 +860,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4-5",
@@ -908,6 +905,6 @@
  "claims_verified": 7,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "c17545bafd6f178b3d84b841fa27007578a8aa790745aaf2aaf4f9efb15f9626",
+ "input_fingerprint": "877240ba8288b9cfe4022972bb3d11acb1bf251090eb8536f0c917a963d86b9c",
  "hero_checked": "pass"
 }

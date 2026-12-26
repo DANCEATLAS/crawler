@@ -1,11 +1,11 @@
 # Zydeco — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced Southwest Louisiana Creole social dancer who emphasizes floor connection, relaxed knees, and playing within the syncopated gaps of the music.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Zydeco, Zarico
 
 ## Episode 1 · Meet Zydeco · 9 min
@@ -86,7 +86,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the 8-count weight transfers in place.
 NARRATION: Level: Foundation. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An experienced Southwest Louisiana Creole social dancer who emphasizes floor connection, relaxed knees, and playing within the syncopated gaps of the music.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -161,7 +160,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Dance the basic pattern with a partner while moving sideways and turning.
 NARRATION: Level: Partnering and Travel. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An experienced Southwest Louisiana Creole social dancer who emphasizes floor connection, relaxed knees, and playing within the syncopated gaps of the music.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -235,7 +233,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Replace pauses on beats 2 and 6 with dynamic rhythmic footwork.
 NARRATION: Level: Eat-a-Beat Syncopation. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An experienced Southwest Louisiana Creole social dancer who emphasizes floor connection, relaxed knees, and playing within the syncopated gaps of the music.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -327,7 +324,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 5-6-7-8 / slow-quick-quick-slow / 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
 Cues: shift your weight; step step step; slow quick quick slow

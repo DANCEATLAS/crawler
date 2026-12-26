@@ -2,7 +2,7 @@
  "slug": "varsovienne",
  "name": "Varsovienne",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:05Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-25T16:50:54Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An exacting 19th-century ballroom dance historian demonstrating precise foot positions and strict observance of the musical rest.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Varsovienne",
@@ -235,8 +234,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the timing of the pointing gesture and the two-beat rest..",
-      "Level: Level 1: The Pause. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An exacting 19th-century ballroom dance historian demonstrating precise foot positions and strict observance of the musical rest."
+      "Level: Level 1: The Pause. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -385,8 +383,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute the first figure sequence in eight measures..",
-      "Level: Level 2: The Redowa Combination. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An exacting 19th-century ballroom dance historian demonstrating precise foot positions and strict observance of the musical rest."
+      "Level: Level 2: The Redowa Combination. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -537,8 +534,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Complete the full sixteen-bar sequence with turns..",
-      "Level: Level 3: The Mazurka Turn. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An exacting 19th-century ballroom dance historian demonstrating precise foot positions and strict observance of the musical rest."
+      "Level: Level 3: The Mazurka Turn. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -782,6 +778,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3",
@@ -832,6 +829,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "803ff5dcb4297224b9e0bc68944405d8f715fa06d48141f2d128755bd42bbac2",
+ "input_fingerprint": "ac7641f77302f8aa1014ed31fe021536b6ab2cc8ed4ed588105ed920fb8434f0",
  "hero_checked": "pass"
 }

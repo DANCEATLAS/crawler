@@ -1,11 +1,11 @@
 # Reggaeton — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An urban historian and dancer from San Juan who lived through the 'underground' era.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Reggaeton, Reguetón, Underground, Perreo, Melaza
 
 ## Episode 1 · Meet Reggaeton · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the dembow rhythm.
 NARRATION: Level: The Pulse. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An urban historian and dancer from San Juan who lived through the 'underground' era.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Develop hip fluidity.
 NARRATION: Level: The Isolation. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An urban historian and dancer from San Juan who lived through the 'underground' era.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -244,7 +242,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute the signature move.
 NARRATION: Level: The Perreo. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An urban historian and dancer from San Juan who lived through the 'underground' era.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -338,7 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-and-4-and-5-6-7-and-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
 Cues: go back and forward and circle; stay close to each other; hold the lady so she can know

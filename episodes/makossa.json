@@ -2,7 +2,7 @@
  "slug": "makossa",
  "name": "makossa",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-29T19:24:29Z",
  "qc_score": 8.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A music historian or local Cameroonian dance expert",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "makossa",
@@ -221,8 +220,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of makossa.",
-      "Level: beginner. ",
-      "Your instructor: A music historian or local Cameroonian dance expert"
+      "Level: beginner. "
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -359,8 +357,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of makossa.",
-      "Level: intermediate. ",
-      "Your instructor: A music historian or local Cameroonian dance expert"
+      "Level: intermediate. "
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -497,8 +494,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of makossa.",
-      "Level: advanced. ",
-      "Your instructor: A music historian or local Cameroonian dance expert"
+      "Level: advanced. "
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -750,6 +746,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4",
@@ -830,6 +827,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "46438379035a619e68077381022dd6d345e689cb59d04d32df10e044e9d805b5",
+ "input_fingerprint": "b75d6bd98bdc19d771be9e84ccbf27bea554bb9f08395951cd4daffdb902c954",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "breakaway",
  "name": "Breakaway",
  "pack_version": "e2",
- "built_at": "2026-12-23T18:45:01Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-23T17:42:48Z",
  "qc_score": 8.75,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic jazz-age historian and swing dancer.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Breakaway",
@@ -122,7 +121,7 @@
      "The dance was performed to early jazz and swing music, characterized by syncopation.",
      "Instruments typically included those of a 1920s jazz band: trumpet, trombone, saxophone, piano, and drums.",
      "Listen for the Trumpet, Saxophone, Piano, Drums.",
-     "The pulse is 4/4 at about 180 beats a minute.",
+     "The pulse is 4/4.",
      "A driving, upbeat jazz sound with heavy syncopation and brass-forward melodies that encourage rhythmic footwork."
     ],
     "on_screen": [
@@ -130,7 +129,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Syncopated, emphasizing the off-beats typical of 1920s jazz."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -222,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the syncopated Two-step.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic jazz-age historian and swing dancer."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -255,9 +256,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 125 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -337,7 +341,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 180 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -370,8 +374,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: The Breakaway Mechanic.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic jazz-age historian and swing dancer."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -403,9 +406,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 125 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -487,7 +493,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 180 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -520,8 +526,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Breakaway.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic jazz-age historian and swing dancer."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -553,9 +558,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 125 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -632,7 +640,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 180 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -658,7 +666,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 180,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Syncopated, emphasizing the off-beats typical of 1920s jazz.",
   "instruments": [
@@ -678,7 +686,7 @@
   ],
   "sound_description": "A driving, upbeat jazz sound with heavy syncopation and brass-forward melodies that encourage rhythmic footwork.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Breakaway (United States). Meter 4/4. Tempo about 180 bpm. Rhythm pattern: Syncopated, emphasizing the off-beats typical of 1920s jazz.. Instruments: Trumpet, Saxophone, Piano, Drums, Trombone. Vocal style: Often instrumental, but can accompany jazz vocals or Calypso in regional variants.. Form: Standard jazz AABA or blues structures.. Mood: energetic, syncopated, joyful, rebellious. It should sound like this: A driving, upbeat jazz sound with heavy syncopation and brass-forward melodies that encourage rhythmic footwork. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Breakaway (United States). Meter 4/4. Rhythm pattern: Syncopated, emphasizing the off-beats typical of 1920s jazz.. Instruments: Trumpet, Saxophone, Piano, Drums, Trombone. Vocal style: Often instrumental, but can accompany jazz vocals or Calypso in regional variants.. Form: Standard jazz AABA or blues structures.. Mood: energetic, syncopated, joyful, rebellious. It should sound like this: A driving, upbeat jazz sound with heavy syncopation and brass-forward melodies that encourage rhythmic footwork. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -694,13 +702,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 125
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 180
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -750,6 +758,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "5-6-7-and-1-2-3-4-5-6",
@@ -763,17 +772,7 @@
    "5-6-7-and"
   ],
   "common_mistakes": [],
-  "segment_order": [
-   "welcome",
-   "body",
-   "count",
-   "step",
-   "step",
-   "combine",
-   "mistakes",
-   "music",
-   "recap"
-  ],
+  "segment_order": [],
   "steps_as_taught": [
    {
     "name": "breakaway",
@@ -793,6 +792,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the hero video's vision check",
   "licensed images (3 needed)",
@@ -806,6 +806,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "fdf6f40a0281653a0e0336da8ec082ad8cff39dc3e30832c52bd276973456841",
+ "input_fingerprint": "d4af00621f174c58e6d975c4bcbb5cc7eb88909033f76b4b7e8b00cb1e62f109",
  "hero_checked": null
 }

@@ -1,11 +1,11 @@
 # Sabar — episode pack
 
-*Status: draft · built 2026-12-23 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A charismatic Wolof griot who emphasizes the 'conversation' between drum and body
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Sabar, Wolof Sabar, Tannber, Mbalax (dance context)
 
 ## Episode 1 · Meet Sabar · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Basic Pulse.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A charismatic Wolof griot who emphasizes the 'conversation' between drum and body
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Rhythmic Response.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A charismatic Wolof griot who emphasizes the 'conversation' between drum and body
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -241,7 +239,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: The Dialogue.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A charismatic Wolof griot who emphasizes the 'conversation' between drum and body
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -333,7 +330,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 5-6-7-go
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
 Cues: 5 6 7 go; one two three four; open and close

@@ -1,11 +1,11 @@
 # Pavane — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A 16th-century Dance Master, focused on 'gravity,' 'honesty,' and the precise display of one's social standing.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Pavane, Pavan, Paduana, Padovana, Pavin
 
 ## Episode 1 · Meet Pavane · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the gliding step and heel rise..
 NARRATION: Level: The Noble Walk. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A 16th-century Dance Master, focused on 'gravity,' 'honesty,' and the precise display of one's social standing.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the standard Pavane sequence..
 NARRATION: Level: The Simple and Double. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A 16th-century Dance Master, focused on 'gravity,' 'honesty,' and the precise display of one's social standing.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -244,7 +242,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Perform a full circuit with courtly etiquette..
 NARRATION: Level: The Grand Procession. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A 16th-century Dance Master, focused on 'gravity,' 'honesty,' and the precise display of one's social standing.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -338,7 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: left up down / right up down
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full
 Cues: left up down; right up down; simple links; simple rechts; double links; left; right; close; forward; back; sideways

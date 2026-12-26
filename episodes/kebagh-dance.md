@@ -1,11 +1,11 @@
 # Kebagh dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-25 · judge 9.3 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.3 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage; the how-it-is-danced section; the music & instruments section; notable figures; lineage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Kebagh dance, Semban Bidodari, Kebah dance
 
 ## Episode 1 · Meet Kebagh dance · 8 min
@@ -104,9 +104,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
+None: the teaching of this dance is withheld.
 
 Sources (2): https://en.wikipedia.org/wiki/Kebagh_dance; https://www.wikidata.org/wiki/Q65212092

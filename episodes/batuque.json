@@ -2,7 +2,7 @@
  "slug": "batuque",
  "name": "Batuque",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-11-15T16:34:40Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A seasoned Santiago batukadera with authoritative presence, warm cadence, and exacting rhythm.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Batuque",
@@ -233,8 +232,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Internalize the basic 2-beat downbeat and body sway.",
-      "Level: Level 1: The Galion Walk. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned Santiago batukadera with authoritative presence, warm cadence, and exacting rhythm."
+      "Level: Level 1: The Galion Walk. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -385,8 +383,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Master the knee flexions that power pelvic oscillation.",
-      "Level: Level 2: The Knee Pump. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned Santiago batukadera with authoritative presence, warm cadence, and exacting rhythm."
+      "Level: Level 2: The Knee Pump. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -539,8 +536,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute the full txabéta transition and sustained hip oscillation.",
-      "Level: Level 3: The Da Ku Tornu Climax. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned Santiago batukadera with authoritative presence, warm cadence, and exacting rhythm."
+      "Level: Level 3: The Da Ku Tornu Climax. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -794,6 +790,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "dois para lá, dois para cá / um para lá, um para cá",
@@ -844,6 +841,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "3945fa201b251a8bb1a2fb2932f92f3e5fe2005b81ff28b0d366160e4f876dea",
+ "input_fingerprint": "03bf23a894d577590519ad2167cf9e3ae4793d0a30b5a531e1dc467e982deffb",
  "hero_checked": "pass"
 }

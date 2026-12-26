@@ -1,11 +1,11 @@
 # Haitian Meringue — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.15 · 9/11 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.15 · 9/11 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced Haitian social dancer and music historian, welcoming and precise, emphasizing poise, light feet, and cultural dignity.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Haitian Meringue, Mereng, Méringue lente, Méringue de salon
 
 ## Episode 1 · Meet Haitian Meringue · 9 min
@@ -100,7 +100,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the gentle continuous weight shift and posture.
 NARRATION: Level: Foundations. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Haitian social dancer and music historian, welcoming and precise, emphasizing poise, light feet, and cultural dignity.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -174,7 +173,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Step to the quintolet syncopated pulse.
 NARRATION: Level: Rhythm Integration. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Haitian social dancer and music historian, welcoming and precise, emphasizing poise, light feet, and cultural dignity.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -247,7 +245,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Layer the circular rolling hip action over partner footwork.
 NARRATION: Level: The Gouyad. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Haitian social dancer and music historian, welcoming and precise, emphasizing poise, light feet, and cultural dignity.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -341,7 +338,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2 / 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
 Cues: one two; bend your right knee raise your left hip; quick quick quick quick quick quick; hips action

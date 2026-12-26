@@ -2,7 +2,7 @@
  "slug": "fancy-dance",
  "name": "Fancy dance",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-08T00:11:16Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A seasoned Ponca roadman or champion dancer who emphasizes both the history of resilience and the physical demands of the sport.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Fancy dance",
@@ -232,8 +231,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic double step.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned Ponca roadman or champion dancer who emphasizes both the history of resilience and the physical demands of the sport."
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -284,7 +282,7 @@
       "Drill: Ball-flat footwork on a slow drum beat"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -384,8 +382,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Incorporate speed and spins.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned Ponca roadman or champion dancer who emphasizes both the history of resilience and the physical demands of the sport."
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -435,7 +432,7 @@
       "Drill: Increasing the double step to a fast war beat"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -538,8 +535,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Competition-ready freestyle.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned Ponca roadman or champion dancer who emphasizes both the history of resilience and the physical demands of the sport."
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -589,7 +585,7 @@
       "Drill: Reacting to 'confusion songs' with varying rhythms"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -808,40 +804,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "",
   "counting_basis": "missing",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -858,6 +825,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "ac114763fc6f89464ff5bd34c303f1ac7ac3d05ae8e01033b42814f3d9b37d12",
+ "input_fingerprint": "7060237e666153d34bef275c48454f2db365ed690081f1e0cea51c9c90ed4785",
  "hero_checked": "pass"
 }

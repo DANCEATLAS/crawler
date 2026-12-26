@@ -2,7 +2,7 @@
  "slug": "klompendansen",
  "name": "Klompendansen",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-19T16:05:10Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A focused Dutch folk dance instructor and shoemaker who explains footwear mechanics alongside step precision.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Klompendansen",
@@ -222,8 +221,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Acclimatise to standing and balancing on rigid wooden soles.",
-      "Level: Level 1: Grounding and Balance. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A focused Dutch folk dance instructor and shoemaker who explains footwear mechanics alongside step precision."
+      "Level: Level 1: Grounding and Balance. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -371,8 +369,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Produce clean, alternating toe and heel acoustics.",
-      "Level: Level 2: Basic Rhythmic Strikes. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A focused Dutch folk dance instructor and shoemaker who explains footwear mechanics alongside step precision."
+      "Level: Level 2: Basic Rhythmic Strikes. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -522,8 +519,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Chain toe-heel strikes into continuous motion across the floor.",
-      "Level: Level 3: Stepping and Cadence. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A focused Dutch folk dance instructor and shoemaker who explains footwear mechanics alongside step precision."
+      "Level: Level 3: Stepping and Cadence. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -798,6 +794,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "3-and-step-shuffle / step-step-step-step",
@@ -857,6 +854,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "625d01598920f17c8284054fe0a44b645906c26904c2cf726f4e671be577f925",
+ "input_fingerprint": "47e596f33b246ef9e8f5d327ee5eb4897c5d1ba5463aa0440c82b08276812975",
  "hero_checked": "pass"
 }

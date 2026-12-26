@@ -2,7 +2,7 @@
  "slug": "jota",
  "name": "Jota",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-08T00:20:50Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A knowledgeable folkloric dance ethnographer with a passion for regional nuance.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Jota",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master basic 3/4 bouncing step and posture.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A knowledgeable folkloric dance ethnographer with a passion for regional nuance."
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -377,8 +375,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Jota.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A knowledgeable folkloric dance ethnographer with a passion for regional nuance."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -525,8 +522,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Jota.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A knowledgeable folkloric dance ethnographer with a passion for regional nuance."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -805,6 +801,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "1-2-3",
@@ -884,6 +881,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "7fb8312648a1bf1eba60c90756acb18e6f8aabe62032ae77d3be44d536f72cf5",
+ "input_fingerprint": "899aeafef5355a7e31ce3f2c3cb3495950384cb2d6d45334d177c0bc7a008d6c",
  "hero_checked": "pass"
 }

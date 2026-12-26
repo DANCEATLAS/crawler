@@ -1,11 +1,11 @@
 # Capoeira — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.5 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.5 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A seasoned Mestre who speaks of 'malícia' and history with every movement.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Capoeira, capoeiragem, jogo de capoeira, Luta Regional Baiana
 
 ## Episode 1 · Meet Capoeira · 9 min
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music is central to the practice and is led by the 'berimbau', a traditional bow-like instrument.
 NARRATION: Other instruments include the 'atabaque' (drum), 'pandeiro' (tambourine), 'agogô' (bell), and 'reco-reco'.
 NARRATION: Listen for the berimbau, atabaque, pandeiro, agogô.
-NARRATION: The pulse is 2/4 or 4/4 at about 90 beats a minute.
+NARRATION: The pulse is 2/4 or 4/4.
 NARRATION: A metallic, percussive drone from the berimbau provides the foundation, punctuated by sharp atabaque beats and rhythmic hand-clapping.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Capoeira Angola — Mestre Pastinha
 ON SCREEN: Waveform or rhythm-pattern graphic: Syncopated patterns led by the berimbau's 'toque'.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Capoeira is traditionally performed in a 'roda'.
@@ -97,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the Ginga.
 NARRATION: Level: 1. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A seasoned Mestre who speaks of 'malícia' and history with every movement.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,15 +113,16 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Syncopated patterns led by the berimbau's 'toque'..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Ginga (the fundamental rhythmic sidestep)
 NARRATION: Step 2: Cadeira (low parallel stance)
 NARRATION: Footwork from the sources: The ginga involves stepping one foot back into a lunge and returning to a parallel stance in a triangular pattern.
 NARRATION: Drill: Triangular footwork in 4 counts
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -154,7 +155,7 @@ OPTIONS: Seated or supported option: Perform the arm movements and torso sways o
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -170,7 +171,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Basic Attacks and Evasions.
 NARRATION: Level: 2. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A seasoned Mestre who speaks of 'malícia' and history with every movement.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,13 +186,14 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Syncopated patterns led by the berimbau's 'toque'..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Cocorinha (squatting defense)
 NARRATION: Drill: Meia lua de frente (front crescent)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -226,7 +227,7 @@ OPTIONS: Seated or supported option: Perform the arm movements and torso sways o
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular space (roda); players move in a dialogue, circling each other.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -242,7 +243,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: The Flow.
 NARRATION: Level: 3. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A seasoned Mestre who speaks of 'malícia' and history with every movement.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,14 +258,15 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Syncopated patterns led by the berimbau's 'toque'..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Meia lua de frente (front crescent kick)
 NARRATION: Step 2: Cocorinha (squatting defense)
 NARRATION: Drill: Combining ginga with aú (cartwheel)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -298,7 +299,7 @@ OPTIONS: Seated or supported option: Perform the arm movements and torso sways o
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular space (roda); players move in a dialogue, circling each other.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -311,9 +312,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Capoeira (Brazil). Meter 2/4 or 4/4. Tempo about 90 bpm. Rhythm pattern: Syncopated patterns led by the berimbau's 'toque'.. Instruments: berimbau, atabaque, pandeiro, agogô, reco-reco. Vocal style: Call-and-response (ladainha and corrido).. Form: Introductory solo (ladainha) followed by collective songs (corridos).. Mood: energetic, ritualistic, tense, playful. It should sound like this: A metallic, percussive drone from the berimbau provides the foundation, punctuated by sharp atabaque beats and rhythmic hand-clapping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Capoeira (Brazil). Meter 2/4 or 4/4. Rhythm pattern: Syncopated patterns led by the berimbau's 'toque'.. Instruments: berimbau, atabaque, pandeiro, agogô, reco-reco. Vocal style: Call-and-response (ladainha and corrido).. Form: Introductory solo (ladainha) followed by collective songs (corridos).. Mood: energetic, ritualistic, tense, playful. It should sound like this: A metallic, percussive drone from the berimbau provides the foundation, punctuated by sharp atabaque beats and rhythmic hand-clapping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 62 bpm); lesson_full (chapters: dance it to the music, 240 s, 90 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Capoeira Angola — Mestre Pastinha
 
@@ -334,9 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ritual-sacred) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
 
 Sources (8): https://en.wikipedia.org/wiki/Capoeira; https://www.wikidata.org/wiki/Q159452; https://pt.wikipedia.org/wiki/Capoeira; https://es.wikipedia.org/wiki/Capoeira; https://fr.wikipedia.org/wiki/Capoeira; https://de.wikipedia.org/wiki/Capoeira; https://ich.unesco.org/en/RL/00892; https://archive.org/details/ERIC_ED459116

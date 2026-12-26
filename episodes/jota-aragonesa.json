@@ -2,7 +2,7 @@
  "slug": "jota-aragonesa",
  "name": "Jota Aragonesa",
  "pack_version": "e2",
- "built_at": "2026-12-23T18:45:02Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-23T17:34:01Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Jota Aragonesa",
@@ -232,8 +231,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Jota Aragonesa.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -378,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Jota Aragonesa.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -525,8 +522,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Jota Aragonesa.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -800,6 +796,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "derecho-izquierdo / 1-2-3",
@@ -873,6 +870,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "8ff693766376c76c3b7e0067ff267bdd67f93e9de0e8f1d9e608beb7c370946a",
+ "input_fingerprint": "49a64f25f5fd1dcabc2fe6991f99131dcd84d93e62bb824917e7cb5d62c4731a",
  "hero_checked": "pass"
 }

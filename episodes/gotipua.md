@@ -1,11 +1,11 @@
 # Gotipua — episode pack
 
-*Status: withheld-chapters · built 2026-12-25 · judge 9.85 · 10/10 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 10/10 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Gotipua, Sakhi Nacha
 
 ## Episode 1 · Meet Gotipua · 8 min
@@ -113,9 +113,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
+None: the teaching of this dance is withheld.
 
 Sources (4): https://en.wikipedia.org/wiki/Gotipua; https://www.wikidata.org/wiki/Q5587904; https://fr.wikipedia.org/wiki/Gotipua; https://archive.org/details/celebrationoflif0000pani

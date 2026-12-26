@@ -1,11 +1,11 @@
 # Chobi — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A respected community elder or wedding musician who emphasizes unity over individual flair
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Chobi, Choubi, Choby, Jawbi, Al-Chobby
 
 ## Episode 1 · Meet Chobi · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the shoulder-lock and hand-hold.
 NARRATION: Level: The Grip. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A respected community elder or wedding musician who emphasizes unity over individual flair
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +121,7 @@ NARRATION: Step 1: Join the line by locking shoulders or holding hands with neig
 NARRATION: Step 2: Follow the lead dancer at the right of the line
 NARRATION: Footwork from the sources: Rhythmic stepping and occasional stamps, synchronized across the entire line
 NARRATION: Drill: Practice standing in a line without breaking contact
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Synchronize the basic lateral step.
 NARRATION: Level: The Pulse. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A respected community elder or wedding musician who emphasizes unity over individual flair
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +190,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Watch the leader's handkerchief for tempo changes
 NARRATION: Drill: Step-touch movements to a 4/4 count
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -240,7 +238,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Understand the leader's signals.
 NARRATION: Level: The Lead. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A respected community elder or wedding musician who emphasizes unity over individual flair
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +260,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Maintain the semi-circle formation while moving laterally
 NARRATION: Step 2: Watch the leader's handkerchief for tempo changes
 NARRATION: Drill: Following a handkerchief cue for a tempo increase
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -331,9 +328,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (5): https://en.wikipedia.org/wiki/Mizmar_(instrument); https://www.wikidata.org/wiki/Q1179086; https://es.wikipedia.org/wiki/Mizmar; https://de.wikipedia.org/wiki/Mizmar; https://it.wikipedia.org/wiki/Mizmar

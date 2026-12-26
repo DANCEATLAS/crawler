@@ -2,7 +2,7 @@
  "slug": "dutty-wine",
  "name": "Dutty Wine",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-21T17:18:28Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic Jamaican dancehall dancer emphasizing technical precision, athletic stamina, and safety when executing neck isolations.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Dutty Wine"
@@ -224,8 +223,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master waist gyration and wrist rotation separately.",
-      "Level: Basic. Difficulty of the dance overall: advanced.",
-      "Your instructor: An energetic Jamaican dancehall dancer emphasizing technical precision, athletic stamina, and safety when executing neck isolations."
+      "Level: Basic. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -374,8 +372,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate leg movement and basic neck rotation.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: An energetic Jamaican dancehall dancer emphasizing technical precision, athletic stamina, and safety when executing neck isolations."
+      "Level: Intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -523,8 +520,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Perform fast-tempo Dutty Wine with level drops.",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: An energetic Jamaican dancehall dancer emphasizing technical precision, athletic stamina, and safety when executing neck isolations."
+      "Level: Advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -761,6 +757,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4-5-6-7-8",
@@ -815,6 +812,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "4d8a724254b1aacecb973454cc2ce6d8e7cbacdf2a87c6db45a315c5346c18c7",
+ "input_fingerprint": "786694449eace8968675beda224f9c99e9721827f98eabc51b586f35bfdd1e13",
  "hero_checked": "pass"
 }

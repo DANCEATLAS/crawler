@@ -1,11 +1,11 @@
 # urban champeta — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic Afro-Colombian coastal dancer emphasizing cultural pride, rhythmic grounding, and connection.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** urban champeta
 
 ## Episode 1 · Meet urban champeta · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the grounded foot contact and weight transfer.
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Afro-Colombian coastal dancer emphasizing cultural pride, rhythmic grounding, and connection.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +119,7 @@ NARRATION: Step 1: Stand close facing partner
 NARRATION: Step 2: Intertwine and cross legs with partner's legs
 NARRATION: Footwork from the sources: Gliding or sliding footwork maintaining continuous contact with the ground without lifting feet
 NARRATION: Drill: Practice sliding weight from side to side without lifting soles from the floor
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -165,7 +164,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Partner positioning and leg crossing.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Afro-Colombian coastal dancer emphasizing cultural pride, rhythmic grounding, and connection.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +186,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand close facing partner
 NARRATION: Step 2: Intertwine and cross legs with partner's legs
 NARRATION: Drill: Step into close partner stance
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -235,7 +233,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Full partner movement to urban champeta sample tracks.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Afro-Colombian coastal dancer emphasizing cultural pride, rhythmic grounding, and connection.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,7 +255,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Intertwine and cross legs with partner's legs
 NARRATION: Step 2: Shift body weight rhythmically without lifting feet off the ground
 NARRATION: Drill: Execute fluid body waves with partner while keeping feet strictly planted to urban champeta audio tracks
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -323,9 +320,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 214 tutorial(s) of the street-urban family studied · videos studied: 214
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (street-urban) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; let's go; cross; 5-6-7-8; bend your knees; 5 6 7 8; lean back; hit; 1 2 3 4; slow down; stop; shoulders back
 
 Sources (2): https://en.wikipedia.org/wiki/Urban_champeta; https://www.wikidata.org/wiki/Q17103754

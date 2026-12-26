@@ -2,7 +2,7 @@
  "slug": "border-morris",
  "name": "Border Morris",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-14T01:40:19Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An enthusiastic, knowledgeable folk dancer wearing traditional tatters who leads with rhythmic precision and high energy.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Border Morris",
@@ -125,7 +124,7 @@
      "Music is provided by a loud, mobile acoustic ensemble.",
      "The traditional instrumentation consists of melodeons, fiddles, concertinas, triangles, and tambourines.",
      "Listen for the Melodeon, Fiddle, Concertina, Triangle.",
-     "The pulse is 2/4 or 4/4 at about 119 beats a minute.",
+     "The pulse is 2/4 or 4/4.",
      "A driving acoustic folk ensemble sound anchored by melodeon and fiddle, propelled by heavy brass basslines, metallic percussion, loud stick-clashing, and sharp vocal whoops."
     ],
     "on_screen": [
@@ -133,7 +132,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Driving duple meter with steady, accented quarter-note stick strikes and energetic melodic phrasing."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -225,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master high single stepping and basic stick grip..",
-      "Level: Basic. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An enthusiastic, knowledgeable folk dancer wearing traditional tatters who leads with rhythmic precision and high energy."
+      "Level: Basic. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -258,9 +259,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 83 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -273,7 +277,7 @@
       "Drill: Practice high knee step-hops in place."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -339,7 +343,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 119 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -372,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Combine stepping with set figures and turnarounds..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An enthusiastic, knowledgeable folk dancer wearing traditional tatters who leads with rhythmic precision and high energy."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -405,9 +408,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 83 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -419,7 +425,7 @@
       "Drill: Line passes while maintaining high single steps."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -488,7 +494,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 119 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -521,8 +527,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute a full village dance routine with whooping and ground clashes..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An enthusiastic, knowledgeable folk dancer wearing traditional tatters who leads with rhythmic precision and high energy."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -554,9 +559,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 83 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -568,7 +576,7 @@
       "Drill: Full speed sequence integration with live music."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -634,7 +642,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 119 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -660,7 +668,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 119,
+  "tempo_bpm": null,
   "meter": "2/4 or 4/4",
   "rhythm_pattern": "Driving duple meter with steady, accented quarter-note stick strikes and energetic melodic phrasing.",
   "instruments": [
@@ -684,7 +692,7 @@
   ],
   "sound_description": "A driving acoustic folk ensemble sound anchored by melodeon and fiddle, propelled by heavy brass basslines, metallic percussion, loud stick-clashing, and sharp vocal whoops.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Border Morris (United Kingdom). Meter 2/4 or 4/4. Tempo about 119 bpm. Rhythm pattern: Driving duple meter with steady, accented quarter-note stick strikes and energetic melodic phrasing.. Instruments: Melodeon, Fiddle, Concertina, Triangle, Tambourine, Tuba, Sousaphone, Flute. Vocal style: Shouted calls and high-pitched energetic whooping during dance figures.. Form: AABB binary folk dance structure repeated for each figure.. Mood: Boisterous, Energetic, Rhythmic, Earthy, Festive. It should sound like this: A driving acoustic folk ensemble sound anchored by melodeon and fiddle, propelled by heavy brass basslines, metallic percussion, loud stick-clashing, and sharp vocal whoops. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Border Morris (United Kingdom). Meter 2/4 or 4/4. Rhythm pattern: Driving duple meter with steady, accented quarter-note stick strikes and energetic melodic phrasing.. Instruments: Melodeon, Fiddle, Concertina, Triangle, Tambourine, Tuba, Sousaphone, Flute. Vocal style: Shouted calls and high-pitched energetic whooping during dance figures.. Form: AABB binary folk dance structure repeated for each figure.. Mood: Boisterous, Energetic, Rhythmic, Earthy, Festive. It should sound like this: A driving acoustic folk ensemble sound anchored by melodeon and fiddle, propelled by heavy brass basslines, metallic percussion, loud stick-clashing, and sharp vocal whoops. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -700,13 +708,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 83
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 119
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -815,43 +823,15 @@
   ]
  },
  "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the hero video's vision check",
   "two or more connections"
@@ -863,6 +843,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "f3e17ddbc5e604038cda94cf0a722abcec906c78dcb201076dc341ce25cecce6",
+ "input_fingerprint": "9a6e376229d45eda69c1635650bb3edf79f796ca79cea8393b2f487a9aa7b177",
  "hero_checked": null
 }

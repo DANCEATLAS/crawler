@@ -1,11 +1,11 @@
 # Kalbelia — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A charismatic female elder from the Kalbelia community, proud and physically agile.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Kalbelia, Kalbeliya, Sapera dance, Snake Charmer dance, Kabeliya
 
 ## Episode 1 · Meet Kalbelia · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Mastering the fluid arm undulations..
 NARRATION: Level: The Serpent's Breath. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A charismatic female elder from the Kalbelia community, proud and physically agile.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Establishing the rhythmic footwork..
 NARRATION: Level: The Desert Pulse. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A charismatic female elder from the Kalbelia community, proud and physically agile.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -243,7 +241,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Executing the signature spin..
 NARRATION: Level: The Great Whirl. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A charismatic female elder from the Kalbelia community, proud and physically agile.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -337,7 +334,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → full; repetitions per step: about 8
 Cues: catch the downbeat on a song; mantn el tiempo; make strong arms; energa en todos tus deditos; open the hands; bring the palm in; scooping my hands; push the palms up; turn flower; tap the right; your knees are soft; keep the rhythm of the right foot

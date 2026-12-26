@@ -1,11 +1,11 @@
 # Ura — episode pack
 
-*Status: withheld-chapters · built 2026-12-25 · judge 8.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 8.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A seasoned practitioner from Rarotonga who emphasizes the connection between the drum beat and the storyteller's hands.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Ura, Cook Islands dance, kaparima, ura pa'u
 
 ## Episode 1 · Meet Ura · 8 min
@@ -113,9 +113,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
+None: the teaching of this dance is withheld.
 
 Sources (2): https://en.wikipedia.org/wiki/Ura_(dance); https://www.wikidata.org/wiki/Q17059176

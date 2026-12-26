@@ -2,7 +2,7 @@
  "slug": "round-dance-ballroom",
  "name": "Round dance (ballroom)",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-11T02:53:56Z",
  "qc_score": 9.3,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "An experienced Roundalab-certified cuer who values precision, musicality, and communal rhythm.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Round dance (ballroom)",
    "round dancing",
@@ -307,43 +304,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "65 tutorial(s) of the ballroom-partner family studied",
-  "videos_studied": 65,
-  "counting": "",
-  "counting_basis": "missing",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full",
-   "repetitions per step: about 3"
-  ],
-  "cues": [
-   "1-2-3",
-   "side close side",
-   "side together side",
-   "1 2 3",
-   "side",
-   "slow slow quick quick",
-   "triple step",
-   "man starts with right foot forward",
-   "lady starts with left foot back",
-   "schritt schrg zurck",
-   "doppel vorwrts",
-   "schritt links"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "recap",
-   "music_practice"
-  ],
-  "steps_as_taught": []
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "meter",
@@ -360,6 +321,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "bbe5a372e8f2d666857642b511c515c41849e0f661768a8ab184b4c22cc40e94",
+ "input_fingerprint": "5fcab04241d671dae05700ed66b81da2074154d26f170658e80473d0271ab43d",
  "hero_checked": "fail"
 }

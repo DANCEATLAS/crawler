@@ -2,7 +2,7 @@
  "slug": "krumping",
  "name": "Krumping",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-05T19:09:58Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Krumping",
    "Krump",
@@ -358,74 +355,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
-  "counting": "5-6-7-8",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front",
-   "tempo progression: slow → full"
-  ],
-  "cues": [
-   "bring your shoulders down",
-   "don't overextend the elbow",
-   "trap the air let it go",
-   "jab jab jab",
-   "chest shoulders up jacket"
-  ],
-  "common_mistakes": [
-   "overextending the elbow",
-   "slapping people in the face",
-   "bending over too much",
-   "leaning too far back",
-   "doing the ball of your feet",
-   "trying to do it fast"
-  ],
-  "segment_order": [
-   "intro",
-   "breakdown",
-   "full_demo",
-   "music_practice"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Whacking chest hit / chest bang",
-    "counts": "5-6-7-8",
-    "description": "Chest hit repeated to create a chest bang."
-   },
-   {
-    "name": "Krump arm swing / extension",
-    "counts": "5-6-7-8",
-    "description": "Arm extension keeping energy through fingertips."
-   },
-   {
-    "name": "stomp",
-    "counts": "1-2",
-    "description": "driving the foot into the ground"
-   },
-   {
-    "name": "shuffle",
-    "counts": "1-2",
-    "description": "moving both legs in and out using heels"
-   },
-   {
-    "name": "chest pop",
-    "counts": "1-2",
-    "description": "upward staccato motions of the chest"
-   },
-   {
-    "name": "jab",
-    "counts": "1-2",
-    "description": "short, sharp arm extensions"
-   },
-   {
-    "name": "arm swing",
-    "counts": "1-2",
-    "description": "sweeping motions like pitching or batting"
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "a verified recording to listen to",
   "the hero video's vision check",
@@ -442,6 +372,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "03080b7de1fc5bd83f0c7c1ea85115ad312eb2c13fe42d645a95c54eaac3965b",
+ "input_fingerprint": "90f7f60f74a499414c78e19ce51e10af9dbbba7199c7801f902a9d5f9cb2b9ee",
  "hero_checked": null
 }

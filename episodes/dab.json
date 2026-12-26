@@ -2,7 +2,7 @@
  "slug": "dab",
  "name": "Dab",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-04T19:00:26Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A high-energy hip-hop choreographer who emphasizes 'swag' and punctuation.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Dab",
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the core posture..",
-      "Level: The Basic Dab. Difficulty of the dance overall: beginner.",
-      "Your instructor: A high-energy hip-hop choreographer who emphasizes 'swag' and punctuation."
+      "Level: The Basic Dab. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -373,8 +371,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Dab.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A high-energy hip-hop choreographer who emphasizes 'swag' and punctuation."
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -517,8 +514,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Dab.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A high-energy hip-hop choreographer who emphasizes 'swag' and punctuation."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -777,6 +773,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "4 tutorial(s) of this dance studied",
   "videos_studied": 4,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
@@ -859,6 +856,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c94d628246bb79d2ab60f936cf10307ef210768d2b0f27cf3b2fe46bbf790cb1",
+ "input_fingerprint": "fc98bf2d7416d63ae141011509fd4c96920b3b5382e3a9502c2febc887b17f7d",
  "hero_checked": null
 }

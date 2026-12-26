@@ -2,7 +2,7 @@
  "slug": "vogueing",
  "name": "Vogueing",
  "pack_version": "e2",
- "built_at": "2026-12-24T19:37:25Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-23T17:49:09Z",
  "qc_score": 8.9,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A seasoned ballroom performer with deep knowledge of house culture and technical precision.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Vogueing",
@@ -222,8 +221,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master basic hand performance and posing..",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned ballroom performer with deep knowledge of house culture and technical precision."
+      "Level: Beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -371,8 +369,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Learn the Catwalk and basic floor transitions..",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned ballroom performer with deep knowledge of house culture and technical precision."
+      "Level: Intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -519,8 +516,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute the Duckwalk and safe Dip technique..",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned ballroom performer with deep knowledge of house culture and technical precision."
+      "Level: Advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -820,6 +816,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4-5-6-7-8",
@@ -879,6 +876,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "264d31e773da1d2d0838f2714084c0af550f5d4b0ca3a59db6ff6f3d7ffe3d1d",
+ "input_fingerprint": "cf29c6a27e1e7d2aa158f0edf56a4f03145f6f552b8309c0971a2072214f554b",
  "hero_checked": null
 }

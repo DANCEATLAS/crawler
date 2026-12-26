@@ -1,11 +1,11 @@
 # Chhau — episode pack
 
-*Status: withheld-chapters · built 2026-12-23 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A commanding guru grounded in traditional martial techniques and storytelling.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Chhau, Chhou, Chho, Chhaau, Chau
 
 ## Episode 1 · Meet Chhau · 8 min
@@ -114,9 +114,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: count the rhythmic folk meter bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front; tempo progression: full
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
+None: the teaching of this dance is withheld.
 
 Sources (8): https://en.wikipedia.org/wiki/Chhau; https://www.wikidata.org/wiki/Q1071518; https://es.wikipedia.org/wiki/Danza_Chhau; https://fr.wikipedia.org/wiki/Chhau_(danse); https://pt.wikipedia.org/wiki/Dança-a-Chhau; https://de.wikipedia.org/wiki/Chhau; https://ich.unesco.org/en/RL/00337; https://archive.org/details/celebrationoflif0000pani

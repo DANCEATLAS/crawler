@@ -1,11 +1,11 @@
 # Huteng — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed reference footage; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic dance historian and acrobatics expert specializing in Silk Road performance traditions.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Huteng, Hutengwu, Húténgwǔ, Dance of the Barbaric Leap, Barbarian Leap Dance
 
 ## Episode 1 · Meet Huteng · 9 min
@@ -91,7 +91,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master static stance and arch preparation..
 NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An energetic dance historian and acrobatics expert specializing in Silk Road performance traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +114,7 @@ NARRATION: Step 1: Stance: Feet planted firmly on the carpet.
 NARRATION: Step 2: Preparation: Tilt face upward and arch the back.
 NARRATION: Footwork from the sources: Firm foot placement on a designated carpet followed by explosive upward and backward leaping launch.
 NARRATION: Drill: Practice firm planted stance on a marked carpet boundary.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -161,7 +160,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Develop upper-body arch and arm raising sync..
 NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An energetic dance historian and acrobatics expert specializing in Silk Road performance traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,7 +181,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Spinning: Execute rapid rotational turns on the spot.
 NARRATION: Drill: Combine foot planting with simultaneous arm lifting and torso extension.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -229,7 +227,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute backward leaping transitions..
 NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An energetic dance historian and acrobatics expert specializing in Silk Road performance traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -252,7 +249,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Backward Leap: Propel the body backward into a somersault or backflip.
 NARRATION: Step 2: Spinning: Execute rapid rotational turns on the spot.
 NARRATION: Drill: Drill explosive backward leap initiation from back-arch stance.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -316,9 +313,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 88 tutorial(s) of the classical-court family studied · videos studied: 88
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (classical-court) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 2; shoulders down; sindhet; 1 2 3 4; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui
 
 Sources (2): https://en.wikipedia.org/wiki/Huteng; https://www.wikidata.org/wiki/Q59343231

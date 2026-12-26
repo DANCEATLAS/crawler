@@ -1,11 +1,11 @@
 # Bomba — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A 'Bailador' from the Cepeda lineage—authoritative, rhythmic, and deeply connected to ancestral history.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Bomba, Bomba (música), Bomba (gênero musical)
 
 ## Episode 1 · Meet Bomba · 9 min
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Features 'barriles de bombas' (rum barrels with goatskin), 'cuás' (wooden sticks), and maracas.
 NARRATION: The 'primo' drum improvises while 'buleadores' keep the steady beat.
 NARRATION: Listen for the Barril Primo (Subidor), Barril Buleador (Seguidor), Cuás, Maraca.
-NARRATION: The pulse is 2/4, 4/4, or 6/8 at about 115 beats a minute.
+NARRATION: The pulse is 2/4, 4/4, or 6/8.
 NARRATION: A dense percussion-driven sound characterized by the sharp, high-pitched 'repique' of the lead drum mimicking a dancer's feet, over a steady, deep thumping of support drums and the clicking of wooden sticks.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Bombazos — Hermanos Emmanueli Náter
 ON SCREEN: Waveform or rhythm-pattern graphic: 3-3-2 (Sicá) or compound 6/8 (Yubá)
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Men wear white hats, white shirts, and black or white pants.
@@ -96,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the Sicá basic step.
 NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A 'Bailador' from the Cepeda lineage—authoritative, rhythmic, and deeply connected to ancestral history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,8 +112,9 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 4/4, or 6/8.
 NARRATION: Rhythm pattern: 3-3-2 (Sicá) or compound 6/8 (Yubá).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 80 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Paseo: Strolling around the circle to mark territory and space.
@@ -153,7 +154,7 @@ OPTIONS: Seated or supported option: Focus on 'piquetes' using hand claps or lap
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 115 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -169,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Introduction to Piquetes.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A 'Bailador' from the Cepeda lineage—authoritative, rhythmic, and deeply connected to ancestral history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,8 +185,9 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 4/4, or 6/8.
 NARRATION: Rhythm pattern: 3-3-2 (Sicá) or compound 6/8 (Yubá).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 80 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Despedida: Bowing to the drum to signal the end of the turn.
@@ -225,7 +226,7 @@ OPTIONS: Seated or supported option: Focus on 'piquetes' using hand claps or lap
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Soloist in the center of a circle (sobera'o).
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 115 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -241,7 +242,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: The Drum-Dance Challenge.
 NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A 'Bailador' from the Cepeda lineage—authoritative, rhythmic, and deeply connected to ancestral history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,8 +257,9 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 4/4, or 6/8.
 NARRATION: Rhythm pattern: 3-3-2 (Sicá) or compound 6/8 (Yubá).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 80 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Subir ritmo: Gradually increasing the speed and complexity of steps to challenge the drummer.
@@ -298,7 +299,7 @@ OPTIONS: Seated or supported option: Focus on 'piquetes' using hand claps or lap
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Soloist in the center of a circle (sobera'o).
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 115 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -311,9 +312,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Bomba (Puerto Rico). Meter 2/4, 4/4, or 6/8. Tempo about 115 bpm. Rhythm pattern: 3-3-2 (Sicá) or compound 6/8 (Yubá). Instruments: Barril Primo (Subidor), Barril Buleador (Seguidor), Cuás, Maraca. Vocal style: Antiphonal call-and-response; lead singer (cantador) improvises verses.. Form: Verse-chorus alternation with improvised lyrics.. Mood: defiant, communal, energetic, rhythmic. It should sound like this: A dense percussion-driven sound characterized by the sharp, high-pitched 'repique' of the lead drum mimicking a dancer's feet, over a steady, deep thumping of support drums and the clicking of wooden sticks. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Bomba (Puerto Rico). Meter 2/4, 4/4, or 6/8. Rhythm pattern: 3-3-2 (Sicá) or compound 6/8 (Yubá). Instruments: Barril Primo (Subidor), Barril Buleador (Seguidor), Cuás, Maraca. Vocal style: Antiphonal call-and-response; lead singer (cantador) improvises verses.. Form: Verse-chorus alternation with improvised lyrics.. Mood: defiant, communal, energetic, rhythmic. It should sound like this: A dense percussion-driven sound characterized by the sharp, high-pitched 'repique' of the lead drum mimicking a dancer's feet, over a steady, deep thumping of support drums and the clicking of wooden sticks. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 80 bpm); lesson_full (chapters: dance it to the music, 240 s, 115 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Bombazos — Hermanos Emmanueli Náter
 
@@ -334,7 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back, side; tempo progression: full
 Cues: y cierra; y uno dos tres cuatro cinco seis siete ocho

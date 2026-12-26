@@ -2,7 +2,7 @@
  "slug": "eccentric-dance",
  "name": "Eccentric dance",
  "pack_version": "e2",
- "built_at": "2026-12-24T19:37:24Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-19T19:16:28Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic stage comedian and dance historian who models exaggerated physical comedy with effortless joint control.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Eccentric dance",
@@ -229,8 +228,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Isolate the legs to produce the signature rubbery wobble..",
-      "Level: Level 1: Unlocking the Joints. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic stage comedian and dance historian who models exaggerated physical comedy with effortless joint control."
+      "Level: Level 1: Unlocking the Joints. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -280,7 +278,7 @@
       "Drill: Side-to-side knee softening and snaking"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -380,8 +378,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Travel across the floor while maintaining disassociated upper and lower body movements..",
-      "Level: Level 2: The Rubber Walk. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic stage comedian and dance historian who models exaggerated physical comedy with effortless joint control."
+      "Level: Level 2: The Rubber Walk. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -430,7 +427,7 @@
       "Drill: Loose-leg crossing strides"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -533,8 +530,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Integrate sudden comic kicks and hops without losing character fluidity..",
-      "Level: Level 3: Legmania Explosions. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic stage comedian and dance historian who models exaggerated physical comedy with effortless joint control."
+      "Level: Level 3: Legmania Explosions. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -583,7 +579,7 @@
       "Drill: Air kick into soft-knee landing"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -789,41 +785,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "42 tutorial(s) of the stage-contemporary family studied",
-  "videos_studied": 42,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (stage-contemporary) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "",
   "counting_basis": "missing",
-  "demonstration": [
-   "views used by most teachers: front, side, back",
-   "tempo progression: slow → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "split your legs",
-   "lets start with arms",
-   "make sure that you're grounded",
-   "feel yourself and just have fun",
-   "take your time",
-   "don't lose your balance",
-   "tight core",
-   "strong arms",
-   "push to the ceiling",
-   "rounded back over",
-   "up to your knees",
-   "stand all the way up"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "warmup",
-   "breakdown",
-   "follow_along",
-   "slow_practice",
-   "full_demo",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -839,6 +805,6 @@
  "claims_verified": 9,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "bf33304dd048fe61ad767e34302301115b7634b6a1ed5cee61f52dbbafe6815c",
+ "input_fingerprint": "eaefedb956acf3387cb31ef976f3196bece18d52a45b7d164bf97bcca63a203d",
  "hero_checked": "pass"
 }

@@ -1,11 +1,11 @@
 # Bomba — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A warm, authoritative Afro-Puerto Rican Bombera from a legendary tradition family.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Bomba, bomba puertorriqueña, baile de bomba, bomba y plena
 
 ## Episode 1 · Meet Bomba · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the Paseo and basic Sicá walking step inside the circle..
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A warm, authoritative Afro-Puerto Rican Bombera from a legendary tradition family.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +120,7 @@ NARRATION: Step 1: Paseo: Stroll around the batey circle to establish spatial pr
 NARRATION: Step 2: Piquete: Execute improvised rhythmic footwork and body gestures with elegance and firmness, initiating a direct dialogue with the lead drummer.
 NARRATION: Footwork from the sources: Piquetes consisting of sharp, improvised foot strikes, heel-toe accents, rapid steps, and rhythm accelerations.
 NARRATION: Drill: Practice walking the circle perimeter in time with the buleador beat.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Incorporate skirt manipulation and execute basic piquetes..
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A warm, authoritative Afro-Puerto Rican Bombera from a legendary tradition family.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +191,7 @@ NEEDS: tempo
 NARRATION: Step 1: Cuembé Marcha: Perform the marching basic step alternative for the Cuembé rhythm.
 NARRATION: Step 2: Yuba Sencillo: Execute the single basic footwork pattern for 6/8 Yubá rhythms.
 NARRATION: Drill: Practice holding skirt hem between waist and chest height.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -243,7 +241,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Engage in full improvisational dialogue with the subidor drummer..
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A warm, authoritative Afro-Puerto Rican Bombera from a legendary tradition family.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -267,7 +264,7 @@ NEEDS: tempo
 NARRATION: Step 1: Yuba Sencillo: Execute the single basic footwork pattern for 6/8 Yubá rhythms.
 NARRATION: Step 2: Yuba Doble: Execute the double basic footwork pattern for 6/8 Yubá rhythms.
 NARRATION: Drill: Sequence 3-4 distinct piquete combinations with accelerating tempo.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -335,9 +332,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 88 tutorial(s) of the african-diaspora family studied · videos studied: 88
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (african-diaspora) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; bend your knees; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; flexin de rodillas; movimiento de cadera; lado lado
 
 Sources (7): https://en.wikipedia.org/wiki/Bomba_(Puerto_Rico); https://www.wikidata.org/wiki/Q2278063; https://es.wikipedia.org/wiki/Bomba_(música); https://fr.wikipedia.org/wiki/Bomba; https://pt.wikipedia.org/wiki/Bomba_(gênero_musical); https://it.wikipedia.org/wiki/Bomba_(musica); https://archive.org/details/Pokemon_Revista_27

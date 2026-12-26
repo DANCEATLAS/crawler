@@ -1,11 +1,11 @@
 # Bhangra — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced Punjabi folk dancer and dhol player who combines historical knowledge with energetic, ground-up rhythmic instruction.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Bhangra, bhangra dance, Punjabi bhangra
 
 ## Episode 1 · Meet Bhangra · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the syncopated knee bounce and upright posture matching the dhol beat..
 NARRATION: Level: Level 1: The Pulse. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Punjabi folk dancer and dhol player who combines historical knowledge with energetic, ground-up rhythmic instruction.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -172,7 +171,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrate thrusting overhead arms and basic forward kicks..
 NARRATION: Level: Level 2: Arms and Elevation. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Punjabi folk dancer and dhol player who combines historical knowledge with energetic, ground-up rhythmic instruction.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -246,7 +244,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute explosive leaps and respond to boli phrase changes..
 NARRATION: Level: Level 3: Leaps and Transitions. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Punjabi folk dancer and dhol player who combines historical knowledge with energetic, ground-up rhythmic instruction.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -338,7 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 8
 Cues: always smile; always hopping; shoulder movement; keep an unlocked knee; shift your weight onto your right leg; flex the foot; try it slow

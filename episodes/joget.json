@@ -2,7 +2,7 @@
  "slug": "joget",
  "name": "Joget",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-16T20:38:23Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A charismatic Malaccan elder who balances historical precision with a playful, inviting energy.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Joget",
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the simultaneous 2/4 and 6/8 bounce.",
-      "Level: The Pulse. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic Malaccan elder who balances historical precision with a playful, inviting energy."
+      "Level: The Pulse. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -373,8 +371,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute the forward-backward footwork.",
-      "Level: The Tease. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic Malaccan elder who balances historical precision with a playful, inviting energy."
+      "Level: The Tease. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -518,8 +515,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Join the communal circle.",
-      "Level: The Lambak. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic Malaccan elder who balances historical precision with a playful, inviting energy."
+      "Level: The Lambak. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -749,6 +745,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4-5-6-7-8",
@@ -821,6 +818,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "77b4af7c33165e6225b12ccb558c60d00b088ca5f0a0bc1f3eadf11f8dc010ff",
+ "input_fingerprint": "5d62da5a9d8631446251ebf4a4c29411ccad1c6984e03e71c3a6819164cda3a4",
  "hero_checked": "pass"
 }

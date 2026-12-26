@@ -1,11 +1,11 @@
 # Blues dance — episode pack
 
-*Status: draft · built 2026-12-24 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A precise, historically grounded cultural dance educator emphasizing control, rhythm, and body awareness.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Blues dance, Blues dancing, Slow drag, Jukin', Ballroomin' blues
 
 ## Episode 1 · Meet Blues dance · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Establish grounded posture and basic weight shifts..
 NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A precise, historically grounded cultural dance educator emphasizing control, rhythm, and body awareness.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -168,7 +167,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Incorporate torso articulation and basic styling..
 NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A precise, historically grounded cultural dance educator emphasizing control, rhythm, and body awareness.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -242,7 +240,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Master complex idiom movements and improvisational control..
 NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A precise, historically grounded cultural dance educator emphasizing control, rhythm, and body awareness.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -333,7 +330,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front; tempo progression: slow; repetitions per step: about 2
 Cues: step pulse step pulse; collect our weight on one foot; make sure the elbow is pointing down

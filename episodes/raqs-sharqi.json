@@ -2,7 +2,7 @@
  "slug": "raqs-sharqi",
  "name": "Raqs Sharqi",
  "pack_version": "e2",
- "built_at": "2026-12-24T19:37:25Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-24T17:31:11Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A seasoned Egyptian-trained stage soloist who contextualises orchestral music interpretation and Cairo theatrical history.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Raqs Sharqi",
@@ -229,8 +228,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Raqs Sharqi.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned Egyptian-trained stage soloist who contextualises orchestral music interpretation and Cairo theatrical history."
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -374,8 +372,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Raqs Sharqi.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned Egyptian-trained stage soloist who contextualises orchestral music interpretation and Cairo theatrical history."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -518,8 +515,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Raqs Sharqi.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned Egyptian-trained stage soloist who contextualises orchestral music interpretation and Cairo theatrical history."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -808,6 +804,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4 / 5-6-7-8",
@@ -872,6 +869,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "92f8a3fac0cfd593dab2722c139d9b1fb7d980955fa27a8027d9e3ae05c176e4",
+ "input_fingerprint": "e7bff65c8c19612af0ce5f2d7e02c14a5349379c524e3072e7edda0203a66b98",
  "hero_checked": null
 }

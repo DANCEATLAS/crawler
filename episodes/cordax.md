@@ -1,11 +1,11 @@
 # cordax — episode pack
 
-*Status: withheld-chapters · built 2026-12-25 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** cordax, kordax, cordace, motus ionici
 
 ## Episode 1 · Meet cordax · 8 min
@@ -111,9 +111,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
-Counting: count the Trochaic bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
+None: the teaching of this dance is withheld.
 
 Sources (5): https://en.wikipedia.org/wiki/Cordax; https://www.wikidata.org/wiki/Q730233; https://fr.wikipedia.org/wiki/Cordax; https://de.wikipedia.org/wiki/Cordax; https://it.wikipedia.org/wiki/Cordace

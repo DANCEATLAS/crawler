@@ -2,7 +2,7 @@
  "slug": "assiko",
  "name": "Assiko",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:31Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-08T00:14:22Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A charismatic Bassa elder or professional dancer who emphasizes the connection to the ground and the joy of the rhythm.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Assiko",
@@ -128,7 +127,7 @@
      "The primary instrumentation consists of an acoustic guitar and a singer.",
      "The defining rhythmic element is an empty bottle struck with metal knives and forks.",
      "Listen for the Acoustic guitar, Empty glass bottle, Metal knives and forks, Double bass.",
-     "The pulse is 4/4 at about 120 beats a minute.",
+     "The pulse is 4/4.",
      "A bright, acoustic guitar melody layered over a constant, sharp metallic clicking produced by knives hitting a bottle. The sound is driving and high-energy, often accompanied by soulful vocals."
     ],
     "on_screen": [
@@ -136,7 +135,10 @@
      "Listen later: Assiko Aladin — Jean Bikoko Aladin",
      "Waveform or rhythm-pattern graphic: Pulsating metallic strikes on glass"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -228,8 +230,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic hip rotation.",
-      "Level: The Pulse. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic Bassa elder or professional dancer who emphasizes the connection to the ground and the joy of the rhythm."
+      "Level: The Pulse. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -261,9 +262,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -343,7 +347,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -376,8 +380,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute the small shuffling steps.",
-      "Level: The Glide. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic Bassa elder or professional dancer who emphasizes the connection to the ground and the joy of the rhythm."
+      "Level: The Glide. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -409,9 +412,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -490,7 +496,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -523,8 +529,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Dance while changing heights.",
-      "Level: The Level Shift. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic Bassa elder or professional dancer who emphasizes the connection to the ground and the joy of the rhythm."
+      "Level: The Level Shift. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -556,9 +561,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -638,7 +646,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -664,7 +672,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Pulsating metallic strikes on glass",
   "instruments": [
@@ -688,7 +696,7 @@
   "listen_before_composing": [
    "Assiko Aladin — Jean Bikoko Aladin"
   ],
-  "prompt": "Original instrumental composition in the musical world of Assiko (Cameroon). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Pulsating metallic strikes on glass. Instruments: Acoustic guitar, Empty glass bottle, Metal knives and forks, Double bass, Drums, Brass. Vocal style: Lead singer often in Bassa language. Form: Guitar-driven cycles with percussive bottle accompaniment. Mood: Pulsating, Festive, Metallic, Rhythmic, Exhilarating. It should sound like this: A bright, acoustic guitar melody layered over a constant, sharp metallic clicking produced by knives hitting a bottle. The sound is driving and high-energy, often accompanied by soulful vocals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Assiko (Cameroon). Meter 4/4. Rhythm pattern: Pulsating metallic strikes on glass. Instruments: Acoustic guitar, Empty glass bottle, Metal knives and forks, Double bass, Drums, Brass. Vocal style: Lead singer often in Bassa language. Form: Guitar-driven cycles with percussive bottle accompaniment. Mood: Pulsating, Festive, Metallic, Rhythmic, Exhilarating. It should sound like this: A bright, acoustic guitar melody layered over a constant, sharp metallic clicking produced by knives hitting a bottle. The sound is driving and high-energy, often accompanied by soulful vocals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -704,13 +712,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -830,6 +838,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "the teacher does not use a standard counting scheme, but emp",
@@ -854,6 +863,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the hero video's vision check",
   "licensed reference footage"
@@ -866,6 +876,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "c308fdbe794f6de9d0bc9db0c7e8a546be566e72b89e4ff1ff5b399252a5f30f",
+ "input_fingerprint": "6642204056779af386b4e6a80fab2b7d11290dcc9843696f6d2713911d7f4df5",
  "hero_checked": null
 }

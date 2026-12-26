@@ -2,7 +2,7 @@
  "slug": "morna",
  "name": "morna",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-13T17:56:20Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A Cape Verdean cultural historian or traditional dancer.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "morna",
@@ -222,8 +221,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic partner sway..",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A Cape Verdean cultural historian or traditional dancer."
+      "Level: Beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -269,7 +267,7 @@
       "Drill: Practice swaying to a 2/4 beat."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -365,8 +363,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of morna.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A Cape Verdean cultural historian or traditional dancer."
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -410,7 +407,7 @@
       "Step 2: Sway body twice to the left side during one bar of music."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -506,8 +503,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of morna.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A Cape Verdean cultural historian or traditional dancer."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -551,7 +547,7 @@
       "Step 2: Sway body twice to the right side during the next bar of music."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -746,40 +742,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "65 tutorial(s) of the ballroom-partner family studied",
-  "videos_studied": 65,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (ballroom-partner) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full",
-   "repetitions per step: about 3"
-  ],
-  "cues": [
-   "1-2-3",
-   "side close side",
-   "side together side",
-   "1 2 3",
-   "side",
-   "slow slow quick quick",
-   "triple step",
-   "man starts with right foot forward",
-   "lady starts with left foot back",
-   "schritt schrg zurck",
-   "doppel vorwrts",
-   "schritt links"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "recap",
-   "music_practice"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -800,6 +767,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "8f7b01100740faa2bb65aea71d2e63c45b30e93d3a4f3ed4b1d1bc35efcddf3a",
+ "input_fingerprint": "9fa527ebd922258508267824877dac91cea65a96c2efc69220bda821f8909102",
  "hero_checked": "pass"
 }

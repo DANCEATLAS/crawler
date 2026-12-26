@@ -1,11 +1,11 @@
 # sanding — episode pack
 
-*Status: withheld-chapters · built 2026-12-24 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An exacting, warm rhythm-tap historian focused on acoustic nuance, spatial discipline, and precise ankle articulation.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** sanding, sand dancing, sand jigging
 
 ## Episode 1 · Meet sanding · 8 min
@@ -114,9 +114,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 42 tutorial(s) of the stage-contemporary family studied · videos studied: 42
-Counting: count the 2/2 bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: split your legs; lets start with arms; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; tight core; strong arms; push to the ceiling; rounded back over; up to your knees; stand all the way up
+None: the teaching of this dance is withheld.
 
 Sources (3): https://en.wikipedia.org/wiki/Sanding_(dance); https://www.wikidata.org/wiki/Q7416372; https://archive.org/details/CMJ_1955111601

@@ -2,7 +2,7 @@
  "slug": "calypso-dance",
  "name": "Calypso (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-13T01:41:48Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "Dynamic Trinidadian cultural historian and master dancer focused on precision, endurance, and cultural respect.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Calypso (dance)",
    "limbo",
@@ -349,40 +346,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
-  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-  "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, side",
-   "tempo progression: slow"
-  ],
-  "cues": [
-   "spread the legs apart",
-   "hands out",
-   "bend the back",
-   "take it one foot at a time"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "breakdown",
-   "follow_along",
-   "full_demo"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Limbo approach",
-    "counts": "",
-    "description": "Spread legs apart, extend arms, and bend the back while moving one foot at a time."
-   },
-   {
-    "name": "Limbo crawl",
-    "counts": "",
-    "description": "Maintain a deep back bend while crawling under the bar."
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "licensed reference footage"
@@ -398,6 +362,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "fc69c4ff71e750d7dc44e277f81d24d34e5048dc46cf25cb660510142c6a1fc4",
+ "input_fingerprint": "7a3d5cf62f5ff2f8c67a8468cc7d0ad6cb1a56263e692b63b9004ccdb950421e",
  "hero_checked": "pass"
 }

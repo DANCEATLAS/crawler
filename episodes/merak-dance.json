@@ -2,7 +2,7 @@
  "slug": "merak-dance",
  "name": "Merak dance",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-07T17:07:26Z",
  "qc_score": 8.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A Sundanese classical dance instructor familiar with the Tjeje Soemantri choreographic repertoire.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Merak dance",
@@ -219,8 +218,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Merak dance.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A Sundanese classical dance instructor familiar with the Tjeje Soemantri choreographic repertoire."
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -361,8 +359,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Merak dance.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A Sundanese classical dance instructor familiar with the Tjeje Soemantri choreographic repertoire."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -503,8 +500,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Merak dance.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A Sundanese classical dance instructor familiar with the Tjeje Soemantri choreographic repertoire."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -784,6 +780,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "5-6-7-8 and 1-2-3-4-5-6-7-8",
@@ -876,6 +873,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4e852a08afc1c6f7b8a548f002bf72bed2698e4086a37b4f462922717150b7aa",
+ "input_fingerprint": "749e571f9c72bb880eb26442fcef97c7b98962e3d3aa9f62005e5412fbbdbcd2",
  "hero_checked": "pass"
 }

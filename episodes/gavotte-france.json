@@ -2,7 +2,7 @@
  "slug": "gavotte-france",
  "name": "Gavotte",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-16T20:12:30Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A meticulous Baroque dance master who emphasizes 'nobility' and 'precision' over speed.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Gavotte",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the half-measure upbeat.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A meticulous Baroque dance master who emphasizes 'nobility' and 'precision' over speed."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -376,8 +374,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: The Baroque Contretemps.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A meticulous Baroque dance master who emphasizes 'nobility' and 'precision' over speed."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -526,8 +523,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Gavotte.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A meticulous Baroque dance master who emphasizes 'nobility' and 'precision' over speed."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -771,6 +767,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "the teacher does not use a formal counting scheme, but descr",
@@ -819,6 +816,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "9b963bac5b50d037ab4a7ee49c951bba638cba8eecff7c9e00258ecc8efc6144",
+ "input_fingerprint": "d385fa84aa29f21f95c02562f740b54eb3ab29ddb69f59ef0d77258b169c7679",
  "hero_checked": "pass"
 }

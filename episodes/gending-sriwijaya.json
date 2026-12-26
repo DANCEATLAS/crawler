@@ -2,7 +2,7 @@
  "slug": "gending-sriwijaya",
  "name": "Gending Sriwijaya",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-27T19:53:04Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A master Palembang dance artist skilled in court rituals and historical South Sumatran traditions.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Gending Sriwijaya"
@@ -223,8 +222,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Gending Sriwijaya.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A master Palembang dance artist skilled in court rituals and historical South Sumatran traditions."
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -366,8 +364,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Gending Sriwijaya.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A master Palembang dance artist skilled in court rituals and historical South Sumatran traditions."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -509,8 +506,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Gending Sriwijaya.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A master Palembang dance artist skilled in court rituals and historical South Sumatran traditions."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -782,6 +778,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "4 tutorial(s) of this dance studied",
   "videos_studied": 4,
   "counting": "",
@@ -873,6 +870,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "995ab38e7f8e79692e4c9f847b4a89f9ca3dffcc7e2a4bfc3d7d063e3b6e7e18",
+ "input_fingerprint": "eff909bd8749b5d7619e6f4141598e9ac7a815fa93b882eb5e3416da14a1044c",
  "hero_checked": "pass"
 }

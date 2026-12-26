@@ -1,11 +1,11 @@
 # Grizzly Bear — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A sharp-witted 1910s dance hall regular who values expression over etiquette.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Grizzly Bear, Pas de l'ours, Grizzly Dance
 
 ## Episode 1 · Meet Grizzly Bear · 9 min
@@ -99,7 +99,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the heavy, turned-out gait.
 NARRATION: Level: The Bear Walk. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A sharp-witted 1910s dance hall regular who values expression over etiquette.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -124,7 +123,7 @@ NARRATION: Step 1: Assume a close chest-to-chest embrace with partner
 NARRATION: Step 2: Place arms loosely on partner's shoulders with fingers curled like claws
 NARRATION: Footwork from the sources: Walking steps performed with feet turned outward; heavy, swaying gait mimicking a bear.
 NARRATION: Drill: Walk in time to a ragtime beat with feet turned outward
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -173,7 +172,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Establish the signature Grizzly hold.
 NARRATION: Level: The Embrace. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A sharp-witted 1910s dance hall regular who values expression over etiquette.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -197,7 +195,7 @@ NEEDS: tempo
 NARRATION: Step 1: Rock the torso and abdomen forward and back in time with the music
 NARRATION: Step 2: Add syncopated 'wriggling' of the trunk during turns
 NARRATION: Drill: Partner up in a close chest-to-chest position
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -247,7 +245,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Add syncopation and improvisation.
 NARRATION: Level: The Ragtime Wriggle. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A sharp-witted 1910s dance hall regular who values expression over etiquette.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -271,7 +268,7 @@ NEEDS: tempo
 NARRATION: Step 1: Rock the torso and abdomen forward and back in time with the music
 NARRATION: Step 2: Add syncopated 'wriggling' of the trunk during turns
 NARRATION: Drill: Introduce a 'wriggling' motion of the trunk while turning
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -340,9 +337,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 214 tutorial(s) of the street-urban family studied · videos studied: 214
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (street-urban) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; let's go; cross; 5-6-7-8; bend your knees; 5 6 7 8; lean back; hit; 1 2 3 4; slow down; stop; shoulders back
 
 Sources (6): https://en.wikipedia.org/wiki/Grizzly_Bear_(dance); https://www.wikidata.org/wiki/Q5609781; https://fr.wikipedia.org/wiki/Pas_de_l'ours; https://archive.org/details/cu31924030998680; https://archive.org/details/rockymountainwo02millgoog; https://archive.org/details/rockymountainwo00unkngoog

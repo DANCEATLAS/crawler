@@ -2,7 +2,7 @@
  "slug": "traditional-vietnamese-dance",
  "name": "Traditional Vietnamese dance",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:30Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-12T02:36:28Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A poised veteran practitioner of Huế court dance who teaches with ceremonial precision, emphasizing respect for court heritage and prop handling.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Traditional Vietnamese dance",
@@ -231,8 +230,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Traditional Vietnamese dance.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A poised veteran practitioner of Huế court dance who teaches with ceremonial precision, emphasizing respect for court heritage and prop handling."
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -374,8 +372,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Traditional Vietnamese dance.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A poised veteran practitioner of Huế court dance who teaches with ceremonial precision, emphasizing respect for court heritage and prop handling."
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -517,8 +514,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Traditional Vietnamese dance.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A poised veteran practitioner of Huế court dance who teaches with ceremonial precision, emphasizing respect for court heritage and prop handling."
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -784,6 +780,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "5-6-7-8 and 1-2-3-4",
@@ -853,6 +850,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "0e0aeb8be4939792c820ae7270848902d94d568278bc336de086cefd75519178",
+ "input_fingerprint": "644e8c69f359341afde52b7de803c5aa42dc41111d53254596da4b53db279b1b",
  "hero_checked": "pass"
 }

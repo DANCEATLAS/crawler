@@ -2,7 +2,7 @@
  "slug": "mambo-dance",
  "name": "Mambo (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-29T18:41:26Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An exacting, charismatic New York mambo veteran grounded in the Palladium lineage, teaching with rhythmic vocalizations, crisp counts, and deep cultural reverence.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Mambo (dance)",
@@ -234,8 +233,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 4/4 timing with the essential pause on count 1.",
-      "Level: Level 1: The Pulse. Difficulty of the dance overall: advanced.",
-      "Your instructor: An exacting, charismatic New York mambo veteran grounded in the Palladium lineage, teaching with rhythmic vocalizations, crisp counts, and deep cultural reverence."
+      "Level: Level 1: The Pulse. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -385,8 +383,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute the directional shift cleanly on count two.",
-      "Level: Level 2: The Break on 2. Difficulty of the dance overall: advanced.",
-      "Your instructor: An exacting, charismatic New York mambo veteran grounded in the Palladium lineage, teaching with rhythmic vocalizations, crisp counts, and deep cultural reverence."
+      "Level: Level 2: The Break on 2. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -535,8 +532,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Transition seamlessly between closed frame and freestyle jazz-influenced shines.",
-      "Level: Level 3: The Palladium Connection. Difficulty of the dance overall: advanced.",
-      "Your instructor: An exacting, charismatic New York mambo veteran grounded in the Palladium lineage, teaching with rhythmic vocalizations, crisp counts, and deep cultural reverence."
+      "Level: Level 3: The Palladium Connection. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -806,6 +802,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4",
@@ -851,6 +848,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "fbd2b291d558ed70abb1ca934b4107039bebcc58a3848f679217d912eba7a50c",
+ "input_fingerprint": "9eab10336f1cb7a2935f9371aa5919708096351d5a3971fe2642eb9e049ab676",
  "hero_checked": "pass"
 }

@@ -1,11 +1,11 @@
 # Zeybek — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A dignified Aegean folk dancer demonstrating calm authority, precision of balance, and historical respect for the Efe tradition.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Zeybek, Efe dance, Harmandalı, Zeibek, Ağır Zeybek
 
 ## Episode 1 · Meet Zeybek · 9 min
@@ -101,7 +101,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the 9-beat pulse and high eagle arm posture.
 NARRATION: Level: Basic. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A dignified Aegean folk dancer demonstrating calm authority, precision of balance, and historical respect for the Efe tradition.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -173,7 +172,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the Gezinleme promenade and structural pauses.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A dignified Aegean folk dancer demonstrating calm authority, precision of balance, and historical respect for the Efe tradition.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -247,7 +245,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Combine deep knee drops with full space navigation.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A dignified Aegean folk dancer demonstrating calm authority, precision of balance, and historical respect for the Efe tradition.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -342,7 +339,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 9/4
 Demonstration: views used by most teachers: front; tempo progression: full
 Cues: leme; bas - ek; kol sallama; gezinleme; hazrlk; dz; selam; eme - 1; eme - 2; atik

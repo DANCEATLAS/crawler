@@ -2,7 +2,7 @@
  "slug": "sardana",
  "name": "Sardana",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-10T01:08:52Z",
  "qc_score": 9.65,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A seasoned 'sardanista' from a local colla, emphasizing precision, history, and the 'spirit of brotherhood'.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Sardana",
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the Curts.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned 'sardanista' from a local colla, emphasizing precision, history, and the 'spirit of brotherhood'."
+      "Level: 1. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -377,8 +375,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Transition to Llargs.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned 'sardanista' from a local colla, emphasizing precision, history, and the 'spirit of brotherhood'."
+      "Level: 2. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -528,8 +525,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: The Final Beat.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned 'sardanista' from a local colla, emphasizing precision, history, and the 'spirit of brotherhood'."
+      "Level: 3. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -815,6 +811,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3",
@@ -877,6 +874,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "1d68f04f30665387dfa9a865c9866d9bf2b4fd9744164eb6ad18040c7cce2e3a",
+ "input_fingerprint": "ceae2dda9b1dc4c8aad2e9a4a9e46046947a6bf59791eedd55db194d5fc19337",
  "hero_checked": "pass"
 }

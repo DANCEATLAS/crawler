@@ -2,7 +2,7 @@
  "slug": "casino-cuban",
  "name": "Casino",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-02T07:35:04Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Knowledgeable, rhythmic, and culturally grounded.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Casino",
@@ -233,8 +232,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic guapea step..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Knowledgeable, rhythmic, and culturally grounded."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -384,8 +382,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute basic partner turns..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Knowledgeable, rhythmic, and culturally grounded."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -533,8 +530,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Incorporate Afro-Cuban styling..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Knowledgeable, rhythmic, and culturally grounded."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -798,6 +794,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8 / quick-quick-slow",
@@ -891,6 +888,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "132362a0a3e8d0a92fe92597bb4cd8c10ab18c1b837ce786f4508b215d7f78ea",
+ "input_fingerprint": "3918b3f765e35e510f92cc96042a1e590d9a1ab045355f80149dc067921fb005",
  "hero_checked": "pass"
 }

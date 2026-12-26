@@ -1,11 +1,11 @@
 # Tufo — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A senior woman from a Nampula Tufo group, emphasizing precision in torso movement and the cultural pride of the capulana.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Tufo
 
 ## Episode 1 · Meet Tufo · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the kneeling posture.
 NARRATION: Level: The Foundation. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A senior woman from a Nampula Tufo group, emphasizing precision in torso movement and the cultural pride of the capulana.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +120,7 @@ NARRATION: Step 1: Kneel on the ground with a straight back
 NARRATION: Step 2: Sway the upper torso rhythmically from side to side
 NARRATION: Footwork from the sources: Traditionally none (kneeling); modern versions involve moving the whole body
 NARRATION: Drill: Maintain a stable kneeling position for 3 minutes
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -168,7 +167,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Coordinate singing and movement.
 NARRATION: Level: The Pulse. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A senior woman from a Nampula Tufo group, emphasizing precision in torso movement and the cultural pride of the capulana.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +188,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Transition to standing (modern variant) while maintaining upper body undulation
 NARRATION: Drill: Clap the basic tambourine rhythm while kneeling
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -237,7 +235,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Transition to standing movement.
 NARRATION: Level: The Evolution. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A senior woman from a Nampula Tufo group, emphasizing precision in torso movement and the cultural pride of the capulana.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -260,7 +257,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Sing in call-and-response while maintaining the torso rhythm
 NARRATION: Step 2: Transition to standing (modern variant) while maintaining upper body undulation
 NARRATION: Drill: Rise from kneeling to standing without breaking the torso rhythm
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -325,9 +322,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (3): https://en.wikipedia.org/wiki/Tufo_(dance); https://www.wikidata.org/wiki/Q7851509; https://pt.wikipedia.org/wiki/Tufo_(dança)

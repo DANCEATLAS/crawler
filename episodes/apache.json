@@ -2,7 +2,7 @@
  "slug": "apache",
  "name": "Apache",
  "pack_version": "e2",
- "built_at": "2026-12-24T19:37:23Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-11-10T17:52:30Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A professional dancer with a background in stage combat and historical dance.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Apache",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic waltz step.",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A professional dancer with a background in stage combat and historical dance."
+      "Level: Beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -280,7 +278,7 @@
       "Drill: Waltz box step"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -379,8 +377,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate dramatic gestures.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A professional dancer with a background in stage combat and historical dance."
+      "Level: Intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -428,7 +425,7 @@
       "Drill: Mock slap timing"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -530,8 +527,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute controlled lifts.",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A professional dancer with a background in stage combat and historical dance."
+      "Level: Advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -579,7 +575,7 @@
       "Drill: Safe lifting mechanics"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -783,41 +779,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "42 tutorial(s) of the stage-contemporary family studied",
-  "videos_studied": 42,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (stage-contemporary) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2-3, 2-2-3 (three counts a bar)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, side, back",
-   "tempo progression: slow → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "split your legs",
-   "lets start with arms",
-   "make sure that you're grounded",
-   "feel yourself and just have fun",
-   "take your time",
-   "don't lose your balance",
-   "tight core",
-   "strong arms",
-   "push to the ceiling",
-   "rounded back over",
-   "up to your knees",
-   "stand all the way up"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "warmup",
-   "breakdown",
-   "follow_along",
-   "slow_practice",
-   "full_demo",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -838,6 +804,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "1004d34541b9cae068052f056995883eec3ceef72e62ae6d5cfa92cc1f3b2cf2",
+ "input_fingerprint": "acf82d2f0b6cd81b3e539d7d150f3a3db9241c58570379a6e21d8a4e0bd7d676",
  "hero_checked": "pass"
 }

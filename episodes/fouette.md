@@ -1,11 +1,11 @@
 # Fouetté — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A rigorous classical ballet répétiteur
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Fouetté, 32 fouettés en tournant, fouetté en tournant
 
 ## Episode 1 · Meet Fouetté · 9 min
@@ -105,7 +105,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Understand the basic plié and leg extension.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A rigorous classical ballet répétiteur
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -176,7 +175,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Fouetté.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A rigorous classical ballet répétiteur
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,7 +257,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Fouetté.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A rigorous classical ballet répétiteur
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -344,7 +341,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2
 Demonstration: views used by most teachers: front, side; tempo progression: slow; repetitions per step: about 10
 Cues: stand like a soldier; close your ribcage; high high pass; squeeze your deep outward rotators; down-up-in; flick your head; sit in a chair; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked

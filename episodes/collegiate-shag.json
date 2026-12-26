@@ -2,7 +2,7 @@
  "slug": "collegiate-shag",
  "name": "Collegiate Shag",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-17T20:13:39Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Energetic swing dance historian",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Collegiate Shag",
@@ -222,8 +221,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 6-count basic bounce.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Energetic swing dance historian"
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -367,8 +365,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Collegiate Shag.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Energetic swing dance historian"
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -509,8 +506,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Collegiate Shag.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Energetic swing dance historian"
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -750,6 +746,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "1-and-2, 3-and-4, 5-and-6",
@@ -813,6 +810,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "d2bb5fd3940fb536e9e8acf671966dd83ab58aa7f5b78c777cd29b414bf325b7",
+ "input_fingerprint": "4a296d6a999c1682d70959ea4559041b7ffb698e556ba29a5384f4746934d352",
  "hero_checked": "pass"
 }

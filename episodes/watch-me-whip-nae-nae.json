@@ -2,7 +2,7 @@
  "slug": "watch-me-whip-nae-nae",
  "name": "Watch Me (Whip/Nae Nae)",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:30Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-04T18:33:06Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic urban dance instructor focused on rhythm, enthusiasm, and accessible group participation.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Watch Me (Whip/Nae Nae)",
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Watch Me (Whip/Nae Nae).",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic urban dance instructor focused on rhythm, enthusiasm, and accessible group participation."
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -370,8 +368,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Watch Me (Whip/Nae Nae).",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic urban dance instructor focused on rhythm, enthusiasm, and accessible group participation."
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -514,8 +511,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Watch Me (Whip/Nae Nae).",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic urban dance instructor focused on rhythm, enthusiasm, and accessible group participation."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -772,6 +768,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
@@ -861,6 +858,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "174353ca40aba41005793b21bd29c474b3203a60e5d0c6fae4aae5560bd98517",
+ "input_fingerprint": "4f44ad81e8e9bb7620abce1b72edb4a6cbc9e87a55f8adab64be64850e786e6c",
  "hero_checked": "pass"
 }

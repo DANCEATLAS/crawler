@@ -1,11 +1,11 @@
 # Bugg — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A friendly, experienced Swedish social dancer.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Bugg, Swedish rock'n' swing
 
 ## Episode 1 · Meet Bugg · 9 min
@@ -94,7 +94,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Learn basic step patterns.
 NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A friendly, experienced Swedish social dancer.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +114,7 @@ NARRATION: Step 1: Leader: Step left on beat 1 or 3, step right on beat 2 or 4.
 NARRATION: Step 2: Follower: Step on every beat, left foot on 2 and 4, right foot on 1 and 3.
 NARRATION: Footwork from the sources: Leader: left on 1/3, right on 2/4. Follower: steps on every beat.
 NARRATION: Drill: Practice leader footwork on 1-2-3-4
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -162,7 +161,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bugg.
 NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A friendly, experienced Swedish social dancer.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -181,7 +179,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Leader: Step left on beat 1 or 3, step right on beat 2 or 4.
 NARRATION: Step 2: Follower: Step on every beat, left foot on 2 and 4, right foot on 1 and 3.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -229,7 +227,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bugg.
 NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A friendly, experienced Swedish social dancer.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -248,7 +245,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Leader: Step left on beat 1 or 3, step right on beat 2 or 4.
 NARRATION: Step 2: Follower: Step on every beat, left foot on 2 and 4, right foot on 1 and 3.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -314,9 +311,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1206 tutorials across the atlas studied · videos studied: 1206
+Basis: atlas. no lesson of this dance or of its family has been studied; what the studied teachers across the atlas do stands in pedagogy/teaching_patterns.json (global) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; one two three four; bend your knees; 1 2 3; let's go; un dos tres; one two three; cross
 
 Sources (3): https://en.wikipedia.org/wiki/Bugg; https://www.wikidata.org/wiki/Q1002441; https://de.wikipedia.org/wiki/Bugg

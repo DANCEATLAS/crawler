@@ -2,7 +2,7 @@
  "slug": "rigaudon",
  "name": "Rigaudon",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-16T20:46:02Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A historical dance reconstructor who wears a simple 18th-century waistcoat and speaks with the energy of a folk musician.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Rigaudon",
@@ -232,8 +231,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the duple pulse.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A historical dance reconstructor who wears a simple 18th-century waistcoat and speaks with the energy of a folk musician."
+      "Level: 1. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -283,7 +281,7 @@
       "Drill: Clap the 2/4 rhythm with the quarter-note upbeat"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -383,8 +381,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: The Pas de Rigaudon.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A historical dance reconstructor who wears a simple 18th-century waistcoat and speaks with the energy of a folk musician."
+      "Level: 2. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -432,7 +429,7 @@
       "Drill: Small hops in place on the beat"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -532,8 +529,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: The Social Circle.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A historical dance reconstructor who wears a simple 18th-century waistcoat and speaks with the energy of a folk musician."
+      "Level: 3. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -582,7 +578,7 @@
       "Drill: Walking counter-clockwise with internal claps"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -784,40 +780,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "count the 2/2, 2/4, or 4/4 bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -838,6 +805,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "3b6c985568c085ea950d36b1e1d52da3aec4bea02043ab17bbbe69a59e1cf2eb",
+ "input_fingerprint": "cc5a55f4a55c564a0cf8a746f35bda29d6f0e336ed1ca33605d3fe2bca682a47",
  "hero_checked": "pass"
 }

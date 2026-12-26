@@ -2,7 +2,7 @@
  "slug": "boogaloo",
  "name": "Boogaloo",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-02T07:39:02Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A knowledgeable Nuyorican dance historian with deep ties to the 1960s club scene",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Boogaloo",
@@ -232,8 +231,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic foot step and heel tap.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A knowledgeable Nuyorican dance historian with deep ties to the 1960s club scene"
+      "Level: Beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -383,8 +381,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Boogaloo.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A knowledgeable Nuyorican dance historian with deep ties to the 1960s club scene"
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -532,8 +529,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Boogaloo.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A knowledgeable Nuyorican dance historian with deep ties to the 1960s club scene"
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -805,6 +801,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4-5-6-7-8",
@@ -872,6 +869,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a578516e459523f288d2c46da50a4994015cec41a8297c43fc68b23daadf5866",
+ "input_fingerprint": "742d99f05bc0c5753912d2aab8a959ad811346293680f16b7010768e760dc707",
  "hero_checked": null
 }

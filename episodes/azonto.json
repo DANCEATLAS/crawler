@@ -2,7 +2,7 @@
  "slug": "azonto",
  "name": "Azonto",
  "pack_version": "e2",
- "built_at": "2026-12-24T19:37:23Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-24T17:51:11Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic Ghanaian dancer and choreographer who emphasizes humor, expressive freedom, and rhythmic precision.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Azonto",
@@ -127,7 +126,7 @@
      "Azonto music is characterized by fast-paced tempos, rhythmic electronic production, and expressive vocal delivery.",
      "The sound evolved from hiplife and modern Ghanaian urban production techniques.",
      "Listen for the Electronic synthesizers, Drum machine percussion, Bass synth, Vocal hooks.",
-     "The pulse is 4/4 at about 120 beats a minute.",
+     "The pulse is 4/4.",
      "Fast electronic urban dance production blending punchy drum machine beats, driving bass synth lines, syncopated Ghanaian percussion textures, and energetic vocal raps."
     ],
     "on_screen": [
@@ -135,7 +134,10 @@
      "Listen later: U Go Kill Me — Sarkodie feat. E.L. (prod. by NshonnaMusick); Lapaz Toyota — Guru; Uncle Obama — Sister Deborah",
      "Waveform or rhythm-pattern graphic: Fast-paced uptempo electronic beat with syncopated West African percussion syncopations."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -230,8 +232,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the grounded stance and foot pivot mechanic..",
-      "Level: Basic Stance & Pivot. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Ghanaian dancer and choreographer who emphasizes humor, expressive freedom, and rhythmic precision."
+      "Level: Basic Stance & Pivot. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -263,9 +264,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -346,7 +350,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -379,8 +383,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Add arm patterns and mimetic storytelling..",
-      "Level: Circular Arms & Mimes. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Ghanaian dancer and choreographer who emphasizes humor, expressive freedom, and rhythmic precision."
+      "Level: Circular Arms & Mimes. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -412,9 +415,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -494,7 +500,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -527,8 +533,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Integrate comedic facial expressions and playful battles..",
-      "Level: Facial Expressiveness & Battles. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Ghanaian dancer and choreographer who emphasizes humor, expressive freedom, and rhythmic precision."
+      "Level: Facial Expressiveness & Battles. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -560,9 +565,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -642,7 +650,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -668,7 +676,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Fast-paced uptempo electronic beat with syncopated West African percussion syncopations.",
   "instruments": [
@@ -694,7 +702,7 @@
    "Azonto — Wizkid",
    "Lapaz Toyota — Guru NKZ (2011)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Azonto (Ghana). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Fast-paced uptempo electronic beat with syncopated West African percussion syncopations.. Instruments: Electronic synthesizers, Drum machine percussion, Bass synth, Vocal hooks. Vocal style: Rapped and sung vocals in Twi, Ga, Pidgin, and English, featuring humorous hooks and rhythmic phrasing.. Form: Verse-chorus structure driven by repetitive dance-centric instrumental hooks.. Mood: energetic, playful, humorous, uptempo, expressive. It should sound like this: Fast electronic urban dance production blending punchy drum machine beats, driving bass synth lines, syncopated Ghanaian percussion textures, and energetic vocal raps. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Azonto (Ghana). Meter 4/4. Rhythm pattern: Fast-paced uptempo electronic beat with syncopated West African percussion syncopations.. Instruments: Electronic synthesizers, Drum machine percussion, Bass synth, Vocal hooks. Vocal style: Rapped and sung vocals in Twi, Ga, Pidgin, and English, featuring humorous hooks and rhythmic phrasing.. Form: Verse-chorus structure driven by repetitive dance-centric instrumental hooks.. Mood: energetic, playful, humorous, uptempo, expressive. It should sound like this: Fast electronic urban dance production blending punchy drum machine beats, driving bass synth lines, syncopated Ghanaian percussion textures, and energetic vocal raps. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -710,13 +718,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -785,6 +793,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4",
@@ -833,6 +842,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "the hero video's vision check",
   "licensed images (3 needed)"
  ],
@@ -844,6 +854,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "f5a54b5c20fd3dd20a34002a18f48253cfdcaed30bed195b054494edab8b439f",
+ "input_fingerprint": "14e0cfe3c7cae96d07348003b97938a48751d29e62b630d663354649eaeafb7c",
  "hero_checked": null
 }

@@ -2,7 +2,7 @@
  "slug": "bomba-pr",
  "name": "Bomba",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-23T17:29:23Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A warm, authoritative Afro-Puerto Rican Bombera from a legendary tradition family.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Bomba",
@@ -229,8 +228,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the Paseo and basic Sicá walking step inside the circle..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A warm, authoritative Afro-Puerto Rican Bombera from a legendary tradition family."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -280,7 +278,7 @@
       "Drill: Practice walking the circle perimeter in time with the buleador beat."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -379,8 +377,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Incorporate skirt manipulation and execute basic piquetes..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A warm, authoritative Afro-Puerto Rican Bombera from a legendary tradition family."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -429,7 +426,7 @@
       "Drill: Practice holding skirt hem between waist and chest height."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -530,8 +527,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Engage in full improvisational dialogue with the subidor drummer..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A warm, authoritative Afro-Puerto Rican Bombera from a legendary tradition family."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -580,7 +576,7 @@
       "Drill: Sequence 3-4 distinct piquete combinations with accelerating tempo."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -820,40 +816,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "88 tutorial(s) of the african-diaspora family studied",
-  "videos_studied": 88,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (african-diaspora) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "bend your knees",
-   "rock step",
-   "1-2-3-4",
-   "1 2 3 4 5 6 7 8",
-   "un dos tres",
-   "triple step",
-   "have fun",
-   "1-2-3-4-5-6-7-8",
-   "flexin de rodillas",
-   "movimiento de cadera",
-   "lado lado"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "music_practice",
-   "follow_along",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -873,6 +840,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "c6b229b9233a9fcaa944286c7d6b2943f4c82bc46d565c1798c54313760392e6",
+ "input_fingerprint": "d79ebdfdb80d971ed3c0332d92a3de768472991a1f0f103b94b2635e9d26e153",
  "hero_checked": "pass"
 }

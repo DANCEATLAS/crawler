@@ -1,11 +1,11 @@
 # Xaxado — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An authoritative northeastern Brazilian folklorist who emphasizes grounded foot pressure and percussive precision.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Xaxado
 
 ## Episode 1 · Meet Xaxado · 9 min
@@ -94,7 +94,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the continuous scraping drag of the foot on the floor..
 NARRATION: Level: Level 1: The Sandal Drag. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An authoritative northeastern Brazilian folklorist who emphasizes grounded foot pressure and percussive precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -165,7 +164,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Maintain sliding cadence within line and circle formations..
 NARRATION: Level: Level 2: Spatial Paths. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An authoritative northeastern Brazilian folklorist who emphasizes grounded foot pressure and percussive precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -238,7 +236,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Synchronize upper-body rhythmic strikes with lower-body sliding steps..
 NARRATION: Level: Level 3: Prop Percussion. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An authoritative northeastern Brazilian folklorist who emphasizes grounded foot pressure and percussive precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -327,7 +324,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full
 Cues: 1-2-3; uma arrasta duas arrasta trs para; 1-2-3 e a terceira batida  a batida mais forte; xaxado batido com p direito; xaxado batido com p esquerdo; trocando de ps; corta-jaca; meia-lua com a direita; miudinho; traz adiante

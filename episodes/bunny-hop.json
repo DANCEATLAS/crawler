@@ -2,7 +2,7 @@
  "slug": "bunny-hop",
  "name": "Bunny hop",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-11-17T20:46:50Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Energetic and accessible, focusing on the social and fun aspects of the dance.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Bunny hop",
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic footwork sequence..",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: Energetic and accessible, focusing on the social and fun aspects of the dance."
+      "Level: Beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -376,8 +374,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Bunny hop.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: Energetic and accessible, focusing on the social and fun aspects of the dance."
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -522,8 +519,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Bunny hop.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: Energetic and accessible, focusing on the social and fun aspects of the dance."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -752,6 +748,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4-5-6-7-8",
@@ -801,6 +798,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "60eec06920bbbf52cbf4904008e0871b661bd4fd02e79261bd5e4c3db62b816d",
+ "input_fingerprint": "01f6b07ca2d3a1f45131839439d866b212712f2d23f3adc6b2bcadb2ca34cc65",
  "hero_checked": null
 }

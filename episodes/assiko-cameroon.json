@@ -2,7 +2,7 @@
  "slug": "assiko-cameroon",
  "name": "Assiko",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-16T20:19:15Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic and precise culture bearer who emphasizes grounded posture, fluidity, and joy.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Assiko",
@@ -127,7 +126,7 @@
      "Assiko music is an up-tempo local variant of palm-wine music.",
      "The ensemble centers on a lead singer and acoustic guitar, backed by percussion and the iconic sound of metal knives and forks striking an empty glass bottle.",
      "Listen for the Acoustic guitar, Glass bottle, Metal knives and forks, Traditional percussion.",
-     "The pulse is 4/4 at about 120 beats a minute.",
+     "The pulse is 4/4.",
      "A driving acoustic African palm-wine style defined by rhythmic acoustic guitar picking and the distinct metallic ringing of forks and knives tapping out fast cadences on an empty glass bottle."
     ],
     "on_screen": [
@@ -135,7 +134,10 @@
      "Listen later: Assiko tracks — Jean Bikoko Aladin",
      "Waveform or rhythm-pattern graphic: Pulsating fast-tempo stroke pattern played with cutlery on a glass bottle over acoustic guitar strumming"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -224,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the small close step and basic waist rotation.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic and precise culture bearer who emphasizes grounded posture, fluidity, and joy."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -257,9 +258,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -272,7 +276,7 @@
       "Drill: Practice small close-walking steps in place"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -338,7 +342,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -371,8 +375,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Incorporate level changes while stepping.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic and precise culture bearer who emphasizes grounded posture, fluidity, and joy."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -404,9 +407,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -417,7 +423,7 @@
       "Drill: Transition smoothly between standing and half-crouch while stepping"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -484,7 +490,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -517,8 +523,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Perform balance and contortion feats.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic and precise culture bearer who emphasizes grounded posture, fluidity, and joy."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -550,9 +555,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -564,7 +572,7 @@
       "Drill: Balance a lightweight object on the head while walking"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -631,7 +639,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -657,7 +665,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Pulsating fast-tempo stroke pattern played with cutlery on a glass bottle over acoustic guitar strumming",
   "instruments": [
@@ -681,7 +689,7 @@
   "listen_before_composing": [
    "Assiko tracks — Jean Bikoko Aladin"
   ],
-  "prompt": "Original instrumental composition in the musical world of Assiko (Cameroon). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Pulsating fast-tempo stroke pattern played with cutlery on a glass bottle over acoustic guitar strumming. Instruments: Acoustic guitar, Glass bottle, Metal knives and forks, Traditional percussion, Double bass, Drums, Brass. Vocal style: Lead singer with call-and-response or melodic accompaniment. Form: Up-tempo extended strophic song structure driven by repeating rhythmic cycles. Mood: lively, pulsating, festive, exhilarating. It should sound like this: A driving acoustic African palm-wine style defined by rhythmic acoustic guitar picking and the distinct metallic ringing of forks and knives tapping out fast cadences on an empty glass bottle. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Assiko (Cameroon). Meter 4/4. Rhythm pattern: Pulsating fast-tempo stroke pattern played with cutlery on a glass bottle over acoustic guitar strumming. Instruments: Acoustic guitar, Glass bottle, Metal knives and forks, Traditional percussion, Double bass, Drums, Brass. Vocal style: Lead singer with call-and-response or melodic accompaniment. Form: Up-tempo extended strophic song structure driven by repeating rhythmic cycles. Mood: lively, pulsating, festive, exhilarating. It should sound like this: A driving acoustic African palm-wine style defined by rhythmic acoustic guitar picking and the distinct metallic ringing of forks and knives tapping out fast cadences on an empty glass bottle. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -697,13 +705,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -823,43 +831,15 @@
   ]
  },
  "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed reference footage"
  ],
@@ -871,6 +851,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "65c8c59bce0dc5c7c2b7a1040b5a5988cd3a4c546b159abe6a235ad931537676",
+ "input_fingerprint": "b8349f6daff7d5467f531c2a4f5cf48636b1c66bcbd3e4e08c4776f5956fefe5",
  "hero_checked": "pass"
 }

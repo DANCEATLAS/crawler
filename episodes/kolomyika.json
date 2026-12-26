@@ -2,7 +2,7 @@
  "slug": "kolomyika",
  "name": "Kolomyika",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-21T20:03:33Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A seasoned Hutsul dancer who balances the strict poetic tradition with the explosive energy of the stage.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Kolomyika",
@@ -233,8 +232,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 14-syllable rhythm.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned Hutsul dancer who balances the strict poetic tradition with the explosive energy of the stage."
+      "Level: 1. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -284,7 +282,7 @@
       "Drill: Clap the 8+6 syllable pulse"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -384,8 +382,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Circle Dynamics.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned Hutsul dancer who balances the strict poetic tradition with the explosive energy of the stage."
+      "Level: 2. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -433,7 +430,7 @@
       "Drill: Maintain circle formation while accelerating tempo"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -534,8 +531,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: The 'Trick' Showcase.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned Hutsul dancer who balances the strict poetic tradition with the explosive energy of the stage."
+      "Level: 3. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -584,7 +580,7 @@
       "Drill: Enter the center for a 16-count solo"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -786,40 +782,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -839,6 +806,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "83ab8d4f0cd13fd08f62c91ac804c78e3d353be91e19ca984388675b8f67fdab",
+ "input_fingerprint": "639ef6183d0f422c1237de9c9150b14eec1c1447c54d762ca83f1dc8e75e2948",
  "hero_checked": "pass"
 }

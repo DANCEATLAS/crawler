@@ -1,11 +1,11 @@
 # Puli Kali — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.85 · 12/12 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 12/12 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced sangam lead dancer from Thrissur who balances fierce theatrical characterisation with disciplined community pride.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Puli Kali, Pulikkali, Pulikkettikali, Dance of the Tiger
 
 ## Episode 1 · Meet Puli Kali · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the low tiger posture and walking stalk..
 NARRATION: Level: Prowl Mechanics. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced sangam lead dancer from Thrissur who balances fierce theatrical characterisation with disciplined community pride.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +121,7 @@ NARRATION: Step 1: Assume a wide, bent-knee feline crouch with elbows bent and c
 NARRATION: Step 2: Step forward in a low stalk, shifting weight smoothly between the balls of the feet to simulate tiger pacing.
 NARRATION: Footwork from the sources: Bouncing, stalking paces with low weight transfers and sudden forward springs.
 NARRATION: Drill: Practice deep bent-knee crouches maintaining an engaged core.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Isolate abdominal pulses while stepping to percussion..
 NARRATION: Level: The Belly Rhythms. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced sangam lead dancer from Thrissur who balances fierce theatrical characterisation with disciplined community pride.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +190,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Circle an opponent or hunter in a predatory posture while shaking the waist to sound the belt bells.
 NARRATION: Drill: Isolate rapid belly pushes in a stationary stance.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -240,7 +238,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute explosive leaps and theatrical dodging with a partner..
 NARRATION: Level: The Mock Hunt. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced sangam lead dancer from Thrissur who balances fierce theatrical characterisation with disciplined community pride.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +261,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Execute a forward spring or mock pounce, landing softly on flexed knees with arms raised.
 NARRATION: Step 2: Circle an opponent or hunter in a predatory posture while shaking the waist to sound the belt bells.
 NARRATION: Drill: Spring forward from a crouch into a landing with soft knees.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -329,9 +326,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 214 tutorial(s) of the street-urban family studied · videos studied: 214
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (street-urban) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; let's go; cross; 5-6-7-8; bend your knees; 5 6 7 8; lean back; hit; 1 2 3 4; slow down; stop; shoulders back
 
 Sources (3): https://en.wikipedia.org/wiki/Pulikali; https://www.wikidata.org/wiki/Q3595695; https://es.wikipedia.org/wiki/Pulikali

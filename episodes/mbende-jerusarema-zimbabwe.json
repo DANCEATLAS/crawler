@@ -2,7 +2,7 @@
  "slug": "mbende-jerusarema-zimbabwe",
  "name": "Mbende Jerusarema",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-17T16:36:27Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A respectful, energetic culture-bearer from Mashonaland East who emphasizes dynamic rhythm, historical pride, and animal mimicry.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Mbende Jerusarema",
@@ -231,8 +230,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the woodblock rhythm and basic low athletic crouch stance..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A respectful, energetic culture-bearer from Mashonaland East who emphasizes dynamic rhythm, historical pride, and animal mimicry."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -282,7 +280,7 @@
       "Drill: Practice holding a steady 4-beat rhythm with hand-clapping."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -381,8 +379,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute the right-leg mole kick and arm jerking motion..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A respectful, energetic culture-bearer from Mashonaland East who emphasizes dynamic rhythm, historical pride, and animal mimicry."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -431,7 +428,7 @@
       "Drill: Combine low stance with right leg backward soil kick."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -533,8 +530,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Perform synchronized couple hip isolations and final pelvic thrust..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A respectful, energetic culture-bearer from Mashonaland East who emphasizes dynamic rhythm, historical pride, and animal mimicry."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -583,7 +579,7 @@
       "Drill: Isolate waist shaking while maintaining steady forward steps."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -779,40 +775,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "122 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 122,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (ritual-sacred) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "count the Polyrhythmic bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "one two three",
-   "scissors",
-   "uno dos",
-   "paso uno",
-   "deong-ttakki-deongtta-eolssu",
-   "satu dua tiga empat",
-   "patia",
-   "lua pati",
-   "le manu",
-   "turn to your right side"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -831,6 +798,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "3081e07f7b42594d2c5f2cc0a617fcf285a3040302f3a6cb12e60fa3268db988",
+ "input_fingerprint": "5aff3dac57794287284d1334d5e448d5946850c3b729f0e0d15d26a147f1efab",
  "hero_checked": "pass"
 }

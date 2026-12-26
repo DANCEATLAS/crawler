@@ -1,11 +1,11 @@
 # Orunyege-Ntogoro — episode pack
 
-*Status: draft · built 2026-12-23 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A respected community elder or a lead dancer from a traditional troupe who emphasizes both the physical demand and the cultural respect required.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Orunyege-Ntogoro, Entogoro, Orunyege, Orunyege-Ntogoro dance, Runyege
 
 ## Episode 1 · Meet Orunyege-Ntogoro · 9 min
@@ -94,7 +94,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: the first steps of Orunyege-Ntogoro.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A respected community elder or a lead dancer from a traditional troupe who emphasizes both the physical demand and the cultural respect required.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -162,7 +161,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Orunyege-Ntogoro.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A respected community elder or a lead dancer from a traditional troupe who emphasizes both the physical demand and the cultural respect required.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -232,7 +230,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Orunyege-Ntogoro.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A respected community elder or a lead dancer from a traditional troupe who emphasizes both the physical demand and the cultural respect required.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -320,7 +317,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: the rhythm is dictated by the drum beats rather than verbal 
 Demonstration: views used by most teachers: front, mirror; tempo progression: full
 Cues: follow the rhythm; watch my feet; keep moving; check if your waist is moving; move your legs; let's go; stay where you are; don't move; watch me; move your waist; stay on the line

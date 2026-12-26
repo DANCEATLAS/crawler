@@ -1,11 +1,11 @@
 # Pop Goes the Weasel — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A lively dance historian familiar with 19th-century social customs
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Pop Goes the Weasel
 
 ## Episode 1 · Meet Pop Goes the Weasel · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Learn the basic line formation and gallop step.
 NARRATION: Level: Level 1: Fundamentals. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A lively dance historian familiar with 19th-century social customs
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -168,7 +167,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the hands round and passing under arms.
 NARRATION: Level: Level 2: Interaction. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A lively dance historian familiar with 19th-century social customs
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -238,7 +236,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Play the musical game version.
 NARRATION: Level: Level 3: Game Variant. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A lively dance historian familiar with 19th-century social customs
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -331,9 +328,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
 Demonstration: views used by most teachers: front; tempo progression: full
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (6): https://en.wikipedia.org/wiki/Pop_Goes_the_Weasel; https://www.wikidata.org/wiki/Q7229002; https://fr.wikipedia.org/wiki/Pop_Goes_the_Weasel; https://pt.wikipedia.org/wiki/Pop!_Goes_the_Weasel; https://de.wikipedia.org/wiki/Pop!_Goes_the_Weasel; https://it.wikipedia.org/wiki/Pop_Goes_the_Weasel

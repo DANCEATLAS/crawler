@@ -1,11 +1,11 @@
 # Bumba-meu-boi — episode pack
 
-*Status: draft · built 2026-12-24 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced Maranhense brincante who balances theatrical comedic timing with strict adherence to sotaque musical tradition.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Bumba-meu-boi, Boi-Bumbá, Bumba meu Boi do Maranhão, Boi-Calemba, Boi de Reis
 
 ## Episode 1 · Meet Bumba-meu-boi · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the rhythmic syncopation and basic matraca pulse..
 NARRATION: Level: Level 1: The Pulse. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Maranhense brincante who balances theatrical comedic timing with strict adherence to sotaque musical tradition.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Incorporate comedic theatrical physical comedy and bounding steps..
 NARRATION: Level: Level 2: The Vaqueiro Character. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Maranhense brincante who balances theatrical comedic timing with strict adherence to sotaque musical tradition.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -246,7 +244,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute the footwork and weight shifts required to manipulate the ox frame..
 NARRATION: Level: Level 3: Evoluções do Boi. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Maranhense brincante who balances theatrical comedic timing with strict adherence to sotaque musical tradition.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -337,7 +334,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: the teacher does not use a formal counting scheme, relying i
 Demonstration: views used by most teachers: front, back, side; tempo progression: full; repetitions per step: about 8
 Cues: bumba meu boi; passa pra frente; passa pra trs; bate o p; 1 2 3; pisa e arrasta; frente e pra trs

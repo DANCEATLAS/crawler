@@ -1,11 +1,11 @@
 # Zapin — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; the how-it-is-danced section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** Majid bin Rawino, a seasoned cultural practitioner and custodian of Zapin Lenga tradition
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Zapin, Zapin dance
 
 ## Episode 1 · Meet Zapin · 8 min
@@ -112,9 +112,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
-Cues: sedia; maju 1 x 8; undur 1 x 8; gerak asas 1 x 8
+None: the teaching of this dance is withheld.
 
 Sources (7): https://en.wikipedia.org/wiki/Zapin; https://www.wikidata.org/wiki/Q147371; https://fr.wikipedia.org/wiki/Zapin; https://de.wikipedia.org/wiki/Zapin; https://it.wikipedia.org/wiki/Zapin; https://pemetaanbudaya.jkkn.gov.my/en/senibudaya/detail/1036; https://pemetaanbudaya.jkkn.gov.my/en/senibudaya/detail/1038

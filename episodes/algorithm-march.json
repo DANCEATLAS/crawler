@@ -2,7 +2,7 @@
  "slug": "algorithm-march",
  "name": "Algorithm March",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-02T07:02:09Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A precise, encouraging guide who emphasizes the logic and sequence of the dance.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Algorithm March",
@@ -217,8 +216,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Learn the sequence of 8 movements..",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A precise, encouraging guide who emphasizes the logic and sequence of the dance."
+      "Level: Beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -268,7 +266,7 @@
       "Drill: Practice individual movements in isolation."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -369,8 +367,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Algorithm March.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A precise, encouraging guide who emphasizes the logic and sequence of the dance."
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -418,7 +415,7 @@
       "Step 2: Bend down and pretend to pick up a chestnut"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -520,8 +517,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Algorithm March.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A precise, encouraging guide who emphasizes the logic and sequence of the dance."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -569,7 +565,7 @@
       "Step 2: Flap arms as though being inflated by a pump"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -747,40 +743,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "214 tutorial(s) of the street-urban family studied",
-  "videos_studied": 214,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (street-urban) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "",
   "counting_basis": "missing",
-  "demonstration": [
-   "views used by most teachers: front, side, mirror",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "one two three four",
-   "let's go",
-   "cross",
-   "5-6-7-8",
-   "bend your knees",
-   "5 6 7 8",
-   "lean back",
-   "hit",
-   "1 2 3 4",
-   "slow down",
-   "stop",
-   "shoulders back"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "layering",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -801,6 +768,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "1d855692ce1391dee7ab8461b491d9a41f2673f4a36bf33dd099510e7096e879",
+ "input_fingerprint": "8034c5ca0f6a2368dcf13d8efb37b51f12ee57c0992d8d3d585ee0efe25c88ea",
  "hero_checked": "pass"
 }

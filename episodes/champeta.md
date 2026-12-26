@@ -1,11 +1,11 @@
 # Champeta — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic barrio dance teacher and picó veteran from Cartagena who communicates technical musical cues with humour, cultural pride, and street wisdom.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Champeta, terapia, terapia criolla, terapia colombiana, champeta criolla
 
 ## Episode 1 · Meet Champeta · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the grounded pelvic rhythm and basic walking bounce..
 NARRATION: Level: Level 1: The Terapia Base. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic barrio dance teacher and picó veteran from Cartagena who communicates technical musical cues with humour, cultural pride, and street wisdom.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +121,7 @@ NARRATION: Step 1: Base groove: Grounded bounce syncing weight transfers to the 
 NARRATION: Step 2: Caballito: Trotting step variation alternating rhythmic leg taps with hip counter-motion
 NARRATION: Footwork from the sources: Rhythmic stepping shifting between syncopated weight shifts and quick running or trotting foot placements
 NARRATION: Drill: Four-count soft knee bounce syncing downbeats with pelvic weight shifts.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the classic named champeta patterns..
 NARRATION: Level: Level 2: Signature Barrio Figures. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic barrio dance teacher and picó veteran from Cartagena who communicates technical musical cues with humour, cultural pride, and street wisdom.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +191,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Espeluque acceleration: Fast rapid-fire footwork and shaking movements responding to repetitive percussive bursts
 NARRATION: Drill: The Caballito drill: alternating syncopated trotting steps.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -243,7 +241,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Handle the acceleration of tempo and rapid placas..
 NARRATION: Level: Level 3: Surviving El Espeluque. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic barrio dance teacher and picó veteran from Cartagena who communicates technical musical cues with humour, cultural pride, and street wisdom.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +263,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Cama: Close-partnered low-center-of-gravity syncopated rocking step
 NARRATION: Step 2: Espeluque acceleration: Fast rapid-fire footwork and shaking movements responding to repetitive percussive bursts
 NARRATION: Drill: Reaction drill: immediate freeze or burst on simulated placa interruptions.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -336,9 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 214 tutorial(s) of the street-urban family studied · videos studied: 214
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (street-urban) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; let's go; cross; 5-6-7-8; bend your knees; 5 6 7 8; lean back; hit; 1 2 3 4; slow down; stop; shoulders back
 
 Sources (7): https://en.wikipedia.org/wiki/Champeta; https://www.wikidata.org/wiki/Q1061165; https://es.wikipedia.org/wiki/Champeta; https://fr.wikipedia.org/wiki/Champeta; https://pt.wikipedia.org/wiki/Champeta; https://de.wikipedia.org/wiki/Champeta; https://archive.org/details/9789585003941

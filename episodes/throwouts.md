@@ -1,11 +1,11 @@
 # Throwouts — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the occasions & meaning section; the music & instruments section; the costume & setting section; notable figures; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A precise, technical Balboa dancer with a focus on connection and timing.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Throwouts, Toss-outs
 
 ## Episode 1 · Meet Throwouts · 9 min
@@ -85,7 +85,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the 5-6 count release..
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A precise, technical Balboa dancer with a focus on connection and timing.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -107,7 +106,7 @@ NARRATION: Step 1: Begin in a comearound position.
 NARRATION: Step 2: On counts 5-6, the lead releases the right arm.
 NARRATION: Footwork from the sources: On counts 7-8, lead and follow may kick and hold in the swing out variation.
 NARRATION: Drill: Practice the comearound.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -152,7 +151,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the swing out variation..
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A precise, technical Balboa dancer with a focus on connection and timing.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -173,7 +171,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Begin in a comearound position.
 NARRATION: Step 2: On counts 5-6, the lead releases the right arm.
 NARRATION: Drill: Practice the kick and hold on 7-8.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -221,7 +219,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Integrate the outer turn..
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A precise, technical Balboa dancer with a focus on connection and timing.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -242,7 +239,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Allow the follower to move to arm's distance.
 NARRATION: Step 2: On count 7, begin the next variation.
 NARRATION: Drill: Practice the block on count 1.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -306,9 +303,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 65 tutorial(s) of the ballroom-partner family studied · videos studied: 65
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ballroom-partner) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: 1-2-3; side close side; side together side; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; schritt schrg zurck; doppel vorwrts; schritt links
 
 Sources (3): https://en.wikipedia.org/wiki/Throwouts_(dance); https://www.wikidata.org/wiki/Q7798562; https://archive.org/details/NPDP19330425

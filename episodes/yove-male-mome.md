@@ -1,11 +1,11 @@
 # Yove male mome — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An exacting, warm Balkan dance master who makes asymmetric compound meters accessible through clear rhythmic chanting and solid belt-hold alignment.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Yove male mome, Jove male mome, Jove malaj mome, Povela e Yova, Йове мале моме
 
 ## Episode 1 · Meet Yove male mome · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Internalise the 18/16 compound meter rhythmically.
 NARRATION: Level: Level 1: Meter and Rhythm. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An exacting, warm Balkan dance master who makes asymmetric compound meters accessible through clear rhythmic chanting and solid belt-hold alignment.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +120,7 @@ NARRATION: Step 1: Grasp neighbouring dancers firmly by the belt or link hands i
 NARRATION: Step 2: Stand in an open circle or curved line facing slightly along the line of direction.
 NARRATION: Footwork from the sources: Complicated fast footwork moving along a curved line or open circle, organized into seven patterns of four bars each matching 3-2-2, 2-2-3-2-2 counts.
 NARRATION: Drill: Clap the 7/16 subdivision using slow-quick-quick (3-2-2).
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 18/16 (7/16 + 11/16) bar out loud, then in pairs of bars · repetitions: 3
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Coordinate stepping with neighbours using belt or hand hold.
 NARRATION: Level: Level 2: The Belt Hold and Step Mechanics. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An exacting, warm Balkan dance master who makes asymmetric compound meters accessible through clear rhythmic chanting and solid belt-hold alignment.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +189,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Progress through the seven choreographic patterns of four bars each while maintaining the line curvature.
 NARRATION: Drill: Adopt the belt hold in an open line with neutral weight.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 18/16 (7/16 + 11/16) bar out loud, then in pairs of bars · repetitions: 3
@@ -241,7 +239,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute the dance at full speed through all variations.
 NARRATION: Level: Level 3: Full Seven-Pattern Sequence. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An exacting, warm Balkan dance master who makes asymmetric compound meters accessible through clear rhythmic chanting and solid belt-hold alignment.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +260,7 @@ NEEDS: tempo
 NARRATION: Step 1: Execute the 11/16 sub-bar with two quick steps on counts 1 and 2 (two pulses each), one slow step on count 3 (three pulses), and two quick steps on counts 4 and 5 (two pulses each).
 NARRATION: Step 2: Progress through the seven choreographic patterns of four bars each while maintaining the line curvature.
 NARRATION: Drill: Rehearse pattern one and two transitions across four-bar cycles.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 18/16 (7/16 + 11/16) bar out loud, then in pairs of bars · repetitions: 3
@@ -333,9 +330,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the 18/16 (7/16 + 11/16) bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Yove_male_mome; https://www.wikidata.org/wiki/Q8059399

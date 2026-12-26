@@ -1,11 +1,11 @@
 # Dabke — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A charismatic village elder or a professional troupe leader who emphasizes both precision and the 'spirit' of the community.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Dabke, Dabka, Dabkeh, Debke, Dubki
 
 ## Episode 1 · Meet Dabke · 9 min
@@ -95,7 +95,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic 6-count step.
 NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A charismatic village elder or a professional troupe leader who emphasizes both precision and the 'spirit' of the community.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Sync with the line.
 NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A charismatic village elder or a professional troupe leader who emphasizes both precision and the 'spirit' of the community.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -242,7 +240,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Lawweeh basics.
 NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A charismatic village elder or a professional troupe leader who emphasizes both precision and the 'spirit' of the community.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -336,7 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8-9-10-11-12
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 3
 Cues: 1-2-3-4-5-6-7-8-9-10-11-12; 1-2-3; kick with right slide back with left; step kick and slide right left and stomp; hop with your left and your right knee goes up

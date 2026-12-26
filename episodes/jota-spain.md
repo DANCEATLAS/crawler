@@ -1,11 +1,11 @@
 # Jota — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced Aragonese jotero who teaches with clarity, emphasizing postural discipline, crisp castanet rhythm, and energetic lift.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Jota, Jota aragonesa, Jota valenciana, Jota castellana, Jota navarra
 
 ## Episode 1 · Meet Jota · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic 3/4 waltzing progression and posture without hand percussion..
 NARRATION: Level: Level 1: The Triple Foundation. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Aragonese jotero who teaches with clarity, emphasizing postural discipline, crisp castanet rhythm, and energetic lift.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -172,7 +171,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Incorporate light hops and rhythmic castanet patterns into the basic footwork..
 NARRATION: Level: Level 2: The Spring and Castanets. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Aragonese jotero who teaches with clarity, emphasizing postural discipline, crisp castanet rhythm, and energetic lift.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -248,7 +246,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute directional changes, turns, and signature footwork at brisk festival tempos..
 NARRATION: Level: Level 3: Partner Figures and Speed. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Aragonese jotero who teaches with clarity, emphasizing postural discipline, crisp castanet rhythm, and energetic lift.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -342,7 +339,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3 / 1-2-3-1-2-3
 Demonstration: views used by most teachers: front; tempo progression: slow → full
 Cues: 1 2 3 starting with your right; step point step back

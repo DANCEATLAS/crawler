@@ -2,7 +2,7 @@
  "slug": "pentozali",
  "name": "Pentozali",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-25T17:20:21Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An experienced Cretan folk dancer who demonstrates both the rigid strength needed for the supporting anchor role and the athletic precision of the lead leaps.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Pentozali",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Pentozali.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: An experienced Cretan folk dancer who demonstrates both the rigid strength needed for the supporting anchor role and the athletic precision of the lead leaps."
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -372,8 +370,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Pentozali.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: An experienced Cretan folk dancer who demonstrates both the rigid strength needed for the supporting anchor role and the athletic precision of the lead leaps."
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -516,8 +513,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Pentozali.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: An experienced Cretan folk dancer who demonstrates both the rigid strength needed for the supporting anchor role and the athletic precision of the lead leaps."
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -743,6 +739,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3",
@@ -818,6 +815,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "b2398bff48578e669156cc3f95fff030b7983d74cb05f264ff0161bc1ba1aeb5",
+ "input_fingerprint": "6f8cc8a448f5390b29dfe7ca8f1e71265b9b04a4d32212a45607a1e4689616ee",
  "hero_checked": "pass"
 }

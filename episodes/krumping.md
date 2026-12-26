@@ -1,11 +1,11 @@
 # Krumping — episode pack
 
-*Status: withheld-chapters · built 2026-12-23 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Krumping, Krump, Clown Dancing, K.R.U.M.P.
 
 ## Episode 1 · Meet Krumping · 8 min
@@ -117,10 +117,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 5-6-7-8
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: bring your shoulders down; don't overextend the elbow; trap the air let it go; jab jab jab; chest shoulders up jacket
-Common mistakes the studied teachers name: overextending the elbow; slapping people in the face; bending over too much; leaning too far back; doing the ball of your feet; trying to do it fast
+None: the teaching of this dance is withheld.
 
 Sources (6): https://en.wikipedia.org/wiki/Krumping; https://www.wikidata.org/wiki/Q595772; https://es.wikipedia.org/wiki/Krumping; https://fr.wikipedia.org/wiki/Krump; https://pt.wikipedia.org/wiki/Krumping; https://de.wikipedia.org/wiki/Krumping

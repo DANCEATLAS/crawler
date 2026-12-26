@@ -2,7 +2,7 @@
  "slug": "danza-de-tijeras",
  "name": "Danza de Tijeras",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-15T07:21:01Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Danza de Tijeras",
    "danza de las tijeras",
@@ -326,45 +323,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
-  "counting": "1-2-3",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front",
-   "tempo progression: slow → full"
-  ],
-  "cues": [
-   "primer movimiento",
-   "segundo movimiento",
-   "tercer movimiento"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "breakdown",
-   "recap",
-   "music_practice"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Manejo de tijeras - Primer movimiento",
-    "counts": "1",
-    "description": "Tijera hembra en dos dedos y tijera macho con dedo pulgar a poca altura"
-   },
-   {
-    "name": "Manejo de tijeras - Segundo movimiento",
-    "counts": "1-2-3",
-    "description": "Balanceo de la tijera hembra y tijera macho horizontal con sonido"
-   },
-   {
-    "name": "Manejo de tijeras - Tercer movimiento",
-    "counts": "1-2-3",
-    "description": "Tijeras echadas en forma horizontal con sonido mas fino"
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "meter",
@@ -381,6 +340,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "1db2ac0cae993851e1406dca03c9873d8859f85673e4f76b53fb78e1d858693f",
+ "input_fingerprint": "2b375931305cfd295a3cc1260be4ab0b625ef9d60b1d9875049c3d6fbb0a4a95",
  "hero_checked": "pass"
 }

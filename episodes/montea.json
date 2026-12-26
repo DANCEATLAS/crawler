@@ -2,7 +2,7 @@
  "slug": "montea",
  "name": "Montea",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-15T17:01:09Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A grounded Seychellois cultural keeper who emphasizes emotional weight, posture, and the respect of non-contact partnering.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Montea",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the upright stance and grounded foot stamping.",
-      "Level: Level 1: Foundation. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A grounded Seychellois cultural keeper who emphasizes emotional weight, posture, and the respect of non-contact partnering."
+      "Level: Level 1: Foundation. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -382,8 +380,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate sensual hip motion and skirt manipulation.",
-      "Level: Level 2: The Hip Roll and Skirt Sway. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A grounded Seychellois cultural keeper who emphasizes emotional weight, posture, and the respect of non-contact partnering."
+      "Level: Level 2: The Hip Roll and Skirt Sway. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -533,8 +530,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Sustain fluid non-contact partnering through progressive tempo increases.",
-      "Level: Level 3: The Acceleration. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A grounded Seychellois cultural keeper who emphasizes emotional weight, posture, and the respect of non-contact partnering."
+      "Level: Level 3: The Acceleration. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -780,6 +776,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "",
@@ -787,11 +784,7 @@
   "demonstration": [
    "views used by most teachers: front"
   ],
-  "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
-  ],
+  "cues": [],
   "common_mistakes": [],
   "segment_order": [
    "breakdown",
@@ -826,6 +819,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "a978cc58f3e7c8af536a3c6a3420705a9b936fdec219044c1775d63ddab261dc",
+ "input_fingerprint": "1ae4485e32eb381cb06eac567a3adc276306d9cfda9a2d6668b108e2444f58cb",
  "hero_checked": "pass"
 }

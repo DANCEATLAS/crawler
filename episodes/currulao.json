@@ -2,7 +2,7 @@
  "slug": "currulao",
  "name": "Currulao",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-22T17:35:51Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A focused, grounded Afro-Pacific master dancer who emphasizes ritual respect, posture, and sharp handkerchief technique.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Currulao",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the loose couple spatial geometry and posture..",
-      "Level: Foundation. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A focused, grounded Afro-Pacific master dancer who emphasizes ritual respect, posture, and sharp handkerchief technique."
+      "Level: Foundation. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -382,8 +380,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate handkerchief manipulation with spatial crossings..",
-      "Level: Handkerchief & Interaction. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A focused, grounded Afro-Pacific master dancer who emphasizes ritual respect, posture, and sharp handkerchief technique."
+      "Level: Handkerchief & Interaction. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -535,8 +532,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Differentiate male vigorous accents from female tranquil glide..",
-      "Level: Stylisation & Dynamics. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A focused, grounded Afro-Pacific master dancer who emphasizes ritual respect, posture, and sharp handkerchief technique."
+      "Level: Stylisation & Dynamics. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -833,6 +829,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3",
@@ -926,6 +923,6 @@
  "claims_verified": 12,
  "claims": 12,
  "polished": false,
- "input_fingerprint": "395832ef8fb184c2cd3951df9aa7484fbafc3869e6b1433f0454672486e41873",
+ "input_fingerprint": "7ccc4edd43ede310276ef35d5f43b36a557d90a2577e3a6c8631674d811f4058",
  "hero_checked": "pass"
 }

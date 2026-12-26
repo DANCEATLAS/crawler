@@ -2,7 +2,7 @@
  "slug": "j-setting",
  "name": "J-Setting",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-20T18:45:17Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A former J-Sette Captain: disciplined, commanding, and deeply proud of the lineage.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "J-Setting"
@@ -223,8 +222,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the J-Sette Walk and posture..",
-      "Level: The Foundation. Difficulty of the dance overall: advanced.",
-      "Your instructor: A former J-Sette Captain: disciplined, commanding, and deeply proud of the lineage."
+      "Level: The Foundation. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -271,7 +269,7 @@
       "Drill: High-posture marching in place."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -371,8 +369,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute a basic buck..",
-      "Level: The Power. Difficulty of the dance overall: advanced.",
-      "Your instructor: A former J-Sette Captain: disciplined, commanding, and deeply proud of the lineage."
+      "Level: The Power. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -417,7 +414,7 @@
       "Drill: Core engagement exercises."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -518,8 +515,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Lead-and-follow synchronization..",
-      "Level: The Line. Difficulty of the dance overall: advanced.",
-      "Your instructor: A former J-Sette Captain: disciplined, commanding, and deeply proud of the lineage."
+      "Level: The Line. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -565,7 +561,7 @@
       "Drill: Mirroring a captain's 4-count sequence."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -776,40 +772,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "88 tutorial(s) of the african-diaspora family studied",
-  "videos_studied": 88,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (african-diaspora) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "bend your knees",
-   "rock step",
-   "1-2-3-4",
-   "1 2 3 4 5 6 7 8",
-   "un dos tres",
-   "triple step",
-   "have fun",
-   "1-2-3-4-5-6-7-8",
-   "flexin de rodillas",
-   "movimiento de cadera",
-   "lado lado"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "music_practice",
-   "follow_along",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -824,6 +791,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "df5baaa12b4ebd78be815772173350fa95b62692f594ea4aff52ebb233467aac",
+ "input_fingerprint": "0287ba78911b2a0b64beea91e953634c0081591f8b00b35862ed07e07cb36498",
  "hero_checked": "pass"
 }

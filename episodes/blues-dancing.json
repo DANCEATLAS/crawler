@@ -2,7 +2,7 @@
  "slug": "blues-dancing",
  "name": "Blues dancing",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-11-22T19:57:05Z",
  "qc_score": 9.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A knowledgeable social dance historian grounded in African-American vernacular dance traditions.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Blues dancing",
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the grounded posture and basic one-two step.",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A knowledgeable social dance historian grounded in African-American vernacular dance traditions."
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -374,8 +372,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Incorporate torso articulation and basic moves.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A knowledgeable social dance historian grounded in African-American vernacular dance traditions."
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -525,8 +522,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute close-contact stylistic variations and improvisation.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A knowledgeable social dance historian grounded in African-American vernacular dance traditions."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -769,6 +765,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-and-2-and-3-and-4",
@@ -823,6 +820,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "63173835313ae9b938e905e9219d1f116254bb965074f82c042fb8822eec0a46",
+ "input_fingerprint": "62d7b7d74bd1fbbf556106c36d06ab7feacb6526e5a14fadb7d5854cf36ee494",
  "hero_checked": "pass"
 }

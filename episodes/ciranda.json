@@ -2,7 +2,7 @@
  "slug": "ciranda",
  "name": "Ciranda",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-28T18:45:53Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A welcoming community elder or tradition bearer",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Ciranda",
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Join the ring and master the basic footwork pulse.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A welcoming community elder or tradition bearer"
+      "Level: Beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -375,8 +373,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Ciranda.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A welcoming community elder or tradition bearer"
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -519,8 +516,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Ciranda.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A welcoming community elder or tradition bearer"
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -782,6 +778,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4",
@@ -848,6 +845,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f09407ab9846d31c9e26ed045ea70625bc546d6d3e1ab8efd25cc732abba8c68",
+ "input_fingerprint": "c358043a321eca1d14e7dd33d3972c670301011f97fe95675c61e1823e5e6c38",
  "hero_checked": "pass"
 }

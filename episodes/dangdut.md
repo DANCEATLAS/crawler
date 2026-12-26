@@ -1,11 +1,11 @@
 # dangdut — episode pack
 
-*Status: draft · built 2026-12-23 · judge 8.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 8.1 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An ethnomusicologist specializing in Southeast Asian popular music.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** dangdut
 
 ## Episode 1 · Meet dangdut · 9 min
@@ -86,7 +86,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: the first steps of dangdut.
 NARRATION: Level: beginner. 
-NARRATION: Your instructor: An ethnomusicologist specializing in Southeast Asian popular music.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -150,7 +149,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of dangdut.
 NARRATION: Level: intermediate. 
-NARRATION: Your instructor: An ethnomusicologist specializing in Southeast Asian popular music.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -214,7 +212,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of dangdut.
 NARRATION: Level: advanced. 
-NARRATION: Your instructor: An ethnomusicologist specializing in Southeast Asian popular music.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -297,7 +294,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 7-8 and 1-and-2 and 3-and-4 5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
 Cues: 7-8; lanjut

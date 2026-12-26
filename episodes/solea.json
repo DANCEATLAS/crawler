@@ -2,7 +2,7 @@
  "slug": "solea",
  "name": "Soleá",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-16T20:45:18Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A seasoned flamenco dancer with a focus on traditional technique.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Soleá",
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Understand the 12-beat rhythm..",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned flamenco dancer with a focus on traditional technique."
+      "Level: Beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -375,8 +373,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate arm movements with basic footwork..",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned flamenco dancer with a focus on traditional technique."
+      "Level: Intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -526,8 +523,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Expressing emotional gravity..",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned flamenco dancer with a focus on traditional technique."
+      "Level: Advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -786,6 +782,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "12-1-2-3-4-5-6-7-8-9-10",
@@ -842,6 +839,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a7dbee1d5e99b8c41c77ab5df81e7fd888d828638ac256d7b9c941b0c9a9a1ed",
+ "input_fingerprint": "618a50b4cee03d52c957d9f2daa9bd8a137192a68f24581bd662be84a4acd4c0",
  "hero_checked": "pass"
 }

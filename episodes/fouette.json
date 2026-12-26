@@ -2,7 +2,7 @@
  "slug": "fouette",
  "name": "Fouetté",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-02T20:55:27Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A rigorous classical ballet répétiteur",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Fouetté",
@@ -224,8 +223,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Understand the basic plié and leg extension.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A rigorous classical ballet répétiteur"
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -371,8 +369,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Fouetté.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A rigorous classical ballet répétiteur"
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -516,8 +513,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Fouetté.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A rigorous classical ballet répétiteur"
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -744,6 +740,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "1-2",
@@ -841,6 +838,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "1ced406b58676ab62df56d1fb989447dc1d7169a5f292fb5c37c3467507fd65c",
+ "input_fingerprint": "e9f6500d38ec15a00419ea4033e07153ed8553a02f784b20a4271fa8db5c9e1a",
  "hero_checked": "pass"
 }

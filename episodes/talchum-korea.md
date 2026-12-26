@@ -1,11 +1,11 @@
 # Talchum — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A seasoned performer who balances the technical precision of the dance with the mischievous, improvisational spirit of the satire.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Talchum, Tal chum, Korean mask dance, Sandae nori, Yayu
 
 ## Episode 1 · Meet Talchum · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic rhythmic bounce.
 NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned performer who balances the technical precision of the dance with the mischievous, improvisational spirit of the satire.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -123,7 +122,7 @@ NARRATION: Step 1: Purification walk (Sang-jwa entrance)
 NARRATION: Step 2: Hansam snapping (flicking the long sleeves)
 NARRATION: Footwork from the sources: High knee lifts and flat-footed landings that emphasize a connection to the earth.
 NARRATION: Drill: Knee-bending in 12/8 time
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars · repetitions: 3
@@ -172,7 +171,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Hansam sleeve technique.
 NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned performer who balances the technical precision of the dance with the mischievous, improvisational spirit of the satire.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -195,7 +193,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Collective circle dance
 NARRATION: Drill: The 'snap' release of the sleeve
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars · repetitions: 3
@@ -245,7 +243,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Characterization.
 NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned performer who balances the technical precision of the dance with the mischievous, improvisational spirit of the satire.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -269,7 +266,7 @@ NEEDS: tempo
 NARRATION: Step 1: Mime gestures (e.g., weeping, eating, or mocking)
 NARRATION: Step 2: Collective circle dance
 NARRATION: Drill: The bumbling walk of the Yangban
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars · repetitions: 3
@@ -339,9 +336,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ritual-sacred) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
 
 Sources (5): https://en.wikipedia.org/wiki/Talchum; https://www.wikidata.org/wiki/Q905351; https://de.wikipedia.org/wiki/Talchum; https://it.wikipedia.org/wiki/Talchum; https://ich.unesco.org/en/RL/01742

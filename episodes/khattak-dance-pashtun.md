@@ -1,11 +1,11 @@
 # Khattak Dance — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A tribal elder or veteran performer who emphasizes the 'zeal of a hero' and physical discipline.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Khattak Dance, Khattak attanr, Khattak sword dance, Pashtun Khattak dance, Khattak attan
 
 ## Episode 1 · Meet Khattak Dance · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the exaggerated stride.
 NARRATION: Level: 1. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A tribal elder or veteran performer who emphasizes the 'zeal of a hero' and physical discipline.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +121,7 @@ NARRATION: Step 1: Exaggerated forward stride with sword parry
 NARRATION: Step 2: Exaggerated backward stride with air thrust
 NARRATION: Footwork from the sources: Exaggerated forward and backward strides; continuous twirling on toes during the finale
 NARRATION: Drill: Forward stride with arm extension
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: The Khattak Spin.
 NARRATION: Level: 2. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A tribal elder or veteran performer who emphasizes the 'zeal of a hero' and physical discipline.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +190,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Continuous twirling on toes (finale)
 NARRATION: Drill: Half-spin in place with arms out
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -240,7 +238,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Sword Integration.
 NARRATION: Level: 3. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A tribal elder or veteran performer who emphasizes the 'zeal of a hero' and physical discipline.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +261,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Full synchronized spin with elbows outward
 NARRATION: Step 2: Continuous twirling on toes (finale)
 NARRATION: Drill: Spinning while holding weighted objects
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -330,9 +327,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (3): https://en.wikipedia.org/wiki/Khattak_dance; https://www.wikidata.org/wiki/Q6400963; https://archive.org/details/NPTG19281005

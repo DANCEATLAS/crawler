@@ -2,7 +2,7 @@
  "slug": "rebolation",
  "name": "Rebolation",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-20T19:22:36Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A knowledgeable street-dance historian with a background in electronic music culture.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Rebolation",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Rebolation.",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A knowledgeable street-dance historian with a background in electronic music culture."
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -371,8 +369,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Rebolation.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A knowledgeable street-dance historian with a background in electronic music culture."
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -515,8 +512,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Rebolation.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A knowledgeable street-dance historian with a background in electronic music culture."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -758,6 +754,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "vai e volta",
@@ -816,6 +813,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "14a0159f7c734207e3353518e7cdddd903bb4849daa759d6fdfe01963d6373c1",
+ "input_fingerprint": "448ec77cba7c436d189ee60f7faa41850049d08ecbbf3e5acfcf8a88b1ddb54a",
  "hero_checked": "pass"
 }

@@ -1,11 +1,11 @@
 # Kuchipudi — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A precise, knowledgeable classical dance master emphasizing physical alignment, storytelling clarity, and cultural heritage.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Kuchipudi, Kuchipudi natyam, Kuchipudi dance, Kuchelapuram dance
 
 ## Episode 1 · Meet Kuchipudi · 9 min
@@ -95,7 +95,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master foundational posture and basic rhythmic aduvus..
 NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A precise, knowledgeable classical dance master emphasizing physical alignment, storytelling clarity, and cultural heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +118,7 @@ NARRATION: Step 1: Katteranatu
 NARRATION: Step 2: Kuppi Adugu
 NARRATION: Footwork from the sources: Extensive stage movements and exacting footwork utilizing traditional aduvus including Chaukam, Katteranatu, Kuppi Adugu, Ontaduvu, Jaraduvu, and Pakkanatu
 NARRATION: Drill: Hold the Ardhamandali half-squat position for balance.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -166,7 +165,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrate fluid torso movements with narrative abhinaya..
 NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A precise, knowledgeable classical dance master emphasizing physical alignment, storytelling clarity, and cultural heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +186,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pakkanatu
 NARRATION: Drill: Combine torso bends with footwork sequences.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -236,7 +234,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute complex balance items like the tarangam..
 NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A precise, knowledgeable classical dance master emphasizing physical alignment, storytelling clarity, and cultural heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,7 +256,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Jaraduvu
 NARRATION: Step 2: Pakkanatu
 NARRATION: Drill: Step rhythmically onto the rim of a stable practice board.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -327,9 +324,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 88 tutorial(s) of the classical-court family studied · videos studied: 88
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (classical-court) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 2; shoulders down; sindhet; 1 2 3 4; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui
 
 Sources (7): https://en.wikipedia.org/wiki/Kuchipudi; https://www.wikidata.org/wiki/Q1145471; https://es.wikipedia.org/wiki/Kuchipudi; https://fr.wikipedia.org/wiki/Kuchipudi; https://pt.wikipedia.org/wiki/Kuchipudi; https://de.wikipedia.org/wiki/Kuchipudi; https://archive.org/details/kuchipudidance00cent

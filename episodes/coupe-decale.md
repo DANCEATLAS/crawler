@@ -1,11 +1,11 @@
 # Coupe-Decale — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic, charismatic Ivorian dancer-choreographer with an authoritative knowledge of Nouchi slang and club culture.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Coupe-Decale, couper-decaler, coupe decale, CDD, couper-decaler-travailler
 
 ## Episode 1 · Meet Coupe-Decale · 9 min
@@ -95,7 +95,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master basic stance and swagger.
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic, charismatic Ivorian dancer-choreographer with an authoritative knowledge of Nouchi slang and club culture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute topical gestures and galloping footwork.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic, charismatic Ivorian dancer-choreographer with an authoritative knowledge of Nouchi slang and club culture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -242,7 +240,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Combine complex footwork loops with live atalaku calls.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic, charismatic Ivorian dancer-choreographer with an authoritative knowledge of Nouchi slang and club culture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -336,7 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8 / 1-2-3
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 4
 Cues: feel the waist movement; have your hand gestures; give them that look; 1 2 3; head chest hip; 5 6 7 and; step forward left back back; single single double; drive drive; squat for two pulse for two; jack it out

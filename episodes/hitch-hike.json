@@ -2,7 +2,7 @@
  "slug": "hitch-hike",
  "name": "Hitch hike",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-24T20:59:42Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A charismatic 1960s dance show host, energetic and encouraging.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Hitch hike"
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the thumb wave and clap.",
-      "Level: The Gesture. Difficulty of the dance overall: beginner.",
-      "Your instructor: A charismatic 1960s dance show host, energetic and encouraging."
+      "Level: The Gesture. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -375,8 +373,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Add the 1960s shimmy.",
-      "Level: The Groove. Difficulty of the dance overall: beginner.",
-      "Your instructor: A charismatic 1960s dance show host, energetic and encouraging."
+      "Level: The Groove. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -523,8 +520,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Incorporate footwork and style.",
-      "Level: The Full Routine. Difficulty of the dance overall: beginner.",
-      "Your instructor: A charismatic 1960s dance show host, energetic and encouraging."
+      "Level: The Full Routine. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -759,6 +755,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
@@ -767,11 +764,7 @@
    "views used by most teachers: front, side",
    "tempo progression: slow → full"
   ],
-  "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
-  ],
+  "cues": [],
   "common_mistakes": [
    "棒立ちになってやってしまうこと"
   ],
@@ -802,6 +795,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "64f26bf2e1b82c1c61e4d86868a74d149f1a9e79b71a1dc9b4618ed4f57c6dc9",
+ "input_fingerprint": "68b21e10cf3f8a94d6f75ce2b97c308fa68e61db4524661b62a4bb97151654a9",
  "hero_checked": "pass"
 }

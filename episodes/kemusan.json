@@ -2,7 +2,7 @@
  "slug": "kemusan",
  "name": "Kemusan",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-07T17:21:24Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic social media chronicler focusing on contemporary pop culture and dance.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Kemusan",
@@ -222,8 +221,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Learn the basic wrist twists and knee swings..",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic social media chronicler focusing on contemporary pop culture and dance."
+      "Level: Beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -373,8 +371,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Kemusan.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic social media chronicler focusing on contemporary pop culture and dance."
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -520,8 +517,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Kemusan.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic social media chronicler focusing on contemporary pop culture and dance."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -755,6 +751,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4 / 5-6-7-8",
@@ -843,6 +840,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "0e43dd9a73df47863e295a88eb72926060fb5d7eb64ed702eaf3f953153cdbdf",
+ "input_fingerprint": "10aed45df7ee393a4a28d94cd33ee7e9aa1510ab32c0e8f17e88ed49cd75a57a",
  "hero_checked": "pass"
 }

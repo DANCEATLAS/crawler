@@ -1,11 +1,11 @@
 # Zaramo (dance) — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the occasions & meaning section; the music & instruments section; the costume & setting section; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A focused, direct folk dance leader who emphasizes line connection, weight transitions, and regional transitions.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Zaramo (dance), Зарамо
 
 ## Episode 1 · Meet Zaramo (dance) · 9 min
@@ -89,7 +89,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the initial step-drag toward the center.
 NARRATION: Level: Level 1. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused, direct folk dance leader who emphasizes line connection, weight transitions, and regional transitions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,7 +111,7 @@ NARRATION: Step 1: Step toward the center on the left foot while dragging the ri
 NARRATION: Step 2: Lift the right knee forward (men: high knee lift; women: slight lift off the ground)
 NARRATION: Footwork from the sources: Step toward center on left foot dragging right foot forward, followed by step-behind-step moving in line of direction
 NARRATION: Drill: Practice stepping left toward center while dragging the right foot forward
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -156,7 +155,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute gender-specific lifts and step-behind-step traveling.
 NARRATION: Level: Level 2. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused, direct folk dance leader who emphasizes line connection, weight transitions, and regional transitions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -178,7 +176,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Step toward the center on the left foot while dragging the right foot forward
 NARRATION: Step 2: Lift the right knee forward (men: high knee lift; women: slight lift off the ground)
 NARRATION: Drill: Perform high right-knee lifts for men and slight lifts for women following the drag
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -226,7 +224,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Transition into accelerated regional variations.
 NARRATION: Level: Level 3. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused, direct folk dance leader who emphasizes line connection, weight transitions, and regional transitions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -248,7 +245,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Lift the right knee forward (men: high knee lift; women: slight lift off the ground)
 NARRATION: Step 2: Execute a step-behind-step figure moving in the line of direction
 NARRATION: Drill: Practice evolving the line into Teshkoto dynamics
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -312,9 +309,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Zaramo_(dance); https://www.wikidata.org/wiki/Q8066598

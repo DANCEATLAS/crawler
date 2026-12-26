@@ -2,7 +2,7 @@
  "slug": "zamacueca",
  "name": "Zamacueca",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:05Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-23T17:28:29Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An engaging cultural historian and master dancer rooted in limeña criollo traditions.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Zamacueca",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master handkerchief positioning and basic circular spatial path..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An engaging cultural historian and master dancer rooted in limeña criollo traditions."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -380,8 +378,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate percussive zapateo footwork with handkerchief movement..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An engaging cultural historian and master dancer rooted in limeña criollo traditions."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -532,8 +529,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute complex counterpoint turns, pelvic dynamics, and accelerated tempo endings..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An engaging cultural historian and master dancer rooted in limeña criollo traditions."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -789,6 +785,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3 / 1-2-3-4",
@@ -846,6 +843,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "f03be7468f0517f98b4d01a1f0fddf0b693e5c7958b85ee5365d0283896adcb0",
+ "input_fingerprint": "23ee8256dae2cb6ccb315cbbfa99597b1158eb6e8330a5d43198ae6efc1b4c2e",
  "hero_checked": "pass"
 }

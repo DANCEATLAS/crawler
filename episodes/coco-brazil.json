@@ -2,7 +2,7 @@
  "slug": "coco-brazil",
  "name": "Coco",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-22T18:01:30Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic Northeastern Brazilian master dancer who focuses on listening to the ganzá and surdo, teaching dancers how their feet serve as instruments.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Coco",
@@ -231,8 +230,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the percussive pulse and circle hand-clapping..",
-      "Level: Level 1: Ground and Stomp. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Northeastern Brazilian master dancer who focuses on listening to the ganzá and surdo, teaching dancers how their feet serve as instruments."
+      "Level: Level 1: Ground and Stomp. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -283,7 +281,7 @@
       "Drill: Establish steady pulse with alternating heel and full-foot stomps"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -383,8 +381,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Enter the circle and improvise percussive stomping variations..",
-      "Level: Level 2: The Solo Entry and Groove. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Northeastern Brazilian master dancer who focuses on listening to the ganzá and surdo, teaching dancers how their feet serve as instruments."
+      "Level: Level 2: The Solo Entry and Groove. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -433,7 +430,7 @@
       "Drill: Step into the center from the circle perimeter while maintaining the beat"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -534,8 +531,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Invite and exchange roles in the circle using the traditional umbigada..",
-      "Level: Level 3: The Umbigada Invitation. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Northeastern Brazilian master dancer who focuses on listening to the ganzá and surdo, teaching dancers how their feet serve as instruments."
+      "Level: Level 3: The Umbigada Invitation. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -585,7 +581,7 @@
       "Drill: Advance toward a partner with the torso leading and navel presented"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -776,40 +772,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "88 tutorial(s) of the african-diaspora family studied",
-  "videos_studied": 88,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (african-diaspora) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "",
   "counting_basis": "missing",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "bend your knees",
-   "rock step",
-   "1-2-3-4",
-   "1 2 3 4 5 6 7 8",
-   "un dos tres",
-   "triple step",
-   "have fun",
-   "1-2-3-4-5-6-7-8",
-   "flexin de rodillas",
-   "movimiento de cadera",
-   "lado lado"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "music_practice",
-   "follow_along",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -829,6 +796,6 @@
  "claims_verified": 9,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "64f5f872e24876cf754d38a467aa9dada4f5f905c0c1976d20b60dac55d1d7ec",
+ "input_fingerprint": "7acff6abeda70cebab3ed69c6a00a1ac588bd7bf3d7bd67e29e3225143ffe0fd",
  "hero_checked": "pass"
 }

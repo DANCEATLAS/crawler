@@ -1,11 +1,11 @@
 # Black Bottom (dance) — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic vernacular jazz dance historian and stage performer who blends historical precision with infectious 1920s comedic timing.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Black Bottom (dance), Original Black Bottom Dance
 
 ## Episode 1 · Meet Black Bottom (dance) · 9 min
@@ -45,12 +45,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The dance is performed to uptempo, syncopated 1920s jazz and traditional jazz ensemble arrangements.
 NARRATION: Central instruments include stride piano, cornet or trumpet, trombone, clarinet, banjo, tuba, and early jazz trap drums.
 NARRATION: Listen for the piano, cornet, trumpet, trombone.
-NARRATION: The pulse is 4/4 at about 220 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: Bright, driving 1920s jazz defined by two-beat ragtime bass patterns, syncopated horn fanfares, and jaunty stride piano lines. The rhythm drives dancers forward with crisp drum accents and sudden pauses tailored for physical comedic breaks.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Black Bottom Stomp — Jelly Roll Morton; Black Bottom — Ray Henderson, Buddy DeSylva, Lew Brown; Original Black Bottom Dance — Perry Bradford, Gus Horsley
 ON SCREEN: Waveform or rhythm-pattern graphic: Syncopated 4/4 with Charleston-derived offbeat accents and ragtime stride pulses
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: During its peak in the mid-1920s, the Black Bottom was danced in theatrical revues, cabarets, and mainstream social ballrooms.
@@ -96,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the initial forward hop and sliding recovery in syncopated 4/4 time..
 NARRATION: Level: Level 1: The Bounce and Doodle. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic vernacular jazz dance historian and stage performer who blends historical precision with infectious 1920s comedic timing.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,15 +112,16 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Syncopated 4/4 with Charleston-derived offbeat accents and ragtime stride pulses.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 154 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hop down front: Take a spring or hop forward onto the balls of the feet.
 NARRATION: Step 2: Doodle back: Slide both feet backward along the floor.
 NARRATION: Footwork from the sources: Hopping forward on counts 1-2, sliding backwards (doodling) on 3-4, shuffling forward with hips leading on the mooch, and stepping into a deep hobbling break.
 NARRATION: Drill: Practice 8 counts of relaxed, bent-knee forward hops landing softly on the balls of the feet.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -153,7 +154,7 @@ OPTIONS: Seated or supported option: Perform the routine seated on a sturdy chai
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 220 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -169,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Isolate hip movements to lead the shuffle and execute smooth pelvic circles..
 NARRATION: Level: Level 2: The Mooch and Mess Around. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic vernacular jazz dance historian and stage performer who blends historical precision with infectious 1920s comedic timing.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,14 +185,15 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Syncopated 4/4 with Charleston-derived offbeat accents and ragtime stride pulses.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 154 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Break a leg: Step down into a low, hobbling stance near the ground, mimicking pulling feet out of heavy mud.
 NARRATION: Step 2: Rear slap: Conclude the sequence with a crisp slap on the rear end.
 NARRATION: Drill: Practice shifting hips left and right before allowing the feet to follow in a forward shuffle.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -226,7 +227,7 @@ OPTIONS: Seated or supported option: Perform the routine seated on a sturdy chai
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo floor space or coupled linear paths across a dance floor or stage apron.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 220 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -242,7 +243,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Integrate the low hobble step and posterior slap into a continuous stage-ready routine..
 NARRATION: Level: Level 3: Breaking a Leg and Finishing Touches. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic vernacular jazz dance historian and stage performer who blends historical precision with infectious 1920s comedic timing.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,14 +258,15 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Syncopated 4/4 with Charleston-derived offbeat accents and ragtime stride pulses.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 154 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Break a leg: Step down into a low, hobbling stance near the ground, mimicking pulling feet out of heavy mud.
 NARRATION: Step 2: Rear slap: Conclude the sequence with a crisp slap on the rear end.
 NARRATION: Drill: Drill the 'break a leg' hobble, lowering the center of gravity while stepping side-to-side.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -299,7 +300,7 @@ OPTIONS: Seated or supported option: Perform the routine seated on a sturdy chai
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo floor space or coupled linear paths across a dance floor or stage apron.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 220 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -312,9 +313,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Black Bottom (dance) (United States). Meter 4/4. Tempo about 220 bpm. Rhythm pattern: Syncopated 4/4 with Charleston-derived offbeat accents and ragtime stride pulses. Instruments: piano, cornet, trumpet, trombone, clarinet, banjo, tuba, drums. Vocal style: Vaudeville-style musical revue vocals or blues vocal refrains. Form: 32-bar verse-chorus form or multi-strain jazz stomp structure. Mood: exuberant, humorous, syncopated, provocative, boisterous. It should sound like this: Bright, driving 1920s jazz defined by two-beat ragtime bass patterns, syncopated horn fanfares, and jaunty stride piano lines. The rhythm drives dancers forward with crisp drum accents and sudden pauses tailored for physical comedic breaks. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Black Bottom (dance) (United States). Meter 4/4. Rhythm pattern: Syncopated 4/4 with Charleston-derived offbeat accents and ragtime stride pulses. Instruments: piano, cornet, trumpet, trombone, clarinet, banjo, tuba, drums. Vocal style: Vaudeville-style musical revue vocals or blues vocal refrains. Form: 32-bar verse-chorus form or multi-strain jazz stomp structure. Mood: exuberant, humorous, syncopated, provocative, boisterous. It should sound like this: Bright, driving 1920s jazz defined by two-beat ragtime bass patterns, syncopated horn fanfares, and jaunty stride piano lines. The rhythm drives dancers forward with crisp drum accents and sudden pauses tailored for physical comedic breaks. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 154 bpm); lesson_full (chapters: dance it to the music, 240 s, 220 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Black Bottom Stomp — Jelly Roll Morton; Black Bottom — Ray Henderson, Buddy DeSylva, Lew Brown; Original Black Bottom Dance — Perry Bradford, Gus Horsley; Black Bottom Stomp / The Chant — Jelly Roll Morton’s Red Hot Peppers (1926)
 
@@ -335,9 +336,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 88 tutorial(s) of the african-diaspora family studied · videos studied: 88
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (african-diaspora) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; bend your knees; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; flexin de rodillas; movimiento de cadera; lado lado
 
 Sources (5): https://en.wikipedia.org/wiki/Black_Bottom_(dance); https://www.wikidata.org/wiki/Q608451; https://es.wikipedia.org/wiki/Black_bottom; https://de.wikipedia.org/wiki/Black_Bottom; https://it.wikipedia.org/wiki/Black_bottom_(danza)

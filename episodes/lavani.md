@@ -1,11 +1,11 @@
 # Lavani — episode pack
 
-*Status: draft · built 2026-12-23 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; posture, arms and hands; the how-it-is-danced section; signature moves; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A knowledgeable Marathi folk dance researcher and performer
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Lavani, lavni, lawani, nritya lavani
 
 ## Episode 1 · Meet Lavani · 9 min
@@ -86,7 +86,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: the first steps of Lavani.
 NARRATION: Level: beginner. 
-NARRATION: Your instructor: A knowledgeable Marathi folk dance researcher and performer
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -151,7 +150,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Lavani.
 NARRATION: Level: intermediate. 
-NARRATION: Your instructor: A knowledgeable Marathi folk dance researcher and performer
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -216,7 +214,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Lavani.
 NARRATION: Level: advanced. 
-NARRATION: Your instructor: A knowledgeable Marathi folk dance researcher and performer
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -299,7 +296,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 8
 Cues: 1 and 2 and 3 and 4; 5 6 7 go; flat feet; one two three start; one two three four five six seven eight; ek pair ko samne nikalenge; ek pair ko piche karenge; pair ko pura rakhenge; hath kamar pe ulte karke; piche wale pair se thap denge; samne wale pair ko uthayenge

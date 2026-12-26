@@ -2,7 +2,7 @@
  "slug": "semah-alevi-bektasi-ritual",
  "name": "Semah, Alevi-Bektaşi ritual",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-17T15:55:39Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Semah, Alevi-Bektaşi ritual",
    "Sama",
@@ -356,43 +353,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "122 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 122,
-  "counting": "count the aksak bar out loud, then in pairs of bars",
-  "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "one two three",
-   "scissors",
-   "uno dos",
-   "paso uno",
-   "deong-ttakki-deongtta-eolssu",
-   "satu dua tiga empat",
-   "patia",
-   "lua pati",
-   "le manu",
-   "turn to your right side"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
-  "steps_as_taught": []
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
@@ -408,6 +369,6 @@
  "claims_verified": 10,
  "claims": 10,
  "polished": false,
- "input_fingerprint": "6113ef81c0166b19e41e52c69a37d1dd99dc6eca52ab62860b19f9af1e23703f",
+ "input_fingerprint": "0414dbf693ae7358ec49906e7e69715da45026b152df1cc88d2708aac055e9d5",
  "hero_checked": "pass"
 }

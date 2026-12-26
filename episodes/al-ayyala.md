@@ -1,11 +1,11 @@
 # Al-Ayyala — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** Dignified, precise cultural master emphasizing group unity, martial pride, and rhythmic synchronization.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Al-Ayyala, Al-Ayyalah, Yowlah, Al-Yawlah, Al-Razfah
 
 ## Episode 1 · Meet Al-Ayyala · 9 min
@@ -99,7 +99,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master row alignment and basic foot hopping.
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: Dignified, precise cultural master emphasizing group unity, martial pride, and rhythmic synchronization.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -124,7 +123,7 @@ NARRATION: Step 1: Stand in line shoulder-to-shoulder, holding a thin bamboo sti
 NARRATION: Step 2: Step hopping from foot to foot in place or with small forward-backward shifts.
 NARRATION: Footwork from the sources: Hopping rhythmically from one foot to the other (saltellano da un piede all'altro); in Oman, swaying steps moving forward and back.
 NARRATION: Drill: Practice alternating weight from foot to foot in place.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the irregular repeated pattern bar out loud, then in pairs of bars · repetitions: 3
@@ -173,7 +172,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Synchronize bamboo tilting and chanted poetry rhythm.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: Dignified, precise cultural master emphasizing group unity, martial pride, and rhythmic synchronization.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -196,7 +194,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: For female performers in front: sway torso and flip long hair rhythmically from side to side (al-naash).
 NARRATION: Drill: Combine foot-hopping with rhythmic stick elevation.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the irregular repeated pattern bar out loud, then in pairs of bars · repetitions: 3
@@ -246,7 +244,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Perform central weapon trickery or al-naash dynamics.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: Dignified, precise cultural master emphasizing group unity, martial pride, and rhythmic synchronization.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -270,7 +267,7 @@ NEEDS: tempo
 NARRATION: Step 1: Raise and lower the bamboo stick in cadence with the head movement and chanted drum count.
 NARRATION: Step 2: For female performers in front: sway torso and flip long hair rhythmically from side to side (al-naash).
 NARRATION: Drill: Practice vertical prop throws and hand-catches while stepping.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the irregular repeated pattern bar out loud, then in pairs of bars · repetitions: 3
@@ -337,9 +334,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the irregular repeated pattern bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (4): https://en.wikipedia.org/wiki/Yowlah; https://www.wikidata.org/wiki/Q12213610; https://it.wikipedia.org/wiki/Yowlah; https://ich.unesco.org/en/RL/01012

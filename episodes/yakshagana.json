@@ -2,7 +2,7 @@
  "slug": "yakshagana",
  "name": "Yakshagana",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-04T19:06:14Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A veteran bhagavata who emphasizes that the heart of the dance is the 'song of the spirit'.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Yakshagana",
@@ -229,8 +228,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Mastering the basic tala.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A veteran bhagavata who emphasizes that the heart of the dance is the 'song of the spirit'."
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -383,8 +381,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Character movement.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A veteran bhagavata who emphasizes that the heart of the dance is the 'song of the spirit'."
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -536,8 +533,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: The Dhigina and Dialogue.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A veteran bhagavata who emphasizes that the heart of the dance is the 'song of the spirit'."
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -884,6 +880,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-start",
@@ -956,6 +953,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "8505fd45523ba570d580d0a3541e71f7954e9571fab782115199a1e4622a60f9",
+ "input_fingerprint": "9dfd3c3cdb02c9cd5b1d4e208490ab957f82ab6c198043a9abed7282980c46ee",
  "hero_checked": "pass"
 }

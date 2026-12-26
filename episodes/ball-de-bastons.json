@@ -2,7 +2,7 @@
  "slug": "ball-de-bastons",
  "name": "ball de bastons",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-11-16T06:40:46Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic Catalan bastoner captain, precise in rhythmic mechanics and proud of regional heritage.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "ball de bastons",
@@ -127,7 +126,7 @@
      "Melodies are primarily built on easy 2/4 rhythms played on tabor pipe, shawm, or bagpipes.",
      "Historical tunes from this tradition, such as 'Villano de Zamora', served as popular grounds for European Renaissance and Baroque music composers.",
      "Listen for the tabor pipe, shawm, gralla, bagpipes.",
-     "The pulse is 2/4 at about 120 beats a minute.",
+     "The pulse is 2/4.",
      "Bright, piercing wind melodies driven by shawms or tabor pipes, punctuated by acoustic percussive clashing of solid oak sticks on every beat."
     ],
     "on_screen": [
@@ -135,7 +134,10 @@
      "Listen later: Villano de Zamora — Traditional",
      "Waveform or rhythm-pattern graphic: Straight fast binary duple pulse with prominent downbeat percussive stick strikes"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -224,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master stationary stick strikes in duple time.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Catalan bastoner captain, precise in rhythmic mechanics and proud of regional heritage."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -257,9 +258,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -272,7 +276,7 @@
       "Drill: Practice basic right-to-left stick contact with partner on count 1 and 2"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -338,7 +342,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -371,8 +375,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute dynamic spatial crossings.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Catalan bastoner captain, precise in rhythmic mechanics and proud of regional heritage."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -404,9 +407,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -418,7 +424,7 @@
       "Drill: Perform pasada step-through while maintaining stick strike rhythm"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -487,7 +493,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -520,8 +526,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Combine aerial jumps and under-leg strikes in set formation.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Catalan bastoner captain, precise in rhythmic mechanics and proud of regional heritage."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -553,9 +558,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -567,7 +575,7 @@
       "Drill: Master the bajocama under-leg strike timing at full speed"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -634,7 +642,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -660,7 +668,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "2/4",
   "rhythm_pattern": "Straight fast binary duple pulse with prominent downbeat percussive stick strikes",
   "instruments": [
@@ -683,7 +691,7 @@
   "listen_before_composing": [
    "Villano de Zamora — Traditional"
   ],
-  "prompt": "Original instrumental composition in the musical world of ball de bastons (Spain). Meter 2/4. Tempo about 120 bpm. Rhythm pattern: Straight fast binary duple pulse with prominent downbeat percussive stick strikes. Instruments: tabor pipe, shawm, gralla, bagpipes, sac de gemecs. Vocal style: Instrumental dance accompaniment. Form: Short, highly repetitive binary tunes lasting approximately one minute per dance section. Mood: festive, rhythmic, martial, energetic, crisp. It should sound like this: Bright, piercing wind melodies driven by shawms or tabor pipes, punctuated by acoustic percussive clashing of solid oak sticks on every beat. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of ball de bastons (Spain). Meter 2/4. Rhythm pattern: Straight fast binary duple pulse with prominent downbeat percussive stick strikes. Instruments: tabor pipe, shawm, gralla, bagpipes, sac de gemecs. Vocal style: Instrumental dance accompaniment. Form: Short, highly repetitive binary tunes lasting approximately one minute per dance section. Mood: festive, rhythmic, martial, energetic, crisp. It should sound like this: Bright, piercing wind melodies driven by shawms or tabor pipes, punctuated by acoustic percussive clashing of solid oak sticks on every beat. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -699,13 +707,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -816,43 +824,15 @@
   ]
  },
  "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to"
  ],
  "sources": [
@@ -864,6 +844,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "02133ca7c66b7a7c0628a87225bf59af073543508af6c4fc22bc6ca9cfbee210",
+ "input_fingerprint": "aec7a55506ad0797aab2e1ef2b0b14c0bbc8af74a7b1b7040acd1d1cdf6e735e",
  "hero_checked": "pass"
 }

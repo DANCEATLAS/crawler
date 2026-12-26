@@ -1,11 +1,11 @@
 # Cumbia (Panama) — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A warm, authoritative Panamanian folklorist who emphasizes posture, spatial awareness, and communal synchrony.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Cumbia (Panama), Cumbia panameña, Curacha
 
 ## Episode 1 · Meet Cumbia (Panama) · 9 min
@@ -99,7 +99,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master counter-clockwise trajectory and the el paseo two-step..
 NARRATION: Level: Level 1: Spacing and Circle Walk. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A warm, authoritative Panamanian folklorist who emphasizes posture, spatial awareness, and communal synchrony.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -124,7 +123,7 @@ NARRATION: Step 1: El paseo: stand side-by-side with partner in concentric circl
 NARRATION: Step 2: La seguidilla: turn to face partner while continuing the circular path using small, continuous sideways steps
 NARRATION: Footwork from the sources: Brisk two-step walks forward, low sideways gliding steps (seguidilla), energetic backward leaps, backward brush steps (escobillado), and stamped accents (zapateos)
 NARRATION: Drill: Walk the perimeter counter-clockwise maintaining even distance from partner.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -173,7 +172,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Seamlessly link seguidilla sideward glides and el cambio turns..
 NARRATION: Level: Level 2: The Core Figures. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A warm, authoritative Panamanian folklorist who emphasizes posture, spatial awareness, and communal synchrony.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -196,7 +194,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: El escobillado: execute a sequence of brisk brush-steps moving backward away from partner before closing back into circle
 NARRATION: Drill: Practice lateral seguidilla steps facing partner along the circle arc.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -246,7 +244,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate zapateo percussive stamps and prop manipulation..
 NARRATION: Level: Level 3: Flourishes and Regional Styling. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A warm, authoritative Panamanian folklorist who emphasizes posture, spatial awareness, and communal synchrony.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -270,7 +267,7 @@ NEEDS: tempo
 NARRATION: Step 1: Los zapateos: stamp feet sharply into the floor in time with shifting musical accents (cumbia atravesá variant)
 NARRATION: Step 2: El escobillado: execute a sequence of brisk brush-steps moving backward away from partner before closing back into circle
 NARRATION: Drill: Hold a mock candle steadily in the right hand while traveling sideways.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -339,9 +336,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (4): https://en.wikipedia.org/wiki/Cumbia_(Panama); https://www.wikidata.org/wiki/Q97276030; https://es.wikipedia.org/wiki/Cumbia_(Panamá); https://fr.wikipedia.org/wiki/Cumbia_panaméenne

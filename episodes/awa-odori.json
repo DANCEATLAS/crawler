@@ -2,7 +2,7 @@
  "slug": "awa-odori",
  "name": "Awa Odori",
  "pack_version": "e2",
- "built_at": "2026-12-24T19:37:23Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-24T17:54:15Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "A spirited 'ren' leader from Tokushima, wearing a colorful happi, who emphasizes energy over perfection.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Awa Odori",
    "Awa Dance",
@@ -128,7 +125,7 @@
      "The music is a two-beat rhythm called 'zomeki.' Key instruments include the shamisen (lute), taiko (drum), shinobue (flute), and kane (bell).",
      "The central song is 'Awa Yoshikono,' a localized folk song.",
      "Listen for the Shamisen, Taiko, Shinobue, Kane.",
-     "The pulse is 2/4 at about 120 beats a minute.",
+     "The pulse is 2/4.",
      "A high-pitched, piercing shinobue flute melody floats over a dense layer of rapid taiko drumming and the constant, metronomic 'ching' of the kane bell. The shamisen provides a percussive melodic drive, punctuated by loud, rhythmic shouts from the dancers."
     ],
     "on_screen": [
@@ -136,7 +133,10 @@
      "Listen later: Awa Yoshikono Bushi — Traditional",
      "Waveform or rhythm-pattern graphic: Driving, syncopated two-beat rhythm with sharp metallic accents on the off-beat."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -215,7 +215,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "2/4",
   "rhythm_pattern": "Driving, syncopated two-beat rhythm with sharp metallic accents on the off-beat.",
   "instruments": [
@@ -236,7 +236,7 @@
   "listen_before_composing": [
    "Awa Yoshikono Bushi — Traditional"
   ],
-  "prompt": "Original instrumental composition in the musical world of Awa Odori (Japan). Meter 2/4. Tempo about 120 bpm. Rhythm pattern: Driving, syncopated two-beat rhythm with sharp metallic accents on the off-beat.. Instruments: Shamisen, Taiko, Shinobue, Kane. Vocal style: Chanted call-and-response (hayashi kotoba) and melodic folk singing (Yoshikono-bushi).. Form: Continuous processional loop with alternating sung verses and rhythmic chanting.. Mood: frenzied, exuberant, rhythmic, anarchic. It should sound like this: A high-pitched, piercing shinobue flute melody floats over a dense layer of rapid taiko drumming and the constant, metronomic 'ching' of the kane bell. The shamisen provides a percussive melodic drive, punctuated by loud, rhythmic shouts from the dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Awa Odori (Japan). Meter 2/4. Rhythm pattern: Driving, syncopated two-beat rhythm with sharp metallic accents on the off-beat.. Instruments: Shamisen, Taiko, Shinobue, Kane. Vocal style: Chanted call-and-response (hayashi kotoba) and melodic folk singing (Yoshikono-bushi).. Form: Continuous processional loop with alternating sung verses and rhythmic chanting.. Mood: frenzied, exuberant, rhythmic, anarchic. It should sound like this: A high-pitched, piercing shinobue flute melody floats over a dense layer of rapid taiko drumming and the constant, metronomic 'ching' of the kane bell. The shamisen provides a percussive melodic drive, punctuated by loud, rhythmic shouts from the dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -252,13 +252,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -353,60 +353,9 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
-  "counting": "2-beat rhythm",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front",
-   "tempo progression: slow → full"
-  ],
-  "cues": [
-   "2-beat rhythm",
-   "leg movements",
-   "arm movements",
-   "let's dance awaodori",
-   "raise your leg slightly higher than knee-length",
-   "raise both your arms up high"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "follow_along"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "2-beat rhythm",
-    "counts": "2-beat",
-    "description": "Standing and feeling the 2-beat rhythm with the body."
-   },
-   {
-    "name": "Leg Movements",
-    "counts": "2-beat",
-    "description": "Lightly bring right foot forward and then draw it back, alternating with left."
-   },
-   {
-    "name": "Arm Movements",
-    "counts": "2-beat",
-    "description": "Raise both arms, square elbows, flick right hand forward and draw back, then left."
-   },
-   {
-    "name": "2-beat rhythm leg movements",
-    "counts": "2-beat",
-    "description": "With legs facing inwards, raise leg slightly higher than knee-length, and lower it back down."
-   },
-   {
-    "name": "Arm movements",
-    "counts": "2-beat",
-    "description": "Raise arms up high, stretch fingers straight up, and coordinate with leg steps."
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the hero video's vision check"
  ],
@@ -421,6 +370,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "706ca0c8866a61bed39385310e2febdb9d92c7497567b3eee38bbedeb90ba5fe",
+ "input_fingerprint": "4631015ba913b7e4ffe2ac9e37b8fb7ad7051957c85c5fc51b2d6fddb77cf2af",
  "hero_checked": null
 }

@@ -2,7 +2,7 @@
  "slug": "afro-fusion",
  "name": "Afro fusion",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:27Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-11-17T20:27:50Z",
  "qc_score": 8.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A contemporary dance historian or a former member of the Moving into Dance company.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Afro fusion",
@@ -64,7 +63,7 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "The Rhythm of Resistance: Afro Fusion.",
+     "The Rhythm of Resistance: Afro Fusion",
      "This is Afro fusion. 20th and 21st century."
     ],
     "on_screen": [
@@ -79,7 +78,7 @@
     "duration_s": 70,
     "narration": [
      "Afro fusion emerged in South Africa during the 1970s, pioneered by Sylvia Glasser.",
-     "It was developed as a contemporary dance vocabulary that challenged the racial segregation ofುತ್ತಿದ್ದ the apartheid era.",
+     "It was developed as a contemporary dance vocabulary that challenged the racial segregation of the apartheid era.",
      "The musical style evolved from earlier South African jazz and mbaqanga traditions, gaining institutional support and global recognition by the early 2000s."
     ],
     "on_screen": [
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Afro fusion.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A contemporary dance historian or a former member of the Moving into Dance company."
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -369,8 +367,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Afro fusion.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A contemporary dance historian or a former member of the Moving into Dance company."
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -511,8 +508,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Afro fusion.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A contemporary dance historian or a former member of the Moving into Dance company."
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -825,6 +821,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4 / 5-6-7-8",
@@ -890,8 +887,7 @@
  ],
  "claims_verified": 6,
  "claims": 6,
- "polished": true,
- "input_fingerprint": "ab999445174ca0343273c8ee5a294892e0f96187e29f60eebadf6a5c3c00b717",
- "hero_checked": "pass",
- "polish_kept_scenes": 11
+ "polished": false,
+ "input_fingerprint": "d6071436fe8528182bc2ae2756b7f7adac847e43aa210db00848f195838a459e",
+ "hero_checked": "pass"
 }

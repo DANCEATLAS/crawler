@@ -1,11 +1,11 @@
 # Arkan — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A seasoned Hutsul elder with a commanding presence and a shepherd's axe in hand.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Arkan, Argan
 
 ## Episode 1 · Meet Arkan · 9 min
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The dance is performed to a driving 2/4 rhythm.
 NARRATION: Traditional Hutsul instruments typically include the violin and other Carpathian folk instruments.
 NARRATION: Listen for the Violin, Cymbalom, Flute, Drums.
-NARRATION: The pulse is 2/4 at about 140 beats a minute.
+NARRATION: The pulse is 2/4.
 NARRATION: A fast-paced Carpathian folk sound dominated by driving violin melodies and a steady 2/4 percussive beat that mimics the stamping of feet.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Arkan — The Ukrainians; Arkan — Lemon Bucket Orkestra; Respublika — The Ukrainians (2002)
 ON SCREEN: Waveform or rhythm-pattern graphic: Strong downbeat followed by a lighter upbeat, often accelerating
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Traditionally performed outdoors around a bonfire.
@@ -96,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the lateral 2/4 travel.
 NARRATION: Level: The Foundation. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned Hutsul elder with a commanding presence and a shepherd's axe in hand.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,15 +112,16 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Strong downbeat followed by a lighter upbeat, often accelerating.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot to the side (or double stamp)
 NARRATION: Step 2: Cross left foot behind the right
 NARRATION: Footwork from the sources: Lateral travel to the right using a three-step sequence followed by a high-knee lift/hop
 NARRATION: Drill: Side-step right, cross left behind
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -153,7 +154,7 @@ OPTIONS: Seated or supported option: Perform the side-cross-side foot taps while
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -169,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Incorporate the signature high-knee hop.
 NARRATION: Level: The Hutsul Lift. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned Hutsul elder with a commanding presence and a shepherd's axe in hand.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,14 +185,15 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Strong downbeat followed by a lighter upbeat, often accelerating.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot to the side (or double stamp)
 NARRATION: Step 2: Cross left foot behind the right
 NARRATION: Drill: Practice lifting the left knee until the thigh is parallel to the ground
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -227,7 +228,7 @@ OPTIONS: Seated or supported option: Perform the side-cross-side foot taps while
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: A tight circle or semi-circle rotating around a central point (traditionally a fire)
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -243,7 +244,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Synchronize with the group.
 NARRATION: Level: The Chain. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned Hutsul elder with a commanding presence and a shepherd's axe in hand.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,14 +259,15 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Strong downbeat followed by a lighter upbeat, often accelerating.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot to the side again
 NARRATION: Step 2: Hop on the right foot while lifting the left knee high in front
 NARRATION: Drill: Lock arms on shoulders with partners
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -299,7 +300,7 @@ OPTIONS: Seated or supported option: Perform the side-cross-side foot taps while
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: A tight circle or semi-circle rotating around a central point (traditionally a fire)
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -312,9 +313,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Arkan (Ukraine). Meter 2/4. Tempo about 140 bpm. Rhythm pattern: Strong downbeat followed by a lighter upbeat, often accelerating. Instruments: Violin, Cymbalom, Flute, Drums. Vocal style: Occasional rhythmic shouts or commands from the lead dancer. Form: Repetitive melodic themes that build in intensity. Mood: energetic, warrior-like, driving, communal. It should sound like this: A fast-paced Carpathian folk sound dominated by driving violin melodies and a steady 2/4 percussive beat that mimics the stamping of feet. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Arkan (Ukraine). Meter 2/4. Rhythm pattern: Strong downbeat followed by a lighter upbeat, often accelerating. Instruments: Violin, Cymbalom, Flute, Drums. Vocal style: Occasional rhythmic shouts or commands from the lead dancer. Form: Repetitive melodic themes that build in intensity. Mood: energetic, warrior-like, driving, communal. It should sound like this: A fast-paced Carpathian folk sound dominated by driving violin melodies and a steady 2/4 percussive beat that mimics the stamping of feet. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 98 bpm); lesson_full (chapters: dance it to the music, 240 s, 140 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Arkan — The Ukrainians; Arkan — Lemon Bucket Orkestra; Respublika — The Ukrainians (2002)
 
@@ -335,9 +336,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (4): https://en.wikipedia.org/wiki/Arkan_(dance); https://www.wikidata.org/wiki/Q4791695; https://fr.wikipedia.org/wiki/Arkan_(danse); https://it.wikipedia.org/wiki/Arkan_(danza)

@@ -1,11 +1,11 @@
 # Sarabande — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An engaging dance historian and baroque movement specialist who bridges classical music history with embodied dance mechanics.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Sarabande, Zarabanda, sarabanda, sarband
 
 ## Episode 1 · Meet Sarabande · 9 min
@@ -99,7 +99,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the 3/4 pulse with sustained second-beat weight transfer..
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An engaging dance historian and baroque movement specialist who bridges classical music history with embodied dance mechanics.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -123,7 +122,7 @@ NARRATION: Step 1: Step forward on beat 1 with a smooth, controlled knee bend (p
 NARRATION: Step 2: Glide the trailing foot forward onto beat 2, holding and lengthening posture over the sustained second beat.
 NARRATION: Footwork from the sources: Gliding steps (pas glissés) without heavy stamping, weight extended across the second beat.
 NARRATION: Drill: Count 1-2-3 with step on 1, pause/glide on 2, step on 3.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute historical pas glissé with upright baroque carriage..
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An engaging dance historian and baroque movement specialist who bridges classical music history with embodied dance mechanics.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +192,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step forward on beat 1 with a smooth, controlled knee bend (plié).
 NARRATION: Step 2: Glide the trailing foot forward onto beat 2, holding and lengthening posture over the sustained second beat.
 NARRATION: Drill: Combine knee plié on 1 with smooth glide on 2.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -244,7 +242,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Sarabande.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An engaging dance historian and baroque movement specialist who bridges classical music history with embodied dance mechanics.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +263,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Transfer weight smoothly onto beat 3 without an exaggerated push.
 NARRATION: Step 2: Execute gentle body turn or directional change at the cadence.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -333,9 +330,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 65 tutorial(s) of the ballroom-partner family studied · videos studied: 65
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ballroom-partner) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: 1-2-3; side close side; side together side; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; schritt schrg zurck; doppel vorwrts; schritt links
 
 Sources (9): https://en.wikipedia.org/wiki/Sarabande; https://www.wikidata.org/wiki/Q208593; https://es.wikipedia.org/wiki/Zarabanda; https://fr.wikipedia.org/wiki/Sarabande; https://pt.wikipedia.org/wiki/Sarabanda; https://de.wikipedia.org/wiki/Sarabande; https://archive.org/details/danceman068; https://archive.org/details/histoireanecdot00unkngoog

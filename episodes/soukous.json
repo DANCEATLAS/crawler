@@ -2,7 +2,7 @@
  "slug": "soukous",
  "name": "soukous",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-02T03:50:41Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic 'Atalaku' (animator) who uses rhythmic calls to drive the energy of the class.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "soukous",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic weight shift.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic 'Atalaku' (animator) who uses rhythmic calls to drive the energy of the class."
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -378,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Introduce the 'Secousse' (Shake).",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic 'Atalaku' (animator) who uses rhythmic calls to drive the energy of the class."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -530,8 +527,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Sebene Freestyle.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic 'Atalaku' (animator) who uses rhythmic calls to drive the energy of the class."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -850,6 +846,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
@@ -896,6 +893,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "90191572e910dfbbb0abbcfc8dea7a36ebd7e8319fa7f5b77ce74ba16575de78",
+ "input_fingerprint": "22a64f5db8440ac1872307f3fed91a5508e7b0e84cfa9c8c977a3265fd148e7d",
  "hero_checked": "pass"
 }

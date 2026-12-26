@@ -1,11 +1,11 @@
 # Moreska — episode pack
 
-*Status: withheld-chapters · built 2026-12-25 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A native Korčula veteran dancer proud of family heritage, carrying rigorous martial discipline and command.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Moreska, Korcula sword dance, moreska mac dance
 
 ## Episode 1 · Meet Moreska · 8 min
@@ -110,9 +110,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
+None: the teaching of this dance is withheld.
 
 Sources (2): https://en.wikipedia.org/wiki/More%C5%A1ka; https://www.wikidata.org/wiki/Q3497322

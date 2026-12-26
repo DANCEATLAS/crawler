@@ -2,7 +2,7 @@
  "slug": "manang-biday",
  "name": "Manang Biday",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-13T01:34:42Z",
  "qc_score": 7.65,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An Ilocano cultural tradition bearer with expertise in regional music, storytelling, and customary dance pantomime",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Manang Biday",
@@ -220,8 +219,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Manang Biday.",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: An Ilocano cultural tradition bearer with expertise in regional music, storytelling, and customary dance pantomime"
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -363,8 +361,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Manang Biday.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: An Ilocano cultural tradition bearer with expertise in regional music, storytelling, and customary dance pantomime"
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -506,8 +503,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Manang Biday.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: An Ilocano cultural tradition bearer with expertise in regional music, storytelling, and customary dance pantomime"
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -730,6 +726,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "",
@@ -738,11 +735,7 @@
    "views used by most teachers: front",
    "tempo progression: full"
   ],
-  "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
-  ],
+  "cues": [],
   "common_mistakes": [],
   "segment_order": [
    "intro",
@@ -808,6 +801,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "46515a3f83f235b6f0aa2211270cd79f96a7e8566e83e7857eb2571a39a506ca",
+ "input_fingerprint": "d59c568719aa353d0555d00fbad37e0043048efc3f5338fa8e34a738a5607fb6",
  "hero_checked": "pass"
 }

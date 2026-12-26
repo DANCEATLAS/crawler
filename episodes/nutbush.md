@@ -1,11 +1,11 @@
 # Nutbush — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An enthusiastic Australian physical education teacher or community event leader who keeps energy high and counts clear.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Nutbush
 
 ## Episode 1 · Meet Nutbush · 9 min
@@ -94,7 +94,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the side and back touches.
 NARRATION: Level: Basic Footwork. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An enthusiastic Australian physical education teacher or community event leader who keeps energy high and counts clear.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -167,7 +166,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the cross-body knees and leg kicks.
 NARRATION: Level: Knees & Kicks. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An enthusiastic Australian physical education teacher or community event leader who keeps energy high and counts clear.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -239,7 +237,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Complete the 32-beat cycle with quarter turn and clap.
 NARRATION: Level: Turn & Flow. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An enthusiastic Australian physical education teacher or community event leader who keeps energy high and counts clear.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -332,7 +329,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: bop-bop / 1-2
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
 Cues: bop bop; jump criss cross your legs

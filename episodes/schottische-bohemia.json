@@ -2,7 +2,7 @@
  "slug": "schottische-bohemia",
  "name": "Schottische",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-17T16:51:53Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Enthusiastic dance historian and partner dance instructor",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Schottische",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the side-close-side-hop pattern.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: Enthusiastic dance historian and partner dance instructor"
+      "Level: Beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -379,8 +377,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Schottische.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: Enthusiastic dance historian and partner dance instructor"
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -526,8 +523,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Schottische.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: Enthusiastic dance historian and partner dance instructor"
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -786,6 +782,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "5-6-7-8",
@@ -856,6 +853,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "5c46a4581e7d04e037f6cecb2729d9e5992788c97aa184a659ed1811e5923513",
+ "input_fingerprint": "e389be641ac3dee44b2e9360853f38f047b8968ad64b6fc2fab3f43ad4194305",
  "hero_checked": "pass"
 }

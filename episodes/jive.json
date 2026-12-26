@@ -2,7 +2,7 @@
  "slug": "jive",
  "name": "Jive",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-04T19:07:33Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic, high-tempo coach who emphasizes rhythm and athletic conditioning.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Jive",
@@ -229,8 +228,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic 6-count rhythm.",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: An energetic, high-tempo coach who emphasizes rhythm and athletic conditioning."
+      "Level: Beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -379,8 +377,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Introduce partner turns and hip action.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: An energetic, high-tempo coach who emphasizes rhythm and athletic conditioning."
+      "Level: Intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -528,8 +525,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: High-speed kicks and stamina.",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: An energetic, high-tempo coach who emphasizes rhythm and athletic conditioning."
+      "Level: Advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -818,6 +814,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-a-4-5-6",
@@ -864,6 +861,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "519822e625dada4a85bb3c354bccfef2b9c3192bfc78e16400c2210078790345",
+ "input_fingerprint": "5b03eb63b990a92523413e6cf5d6b880bb843dc34882caf0bedf59b06ab1c6b1",
  "hero_checked": null
 }

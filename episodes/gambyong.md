@@ -1,11 +1,11 @@
 # Gambyong — episode pack
 
-*Status: draft · built 2026-12-23 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A knowledgeable Javanese dance trainer trained in the Surakarta tradition.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Gambyong, Tari Gambyong, Gambyong Pareanom, Gambyongan, Joged Gambyong
 
 ## Episode 1 · Meet Gambyong · 9 min
@@ -89,7 +89,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: the first steps of Gambyong.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A knowledgeable Javanese dance trainer trained in the Surakarta tradition.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -154,7 +153,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Gambyong.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A knowledgeable Javanese dance trainer trained in the Surakarta tradition.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -221,7 +219,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Gambyong.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A knowledgeable Javanese dance trainer trained in the Surakarta tradition.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -305,7 +302,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
 Cues: jalan dulu; srisik; kebyok; kebyak; trap jamang; hoyok; magak; sindhet; ogek bahu

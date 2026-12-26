@@ -1,11 +1,11 @@
 # Rigaudon — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A historical dance reconstructor who wears a simple 18th-century waistcoat and speaks with the energy of a folk musician.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Rigaudon, rigadon, rigadone, rigadoon, rigodon
 
 ## Episode 1 · Meet Rigaudon · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the duple pulse.
 NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A historical dance reconstructor who wears a simple 18th-century waistcoat and speaks with the energy of a folk musician.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -123,7 +122,7 @@ NARRATION: Step 1: Start with a quarter-note upbeat (anacrouse)
 NARRATION: Step 2: Perform the 'pas de rigaudon': a hopping step executed in place
 NARRATION: Footwork from the sources: Hopping steps (pas de rigaudon) performed in place without advancing or retreating.
 NARRATION: Drill: Clap the 2/4 rhythm with the quarter-note upbeat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 2/2, 2/4, or 4/4 bar out loud, then in pairs of bars · repetitions: 3
@@ -172,7 +171,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: The Pas de Rigaudon.
 NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A historical dance reconstructor who wears a simple 18th-century waistcoat and speaks with the energy of a folk musician.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -195,7 +193,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute a 'balletto' (small dance) with a partner during musical shifts
 NARRATION: Drill: Small hops in place on the beat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 2/2, 2/4, or 4/4 bar out loud, then in pairs of bars · repetitions: 3
@@ -244,7 +242,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: The Social Circle.
 NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A historical dance reconstructor who wears a simple 18th-century waistcoat and speaks with the energy of a folk musician.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +265,7 @@ NEEDS: tempo
 NARRATION: Step 1: In circle variants, walk counter-clockwise while clapping hands on the inside of the circle
 NARRATION: Step 2: Execute a 'balletto' (small dance) with a partner during musical shifts
 NARRATION: Drill: Walking counter-clockwise with internal claps
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 2/2, 2/4, or 4/4 bar out loud, then in pairs of bars · repetitions: 3
@@ -337,9 +334,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the 2/2, 2/4, or 4/4 bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (8): https://en.wikipedia.org/wiki/Rigaudon; https://www.wikidata.org/wiki/Q383845; https://fr.wikipedia.org/wiki/Rigaudon; https://es.wikipedia.org/wiki/Rigodón; https://de.wikipedia.org/wiki/Rigaudon; https://it.wikipedia.org/wiki/Rigaudon; https://archive.org/details/birch_122up; https://archive.org/details/birch_023up

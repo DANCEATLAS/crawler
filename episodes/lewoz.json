@@ -2,7 +2,7 @@
  "slug": "lewoz",
  "name": "Lewoz",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-18T16:00:12Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A seasoned practitioner from northern Basse-Terre who respects the combative roots and conversational intimacy of the swaré léwoz.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Lewoz",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Lewoz.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned practitioner from northern Basse-Terre who respects the combative roots and conversational intimacy of the swaré léwoz."
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -273,7 +271,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -371,8 +369,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Lewoz.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned practitioner from northern Basse-Terre who respects the combative roots and conversational intimacy of the swaré léwoz."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -416,7 +413,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -514,8 +511,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Lewoz.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned practitioner from northern Basse-Terre who respects the combative roots and conversational intimacy of the swaré léwoz."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -559,7 +555,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -753,40 +749,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "88 tutorial(s) of the african-diaspora family studied",
-  "videos_studied": 88,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (african-diaspora) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "count the 2-beat bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "bend your knees",
-   "rock step",
-   "1-2-3-4",
-   "1 2 3 4 5 6 7 8",
-   "un dos tres",
-   "triple step",
-   "have fun",
-   "1-2-3-4-5-6-7-8",
-   "flexin de rodillas",
-   "movimiento de cadera",
-   "lado lado"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "music_practice",
-   "follow_along",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -810,6 +777,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "820ae1fdc90d8a99859a87164e2f9dd4e316e7828241e2f35edbe377e2db7247",
+ "input_fingerprint": "7440499c3b45d62c06373f372d5ba3192f85ae5fdf1c95bdd079e07ac0c2c23a",
  "hero_checked": "pass"
 }

@@ -1,9 +1,9 @@
 # Polka — episode pack
 
-*Status: complete · built 2026-12-22 · judge 9.65 · 6/7 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-26 · judge 9.65 · 6/7 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic cultural historian who isn't afraid to break a sweat demonstrating the 'Schnellpolka'.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Polka, pulka, polca, Bohemian polka, barn dance
 
 ## Episode 1 · Meet Polka · 9 min
@@ -95,7 +95,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic chassis step.
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic cultural historian who isn't afraid to break a sweat demonstrating the 'Schnellpolka'.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrate the hop and rotation.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic cultural historian who isn't afraid to break a sweat demonstrating the 'Schnellpolka'.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -247,7 +245,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Speed and regional styling.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic cultural historian who isn't afraid to break a sweat demonstrating the 'Schnellpolka'.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -342,7 +339,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-and-2 / 3-and-4 / triple-1 / triple-2
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full
 Cues: triple step; start and finish; yes and no; right foot left foot right foot; 1 2 3

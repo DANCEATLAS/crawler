@@ -2,7 +2,7 @@
  "slug": "likok-pulo",
  "name": "Likok Pulo",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-06T19:24:46Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An Acehnese cultural tradition guide",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Likok Pulo",
@@ -221,8 +220,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Likok Pulo.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An Acehnese cultural tradition guide"
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -365,8 +363,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Likok Pulo.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An Acehnese cultural tradition guide"
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -509,8 +506,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Likok Pulo.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An Acehnese cultural tradition guide"
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -782,6 +778,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "4 tutorial(s) of this dance studied",
   "videos_studied": 4,
   "counting": "1-2-3-4-5-6-7-8",
@@ -878,6 +875,6 @@
  "claims_verified": 9,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "52bd1d9f83bd5a4e2bd2df18b90ff44c9255e26d0a18057692f5297241cd52e4",
+ "input_fingerprint": "848d3ae2bb56900a103285c923bb32f34b4efa3607cf9948ab400095dbde1cfa",
  "hero_checked": "pass"
 }

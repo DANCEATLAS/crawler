@@ -1,11 +1,11 @@
 # Cariñosa — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A cultural historian with a background in Philippine folk dance, emphasizing grace and modesty.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Cariñosa, Karinyosa, Carinosa dance, Affectionate dance
 
 ## Episode 1 · Meet Cariñosa · 9 min
@@ -94,7 +94,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the 3/4 basic step.
 NARRATION: Level: 1. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A cultural historian with a background in Philippine folk dance, emphasizing grace and modesty.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +116,7 @@ NARRATION: Step 1: Partners face each other and perform rhythmic steps in 3/4 ti
 NARRATION: Step 2: The woman opens her fan and hides her face coyly
 NARRATION: Footwork from the sources: In the Bicolano version, dancers point their foot forward; general footwork follows the 3/4 rhythm.
 NARRATION: Drill: Step-close-step in a waltz rhythm
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -165,7 +164,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Fan and Handkerchief manipulation.
 NARRATION: Level: 2. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A cultural historian with a background in Philippine folk dance, emphasizing grace and modesty.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +184,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: In the Bicolano version, point the foot forward while raising both arms holding handkerchiefs
 NARRATION: Drill: Opening and closing the fan rhythmically
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -234,7 +232,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: The Courtship Narrative.
 NARRATION: Level: 3. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A cultural historian with a background in Philippine folk dance, emphasizing grace and modesty.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,7 +253,7 @@ NEEDS: tempo
 NARRATION: Step 1: Dancers use a handkerchief to perform a secondary hide-and-seek sequence
 NARRATION: Step 2: In the Bicolano version, point the foot forward while raising both arms holding handkerchiefs
 NARRATION: Drill: Coordinating the hide-and-seek movement with a partner
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -322,9 +319,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Cari%C3%B1osa; https://www.wikidata.org/wiki/Q5039735

@@ -2,7 +2,7 @@
  "slug": "niiko",
  "name": "Niiko",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-18T17:14:20Z",
  "qc_score": 7.8,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A community elder or cultural practitioner from the Somali Bantu community.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Niiko"
@@ -223,8 +222,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Niiko.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A community elder or cultural practitioner from the Somali Bantu community."
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -364,8 +362,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Niiko.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A community elder or cultural practitioner from the Somali Bantu community."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -504,8 +501,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Niiko.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A community elder or cultural practitioner from the Somali Bantu community."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -725,6 +721,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "",
@@ -773,6 +770,6 @@
  "claims_verified": 5,
  "claims": 5,
  "polished": false,
- "input_fingerprint": "d90454fccc0030f7d3cb5082151a444d042e436a79ff6a1f6017c8c24c34a0f1",
+ "input_fingerprint": "025735b5eb63192c34f37c862c406383fdebe38e61540afb31ce573f89571904",
  "hero_checked": null
 }

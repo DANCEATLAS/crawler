@@ -2,7 +2,7 @@
  "slug": "chhau-dance-india",
  "name": "Chhau",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-18T16:54:00Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "A commanding guru grounded in traditional martial techniques and storytelling.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Chhau",
    "Chhou",
@@ -387,54 +384,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
-  "counting": "count the rhythmic folk meter bar out loud, then in pairs of bars",
-  "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front",
-   "tempo progression: full"
-  ],
-  "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "breakdown"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Chowk",
-    "counts": "",
-    "description": "Basic stance and fundamental posture variations"
-   },
-   {
-    "name": "Body Balance",
-    "counts": "",
-    "description": "Leg extension and balance exercises"
-   },
-   {
-    "name": "Ghoda Dumka",
-    "counts": "",
-    "description": "Jumping movement exercise"
-   },
-   {
-    "name": "Baagh Dumka",
-    "counts": "",
-    "description": "Tiger-style jumping movement"
-   },
-   {
-    "name": "Sindoor Teeka",
-    "counts": "",
-    "description": "Combination step involving leg kicks and lunges"
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to"
@@ -452,6 +402,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "595accc647ecf499212dee3a320bca4c341d5c5ff6848c879b7afd1c99442688",
+ "input_fingerprint": "20376f38738160b7dda5552d7d7de317675b14e8ba0d9d8caab8d89df90e301a",
  "hero_checked": "pass"
 }

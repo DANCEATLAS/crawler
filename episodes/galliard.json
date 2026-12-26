@@ -2,7 +2,7 @@
  "slug": "galliard",
  "name": "Galliard",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-17T17:07:30Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A rigorous historical dance specialist who treats Renaissance choreography as high-intensity physical training.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Galliard",
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the five-step walking pattern (sinkapace)..",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A rigorous historical dance specialist who treats Renaissance choreography as high-intensity physical training."
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -375,8 +373,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Add hops and spatial changes..",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A rigorous historical dance specialist who treats Renaissance choreography as high-intensity physical training."
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -523,8 +520,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute airborne figures and turns..",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A rigorous historical dance specialist who treats Renaissance choreography as high-intensity physical training."
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -777,6 +773,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-1 / 1-hold-2-3-1-2-3",
@@ -831,6 +828,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "554b9e9d074735cdaa8d46fd70b39f3293231c2c6cb9d576114733cd01d3d4e1",
+ "input_fingerprint": "2b081287bcce1e81ffa67f9e012d03c4e5cf12a4ac9a0a74988d6b7d850efa18",
  "hero_checked": "pass"
 }

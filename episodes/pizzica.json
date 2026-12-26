@@ -2,7 +2,7 @@
  "slug": "pizzica",
  "name": "Pizzica",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-08T22:11:03Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A passionate Salentine local who balances the ritual gravity of the past with the festive energy of the present.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Pizzica",
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Internalize the triplet rhythm.",
-      "Level: The Pulse. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A passionate Salentine local who balances the ritual gravity of the past with the festive energy of the present."
+      "Level: The Pulse. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -375,8 +373,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Partner interaction without touch.",
-      "Level: The Dialogue. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A passionate Salentine local who balances the ritual gravity of the past with the festive energy of the present."
+      "Level: The Dialogue. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -524,8 +521,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Sustaining the frantic tempo.",
-      "Level: The Intensity. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A passionate Salentine local who balances the ritual gravity of the past with the festive energy of the present."
+      "Level: The Intensity. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -801,6 +797,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "4 tutorial(s) of this dance studied",
   "videos_studied": 4,
   "counting": "2-3",
@@ -872,6 +869,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "224aefe9031dac801617153b63f502d9d9ce737ca31cd3dd915ed7c9e4fdde8b",
+ "input_fingerprint": "c8656023d801a09f8c47bcea476c8463947aab49bb93f0e1dd4ac74f86ec6c7d",
  "hero_checked": "pass"
 }

@@ -1,11 +1,11 @@
 # Kushtdepdi — episode pack
 
-*Status: withheld-chapters · built 2026-12-25 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A master practitioner from a Turkmen folklore ensemble, emphasizing the spiritual intent behind every stomp.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Kushtdepdi, Küştdepdi aýdym we tans dessury
 
 ## Episode 1 · Meet Kushtdepdi · 8 min
@@ -115,9 +115,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
+None: the teaching of this dance is withheld.
 
 Sources (3): https://en.wikipedia.org/wiki/Kushtdepdi; https://www.wikidata.org/wiki/Q16669340; https://ich.unesco.org/en/RL/01259

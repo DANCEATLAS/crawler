@@ -2,7 +2,7 @@
  "slug": "bulerias",
  "name": "Bulerias",
  "pack_version": "e2",
- "built_at": "2026-12-24T19:37:23Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-20T16:13:19Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An experienced Jerez festero, direct and encouraging, demanding rhythmic precision while inspiring spontaneous expressive daring.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Bulerias",
@@ -231,8 +230,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 12-beat counting structure starting on 12 and accenting key beats.",
-      "Level: Novice. Difficulty of the dance overall: advanced.",
-      "Your instructor: An experienced Jerez festero, direct and encouraging, demanding rhythmic precision while inspiring spontaneous expressive daring."
+      "Level: Novice. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -378,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute toe, ball, and heel strikes within the compas.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: An experienced Jerez festero, direct and encouraging, demanding rhythmic precision while inspiring spontaneous expressive daring."
+      "Level: Intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -526,8 +523,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Improvise fast contratiempo footwork up to 240 bpm and resolve cleanly.",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: An experienced Jerez festero, direct and encouraging, demanding rhythmic precision while inspiring spontaneous expressive daring."
+      "Level: Advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -811,6 +807,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8-9-10",
@@ -892,6 +889,6 @@
  "claims_verified": 9,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "8e12f3355047c0e26276b1d1beb863aba6e66591400105ad66edfd291473fad4",
+ "input_fingerprint": "75b1dd55ae536c864786dfa05f74f64cdac694373ec3155495afc4c725007092",
  "hero_checked": "pass"
 }

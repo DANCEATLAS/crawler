@@ -1,11 +1,11 @@
 # Bharatanatyam — episode pack
 
-*Status: withheld-chapters · built 2026-12-23 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Bharatanatyam, Sadir, Sadir Attam, Dasiattam, Bharat Natyam
 
 ## Episode 1 · Meet Bharatanatyam · 8 min
@@ -110,9 +110,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: ta-ka-di-mi-ta-ka-ja-nu
-Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 2
-Cues: flag; scissors; peacock; half moon; fist; heroism; snake's head; lotus bud; ta-ka-di-mi-ta-ka-ja-nu; dhalangu thakadhi thakatha thikithathom; thakka dhimmi thakka jonnu
+None: the teaching of this dance is withheld.
 
 Sources (6): https://en.wikipedia.org/wiki/Bharatanatyam; https://www.wikidata.org/wiki/Q334156; https://es.wikipedia.org/wiki/Bharatanatyam; https://fr.wikipedia.org/wiki/Bharata_natyam; https://pt.wikipedia.org/wiki/Bharatanatyam; https://de.wikipedia.org/wiki/Bharatanatyam

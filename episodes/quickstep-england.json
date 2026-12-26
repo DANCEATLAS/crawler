@@ -2,7 +2,7 @@
  "slug": "quickstep-england",
  "name": "Quickstep",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-04T19:13:14Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Professional ballroom competitor with a focus on technique and history.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Quickstep",
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic rhythm and quarter turn..",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: Professional ballroom competitor with a focus on technique and history."
+      "Level: Beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -374,8 +372,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Incorporate lock steps and flow..",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: Professional ballroom competitor with a focus on technique and history."
+      "Level: Intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -523,8 +520,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute syncopated runs and jumps..",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: Professional ballroom competitor with a focus on technique and history."
+      "Level: Advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -796,6 +792,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3 / side-close-side",
@@ -881,6 +878,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ac14774260708cf91a98457a9d677434cd19eb5e9249e3eb1953fca09d284532",
+ "input_fingerprint": "440a2844ce57b3ae4c9720e4ce8cb8baabe0b5f81495a6ff61607413d287241d",
  "hero_checked": "pass"
 }

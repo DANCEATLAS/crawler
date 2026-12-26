@@ -2,7 +2,7 @@
  "slug": "bigwala",
  "name": "Bigwala",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-11-22T18:50:38Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Bigwala"
   ]
@@ -124,7 +121,7 @@
      "Music is produced by a set of five monotone side-blown gourd trumpets (*Bigwala*) tuned to a pentatonic scale (F, G, A, C, D).",
      "The ensemble features *Enhana* (lead/deepest tone in triple or quadruple meter), *Empala*, *Endhasasi*, *Endesi*, and *Endumirizi* (highest tone).",
      "Listen for the Enhana (gourd trumpet), Empala (gourd trumpet), Endhasasi (gourd trumpet), Endesi (gourd trumpet).",
-     "The pulse is 4/4 or 3/4 at about 103 beats a minute.",
+     "The pulse is 4/4 or 3/4.",
      "A dense, interlocking texture of five single-note side-blown gourd trumpets playing rapid pentatonic hocket patterns over a heavy, layered five-drum rhythmic foundation, accompanied by call-and-response vocals and high-pitched ululations."
     ],
     "on_screen": [
@@ -132,7 +129,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Syncopated interlocking hocket aerophone patterns over a steady deep drum beat."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -211,7 +211,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 103,
+  "tempo_bpm": null,
   "meter": "4/4 or 3/4",
   "rhythm_pattern": "Syncopated interlocking hocket aerophone patterns over a steady deep drum beat.",
   "instruments": [
@@ -235,7 +235,7 @@
   ],
   "sound_description": "A dense, interlocking texture of five single-note side-blown gourd trumpets playing rapid pentatonic hocket patterns over a heavy, layered five-drum rhythmic foundation, accompanied by call-and-response vocals and high-pitched ululations.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Bigwala (Uganda). Meter 4/4 or 3/4. Tempo about 103 bpm. Rhythm pattern: Syncopated interlocking hocket aerophone patterns over a steady deep drum beat.. Instruments: Enhana (gourd trumpet), Empala (gourd trumpet), Endhasasi (gourd trumpet), Endesi (gourd trumpet), Endumirizi (gourd trumpet), Engoma enene (deep drum), Omuugabe (long drum), Endyanga (short drum). Vocal style: Call-and-response with yodeling and female ululations.. Form: Sequential additive form starting with solo trumpet, adding hocket trumpets, drums, chorus, and processional dancers.. Mood: regal, ceremonial, rhythmic, joyful, communal. It should sound like this: A dense, interlocking texture of five single-note side-blown gourd trumpets playing rapid pentatonic hocket patterns over a heavy, layered five-drum rhythmic foundation, accompanied by call-and-response vocals and high-pitched ululations. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Bigwala (Uganda). Meter 4/4 or 3/4. Rhythm pattern: Syncopated interlocking hocket aerophone patterns over a steady deep drum beat.. Instruments: Enhana (gourd trumpet), Empala (gourd trumpet), Endhasasi (gourd trumpet), Endesi (gourd trumpet), Endumirizi (gourd trumpet), Engoma enene (deep drum), Omuugabe (long drum), Endyanga (short drum). Vocal style: Call-and-response with yodeling and female ululations.. Form: Sequential additive form starting with solo trumpet, adding hocket trumpets, drums, chorus, and processional dancers.. Mood: regal, ceremonial, rhythmic, joyful, communal. It should sound like this: A dense, interlocking texture of five single-note side-blown gourd trumpets playing rapid pentatonic hocket patterns over a heavy, layered five-drum rhythmic foundation, accompanied by call-and-response vocals and high-pitched ululations. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -251,13 +251,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 72
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 103
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -343,44 +343,9 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "122 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 122,
-  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-  "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "one two three",
-   "scissors",
-   "uno dos",
-   "paso uno",
-   "deong-ttakki-deongtta-eolssu",
-   "satu dua tiga empat",
-   "patia",
-   "lua pati",
-   "le manu",
-   "turn to your right side"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
-  "steps_as_taught": []
- },
+ "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed reference footage"
  ],
@@ -394,6 +359,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c4a6d5471ab360af2d268157447702c23219faa06be7f5e048e8fde80e0dceca",
+ "input_fingerprint": "0e7a49f699ea8818c1d59861f74f4c8649798489d75c523e4134fe7097e8272a",
  "hero_checked": "pass"
 }

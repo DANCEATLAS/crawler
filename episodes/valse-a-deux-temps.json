@@ -2,7 +2,7 @@
  "slug": "valse-a-deux-temps",
  "name": "Valse à deux temps",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:05Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-18T19:38:11Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A dance historian specializing in 19th-century ballroom etiquette.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Valse à deux temps",
@@ -224,8 +223,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the slide and bend..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A dance historian specializing in 19th-century ballroom etiquette."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -273,7 +271,7 @@
       "Drill: Practice the slide-bend sequence without the follow-up step."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -370,8 +368,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate the third-beat step..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A dance historian specializing in 19th-century ballroom etiquette."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -418,7 +415,7 @@
       "Drill: Combine the slide-bend with the rear-foot cross."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -517,8 +514,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Valse à deux temps.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A dance historian specializing in 19th-century ballroom etiquette."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -564,7 +560,7 @@
       "Step 2: Bring the right foot quickly behind the left foot on the third beat."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -750,40 +746,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "65 tutorial(s) of the ballroom-partner family studied",
-  "videos_studied": 65,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (ballroom-partner) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2-3, 2-2-3 (three counts a bar)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full",
-   "repetitions per step: about 3"
-  ],
-  "cues": [
-   "1-2-3",
-   "side close side",
-   "side together side",
-   "1 2 3",
-   "side",
-   "slow slow quick quick",
-   "triple step",
-   "man starts with right foot forward",
-   "lady starts with left foot back",
-   "schritt schrg zurck",
-   "doppel vorwrts",
-   "schritt links"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "recap",
-   "music_practice"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -801,6 +768,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "2201013b89ee267335b745ac4ac8ccd83cdbd5bcccaa7d52fe6c84e4b6f58a18",
+ "input_fingerprint": "e31bebf2f8d7a701bb854d18246e27ff4f95503fe641a1c79f3d3607f6f9995d",
  "hero_checked": "pass"
 }

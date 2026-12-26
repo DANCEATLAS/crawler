@@ -1,11 +1,11 @@
 # Pizzica — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A passionate Salentine local who balances the ritual gravity of the past with the festive energy of the present.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Pizzica, pizzica pizzica, pizzica tarantata, pizzica salentina
 
 ## Episode 1 · Meet Pizzica · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Internalize the triplet rhythm.
 NARRATION: Level: The Pulse. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A passionate Salentine local who balances the ritual gravity of the past with the festive energy of the present.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Partner interaction without touch.
 NARRATION: Level: The Dialogue. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A passionate Salentine local who balances the ritual gravity of the past with the festive energy of the present.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -245,7 +243,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Sustaining the frantic tempo.
 NARRATION: Level: The Intensity. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A passionate Salentine local who balances the ritual gravity of the past with the festive energy of the present.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -340,7 +337,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 4 tutorial(s) of this dance studied · videos studied: 4
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 2-3
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
 Cues: vieni con il tamburello; concentrati; lo sguardo deve essere intenso; sposta il peso; proviamo insieme

@@ -2,7 +2,7 @@
  "slug": "virginia-reel",
  "name": "Virginia reel",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-23T22:17:24Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A charismatic 19th-century 'Master of Ceremonies' who emphasizes both energy and etiquette.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Virginia reel",
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the line formation and the 'Forward and Back' figure..",
-      "Level: The Basics. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic 19th-century 'Master of Ceremonies' who emphasizes both energy and etiquette."
+      "Level: The Basics. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -375,8 +373,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Navigate the length of the set..",
-      "Level: The Sashay and March. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic 19th-century 'Master of Ceremonies' who emphasizes both energy and etiquette."
+      "Level: The Sashay and March. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -524,8 +521,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Coordinate the complex weaving turn..",
-      "Level: The Reel. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic 19th-century 'Master of Ceremonies' who emphasizes both energy and etiquette."
+      "Level: The Reel. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -787,6 +783,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8 and left 2-3-4-5-6-7-8",
@@ -880,6 +877,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "3fe81007f08ceb5b0b54cdef06312d5afc7f3999ef4064fdcba349dd3cd219d3",
+ "input_fingerprint": "f6ca7048914a433d462dbdcba94d8a152a67e7425a2e59f9a214b40a64fea82b",
  "hero_checked": "pass"
 }

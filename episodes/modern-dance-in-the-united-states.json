@@ -2,7 +2,7 @@
  "slug": "modern-dance-in-the-united-states",
  "name": "modern dance in the United States",
  "pack_version": "e2",
- "built_at": "2026-12-24T19:37:24Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-26T19:39:54Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A seasoned choreographer who speaks of movement as a 'blood memory' and an 'inward passion'.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "modern dance in the United States"
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Finding the natural breath and core.",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned choreographer who speaks of movement as a 'blood memory' and an 'inward passion'."
+      "Level: Beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -281,7 +279,7 @@
       "Drill: Breath-initiated arm swings"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -381,8 +379,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Mastering weight and gravity.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned choreographer who speaks of movement as a 'blood memory' and an 'inward passion'."
+      "Level: Intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -431,7 +428,7 @@
       "Drill: Fall and recovery sequences"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -532,8 +529,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Complex polyrhythms and expression.",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned choreographer who speaks of movement as a 'blood memory' and an 'inward passion'."
+      "Level: Advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -582,7 +578,7 @@
       "Drill: Polyrhythmic limb isolations"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -780,41 +776,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "42 tutorial(s) of the stage-contemporary family studied",
-  "videos_studied": 42,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (stage-contemporary) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "count the Variable bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, side, back",
-   "tempo progression: slow → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "split your legs",
-   "lets start with arms",
-   "make sure that you're grounded",
-   "feel yourself and just have fun",
-   "take your time",
-   "don't lose your balance",
-   "tight core",
-   "strong arms",
-   "push to the ceiling",
-   "rounded back over",
-   "up to your knees",
-   "stand all the way up"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "warmup",
-   "breakdown",
-   "follow_along",
-   "slow_practice",
-   "full_demo",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -830,6 +796,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "5bb74780efa85462f2cae56204fe8e6d5ee29f8e6e05647aa2f3598e5f9850c6",
+ "input_fingerprint": "bf644f0bfe68aedb0150c616123bdf479f801fc0d29fd98c66f259fcdab6171b",
  "hero_checked": null
 }

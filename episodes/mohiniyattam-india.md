@@ -1,11 +1,11 @@
 # Mohiniyattam — episode pack
 
-*Status: withheld-chapters · built 2026-12-23 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Mohiniyattam, Mohini Attam, Dance of the Enchantress, Mohini Natana
 
 ## Episode 1 · Meet Mohiniyattam · 8 min
@@ -110,9 +110,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: te-i te-i ti-i ti
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: samam; padamandala; ardhamandala; mukkalmandala; muzhumandala
+None: the teaching of this dance is withheld.
 
 Sources (6): https://en.wikipedia.org/wiki/Mohiniyattam; https://www.wikidata.org/wiki/Q940868; https://es.wikipedia.org/wiki/Mohiniyattam; https://fr.wikipedia.org/wiki/Mohiniattam; https://pt.wikipedia.org/wiki/Mohiniyattam; https://de.wikipedia.org/wiki/Mohiniyattam

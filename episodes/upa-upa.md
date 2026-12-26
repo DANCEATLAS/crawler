@@ -1,11 +1,11 @@
 # 'upa'upa — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An authoritative Polynesian cultural historian and dance master who emphasizes precise pelvic mechanics and proud cultural endurance.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** 'upa'upa, upa upa, upa-upa, upaupa
 
 ## Episode 1 · Meet 'upa'upa · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Establish the barefoot posture and knee elasticity needed for Tahitian movement..
 NARRATION: Level: Level 1: Grounding and Stance. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An authoritative Polynesian cultural historian and dance master who emphasizes precise pelvic mechanics and proud cultural endurance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +119,7 @@ NARRATION: Step 1: Stand barefoot with knees softly bent and weight grounded.
 NARRATION: Step 2: Isolate the pelvis and thighs to initiate a rapid, whirling rotation of the knees, thighs, and lower back.
 NARRATION: Footwork from the sources: Barefoot weight shifts maintaining grounded connection to the earth while supporting rapid knee and thigh movements.
 NARRATION: Drill: Barefoot parallel stance with deep knee bend and pelvic alignment.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -167,7 +166,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Build continuous circular movement in the thighs and lower back..
 NARRATION: Level: Level 2: Rotational Dynamics. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An authoritative Polynesian cultural historian and dance master who emphasizes precise pelvic mechanics and proud cultural endurance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +188,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand barefoot with knees softly bent and weight grounded.
 NARRATION: Step 2: Isolate the pelvis and thighs to initiate a rapid, whirling rotation of the knees, thighs, and lower back.
 NARRATION: Drill: Slow circular rotations of the hips and knees on a steady beat.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -240,7 +238,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Integrate coupled miming and dynamic acceleration..
 NARRATION: Level: Level 3: Partner Coordination. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An authoritative Polynesian cultural historian and dance master who emphasizes precise pelvic mechanics and proud cultural endurance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +260,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Coordinate full-body shaking while maintaining grounded contact through the feet.
 NARRATION: Step 2: Pair with a partner facing closely, syncing hip and thigh rotations in time with drum cadences.
 NARRATION: Drill: Facing partner drills maintaining eye contact and synchronized hip rotations.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -329,9 +326,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ritual-sacred) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
 
 Sources (3): https://en.wikipedia.org/wiki/%27upa%27upa; https://www.wikidata.org/wiki/Q2804862; https://fr.wikipedia.org/wiki/'Upa_'upa

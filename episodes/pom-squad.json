@@ -2,7 +2,7 @@
  "slug": "pom-squad",
  "name": "Pom Squad",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-10T00:54:22Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Athletic, highly disciplined coach focusing on spatial clarity and sharp execution.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Pom Squad",
@@ -224,8 +223,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master precise pom placement and basic waist-level kicks..",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: Athletic, highly disciplined coach focusing on spatial clarity and sharp execution."
+      "Level: Beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -370,8 +368,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute high kicklines with synchronized timing..",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: Athletic, highly disciplined coach focusing on spatial clarity and sharp execution."
+      "Level: Intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -515,8 +512,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Integrate turning combinations and dynamic formation changes..",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: Athletic, highly disciplined coach focusing on spatial clarity and sharp execution."
+      "Level: Advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -795,6 +791,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "5-6-7-8",
@@ -845,6 +842,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c2ef6c1212ebda051f72b74a69764d3512a6c0dbff61bbe236fa6e5268d7256b",
+ "input_fingerprint": "60d6a3de7901f6980ce0c055dd94401759c75e92127783d3be2e5be605bd55aa",
  "hero_checked": "pass"
 }

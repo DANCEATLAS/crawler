@@ -1,9 +1,9 @@
 # Haka — episode pack
 
-*Status: complete · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A respected Kaumātua (elder) or Kapa Haka champion who emphasizes that the power comes from the 'ihi' (essential force) within.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Haka, Kapa haka, Ka Mate, Peruperu, Taparahi
 
 ## Episode 1 · Meet Haka · 9 min
@@ -94,7 +94,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: The Foundation of Mana.
 NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respected Kaumātua (elder) or Kapa Haka champion who emphasizes that the power comes from the 'ihi' (essential force) within.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +117,7 @@ NARRATION: Step 1: Stand in a wide, stable stance with knees bent (parua).
 NARRATION: Step 2: Wiri: Tremble the hands rapidly to represent the shimmering summer air.
 NARRATION: Footwork from the sources: Vigorous rhythmic stamping (takahi). In the peruperu variant, high jumps with legs tucked under the body.
 NARRATION: Drill: The Parua: Finding the wide, low-center-of-gravity stance.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -167,7 +166,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: The Body as Instrument.
 NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respected Kaumātua (elder) or Kapa Haka champion who emphasizes that the power comes from the 'ihi' (essential force) within.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +187,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pūkana: Open the eyes wide, showing the whites to express intensity.
 NARRATION: Drill: Chest and thigh slapping (pāpaki) in sync with the stamp.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -239,7 +237,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: The Spirit of the Face.
 NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respected Kaumātua (elder) or Kapa Haka champion who emphasizes that the power comes from the 'ihi' (essential force) within.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,7 +259,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Takahi: Stamp the right foot (or both) rhythmically against the ground.
 NARRATION: Step 2: Pūkana: Open the eyes wide, showing the whites to express intensity.
 NARRATION: Drill: Pūkana: Eye widening without losing focus.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -331,9 +328,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ritual-sacred) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
 
 Sources (7): https://en.wikipedia.org/wiki/Haka; https://www.wikidata.org/wiki/Q3595586; https://es.wikipedia.org/wiki/Haka; https://fr.wikipedia.org/wiki/Haka; https://pt.wikipedia.org/wiki/Haka; https://de.wikipedia.org/wiki/Haka; https://archive.org/details/NPCM19311208

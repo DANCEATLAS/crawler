@@ -2,7 +2,7 @@
  "slug": "flexing",
  "name": "Flexing",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-16T05:34:18Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A veteran Brooklyn flexer who emphasizes the dance's roots in Jamaican Bruk Up and the importance of 'grooving'.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Flexing",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the Foundation.",
-      "Level: 1. Difficulty of the dance overall: advanced.",
-      "Your instructor: A veteran Brooklyn flexer who emphasizes the dance's roots in Jamaican Bruk Up and the importance of 'grooving'."
+      "Level: 1. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -383,8 +381,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Illusion and Geometry.",
-      "Level: 2. Difficulty of the dance overall: advanced.",
-      "Your instructor: A veteran Brooklyn flexer who emphasizes the dance's roots in Jamaican Bruk Up and the importance of 'grooving'."
+      "Level: 2. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -537,8 +534,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Advanced Levels.",
-      "Level: 3. Difficulty of the dance overall: advanced.",
-      "Your instructor: A veteran Brooklyn flexer who emphasizes the dance's roots in Jamaican Bruk Up and the importance of 'grooving'."
+      "Level: 3. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -784,6 +780,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "5-6-7-8",
@@ -839,6 +836,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "9239e260fc0015f9eb284907b1610172d0052e4abeda361a240ae3d78cc82246",
+ "input_fingerprint": "fffcb368085f664215675ef2351bc695c6a65dea0f6d367fabd0d2ad2fe1ae81",
  "hero_checked": null
 }

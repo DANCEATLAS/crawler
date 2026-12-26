@@ -1,11 +1,11 @@
 # Magunatip — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A skilled Murut cultural practitioner from the Tenom interior, emphasizing precision and heritage.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Magunatip, Magunatib, Lalatip, Bamboo dance Sabah, Tarian Bambu (Murut)
 
 ## Episode 1 · Meet Magunatip · 9 min
@@ -95,7 +95,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Rhythm Recognition.
 NARRATION: Level: 1. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A skilled Murut cultural practitioner from the Tenom interior, emphasizing precision and heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: The Basic Atip.
 NARRATION: Level: 2. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A skilled Murut cultural practitioner from the Tenom interior, emphasizing precision and heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -245,7 +243,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Magunatip.
 NARRATION: Level: 3. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A skilled Murut cultural practitioner from the Tenom interior, emphasizing precision and heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -338,7 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front; tempo progression: slow → full
 Cues: satu dua tiga empat; 1-2-3-4-5-6-7-8

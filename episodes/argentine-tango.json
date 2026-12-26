@@ -2,7 +2,7 @@
  "slug": "argentine-tango",
  "name": "Argentine Tango",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:27Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-02T04:00:38Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A knowledgeable milonguero rooted in traditional Buenos Aires culture",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Argentine Tango",
@@ -220,8 +219,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Argentine Tango.",
-      "Level: beginner. ",
-      "Your instructor: A knowledgeable milonguero rooted in traditional Buenos Aires culture"
+      "Level: beginner. "
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -362,8 +360,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Argentine Tango.",
-      "Level: intermediate. ",
-      "Your instructor: A knowledgeable milonguero rooted in traditional Buenos Aires culture"
+      "Level: intermediate. "
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -504,8 +501,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Argentine Tango.",
-      "Level: advanced. ",
-      "Your instructor: A knowledgeable milonguero rooted in traditional Buenos Aires culture"
+      "Level: advanced. "
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -795,6 +791,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
@@ -890,6 +887,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "09b72b6688191aead2e7a2382f17be6e0a08eb2515d92b480eaa39839179d280",
+ "input_fingerprint": "297a86747f8efa67f656a37499fdd341983bc3cfc492c73733b0210ff708abe6",
  "hero_checked": "pass"
 }

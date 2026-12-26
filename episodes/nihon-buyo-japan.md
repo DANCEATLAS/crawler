@@ -1,11 +1,11 @@
 # Nihon Buyo — episode pack
 
-*Status: draft · built 2026-12-23 · judge 9.85 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A practitioner from one of the five major schools
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Nihon Buyo, Japanese classical dance, Buyo, Kabuki buyo, Nichibu
 
 ## Episode 1 · Meet Nihon Buyo · 9 min
@@ -88,7 +88,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: the first steps of Nihon Buyo.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A practitioner from one of the five major schools
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -154,7 +153,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Nihon Buyo.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A practitioner from one of the five major schools
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -221,7 +219,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Nihon Buyo.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A practitioner from one of the five major schools
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -306,7 +303,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 5 tutorial(s) of this dance studied · videos studied: 5
+Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
 Counting: none used
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
 Cues: right foot half step back; right knee down; align both knees; fix the hem; left hand holds obi; right hand pulls fan; place in front; form a triangle with hands

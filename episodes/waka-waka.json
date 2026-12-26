@@ -2,7 +2,7 @@
  "slug": "waka-waka",
  "name": "Waka Waka",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:30Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-02T07:30:55Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Waka Waka",
@@ -231,8 +230,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Waka Waka.",
-      "Level: beginner. ",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Level: beginner. "
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -373,8 +371,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Waka Waka.",
-      "Level: intermediate. ",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Level: intermediate. "
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -515,8 +512,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Waka Waka.",
-      "Level: advanced. ",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Level: advanced. "
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -758,6 +754,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4",
@@ -813,6 +810,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "1648b576e99b09cef94b927b276a52c57aa33dfdb1525f22845e11a166ba87d4",
+ "input_fingerprint": "30da9328d1c9e888838b82d20d9d95f5f9a837e6a10f4d092c460006673c5b8b",
  "hero_checked": "pass"
 }

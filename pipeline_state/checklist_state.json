@@ -155,6 +155,18 @@
    "do_not_fit": 38,
    "the_owner_said": 179,
    "day": "2026-12-25"
+  },
+  {
+   "lines": 1350,
+   "by_hand": 608,
+   "by_the_machine": 16,
+   "questions": 816,
+   "questions_by_the_machine": 97,
+   "ties": 1154,
+   "hold": 12,
+   "do_not_fit": 38,
+   "the_owner_said": 180,
+   "day": "2026-12-26"
   }
  ],
  "states": {
@@ -228,6 +240,7 @@
   "T1.1": "partial",
   "T1.2": "nightly",
   "T1.3": "partial",
+  "T1.4": "partial",
   "T2": "partial",
   "T3": "partial",
   "T4": "paper",
@@ -357,6 +370,7 @@
   "C7.1": "nightly",
   "C7.2": "nothing",
   "C7.3": "nightly",
+  "C7.4": "partial",
   "C8": "nothing",
   "C9": "paper",
   "C10": "nothing",
@@ -375,6 +389,7 @@
   "O10": "nothing",
   "N1": "partial",
   "N1.9": "nightly",
+  "N1.10": "partial",
   "N1.1": "partial",
   "N.hole.J8": "gap",
   "N1.2": "partial",
@@ -1125,6 +1140,7 @@
   "M15": "nothing",
   "M6.1": "nothing",
   "M6.2": "unknown",
+  "M6.3": "partial",
   "M16": "nothing",
   "W12": "partial",
   "W13": "nothing",
@@ -1247,6 +1263,7 @@
   "A16.9": "nothing",
   "O14.23": "paper",
   "O14.24": "nightly",
+  "O14.25": "partial",
   "T21": "unknown",
   "T22": "nothing",
   "T23": "partial",
@@ -1464,6 +1481,10 @@
   "N.hole.J53": "gap",
   "N.hole.J55": "gap",
   "N.hole.J56": "gap",
+  "N.hole.J57": "gap",
+  "N.hole.J58": "gap",
+  "N.hole.J59": "gap",
+  "N.hole.J60": "gap",
   "N.hole.J54": "gap",
   "X1.13": "paper",
   "X1.13.1": "paper",
@@ -1479,6 +1500,7 @@
   "N.open.55": "gap",
   "N.open.56": "gap",
   "N.open.57": "gap",
+  "N.open.58": "gap",
   "T.topic.what_learners_find_hard_in_a_dance_class": "partial",
   "T.topic.what_learners_say_helped_them_learn_to_dance": "partial",
   "T.topic.why_learners_stop_coming_to_dance_classes": "nothing",
@@ -5587,6 +5609,76 @@
    "how": "new",
    "to": "unknown",
    "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "T1.4",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "C7.4",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "N1.10",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "M6.3",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "O14.25",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "N.hole.J57",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "N.hole.J58",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "N.hole.J59",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "N.hole.J60",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "N.open.58",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
   }
  ]
 }

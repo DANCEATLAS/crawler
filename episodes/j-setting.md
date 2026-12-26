@@ -1,11 +1,11 @@
 # J-Setting — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A former J-Sette Captain: disciplined, commanding, and deeply proud of the lineage.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** J-Setting
 
 ## Episode 1 · Meet J-Setting · 9 min
@@ -95,7 +95,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the J-Sette Walk and posture..
 NARRATION: Level: The Foundation. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A former J-Sette Captain: disciplined, commanding, and deeply proud of the lineage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +118,7 @@ NARRATION: Step 1: J-Sette Walk: A stylized marching step used for transitions.
 NARRATION: Step 2: Salt and Pepper: High-knee lift bringing the foot to the height of the opposite knee.
 NARRATION: Footwork from the sources: High-stepping marching; the 'Salt and Pepper' requires lifting the bent knee until the foot is level with the standing knee.
 NARRATION: Drill: High-posture marching in place.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -168,7 +167,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute a basic buck..
 NARRATION: Level: The Power. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A former J-Sette Captain: disciplined, commanding, and deeply proud of the lineage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +188,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Tip Toe: A specialized marching technique performed on the balls of the feet.
 NARRATION: Drill: Core engagement exercises.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -240,7 +238,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Lead-and-follow synchronization..
 NARRATION: Level: The Line. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A former J-Sette Captain: disciplined, commanding, and deeply proud of the lineage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +260,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: The Strut: A confident, rhythmic walk with emphasized hip movement.
 NARRATION: Step 2: Tip Toe: A specialized marching technique performed on the balls of the feet.
 NARRATION: Drill: Mirroring a captain's 4-count sequence.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -333,9 +330,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 88 tutorial(s) of the african-diaspora family studied · videos studied: 88
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (african-diaspora) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; bend your knees; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; flexin de rodillas; movimiento de cadera; lado lado
 
 Sources (2): https://en.wikipedia.org/wiki/J-Setting; https://www.wikidata.org/wiki/Q16973422

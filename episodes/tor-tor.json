@@ -2,7 +2,7 @@
  "slug": "tor-tor",
  "name": "Tor-Tor",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:30Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-06T19:23:58Z",
  "qc_score": 9.6,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Tor-Tor",
    "Tortor",
@@ -372,70 +369,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
-  "counting": "7-8 1-2-3-4-5-6-7-8",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front, mirror, side",
-   "tempo progression: slow → full",
-   "repetitions per step: about 8"
-  ],
-  "cues": [
-   "7 8",
-   "1 2 3 4 5 6 7 8",
-   "putar",
-   "sombah",
-   "mangurdot"
-  ],
-  "common_mistakes": [
-   "the teacher emphasizes that the body should not be stiff or overly dramatic, but rather fluid and controlled"
-  ],
-  "segment_order": [
-   "full_demo",
-   "intro",
-   "context",
-   "breakdown"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Gerak 1",
-    "counts": "7-8 1-8",
-    "description": "Hands placed in front of the center with right hand covering left for women, straight for men."
-   },
-   {
-    "name": "Gerak 2",
-    "counts": "7-8 1-8",
-    "description": "Sembah gesture with hands together in front of the chest."
-   },
-   {
-    "name": "Gerak 3",
-    "counts": "7-8 1-8",
-    "description": "Waving hands up and down beside the head."
-   },
-   {
-    "name": "Gerak 4",
-    "counts": "7-8 1-8",
-    "description": "Moving arms forward, backward and sideways while turning body and head."
-   },
-   {
-    "name": "Gerak 5",
-    "counts": "7-8 1-8",
-    "description": "Stepping and shifting weight with coordinated arm movements."
-   },
-   {
-    "name": "Mangurdot",
-    "counts": "1-8",
-    "description": "A rhythmic stomping of the feet, accompanied by hand movements."
-   },
-   {
-    "name": "Sombah",
-    "counts": "1-8",
-    "description": "A hand movement that signifies respect and prayer."
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "meter",
@@ -452,6 +386,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "922f0dfa8a687527c0669ab27d84d543733c2899853bb329ec8fb38e90331e28",
+ "input_fingerprint": "535f7ee1a005a72678591cbdd4eb3ff48c4b915d835dcec7833f9d839cd5079a",
  "hero_checked": "pass"
 }

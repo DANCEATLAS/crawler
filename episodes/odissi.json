@@ -2,7 +2,7 @@
  "slug": "odissi",
  "name": "Odissi",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-24T17:46:15Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "An authoritative Odissi master dancer who explains the geometric precision and spiritual depth of the art form with warmth and clarity.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Odissi",
    "Orissi",
@@ -395,44 +392,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "88 tutorial(s) of the classical-court family studied",
-  "videos_studied": 88,
-  "counting": "count the Varies by tala (e.g., Ekatali, Rupaka, Tripata, Aditala) bar out loud, then in pairs of bars",
-  "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, side, back",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "2",
-   "shoulders down",
-   "sindhet",
-   "1 2 3 4",
-   "one two",
-   "pull that belly button in",
-   "lift the chest",
-   "breathe inhale up",
-   "soft knees",
-   "5 6 7 8",
-   "phm thp thp",
-   "chui"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "warmup",
-   "breakdown",
-   "full_demo",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
-  "steps_as_taught": []
- },
+ "teaching_formula": null,
  "gaps": [
   "a verified recording to listen to",
   "the hero video's vision check"
@@ -449,6 +409,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "394eba7bc6cc8849d62cdb89323a142e094a95c813c9b320840dc34668b99feb",
+ "input_fingerprint": "3a6a29dc287362933f3237eb64b368379686375161d576d8c21d12ab3791ca07",
  "hero_checked": null
 }

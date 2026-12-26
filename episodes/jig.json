@@ -2,7 +2,7 @@
  "slug": "jig",
  "name": "Jig",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-28T18:44:16Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A traditional dance researcher with deep rhythmic precision",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Jig",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic rising step rhythm.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A traditional dance researcher with deep rhythmic precision"
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -378,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Jig.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A traditional dance researcher with deep rhythmic precision"
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -526,8 +523,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Jig.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A traditional dance researcher with deep rhythmic precision"
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -778,6 +774,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "6-2-3 and 7-2-3 and 8-2-3",
@@ -856,6 +853,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "935e4f9102302cfacc518f3a29bfaebc246595dcd71ddfeb6d7279de8842ee66",
+ "input_fingerprint": "63754fd1163fa9c033cdcc91d197a4a38ccf8d2c41156900164f353f96380578",
  "hero_checked": "pass"
 }

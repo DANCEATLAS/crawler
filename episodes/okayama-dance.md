@@ -1,11 +1,11 @@
 # Okayama (dance) — episode pack
 
-*Status: withheld-chapters · built 2026-12-24 · judge 8.95 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 8.95 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; the music & instruments section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An archival curator and specialist in medieval Japanese narrative performance who guides viewers through text, historical memory, and lost theatrical traditions.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Okayama (dance)
 
 ## Episode 1 · Meet Okayama (dance) · 8 min
@@ -102,9 +102,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 42 tutorial(s) of the stage-contemporary family studied · videos studied: 42
-Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: split your legs; lets start with arms; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; tight core; strong arms; push to the ceiling; rounded back over; up to your knees; stand all the way up
+None: the teaching of this dance is withheld.
 
 Sources (2): https://en.wikipedia.org/wiki/Okayama_(dance); https://www.wikidata.org/wiki/Q48998645

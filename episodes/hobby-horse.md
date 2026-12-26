@@ -1,11 +1,11 @@
 # Hobby horse — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.1 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.1 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic folk historian and traditional processional dancer who emphasizes physical weight, frame control, and communal festivity.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Hobby horse, 'Obby 'Oss, Mari Lwyd, Hooden Horse, Poor Old Horse
 
 ## Episode 1 · Meet Hobby horse · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master basic processional weight transfer and frame balance.
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic folk historian and traditional processional dancer who emphasizes physical weight, frame control, and communal festivity.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +120,7 @@ NARRATION: Step 1: Stomping processional step holding frame steady
 NARRATION: Step 2: Spinning turn guided by teaser
 NARRATION: Footwork from the sources: Heavy processional marching steps, quick pivot spins, short chasing sprints, and grounding weight transfers
 NARRATION: Drill: Rhythmic marching step in place keeping shoulders level
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrate teaser interaction and jaw snapping.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic folk historian and traditional processional dancer who emphasizes physical weight, frame control, and communal festivity.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +191,7 @@ NEEDS: tempo
 NARRATION: Step 1: Stomping processional step holding frame steady
 NARRATION: Step 2: Spinning turn guided by teaser
 NARRATION: Drill: Pulling jaw string on count 1 of processional steps
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -243,7 +241,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute full processional performance with frame spins and swoops.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic folk historian and traditional processional dancer who emphasizes physical weight, frame control, and communal festivity.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -267,7 +264,7 @@ NEEDS: tempo
 NARRATION: Step 1: Low lunge and skirt sweep
 NARRATION: Step 2: Jaw snap mechanism pulling string on beats
 NARRATION: Drill: Continuous 360-degree frame spinning while marching
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -336,9 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ritual-sacred) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
 
 Sources (2): https://en.wikipedia.org/wiki/Hobby_horse; https://www.wikidata.org/wiki/Q5874964

@@ -2,7 +2,7 @@
  "slug": "breaking-bboying",
  "name": "Breaking (B-boying)",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-04T19:02:43Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A veteran Bronx pioneer who emphasizes 'flavor' and 'foundation' over pure acrobatics.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Breaking (B-boying)",
@@ -126,7 +125,7 @@
      "Traditionally set to funk, soul, and hip-hop records featuring heavy drum breaks.",
      "Key tracks include 'Apache' by Incredible Bongo Band and 'The Mexican' by Babe Ruth.",
      "Listen for the Drums, Bass guitar, Turntables, Mixer.",
-     "The pulse is 4/4 at about 110 beats a minute.",
+     "The pulse is 4/4.",
      "A high-energy sound dominated by isolated drum fills and driving bass lines, stripped of melodic instrumentation to focus on pure rhythm."
     ],
     "on_screen": [
@@ -134,7 +133,10 @@
      "Listen later: Apache — Incredible Bongo Band; The Mexican — Babe Ruth; It's Just Begun — The Jimmy Castor Bunch",
      "Waveform or rhythm-pattern graphic: Heavy syncopated drum breaks with emphasis on the backbeat"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -224,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the Toprock and the Drop.",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A veteran Bronx pioneer who emphasizes 'flavor' and 'foundation' over pure acrobatics."
+      "Level: Beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -257,9 +258,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -272,7 +276,7 @@
       "Drill: The 2-step toprock rhythm"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -339,7 +343,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -372,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: The Foundation of Downrock.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A veteran Bronx pioneer who emphasizes 'flavor' and 'foundation' over pure acrobatics."
+      "Level: Intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -405,9 +408,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -419,7 +425,7 @@
       "Drill: The 6-step circular pattern"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -489,7 +495,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -522,8 +528,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Introduction to Power.",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A veteran Bronx pioneer who emphasizes 'flavor' and 'foundation' over pure acrobatics."
+      "Level: Advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -555,9 +560,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -569,7 +577,7 @@
       "Drill: Backspin entry and momentum"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -637,7 +645,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -663,7 +671,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Heavy syncopated drum breaks with emphasis on the backbeat",
   "instruments": [
@@ -686,7 +694,7 @@
    "The Mexican — Babe Ruth",
    "It's Just Begun — The Jimmy Castor Bunch"
   ],
-  "prompt": "Original instrumental composition in the musical world of Breaking (B-boying) (United States). Meter 4/4. Tempo about 110 bpm. Rhythm pattern: Heavy syncopated drum breaks with emphasis on the backbeat. Instruments: Drums, Bass guitar, Turntables, Mixer. Vocal style: Minimal or rhythmic MCing; often instrumental. Form: Extended loops of percussive breaks (Merry-Go-Round technique). Mood: Energetic, Aggressive, Competitive, Rhythmic. It should sound like this: A high-energy sound dominated by isolated drum fills and driving bass lines, stripped of melodic instrumentation to focus on pure rhythm. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Breaking (B-boying) (United States). Meter 4/4. Rhythm pattern: Heavy syncopated drum breaks with emphasis on the backbeat. Instruments: Drums, Bass guitar, Turntables, Mixer. Vocal style: Minimal or rhythmic MCing; often instrumental. Form: Extended loops of percussive breaks (Merry-Go-Round technique). Mood: Energetic, Aggressive, Competitive, Rhythmic. It should sound like this: A high-energy sound dominated by isolated drum fills and driving bass lines, stripped of melodic instrumentation to focus on pure rhythm. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -702,13 +710,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -843,43 +851,15 @@
   ]
  },
  "teaching_formula": {
-  "source": "214 tutorial(s) of the street-urban family studied",
-  "videos_studied": 214,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (street-urban) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, side, mirror",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "one two three four",
-   "let's go",
-   "cross",
-   "5-6-7-8",
-   "bend your knees",
-   "5 6 7 8",
-   "lean back",
-   "hit",
-   "1 2 3 4",
-   "slow down",
-   "stop",
-   "shoulders back"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "layering",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to"
  ],
  "sources": [
@@ -893,6 +873,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a1c53d51a092a861d1a9a156294ded773f9868c98751656be85d03a94fbd5e4b",
+ "input_fingerprint": "7c387d35a938adc373c9d0dff4a97243c4ecbe2a5918ecefd0638174587afd7a",
  "hero_checked": "pass"
 }

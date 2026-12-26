@@ -1,11 +1,11 @@
 # Sevillanas — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced Andalusian dance master emphasizing posture, spatial awareness, and joyful execution.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Sevillanas, sevillanas rocieras, seguidillas sevillanas, sevillana
 
 ## Episode 1 · Meet Sevillanas · 9 min
@@ -93,7 +93,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic paseíllo and partner positioning.
 NARRATION: Level: Level 1: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Andalusian dance master emphasizing posture, spatial awareness, and joyful execution.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -165,7 +164,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Sevillanas.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Andalusian dance master emphasizing posture, spatial awareness, and joyful execution.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -234,7 +232,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Sevillanas.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Andalusian dance master emphasizing posture, spatial awareness, and joyful execution.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -323,7 +320,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 4 tutorial(s) of this dance studied · videos studied: 4
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4-5
 Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → full; repetitions per step: about 5
 Cues: pie izquierdo; sale junto separo punta detrs; pie derecho; un dos tres cuatro cinco seis; cruce izquierdo derecho arriba; ol; arriba puntita abajo; golpe; cambio; punta; detrs; abro

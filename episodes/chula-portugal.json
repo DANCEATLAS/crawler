@@ -2,7 +2,7 @@
  "slug": "chula-portugal",
  "name": "Chula",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-19T16:49:11Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Cultural historian or folk dance practitioner.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Chula",
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Chula.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Cultural historian or folk dance practitioner."
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -371,8 +369,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Chula.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Cultural historian or folk dance practitioner."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -513,8 +510,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Chula.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Cultural historian or folk dance practitioner."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -750,6 +746,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3 / garra-ponta-largo",
@@ -829,6 +826,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "589080d2e228a137b86cc830b1c33be7714354ba6e55c076d81548708b44b48d",
+ "input_fingerprint": "ee73a70124502432a81df684f70b3497a30d7a85073e164b4b06a4bd15015c64",
  "hero_checked": "pass"
 }

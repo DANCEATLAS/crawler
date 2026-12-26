@@ -1,11 +1,11 @@
 # Odissi — episode pack
 
-*Status: withheld-chapters · built 2026-12-23 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Odissi, Orissi, Odra Nritya, Odra-Magadhi
 
 ## Episode 1 · Meet Odissi · 8 min
@@ -108,10 +108,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 8
-Cues: keep your body totally straight; stretch it properly; do not bend your body; keep your knees straight; do it as much as you can
-Common mistakes the studied teachers name: upper body bending during squats; raising heels off the floor; bending knees during standing stretch
+None: the teaching of this dance is withheld.
 
 Sources (7): https://en.wikipedia.org/wiki/Odissi; https://www.wikidata.org/wiki/Q2014687; https://es.wikipedia.org/wiki/Odissi; https://fr.wikipedia.org/wiki/Odissi; https://pt.wikipedia.org/wiki/Odissi; https://de.wikipedia.org/wiki/Odissi; https://archive.org/details/odissidance00cent

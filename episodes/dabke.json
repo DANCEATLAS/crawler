@@ -2,7 +2,7 @@
  "slug": "dabke",
  "name": "Dabke",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-04T19:00:50Z",
  "qc_score": 9.5,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A charismatic village elder or a professional troupe leader who emphasizes both precision and the 'spirit' of the community.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Dabke",
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic 6-count step.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic village elder or a professional troupe leader who emphasizes both precision and the 'spirit' of the community."
+      "Level: 1. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -374,8 +372,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Sync with the line.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic village elder or a professional troupe leader who emphasizes both precision and the 'spirit' of the community."
+      "Level: 2. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -522,8 +519,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Lawweeh basics.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic village elder or a professional troupe leader who emphasizes both precision and the 'spirit' of the community."
+      "Level: 3. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -855,6 +851,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8-9-10-11-12",
@@ -930,6 +927,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "8bf46a3ebab325af9945006533ddbfb15236ce57f1b96752c87487016539dd62",
+ "input_fingerprint": "bbfa3b58a19fe1284a14a8871bc30139623e14567b4bdde44ebe076bbef61f07",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "soca",
  "name": "Soca",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-02T07:49:15Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Energetic, knowledgeable, and rhythm-focused.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Soca",
@@ -223,8 +222,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Soca.",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: Energetic, knowledgeable, and rhythm-focused."
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -361,8 +359,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Soca.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: Energetic, knowledgeable, and rhythm-focused."
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -499,8 +496,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Soca.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: Energetic, knowledgeable, and rhythm-focused."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -735,6 +731,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "4 tutorial(s) of this dance studied",
   "videos_studied": 4,
   "counting": "5-6-7-8",
@@ -839,6 +836,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "43d9b054d5d6334c00916a4f1db49db0a7f7628d7208a0cd591a72ed25d0eb3d",
+ "input_fingerprint": "1ff32d0a1513f62f99de1d35dc35c4f9ae29b4111bee0479f2c7ccf06d78304f",
  "hero_checked": "pass"
 }

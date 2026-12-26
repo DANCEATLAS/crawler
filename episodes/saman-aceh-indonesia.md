@@ -1,11 +1,11 @@
 # Saman Dance — episode pack
 
-*Status: draft · built 2026-12-23 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An authoritative yet engaging master practitioner highlighting group harmony and precise percussive rhythm.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Saman Dance, Tari Saman, Saman Gayo, Dance of a thousand hands
 
 ## Episode 1 · Meet Saman Dance · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master basic seated body percussion.
 NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An authoritative yet engaging master practitioner highlighting group harmony and precise percussive rhythm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -175,7 +174,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Coordinate torso swaying with body beats.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An authoritative yet engaging master practitioner highlighting group harmony and precise percussive rhythm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -251,7 +249,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute full-speed line unison.
 NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An authoritative yet engaging master practitioner highlighting group harmony and precise percussive rhythm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -347,7 +344,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
 Cues: pukul paha sambil genjot; tangan kanan tepo bahu kiri; tangan kiri tepok paha kanan; punggung tangan tepok paha; left right left right; bounce bounce; up down

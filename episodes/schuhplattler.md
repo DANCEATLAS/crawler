@@ -1,11 +1,11 @@
 # Schuhplattler — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A traditionalist Bavarian dance master emphasizing precision and cultural heritage.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Schuhplattler, Bavarian slap dance, Schuhplatteln, Watschentanz
 
 ## Episode 1 · Meet Schuhplattler · 9 min
@@ -94,7 +94,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Learn basic arm swinging and waltz steps.
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A traditionalist Bavarian dance master emphasizing precision and cultural heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -166,7 +165,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Incorporate thigh and shoe slaps.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A traditionalist Bavarian dance master emphasizing precision and cultural heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -240,7 +238,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute high leaps and turning routines.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A traditionalist Bavarian dance master emphasizing precision and cultural heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -333,7 +330,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 5 tutorial(s) of this dance studied · videos studied: 5
+Basis: this dance. 5 tutorial(s) of this dance studied · videos studied: 5
 Counting: 1-2 / 1-2-3
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
 Cues: lembrando que batida no p  sempre na sola do p; 1-2-3-4-5-6-7-8; eins zwei drei; stomp lift; keep your balance; core strong; thigh's and feet only; if you still don't know how to do it repeat the video

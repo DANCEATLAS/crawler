@@ -1,11 +1,11 @@
 # Allemande — episode pack
 
-*Status: draft · built 2026-12-23 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An early dance reconstruction specialist who balances historical rigor with theatrical storytelling, demonstrating both solemnity and courtly wit.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Allemande, Allemanda, Almain, Alman, Almand
 
 ## Episode 1 · Meet Allemande · 9 min
@@ -99,7 +99,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the Renaissance three-step forward cadence with a suspended grève.
 NARRATION: Level: Level 1: The Processional Walk. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An early dance reconstruction specialist who balances historical rigor with theatrical storytelling, demonstrating both solemnity and courtly wit.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -176,7 +175,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the partner turn and backward travel in line formation.
 NARRATION: Level: Level 2: The Column and Reversal. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An early dance reconstruction specialist who balances historical rigor with theatrical storytelling, demonstrating both solemnity and courtly wit.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,7 +253,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Integrate the springing hops of Arbeau's third section.
 NARRATION: Level: Level 3: The Sautillante Variation. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An early dance reconstruction specialist who balances historical rigor with theatrical storytelling, demonstrating both solemnity and courtly wit.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -351,7 +348,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: count the 2/2, 2/4, or 4/4 (Renaissance and Baroque); 3/4 or 3/8 (late 18th-century German variants) bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front; tempo progression: full
 Cues: reach out your other hand; keep your elbows in; don't be late

@@ -1,11 +1,11 @@
 # Scottish country dance — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced RSCDS-certified instructor who emphasizes community spirit, spatial awareness, and musical lilt over rigid perfection.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Scottish country dance, SCD, Scottish set dancing, country dance (Scottish)
 
 ## Episode 1 · Meet Scottish country dance · 9 min
@@ -99,7 +99,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master basic walking steps and set formations..
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced RSCDS-certified instructor who emphasizes community spirit, spatial awareness, and musical lilt over rigid perfection.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -124,7 +123,7 @@ NARRATION: Step 1: Skip-change of step
 NARRATION: Step 2: Pas de basque
 NARRATION: Footwork from the sources: Skip-change of step in quick-time dances, strathspey travelling step in strathspey time, pas de basque setting step, and slip step for quick sideways movement.
 NARRATION: Drill: Walking the longwise set in correct order
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars · repetitions: 3
@@ -173,7 +172,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrate travelling steps and precise covering..
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced RSCDS-certified instructor who emphasizes community spirit, spatial awareness, and musical lilt over rigid perfection.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -196,7 +194,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Slip step
 NARRATION: Drill: Skip-change of step practice
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars · repetitions: 3
@@ -246,7 +244,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute complex progressive figures and maintain musical phrasing..
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced RSCDS-certified instructor who emphasizes community spirit, spatial awareness, and musical lilt over rigid perfection.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -270,7 +267,7 @@ NEEDS: tempo
 NARRATION: Step 1: Common schottische setting step
 NARRATION: Step 2: Slip step
 NARRATION: Drill: Full speed 8x32 reel execution
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars · repetitions: 3
@@ -338,9 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (8): https://en.wikipedia.org/wiki/Scottish_country_dance; https://www.wikidata.org/wiki/Q1430164; https://fr.wikipedia.org/wiki/Danse_écossaise; https://de.wikipedia.org/wiki/Scottish_Country_Dance; https://it.wikipedia.org/wiki/Ballo_tradizionale_scozzese; https://archive.org/details/scottishcountryd00mill; https://archive.org/details/scottishcountryd28unse; https://archive.org/details/scottishcountryd02unse

@@ -2,7 +2,7 @@
  "slug": "kopanitsa",
  "name": "Kopanitsa",
  "pack_version": "e2",
- "built_at": "2026-12-24T19:37:24Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-24T17:57:30Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A knowledgeable folk dance practitioner who emphasizes the connection between the rhythm and the regional history.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Kopanitsa",
@@ -229,8 +228,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 11/16 step pattern.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A knowledgeable folk dance practitioner who emphasizes the connection between the rhythm and the regional history."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -372,8 +370,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Kopanitsa.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A knowledgeable folk dance practitioner who emphasizes the connection between the rhythm and the regional history."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -513,8 +510,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Kopanitsa.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A knowledgeable folk dance practitioner who emphasizes the connection between the rhythm and the regional history."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -733,6 +729,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4-5",
@@ -780,6 +777,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "42483b9c9ac32b27170eb8267841be745b3339f2aabc3c9bdd31f8b462917fcb",
+ "input_fingerprint": "e3b1d3d2606d8473ac0499248eee00a986f704ccceab102b34c8ac6ec5b0e2f8",
  "hero_checked": "pass"
 }

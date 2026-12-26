@@ -1,9 +1,9 @@
 # Merengue — episode pack
 
-*Status: complete · built 2026-12-22 · judge 10.0 · 7/8 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-26 · judge 10.0 · 7/8 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic, warm Dominican dance master from Santiago who emphasizes earthy connection, effortless knee action, and joyful musicality over rigid choreography.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Merengue, merengue dominicano, Dominican merengue, merengue típico, perico ripiao
 
 ## Episode 1 · Meet Merengue · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the fundamental marching weight shift in 2/4 time with relaxed knee flexion..
 NARRATION: Level: Level 1: The March and Hip Settle. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An energetic, warm Dominican dance master from Santiago who emphasizes earthy connection, effortless knee action, and joyful musicality over rigid choreography.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Establish a closed embrace and navigate circular tracks across the floor..
 NARRATION: Level: Level 2: The Partner Hold and Floor Navigation. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An energetic, warm Dominican dance master from Santiago who emphasizes earthy connection, effortless knee action, and joyful musicality over rigid choreography.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -245,7 +243,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Maintain rhythm during up-tempo musical shifts and execute gentle closed turns..
 NARRATION: Level: Level 3: Jaleo Acceleration and Turns. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An energetic, warm Dominican dance master from Santiago who emphasizes earthy connection, effortless knee action, and joyful musicality over rigid choreography.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -339,7 +336,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
 Cues: bend one knee at the time; keep your feet flat on the floor; drag your feet; keep elbows down

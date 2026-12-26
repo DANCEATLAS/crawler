@@ -2,7 +2,7 @@
  "slug": "raqs-sharqi-egypt",
  "name": "Raqs Sharqi",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-03T12:41:50Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An experienced Egyptian dance archivist and stage performer emphasizing cultural history and precise posture.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Raqs Sharqi",
@@ -229,8 +228,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Establish posture, basic weight shifts, and arm framing..",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: An experienced Egyptian dance archivist and stage performer emphasizing cultural history and precise posture."
+      "Level: Beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -380,8 +378,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Introduce torso isolations and traveling figures..",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: An experienced Egyptian dance archivist and stage performer emphasizing cultural history and precise posture."
+      "Level: Intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -533,8 +530,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Master ballet-influenced turns and theatrical expression..",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: An experienced Egyptian dance archivist and stage performer emphasizing cultural history and precise posture."
+      "Level: Advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -851,6 +847,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4",
@@ -900,6 +897,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "797f7dabcdd7cc424a616a15f22137f2f6ec1038071b329cf431fb5f1f32edc8",
+ "input_fingerprint": "fb50a49b8cd6369df8857fbd4ff89fbf3ac91471a134759c9590a4dca1b341eb",
  "hero_checked": "pass"
 }

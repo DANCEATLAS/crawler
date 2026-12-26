@@ -1,11 +1,11 @@
 # Viennese Waltz — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An elegant, highly disciplined ballroom champion who emphasizes fluid momentum and torso alignment.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Viennese Waltz, Wiener Walzer, Walzer, Valse viennoise, Vals vienés
 
 ## Episode 1 · Meet Viennese Waltz · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master non-rotating changes and basic directional turns.
 NARRATION: Level: Bronze. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An elegant, highly disciplined ballroom champion who emphasizes fluid momentum and torso alignment.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +121,7 @@ NARRATION: Step 1: Natural Turn (clockwise rotation step pattern across six coun
 NARRATION: Step 2: Reverse Turn (counter-clockwise rotation step pattern across six counts / two bars)
 NARRATION: Footwork from the sources: Six-step basic pattern across two 3/4 bars; reduced foot rise with flat execution on step six.
 NARRATION: Drill: Practice forward and backward change steps on count to 3/4 tempo.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Seamlessly alternate natural and reverse turns.
 NARRATION: Level: Silver. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An elegant, highly disciplined ballroom champion who emphasizes fluid momentum and torso alignment.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +190,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Natural Turn (clockwise rotation step pattern across six counts / two bars)
 NARRATION: Step 2: Reverse Turn (counter-clockwise rotation step pattern across six counts / two bars)
 NARRATION: Drill: Execute 6-count Natural Turn continuously along the line of dance.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -242,7 +240,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute advanced rotational figures.
 NARRATION: Level: Gold. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An elegant, highly disciplined ballroom champion who emphasizes fluid momentum and torso alignment.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +262,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Reverse Turn (counter-clockwise rotation step pattern across six counts / two bars)
 NARRATION: Step 2: Closed Change (non-rotating transition step to switch between natural and reverse turns)
 NARRATION: Drill: Practice high-speed Fleckerl turns in center floor.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -334,9 +331,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 65 tutorial(s) of the ballroom-partner family studied · videos studied: 65
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ballroom-partner) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: 1-2-3; side close side; side together side; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; schritt schrg zurck; doppel vorwrts; schritt links
 
 Sources (5): https://en.wikipedia.org/wiki/Viennese_waltz; https://www.wikidata.org/wiki/Q878948; https://de.wikipedia.org/wiki/Wiener_Walzer; https://es.wikipedia.org/wiki/Vals_vienés; https://fr.wikipedia.org/wiki/Valse_viennoise

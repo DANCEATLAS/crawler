@@ -1,11 +1,11 @@
 # Mopacho — episode pack
 
-*Status: draft · built 2026-12-24 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic, charismatic dancer from Brazzaville who breaks down complex body isolations with infectious enthusiasm.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Mopacho, mopacho challenge, mopacho de Brazzaville
 
 ## Episode 1 · Meet Mopacho · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master foot placement and hip rotation.
 NARRATION: Level: Foundation. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic, charismatic dancer from Brazzaville who breaks down complex body isolations with infectious enthusiasm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Combine shoulder lifts and hand movements.
 NARRATION: Level: Upper Body Integration. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic, charismatic dancer from Brazzaville who breaks down complex body isolations with infectious enthusiasm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -244,7 +242,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Perform synchronized full-body Mopacho to up-tempo beat.
 NARRATION: Level: Full Speed Performance. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic, charismatic dancer from Brazzaville who breaks down complex body isolations with infectious enthusiasm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -335,7 +332,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: no explicit counting
 Demonstration: views used by most teachers: front; tempo progression: slow → full
 Cues: lean across; come back up straight; step on the leg; step with your left; step with your right

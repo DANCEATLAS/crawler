@@ -1,11 +1,11 @@
 # pas de quatre — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An exacting ballet maître or répétiteur focused on spatial symmetry, impeccable timing, and historical styling.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** pas de quatre, pas-de-quatre
 
 ## Episode 1 · Meet pas de quatre · 9 min
@@ -92,7 +92,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Maintain spatial symmetry and line discipline in a four-dancer ensemble..
 NARRATION: Level: Level 1: Classical Quartet Spacing. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An exacting ballet maître or répétiteur focused on spatial symmetry, impeccable timing, and historical styling.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -161,7 +160,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Recreate the cross-linked hands hold used in Danse des petits cygnes..
 NARRATION: Level: Level 2: The Linked Hands Hold. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An exacting ballet maître or répétiteur focused on spatial symmetry, impeccable timing, and historical styling.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -231,7 +229,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Structure the flow between group entrance, solo sections, and final coda..
 NARRATION: Level: Level 3: Entrée and Coda Transitions. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An exacting ballet maître or répétiteur focused on spatial symmetry, impeccable timing, and historical styling.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -321,7 +318,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
 Demonstration: views used by most teachers: front; tempo progression: full
 Cues: how do you stop; better

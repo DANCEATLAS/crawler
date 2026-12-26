@@ -2,7 +2,7 @@
  "slug": "otuhaka-tonga",
  "name": "'Otuhaka",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-18T17:10:30Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A respected elder or 'punake' from Lapaha who emphasizes precision and historical continuity.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "'Otuhaka",
@@ -232,8 +231,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the seated posture and basic rhythm.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A respected elder or 'punake' from Lapaha who emphasizes precision and historical continuity."
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -283,7 +281,7 @@
       "Drill: Practice sitting cross-legged with a straight but relaxed spine"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -383,8 +381,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute basic arm gestures (haka).",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A respected elder or 'punake' from Lapaha who emphasizes precision and historical continuity."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -433,7 +430,7 @@
       "Drill: Learn the 'row' movement: extending arms forward in unison"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -533,8 +530,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Perform a full sequence with traditional nuances.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A respected elder or 'punake' from Lapaha who emphasizes precision and historical continuity."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -584,7 +580,7 @@
       "Drill: Memorize a sequence of 4-5 prescribed haka"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -767,41 +763,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "88 tutorial(s) of the classical-court family studied",
-  "videos_studied": 88,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (classical-court) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "",
   "counting_basis": "missing",
-  "demonstration": [
-   "views used by most teachers: front, side, back",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "2",
-   "shoulders down",
-   "sindhet",
-   "1 2 3 4",
-   "one two",
-   "pull that belly button in",
-   "lift the chest",
-   "breathe inhale up",
-   "soft knees",
-   "5 6 7 8",
-   "phm thp thp",
-   "chui"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "warmup",
-   "breakdown",
-   "full_demo",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -818,6 +784,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "f8d91bf3fb3be714682fe2f667fe3dc67796fbe720a3619c5adf449828d0c09a",
+ "input_fingerprint": "cf3d4d5cb1e19dfc4b9e71ae65ca6218510408832e5413246bbabb4fd03b58fa",
  "hero_checked": "pass"
 }

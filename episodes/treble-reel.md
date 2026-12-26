@@ -1,11 +1,11 @@
 # Treble reel — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced, highly disciplined Irish stepdance champion focusing on rhythm precision and bodily posture.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Treble reel, reels, hard shoe reel
 
 ## Episode 1 · Meet Treble reel · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the single treble brush on count.
 NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An experienced, highly disciplined Irish stepdance champion focusing on rhythm precision and bodily posture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Combine treble beatings into continuous 8-bar phrases.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An experienced, highly disciplined Irish stepdance champion focusing on rhythm precision and bodily posture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -246,7 +244,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute full treble reel sequences at speed (110+ BPM).
 NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An experienced, highly disciplined Irish stepdance champion focusing on rhythm precision and bodily posture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -338,7 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 4 tutorial(s) of this dance studied · videos studied: 4
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 7-2-3-and-8-2-3
 Demonstration: views used by most teachers: back, front; tempo progression: slow → full; repetitions per step: about 2
 Cues: bang; step; treble; hop back; 7-2-3 and 8-2-3; treble hop back; treble step in; bang step; bang step treble hop toe heel down; down treble switch treble up; down treble treble step in; let's try this all together

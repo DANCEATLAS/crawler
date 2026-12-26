@@ -1,11 +1,11 @@
 # Pols — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An authentic Norwegian folk dancer grounding technique in phrase counting and clear partner weight balance.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Pols, rørospols, rorospols, pols dance, nordlandspols
 
 ## Episode 1 · Meet Pols · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the 3/4 walking promenade and escort walking path around the room.
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An authentic Norwegian folk dancer grounding technique in phrase counting and clear partner weight balance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +121,7 @@ NARRATION: Step 1: Elaborate walking promenade forward around the floor (Phase 1
 NARRATION: Step 2: Bakmes turn hold: partners rotate counter-clockwise taking two full 3/4 measures per rotation (Phase 2)
 NARRATION: Footwork from the sources: Walking steps during promenade and escort phases; continuous turning step patterns during bakmes (2 measures per turn) and pols turn (1 measure per turn).
 NARRATION: Drill: Walk forward on beat 1 of each 3/4 bar in counter-clockwise circle path
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the two-measure counter-clockwise bakmes turn.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An authentic Norwegian folk dancer grounding technique in phrase counting and clear partner weight balance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +192,7 @@ NEEDS: tempo
 NARRATION: Step 1: Elaborate walking promenade forward around the floor (Phase 1)
 NARRATION: Step 2: Bakmes turn hold: partners rotate counter-clockwise taking two full 3/4 measures per rotation (Phase 2)
 NARRATION: Drill: Partner upper-body frame setup and counter-balance exercise
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -244,7 +242,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute the full 64-measure pols phrase sequence seamlessly.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An authentic Norwegian folk dancer grounding technique in phrase counting and clear partner weight balance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +265,7 @@ NEEDS: tempo
 NARRATION: Step 1: Resting walk forward in escort position (Phase 3)
 NARRATION: Step 2: Pols turn hold: partners face directly and rotate clockwise taking one full 3/4 measure per rotation (Phase 4)
 NARRATION: Drill: Drill one-measure full clockwise pols turn rotation
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -334,9 +331,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (3): https://en.wikipedia.org/wiki/Polska_(dance); https://www.wikidata.org/wiki/Q1766836; https://fr.wikipedia.org/wiki/Polska_(danse)

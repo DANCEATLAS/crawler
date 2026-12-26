@@ -1,11 +1,11 @@
 # Dinka jumping dance — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A community elder or a respected lead dancer who emphasizes precision and respect for tradition.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Dinka jumping dance, Dinka courtship dance, Jieng dance
 
 ## Episode 1 · Meet Dinka jumping dance · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the cattle-horn posture and basic pulse..
 NARRATION: Level: Foundation. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A community elder or a respected lead dancer who emphasizes precision and respect for tradition.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +121,7 @@ NARRATION: Step 1: Stand with feet hip-width apart, weight on the balls of the f
 NARRATION: Step 2: Raise arms above the head, curving them inward to mimic bull horns.
 NARRATION: Footwork from the sources: Vertical jumping from the balls of the feet; rhythmic stepping in circular formations.
 NARRATION: Drill: Static arm hold in 'horn' shape for 2 minutes.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Develop the calf strength for the Nilotic leap..
 NARRATION: Level: The Pulse. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A community elder or a respected lead dancer who emphasizes precision and respect for tradition.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +192,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Join the communal circle, moving rhythmically to the pentatonic chant.
 NARRATION: Drill: Repeated small bounces on the balls of the feet.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
@@ -244,7 +242,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute the full vertical leap within the circle..
 NARRATION: Level: The Display. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A community elder or a respected lead dancer who emphasizes precision and respect for tradition.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +265,7 @@ NEEDS: tempo
 NARRATION: Step 1: Land softly on the balls of the feet and immediately prepare for the next pulse.
 NARRATION: Step 2: Join the communal circle, moving rhythmically to the pentatonic chant.
 NARRATION: Drill: Maximum height vertical jumps from a standing start.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
@@ -336,9 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the Polyrhythmic bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Sub-Saharan_African_music_traditions; https://www.wikidata.org/wiki/Q7630590

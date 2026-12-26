@@ -2,7 +2,7 @@
  "slug": "treble-reel",
  "name": "Treble reel",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-29T17:59:04Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An experienced, highly disciplined Irish stepdance champion focusing on rhythm precision and bodily posture.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Treble reel",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the single treble brush on count.",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: An experienced, highly disciplined Irish stepdance champion focusing on rhythm precision and bodily posture."
+      "Level: Beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -378,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Combine treble beatings into continuous 8-bar phrases.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: An experienced, highly disciplined Irish stepdance champion focusing on rhythm precision and bodily posture."
+      "Level: Intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -528,8 +525,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute full treble reel sequences at speed (110+ BPM).",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: An experienced, highly disciplined Irish stepdance champion focusing on rhythm precision and bodily posture."
+      "Level: Advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -784,6 +780,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "4 tutorial(s) of this dance studied",
   "videos_studied": 4,
   "counting": "7-2-3-and-8-2-3",
@@ -880,6 +877,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "609b2a76e6b370c998b9f701477c51d351cd6143452977e26aec6beeb5aa0998",
+ "input_fingerprint": "b856579a505cb5dec07af52ce94754582b7279b92a2cd772c424b8559b0e9791",
  "hero_checked": "pass"
 }

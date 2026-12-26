@@ -1,11 +1,11 @@
 # Cajun Waltz — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A warm, seasoned Acadiana dance instructor who values community heritage, dancehall etiquette, and smooth floor connection over formal ballroom rigidness.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Cajun Waltz, Valse cadienne, Cajun French Waltz
 
 ## Episode 1 · Meet Cajun Waltz · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the grounded 1-2-3 footwork without vertical rise.
 NARRATION: Level: Level 1. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A warm, seasoned Acadiana dance instructor who values community heritage, dancehall etiquette, and smooth floor connection over formal ballroom rigidness.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +120,7 @@ NARRATION: Step 1: Step forward or side on beat 1 with a smooth, level foot plan
 NARRATION: Step 2: Step on beat 2 with the opposite foot, matching the continuous gliding level
 NARRATION: Footwork from the sources: Smooth, flat gliding 1-2-3 steps without exaggerated heel leads or toe extensions
 NARRATION: Drill: Solo forward walking on beats 1-2-3 keeping a book or flat object balanced on the head
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Establish the close partner frame and counterclockwise travel.
 NARRATION: Level: Level 2. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A warm, seasoned Acadiana dance instructor who values community heritage, dancehall etiquette, and smooth floor connection over formal ballroom rigidness.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +192,7 @@ NEEDS: tempo
 NARRATION: Step 1: Step forward or side on beat 1 with a smooth, level foot plant, keeping knees slightly softened to prevent vertical rise
 NARRATION: Step 2: Step on beat 2 with the opposite foot, matching the continuous gliding level
 NARRATION: Drill: Partner closed-frame hold alignment practice without stepping
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -246,7 +244,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute smooth partner turns along the line of dance.
 NARRATION: Level: Level 3. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A warm, seasoned Acadiana dance instructor who values community heritage, dancehall etiquette, and smooth floor connection over formal ballroom rigidness.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -270,7 +267,7 @@ NEEDS: tempo
 NARRATION: Step 1: Close or step on beat 3, completing the 1-2-3 basic metric cell smoothly
 NARRATION: Step 2: Progress counterclockwise along the line of dance while executing slow couple rotations cheek-to-cheek
 NARRATION: Drill: Slow half-rotation turns across two measures of 3/4 time
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -340,9 +337,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (7): https://en.wikipedia.org/wiki/Cajun_music; https://www.wikidata.org/wiki/Q1026089; https://es.wikipedia.org/wiki/Música_cajún; https://fr.wikipedia.org/wiki/Musique_cadienne; https://pt.wikipedia.org/wiki/Música_cajun; https://de.wikipedia.org/wiki/Cajun-Musik; https://archive.org/details/ERIC_ED356223

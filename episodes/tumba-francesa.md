@@ -1,11 +1,11 @@
 # Tumba Francesa — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A respected elder of the La Caridad de Oriente society, wearing a traditional headscarf and carrying a chachá.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Tumba Francesa, French drum, tumba francesa La Caridad de Oriente, French-Haitian tumba
 
 ## Episode 1 · Meet Tumba Francesa · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the Deslizado.
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respected elder of the La Caridad de Oriente society, wearing a traditional headscarf and carrying a chachá.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +121,7 @@ NARRATION: Step 1: Paso básico: Advance right foot, bring left foot to meet it,
 NARRATION: Step 2: Deslizado: Short, rapid sliding steps without lifting feet from the floor.
 NARRATION: Footwork from the sources: Gliding steps (deslizado) and basic walking steps (paso básico) that do not leave the floor.
 NARRATION: Drill: Practice the 'arrollao' slide without lifting heels.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Quadrille Figures.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respected elder of the La Caridad de Oriente society, wearing a traditional headscarf and carrying a chachá.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +191,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Frenté: Improvised solo steps performed directly in front of the premier drum.
 NARRATION: Drill: Executing the 'túnel' arch with a partner.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -243,7 +241,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: The Frenté Dialogue.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respected elder of the La Caridad de Oriente society, wearing a traditional headscarf and carrying a chachá.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +263,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Túnel: Couples form an arch for others to pass through.
 NARRATION: Step 2: Frenté: Improvised solo steps performed directly in front of the premier drum.
 NARRATION: Drill: Improvising footwork to the premier drum's accents.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -336,9 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (7): https://en.wikipedia.org/wiki/Tumba_francesa; https://www.wikidata.org/wiki/Q976802; https://es.wikipedia.org/wiki/Tumba_francesa; https://fr.wikipedia.org/wiki/Tumba_francesa; https://pt.wikipedia.org/wiki/Tumba_francesa; https://it.wikipedia.org/wiki/Tumba_francesa; https://ich.unesco.org/en/RL/00052

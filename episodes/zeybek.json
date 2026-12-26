@@ -2,7 +2,7 @@
  "slug": "zeybek",
  "name": "Zeybek",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:05Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-23T17:13:52Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A dignified Aegean folk dancer demonstrating calm authority, precision of balance, and historical respect for the Efe tradition.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Zeybek",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 9-beat pulse and high eagle arm posture.",
-      "Level: Basic. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A dignified Aegean folk dancer demonstrating calm authority, precision of balance, and historical respect for the Efe tradition."
+      "Level: Basic. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -375,8 +373,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute the Gezinleme promenade and structural pauses.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A dignified Aegean folk dancer demonstrating calm authority, precision of balance, and historical respect for the Efe tradition."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -524,8 +521,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Combine deep knee drops with full space navigation.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A dignified Aegean folk dancer demonstrating calm authority, precision of balance, and historical respect for the Efe tradition."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -813,6 +809,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "9/4",
@@ -907,6 +904,6 @@
  "claims_verified": 9,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "58e7f006b3a4bf1c11f38af55787e7b4a4b3dbbb10f470fb18409f142bae9ec2",
+ "input_fingerprint": "d691f8aac8969e96c3d63a351baef960204c0fd9737ca579b9013c817dfa4f55",
  "hero_checked": "pass"
 }

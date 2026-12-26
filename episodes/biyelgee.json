@@ -2,7 +2,7 @@
  "slug": "biyelgee",
  "name": "Biyelgee",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-11-29T19:33:05Z",
  "qc_score": 9.5,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A traditional Mongolian dance transmitter grounded in regional heritage.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Biyelgee",
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Learn basic upper-body posture and hand gestures.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A traditional Mongolian dance transmitter grounded in regional heritage."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -379,8 +377,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Biyelgee.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A traditional Mongolian dance transmitter grounded in regional heritage."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -529,8 +526,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Biyelgee.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A traditional Mongolian dance transmitter grounded in regional heritage."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -771,6 +767,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "1-2-3-4-5-6-7-8",
@@ -779,11 +776,7 @@
    "views used by most teachers: front, back",
    "tempo progression: slow → full"
   ],
-  "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
-  ],
+  "cues": [],
   "common_mistakes": [
    "moving body too much instead of isolating upper body and arms",
    "not keeping a stable squat posture"
@@ -840,6 +833,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "3f2e883727efae2c1f5d8c63140d4f4b9cc8ce90df844fc11fa0738a79f81ed6",
+ "input_fingerprint": "3b20f1efedf03e61220c1b7a5ebaa119b808807d795b25bfa95c97139a9ea310",
  "hero_checked": "pass"
 }

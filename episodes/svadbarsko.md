@@ -1,11 +1,11 @@
 # Svadbarsko — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A respected village elder from Veles who emphasizes gravity and community over individual flair.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Svadbarsko, Wedding dance
 
 ## Episode 1 · Meet Svadbarsko · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the shoulder hold.
 NARRATION: Level: The Connection. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A respected village elder from Veles who emphasizes gravity and community over individual flair.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +120,7 @@ NARRATION: Step 1: Stand in a half-circle and place hands firmly on the shoulder
 NARRATION: Step 2: Step with the whole foot, ensuring the heel and toe land simultaneously to create a grounded feel.
 NARRATION: Footwork from the sources: Steps are performed on the whole foot, avoiding the balls of the feet for a 'peaceful' and 'steady' effect.
 NARRATION: Drill: Practice standing in a line and finding the correct hand placement on neighbors' shoulders.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the whole-foot step.
 NARRATION: Level: The Grounding. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A respected village elder from Veles who emphasizes gravity and community over individual flair.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +190,7 @@ NEEDS: tempo
 NARRATION: Step 1: Stand in a half-circle and place hands firmly on the shoulders of the dancers on either side.
 NARRATION: Step 2: Step with the whole foot, ensuring the heel and toe land simultaneously to create a grounded feel.
 NARRATION: Drill: Walk in place, ensuring the entire foot hits the floor simultaneously.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -242,7 +240,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Complete the half-circle movement.
 NARRATION: Level: The Oro. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A respected village elder from Veles who emphasizes gravity and community over individual flair.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +262,7 @@ NEEDS: tempo
 NARRATION: Step 1: Maintain a steady 2/4 beat, moving the circle in a peaceful, controlled manner.
 NARRATION: Step 2: Keep the upper body stable and connected through the shoulder grip.
 NARRATION: Drill: Combine the shoulder hold and whole-foot steps into a slow rotation.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -331,9 +328,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Svadbarsko; https://www.wikidata.org/wiki/Q7651588

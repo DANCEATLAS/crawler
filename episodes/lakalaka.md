@@ -1,11 +1,11 @@
 # Lakalaka — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An authoritative Tongan cultural custodian and punake, conveying warmth, deep respect for rank, and poetic accuracy.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Lakalaka, Lakalaka dances and sung speeches of Tonga, Me'elaufola (precursor form), Tongan national dance
 
 ## Episode 1 · Meet Lakalaka · 9 min
@@ -95,7 +95,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master basic stance and gentle left-right side stepping.
 NARRATION: Level: Foundation. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An authoritative Tongan cultural custodian and punake, conveying warmth, deep respect for rank, and poetic accuracy.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +118,7 @@ NARRATION: Step 1: Side step left with feet together
 NARRATION: Step 2: Side step right with feet together
 NARRATION: Footwork from the sources: Women perform small, controlled side-steps to the left and right; men perform steps, direction changes, turns, and occasional knee bends or floor movements
 NARRATION: Drill: Side step left and right to four-count vocal tempo
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -167,7 +166,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Coordinate laufola arm gestures with head nods (teki).
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An authoritative Tongan cultural custodian and punake, conveying warmth, deep respect for rank, and poetic accuracy.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +187,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Synchronized hand clap (pasi) on vocal cues
 NARRATION: Drill: Outstretched arm sweeps while maintaining steady footwork
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -238,7 +236,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute the sipa line transformation while singing in polyphony.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An authoritative Tongan cultural custodian and punake, conveying warmth, deep respect for rank, and poetic accuracy.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +258,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Rhythmic single-stick feather head nod on beat (teki)
 NARRATION: Step 2: Synchronized hand clap (pasi) on vocal cues
 NARRATION: Drill: Group row crossing drills without breaking foot rhythm
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -327,9 +324,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 88 tutorial(s) of the classical-court family studied · videos studied: 88
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (classical-court) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 2; shoulders down; sindhet; 1 2 3 4; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui
 
 Sources (7): https://en.wikipedia.org/wiki/Lakalaka; https://www.wikidata.org/wiki/Q794338; https://es.wikipedia.org/wiki/Lakalaka; https://fr.wikipedia.org/wiki/Lakalaka; https://pt.wikipedia.org/wiki/Lakalaka; https://de.wikipedia.org/wiki/Lakalaka; https://ich.unesco.org/en/RL/00072

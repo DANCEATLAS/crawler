@@ -2,7 +2,7 @@
  "slug": "coupe-decale",
  "name": "Coupe-Decale",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-15T04:27:23Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic, charismatic Ivorian dancer-choreographer with an authoritative knowledge of Nouchi slang and club culture.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Coupe-Decale",
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master basic stance and swagger.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic, charismatic Ivorian dancer-choreographer with an authoritative knowledge of Nouchi slang and club culture."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -376,8 +374,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute topical gestures and galloping footwork.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic, charismatic Ivorian dancer-choreographer with an authoritative knowledge of Nouchi slang and club culture."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -524,8 +521,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Combine complex footwork loops with live atalaku calls.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic, charismatic Ivorian dancer-choreographer with an authoritative knowledge of Nouchi slang and club culture."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -762,6 +758,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "5-6-7-8 / 1-2-3",
@@ -863,6 +860,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "65299227c0c109e6684dbd5f9751c9599bbf206e748eb09626172c2ea48c73f6",
+ "input_fingerprint": "ba34d957318ccfa7d5760902ed1ed9abfbab9a8c3b8a84e3c743f9eee7def22b",
  "hero_checked": "pass"
 }

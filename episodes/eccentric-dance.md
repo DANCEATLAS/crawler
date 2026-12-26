@@ -1,11 +1,11 @@
 # Eccentric dance — episode pack
 
-*Status: draft · built 2026-12-24 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic stage comedian and dance historian who models exaggerated physical comedy with effortless joint control.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Eccentric dance, comic eccentric dance, rubber legs, legmania
 
 ## Episode 1 · Meet Eccentric dance · 9 min
@@ -95,7 +95,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Isolate the legs to produce the signature rubbery wobble..
 NARRATION: Level: Level 1: Unlocking the Joints. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic stage comedian and dance historian who models exaggerated physical comedy with effortless joint control.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +118,7 @@ NARRATION: Step 1: Rubber legging: loosen knees and ankles to snake and wobble t
 NARRATION: Step 2: Oppositional lean: tilt the torso in the opposite direction of traveling feet
 NARRATION: Footwork from the sources: Loose-jointed footwork, rubbery leg shaking, sliding, and syncopated taps combined with snaking foot placements
 NARRATION: Drill: Side-to-side knee softening and snaking
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -166,7 +165,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Travel across the floor while maintaining disassociated upper and lower body movements..
 NARRATION: Level: Level 2: The Rubber Walk. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic stage comedian and dance historian who models exaggerated physical comedy with effortless joint control.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +187,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Rubber legging: loosen knees and ankles to snake and wobble the legs from side to side
 NARRATION: Step 2: Oppositional lean: tilt the torso in the opposite direction of traveling feet
 NARRATION: Drill: Loose-leg crossing strides
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -239,7 +237,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Integrate sudden comic kicks and hops without losing character fluidity..
 NARRATION: Level: Level 3: Legmania Explosions. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic stage comedian and dance historian who models exaggerated physical comedy with effortless joint control.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,7 +259,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Legmania kick: whip one leg into an elevated comic kick while collapsing the supporting knee
 NARRATION: Step 2: Acrobatic recovery: drop low into a loose contortion and pop back up to standing
 NARRATION: Drill: Air kick into soft-knee landing
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -329,9 +326,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 42 tutorial(s) of the stage-contemporary family studied · videos studied: 42
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (stage-contemporary) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: split your legs; lets start with arms; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; tight core; strong arms; push to the ceiling; rounded back over; up to your knees; stand all the way up
 
 Sources (2): https://en.wikipedia.org/wiki/Eccentric_dance; https://www.wikidata.org/wiki/Q19571554

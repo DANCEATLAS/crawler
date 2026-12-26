@@ -2,7 +2,7 @@
  "slug": "carimbo",
  "name": "Carimbó",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-08T22:20:57Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A local practitioner from Pará",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Carimbó",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Carimbó.",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A local practitioner from Pará"
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -372,8 +370,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Carimbó.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A local practitioner from Pará"
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -515,8 +512,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Carimbó.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A local practitioner from Pará"
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -752,6 +748,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4",
@@ -833,6 +830,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c852772551e6d9cd3a02c7dba860733dbf27d0313d66638af61723a1553e4a7b",
+ "input_fingerprint": "0d2f1b233eb3d9cf4826bf7face591144c5b0c0b74e876b9df4217af86a1a56c",
  "hero_checked": "pass"
 }

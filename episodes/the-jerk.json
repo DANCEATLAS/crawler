@@ -2,7 +2,7 @@
  "slug": "the-jerk",
  "name": "The Jerk",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:30Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-10T17:19:51Z",
  "qc_score": 9.6,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Energetic, knowledgeable dance historian.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "The Jerk",
@@ -222,8 +221,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of The Jerk.",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: Energetic, knowledgeable dance historian."
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -364,8 +362,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of The Jerk.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: Energetic, knowledgeable dance historian."
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -506,8 +503,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of The Jerk.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: Energetic, knowledgeable dance historian."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -739,6 +735,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "and-1-and-2",
@@ -794,6 +791,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "03e94285bf50fb5b271eae01e23b9b5f221c672cc69fa6d94028d5e9fff2e000",
+ "input_fingerprint": "c5b7822b9136925037fa1499582313f9444fd126529692a2b01ca6dd869cb442",
  "hero_checked": "pass"
 }

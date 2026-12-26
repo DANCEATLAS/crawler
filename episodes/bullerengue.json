@@ -2,7 +2,7 @@
  "slug": "bullerengue",
  "name": "Bullerengue",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-11T03:35:46Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A respected elder cantadora who emphasizes that the rhythm is 'caught' (coger) rather than taught.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Bullerengue",
@@ -232,8 +231,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: The Heartbeat.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A respected elder cantadora who emphasizes that the rhythm is 'caught' (coger) rather than taught."
+      "Level: 1. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -383,8 +381,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: The Grounded Step.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A respected elder cantadora who emphasizes that the rhythm is 'caught' (coger) rather than taught."
+      "Level: 2. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -532,8 +529,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: The Pollerón.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A respected elder cantadora who emphasizes that the rhythm is 'caught' (coger) rather than taught."
+      "Level: 3. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -785,6 +781,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
@@ -855,6 +852,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "6c24604a43c8392fa79b1be2bc8a030e752e5fa4e19cb4da549dda5d348192b8",
+ "input_fingerprint": "6c90d346a35a56239f0629c115e0fc8996c48f13d8ac4e1deacc5361e85d0975",
  "hero_checked": "pass"
 }

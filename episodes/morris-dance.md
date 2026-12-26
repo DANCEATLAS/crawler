@@ -1,9 +1,9 @@
 # Morris dance — episode pack
 
-*Status: complete · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A seasoned 'Squire' of a Morris side, wearing a tattered top hat and baldrick, blending historical authority with a sense of fun.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Morris dance, Morris dancing, Morrice dance, Moorish dance, Morisk dance
 
 ## Episode 1 · Meet Morris dance · 9 min
@@ -94,7 +94,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic double step.
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned 'Squire' of a Morris side, wearing a tattered top hat and baldrick, blending historical authority with a sense of fun.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Handkerchief and stick coordination.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned 'Squire' of a Morris side, wearing a tattered top hat and baldrick, blending historical authority with a sense of fun.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -245,7 +243,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Morris dance.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned 'Squire' of a Morris side, wearing a tattered top hat and baldrick, blending historical authority with a sense of fun.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -338,7 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: right-left-right-hop / 1-2-3
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
 Cues: right left right hop; feet together jump; go home; 1-2-3-hop; 1-hop 2-hop; keep moving forwards; don't lift your knees up

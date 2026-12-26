@@ -1,11 +1,11 @@
 # Sneak-Up Dance — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; notable figures; lineage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A knowledgeable Pow Wow dancer with a focus on rhythm and tradition.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Sneak-Up Dance, Sneak-Up Dance, sneak up dance
 
 ## Episode 1 · Meet Sneak-Up Dance · 9 min
@@ -87,7 +87,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the head movement for the roach crest..
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A knowledgeable Pow Wow dancer with a focus on rhythm and tradition.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,7 +110,7 @@ NARRATION: Step 1: Shake bells and perform seeking gestures during drum rolls.
 NARRATION: Step 2: Advance toward the center of the arena during Omaha beats.
 NARRATION: Footwork from the sources: Advancing steps toward the center; must stop with both feet on the ground on the final beat.
 NARRATION: Drill: Nodding to the beat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -157,7 +156,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Coordinate bell shaking with drum rolls..
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A knowledgeable Pow Wow dancer with a focus on rhythm and tradition.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -180,7 +178,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Shake bells and perform seeking gestures during drum rolls.
 NARRATION: Step 2: Advance toward the center of the arena during Omaha beats.
 NARRATION: Drill: Rhythmic bell shaking
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -227,7 +225,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute the full Sneak-Up sequence..
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A knowledgeable Pow Wow dancer with a focus on rhythm and tradition.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -250,7 +247,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stop movement completely on the last beat of the song with both feet on the ground.
 NARRATION: Step 2: Walk back to the perimeter of the arena.
 NARRATION: Drill: Advancing to the center
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -313,9 +310,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ritual-sacred) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
 
 Sources (3): https://en.wikipedia.org/wiki/Homework_(Remixes); https://www.wikidata.org/wiki/Q118902384; https://archive.org/details/ERIC_ED451021

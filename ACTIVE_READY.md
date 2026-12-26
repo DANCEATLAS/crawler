@@ -1,6 +1,6 @@
 # Active-ready — the starting line
 
-_Measured 2026-12-25 by `pipeline/readiness.py` (standard AR-2); no model calls. The goal: many thousands._
+_Measured 2026-12-26 by `pipeline/readiness.py` (standard AR-2); no model calls. The goal: many thousands._
 
 ## 246 profiles are active-ready
 
@@ -23,8 +23,8 @@ Since 30 November 2026 a studied video is read against what the dance is (`pipel
 
 Video studied so far: 1,206 lessons, 1,100 performances.
 
-Pace over the last two weeks: +44 active-ready a week.
-Pace over the last two weeks: +278 published a week.
+Pace over the last two weeks: +42 active-ready a week.
+Pace over the last two weeks: +267 published a week.
 
 ## What holds profiles back most
 

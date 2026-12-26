@@ -2,7 +2,7 @@
  "slug": "waacking",
  "name": "Waacking",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-07T16:11:11Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A sharp, charismatic street-dance historian and master waacker who insists on dramatic musical intention and historical respect.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Waacking",
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic arm roll and overhead whack on half-time counts.",
-      "Level: Level 1: Foundations. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A sharp, charismatic street-dance historian and master waacker who insists on dramatic musical intention and historical respect."
+      "Level: Level 1: Foundations. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -376,8 +374,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Connect arm rotations with rhythmic foot stepping at disco tempo (120 BPM).",
-      "Level: Level 2: Transitions & Speed. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A sharp, charismatic street-dance historian and master waacker who insists on dramatic musical intention and historical respect."
+      "Level: Level 2: Transitions & Speed. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -527,8 +524,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Express theatrical Hollywood drama through spontaneous cypher battles.",
-      "Level: Level 3: Narrative & Freestyle. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A sharp, charismatic street-dance historian and master waacker who insists on dramatic musical intention and historical respect."
+      "Level: Level 3: Narrative & Freestyle. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -800,6 +796,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "5-6-7-8",
@@ -873,6 +870,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "04f8c8884804f09651fa083b605bd83323a19d35144fa395b9319fe4f1ef4890",
+ "input_fingerprint": "9be68788f2586707ad30a035ae6a88133b7634670d3b35ecc8a2fbc432bd2f82",
  "hero_checked": "pass"
 }

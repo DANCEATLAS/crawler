@@ -1,11 +1,11 @@
 # Kumi Odori — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced master performer from the Dento Kumi Odori Hozonkai, speaking with calm authority, measured cadence, and profound respect for ancestral technique.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Kumi Odori, Kumiodori, Kumi wudui, Kumi-odori
 
 ## Episode 1 · Meet Kumi Odori · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Cultivate a grounded center and execute basic forward sliding locomotion without heel lifting..
 NARRATION: Level: Level 1: The Centered Gliding Walk. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An experienced master performer from the Dento Kumi Odori Hozonkai, speaking with calm authority, measured cadence, and profound respect for ancestral technique.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -123,7 +122,7 @@ NARRATION: Step 1: Suri-ashi (gliding walk): glide the feet across the floor smo
 NARRATION: Step 2: Me-sen (eye lead): shift the gaze deliberately toward the intended direction before the head turns
 NARRATION: Footwork from the sources: Characteristic gliding walk where feet slide seamlessly across the stage floor without bouncing or sharp lifting.
 NARRATION: Drill: Stand in balanced kamae stance with weight dropped into the thighs.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Synchronize gaze direction with head turns and upper-body orientation..
 NARRATION: Level: Level 2: Direction and the Eye Lead. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An experienced master performer from the Dento Kumi Odori Hozonkai, speaking with calm authority, measured cadence, and profound respect for ancestral technique.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +192,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Suri-ashi (gliding walk): glide the feet across the floor smoothly without lifting the heels sharply
 NARRATION: Step 2: Me-sen (eye lead): shift the gaze deliberately toward the intended direction before the head turns
 NARRATION: Drill: Fixed-point gaze drill: eyes shift to a lateral target two counts before head begins to turn.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -244,7 +242,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute a short michiyuki (travel sequence) phrase maintaining complete facial composure..
 NARRATION: Level: Level 3: Narrative Restraint and Gesture. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An experienced master performer from the Dento Kumi Odori Hozonkai, speaking with calm authority, measured cadence, and profound respect for ancestral technique.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +265,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Kubi-furi (head turn): turn the head following the line established by the eyes with restrained, slow timing
 NARRATION: Step 2: Kamae (centered stance): settle weight into a low, balanced posture with absolute upper-body stillness
 NARRATION: Drill: Sustained posture hold while breathing evenly through the diaphragm.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -333,9 +330,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 88 tutorial(s) of the classical-court family studied · videos studied: 88
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (classical-court) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 2; shoulders down; sindhet; 1 2 3 4; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui
 
 Sources (3): https://en.wikipedia.org/wiki/Kumi_Odori; https://www.wikidata.org/wiki/Q2656133; https://fr.wikipedia.org/wiki/Kumi_odori

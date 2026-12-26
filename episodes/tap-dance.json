@@ -2,7 +2,7 @@
  "slug": "tap-dance",
  "name": "Tap dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-30T23:28:55Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A rhythm tap artist grounded in jazz musicality and historical lineage",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Tap dance",
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Learn basic one-sound steps.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A rhythm tap artist grounded in jazz musicality and historical lineage"
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -378,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Combine sounds into multi-sound steps.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A rhythm tap artist grounded in jazz musicality and historical lineage"
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -530,8 +527,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute syncopated rhythms and turns.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A rhythm tap artist grounded in jazz musicality and historical lineage"
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -855,6 +851,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
@@ -953,6 +950,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "eea7d8a3bc62f846b8cb25ce014abe6cf107e87fc8e656c79a1acac85fc93786",
+ "input_fingerprint": "ba1dea65d9473a9e5157faad12ac0d12a5cf78c0d29651e07c2df84ac360e404",
  "hero_checked": "pass"
 }

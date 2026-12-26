@@ -2,7 +2,7 @@
  "slug": "turfing",
  "name": "Turfing",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-24T21:30:34Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A community-based turf dancer from Oakland",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Turfing"
@@ -218,8 +217,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Learn basic foundational steps.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A community-based turf dancer from Oakland"
+      "Level: Beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -367,8 +365,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Turfing.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A community-based turf dancer from Oakland"
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -512,8 +509,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Turfing.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A community-based turf dancer from Oakland"
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -778,6 +774,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "4 tutorial(s) of this dance studied",
   "videos_studied": 4,
   "counting": "1-2-3-4-5-6-7-8",
@@ -854,6 +851,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "683ab4453822617b04023120d8602a3ca4a049650079e04fa7d06b2155b07e58",
+ "input_fingerprint": "b3603ab0b8a015958464e64ed581b8c4af09524bf6c1e1a3f88a89ff18a934ae",
  "hero_checked": "pass"
 }

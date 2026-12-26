@@ -1,11 +1,11 @@
 # Bulgarian Folk Dance — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced Bulgarian folk dance master who breaks down complex asymmetrical meters into intuitive quick-and-slow beat patterns.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Bulgarian Folk Dance, Horo, Хоро, Bulgarian chain dance
 
 ## Episode 1 · Meet Bulgarian Folk Dance · 9 min
@@ -45,12 +45,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Bulgarian dance music is renowned for asymmetrical meters created by combinations of short (quick) and long (slow) beats.
 NARRATION: Musical accompaniment traditionally features instruments such as the *gaida* (bagpipe) and *tŭpan* (drum).
 NARRATION: Listen for the gaida, tŭpan.
-NARRATION: The pulse is Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16) at about 120 beats a minute.
+NARRATION: The pulse is Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16).
 NARRATION: Distinctive Balkan traditional folk sound driven by bagpipe melodies, deep bass drum accents, and intricate asymmetrical rhythm patterns.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2)
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Setting and costume features are tied to community events and traditional village life.
@@ -95,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic line movement and step-hop pattern of Paydushko horo.
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Bulgarian folk dance master who breaks down complex asymmetrical meters into intuitive quick-and-slow beat patterns.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,8 +111,9 @@ NARRATION: Count: 1-2-3-4. The meter is Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/
 NARRATION: Rhythm pattern: Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Paydushko step-hop: perform a series of four hop-steps moving to the right
@@ -151,7 +152,7 @@ OPTIONS: Seated or supported option: Perform handhold positions (V, W, and chest
 NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -167,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bulgarian Folk Dance.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Bulgarian folk dance master who breaks down complex asymmetrical meters into intuitive quick-and-slow beat patterns.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,8 +183,9 @@ NARRATION: Count: 1-2-3-4. The meter is Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/
 NARRATION: Rhythm pattern: Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Paydushko step-hop: perform a series of four hop-steps moving to the right
@@ -222,7 +223,7 @@ OPTIONS: Seated or supported option: Perform handhold positions (V, W, and chest
 NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Straight or curved lines and broken circles moving counterclockwise or laterally under the guidance of a leader.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -238,7 +239,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bulgarian Folk Dance.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Bulgarian folk dance master who breaks down complex asymmetrical meters into intuitive quick-and-slow beat patterns.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,8 +254,9 @@ NARRATION: Count: 1-2-3-4. The meter is Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/
 NARRATION: Rhythm pattern: Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Paydushko cross-step: step right foot across in front of left foot on the quick beat, then transfer weight onto right foot to push left on the slow beat
@@ -292,7 +293,7 @@ OPTIONS: Seated or supported option: Perform handhold positions (V, W, and chest
 NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Straight or curved lines and broken circles moving counterclockwise or laterally under the guidance of a leader.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -305,9 +306,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Bulgarian Folk Dance (Bulgaria). Meter Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16). Tempo about 120 bpm. Rhythm pattern: Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2). Instruments: gaida, tŭpan. Vocal style: Traditional folk singing, often alternating with instrumental musical sections.. Form: Sectional structure alternating vocal melodies with faster instrumental phrases.. Mood: energetic, intricate, rhythmic, lively. It should sound like this: Distinctive Balkan traditional folk sound driven by bagpipe melodies, deep bass drum accents, and intricate asymmetrical rhythm patterns. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Bulgarian Folk Dance (Bulgaria). Meter Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16). Rhythm pattern: Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2). Instruments: gaida, tŭpan. Vocal style: Traditional folk singing, often alternating with instrumental musical sections.. Form: Sectional structure alternating vocal melodies with faster instrumental phrases.. Mood: energetic, intricate, rhythmic, lively. It should sound like this: Distinctive Balkan traditional folk sound driven by bagpipe melodies, deep bass drum accents, and intricate asymmetrical rhythm patterns. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 
@@ -326,7 +327,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front; tempo progression: slow → full
 Cues: one two three four; and one two three four

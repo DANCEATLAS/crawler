@@ -2,7 +2,7 @@
  "slug": "azonto-ghana",
  "name": "Azonto",
  "pack_version": "e2",
- "built_at": "2026-12-23T18:45:01Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-23T17:14:42Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic, charismatic Ghanaian dancer who emphasizes humor, facial expression, and playfulness.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Azonto",
@@ -231,8 +230,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic foot pivot and slouched posture.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic, charismatic Ghanaian dancer who emphasizes humor, facial expression, and playfulness."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -382,8 +380,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate circular hand gestures and daily mime routines.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic, charismatic Ghanaian dancer who emphasizes humor, facial expression, and playfulness."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -535,8 +532,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute rapid transitions and battle improvisation.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic, charismatic Ghanaian dancer who emphasizes humor, facial expression, and playfulness."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -794,6 +790,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "the teacher does not use a formal counting scheme, instead u",
@@ -878,6 +875,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "dbabbabccf9c81295003d456edd2797640d8835dedb43e8b148dbbe08a2d8976",
+ "input_fingerprint": "a14cf4d3864636d27cf64f81e9d5fcf2a444e0a506c6b1398a34e26aaa1efc1e",
  "hero_checked": "pass"
 }

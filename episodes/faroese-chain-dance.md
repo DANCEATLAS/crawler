@@ -1,11 +1,11 @@
 # Faroese chain dance — episode pack
 
-*Status: draft · built 2026-12-25 · judge 8.9 · 6/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 8.9 · 6/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** Experienced Faroese chain dance leader, knowledgeable in kvæði singing and dance variations, patient and encouraging
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Faroese chain dance, Føroyskur dansur, Kædedans
 
 ## Episode 1 · Meet Faroese chain dance · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Learn basic hand hold and six-step pattern.
 NARRATION: Level: Beginner. Difficulty of the dance overall: beginner to intermediate.
-NARRATION: Your instructor: Experienced Faroese chain dance leader, knowledgeable in kvæði singing and dance variations, patient and encouraging
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +121,7 @@ NARRATION: Step 1: Left foot steps forward to the left
 NARRATION: Step 2: Right foot steps to the left, replacing left foot's position
 NARRATION: Footwork from the sources: Six-step pattern moving leftward: step left forward, right foot replaces left, repeat, then right foot steps sideways or back, left foot follows
 NARRATION: Drill: Practice right hand overlapping left hand hold
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the six-bar phrases bar out loud, then in pairs of bars · repetitions: 3
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Follow chain curves and join chorus singing.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner to intermediate.
-NARRATION: Your instructor: Experienced Faroese chain dance leader, knowledgeable in kvæði singing and dance variations, patient and encouraging
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +191,7 @@ NEEDS: tempo
 NARRATION: Step 1: Right foot steps sideways to the right or one step backward
 NARRATION: Step 2: Left foot follows right foot
 NARRATION: Drill: Practice moving with chain's inward and outward curves
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the six-bar phrases bar out loud, then in pairs of bars · repetitions: 3
@@ -241,7 +239,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Perform trokingarstev and bandadansur variants.
 NARRATION: Level: Advanced. Difficulty of the dance overall: beginner to intermediate.
-NARRATION: Your instructor: Experienced Faroese chain dance leader, knowledgeable in kvæði singing and dance variations, patient and encouraging
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +262,7 @@ NEEDS: tempo
 NARRATION: Step 1: Right foot steps sideways to the right or one step backward
 NARRATION: Step 2: Left foot follows right foot
 NARRATION: Drill: Practice stillness and backward steps during verses
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the six-bar phrases bar out loud, then in pairs of bars · repetitions: 3
@@ -330,9 +327,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the six-bar phrases bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (3): https://en.wikipedia.org/wiki/Faroese_chain_dance; https://www.wikidata.org/wiki/Q615031; https://de.wikipedia.org/wiki/Färöischer_Kettentanz

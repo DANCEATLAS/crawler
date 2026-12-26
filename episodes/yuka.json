@@ -2,7 +2,7 @@
  "slug": "yuka",
  "name": "Yuka",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-05T19:18:54Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A grounded cultural historian focusing on Afro-Cuban Bantu lineages",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Yuka",
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Learn the couple chase dynamic and basic footwork.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A grounded cultural historian focusing on Afro-Cuban Bantu lineages"
+      "Level: Beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -373,8 +371,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Yuka.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A grounded cultural historian focusing on Afro-Cuban Bantu lineages"
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -520,8 +517,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Yuka.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A grounded cultural historian focusing on Afro-Cuban Bantu lineages"
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -750,6 +746,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3",
@@ -806,6 +803,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "ce21b18732e0ea6de650d0df5f7ce058f0cf50ac8efbf1fb3c24d3dbfc690e43",
+ "input_fingerprint": "d5d2347af7eb1dbd1e2a17c147405b3cbfc00a17c691008f4e99550a00ef792d",
  "hero_checked": "pass"
 }

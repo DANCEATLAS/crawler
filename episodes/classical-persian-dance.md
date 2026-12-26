@@ -1,11 +1,11 @@
 # Classical Persian Dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.3 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.3 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; notable figures; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A poised concert dance historian and performer wearing traditional Qajar-inspired attire, emphasizing historical precision and refined stage carriage.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Classical Persian Dance, classical Persian dance
 
 ## Episode 1 · Meet Classical Persian Dance · 9 min
@@ -88,7 +88,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Establish the light, aristocratic posture of Persian concert presentation.
 NARRATION: Level: Level 1: Carriage and Poise. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A poised concert dance historian and performer wearing traditional Qajar-inspired attire, emphasizing historical precision and refined stage carriage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -159,7 +158,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute gentle, ballet-influenced weight shifts across the floor.
 NARRATION: Level: Level 2: Delicate Footwork. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A poised concert dance historian and performer wearing traditional Qajar-inspired attire, emphasizing historical precision and refined stage carriage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -228,7 +226,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Integrate musical response with stage presence.
 NARRATION: Level: Level 3: Concert Artistry. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A poised concert dance historian and performer wearing traditional Qajar-inspired attire, emphasizing historical precision and refined stage carriage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -316,7 +313,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 8
 Cues: start with three needle moves to the side; take a big step with the opposite leg; twist your wrist from up to down; bring down the upper hand; brush up the other hand from your hip; try to kick your shoulders forward and backward

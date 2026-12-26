@@ -2,7 +2,7 @@
  "slug": "bhangra-india",
  "name": "Bhangra",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-02T03:58:40Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A grounded Punjabi folk dance practitioner with deep knowledge of traditional dhol rhythms and regional heritage.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Bhangra",
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic posture and shoulder thrusts to a syncopated rhythm..",
-      "Level: Foundation. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A grounded Punjabi folk dance practitioner with deep knowledge of traditional dhol rhythms and regional heritage."
+      "Level: Foundation. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -379,8 +377,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate vigorous leg kicks and forward bends..",
-      "Level: Development. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A grounded Punjabi folk dance practitioner with deep knowledge of traditional dhol rhythms and regional heritage."
+      "Level: Development. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -531,8 +528,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute high-energy leaps and vocal refrains..",
-      "Level: Performance. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A grounded Punjabi folk dance practitioner with deep knowledge of traditional dhol rhythms and regional heritage."
+      "Level: Performance. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -834,6 +830,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4-5-6-7-8",
@@ -892,6 +889,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "19112a476a17739b221b6f036bec4fa1e2566e67cd3fa39c79ad009e49ad8468",
+ "input_fingerprint": "24b2c072e9911797b133e2bea4ff5f311469a3611c51e61d9b2448fcbbf13db8",
  "hero_checked": "pass"
 }

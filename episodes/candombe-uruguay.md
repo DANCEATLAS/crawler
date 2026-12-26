@@ -1,9 +1,11 @@
 # Candombe — episode pack
 
-*Status: complete · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+
+**Gaps** (handed to the research queue): tempo (bpm)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A veteran comparsa directress from Montevideo with decades of experience marching Isla de Flores, teaching with warmth, rhythmic rigor, and deep cultural grounding.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Candombe, Candombe uruguayo, Llamadas, Toque de tamboriles
 
 ## Episode 1 · Meet Candombe · 9 min
@@ -44,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music is provided by a drum corps known as a cuerda, comprising three sizes of tamboriles: the high-pitched chico, which maintains an unwavering ostinato rhythmic pendulum; the medium repique, which delivers syncopated improvisations; and the deep piano, which establishes the foundational bass line.
 NARRATION: Drummers suspend the drums with a shoulder strap (talí) and strike the animal-skin heads with one bare hand and one wooden stick.
 NARRATION: Listen for the Tambor chico, Tambor repique, Tambor piano, Wood sticks (palitos).
-NARRATION: The pulse is 2/2 or 4/4 at about 110 beats a minute.
+NARRATION: The pulse is 2/2 or 4/4.
 NARRATION: A dense, thundering wall of wooden drum resonance marked by the dry ticking of sticks hitting drum flanks, the sharp, relentless slap-strike of chico drums, rapid syncopated improvisations from the repique, and heavy, deep melodic bass pulsations from the piano tamboriles.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Ansina and Cuareim field recordings — Lauro Ayestarán; Candombe compositions — Eduardo Mateo; Candombe beat arrangements — Jaime Roos
 ON SCREEN: Waveform or rhythm-pattern graphic: A 3-2 clave rhythm tapped on the drum wood (hacer madera) overlaying an unrelenting chico ostinato (eighth rest followed by three eighth notes).
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performances occur directly in the streets of Montevideo, notably on Isla de Flores during carnival, as well as in stage venues like the Teatro de Verano.
@@ -94,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the processional walking step aligned with the chico drum cadence..
 NARRATION: Level: Foundations. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A veteran comparsa directress from Montevideo with decades of experience marching Isla de Flores, teaching with warmth, rhythmic rigor, and deep cultural grounding.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -110,15 +112,16 @@ NARRATION: Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The 
 NARRATION: Rhythm pattern: A 3-2 clave rhythm tapped on the drum wood (hacer madera) overlaying an unrelenting chico ostinato (eighth rest followed by three eighth notes)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Marching stride: step forward in continuous progression on downbeats, keeping knees bent and center of gravity low.
 NARRATION: Step 2: Candombe hip sway: shift weight between feet while generating rhythmic lateral and circular undulations through the pelvis.
 NARRATION: Footwork from the sources: Traveling rhythmic strides coordinated with drum beats, incorporating light forward steps, pivots, and knee flexions on counts 1 and 2.
 NARRATION: Drill: Practice a low-center-of-gravity march to a steady 2/2 pulse.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
@@ -151,7 +154,7 @@ OPTIONS: Seated or supported option: Perform the rhythmic upper-body sway, wood-
 NARRATION: Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -167,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Embody the specific physicalities of the traditional comparsa figures..
 NARRATION: Level: Character Movement. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A veteran comparsa directress from Montevideo with decades of experience marching Isla de Flores, teaching with warmth, rhythmic rigor, and deep cultural grounding.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,13 +185,14 @@ NARRATION: Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The 
 NARRATION: Rhythm pattern: A 3-2 clave rhythm tapped on the drum wood (hacer madera) overlaying an unrelenting chico ostinato (eighth rest followed by three eighth notes)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Escobero broom sweep: balance on one foot while twirling or sweeping a small broom around the torso and legs in sync with the repique drum.
 NARRATION: Drill: Execute the Mama Vieja skirt-holding posture and fan coordinate drill.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
@@ -223,7 +226,7 @@ OPTIONS: Seated or supported option: Perform the rhythmic upper-body sway, wood-
 NARRATION: Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Advancing street parade through city avenues, arrayed in rows flanked by onlookers and dancers.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -239,7 +242,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Navigate continuous traveling movement within a dense marching comparsa..
 NARRATION: Level: Ensemble Flow. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A veteran comparsa directress from Montevideo with decades of experience marching Isla de Flores, teaching with warmth, rhythmic rigor, and deep cultural grounding.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,14 +257,15 @@ NARRATION: Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The 
 NARRATION: Rhythm pattern: A 3-2 clave rhythm tapped on the drum wood (hacer madera) overlaying an unrelenting chico ostinato (eighth rest followed by three eighth notes)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Mama Vieja parade step: take dignified, rhythmic rocking strides while holding out full skirts and fanning the face.
 NARRATION: Step 2: Escobero broom sweep: balance on one foot while twirling or sweeping a small broom around the torso and legs in sync with the repique drum.
 NARRATION: Drill: March in rank and file maintaining spacing during sudden tempo shifts.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
@@ -295,7 +298,7 @@ OPTIONS: Seated or supported option: Perform the rhythmic upper-body sway, wood-
 NARRATION: Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Advancing street parade through city avenues, arrayed in rows flanked by onlookers and dancers.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -308,9 +311,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Candombe (Uruguay). Meter 2/2 or 4/4. Tempo about 110 bpm. Rhythm pattern: A 3-2 clave rhythm tapped on the drum wood (hacer madera) overlaying an unrelenting chico ostinato (eighth rest followed by three eighth notes).. Instruments: Tambor chico, Tambor repique, Tambor piano, Wood sticks (palitos). Vocal style: Processional singing, choral chants, or unison responsorial refrains in Spanish or Afro-descendant choruses.. Form: Continuous polyrhythmic drum ostinato layered with improvised repique flourishes and traveling responsorial calls.. Mood: resonant, driving, celebratory, ancestral, percussive. It should sound like this: A dense, thundering wall of wooden drum resonance marked by the dry ticking of sticks hitting drum flanks, the sharp, relentless slap-strike of chico drums, rapid syncopated improvisations from the repique, and heavy, deep melodic bass pulsations from the piano tamboriles. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Candombe (Uruguay). Meter 2/2 or 4/4. Rhythm pattern: A 3-2 clave rhythm tapped on the drum wood (hacer madera) overlaying an unrelenting chico ostinato (eighth rest followed by three eighth notes).. Instruments: Tambor chico, Tambor repique, Tambor piano, Wood sticks (palitos). Vocal style: Processional singing, choral chants, or unison responsorial refrains in Spanish or Afro-descendant choruses.. Form: Continuous polyrhythmic drum ostinato layered with improvised repique flourishes and traveling responsorial calls.. Mood: resonant, driving, celebratory, ancestral, percussive. It should sound like this: A dense, thundering wall of wooden drum resonance marked by the dry ticking of sticks hitting drum flanks, the sharp, relentless slap-strike of chico drums, rapid syncopated improvisations from the repique, and heavy, deep melodic bass pulsations from the piano tamboriles. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 77 bpm); lesson_full (chapters: dance it to the music, 240 s, 110 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Ansina and Cuareim field recordings — Lauro Ayestarán; Candombe compositions — Eduardo Mateo; Candombe beat arrangements — Jaime Roos; Mateo solo bien se lame — Eduardo Mateo (1972)
 
@@ -331,9 +334,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 88 tutorial(s) of the african-diaspora family studied · videos studied: 88
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (african-diaspora) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the 2/2 or 4/4 bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; bend your knees; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; flexin de rodillas; movimiento de cadera; lado lado
 
 Sources (7): https://en.wikipedia.org/wiki/Candombe; https://www.wikidata.org/wiki/Q1033073; https://es.wikipedia.org/wiki/Candombe; https://fr.wikipedia.org/wiki/Candombe; https://pt.wikipedia.org/wiki/Candombe; https://de.wikipedia.org/wiki/Candombe; https://ich.unesco.org/en/RL/00182

@@ -1,11 +1,11 @@
 # Bandari dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A charismatic local musician or dancer from Bushehr who emphasizes the 'feeling' of the sea.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Bandari dance, Bandari, Raghs-e Bandari, Chamak, Chamaki
 
 ## Episode 1 · Meet Bandari dance · 9 min
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The primary melodic instrument is the ney-anban (goat-skin bagpipe).
 NARRATION: Percussion is central, featuring the tombak (walnut wood drum), daf (frame drum with jingles), and darbuka (clay or fish-skin drum).
 NARRATION: Listen for the Ney Anban, Tombak, Daf, Darbuka.
-NARRATION: The pulse is 6/8 at about 115 beats a minute.
+NARRATION: The pulse is 6/8.
 NARRATION: A driving 6/8 percussion bed supports the continuous, reedy drone and trilling melodies of the ney-anban bagpipe.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Jooni Joonom — Leila Forouhar; Dokhtar Bandari — Shahrum Kashani
 ON SCREEN: Waveform or rhythm-pattern graphic: DUM-tak-tak-DUM-tak-
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Traditionally performed at weddings and community celebrations in the coastal regions.
@@ -97,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the 6/8 pulse.
 NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A charismatic local musician or dancer from Bushehr who emphasizes the 'feeling' of the sea.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,8 +113,9 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 6/8.
 NARRATION: Rhythm pattern: DUM-tak-tak-DUM-tak-.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 80 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain a grounded, slightly knees-bent posture.
@@ -155,7 +156,7 @@ OPTIONS: Seated or supported option: Perform the shoulder shimmies and rhythmic 
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 115 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -171,7 +172,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Isolate the shoulders.
 NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A charismatic local musician or dancer from Bushehr who emphasizes the 'feeling' of the sea.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,8 +187,9 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 6/8.
 NARRATION: Rhythm pattern: DUM-tak-tak-DUM-tak-.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 80 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Add rhythmic hand clapping on the 'and' beats of the 6/8 meter.
@@ -228,7 +229,7 @@ OPTIONS: Seated or supported option: Perform the shoulder shimmies and rhythmic 
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Usually a circular formation where dancers face inward, or an informal crowd at a celebration.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 115 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -244,7 +245,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Full Bandari flow.
 NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A charismatic local musician or dancer from Bushehr who emphasizes the 'feeling' of the sea.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -260,8 +260,9 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 6/8.
 NARRATION: Rhythm pattern: DUM-tak-tak-DUM-tak-.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 80 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate a rhythmic sway of the hips that follows the percussion.
@@ -302,7 +303,7 @@ OPTIONS: Seated or supported option: Perform the shoulder shimmies and rhythmic 
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Usually a circular formation where dancers face inward, or an informal crowd at a celebration.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 115 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -315,9 +316,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Bandari dance (Iran). Meter 6/8. Tempo about 115 bpm. Rhythm pattern: DUM-tak-tak-DUM-tak-. Instruments: Ney Anban, Tombak, Daf, Darbuka, Kasure. Vocal style: High-energy, often call-and-response, sung in Southern Iranian dialects like Achomi or Luri.. Form: Strophic with repetitive rhythmic hooks and instrumental bagpipe solos.. Mood: energetic, festive, maritime, rhythmic. It should sound like this: A driving 6/8 percussion bed supports the continuous, reedy drone and trilling melodies of the ney-anban bagpipe. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Bandari dance (Iran). Meter 6/8. Rhythm pattern: DUM-tak-tak-DUM-tak-. Instruments: Ney Anban, Tombak, Daf, Darbuka, Kasure. Vocal style: High-energy, often call-and-response, sung in Southern Iranian dialects like Achomi or Luri.. Form: Strophic with repetitive rhythmic hooks and instrumental bagpipe solos.. Mood: energetic, festive, maritime, rhythmic. It should sound like this: A driving 6/8 percussion bed supports the continuous, reedy drone and trilling melodies of the ney-anban bagpipe. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 80 bpm); lesson_full (chapters: dance it to the music, 240 s, 115 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Jooni Joonom — Leila Forouhar; Dokhtar Bandari — Shahrum Kashani
 
@@ -338,7 +339,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
 Cues: tambourine hands down up side; cross and hip drop cross and shoulder roll; show me your ring and side steps; tambourine side steps and turn

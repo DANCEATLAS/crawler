@@ -2,7 +2,7 @@
  "slug": "randai-minangkabau",
  "name": "Randai",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-19T16:43:27Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A respected 'pendekar' (silat master) who emphasizes that every dance move is a hidden strike or block.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Randai",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the Trouser Slap.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A respected 'pendekar' (silat master) who emphasizes that every dance move is a hidden strike or block."
+      "Level: 1. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -385,8 +383,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: The Galombang Walk.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A respected 'pendekar' (silat master) who emphasizes that every dance move is a hidden strike or block."
+      "Level: 2. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -537,8 +534,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Narrative Transition.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A respected 'pendekar' (silat master) who emphasizes that every dance move is a hidden strike or block."
+      "Level: 3. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -851,6 +847,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "1-2-3",
@@ -950,6 +947,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "0747762b31258762c57b99c0197cb3a9e045d25475458d3bb8e406ed1aa559cf",
+ "input_fingerprint": "7870cd89def40bed6cbf09ed23ebec65f648452921fc06d904d674602f5c63eb",
  "hero_checked": "pass"
 }

@@ -1,11 +1,11 @@
 # Iranian dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-25 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Iranian dance, dance in Iran, dance of Iran, dances in Iran, Persian dance
 
 ## Episode 1 · Meet Iranian dance · 8 min
@@ -113,9 +113,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1206 tutorials across the atlas studied · videos studied: 1206
-Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; one two three four; bend your knees; 1 2 3; let's go; un dos tres; one two three; cross
+None: the teaching of this dance is withheld.
 
 Sources (5): https://en.wikipedia.org/wiki/Iranian_dance; https://www.wikidata.org/wiki/Q2351372; https://es.wikipedia.org/wiki/Danza_persa; https://fr.wikipedia.org/wiki/Danses_d'Iran; https://pt.wikipedia.org/wiki/Dança_persa

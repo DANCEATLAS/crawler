@@ -1,11 +1,11 @@
 # Ballu tundu — episode pack
 
-*Status: withheld-chapters · built 2026-12-23 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Ballu tundu, ballu sardu
 
 ## Episode 1 · Meet Ballu tundu · 8 min
@@ -112,9 +112,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3 / right-left-right-left
-Demonstration: views used by most teachers: front, back, side; tempo progression: full
-Cues: rigidit del tronco; sa seria; s'allegrada
+None: the teaching of this dance is withheld.
 
 Sources (3): https://en.wikipedia.org/wiki/Ballu_tundu; https://www.wikidata.org/wiki/Q2881396; https://it.wikipedia.org/wiki/Ballo_sardo

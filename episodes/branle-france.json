@@ -2,7 +2,7 @@
  "slug": "branle-france",
  "name": "Branle",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-16T20:34:21Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A meticulous 16th-century dancing master, emphasizing both the 'modesty' of the gaze and the precision of the 'largy' step.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Branle",
@@ -128,7 +127,7 @@
      "Originally performed to the dancers' own singing, the branle was later accompanied by flutes and the 'tambourin' (drum).",
      "Renaissance composers published numerous arrangements for four or five instruments.",
      "Listen for the Flute, Tambourin, Lute, Violin.",
-     "The pulse is 2/4, 4/4, or 6/4 at about 110 beats a minute.",
+     "The pulse is 2/4, 4/4, or 6/4.",
      "A rhythmic, often modal melody supported by a steady drum beat. The music features clear cadences every two or four bars to signal the change in step direction."
     ],
     "on_screen": [
@@ -136,7 +135,10 @@
      "Listen later: Suite Française — Francis Poulenc; Agon — Igor Stravinsky; Terpsichore — Michael Praetorius (2002)",
      "Waveform or rhythm-pattern graphic: Strong downbeat with repetitive phrases matching the 4-count or 2-count step units."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -231,8 +233,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the Branle Double.",
-      "Level: The Foundation. Difficulty of the dance overall: beginner.",
-      "Your instructor: A meticulous 16th-century dancing master, emphasizing both the 'modesty' of the gaze and the precision of the 'largy' step."
+      "Level: The Foundation. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -264,9 +265,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -279,7 +283,7 @@
       "Drill: Side-step left-close-left-join (4 counts)"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -346,7 +350,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -379,8 +383,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Add the Burgundian Hop.",
-      "Level: The Regional Twist. Difficulty of the dance overall: beginner.",
-      "Your instructor: A meticulous 16th-century dancing master, emphasizing both the 'modesty' of the gaze and the precision of the 'largy' step."
+      "Level: The Regional Twist. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -412,9 +415,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -426,7 +432,7 @@
       "Drill: Replacing the 'join' with a 'pied en l'air' (foot in the air)"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -494,7 +500,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -527,8 +533,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Perform the Washerwoman's Clap.",
-      "Level: The Mime. Difficulty of the dance overall: beginner.",
-      "Your instructor: A meticulous 16th-century dancing master, emphasizing both the 'modesty' of the gaze and the precision of the 'largy' step."
+      "Level: The Mime. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -560,9 +565,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -574,7 +582,7 @@
       "Drill: Rhythmic clapping on counts 3 and 4"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -642,7 +650,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -668,7 +676,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "2/4, 4/4, or 6/4",
   "rhythm_pattern": "Strong downbeat with repetitive phrases matching the 4-count or 2-count step units.",
   "instruments": [
@@ -692,7 +700,7 @@
    "Agon — Igor Stravinsky",
    "Terpsichore — Michael Praetorius (2002)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Branle (France). Meter 2/4, 4/4, or 6/4. Tempo about 110 bpm. Rhythm pattern: Strong downbeat with repetitive phrases matching the 4-count or 2-count step units.. Instruments: Flute, Tambourin, Lute, Violin, Harpsichord. Vocal style: Originally sung by dancers in a call-and-response or choral fashion.. Form: Sectional suites (branles coupés) often ending in a gavotte.. Mood: stately, rhythmic, communal, playful. It should sound like this: A rhythmic, often modal melody supported by a steady drum beat. The music features clear cadences every two or four bars to signal the change in step direction. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Branle (France). Meter 2/4, 4/4, or 6/4. Rhythm pattern: Strong downbeat with repetitive phrases matching the 4-count or 2-count step units.. Instruments: Flute, Tambourin, Lute, Violin, Harpsichord. Vocal style: Originally sung by dancers in a call-and-response or choral fashion.. Form: Sectional suites (branles coupés) often ending in a gavotte.. Mood: stately, rhythmic, communal, playful. It should sound like this: A rhythmic, often modal melody supported by a steady drum beat. The music features clear cadences every two or four bars to signal the change in step direction. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -708,13 +716,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -785,43 +793,15 @@
   ]
  },
  "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -839,6 +819,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "fdb7106857133ffa5637e7a34f6c888665179db0e735f2313af0007cd12e57a6",
+ "input_fingerprint": "52df4400dfbf0e0758922d6e198a87d91a8a9287ba122c32a5b11076c2a8cac9",
  "hero_checked": "pass"
 }

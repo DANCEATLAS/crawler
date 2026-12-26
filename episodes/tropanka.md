@@ -1,11 +1,11 @@
 # Tropanka — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.35 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.35 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An encouraging and precise folk dance instructor emphasizing weight, rhythm, and earthy styling.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Tropanka
 
 ## Episode 1 · Meet Tropanka · 9 min
@@ -88,7 +88,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Establish line formation and grounded earthy posture.
 NARRATION: Level: Level 1: Stances and Hand Hold. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An encouraging and precise folk dance instructor emphasizing weight, rhythm, and earthy styling.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -159,7 +158,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Master foot stamps in 2/4 meter.
 NARRATION: Level: Level 2: Foot Stamps and Rhythm. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An encouraging and precise folk dance instructor emphasizing weight, rhythm, and earthy styling.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -231,7 +229,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Combine arm pumping with rhythmic stamping.
 NARRATION: Level: Level 3: Arm Pumping and Full Integration. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An encouraging and precise folk dance instructor emphasizing weight, rhythm, and earthy styling.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -320,7 +317,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-cia 1-cia 1-cia-cia / shuffle step
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
 Cues: un-cia un-cia un-cia-cia; shuffle step

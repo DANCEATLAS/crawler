@@ -1,11 +1,11 @@
 # Regency dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic historical dance specialist who brings period dance manuals to life with bounce and historical precision.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Regency dance
 
 ## Episode 1 · Meet Regency dance · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the bouncy elevated footwork and simple progressional steps..
 NARRATION: Level: Level 1: The Longways Step. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic historical dance specialist who brings period dance manuals to life with bounce and historical precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute stationary setting steps and interlacing heys..
 NARRATION: Level: Level 2: Figures and Setting. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic historical dance specialist who brings period dance manuals to life with bounce and historical precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -242,7 +240,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Perform the original elevated 3/4 waltz and 2/4 leap-glide-close sauteuse..
 NARRATION: Level: Level 3: The Regency Waltz & Sauteuse. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic historical dance specialist who brings period dance manuals to life with bounce and historical precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -332,7 +329,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-ready-go / 5-6-7-8
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
 Cues: shoulders back stomach is tucked in; chass chass chass; jet assembl; 4 steps left; 4 steps back to center; 4 steps right; 4 circle; 4 steps forward; 4 steps backward

@@ -2,7 +2,7 @@
  "slug": "dangdut",
  "name": "dangdut",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-03T18:12:46Z",
  "qc_score": 8.1,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An ethnomusicologist specializing in Southeast Asian popular music.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "dangdut"
@@ -218,8 +217,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of dangdut.",
-      "Level: beginner. ",
-      "Your instructor: An ethnomusicologist specializing in Southeast Asian popular music."
+      "Level: beginner. "
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -361,8 +359,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of dangdut.",
-      "Level: intermediate. ",
-      "Your instructor: An ethnomusicologist specializing in Southeast Asian popular music."
+      "Level: intermediate. "
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -504,8 +501,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of dangdut.",
-      "Level: advanced. ",
-      "Your instructor: An ethnomusicologist specializing in Southeast Asian popular music."
+      "Level: advanced. "
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -812,6 +808,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "7-8 and 1-and-2 and 3-and-4 5-6-7-8",
@@ -869,6 +866,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "833c78b0100e5b5d69538d33563759e30bce29f1630bde3da3755f9e783cf4fd",
+ "input_fingerprint": "d49c50d4ff109f2affe422f55646992b7e8e5ace80355a5fd32033c853808bdc",
  "hero_checked": "pass"
 }

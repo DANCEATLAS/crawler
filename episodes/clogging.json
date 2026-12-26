@@ -2,7 +2,7 @@
  "slug": "clogging",
  "name": "Clogging",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-19T19:53:54Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An Appalachian folk dance tradition bearer",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Clogging",
@@ -229,8 +228,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Keep the downbeat with basic heel and toe strikes.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An Appalachian folk dance tradition bearer"
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -377,8 +375,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Clogging.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An Appalachian folk dance tradition bearer"
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -525,8 +522,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Clogging.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An Appalachian folk dance tradition bearer"
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -802,6 +798,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "5-6-7-8",
@@ -851,6 +848,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9ecd22882181f39e035736b93d767f86c88ef0efed1e01d88e018861ee254b56",
+ "input_fingerprint": "2689f217cdb8832ac361daf9ffd6bcc924382ac60c50bcd5d682ad578fef4626",
  "hero_checked": "pass"
 }

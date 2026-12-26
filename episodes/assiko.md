@@ -1,11 +1,11 @@
 # Assiko — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A charismatic Bassa elder or professional dancer who emphasizes the connection to the ground and the joy of the rhythm.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Assiko, Aṣíkò, Ashiko, Assico, Asiko
 
 ## Episode 1 · Meet Assiko · 9 min
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The primary instrumentation consists of an acoustic guitar and a singer.
 NARRATION: The defining rhythmic element is an empty bottle struck with metal knives and forks.
 NARRATION: Listen for the Acoustic guitar, Empty glass bottle, Metal knives and forks, Double bass.
-NARRATION: The pulse is 4/4 at about 120 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A bright, acoustic guitar melody layered over a constant, sharp metallic clicking produced by knives hitting a bottle. The sound is driving and high-energy, often accompanied by soulful vocals.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Assiko Aladin — Jean Bikoko Aladin
 ON SCREEN: Waveform or rhythm-pattern graphic: Pulsating metallic strikes on glass
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dancers wear a simple T-shirt and a full skirt with a pronounced, billowing waistline designed to emphasize hip movement.
@@ -98,7 +99,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic hip rotation.
 NARRATION: Level: The Pulse. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A charismatic Bassa elder or professional dancer who emphasizes the connection to the ground and the joy of the rhythm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,8 +114,9 @@ NARRATION: Count: the teacher does not use a standard counting scheme, but emp. 
 NARRATION: Rhythm pattern: Pulsating metallic strikes on glass.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Small close walks (shuffling steps)
@@ -155,7 +156,7 @@ OPTIONS: Seated or supported option: Perform the hip rotations and arm balancing
 NARRATION: Count-in: the teacher does not use a standard counting scheme, but emp.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -171,7 +172,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the small shuffling steps.
 NARRATION: Level: The Glide. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A charismatic Bassa elder or professional dancer who emphasizes the connection to the ground and the joy of the rhythm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,8 +187,9 @@ NARRATION: Count: the teacher does not use a standard counting scheme, but emp. 
 NARRATION: Rhythm pattern: Pulsating metallic strikes on glass.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Bottle balancing (advanced)
@@ -227,7 +228,7 @@ OPTIONS: Seated or supported option: Perform the hip rotations and arm balancing
 NARRATION: Count-in: the teacher does not use a standard counting scheme, but emp.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers move across the stage or floor, often changing levels from standing to crouching
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -243,7 +244,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Dance while changing heights.
 NARRATION: Level: The Level Shift. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A charismatic Bassa elder or professional dancer who emphasizes the connection to the ground and the joy of the rhythm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,8 +259,9 @@ NARRATION: Count: the teacher does not use a standard counting scheme, but emp. 
 NARRATION: Rhythm pattern: Pulsating metallic strikes on glass.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Level change to crouch while moving
@@ -300,7 +301,7 @@ OPTIONS: Seated or supported option: Perform the hip rotations and arm balancing
 NARRATION: Count-in: the teacher does not use a standard counting scheme, but emp.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers move across the stage or floor, often changing levels from standing to crouching
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -313,9 +314,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Assiko (Cameroon). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Pulsating metallic strikes on glass. Instruments: Acoustic guitar, Empty glass bottle, Metal knives and forks, Double bass, Drums, Brass. Vocal style: Lead singer often in Bassa language. Form: Guitar-driven cycles with percussive bottle accompaniment. Mood: Pulsating, Festive, Metallic, Rhythmic, Exhilarating. It should sound like this: A bright, acoustic guitar melody layered over a constant, sharp metallic clicking produced by knives hitting a bottle. The sound is driving and high-energy, often accompanied by soulful vocals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Assiko (Cameroon). Meter 4/4. Rhythm pattern: Pulsating metallic strikes on glass. Instruments: Acoustic guitar, Empty glass bottle, Metal knives and forks, Double bass, Drums, Brass. Vocal style: Lead singer often in Bassa language. Form: Guitar-driven cycles with percussive bottle accompaniment. Mood: Pulsating, Festive, Metallic, Rhythmic, Exhilarating. It should sound like this: A bright, acoustic guitar melody layered over a constant, sharp metallic clicking produced by knives hitting a bottle. The sound is driving and high-energy, often accompanied by soulful vocals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Assiko Aladin — Jean Bikoko Aladin
 
@@ -336,7 +337,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: the teacher does not use a standard counting scheme, but emp
 Demonstration: views used by most teachers: front
 Cues: one-mentoumbo

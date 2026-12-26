@@ -2,7 +2,7 @@
  "slug": "pointe-technique",
  "name": "Pointe technique",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-10T00:50:43Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An expert ballet master and dance medicine specialist who combines anatomical rigor with precise classical technique.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Pointe technique",
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Build ankle, leg, and core strength at the barre..",
-      "Level: Pre-Pointe Foundation. Difficulty of the dance overall: advanced.",
-      "Your instructor: An expert ballet master and dance medicine specialist who combines anatomical rigor with precise classical technique."
+      "Level: Pre-Pointe Foundation. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -376,8 +374,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Master proper weight placement on full pointe at the barre..",
-      "Level: Introductory Pointe Work. Difficulty of the dance overall: advanced.",
-      "Your instructor: An expert ballet master and dance medicine specialist who combines anatomical rigor with precise classical technique."
+      "Level: Introductory Pointe Work. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -527,8 +524,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute single-leg balances and dynamic transitions away from the barre..",
-      "Level: Center Precision. Difficulty of the dance overall: advanced.",
-      "Your instructor: An expert ballet master and dance medicine specialist who combines anatomical rigor with precise classical technique."
+      "Level: Center Precision. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -800,6 +796,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "1-2-3-4 / 5-6-7-8",
@@ -896,6 +893,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c0b49a7c6ede57202c333341005b8c7e783d0920b6dec149037ed46d0495537c",
+ "input_fingerprint": "ea12ddc776dd7b62cdc93cbb71f371e86b57c5745a6e261112e28079900fd394",
  "hero_checked": "pass"
 }

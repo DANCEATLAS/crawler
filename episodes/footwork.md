@@ -1,11 +1,11 @@
 # Footwork — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic Chicago-trained footwork dancer and practitioner with deep roots in the community.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Footwork, juke, Chicago juke
 
 ## Episode 1 · Meet Footwork · 9 min
@@ -94,7 +94,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Understand the 160 BPM tempo and basic foot coordination.
 NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An energetic Chicago-trained footwork dancer and practitioner with deep roots in the community.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -160,7 +159,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Incorporate fast foot movements.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An energetic Chicago-trained footwork dancer and practitioner with deep roots in the community.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -226,7 +224,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute high-speed chaotic footwork in a battle context.
 NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An energetic Chicago-trained footwork dancer and practitioner with deep roots in the community.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -312,9 +309,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: count the Syncopated / Ternary feel bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front; tempo progression: full
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (8): https://en.wikipedia.org/wiki/Footwork_(genre); https://www.wikidata.org/wiki/Q5466607; https://es.wikipedia.org/wiki/Footwork_(música); https://fr.wikipedia.org/wiki/Footwork_(musique); https://pt.wikipedia.org/wiki/Footwork_(gênero); https://archive.org/details/smash-hits-1980-10-16; https://archive.org/details/noevalleyvoice01unse_10; https://archive.org/details/NPTG19500301

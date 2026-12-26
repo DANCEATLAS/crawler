@@ -2,7 +2,7 @@
  "slug": "tamborito-panama",
  "name": "Tamborito",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-18T16:34:10Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic Panamanian folkloric dancer who emphasizes cultural respect, crisp rhythmic timing, and graceful partner interaction.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Tamborito",
@@ -234,8 +233,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master handclapping rhythm and initial entrance curtseys/kneels.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Panamanian folkloric dancer who emphasizes cultural respect, crisp rhythmic timing, and graceful partner interaction."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -385,8 +383,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Coordinate shuffling steps with traditional arm/skirt styling.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Panamanian folkloric dancer who emphasizes cultural respect, crisp rhythmic timing, and graceful partner interaction."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -535,8 +532,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Full circle performance responding directly to live drum signals.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Panamanian folkloric dancer who emphasizes cultural respect, crisp rhythmic timing, and graceful partner interaction."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -770,6 +766,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4",
@@ -839,6 +836,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "56a4b1b05be618515754b5e916a2598ac909eabc5adbf7fad6b8d3bf6a7eb0bf",
+ "input_fingerprint": "ac9d34308e9f353e191c73ccf09a7f0754b07306605d245c8c48bfcffd331c54",
  "hero_checked": "pass"
 }

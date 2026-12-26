@@ -1,11 +1,11 @@
 # Kolomyika — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.65 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.65 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic, encouraging ethnographer and former stage dancer who combines deep historical knowledge with infectious physical enthusiasm.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Kolomyika, Kolomyjka, Kolomeyka, Kolomeike, Kalamajka
 
 ## Episode 1 · Meet Kolomyika · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic 2/4 circular travelling step..
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic, encouraging ethnographer and former stage dancer who combines deep historical knowledge with infectious physical enthusiasm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +120,7 @@ NARRATION: Step 1: Form an open or closed circle with dancers holding hands or s
 NARRATION: Step 2: Step rhythmically in 2/4 time along the perimeter of the circle.
 NARRATION: Footwork from the sources: Fast travelling footwork in a circle, stepping into center solo displays with rapid stamps, kicks, and turns.
 NARRATION: Drill: Practice stepping side-to-side in 2/4 time to violin tempo.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Learn center entry timing and vocal verse integration..
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic, encouraging ethnographer and former stage dancer who combines deep historical knowledge with infectious physical enthusiasm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +190,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Form an open or closed circle with dancers holding hands or shoulders.
 NARRATION: Step 2: Step rhythmically in 2/4 time along the perimeter of the circle.
 NARRATION: Drill: Practice stepping into the center ring on melodic cues.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -243,7 +241,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute diaspora-style center solo tricks and turns..
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic, encouraging ethnographer and former stage dancer who combines deep historical knowledge with infectious physical enthusiasm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +263,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Accelerate step tempo as the instrumental music builds speed.
 NARRATION: Step 2: Enter the center of the ring individually or in pairs to perform solo steps, spins, or high kicks.
 NARRATION: Drill: Perform rapid high kicks while maintaining posture.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -335,9 +332,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (6): https://en.wikipedia.org/wiki/Kolomyika; https://www.wikidata.org/wiki/Q2069651; https://es.wikipedia.org/wiki/Kolomeika; https://fr.wikipedia.org/wiki/Kolomyika; https://pt.wikipedia.org/wiki/Kolomyika; https://archive.org/details/micro_IA41152724_0036

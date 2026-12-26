@@ -2,7 +2,7 @@
  "slug": "bossa-nova",
  "name": "Bossa Nova",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-08T00:07:00Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A cool, understated Carioca musician who speaks in a calm, rhythmic tone.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Bossa Nova",
@@ -128,7 +127,7 @@
      "The primary instrument is the nylon-string classical guitar, played fingerstyle to mimic a samba percussion section.",
      "The thumb plays the bass (surdo) on beats 1 and 2, while other fingers pluck chords (tamborim) in syncopated patterns.",
      "Listen for the Nylon-string classical guitar, Piano, Drums (with brushes), Cabasa.",
-     "The pulse is 2/4 at about 60 beats a minute.",
+     "The pulse is 2/4.",
      "A minimalist, transparent sound dominated by a syncopated nylon-string guitar and whispered vocals, underpinned by a steady, soft percussion groove."
     ],
     "on_screen": [
@@ -136,7 +135,10 @@
      "Listen later: Chega de Saudade — João Gilberto; Garota de Ipanema — Stan Getz and João Gilberto; Canção do Amor Demais — Elizeth Cardoso (1958)",
      "Waveform or rhythm-pattern graphic: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -231,8 +233,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the soft-knee bounce.",
-      "Level: The Pulse. Difficulty of the dance overall: beginner.",
-      "Your instructor: A cool, understated Carioca musician who speaks in a calm, rhythmic tone."
+      "Level: The Pulse. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -264,9 +265,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 42 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -347,7 +351,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 60 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -380,8 +384,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute the 8-beat basic step.",
-      "Level: The Walk. Difficulty of the dance overall: beginner.",
-      "Your instructor: A cool, understated Carioca musician who speaks in a calm, rhythmic tone."
+      "Level: The Walk. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -413,9 +416,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 42 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -495,7 +501,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 60 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -528,8 +534,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Incorporate signature arm gestures.",
-      "Level: The Flair. Difficulty of the dance overall: beginner.",
-      "Your instructor: A cool, understated Carioca musician who speaks in a calm, rhythmic tone."
+      "Level: The Flair. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -561,9 +566,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 42 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -644,7 +652,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 60 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -670,7 +678,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 60,
+  "tempo_bpm": null,
   "meter": "2/4",
   "rhythm_pattern": "Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2.",
   "instruments": [
@@ -698,7 +706,7 @@
    "Getz/Gilberto #2 — Stan Getz, João Gilberto (1966)",
    "Jazz & Bossa — 渡辺貞夫 (1967)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Bossa Nova (Brazil). Meter 2/4. Tempo about 60 bpm. Rhythm pattern: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2.. Instruments: Nylon-string classical guitar, Piano, Drums (with brushes), Cabasa, Surdo (simulated on guitar or drum kit). Vocal style: Quiet, nasal, intimate, 'canto-falado' (spoken-singing) without vibrato.. Form: A-B or A-B-A with complex harmonic progressions and jazz-influenced disonances.. Mood: Relaxed, Sophisticated, Swaying, Intimate, Optimistic. It should sound like this: A minimalist, transparent sound dominated by a syncopated nylon-string guitar and whispered vocals, underpinned by a steady, soft percussion groove. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Bossa Nova (Brazil). Meter 2/4. Rhythm pattern: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2.. Instruments: Nylon-string classical guitar, Piano, Drums (with brushes), Cabasa, Surdo (simulated on guitar or drum kit). Vocal style: Quiet, nasal, intimate, 'canto-falado' (spoken-singing) without vibrato.. Form: A-B or A-B-A with complex harmonic progressions and jazz-influenced disonances.. Mood: Relaxed, Sophisticated, Swaying, Intimate, Optimistic. It should sound like this: A minimalist, transparent sound dominated by a syncopated nylon-string guitar and whispered vocals, underpinned by a steady, soft percussion groove. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -714,13 +722,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 42
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 60
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -790,6 +798,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "5-6-7-8 / 1-2-3-4-5-6-7-8",
@@ -861,6 +870,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "the hero video's vision check",
   "licensed images (3 needed)"
  ],
@@ -875,6 +885,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "411088b6bedf886681e3431f7d447d22fe84f0f4f41c0acbd3cce9006bb4ac0b",
+ "input_fingerprint": "b287c6b4a988852fd98d462578e2b48f1f19dea70ce0b529158d584081ec0379",
  "hero_checked": "fail"
 }

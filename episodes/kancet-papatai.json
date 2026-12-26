@@ -2,7 +2,7 @@
  "slug": "kancet-papatai",
  "name": "Kancet Papatai",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-16T19:42:38Z",
  "qc_score": 9.7,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Kancet Papatai",
    "Tari Kancet Papatai"
@@ -345,50 +342,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
-  "counting": "",
-  "counting_basis": "missing",
-  "demonstration": [
-   "front view, then back view (student's perspective)",
-   "slow, then half tempo, then full tempo",
-   "three repetitions of every step before moving on"
-  ],
-  "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "breakdown"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Melompat-lompat kecil sambil berputar",
-    "counts": "",
-    "description": ""
-   },
-   {
-    "name": "Berjalan ke depan dan ke belakang",
-    "counts": "",
-    "description": ""
-   },
-   {
-    "name": "Kedua kaki dilebarkan",
-    "counts": "",
-    "description": ""
-   },
-   {
-    "name": "Kedua kaki berjingkat",
-    "counts": "",
-    "description": ""
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "meter",
@@ -403,6 +357,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "f58aa39c4fed83ce5df1fc81b6f900b4e09a646f000a85ad1d205f4b08b2d58e",
+ "input_fingerprint": "bfb5a9f170324034f2fecbb9c9a842e12245271050c47efaa4bda65edf10090c",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "flamenco",
  "name": "Flamenco",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-11T03:46:04Z",
  "qc_score": 10.0,
  "status": "complete",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A seasoned 'bailaora' with a commanding presence, emphasizing emotional honesty over technical perfection.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Flamenco",
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 12-beat compás.",
-      "Level: The Pulse. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned 'bailaora' with a commanding presence, emphasizing emotional honesty over technical perfection."
+      "Level: The Pulse. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -378,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Develop braceo and floreos.",
-      "Level: The Frame. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned 'bailaora' with a commanding presence, emphasizing emotional honesty over technical perfection."
+      "Level: The Frame. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -529,8 +526,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Basic zapateado coordination.",
-      "Level: The Strike. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned 'bailaora' with a commanding presence, emphasizing emotional honesty over technical perfection."
+      "Level: The Strike. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -843,6 +839,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "1-2-3-4",
@@ -930,6 +927,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a39e19a080d256a2253b438426fa1d2d9310e752856182acffe99f71f937c317",
+ "input_fingerprint": "d7587207e92169770edc14ee9f5624b6554a98b0f6bbc9b13f9d7a4a191adc6b",
  "hero_checked": "pass"
 }

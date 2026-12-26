@@ -1,11 +1,11 @@
 # Highland dance — episode pack
 
-*Status: draft · built 2026-12-23 · judge 9.85 · 10/10 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 10/10 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An accredited championship adjudicator and veteran competitor, blending athletic discipline with historical knowledge of Highland traditions.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Highland dance, Highland dancing, dannsa Gàidhealach, danza de las tierras altas escocesas
 
 ## Episode 1 · Meet Highland dance · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic Highland stance and initial shedding movement..
 NARRATION: Level: Level 1 (Foundation). Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An accredited championship adjudicator and veteran competitor, blending athletic discipline with historical knowledge of Highland traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrate stepping sequences and rhythm changes..
 NARRATION: Level: Level 2 (Combinations). Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An accredited championship adjudicator and veteran competitor, blending athletic discipline with historical knowledge of Highland traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -245,7 +243,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute precision footwork over crossed floor patterns..
 NARRATION: Level: Level 3 (Championship Polish). Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An accredited championship adjudicator and veteran competitor, blending athletic discipline with historical knowledge of Highland traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -336,7 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
 Cues: step on top and stamp; jump on top and stamp; change foot

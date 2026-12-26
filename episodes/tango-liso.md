@@ -1,11 +1,11 @@
 # Tango Liso — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A refined but accessible dance historian who emphasizes elegance and social etiquette.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Tango Liso, Smooth Tango
 
 ## Episode 1 · Meet Tango Liso · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the Caminada with a vertical torso..
 NARRATION: Level: The Walk. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A refined but accessible dance historian who emphasizes elegance and social etiquette.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -123,7 +122,7 @@ NARRATION: Step 1: Caminada (walking steps forward)
 NARRATION: Step 2: Ochos (figure-eight patterns)
 NARRATION: Footwork from the sources: Feet must remain flush to the ground; elimination of taconeo (heel-stamping).
 NARRATION: Drill: Walking in a straight line with feet flush to the floor.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -172,7 +171,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Navigate crowded spaces using rotary movement..
 NARRATION: Level: The Turn. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A refined but accessible dance historian who emphasizes elegance and social etiquette.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -196,7 +194,7 @@ NEEDS: tempo
 NARRATION: Step 1: Caminada (walking steps forward)
 NARRATION: Step 2: Ochos (figure-eight patterns)
 NARRATION: Drill: Executing small steps forward followed by a rotary turn.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -248,7 +246,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate basic Ochos and Molinetes..
 NARRATION: Level: The Figures. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A refined but accessible dance historian who emphasizes elegance and social etiquette.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -272,7 +269,7 @@ NEEDS: tempo
 NARRATION: Step 1: Molinetes (grapevine-like circular steps)
 NARRATION: Step 2: Rotary-type couple rotation in place
 NARRATION: Drill: Tracing figure-eights while keeping knees slightly softened.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -340,9 +337,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 65 tutorial(s) of the ballroom-partner family studied · videos studied: 65
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ballroom-partner) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: 1-2-3; side close side; side together side; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; schritt schrg zurck; doppel vorwrts; schritt links
 
 Sources (2): https://en.wikipedia.org/wiki/Tango_Liso; https://www.wikidata.org/wiki/Q131378736

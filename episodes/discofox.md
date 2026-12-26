@@ -1,11 +1,11 @@
 # Discofox — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced European social dance instructor who emphasizes relaxed frame stability, rhythm discipline, and practical floorcraft.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Discofox, Disco Fox, Disco Hustle, Swing Fox, Disco Swing
 
 ## Episode 1 · Meet Discofox · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the 3-beat basic footwork and upright ballroom hold without drifting across the floor..
 NARRATION: Level: Level 1: The Stationary Foundation. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An experienced European social dance instructor who emphasizes relaxed frame stability, rhythm discipline, and practical floorcraft.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrate basic single and double handholds with an outside turn..
 NARRATION: Level: Level 2: Open Figures and Rotations. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An experienced European social dance instructor who emphasizes relaxed frame stability, rhythm discipline, and practical floorcraft.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -245,7 +243,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Introduce the four-step split-beat variation and simple handwrap combinations..
 NARRATION: Level: Level 3: Syncopation and Salsa Wraps. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An experienced European social dance instructor who emphasizes relaxed frame stability, rhythm discipline, and practical floorcraft.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -337,7 +334,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8 / 1-2-tap
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
 Cues: brezel; platzwechsel; schn die knie benutzen; fe schn anheben; nicht zu laut stampfen; immer schn entspannt; immer schn weitermachen

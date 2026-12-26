@@ -2,7 +2,7 @@
  "slug": "sogdian-whirl-dance",
  "name": "Sogdian Whirl dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-16T19:58:19Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An exacting dance historian and movement reconstruction specialist focusing on Silk Road dance iconography and rotational mechanics.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Sogdian Whirl dance",
@@ -222,8 +221,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Establish axial orientation without spatial drift.",
-      "Level: Level 1: Grounding the Center. Difficulty of the dance overall: advanced.",
-      "Your instructor: An exacting dance historian and movement reconstruction specialist focusing on Silk Road dance iconography and rotational mechanics."
+      "Level: Level 1: Grounding the Center. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -373,8 +371,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Build continuous spinning cadence using alternating pedal steps.",
-      "Level: Level 2: Rotational Momentum. Difficulty of the dance overall: advanced.",
-      "Your instructor: An exacting dance historian and movement reconstruction specialist focusing on Silk Road dance iconography and rotational mechanics."
+      "Level: Level 2: Rotational Momentum. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -525,8 +522,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Maintain rapid rotational speed across a lively rhythm inside the circle.",
-      "Level: Level 3: Sustained Whirl. Difficulty of the dance overall: advanced.",
-      "Your instructor: An exacting dance historian and movement reconstruction specialist focusing on Silk Road dance iconography and rotational mechanics."
+      "Level: Level 3: Sustained Whirl. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -792,6 +788,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "5-6-7-8 and 1-2-3-4-5-6-7-8",
@@ -843,6 +840,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "8015e1c142a62a65416c48d91a551a250a888982469f4281032f382f02308825",
+ "input_fingerprint": "00d35a1ac40f3c685e3718ee8ed71314b598568220924f595e43c43a49bd4f1a",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "kecak-bali-indonesia",
  "name": "Kecak",
  "pack_version": "e2",
- "built_at": "2026-12-23T18:45:02Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-16T04:59:11Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "An experienced Balinese performer and scholar knowledgeable in classical dance-drama and traditional vocal percussion.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Kecak",
    "Cak",
@@ -407,72 +404,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
-  "counting": "the teacher uses rhythmic vocal syllables like 'yangir', 'ca",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front",
-   "tempo progression: slow → full"
-  ],
-  "cues": [
-   "yangir yangur yanger yangsir",
-   "cak-e cak-cak-e",
-   "cak-e cak-e cak-e",
-   "cakcak-cak-e",
-   "cak-ecak ecak ecak-ecak",
-   "silakan disimak dengan baik"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "breakdown",
-   "layering"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Melodi Pokok",
-    "counts": "",
-    "description": "The foundational vocal melody of the Kecak chant."
-   },
-   {
-    "name": "Cak Telu 1",
-    "counts": "",
-    "description": "A specific rhythmic vocal pattern added to the loop."
-   },
-   {
-    "name": "Cak Telu 2",
-    "counts": "",
-    "description": "A second rhythmic vocal pattern added to the loop."
-   },
-   {
-    "name": "Cak Telu 3",
-    "counts": "",
-    "description": "A third rhythmic vocal pattern added to the loop."
-   },
-   {
-    "name": "Cak Telu 5",
-    "counts": "",
-    "description": "A fifth rhythmic vocal pattern added to the loop."
-   },
-   {
-    "name": "Cak 3 Polos",
-    "counts": "interlocking vocal",
-    "description": "First variation of the Cak 3 vocal pattern."
-   },
-   {
-    "name": "Cak 3 Sangsih",
-    "counts": "interlocking vocal",
-    "description": "Second variation of the Cak 3 vocal pattern."
-   },
-   {
-    "name": "Cak 3 Selon",
-    "counts": "interlocking vocal",
-    "description": "Third variation of the Cak 3 vocal pattern."
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "instruments",
   "a verified recording to listen to"
@@ -487,6 +419,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "20411887be91f2a9e0d439c04c5b019258b1a9ad303947145ce089bf677597c2",
+ "input_fingerprint": "bb830e9d4f9dee2bbc6e276229ff571fbd5737b4db358206e4c8e81f267e9c18",
  "hero_checked": "pass"
 }

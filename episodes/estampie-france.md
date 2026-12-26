@@ -1,11 +1,11 @@
 # Estampie — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.1 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.1 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A medieval musicologist-dancer who treats the dance as a rhythmic puzzle to be solved.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Estampie, Estampida, istanpitta, stantipes, istampita
 
 ## Episode 1 · Meet Estampie · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the Punctum Rhythm.
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A medieval musicologist-dancer who treats the dance as a rhythmic puzzle to be solved.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +118,7 @@ NARRATION: Step 1: Maintain a courtly, upright posture
 NARRATION: Step 2: Execute rhythmic stamping (stampen) in time with the triple meter
 NARRATION: Footwork from the sources: Involves stamping (stampen) and potentially one foot remaining stationary (stantipes).
 NARRATION: Drill: Step in a steady triple meter (1-2-3)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -168,7 +167,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: The Stantipes Balance.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A medieval musicologist-dancer who treats the dance as a rhythmic puzzle to be solved.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +186,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate small leaps as suggested by period miniatures
 NARRATION: Drill: Practice moving one foot while keeping the other stationary
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -237,7 +235,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Estampie.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A medieval musicologist-dancer who treats the dance as a rhythmic puzzle to be solved.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,7 +254,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Repeat movements for each punctum, following the open/closed melodic cues
 NARRATION: Step 2: Incorporate small leaps as suggested by period miniatures
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -324,9 +321,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1206 tutorials across the atlas studied · videos studied: 1206
+Basis: atlas. no lesson of this dance or of its family has been studied; what the studied teachers across the atlas do stands in pedagogy/teaching_patterns.json (global) and is not copied here
 Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; one two three four; bend your knees; 1 2 3; let's go; un dos tres; one two three; cross
 
 Sources (6): https://en.wikipedia.org/wiki/Estampie; https://www.wikidata.org/wiki/Q1369726; https://fr.wikipedia.org/wiki/Estampie; https://es.wikipedia.org/wiki/Estampie; https://pt.wikipedia.org/wiki/Estampida; https://de.wikipedia.org/wiki/Estampie

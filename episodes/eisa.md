@@ -1,11 +1,11 @@
 # Eisa — episode pack
 
-*Status: withheld-chapters · built 2026-12-23 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Eisa, Eisā, Okinawan Bon dance, Eisaa, yensaa
 
 ## Episode 1 · Meet Eisa · 8 min
@@ -115,10 +115,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4-5-6-7 / se-no / ton-ton
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: pachin to; hiji o hiite; kamaete; agete
-Common mistakes the studied teachers name: gripping the drumstick too lightly, which makes the movement look sloppy; not pulling the elbow back enough, which limits the range of motion; not lifting the knee high enough, which makes the movement look weak
+None: the teaching of this dance is withheld.
 
 Sources (3): https://en.wikipedia.org/wiki/Eisa_(dance); https://www.wikidata.org/wiki/Q795532; https://fr.wikipedia.org/wiki/Eisa_(danse)

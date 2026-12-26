@@ -1,11 +1,11 @@
 # Acharuli — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.55 · 7/7 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-26 · judge 9.55 · 7/7 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the music & instruments section; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced Georgian folk dance educator with deep knowledge of Adjaran traditions and national stage choreography.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Acharuli, Adjaruli, აჭარული
 
 ## Episode 1 · Meet Acharuli · 9 min
@@ -19,14 +19,14 @@ MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
 NARRATION: Acharuli originates from the Adjara region in southwestern Georgia.
-NARRATION: Georgian folk dance has roots reaching back into pre-Christian rituals and ancient regional identities. Regional dances take their names from their home territories, including Adjaruli from Adjara.
+NARRATION: While Georgian folk dance has roots reaching back into pre-Christian rituals and ancient regional identities, regional dances took their names from their home territories, including Adjaruli from Adjara.
 ON SCREEN: Map: Georgia · Europe
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: Acharuli portrays lighthearted flirtation and romantic banter between young men and women.
-NARRATION: Its core meaning lies in conveying joy, informal courtship, and warmth. It serves as a bright communal contrast to solemn war dances or aristocratic rituals.
+NARRATION: Its core meaning lies in conveying joy, informal courtship, and warmth, serving as a bright communal contrast to solemn war dances or aristocratic rituals.
 NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
@@ -46,24 +46,24 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: music_and_instruments, tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Dancers wear colorful regional costumes where red is the predominant color.
-NARRATION: Women wear long dresses accentuating the waist and headwear that frames their movement. Male regional attire adapts the Caucasian chokha, trousers, and boots suited for dynamic movement.
+NARRATION: Dancers wear colorful regional costumes with red being the predominant color.
+NARRATION: Women traditionally wear long dresses accentuating the waist and headwear that frames their movement, while male regional attire adapts the Caucasian chokha, trousers, and boots suited for dynamic movement.
 NARRATION: Acharuli is performed both in regional folk settings and on theatrical concert stages worldwide.
 ON SCREEN: Image gallery: 8 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
-NARRATION: Choreographers Iliko Sukhishvili and Nino Ramishvili established the wider preservation and worldwide presentation of Georgian folk dances, including the Adjaran repertoire, through the Sukhishvili Georgian National Ballet founded in 1945.
+NARRATION: The wider preservation and worldwide presentation of Georgian folk dances, including the Adjaran repertoire, was established by choreographers Iliko Sukhishvili and Nino Ramishvili through the Sukhishvili Georgian National Ballet founded in 1945.
 NARRATION: Acharuli represents the specific regional dance tradition of Adjara.
-NARRATION: Acharuli descends from the traditional folk dances of Adjara in southwest Georgia. Communities transmit it through festivals, and national folk ensembles codified it for the stage during the 20th century.
+NARRATION: Acharuli descends from the traditional folk dances of Adjara in southwest Georgia, transmitted through community festivals and subsequently codified for stage by national folk ensembles during the 20th century.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Acharuli is a variant of Kartuli. It contrasts with Kartuli's strict distance and upper-body immobility by featuring relaxed, informal flirtation.
-NARRATION: Acharuli shares its region with Khorumi. Both share roots in the Adjara and southwestern Georgian region, though Khorumi is a martial war dance.
+NARRATION: Acharuli is variant of Kartuli: Contrasts with Kartuli's strict distance and upper-body immobility by featuring relaxed, informal flirtation.
+NARRATION: Acharuli is same region of Khorumi: Shares roots in the Adjara and southwestern Georgian region, though Khorumi is a martial war dance.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
@@ -84,7 +84,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: the first steps of Acharuli.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Georgian folk dance educator with deep knowledge of Adjaran traditions and national stage choreography.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -102,7 +101,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -145,7 +144,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Acharuli.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Georgian folk dance educator with deep knowledge of Adjaran traditions and national stage choreography.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -163,7 +161,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -195,7 +193,7 @@ MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the building the dance of Acharuli.
-NARRATION: Choreographers Iliko Sukhishvili and Nino Ramishvili established the wider preservation and worldwide presentation of Georgian folk dances, including the Adjaran repertoire, through the Sukhishvili Georgian National Ballet founded in 1945.
+NARRATION: The wider preservation and worldwide presentation of Georgian folk dances, including the Adjaran repertoire, was established by choreographers Iliko Sukhishvili and Nino Ramishvili through the Sukhishvili Georgian National Ballet founded in 1945.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -206,7 +204,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Acharuli.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Georgian folk dance educator with deep knowledge of Adjaran traditions and national stage choreography.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -224,7 +221,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -256,7 +253,7 @@ MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the dancing it fully of Acharuli.
-NARRATION: Acharuli descends from the traditional folk dances of Adjara in southwest Georgia. Communities transmitted it through festivals, and national folk ensembles codified it for the stage during the 20th century.
+NARRATION: Acharuli descends from the traditional folk dances of Adjara in southwest Georgia, transmitted through community festivals and subsequently codified for stage by national folk ensembles during the 20th century.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -285,9 +282,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (3): https://en.wikipedia.org/wiki/Georgian_dance; https://www.wikidata.org/wiki/Q3647082; https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne

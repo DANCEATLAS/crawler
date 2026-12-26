@@ -1,11 +1,11 @@
 # Pandanggo — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A seasoned community elder from Mindoro who emphasizes both the joy of the rhythm and the discipline of the flame.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Pandanggo, pandanggo sa ilaw, oasiwas, pandango
 
 ## Episode 1 · Meet Pandanggo · 8 min
@@ -115,9 +115,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 8
-Cues: good job; right and left; make a circle; 1-2-3-4-5-6-7-8; 1-2-3-4-5-6-7-8 and turn; 1-2-3-4-5-6-7-8 and spin
+None: the teaching of this dance is withheld.
 
 Sources (2): https://en.wikipedia.org/wiki/Pandanggo; https://www.wikidata.org/wiki/Q7130492

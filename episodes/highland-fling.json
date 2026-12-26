@@ -2,7 +2,7 @@
  "slug": "highland-fling",
  "name": "Highland Fling",
  "pack_version": "e2",
- "built_at": "2026-12-24T19:37:24Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-21T19:43:31Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An exacting, supportive Highland dance adjudicator who focuses on upright posture, absolute stillness of spatial position, and crisp musicality.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Highland Fling",
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the four-bar hopping rhythm and basic arm opposition.",
-      "Level: Novice. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An exacting, supportive Highland dance adjudicator who focuses on upright posture, absolute stillness of spatial position, and crisp musicality."
+      "Level: Novice. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -374,8 +372,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute the full First Step (Shedding) without drifting off the mark.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An exacting, supportive Highland dance adjudicator who focuses on upright posture, absolute stillness of spatial position, and crisp musicality."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -521,8 +518,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Complete the Shake and Turn with accurate quarter-rotations.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An exacting, supportive Highland dance adjudicator who focuses on upright posture, absolute stillness of spatial position, and crisp musicality."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -762,6 +758,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "5-6-7-8",
@@ -853,6 +850,6 @@
  "claims_verified": 10,
  "claims": 10,
  "polished": false,
- "input_fingerprint": "0c31cf77de13164d9c316c2d283e97dc31c118f6c0df749496c31420d5db559b",
+ "input_fingerprint": "4eff9f0e4c6e2ca807c74518b3a1351e38b3eb6e94963bb24d25390e479be176",
  "hero_checked": "pass"
 }

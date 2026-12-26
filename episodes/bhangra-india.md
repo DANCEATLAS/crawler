@@ -1,11 +1,11 @@
 # Bhangra — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A grounded Punjabi folk dance practitioner with deep knowledge of traditional dhol rhythms and regional heritage.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Bhangra, Bhangda, Punjabi folk dance, bhangra dance
 
 ## Episode 1 · Meet Bhangra · 9 min
@@ -94,7 +94,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic posture and shoulder thrusts to a syncopated rhythm..
 NARRATION: Level: Foundation. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A grounded Punjabi folk dance practitioner with deep knowledge of traditional dhol rhythms and regional heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrate vigorous leg kicks and forward bends..
 NARRATION: Level: Development. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A grounded Punjabi folk dance practitioner with deep knowledge of traditional dhol rhythms and regional heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -243,7 +241,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute high-energy leaps and vocal refrains..
 NARRATION: Level: Performance. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A grounded Punjabi folk dance practitioner with deep knowledge of traditional dhol rhythms and regional heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -336,7 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full
 Cues: keep your feet shoulder-width apart; keep your knees bent; don't lock your knees; keep your spine relatively straight

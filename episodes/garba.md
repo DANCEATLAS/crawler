@@ -1,11 +1,11 @@
 # Garba — episode pack
 
-*Status: withheld-chapters · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Garba, Garba dance, Garba of Gujarat, Garbo, Raas-garba
 
 ## Episode 1 · Meet Garba · 8 min
@@ -113,9 +113,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
+None: the teaching of this dance is withheld.
 
 Sources (5): https://en.wikipedia.org/wiki/Garba_(dance); https://www.wikidata.org/wiki/Q882985; https://fr.wikipedia.org/wiki/Garba_(danse); https://ich.unesco.org/en/RL/01962; https://archive.org/details/celebrationoflif0000pani

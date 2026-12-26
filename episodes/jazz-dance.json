@@ -2,7 +2,7 @@
  "slug": "jazz-dance",
  "name": "Jazz dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-09T20:54:18Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Experienced jazz dance teacher with knowledge of history and technique, approachable and energetic",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Jazz dance",
@@ -231,8 +230,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Learn basic jazz footwork and shoulder isolations.",
-      "Level: Beginner. Difficulty of the dance overall: beginner to advanced depending on style and choreography.",
-      "Your instructor: Experienced jazz dance teacher with knowledge of history and technique, approachable and energetic"
+      "Level: Beginner. Difficulty of the dance overall: beginner to advanced depending on style and choreography."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -382,8 +380,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Develop torso mobility and rhythmic syncopation.",
-      "Level: Intermediate. Difficulty of the dance overall: beginner to advanced depending on style and choreography.",
-      "Your instructor: Experienced jazz dance teacher with knowledge of history and technique, approachable and energetic"
+      "Level: Intermediate. Difficulty of the dance overall: beginner to advanced depending on style and choreography."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -532,8 +529,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Express theatrical style and complex choreography.",
-      "Level: Advanced. Difficulty of the dance overall: beginner to advanced depending on style and choreography.",
-      "Your instructor: Experienced jazz dance teacher with knowledge of history and technique, approachable and energetic"
+      "Level: Advanced. Difficulty of the dance overall: beginner to advanced depending on style and choreography."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -828,6 +824,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "5-6-7-8",
@@ -931,6 +928,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "7bdfdb1bc2e6da1103fc14ba38ff16ddd3c01f74199b455f872ea2d9bed6521b",
+ "input_fingerprint": "f20176e523df96ad4eb98aabe40026502aaf884ecd2983b1ef93eb5b9d026908",
  "hero_checked": "pass"
 }

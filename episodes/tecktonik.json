@@ -2,7 +2,7 @@
  "slug": "tecktonik",
  "name": "Tecktonik",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-24T21:19:32Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic dancer familiar with both the 2000s club scene and modern digital trends.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Tecktonik",
@@ -224,8 +223,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Learn basic arm coordination.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic dancer familiar with both the 2000s club scene and modern digital trends."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -367,8 +365,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Tecktonik.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic dancer familiar with both the 2000s club scene and modern digital trends."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -510,8 +507,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Tecktonik.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic dancer familiar with both the 2000s club scene and modern digital trends."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -769,6 +765,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4-5-6",
@@ -823,6 +820,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "37ed5b3cfb9756cfa6f978caba23b0c64f00a86299a11b4ea790979045eaae5e",
+ "input_fingerprint": "57285b7f5d1a7734af881c08b984d215a943f872fd6a541354012783eb566069",
  "hero_checked": "pass"
 }

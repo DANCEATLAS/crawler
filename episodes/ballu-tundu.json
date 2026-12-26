@@ -2,7 +2,7 @@
  "slug": "ballu-tundu",
  "name": "Ballu tundu",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:27Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-11-17T20:43:10Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Ballu tundu",
    "ballu sardu"
@@ -318,40 +315,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
-  "counting": "1-2-3 / right-left-right-left",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: full"
-  ],
-  "cues": [
-   "rigidit del tronco",
-   "sa seria",
-   "s'allegrada"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "breakdown",
-   "full_demo"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Sa Seria",
-    "counts": "1-2-3-4",
-    "description": "A serious step starting on the right foot followed by alternating steps."
-   },
-   {
-    "name": "S'Allegrada",
-    "counts": "1-2-3",
-    "description": "A joyful, more playful phase involving lighter jumping or bouncing movements."
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
@@ -367,6 +331,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9eede7dab19d6be7e6f8046c76424876b7419664b4e185437f8c0a43f22d3b61",
+ "input_fingerprint": "de3e77f7190e37316698b9f21326c11c0b305397f99e310ce6143b221a0e4088",
  "hero_checked": "pass"
 }

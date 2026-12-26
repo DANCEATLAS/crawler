@@ -1,11 +1,11 @@
 # Allemande — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An authoritative historical dance reconstruction expert with a crisp, clear instructional voice.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Allemande, Almain, Alman, Allemanda, Alemanda
 
 ## Episode 1 · Meet Allemande · 9 min
@@ -39,13 +39,13 @@ NEEDS: how_it_is_danced
 
 ### 5. Listen (70 s) · `music`
 NARRATION: Listen for the Harpsichord, Lute, Viola da gamba, Baroque guitar.
-NARRATION: The pulse is 4/4 at about 90 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A serious, smooth duple-meter instrumental sound beginning on an upbeat, characterized by intricate counterpoint, arpeggiated broken chords, and steady, flowing pulse without syncopation.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Allemande from the fourth French Suite — Jean Rondeau; The Queens Almaine — William Byrd
 ON SCREEN: Waveform or rhythm-pattern graphic: One to three sixteenth-note upbeat leading into steady eighth-note walking motion
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
-NEEDS: music_and_instruments
+NEEDS: music_and_instruments, tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 ON SCREEN: Image gallery: 1 licensed images with attribution
@@ -86,7 +86,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the 4-count forward march with grève.
 NARRATION: Level: Basic Processional Step. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An authoritative historical dance reconstruction expert with a crisp, clear instructional voice.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -102,8 +101,9 @@ NARRATION: Count: 1-2-3-pause. The meter is 4/4.
 NARRATION: Rhythm pattern: One to three sixteenth-note upbeat leading into steady eighth-note walking motion.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step forward on the left foot (count 1)
@@ -143,7 +143,7 @@ OPTIONS: Seated or supported option: Seated dancers tap feet forward on counts 1
 NARRATION: Count-in: 1-2-3-pause.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -158,7 +158,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute held-hand partner turns.
 NARRATION: Level: Arm Interlaces. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An authoritative historical dance reconstruction expert with a crisp, clear instructional voice.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -174,8 +173,9 @@ NARRATION: Count: 1-2-3-pause. The meter is 4/4.
 NARRATION: Rhythm pattern: One to three sixteenth-note upbeat leading into steady eighth-note walking motion.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Repeat beginning on the right foot (counts 5-8)
@@ -213,7 +213,7 @@ OPTIONS: Seated or supported option: Seated dancers tap feet forward on counts 1
 NARRATION: Count-in: 1-2-3-pause.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Column of couples moving down the hall; linear processional path with 18th-century partner turns.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -228,7 +228,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Add light hops to the processional steps.
 NARRATION: Level: Allemande Courante Variant. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An authoritative historical dance reconstruction expert with a crisp, clear instructional voice.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -244,8 +243,9 @@ NARRATION: Count: 1-2-3-pause. The meter is 4/4.
 NARRATION: Rhythm pattern: One to three sixteenth-note upbeat leading into steady eighth-note walking motion.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Lift the right leg forward into the air without hopping (grève) (count 4)
@@ -284,7 +284,7 @@ OPTIONS: Seated or supported option: Seated dancers tap feet forward on counts 1
 NARRATION: Count-in: 1-2-3-pause.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Column of couples moving down the hall; linear processional path with 18th-century partner turns.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -296,9 +296,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Allemande (Germany). Meter 4/4. Tempo about 90 bpm. Rhythm pattern: One to three sixteenth-note upbeat leading into steady eighth-note walking motion. Instruments: Harpsichord, Lute, Viola da gamba, Baroque guitar. Vocal style: Instrumental dance form; vocal variants exist as short German songs. Form: Binary form (A-B) with repeated sections. Mood: Grave, Stately, Harmonious, Serene, Orderly. It should sound like this: A serious, smooth duple-meter instrumental sound beginning on an upbeat, characterized by intricate counterpoint, arpeggiated broken chords, and steady, flowing pulse without syncopation. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Allemande (Germany). Meter 4/4. Rhythm pattern: One to three sixteenth-note upbeat leading into steady eighth-note walking motion. Instruments: Harpsichord, Lute, Viola da gamba, Baroque guitar. Vocal style: Instrumental dance form; vocal variants exist as short German songs. Form: Binary form (A-B) with repeated sections. Mood: Grave, Stately, Harmonious, Serene, Orderly. It should sound like this: A serious, smooth duple-meter instrumental sound beginning on an upbeat, characterized by intricate counterpoint, arpeggiated broken chords, and steady, flowing pulse without syncopation. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 62 bpm); lesson_full (chapters: dance it to the music, 240 s, 90 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Allemande from the fourth French Suite — Jean Rondeau; The Queens Almaine — William Byrd
 
@@ -319,7 +319,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-pause
 Demonstration: views used by most teachers: front; tempo progression: slow
 Cues: left right left pause; right left right pause

@@ -2,7 +2,7 @@
  "slug": "trojak",
  "name": "Trojak",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:30Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-14T17:20:54Z",
  "qc_score": 8.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A knowledgeable Silesian folk dance teacher with experience in trio dances",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Trojak",
@@ -222,8 +221,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Trojak.",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A knowledgeable Silesian folk dance teacher with experience in trio dances"
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -363,8 +361,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Trojak.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A knowledgeable Silesian folk dance teacher with experience in trio dances"
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -504,8 +501,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Trojak.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A knowledgeable Silesian folk dance teacher with experience in trio dances"
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -750,6 +746,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-and-2-and-3-and",
@@ -758,11 +755,7 @@
    "views used by most teachers: front",
    "tempo progression: full"
   ],
-  "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
-  ],
+  "cues": [],
   "common_mistakes": [],
   "segment_order": [
    "intro",
@@ -834,6 +827,6 @@
  "claims_verified": 8,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "9edc7124171eb739f38974cc5718a645fe5c6abe40a3682da3e511cf98cee31f",
+ "input_fingerprint": "286d9f1e221504c69b4a3364a8cdb5c17346101d974f46357579511e704070d3",
  "hero_checked": "pass"
 }

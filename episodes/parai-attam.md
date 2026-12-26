@@ -1,11 +1,11 @@
 # Parai Attam — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic, grounded Tamil folk artist and master drummer who teaches with rhythmic vocal syllables, demonstrating sharp stick mechanics and precise footwork with equal command.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Parai Attam, Thappattam, Paraiyattam
 
 ## Episode 1 · Meet Parai Attam · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master drum strapping and the three basic hand strikes while remaining stationary..
 NARRATION: Level: Foundations. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic, grounded Tamil folk artist and master drummer who teaches with rhythmic vocal syllables, demonstrating sharp stick mechanics and precise footwork with equal command.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -123,7 +122,7 @@ NARRATION: Step 1: Strap the parai over one shoulder using the nadai harness, se
 NARRATION: Step 2: Grip the Adi Kucchi (short stick) loosely between the thumb and fingers of the dominant hand near the drum's lower rim.
 NARRATION: Footwork from the sources: Rhythmic stamping of the feet in synchronization with drum beats, walking transitions, and patterned floor steps resembling classical dance geometry.
 NARRATION: Drill: Fit the nadai cloth harness over one shoulder and position the drum against the ribcage.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Synchronize foot stamping and body swaying with basic percussive meters..
 NARRATION: Level: Rhythm and Motion. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic, grounded Tamil folk artist and master drummer who teaches with rhythmic vocal syllables, demonstrating sharp stick mechanics and precise footwork with equal command.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +192,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Execute the slap stroke across the drum center using the long bamboo stick.
 NARRATION: Step 2: Perform the compound stroke by striking with the dominant stick immediately followed by the off stick.
 NARRATION: Drill: Execute alternating foot stamps on each primary beat while sustaining the Othayadi rhythm.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -244,7 +242,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Navigate spatial transitions and speed variations in ensemble formations..
 NARRATION: Level: Performance Coordination. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic, grounded Tamil folk artist and master drummer who teaches with rhythmic vocal syllables, demonstrating sharp stick mechanics and precise footwork with equal command.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +265,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stamp the feet rhythmically in place while swaying the torso in synchronization with the drum strikes.
 NARRATION: Step 2: Advance through spatial pathways while sustaining the rhythm in one of the five core meters such as Othayadi or Thullal.
 NARRATION: Drill: Shift between standing, stepping, and seated lap playing without breaking tempo.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -335,9 +332,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Parai; https://www.wikidata.org/wiki/Q28457169

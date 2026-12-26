@@ -1,11 +1,11 @@
 # Sattriya — episode pack
 
-*Status: withheld-chapters · built 2026-12-25 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Sattriya, Sattriya Nritya, Satriya, Sattra dance
 
 ## Episode 1 · Meet Sattriya · 8 min
@@ -112,9 +112,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 88 tutorial(s) of the classical-court family studied · videos studied: 88
-Counting: count the Varied classical rhythmic meters governed by Assamese tālas bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 2; shoulders down; sindhet; 1 2 3 4; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui
+None: the teaching of this dance is withheld.
 
 Sources (6): https://en.wikipedia.org/wiki/Sattriya; https://www.wikidata.org/wiki/Q2724537; https://fr.wikipedia.org/wiki/Sattriya; https://archive.org/details/celebrationoflif0000pani; https://archive.org/details/sattriyadance00cent; https://archive.org/details/sgng.10418-an-analytical-and-critical-study-of-bharatanatyam-adavus-and-satt

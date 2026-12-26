@@ -2,7 +2,7 @@
  "slug": "house-dance",
  "name": "House Dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-02T04:06:46Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An experienced underground club dancer grounded in community history and freestyle improvisation.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "House Dance",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Learn the basic jacking torso movement.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced underground club dancer grounded in community history and freestyle improvisation."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -378,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute basic standing footwork.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced underground club dancer grounded in community history and freestyle improvisation."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -530,8 +527,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Integrate lofting and floor work.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced underground club dancer grounded in community history and freestyle improvisation."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -769,6 +765,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4 and 1-2-3-4",
@@ -778,11 +775,7 @@
    "tempo progression: full",
    "repetitions per step: about 4"
   ],
-  "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
-  ],
+  "cues": [],
   "common_mistakes": [],
   "segment_order": [
    "intro",
@@ -859,6 +852,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "cfc2fa1aae1c919dd6d647942d61cd00df327c59b334be254615e95114babe26",
+ "input_fingerprint": "de4c260fe29989545ebe870bd69bc30142ed93bba35ee9bb41d7a4ae9db784fb",
  "hero_checked": null
 }

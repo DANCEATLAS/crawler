@@ -2,7 +2,7 @@
  "slug": "dougie",
  "name": "Dougie",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-02T07:46:01Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Hip hop dance historian",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Dougie"
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Learn basic side-to-side movement and hand gesture.",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: Hip hop dance historian"
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -376,8 +374,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Dougie.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: Hip hop dance historian"
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -525,8 +522,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Dougie.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: Hip hop dance historian"
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -780,6 +776,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "5-6-7-8",
@@ -865,6 +862,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "e0a04d2f889ba4c6c0684a89c6e3ae30c893b15bdfac0396e12b4cb4292067c5",
+ "input_fingerprint": "4fc2c5b43749bbefdd3b6daf58afd9bb238449835c62f985aadd0a54966f4828",
  "hero_checked": null
 }

@@ -1,11 +1,11 @@
 # Striptease — episode pack
 
-*Status: draft · built 2026-12-24 · judge 9.35 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.35 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced cabaret effeuilleuse and burlesque historian who balances sharp technical precision with charismatic theatrical flair.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Striptease, effeuillage, estriptis, burlesque striptease, exotic dance
 
 ## Episode 1 · Meet Striptease · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master theatrical posture, eye contact, and the burlesque walk..
 NARRATION: Level: Foundations. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced cabaret effeuilleuse and burlesque historian who balances sharp technical precision with charismatic theatrical flair.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +119,7 @@ NARRATION: Step 1: Stately strut across the floor while establishing unbroken ey
 NARRATION: Step 2: Torso and shoulder roll to loosen outer garments such as coats, capes, or jackets
 NARRATION: Footwork from the sources: Gliding theatrical walks, heel-to-toe struts, slow pivot turns, and grounded stances supporting hip movements.
 NARRATION: Drill: Practice 8-count slow heel-to-toe stage walking with hands resting on hips.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -167,7 +166,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Seamlessly integrate clothing removal into fluid physical movement..
 NARRATION: Level: Garment Manipulation. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced cabaret effeuilleuse and burlesque historian who balances sharp technical precision with charismatic theatrical flair.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +188,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Shimmy of the shoulders and bust to loosen chest fastenings or unfasten bodices
 NARRATION: Step 2: Strategic delay posture, using detached garments or hands to veil exposed body contours
 NARRATION: Drill: Execute the 4-count glove peel using opposite fingertips while maintaining an arched torso.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -239,7 +237,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Coordinate level changes, chair work, and deliberate tease delays..
 NARRATION: Level: Floorwork and Concealment. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced cabaret effeuilleuse and burlesque historian who balances sharp technical precision with charismatic theatrical flair.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,7 +259,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Strategic delay posture, using detached garments or hands to veil exposed body contours
 NARRATION: Step 2: Transition down to a prop chair or floor level for slow leg extensions and stocking removal
 NARRATION: Drill: Descend gracefully to a seated chair position while sustaining leg extensions.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -330,9 +327,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 42 tutorial(s) of the stage-contemporary family studied · videos studied: 42
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (stage-contemporary) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: split your legs; lets start with arms; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; tight core; strong arms; push to the ceiling; rounded back over; up to your knees; stand all the way up
 
 Sources (5): https://en.wikipedia.org/wiki/Striptease; https://www.wikidata.org/wiki/Q152213; https://es.wikipedia.org/wiki/Striptease; https://fr.wikipedia.org/wiki/Striptease; https://pt.wikipedia.org/wiki/Striptease

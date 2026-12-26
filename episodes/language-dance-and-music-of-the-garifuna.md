@@ -1,11 +1,11 @@
 # Language, dance and music of the Garifuna — episode pack
 
-*Status: withheld-chapters · built 2026-12-25 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Language, dance and music of the Garifuna, Garinagu music, Garifuna music and dance
 
 ## Episode 1 · Meet Language, dance and music of the Garifuna · 8 min
@@ -114,9 +114,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 88 tutorial(s) of the african-diaspora family studied · videos studied: 88
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; bend your knees; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; flexin de rodillas; movimiento de cadera; lado lado
+None: the teaching of this dance is withheld.
 
 Sources (4): https://en.wikipedia.org/wiki/Garifuna_music; https://www.wikidata.org/wiki/Q1884018; https://es.wikipedia.org/wiki/Música_garífuna; https://ich.unesco.org/en/RL/00001

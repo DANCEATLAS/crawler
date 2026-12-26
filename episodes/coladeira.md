@@ -1,11 +1,11 @@
 # Coladeira — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** Warm, rhythmically precise dancer and musician celebrating Cape Verdean social heritage.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Coladeira, Koladera, Colinha
 
 ## Episode 1 · Meet Coladeira · 9 min
@@ -99,7 +99,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the binary shoulder undulation and body swing in place..
 NARRATION: Level: Level 1: Upper Body Sway. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: Warm, rhythmically precise dancer and musician celebrating Cape Verdean social heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -123,7 +122,7 @@ NARRATION: Step 1: Step left foot to the left side with weight shift
 NARRATION: Step 2: Tap right foot beside left foot without weight shift
 NARRATION: Footwork from the sources: Basic side-tap step pattern: side step left with weight transfer, tap right foot beside left; side step right with weight transfer, tap left foot beside right.
 NARRATION: Drill: Practice lateral shoulder rolling on beat 1 and beat 2.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 2-beat bar (2/4) bar out loud, then in pairs of bars · repetitions: 3
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute side-step-tap patterns accurately without transferring weight on the tap..
 NARRATION: Level: Level 2: Side-Tap Footwork. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: Warm, rhythmically precise dancer and musician celebrating Cape Verdean social heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +192,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step left foot to the left side with weight shift
 NARRATION: Step 2: Tap right foot beside left foot without weight shift
 NARRATION: Drill: Solo left side step with right tap.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 2-beat bar (2/4) bar out loud, then in pairs of bars · repetitions: 3
@@ -246,7 +244,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Dance coladeira in partner hold with fluid lateral progression..
 NARRATION: Level: Level 3: Partner Connection. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: Warm, rhythmically precise dancer and musician celebrating Cape Verdean social heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -269,7 +266,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step right foot back to the right side with weight shift
 NARRATION: Step 2: Tap left foot beside right foot without weight shift
 NARRATION: Drill: Establish ballroom frame embrace.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 2-beat bar (2/4) bar out loud, then in pairs of bars · repetitions: 3
@@ -338,9 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 65 tutorial(s) of the ballroom-partner family studied · videos studied: 65
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ballroom-partner) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the 2-beat bar (2/4) bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: 1-2-3; side close side; side together side; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; schritt schrg zurck; doppel vorwrts; schritt links
 
 Sources (4): https://en.wikipedia.org/wiki/Coladeira; https://www.wikidata.org/wiki/Q2982341; https://pt.wikipedia.org/wiki/Coladeira; https://fr.wikipedia.org/wiki/Coladeira

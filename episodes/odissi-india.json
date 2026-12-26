@@ -2,7 +2,7 @@
  "slug": "odissi-india",
  "name": "Odissi",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-02T07:37:24Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Odissi",
    "Orissi",
@@ -416,85 +413,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
-  "counting": "1-2-3-4-5-6-7-8",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front, side, mirror",
-   "tempo progression: slow → full",
-   "repetitions per step: about 8"
-  ],
-  "cues": [
-   "keep your body totally straight",
-   "stretch it properly",
-   "do not bend your body",
-   "keep your knees straight",
-   "do it as much as you can"
-  ],
-  "common_mistakes": [
-   "upper body bending during squats",
-   "raising heels off the floor",
-   "bending knees during standing stretch"
-  ],
-  "segment_order": [
-   "intro",
-   "breakdown"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Pataka",
-    "counts": "",
-    "description": "Basic hand gesture mudra"
-   },
-   {
-    "name": "Mayura",
-    "counts": "",
-    "description": "Hand gesture mudra"
-   },
-   {
-    "name": "Mushti",
-    "counts": "",
-    "description": "Hand gesture mudra"
-   },
-   {
-    "name": "Shikhara",
-    "counts": "",
-    "description": "Hand gesture mudra"
-   },
-   {
-    "name": "Katakamukha",
-    "counts": "",
-    "description": "Hand gesture mudra"
-   },
-   {
-    "name": "Hamsasya",
-    "counts": "",
-    "description": "Hand gesture mudra"
-   },
-   {
-    "name": "Dhanu Pada",
-    "counts": "",
-    "description": "Foot position with toe touching ground"
-   },
-   {
-    "name": "Prustadhanu Pada",
-    "counts": "",
-    "description": "Foot position behind the other leg"
-   },
-   {
-    "name": "Brush / Hill",
-    "counts": "",
-    "description": "Basic foot movement"
-   },
-   {
-    "name": "Chowka",
-    "counts": "",
-    "description": "Square position stance"
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "meter",
@@ -513,6 +432,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "3e60869f6aa8bdd06b65f264e8720148e4a272347b67ca68f05faa61cb6d42d8",
+ "input_fingerprint": "3189b4921d51b03091d55c585f1676308115f0dbbf5c185110255a1eef2b204a",
  "hero_checked": "pass"
 }

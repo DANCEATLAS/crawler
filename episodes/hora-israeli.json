@@ -2,7 +2,7 @@
  "slug": "hora-israeli",
  "name": "Hora (Israeli folk dance)",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-15T07:21:48Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An enthusiastic community folk dance leader rooted in cultural history and participatory joy.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Hora (Israeli folk dance)",
@@ -229,8 +228,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Learn the basic circle handhold and formation..",
-      "Level: Level 1. Difficulty of the dance overall: beginner.",
-      "Your instructor: An enthusiastic community folk dance leader rooted in cultural history and participatory joy."
+      "Level: Level 1. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -377,8 +375,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Master the four-step footwork pattern to the left..",
-      "Level: Level 2. Difficulty of the dance overall: beginner.",
-      "Your instructor: An enthusiastic community folk dance leader rooted in cultural history and participatory joy."
+      "Level: Level 2. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -525,8 +522,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Integrate rotation and musical accompaniment..",
-      "Level: Level 3. Difficulty of the dance overall: beginner.",
-      "Your instructor: An enthusiastic community folk dance leader rooted in cultural history and participatory joy."
+      "Level: Level 3. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -801,6 +797,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4",
@@ -878,6 +875,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "6b25df567e73b2daae7b8899131c0e4bf953fe9db2f8acd671cbe6b6d11c0d76",
+ "input_fingerprint": "913bd0716c90341709925b58e151eedc94db51cbb920fafea2ccf6399d15c50c",
  "hero_checked": "fail"
 }

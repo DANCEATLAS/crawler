@@ -1,11 +1,11 @@
 # ball de bastons — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic Catalan bastoner captain, precise in rhythmic mechanics and proud of regional heritage.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** ball de bastons, baile de bastones, danse des bâtons, danzas de paloteo, troqueado
 
 ## Episode 1 · Meet ball de bastons · 9 min
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Melodies are primarily built on easy 2/4 rhythms played on tabor pipe, shawm, or bagpipes.
 NARRATION: Historical tunes from this tradition, such as 'Villano de Zamora', served as popular grounds for European Renaissance and Baroque music composers.
 NARRATION: Listen for the tabor pipe, shawm, gralla, bagpipes.
-NARRATION: The pulse is 2/4 at about 120 beats a minute.
+NARRATION: The pulse is 2/4.
 NARRATION: Bright, piercing wind melodies driven by shawms or tabor pipes, punctuated by acoustic percussive clashing of solid oak sticks on every beat.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Villano de Zamora — Traditional
 ON SCREEN: Waveform or rhythm-pattern graphic: Straight fast binary duple pulse with prominent downbeat percussive stick strikes
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Traditional attire consists of white shirts, white trousers or velvet pants, colored waist sashes, a decorative short skirt (faldellín), colored chest handkerchiefs designating the group, and traditional 'espardenyes' (espadrilles).
@@ -94,7 +95,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master stationary stick strikes in duple time.
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Catalan bastoner captain, precise in rhythmic mechanics and proud of regional heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -110,15 +110,16 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Straight fast binary duple pulse with prominent downbeat percussive stick strikes.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand in parallel double file facing partner with stick held upright in right hand
 NARRATION: Step 2: Step forward on count 1 in 2/4 meter while striking partner's stick at chest level
 NARRATION: Footwork from the sources: Springy marching steps, directional passes, and single-leg lifts in 2/4 rhythm.
 NARRATION: Drill: Practice basic right-to-left stick contact with partner on count 1 and 2
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -150,7 +151,7 @@ OPTIONS: Seated or supported option: Seated in chairs facing a partner, hold lig
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -166,7 +167,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute dynamic spatial crossings.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Catalan bastoner captain, precise in rhythmic mechanics and proud of regional heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -182,14 +182,15 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Straight fast binary duple pulse with prominent downbeat percussive stick strikes.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand in parallel double file facing partner with stick held upright in right hand
 NARRATION: Step 2: Step forward on count 1 in 2/4 meter while striking partner's stick at chest level
 NARRATION: Drill: Perform pasada step-through while maintaining stick strike rhythm
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -224,7 +225,7 @@ OPTIONS: Seated or supported option: Seated in chairs facing a partner, hold lig
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Opposed double lines, inner/outer rotating circles ('cadena'), or four-person quadrangles ('cuadras').
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -240,7 +241,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Combine aerial jumps and under-leg strikes in set formation.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Catalan bastoner captain, precise in rhythmic mechanics and proud of regional heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,14 +256,15 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Straight fast binary duple pulse with prominent downbeat percussive stick strikes.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute pasada by stepping past partner to the right while striking sticks in passing
 NARRATION: Step 2: Perform bajocama by lifting left leg and striking sticks underneath the raised thigh
 NARRATION: Drill: Master the bajocama under-leg strike timing at full speed
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -296,7 +297,7 @@ OPTIONS: Seated or supported option: Seated in chairs facing a partner, hold lig
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Opposed double lines, inner/outer rotating circles ('cadena'), or four-person quadrangles ('cuadras').
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -309,9 +310,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of ball de bastons (Spain). Meter 2/4. Tempo about 120 bpm. Rhythm pattern: Straight fast binary duple pulse with prominent downbeat percussive stick strikes. Instruments: tabor pipe, shawm, gralla, bagpipes, sac de gemecs. Vocal style: Instrumental dance accompaniment. Form: Short, highly repetitive binary tunes lasting approximately one minute per dance section. Mood: festive, rhythmic, martial, energetic, crisp. It should sound like this: Bright, piercing wind melodies driven by shawms or tabor pipes, punctuated by acoustic percussive clashing of solid oak sticks on every beat. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of ball de bastons (Spain). Meter 2/4. Rhythm pattern: Straight fast binary duple pulse with prominent downbeat percussive stick strikes. Instruments: tabor pipe, shawm, gralla, bagpipes, sac de gemecs. Vocal style: Instrumental dance accompaniment. Form: Short, highly repetitive binary tunes lasting approximately one minute per dance section. Mood: festive, rhythmic, martial, energetic, crisp. It should sound like this: Bright, piercing wind melodies driven by shawms or tabor pipes, punctuated by acoustic percussive clashing of solid oak sticks on every beat. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Villano de Zamora — Traditional
 
@@ -332,9 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (4): https://en.wikipedia.org/wiki/Ball_de_bastons; https://www.wikidata.org/wiki/Q4851249; https://es.wikipedia.org/wiki/Baile_de_bastones; https://fr.wikipedia.org/wiki/Danse_des_bâtons

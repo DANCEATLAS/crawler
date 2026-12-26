@@ -2,7 +2,7 @@
  "slug": "peabody",
  "name": "Peabody",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-27T19:43:23Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic, polished ballroom historian and instructor who emphasizes historical style, speed, and floor travel.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Peabody"
@@ -222,8 +221,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the right-outside partner hold and basic gliding stride..",
-      "Level: Basic. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic, polished ballroom historian and instructor who emphasizes historical style, speed, and floor travel."
+      "Level: Basic. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -373,8 +371,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate simple turns and leader side-changes at speed..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic, polished ballroom historian and instructor who emphasizes historical style, speed, and floor travel."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -523,8 +520,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Add syncopations and subtle upper-body dipping motions..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic, polished ballroom historian and instructor who emphasizes historical style, speed, and floor travel."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -762,6 +758,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8 / 1-2",
@@ -820,6 +817,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "df61cda4673e9c6a47a1e05f17b55cae437b898485141bc5da9136fb4011d49c",
+ "input_fingerprint": "efa8a673d66ab78badc25891b1ef6ce44ece43b0b1c840e8e8c875786dff3a23",
  "hero_checked": "pass"
 }

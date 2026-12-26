@@ -2,7 +2,7 @@
  "slug": "bon-odori-japan",
  "name": "Bon Odori",
  "pack_version": "e2",
- "built_at": "2026-12-24T19:37:23Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-19T16:46:03Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A welcoming community leader who emphasizes shared joy, inclusivity, and cultural remembrance.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Bon Odori",
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Bon Odori.",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A welcoming community leader who emphasizes shared joy, inclusivity, and cultural remembrance."
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -367,8 +365,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Bon Odori.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A welcoming community leader who emphasizes shared joy, inclusivity, and cultural remembrance."
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -509,8 +506,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Bon Odori.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A welcoming community leader who emphasizes shared joy, inclusivity, and cultural remembrance."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -862,6 +858,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "4 tutorial(s) of this dance studied",
   "videos_studied": 4,
   "counting": "rhythm",
@@ -962,6 +959,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b72e8011a0122b678be87276ff0af69ab9d530cc7605ffa75c03d21dcefe6b6b",
+ "input_fingerprint": "ac5e5402da7d707508336f5949541edaa2703149fc25c748b9a7f30c2d1f7411",
  "hero_checked": "pass"
 }

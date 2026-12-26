@@ -2,7 +2,7 @@
  "slug": "mek-mulung",
  "name": "Mek Mulung",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-04T18:56:58Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A village elder from Wang Tepus who emphasizes community spirit over technical perfection",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Mek Mulung"
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Mek Mulung.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A village elder from Wang Tepus who emphasizes community spirit over technical perfection"
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -369,8 +367,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Mek Mulung.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A village elder from Wang Tepus who emphasizes community spirit over technical perfection"
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -512,8 +509,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Mek Mulung.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A village elder from Wang Tepus who emphasizes community spirit over technical perfection"
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -740,6 +736,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "5-6-7-8 and 1-2-3-4-5-6-7-8",
@@ -837,6 +834,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "5db87e15196dcc5ccf3e41b11b7df8a4fd1f62e3d45cea7200a5029231a2a423",
+ "input_fingerprint": "cbc0d2df9cc74ec7871dad79ec68d42d4f39286a8c18b8fb4943de295428fbe2",
  "hero_checked": "pass"
 }

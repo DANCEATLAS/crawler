@@ -2,7 +2,7 @@
  "slug": "buzzard-lope",
  "name": "Buzzard lope",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-11-15T17:21:10Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A grounded cultural historian and vernacular dancer who explains early African American mimetic traditions with historical clarity and physical precision.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Buzzard lope"
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the spatial orientation and arm extension around the floor target..",
-      "Level: Level 1: The Carrion Circle. Difficulty of the dance overall: beginner.",
-      "Your instructor: A grounded cultural historian and vernacular dancer who explains early African American mimetic traditions with historical clarity and physical precision."
+      "Level: Level 1: The Carrion Circle. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -275,7 +273,7 @@
       "Drill: Set a cloth marker and walk in an even circle maintaining eye contact with the cloth."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -375,8 +373,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate the signature shuffle step and hop while circling..",
-      "Level: Level 2: The Shuffle-Hop. Difficulty of the dance overall: beginner.",
-      "Your instructor: A grounded cultural historian and vernacular dancer who explains early African American mimetic traditions with historical clarity and physical precision."
+      "Level: Level 2: The Shuffle-Hop. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -424,7 +421,7 @@
       "Drill: Practice a continuous flat-footed shuffle step in place."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -525,8 +522,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Unite body percussion accompaniment with comedic characterization..",
-      "Level: Level 3: Hokum and Percussion. Difficulty of the dance overall: beginner.",
-      "Your instructor: A grounded cultural historian and vernacular dancer who explains early African American mimetic traditions with historical clarity and physical precision."
+      "Level: Level 3: Hokum and Percussion. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -574,7 +570,7 @@
       "Drill: Practice synchronized hand-clapping and thigh-patting on the sidelines."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -758,40 +754,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "88 tutorial(s) of the african-diaspora family studied",
-  "videos_studied": 88,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (african-diaspora) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "",
   "counting_basis": "missing",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "bend your knees",
-   "rock step",
-   "1-2-3-4",
-   "1 2 3 4 5 6 7 8",
-   "un dos tres",
-   "triple step",
-   "have fun",
-   "1-2-3-4-5-6-7-8",
-   "flexin de rodillas",
-   "movimiento de cadera",
-   "lado lado"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "music_practice",
-   "follow_along",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -811,6 +778,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "f664184c387199662b98982e217ea662ac93d84c83196221a25e64976c77a010",
+ "input_fingerprint": "fe94fbd29682dbe13edd6a38ca613f6e9ed3601b077dc812048be40c037b7187",
  "hero_checked": "pass"
 }

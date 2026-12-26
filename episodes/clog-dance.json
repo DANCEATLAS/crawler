@@ -2,7 +2,7 @@
  "slug": "clog-dance",
  "name": "clog dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-16T20:13:25Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic traditional dancer and dance historian focusing on rhythm, posture, and historical accuracy.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "clog dance"
@@ -218,8 +217,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master precise floor strikes.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic traditional dancer and dance historian focusing on rhythm, posture, and historical accuracy."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -364,8 +362,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of clog dance.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic traditional dancer and dance historian focusing on rhythm, posture, and historical accuracy."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -509,8 +506,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of clog dance.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic traditional dancer and dance historian focusing on rhythm, posture, and historical accuracy."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -807,6 +803,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "go-two-three / step-brush-toe",
@@ -860,6 +857,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9c6772b2c465e62f317c8386f756f785d1b0a3ca5bb2fcba67c20b4c49aa871f",
+ "input_fingerprint": "8d9e7214d48bff8ca950b2bc293e01a14b46f90dcd41c009b6d99c001b8eeca0",
  "hero_checked": "pass"
 }

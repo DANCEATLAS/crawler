@@ -1,11 +1,11 @@
 # Whip (dance) — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): meter; instruments; a verified recording to listen to; a hero video; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An observant, seasoned Texas swing dancer who emphasizes tactile lead-follow connection, patience, and clear spatial lines.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Whip (dance), Texas Whip, Slow Whip
 
 ## Episode 1 · Meet Whip (dance) · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Establish the slotted track and basic resistance.
 NARRATION: Level: Level 1: Foundation. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An observant, seasoned Texas swing dancer who emphasizes tactile lead-follow connection, patience, and clear spatial lines.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +118,7 @@ NARRATION: Step 1: Establish partner connection in closed or open position along
 NARRATION: Step 2: Execute double resistance rock step
 NARRATION: Footwork from the sources: double resistance/rock step along a slot
 NARRATION: Drill: Linear slot walking drill maintaining parallel paths
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -166,7 +165,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute clean slotted passes with arm connections.
 NARRATION: Level: Level 2: Directional Flow. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An observant, seasoned Texas swing dancer who emphasizes tactile lead-follow connection, patience, and clear spatial lines.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,7 +185,7 @@ NEEDS: meter
 NARRATION: Step 1: Establish partner connection in closed or open position along a linear slot
 NARRATION: Step 2: Execute double resistance rock step
 NARRATION: Drill: Slotted pass drill with lead-follow connection
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -237,7 +235,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Maintain steady resistance at ultra-slow tempos.
 NARRATION: Level: Level 3: Slow Whip Mastery. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An observant, seasoned Texas swing dancer who emphasizes tactile lead-follow connection, patience, and clear spatial lines.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,7 +255,7 @@ NEEDS: meter
 NARRATION: Step 1: Lead or follow slotted pass with intricate arm work
 NARRATION: Step 2: Anchor or complete return along the slot
 NARRATION: Drill: Slow Whip timing drill at 60 BPM
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -323,9 +320,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 214 tutorial(s) of the street-urban family studied · videos studied: 214
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (street-urban) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; let's go; cross; 5-6-7-8; bend your knees; 5 6 7 8; lean back; hit; 1 2 3 4; slow down; stop; shoulders back
 
 Sources (6): https://en.wikipedia.org/wiki/Swing_(dance); https://www.wikidata.org/wiki/Q123704; https://es.wikipedia.org/wiki/Swing_(baile); https://fr.wikipedia.org/wiki/Swing_(danse); https://pt.wikipedia.org/wiki/Swing_(dança); https://de.wikipedia.org/wiki/Swing_(Tanz)

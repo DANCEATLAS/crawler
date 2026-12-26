@@ -1,11 +1,11 @@
 # Red River Jig — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A knowledgeable cultural educator grounded in Métis history and traditional dance practice.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Red River Jig, oayache mannin, Métis jig, La Grande Gigue Simple
 
 ## Episode 1 · Meet Red River Jig · 9 min
@@ -90,7 +90,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Establish posture and basic foot shuffles.
 NARRATION: Level: Level 1. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A knowledgeable cultural educator grounded in Métis history and traditional dance practice.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,7 +111,7 @@ NARRATION: Step 1: Stand perfectly erect on toes facing a partner six feet apart
 NARRATION: Step 2: Execute a single shuffle with the right foot
 NARRATION: Footwork from the sources: Single shuffle by the right foot, followed by one shuffle with the left; every third shuffle or tap, raise the foot backward sufficiently to miss one beat of the music
 NARRATION: Drill: Practice standing erect on toes
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -159,7 +158,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Incorporate the rhythmic pause.
 NARRATION: Level: Level 2. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A knowledgeable cultural educator grounded in Métis history and traditional dance practice.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -180,7 +178,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand perfectly erect on toes facing a partner six feet apart
 NARRATION: Step 2: Execute a single shuffle with the right foot
 NARRATION: Drill: Count through three shuffles
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -229,7 +227,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Partner facing and timing.
 NARRATION: Level: Level 3. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A knowledgeable cultural educator grounded in Métis history and traditional dance practice.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -250,7 +247,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Follow with a single shuffle with the left foot
 NARRATION: Step 2: On every third shuffle or tap, raise the foot backward sufficiently to miss one beat of the music
 NARRATION: Drill: Position two dancers six feet apart
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -315,9 +312,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ritual-sacred) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
 
 Sources (3): https://en.wikipedia.org/wiki/Red_River_Jig; https://www.wikidata.org/wiki/Q7304850; https://archive.org/details/P010353

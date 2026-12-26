@@ -1,11 +1,11 @@
 # One-Step — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A polished, knowledgeable historical ballroom dance instructor emphasizing elegance and clear lead-follow mechanics.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** One-Step
 
 ## Episode 1 · Meet One-Step · 9 min
@@ -94,7 +94,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic walking step and closed couple hold..
 NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A polished, knowledgeable historical ballroom dance instructor emphasizing elegance and clear lead-follow mechanics.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +116,7 @@ NARRATION: Step 1: Square step: From posterior third position, step right foot t
 NARRATION: Step 2: Glide left foot to second position.
 NARRATION: Footwork from the sources: Walking steps, pivoting on one foot, gliding into first, second, third, and fourth positions
 NARRATION: Drill: Practice posture and frame in closed position
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -166,7 +165,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the Turn and the Square figure cleanly..
 NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A polished, knowledgeable historical ballroom dance instructor emphasizing elegance and clear lead-follow mechanics.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,7 +185,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot to anterior third position.
 NARRATION: Drill: Pivot turn drill with light knee contact
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -237,7 +235,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate the Dip and travel fluidly around the room..
 NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A polished, knowledgeable historical ballroom dance instructor emphasizing elegance and clear lead-follow mechanics.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,7 +256,7 @@ NEEDS: tempo
 NARRATION: Step 1: Step left foot back to posterior fourth position.
 NARRATION: Step 2: Step right foot to anterior third position.
 NARRATION: Drill: Two-beat sink and rise weight transfer drill
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -329,9 +326,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 65 tutorial(s) of the ballroom-partner family studied · videos studied: 65
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ballroom-partner) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: 1-2-3; side close side; side together side; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; schritt schrg zurck; doppel vorwrts; schritt links
 
 Sources (7): https://en.wikipedia.org/wiki/One-Step; https://www.wikidata.org/wiki/Q1968059; https://es.wikipedia.org/wiki/One-step; https://fr.wikipedia.org/wiki/One-step; https://archive.org/details/danceman051; https://archive.org/details/EasterCelebrations; https://archive.org/details/socialdancingto00andegoog

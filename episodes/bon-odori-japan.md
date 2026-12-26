@@ -1,11 +1,11 @@
 # Bon Odori — episode pack
 
-*Status: draft · built 2026-12-24 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A welcoming community leader who emphasizes shared joy, inclusivity, and cultural remembrance.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Bon Odori, Bon dance, Obon dance, Obon Odori, Bon-odori
 
 ## Episode 1 · Meet Bon Odori · 9 min
@@ -91,7 +91,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: the first steps of Bon Odori.
 NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A welcoming community leader who emphasizes shared joy, inclusivity, and cultural remembrance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -154,7 +153,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bon Odori.
 NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A welcoming community leader who emphasizes shared joy, inclusivity, and cultural remembrance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -218,7 +216,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bon Odori.
 NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A welcoming community leader who emphasizes shared joy, inclusivity, and cultural remembrance.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -302,7 +299,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 4 tutorial(s) of this dance studied · videos studied: 4
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: rhythm
 Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full
 Cues: clap in rhythm three times; dig to your right twice; push forward twice; clap 2x clap 1x clap 1x; dig right 2x dig left 2x; coal over right shoulder coal over left shoulder; shade eyes and step back right left; push push spread arms out; migi ni yotsu; hidari ni yotsu; hatsu de mawatte; migi ni go-go

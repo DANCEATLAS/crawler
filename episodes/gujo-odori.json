@@ -2,7 +2,7 @@
  "slug": "gujo-odori",
  "name": "Gujō Odori",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-28T17:58:26Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A local Gujō resident who emphasizes that 'there is no audience, only dancers.'",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Gujō Odori"
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Join the circle and find the pulse.",
-      "Level: The Entry. Difficulty of the dance overall: beginner.",
-      "Your instructor: A local Gujō resident who emphasizes that 'there is no audience, only dancers.'"
+      "Level: The Entry. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -378,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Gujō Odori.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A local Gujō resident who emphasizes that 'there is no audience, only dancers.'"
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -525,8 +522,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Gujō Odori.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A local Gujō resident who emphasizes that 'there is no audience, only dancers.'"
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -798,6 +794,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4",
@@ -859,6 +856,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "0a7df08a32cbc95da5ed6850ad05d90d705dac5d7da9b994b47ca89f13d4b7bd",
+ "input_fingerprint": "4f11fa5c0255b6919b38629634a81a905e43b1de43227492aa64afefd1975970",
  "hero_checked": "pass"
 }

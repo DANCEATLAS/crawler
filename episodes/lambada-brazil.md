@@ -1,11 +1,11 @@
 # Lambada — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A veteran 'lambadeiro' from Porto Seguro, emphasizing fluidity and the 'connection' over acrobatics.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Lambada, The Forbidden Dance, Baile prohibido, Zouk-Lambada, LambaZouk
 
 ## Episode 1 · Meet Lambada · 9 min
@@ -99,7 +99,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the side-to-side weight transfer.
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A veteran 'lambadeiro' from Porto Seguro, emphasizing fluidity and the 'connection' over acrobatics.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -123,7 +122,7 @@ NARRATION: Step 1: Adopt a close embrace with arched legs
 NARRATION: Step 2: Step side-to-side on the 'quick-quick-slow' rhythm (1, 2, and)
 NARRATION: Footwork from the sources: Side-to-side steps on 'quick-quick-slow' counts; no front-to-back movement in original form
 NARRATION: Drill: Side-to-side stepping in place with arched legs
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -172,7 +171,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Introduce the body wave and close embrace.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A veteran 'lambadeiro' from Porto Seguro, emphasizing fluidity and the 'connection' over acrobatics.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +192,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain upper body contact while allowing the hips to move in a wave-like motion
 NARRATION: Drill: Coordinated spine ripples (the whip motion)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -244,7 +242,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute signature head movements and cambrés.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A veteran 'lambadeiro' from Porto Seguro, emphasizing fluidity and the 'connection' over acrobatics.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -267,7 +264,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Execute a reactive outward rotation of the free leg on the 'slow' count
 NARRATION: Step 2: Maintain upper body contact while allowing the hips to move in a wave-like motion
 NARRATION: Drill: Balão apagado head rolls
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -336,9 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 47 tutorial(s) of the latin-caribbean family studied · videos studied: 47
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (latin-caribbean) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: side close side; open out; keep your body up; let it go; open lunge; simple turn; illusion; keep the connection with the foot; transfer the weight; lead with upper body; left right left; right left right
 
 Sources (6): https://en.wikipedia.org/wiki/Lambada_(dance); https://www.wikidata.org/wiki/Q533946; https://pt.wikipedia.org/wiki/Lambada; https://es.wikipedia.org/wiki/Lambada; https://fr.wikipedia.org/wiki/Lambada; https://de.wikipedia.org/wiki/Lambada_(Tanz)

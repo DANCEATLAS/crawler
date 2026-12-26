@@ -2,7 +2,7 @@
  "slug": "nutbush",
  "name": "Nutbush",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-24T20:16:19Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An enthusiastic Australian physical education teacher or community event leader who keeps energy high and counts clear.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Nutbush"
@@ -224,8 +223,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the side and back touches.",
-      "Level: Basic Footwork. Difficulty of the dance overall: beginner.",
-      "Your instructor: An enthusiastic Australian physical education teacher or community event leader who keeps energy high and counts clear."
+      "Level: Basic Footwork. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -372,8 +370,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute the cross-body knees and leg kicks.",
-      "Level: Knees & Kicks. Difficulty of the dance overall: beginner.",
-      "Your instructor: An enthusiastic Australian physical education teacher or community event leader who keeps energy high and counts clear."
+      "Level: Knees & Kicks. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -519,8 +516,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Complete the 32-beat cycle with quarter turn and clap.",
-      "Level: Turn & Flow. Difficulty of the dance overall: beginner.",
-      "Your instructor: An enthusiastic Australian physical education teacher or community event leader who keeps energy high and counts clear."
+      "Level: Turn & Flow. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -765,6 +761,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "bop-bop / 1-2",
@@ -820,6 +817,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "4e4d9fd959258892bc2f9d04688f34dc84df8c4323b4966fb87b7e2bb7229f86",
+ "input_fingerprint": "30acabdb328d0bca52856cf4bb9cc7d68f5983bb2451b52f293bf68fefa748f3",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "comic-ballet",
  "name": "Comic ballet",
  "pack_version": "e2",
- "built_at": "2026-12-24T19:37:24Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-15T17:12:53Z",
  "qc_score": 8.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An articulate dance historian and ballet master specializing in European court spectacles and classical narrative repertory.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Comic ballet"
@@ -217,8 +216,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Comic ballet.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: An articulate dance historian and ballet master specializing in European court spectacles and classical narrative repertory."
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -262,7 +260,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -360,8 +358,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Comic ballet.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: An articulate dance historian and ballet master specializing in European court spectacles and classical narrative repertory."
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -405,7 +402,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -503,8 +500,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Comic ballet.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: An articulate dance historian and ballet master specializing in European court spectacles and classical narrative repertory."
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -548,7 +544,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -727,41 +723,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "42 tutorial(s) of the stage-contemporary family studied",
-  "videos_studied": 42,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (stage-contemporary) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "",
   "counting_basis": "missing",
-  "demonstration": [
-   "views used by most teachers: front, side, back",
-   "tempo progression: slow → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "split your legs",
-   "lets start with arms",
-   "make sure that you're grounded",
-   "feel yourself and just have fun",
-   "take your time",
-   "don't lose your balance",
-   "tight core",
-   "strong arms",
-   "push to the ceiling",
-   "rounded back over",
-   "up to your knees",
-   "stand all the way up"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "warmup",
-   "breakdown",
-   "follow_along",
-   "slow_practice",
-   "full_demo",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -786,6 +752,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "3aa29b1ed84da2bb8eae2f66ab8cbbb5fab8ac386ac25244b5eb53816e5a812d",
+ "input_fingerprint": "66b4212b01683b6d1f454febd09492bd9a436e9b7f28f7ae56fd564b38aa6aff",
  "hero_checked": "fail"
 }

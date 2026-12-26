@@ -1,11 +1,11 @@
 # Klompendansen — episode pack
 
-*Status: draft · built 2026-12-23 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; posture, arms and hands; the music & instruments section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A focused Dutch folk dance instructor and shoemaker who explains footwear mechanics alongside step precision.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Klompendansen, Boerendansen, clog dancing, Dutch clog dance
 
 ## Episode 1 · Meet Klompendansen · 9 min
@@ -89,7 +89,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Acclimatise to standing and balancing on rigid wooden soles.
 NARRATION: Level: Level 1: Grounding and Balance. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused Dutch folk dance instructor and shoemaker who explains footwear mechanics alongside step precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -159,7 +158,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Produce clean, alternating toe and heel acoustics.
 NARRATION: Level: Level 2: Basic Rhythmic Strikes. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused Dutch folk dance instructor and shoemaker who explains footwear mechanics alongside step precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -231,7 +229,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Chain toe-heel strikes into continuous motion across the floor.
 NARRATION: Level: Level 3: Stepping and Cadence. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused Dutch folk dance instructor and shoemaker who explains footwear mechanics alongside step precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -320,7 +317,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 3-and-step-shuffle / step-step-step-step
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
 Cues: heel heel heel heel; step and step and step; forward back forward back; step shuffle step step step step

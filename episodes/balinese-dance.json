@@ -2,7 +2,7 @@
  "slug": "balinese-dance",
  "name": "Balinese dance",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:27Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-05T19:13:38Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Balinese dance",
    "Tarian Bali",
@@ -419,48 +416,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
-  "counting": "1-2-3-4-5-6-7-8",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front, side",
-   "tempo progression: slow"
-  ],
-  "cues": [
-   "kaki bentuk v",
-   "bahu sama siku sejajar",
-   "siku ditarik ke belakang",
-   "kepala ngikut tangan"
-  ],
-  "common_mistakes": [
-   "kaki terlalu lebar",
-   "dagu terlalu maju"
-  ],
-  "segment_order": [
-   "intro",
-   "breakdown",
-   "slow_practice"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Sikap Kaki",
-    "counts": "1-8",
-    "description": "Feet in a V-shape at a 45-degree angle."
-   },
-   {
-    "name": "Sikap Tangan",
-    "counts": "1-8",
-    "description": "Arms flexed at 90 degrees with shoulders and elbows aligned."
-   },
-   {
-    "name": "Geleng-geleng",
-    "counts": "1-8",
-    "description": "Head shaking movement using neck muscles."
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "meter",
@@ -477,6 +433,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "16f7c381fbb196a2302789779f39203c685d5fc97895c53d51c94d2901b63ea9",
+ "input_fingerprint": "d651f6808042a26c629b5c7169d4fd7b6a58c017dd76035e4fa2b9f62463a348",
  "hero_checked": "pass"
 }

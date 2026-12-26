@@ -2,7 +2,7 @@
  "slug": "syrtos",
  "name": "Syrtos",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:05Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-25T17:21:01Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic Greek folk dance master from Crete or the Aegean, passionate about historical footwork and community circle dynamics.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Syrtos",
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 6-step travel pattern moving to the right on the balls of the feet..",
-      "Level: Basic Line Step. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic Greek folk dance master from Crete or the Aegean, passionate about historical footwork and community circle dynamics."
+      "Level: Basic Line Step. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -375,8 +373,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate the traditional springy knee flexing dynamic into the footwork..",
-      "Level: Sustarisma Elevation. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic Greek folk dance master from Crete or the Aegean, passionate about historical footwork and community circle dynamics."
+      "Level: Sustarisma Elevation. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -522,8 +519,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Syrtos.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic Greek folk dance master from Crete or the Aegean, passionate about historical footwork and community circle dynamics."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -765,6 +761,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3",
@@ -805,6 +802,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f2620ee6ada3a4bc4fa4abbeba56329f8b850c0a04c9318f7bec43f64856a45a",
+ "input_fingerprint": "d5f76d11e8a088694446837e85c5fb455db884e64e28491660f0a23ce3fc240e",
  "hero_checked": "pass"
 }

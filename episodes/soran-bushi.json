@@ -2,7 +2,7 @@
  "slug": "soran-bushi",
  "name": "Soran Bushi",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-21T20:45:37Z",
  "qc_score": 9.35,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A dance educator familiar with Japanese min'yo traditions",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Soran Bushi",
@@ -222,8 +221,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Soran Bushi.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A dance educator familiar with Japanese min'yo traditions"
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -364,8 +362,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Soran Bushi.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A dance educator familiar with Japanese min'yo traditions"
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -507,8 +504,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Soran Bushi.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A dance educator familiar with Japanese min'yo traditions"
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -739,6 +735,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "8-7-6-5-4-3-2-1",
@@ -817,6 +814,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "58e07094e40ca213de54c56f11621189d304352706cfec49802d06f8c48c6d54",
+ "input_fingerprint": "aeb6a06153821bc89cc43b3eb9507a0da02e8570c5a044ea231c1805bd2ab7a0",
  "hero_checked": "pass"
 }

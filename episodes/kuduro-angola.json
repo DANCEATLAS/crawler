@@ -2,7 +2,7 @@
  "slug": "kuduro-angola",
  "name": "Kuduro",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-22T18:07:23Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic Luandan kudurista who emphasizes the dance as a 'weapon of joy' and a mark of survival.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Kuduro",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 'Hard' Posture.",
-      "Level: 1. Difficulty of the dance overall: advanced.",
-      "Your instructor: An energetic Luandan kudurista who emphasizes the dance as a 'weapon of joy' and a mark of survival."
+      "Level: 1. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -379,8 +377,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Staccato Isolations.",
-      "Level: 2. Difficulty of the dance overall: advanced.",
-      "Your instructor: An energetic Luandan kudurista who emphasizes the dance as a 'weapon of joy' and a mark of survival."
+      "Level: 2. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -527,8 +524,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Floorwork and Resilience.",
-      "Level: 3. Difficulty of the dance overall: advanced.",
-      "Your instructor: An energetic Luandan kudurista who emphasizes the dance as a 'weapon of joy' and a mark of survival."
+      "Level: 3. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -784,6 +780,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
@@ -876,6 +873,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "9b4233d4e9a3ad08fb8800045e82d8431952d96e80ec23fa63e8446fe89cac3a",
+ "input_fingerprint": "784cf39780f4ffc5ec9bf92ee3447571dca34f17e347343b2ad9e2ddea404900",
  "hero_checked": "pass"
 }

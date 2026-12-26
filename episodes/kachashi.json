@@ -2,7 +2,7 @@
  "slug": "kachashi",
  "name": "kachāshī",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-24T20:57:52Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic Okinawan elder who emphasizes 'feeling the mix' over rigid technique.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "kachāshī",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the rhythmic bounce.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Okinawan elder who emphasizes 'feeling the mix' over rigid technique."
+      "Level: 1. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -380,8 +378,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: The Elliptical Hand Path.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Okinawan elder who emphasizes 'feeling the mix' over rigid technique."
+      "Level: 2. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -527,8 +524,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Full Coordination.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Okinawan elder who emphasizes 'feeling the mix' over rigid technique."
+      "Level: 3. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -774,6 +770,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "1-2-3-4 / 1-2 / right-left",
@@ -782,11 +779,7 @@
    "views used by most teachers: front, side",
    "tempo progression: slow → full"
   ],
-  "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
-  ],
+  "cues": [],
   "common_mistakes": [
    "letting elbows swim or come too close to the body",
    "men doing fists incorrectly or women using fists instead of flat palms"
@@ -842,6 +835,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "6845f8b6703012d080d09a9bd3e7d9c631242dca0feb311b0a9b243b442c2d3a",
+ "input_fingerprint": "867eb379aa5903e398bc81cd8c7171ef983fc5622482422c8ee6a45448289e50",
  "hero_checked": "pass"
 }

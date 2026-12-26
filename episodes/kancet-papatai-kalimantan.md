@@ -1,11 +1,11 @@
 # Kancet Papatai — episode pack
 
-*Status: withheld-chapters · built 2026-12-25 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; notable figures; lineage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic cultural historian and traditional practitioner grounded in Dayak martial heritage and artistic history.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Kancet Papatai, Kanjet Papatai, Kancet war dance, Dayak war dance
 
 ## Episode 1 · Meet Kancet Papatai · 8 min
@@ -110,9 +110,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
+None: the teaching of this dance is withheld.
 
 Sources (2): https://en.wikipedia.org/wiki/Kancet_Papatai; https://www.wikidata.org/wiki/Q19745975

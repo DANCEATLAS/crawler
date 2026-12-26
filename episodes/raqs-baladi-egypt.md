@@ -1,11 +1,11 @@
 # Baladi (Raqs Baladi) — episode pack
 
-*Status: draft · built 2026-12-23 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** Warm, rooted, and musically intuitive, guiding students through emotional listening and natural body posture.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Baladi (Raqs Baladi), Raqs Baladi, Beledi, Balady, Beledy
 
 ## Episode 1 · Meet Baladi (Raqs Baladi) · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master grounded posture and basic 4/4 Masmoudi Sogheir rhythm recognition..
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: Warm, rooted, and musically intuitive, guiding students through emotional listening and natural body posture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Isolate vertical hip drops to drum accents while keeping torso steady..
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: Warm, rooted, and musically intuitive, guiding students through emotional listening and natural body posture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -248,7 +246,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Improvise fluently through a full Baladi Taqsim musical progression..
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: Warm, rooted, and musically intuitive, guiding students through emotional listening and natural body posture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -343,7 +340,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 4-3-2-1
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 4
 Cues: grow tall; tuck and roll; open and expand; roll it up; step forward and back; shift side to side; draw a circle with one hip; bend your knees slightly; keep your pelvis tucked in

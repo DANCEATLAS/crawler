@@ -2,7 +2,7 @@
  "slug": "guaracha",
  "name": "Guaracha",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-08T22:21:52Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A witty, fast-talking Havana trovador who emphasizes rhythm and lyrical timing over rigid steps.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Guaracha",
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Guaracha.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A witty, fast-talking Havana trovador who emphasizes rhythm and lyrical timing over rigid steps."
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -364,8 +362,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Guaracha.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A witty, fast-talking Havana trovador who emphasizes rhythm and lyrical timing over rigid steps."
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -503,8 +500,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Guaracha.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A witty, fast-talking Havana trovador who emphasizes rhythm and lyrical timing over rigid steps."
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -745,6 +741,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
@@ -806,6 +803,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "ca947934deffccda029879f36f15d24841a978703944193ecfd620ffc24181b2",
+ "input_fingerprint": "7a2f492617ca382ce763cf4e7874ebdfaa68e35142fd447a6de9457dec5e73d2",
  "hero_checked": "pass"
 }

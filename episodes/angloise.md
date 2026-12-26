@@ -1,11 +1,11 @@
 # Angloise — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed reference footage; posture, arms and hands
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An articulate historical dance specialist who blends baroque court precision with communal warmth.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Angloise, Anglais, Contredanse anglaise, Engelska
 
 ## Episode 1 · Meet Angloise · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master set alignment and the basic Circle Left figure.
 NARRATION: Level: Level 1: Formation and Framing. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An articulate historical dance specialist who blends baroque court precision with communal warmth.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +117,7 @@ NARRATION: Step 1: Stand in set formation facing partners or opposite lines
 NARRATION: Step 2: Trace circular path to the left (Circle Left)
 NARRATION: Footwork from the sources: Regional and period-dependent stepping mixing English and French styling
 NARRATION: Drill: Establish longways facing lines with equal partner spacing
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -167,7 +166,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute interactive couple figures and minor set changes.
 NARRATION: Level: Level 2: Progressive Patterns. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An articulate historical dance specialist who blends baroque court precision with communal warmth.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +186,7 @@ NEEDS: tempo
 NARRATION: Step 1: Stand in set formation facing partners or opposite lines
 NARRATION: Step 2: Trace circular path to the left (Circle Left)
 NARRATION: Drill: Partner pass-through and cast off to adjacent set slot
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -240,7 +238,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute the intricate 'Strip the Willow' figure smoothly across the full line.
 NARRATION: Level: Level 3: Complex Figures. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An articulate historical dance specialist who blends baroque court precision with communal warmth.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +258,7 @@ NEEDS: tempo
 NARRATION: Step 1: Weave through opposite lines in progressive interaction (Strip the Willow)
 NARRATION: Step 2: Progress to new position in the set on the 32-bar cycle
 NARRATION: Drill: Top couple arm-turn drill progressing down alternating lines
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -331,9 +328,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 65 tutorial(s) of the ballroom-partner family studied · videos studied: 65
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ballroom-partner) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: 1-2-3; side close side; side together side; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; schritt schrg zurck; doppel vorwrts; schritt links
 
 Sources (2): https://en.wikipedia.org/wiki/Country_dance; https://www.wikidata.org/wiki/Q4763716

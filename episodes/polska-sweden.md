@@ -1,11 +1,11 @@
 # Polska (Sweden) — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A patient Swedish folk dancer and fiddler who balances precise centrifugal physics with village styling.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Polska (Sweden), polskor, slängpolska, bondpolska, bondepolska
 
 ## Episode 1 · Meet Polska (Sweden) · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the resting walk and internalize the 1-and-3 timing..
 NARRATION: Level: Level 1: The Resting Promenade. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A patient Swedish folk dancer and fiddler who balances precise centrifugal physics with village styling.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +121,7 @@ NARRATION: Step 1: Escort promenade walk stepping forward on count 1 and count 3
 NARRATION: Step 2: Close facing couple hold maintaining central axis of balance.
 NARRATION: Footwork from the sources: Walking steps timed to beats 1 and 3 during promenade; continuous pivot stepping supporting one full revolution per 3/4 bar during polska turns.
 NARRATION: Drill: Foot tap practice on counts 1 and 3 to fiddle music.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Learn rotational partner mechanics across two full measures..
 NARRATION: Level: Level 2: The Two-Bar Bakmes. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A patient Swedish folk dancer and fiddler who balances precise centrifugal physics with village styling.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +192,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Underarm turn pattern releasing one hand to let partner pass underneath before reconnecting (slängpolska style).
 NARRATION: Drill: Facing partner balance and counter-tension check.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -244,7 +242,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute continuous clockwise rotations at one turn per measure..
 NARRATION: Level: Level 3: The Full Polska Turn. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A patient Swedish folk dancer and fiddler who balances precise centrifugal physics with village styling.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +265,7 @@ NEEDS: tempo
 NARRATION: Step 1: Bakmes turn rotating counterclockwise across two full measures (six beats) in western styles.
 NARRATION: Step 2: Underarm turn pattern releasing one hand to let partner pass underneath before reconnecting (slängpolska style).
 NARRATION: Drill: Pivot step mechanics turning 360 degrees across beats 1, 2, and 3.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -336,9 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (3): https://en.wikipedia.org/wiki/Polska_(dance); https://www.wikidata.org/wiki/Q1766836; https://fr.wikipedia.org/wiki/Polska_(danse)

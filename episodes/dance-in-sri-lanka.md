@@ -1,11 +1,11 @@
 # Dance in Sri Lanka — episode pack
 
-*Status: withheld-chapters · built 2026-12-25 · judge 9.7 · 9/9 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.7 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Dance in Sri Lanka, Sri Lankan dance, Uda Rata Natum, Pahatha Rata Natum, Sabaragamuwa Natum
 
 ## Episode 1 · Meet Dance in Sri Lanka · 8 min
@@ -113,9 +113,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 88 tutorial(s) of the classical-court family studied · videos studied: 88
-Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 2; shoulders down; sindhet; 1 2 3 4; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui
+None: the teaching of this dance is withheld.
 
 Sources (3): https://en.wikipedia.org/wiki/Dance_in_Sri_Lanka; https://www.wikidata.org/wiki/Q5215413; https://fr.wikipedia.org/wiki/Danses_au_Sri_Lanka

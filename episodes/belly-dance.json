@@ -2,7 +2,7 @@
  "slug": "belly-dance",
  "name": "Belly dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-02T03:53:51Z",
  "qc_score": 9.65,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A seasoned Cairo-trained professional who emphasizes both technical precision and cultural history.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Belly dance",
@@ -127,7 +126,7 @@
      "Traditionally accompanied by Middle Eastern instruments including the tablah (drum), riq (tambourine), oud (lute), qanun (zither), and ney (flute).",
      "Modern classical Arabic music (al-jadid) is the standard for professional performances.",
      "Listen for the tablah, riq, oud, qanun.",
-     "The pulse is 4/4 at about 90 beats a minute.",
+     "The pulse is 4/4.",
      "A blend of intricate percussion (tablah) and melodic improvisation (taksim) on the oud or ney, characterized by sudden shifts between slow, fluid melodies and fast, rhythmic drum solos."
     ],
     "on_screen": [
@@ -135,7 +134,10 @@
      "Listen later: Ojos Así — Shakira; Whenever, Wherever — Shakira (2001)",
      "Waveform or rhythm-pattern graphic: Dum-tek-tek-dum-tek (Maqsum)"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -226,8 +228,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Mastering Isolations.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned Cairo-trained professional who emphasizes both technical precision and cultural history."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -259,9 +260,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 62 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -344,7 +348,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 90 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -377,8 +381,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Fluidity and Transitions.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned Cairo-trained professional who emphasizes both technical precision and cultural history."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -410,9 +413,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 62 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -494,7 +500,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 90 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -527,8 +533,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Belly dance.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned Cairo-trained professional who emphasizes both technical precision and cultural history."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -560,9 +565,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 62 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -642,7 +650,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 90 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -668,7 +676,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 90,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Dum-tek-tek-dum-tek (Maqsum)",
   "instruments": [
@@ -692,7 +700,7 @@
    "Ojos Así — Shakira",
    "Whenever, Wherever — Shakira (2001)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Belly dance (Egypt). Meter 4/4. Tempo about 90 bpm. Rhythm pattern: Dum-tek-tek-dum-tek (Maqsum). Instruments: tablah, riq, oud, qanun, ney, zills. Vocal style: Melismatic, emotive, often following the 'tarab' tradition. Form: Taksim (improvisation) followed by structured rhythmic sections. Mood: sensual, joyful, dramatic, rhythmic. It should sound like this: A blend of intricate percussion (tablah) and melodic improvisation (taksim) on the oud or ney, characterized by sudden shifts between slow, fluid melodies and fast, rhythmic drum solos. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Belly dance (Egypt). Meter 4/4. Rhythm pattern: Dum-tek-tek-dum-tek (Maqsum). Instruments: tablah, riq, oud, qanun, ney, zills. Vocal style: Melismatic, emotive, often following the 'tarab' tradition. Form: Taksim (improvisation) followed by structured rhythmic sections. Mood: sensual, joyful, dramatic, rhythmic. It should sound like this: A blend of intricate percussion (tablah) and melodic improvisation (taksim) on the oud or ney, characterized by sudden shifts between slow, fluid melodies and fast, rhythmic drum solos. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -708,13 +716,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 62
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 90
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -868,6 +876,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "4-3-2-1 / slow counting",
@@ -960,6 +969,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "the hero video's vision check"
  ],
  "sources": [
@@ -973,6 +983,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "d52aca7819fb450477f002405606fba30660ced294bbdcc176e9a6c4d355759e",
+ "input_fingerprint": "97005d452898c010f4540836bb5bee79bcf088e30c321abbab15f320704ac49d",
  "hero_checked": null
 }

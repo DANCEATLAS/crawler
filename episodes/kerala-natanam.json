@@ -2,7 +2,7 @@
  "slug": "kerala-natanam",
  "name": "Kerala Natanam",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-22T19:29:49Z",
  "qc_score": 9.5,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A knowledgeable practitioner who emphasizes the balance between classical rigor and creative freedom.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Kerala Natanam",
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Kerala Natanam.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A knowledgeable practitioner who emphasizes the balance between classical rigor and creative freedom."
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -370,8 +368,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Kerala Natanam.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A knowledgeable practitioner who emphasizes the balance between classical rigor and creative freedom."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -515,8 +512,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Kerala Natanam.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A knowledgeable practitioner who emphasizes the balance between classical rigor and creative freedom."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -761,6 +757,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "tha-ka-di-ki-ta / tha-the-hi-tha",
@@ -818,6 +815,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "aa8d3a6ecf99a855eb75b6b1d28199b1fd25a1fff83cd5cd5b0fab8a35ce9879",
+ "input_fingerprint": "b2fa277ea552e692f561c761e6cbc98496ef94c4dc5630da34fc0693b2efdba5",
  "hero_checked": "pass"
 }

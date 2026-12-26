@@ -2,7 +2,7 @@
  "slug": "cinta-sayang",
  "name": "Cinta Sayang",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-28T18:21:16Z",
  "qc_score": 8.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A cultural elder from Kedah who emphasizes the emotional history of the fishing families.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Cinta Sayang",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Cinta Sayang.",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A cultural elder from Kedah who emphasizes the emotional history of the fishing families."
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -371,8 +369,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Cinta Sayang.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A cultural elder from Kedah who emphasizes the emotional history of the fishing families."
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -513,8 +510,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Cinta Sayang.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A cultural elder from Kedah who emphasizes the emotional history of the fishing families."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -736,6 +732,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4-5-6-7-8",
@@ -805,6 +802,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "38e2c9072804dc2663ca3be774156219e941b41b7b53322f2e733014d82b3c5b",
+ "input_fingerprint": "b05b4c7c7601f79c793e266290ca3c82d3b37ae9f2221f71dce6f72776fda78a",
  "hero_checked": "pass"
 }

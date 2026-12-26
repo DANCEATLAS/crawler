@@ -2,7 +2,7 @@
  "slug": "otea",
  "name": "Otea",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-25T17:10:12Z",
  "qc_score": 9.65,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "A seasoned 'Ra'atira' (troupe leader) who emphasizes both the physical power and the cultural story.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Otea",
    "ote'a",
@@ -316,52 +313,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
-  "counting": "1-2-3-4-5-6-7-8",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full"
-  ],
-  "cues": [
-   "keep your upper body still at all times",
-   "push those hips"
-  ],
-  "common_mistakes": [
-   "moving upper body",
-   "moving head"
-  ],
-  "segment_order": [
-   "intro",
-   "warmup",
-   "breakdown",
-   "follow_along"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Tamau",
-    "counts": "1-8",
-    "description": "Sway hips side to side keeping upper body still."
-   },
-   {
-    "name": "Ami",
-    "counts": "1-8",
-    "description": "Circular motion with hips making a big circle."
-   },
-   {
-    "name": "Varu",
-    "counts": "1-8",
-    "description": "Figure eight hip twist movement front and back."
-   },
-   {
-    "name": "Fa'arapu",
-    "counts": "1-8",
-    "description": "Small and faster hip circles."
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "a verified recording to listen to",
   "licensed images (3 needed)"
@@ -374,6 +326,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a6ae371064c3e331362357b19d2da5d5b72e112ea1c2b111ec2de0ceaf4cd791",
+ "input_fingerprint": "d901e8dee1780b1ffc10aadcfa7abe105283ec44156736e2dfbb9766a38934da",
  "hero_checked": "pass"
 }

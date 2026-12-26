@@ -2,7 +2,7 @@
  "slug": "wititi",
  "name": "Wititi",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:30Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-06T18:34:16Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A local Colca Valley dancer and cultural educator.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Wititi",
@@ -220,8 +219,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Wititi.",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A local Colca Valley dancer and cultural educator."
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -362,8 +360,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Wititi.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A local Colca Valley dancer and cultural educator."
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -503,8 +500,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Wititi.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A local Colca Valley dancer and cultural educator."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -800,6 +796,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4",
@@ -880,6 +877,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "27ddc8835819a5c3b791e0c475dc843dcb58374339e7f260c8489ce352238894",
+ "input_fingerprint": "3da90d7af50553e74cab9eed68c1df386a8e2a1f15410d3d7e85de6a4cb19dea",
  "hero_checked": "pass"
 }

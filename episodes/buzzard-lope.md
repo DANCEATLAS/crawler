@@ -1,11 +1,11 @@
 # Buzzard lope — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A grounded cultural historian and vernacular dancer who explains early African American mimetic traditions with historical clarity and physical precision.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Buzzard lope
 
 ## Episode 1 · Meet Buzzard lope · 9 min
@@ -91,7 +91,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the spatial orientation and arm extension around the floor target..
 NARRATION: Level: Level 1: The Carrion Circle. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A grounded cultural historian and vernacular dancer who explains early African American mimetic traditions with historical clarity and physical precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +113,7 @@ NARRATION: Step 1: Place a piece of cloth on the ground to establish the central
 NARRATION: Step 2: Extend both arms fully outward to imitate the outstretched wings of a buzzard.
 NARRATION: Footwork from the sources: A shuffle step combined with a small hop executed along a circular pathway.
 NARRATION: Drill: Set a cloth marker and walk in an even circle maintaining eye contact with the cloth.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -161,7 +160,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrate the signature shuffle step and hop while circling..
 NARRATION: Level: Level 2: The Shuffle-Hop. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A grounded cultural historian and vernacular dancer who explains early African American mimetic traditions with historical clarity and physical precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,7 +181,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Place a piece of cloth on the ground to establish the central point.
 NARRATION: Step 2: Extend both arms fully outward to imitate the outstretched wings of a buzzard.
 NARRATION: Drill: Practice a continuous flat-footed shuffle step in place.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -231,7 +229,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Unite body percussion accompaniment with comedic characterization..
 NARRATION: Level: Level 3: Hokum and Percussion. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A grounded cultural historian and vernacular dancer who explains early African American mimetic traditions with historical clarity and physical precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -253,7 +250,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Execute a low shuffle step moving along a circular path around the cloth.
 NARRATION: Step 2: Add a small hop into the shuffle while maintaining the arm extension and circular trajectory.
 NARRATION: Drill: Practice synchronized hand-clapping and thigh-patting on the sidelines.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -320,9 +317,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 88 tutorial(s) of the african-diaspora family studied · videos studied: 88
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (african-diaspora) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; bend your knees; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; flexin de rodillas; movimiento de cadera; lado lado
 
 Sources (2): https://en.wikipedia.org/wiki/Buzzard_lope; https://www.wikidata.org/wiki/Q5003573

@@ -2,7 +2,7 @@
  "slug": "festejo",
  "name": "Festejo",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-23T17:38:05Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A charismatic Afro-Peruvian 'maestro' from Chincha who emphasizes the connection between the drum and the soul.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Festejo",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 6/8 basic pulse.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic Afro-Peruvian 'maestro' from Chincha who emphasizes the connection between the drum and the soul."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -382,8 +380,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Coordinate hips and displacements.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic Afro-Peruvian 'maestro' from Chincha who emphasizes the connection between the drum and the soul."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -533,8 +530,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Improvisation and performance.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic Afro-Peruvian 'maestro' from Chincha who emphasizes the connection between the drum and the soul."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -802,6 +798,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "3-2-1",
@@ -856,6 +853,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "0a2c022fb922ec392d02b19f55791816420bac01beef30ec70733607bc06ebd7",
+ "input_fingerprint": "c5c97d4ed4ef28d9eb04438451eca5dcb0920e018db8bad6bacd8292872ed256",
  "hero_checked": "pass"
 }

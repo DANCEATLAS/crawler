@@ -1,11 +1,11 @@
 # Samba funk — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An elegant but edgy Rio dance master who bridges the gap between traditional ballroom and street soul.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Samba funk, samba-funkeado, samba soul, sambalanço
 
 ## Episode 1 · Meet Samba funk · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the funk-samba rhythm.
 NARRATION: Level: 1. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An elegant but edgy Rio dance master who bridges the gap between traditional ballroom and street soul.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +121,7 @@ NARRATION: Step 1: Establish a samba de gafieira frame with a partner
 NARRATION: Step 2: Execute a 'broken' walk, incorporating hip-hop-influenced body isolations
 NARRATION: Footwork from the sources: Based on samba de gafieira but with syncopated 'breaks' and pauses
 NARRATION: Drill: Clap the binary samba beat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: The Funkeado Isolation.
 NARRATION: Level: 2. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An elegant but edgy Rio dance master who bridges the gap between traditional ballroom and street soul.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +191,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Resume movement by transitioning the weight through a funkeado body roll
 NARRATION: Drill: Torso isolations to the beat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -243,7 +241,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: The Photograph Freeze.
 NARRATION: Level: 3. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An elegant but edgy Rio dance master who bridges the gap between traditional ballroom and street soul.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +263,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Freeze the body movement instantly to create a 'photograph' effect
 NARRATION: Step 2: Resume movement by transitioning the weight through a funkeado body roll
 NARRATION: Drill: Dance a basic gafieira sequence
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -336,9 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 65 tutorial(s) of the ballroom-partner family studied · videos studied: 65
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ballroom-partner) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: 1-2-3; side close side; side together side; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; schritt schrg zurck; doppel vorwrts; schritt links
 
 Sources (4): https://en.wikipedia.org/wiki/Samba_funk; https://www.wikidata.org/wiki/Q10367221; https://pt.wikipedia.org/wiki/Samba-funk; https://fr.wikipedia.org/wiki/Samba_funk

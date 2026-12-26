@@ -1,11 +1,11 @@
 # Round dance (ballroom) — episode pack
 
-*Status: withheld-chapters · built 2026-12-25 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced Roundalab-certified cuer who values precision, musicality, and communal rhythm.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Round dance (ballroom), round dancing, choreographed ballroom dance
 
 ## Episode 1 · Meet Round dance (ballroom) · 8 min
@@ -109,9 +109,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 65 tutorial(s) of the ballroom-partner family studied · videos studied: 65
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: 1-2-3; side close side; side together side; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; schritt schrg zurck; doppel vorwrts; schritt links
+None: the teaching of this dance is withheld.
 
 Sources (2): https://en.wikipedia.org/wiki/Round_dance; https://www.wikidata.org/wiki/Q55273250

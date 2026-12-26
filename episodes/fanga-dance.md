@@ -1,11 +1,11 @@
 # Fanga — episode pack
 
-*Status: withheld-chapters · built 2026-12-23 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A cultural historian and dancer who emphasizes the symbolic weight of every gesture.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Fanga
 
 ## Episode 1 · Meet Fanga · 8 min
@@ -113,10 +113,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: step-close-step-close
-Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
-Cues: step close step close; welcome to everyone; open arms; peace love goodwill to you; we're glad you've come; funga alafia ashe ashe; kambo e lei kambo ashe ashe; you sing
-Common mistakes the studied teachers name: having trouble with the second song line
+None: the teaching of this dance is withheld.
 
 Sources (2): https://en.wikipedia.org/wiki/Fanga_(dance); https://www.wikidata.org/wiki/Q5433812

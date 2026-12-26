@@ -2,7 +2,7 @@
  "slug": "adana",
  "name": "Adana",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:18Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-11-17T20:43:29Z",
  "qc_score": 9.6,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A local Macedonian dance expert from the Veles region.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Adana"
@@ -60,7 +59,7 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "The Pulse of Veles: Unlocking the Adana.",
+     "The Pulse of Veles: Unlocking the Adana",
      "This is Adana. 20th century."
     ],
     "on_screen": [
@@ -219,8 +218,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Adana.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A local Macedonian dance expert from the Veles region."
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -360,8 +358,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Adana.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A local Macedonian dance expert from the Veles region."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -501,8 +498,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Adana.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A local Macedonian dance expert from the Veles region."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -719,6 +715,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "2 fast, 4 slow",
@@ -781,8 +778,7 @@
  ],
  "claims_verified": 6,
  "claims": 6,
- "polished": true,
- "input_fingerprint": "2fd04bfee5f8611803fa019d2f32e1f568a754d8335d03736040eb39ebbcbe82",
- "hero_checked": null,
- "polish_kept_scenes": 20
+ "polished": false,
+ "input_fingerprint": "3ef6cdd25d3e36c873670113d667190d472c1fb012be5672ddb356e9ed637f1f",
+ "hero_checked": null
 }

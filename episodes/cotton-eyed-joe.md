@@ -1,9 +1,9 @@
 # Cotton-Eyed Joe — episode pack
 
-*Status: complete · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic country dance historian and choreographer who connects authentic folk footwork with modern social line dancing.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Cotton-Eyed Joe, Cotton Eye Joe, The South Texas National Anthem
 
 ## Episode 1 · Meet Cotton-Eyed Joe · 9 min
@@ -90,7 +90,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the core heel-and-toe pulse.
 NARRATION: Level: Basic. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic country dance historian and choreographer who connects authentic folk footwork with modern social line dancing.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -163,7 +162,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Incorporate the polka glide and directional shift.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic country dance historian and choreographer who connects authentic folk footwork with modern social line dancing.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -238,7 +236,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute traditional clog step fringes and partner turns.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic country dance historian and choreographer who connects authentic folk footwork with modern social line dancing.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -331,7 +328,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: back, front; tempo progression: slow → full; repetitions per step: about 2
 Cues: heel heel toe toe; out front out back; right left right clap; left right left clap; hill hill toe toe; side front side behind; grapevine to our right; jump right jump left jump back; hop two three and four; heels two three four

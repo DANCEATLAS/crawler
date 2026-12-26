@@ -2,7 +2,7 @@
  "slug": "castle-walk",
  "name": "Castle Walk",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-16T05:27:56Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An elegant, precise vintage ballroom specialist detailing historical posture and footwork dynamics.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Castle Walk",
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the forward toe-first walk in partner hold.",
-      "Level: Basic. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An elegant, precise vintage ballroom specialist detailing historical posture and footwork dynamics."
+      "Level: Basic. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -376,8 +374,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Navigate spatial figures with the partner.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An elegant, precise vintage ballroom specialist detailing historical posture and footwork dynamics."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -526,8 +523,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute the high-speed whirls and dip.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An elegant, precise vintage ballroom specialist detailing historical posture and footwork dynamics."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -775,6 +771,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4-5-6-7-8",
@@ -838,6 +835,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "3cbd4fb0846277f90eb1906c95d9ec0fd72b4c2d3c2743bde5bf95bae90f2d78",
+ "input_fingerprint": "ead6523990ced81150b71a1f13d0ab5ab9f54ce29b20eda134460a2222404fc7",
  "hero_checked": "pass"
 }

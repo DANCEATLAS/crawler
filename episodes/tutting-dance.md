@@ -1,11 +1,11 @@
 # Tutting (dance) — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A focused, rhythm-driven popping veteran who treats joint angles with architectural discipline and musical precision.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Tutting (dance), King Tut, Tetris, L'égyptien
 
 ## Episode 1 · Meet Tutting (dance) · 9 min
@@ -93,7 +93,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master static right angles and basic wrist articulation..
 NARRATION: Level: Level 1: The 90-Degree Frame. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused, rhythm-driven popping veteran who treats joint angles with architectural discipline and musical precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +116,7 @@ NARRATION: Step 1: Set upright posture with feet shoulder-width apart and chest 
 NARRATION: Step 2: Raise both forearms to create strict 90-degree right angles at the elbows and wrists
 NARRATION: Footwork from the sources: Standing base maintaining balance; complex footwork is secondary to upper-body hand, wrist, and arm positioning.
 NARRATION: Drill: Elbow alignment check against a 90-degree wall frame
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -166,7 +165,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Connect two arms to form continuous closing and opening boxes..
 NARRATION: Level: Level 2: The Geometric Box. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused, rhythm-driven popping veteran who treats joint angles with architectural discipline and musical precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +186,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Transition arms sequentially between right-angled configurations in time with the snare hit
 NARRATION: Drill: Upper and lower arm parallel matching drills
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -238,7 +236,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Integrate rapid shifts and basic finger tutting geometry..
 NARRATION: Level: Level 3: Micro-Speed and Finger Precision. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused, rhythm-driven popping veteran who treats joint angles with architectural discipline and musical precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +258,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Shift wrist angles sharply on the backbeat, forming a closed square or geometric box
 NARRATION: Step 2: Transition arms sequentially between right-angled configurations in time with the snare hit
 NARRATION: Drill: Finger-box square creation drill using thumbs and index fingers
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -330,9 +327,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 214 tutorial(s) of the street-urban family studied · videos studied: 214
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (street-urban) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; let's go; cross; 5-6-7-8; bend your knees; 5 6 7 8; lean back; hit; 1 2 3 4; slow down; stop; shoulders back
 
 Sources (6): https://en.wikipedia.org/wiki/Popping; https://www.wikidata.org/wiki/Q937440; https://es.wikipedia.org/wiki/Popping; https://fr.wikipedia.org/wiki/Popping; https://pt.wikipedia.org/wiki/Popping; https://de.wikipedia.org/wiki/Popping

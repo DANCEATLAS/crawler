@@ -1,11 +1,11 @@
 # Syabru dance — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.45 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.45 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; notable figures; lineage; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A Sherpa or Yolmo cultural elder and dramnyen player who guides community dancers with warmth, communal patience, and cultural devotion.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Syabru dance, Syabru, Syabru Nach, Syabru Nritya
 
 ## Episode 1 · Meet Syabru dance · 9 min
@@ -88,7 +88,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Establish group alignment in a slow line or circle.
 NARRATION: Level: Level 1: Formation and Path. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A Sherpa or Yolmo cultural elder and dramnyen player who guides community dancers with warmth, communal patience, and cultural devotion.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,7 +110,7 @@ NARRATION: Step 1: Gather in a communal line or circular formation alongside oth
 NARRATION: Step 2: Engage in traditional folk singing while maintaining position in the group
 NARRATION: Footwork from the sources: Slow progression moving in a line or circle (circulus)
 NARRATION: Drill: Assemble into a continuous circular formation with balanced spacing
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -157,7 +156,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Coordinate stepping with communal folk singing.
 NARRATION: Level: Level 2: Vocal Synchronization. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A Sherpa or Yolmo cultural elder and dramnyen player who guides community dancers with warmth, communal patience, and cultural devotion.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -179,7 +177,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Gather in a communal line or circular formation alongside other participants
 NARRATION: Step 2: Engage in traditional folk singing while maintaining position in the group
 NARRATION: Drill: Listen to and repeat simple traditional vocal phrases while standing in place
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -224,7 +222,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Unify movement and song to the dramnyen accompaniment.
 NARRATION: Level: Level 3: Instrumental Timing. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A Sherpa or Yolmo cultural elder and dramnyen player who guides community dancers with warmth, communal patience, and cultural devotion.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -246,7 +243,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Engage in traditional folk singing while maintaining position in the group
 NARRATION: Step 2: Step slowly along the line or circulus in coordination with the vocal song and dramnyen accompaniment
 NARRATION: Drill: Identify the plucked strumming pattern of the dramnyen
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -309,9 +306,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Syabru_(dance); https://www.wikidata.org/wiki/Q114552797

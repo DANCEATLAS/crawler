@@ -2,7 +2,7 @@
  "slug": "winterguard",
  "name": "Winterguard",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-12T03:05:04Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic, highly disciplined veteran color guard director who balances rigorous technical precision in equipment handling with expressive modern dance artistry.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Winterguard",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master basic flag holding and steady vertical drop-spins..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic, highly disciplined veteran color guard director who balances rigorous technical precision in equipment handling with expressive modern dance artistry."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -381,8 +379,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute single rifle tosses while maintaining dance footwork..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic, highly disciplined veteran color guard director who balances rigorous technical precision in equipment handling with expressive modern dance artistry."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -531,8 +528,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Combine complex sabre catches with contemporary floor spins and group drill choreography..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic, highly disciplined veteran color guard director who balances rigorous technical precision in equipment handling with expressive modern dance artistry."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -802,6 +798,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
@@ -859,6 +856,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "8a3d7fffdfaab540067e624683d2506fd5903b8d5e1a8a4bdb9d7ca207aa3e8c",
+ "input_fingerprint": "2ad765777a0e7b9c289cebde00f9a9c53818fe14b16858d5f8e2e45cfb012456",
  "hero_checked": "pass"
 }

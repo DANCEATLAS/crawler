@@ -1,11 +1,11 @@
 # Hakken — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); the how-it-is-danced section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** Experienced hakken dancer with roots in Dutch rave culture, approachable and energetic
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Hakken, hakkûh, gabba (in some countries), gabbering (as verb in some countries)
 
 ## Episode 1 · Meet Hakken · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master basic heel steps to bass drum.
 NARRATION: Level: Beginner. Difficulty of the dance overall: Beginner to intermediate.
-NARRATION: Your instructor: Experienced hakken dancer with roots in Dutch rave culture, approachable and energetic
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Incorporate backstep and lateral movement.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: Beginner to intermediate.
-NARRATION: Your instructor: Experienced hakken dancer with roots in Dutch rave culture, approachable and energetic
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -239,7 +237,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Freestyle with personalized style and rhythm variations.
 NARRATION: Level: Advanced. Difficulty of the dance overall: Beginner to intermediate.
-NARRATION: Your instructor: Experienced hakken dancer with roots in Dutch rave culture, approachable and energetic
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -328,7 +325,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: side, front; tempo progression: slow → full
 Cues: get your foot up to knee height; start with small steps at a walking pace; pump your arms to the beat; lift your foot; then kick your leg; lift your other foot; stay smooth; don't tense your legs; get a feeling for it; then get faster; stap 1; stap 2

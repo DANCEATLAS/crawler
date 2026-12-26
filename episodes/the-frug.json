@@ -2,7 +2,7 @@
  "slug": "the-frug",
  "name": "The Frug",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:05Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-23T22:13:27Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A sharp, stylish 1960s choreographer with a focus on rhythmic precision and individual flair.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "The Frug",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the lateral hip shift..",
-      "Level: The Foundation. Difficulty of the dance overall: beginner.",
-      "Your instructor: A sharp, stylish 1960s choreographer with a focus on rhythmic precision and individual flair."
+      "Level: The Foundation. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -276,7 +274,7 @@
       "Drill: Stand still and isolate hips side-to-side."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -376,8 +374,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Incorporate 1960s arm motifs..",
-      "Level: The Fad Arms. Difficulty of the dance overall: beginner.",
-      "Your instructor: A sharp, stylish 1960s choreographer with a focus on rhythmic precision and individual flair."
+      "Level: The Fad Arms. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -422,7 +419,7 @@
       "Drill: Practice 'The Swim' arm strokes while fruging."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -523,8 +520,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Add theatrical precision..",
-      "Level: The Fosse Style. Difficulty of the dance overall: beginner.",
-      "Your instructor: A sharp, stylish 1960s choreographer with a focus on rhythmic precision and individual flair."
+      "Level: The Fosse Style. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -570,7 +566,7 @@
       "Drill: Practice 'The Aloof' with a frozen upper body."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -760,40 +756,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "214 tutorial(s) of the street-urban family studied",
-  "videos_studied": 214,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (street-urban) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, side, mirror",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "one two three four",
-   "let's go",
-   "cross",
-   "5-6-7-8",
-   "bend your knees",
-   "5 6 7 8",
-   "lean back",
-   "hit",
-   "1 2 3 4",
-   "slow down",
-   "stop",
-   "shoulders back"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "layering",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -807,6 +774,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "5cdb39ba13f52c85c833acf992fde5cd973f6c9428cc31571a9c6fa011aeeb4b",
+ "input_fingerprint": "22eff7a4306d38e4584a3875f35cbccb40940c9e43dcff74c00d1f7fe804a544",
  "hero_checked": "pass"
 }

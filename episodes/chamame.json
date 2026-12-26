@@ -2,7 +2,7 @@
  "slug": "chamame",
  "name": "Chamamé",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-19T16:47:55Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A grounded, welcoming accordionist or dance practitioner from the Litoral region who emphasizes feeling over rigid steps.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Chamamé",
@@ -232,8 +231,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the close embrace and basic weight shifts.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A grounded, welcoming accordionist or dance practitioner from the Litoral region who emphasizes feeling over rigid steps."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -384,8 +382,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Incorporate improvisational footwork and musical phrasing.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A grounded, welcoming accordionist or dance practitioner from the Litoral region who emphasizes feeling over rigid steps."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -538,8 +535,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Express emotional nuance and vocal accompaniment.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A grounded, welcoming accordionist or dance practitioner from the Litoral region who emphasizes feeling over rigid steps."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -801,6 +797,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3",
@@ -871,6 +868,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "68006bdaf900707531f9b7de744d468a6124ba37b1551978b6abcdaff31f2b19",
+ "input_fingerprint": "6980551bb194e31b6fada778e58753c05fa1375c8588ce0f707c0b4283d1de7c",
  "hero_checked": "pass"
 }

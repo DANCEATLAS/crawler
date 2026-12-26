@@ -2,7 +2,7 @@
  "slug": "halay",
  "name": "Halay",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-25T16:59:46Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic cultural folk dance practitioner demonstrating foot mechanics and line leading nuances.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Halay",
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic 6-step footwork sequence.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic cultural folk dance practitioner demonstrating foot mechanics and line leading nuances."
+      "Level: Beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -376,8 +374,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Halay.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic cultural folk dance practitioner demonstrating foot mechanics and line leading nuances."
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -525,8 +522,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Halay.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic cultural folk dance practitioner demonstrating foot mechanics and line leading nuances."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -797,6 +793,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4-5-6-7-8",
@@ -849,6 +846,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "5bfd8dfa5f302e084362aece8c8f990a2c691b76b647835b4033c826fafff9d5",
+ "input_fingerprint": "3aba8863710b59c3b38531be066d9c8354224c149f9351a49fd6e0df8d1585fb",
  "hero_checked": "pass"
 }

@@ -1,11 +1,11 @@
 # Danmye — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the occasions & meaning section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An authoritative Creole majò, demonstrating crisp discipline, deep respect for drum guidance, and sharp strategic cunning.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Danmye, Ladja, Ladjia, Kokoyé, Wonpwen
 
 ## Episode 1 · Meet Danmye · 9 min
@@ -95,7 +95,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master ceremonial entrance and basic stance changes..
 NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An authoritative Creole majò, demonstrating crisp discipline, deep respect for drum guidance, and sharp strategic cunning.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +119,7 @@ NARRATION: Step 1: alélawonn (circling the space in cadence)
 NARRATION: Step 2: monté matjé tanbou-a (approaching the drum to build focus and energy)
 NARRATION: Footwork from the sources: Circling walks, leaps, sweep kicks (balé), circular inverted kicks (wolo), and rapid crouches.
 NARRATION: Drill: Practice alélawonn cadence walking around a circle.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -166,7 +165,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute core defense and non-contact footwork..
 NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An authoritative Creole majò, demonstrating crisp discipline, deep respect for drum guidance, and sharp strategic cunning.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +188,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: pozisyon kò ba (dropping to a low combat posture)
 NARRATION: Step 2: eskiv (evading an incoming strike)
 NARRATION: Drill: Practice defensive dodging (eskiv) against timed cues.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -238,7 +236,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Combine strikes, circular kicks, and drumming cues in live circle practice..
 NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An authoritative Creole majò, demonstrating crisp discipline, deep respect for drum guidance, and sharp strategic cunning.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,7 +259,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: pozisyon kò ba (dropping to a low combat posture)
 NARRATION: Step 2: eskiv (evading an incoming strike)
 NARRATION: Drill: Drill inverted circular kicks (wolo) returning smoothly to base posture.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -327,9 +324,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ritual-sacred) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
 
 Sources (3): https://en.wikipedia.org/wiki/Danmy%C3%A9; https://www.wikidata.org/wiki/Q16546068; https://fr.wikipedia.org/wiki/Danmyé

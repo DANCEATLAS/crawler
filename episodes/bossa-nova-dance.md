@@ -1,11 +1,11 @@
 # Bossa Nova (dance) — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); licensed reference footage; the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A sharp, warm 1960s social dance instructor who balances mid-century ballroom elegance with an appreciation for cool Brazilian swing.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Bossa Nova (dance), Bossa Nova fad dance
 
 ## Episode 1 · Meet Bossa Nova (dance) · 9 min
@@ -93,7 +93,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the soft-knee lateral weight transfer and subtle hip movement.
 NARRATION: Level: Level 1: The Sway. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A sharp, warm 1960s social dance instructor who balances mid-century ballroom elegance with an appreciation for cool Brazilian swing.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +117,7 @@ NARRATION: Step 1: Step forward on soft knee
 NARRATION: Step 2: Tap opposite foot
 NARRATION: Footwork from the sources: Smooth 8-beat progression: forward step, tap, back step, step together (or weight replace), repeating on opposite foot; box step variations.
 NARRATION: Drill: Side-to-side gentle weight transfers on softened knees
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -167,7 +166,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the forward-tap-back-together footwork cleanly.
 NARRATION: Level: Level 2: The 8-Beat Basic. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A sharp, warm 1960s social dance instructor who balances mid-century ballroom elegance with an appreciation for cool Brazilian swing.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +189,7 @@ NEEDS: tempo
 NARRATION: Step 1: Repeat sequence starting on the opposite foot
 NARRATION: Step 2: Incorporate rumba box step or slow samba walk styling
 NARRATION: Drill: Forward step followed by a gentle foot tap in place
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -241,7 +239,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Integrate rumba box and two-step figures into bossa styling.
 NARRATION: Level: Level 3: Ballroom Adaptations. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A sharp, warm 1960s social dance instructor who balances mid-century ballroom elegance with an appreciation for cool Brazilian swing.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +262,7 @@ NEEDS: tempo
 NARRATION: Step 1: Repeat sequence starting on the opposite foot
 NARRATION: Step 2: Incorporate rumba box step or slow samba walk styling
 NARRATION: Drill: Executing a rumba box with relaxed knees and bossa sways
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -334,9 +331,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 65 tutorial(s) of the ballroom-partner family studied · videos studied: 65
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ballroom-partner) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: 1-2-3; side close side; side together side; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; schritt schrg zurck; doppel vorwrts; schritt links
 
 Sources (6): https://en.wikipedia.org/wiki/Bossa_nova; https://www.wikidata.org/wiki/Q486263; https://pt.wikipedia.org/wiki/Bossa_nova; https://es.wikipedia.org/wiki/Bossa_nova; https://fr.wikipedia.org/wiki/Bossa_nova; https://de.wikipedia.org/wiki/Bossa_Nova

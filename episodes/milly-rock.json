@@ -2,7 +2,7 @@
  "slug": "milly-rock",
  "name": "Milly Rock",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-03T12:12:58Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A New York street dance historian",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Milly Rock"
@@ -224,8 +223,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Learn the basic two-step and arm gestures.",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A New York street dance historian"
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -368,8 +366,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Milly Rock.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A New York street dance historian"
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -511,8 +508,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Milly Rock.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A New York street dance historian"
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -736,6 +732,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "the teacher does not use a formal counting scheme, instead u",
@@ -814,6 +811,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "499b856cae9fe53d348147a7210ea9aaeda655cbed3124ab2f8bab1fc081be9f",
+ "input_fingerprint": "25434a0e4d835df3eab774291f00c30dae16a97e66a357bae4cd840f325711e6",
  "hero_checked": "pass"
 }

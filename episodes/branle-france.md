@@ -1,11 +1,11 @@
 # Branle — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A meticulous 16th-century dancing master, emphasizing both the 'modesty' of the gaze and the precision of the 'largy' step.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Branle, Bransle, brangle, brawl, brawle
 
 ## Episode 1 · Meet Branle · 9 min
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Originally performed to the dancers' own singing, the branle was later accompanied by flutes and the 'tambourin' (drum).
 NARRATION: Renaissance composers published numerous arrangements for four or five instruments.
 NARRATION: Listen for the Flute, Tambourin, Lute, Violin.
-NARRATION: The pulse is 2/4, 4/4, or 6/4 at about 110 beats a minute.
+NARRATION: The pulse is 2/4, 4/4, or 6/4.
 NARRATION: A rhythmic, often modal melody supported by a steady drum beat. The music features clear cadences every two or four bars to signal the change in step direction.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Suite Française — Francis Poulenc; Agon — Igor Stravinsky; Terpsichore — Michael Praetorius (2002)
 ON SCREEN: Waveform or rhythm-pattern graphic: Strong downbeat with repetitive phrases matching the 4-count or 2-count step units.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: In courtly settings, the branle was performed in formal Renaissance attire, often as the opening 'grand branle' of a ball.
@@ -99,7 +100,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the Branle Double.
 NARRATION: Level: The Foundation. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A meticulous 16th-century dancing master, emphasizing both the 'modesty' of the gaze and the precision of the 'largy' step.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,15 +115,16 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Strong downbeat with repetitive phrases matching the 4-count or 2-count step units..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step left with the left foot (pied gauche largy)
 NARRATION: Step 2: Bring the right foot close to the left (pied droit approché)
 NARRATION: Footwork from the sources: Lateral steps (largy) and closing steps (approché/joint). Steps can be walking, gliding, or skipping.
 NARRATION: Drill: Side-step left-close-left-join (4 counts)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -156,7 +157,7 @@ OPTIONS: Seated or supported option: Perform the side-to-side swaying of the tor
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -172,7 +173,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Add the Burgundian Hop.
 NARRATION: Level: The Regional Twist. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A meticulous 16th-century dancing master, emphasizing both the 'modesty' of the gaze and the precision of the 'largy' step.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,14 +188,15 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Strong downbeat with repetitive phrases matching the 4-count or 2-count step units..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right with the right foot (smaller step)
 NARRATION: Step 2: Join the left foot to the right
 NARRATION: Drill: Replacing the 'join' with a 'pied en l'air' (foot in the air)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -229,7 +230,7 @@ OPTIONS: Seated or supported option: Perform the side-to-side swaying of the tor
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular or serpentine; the entire group moves progressively to the left.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -245,7 +246,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Perform the Washerwoman's Clap.
 NARRATION: Level: The Mime. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A meticulous 16th-century dancing master, emphasizing both the 'modesty' of the gaze and the precision of the 'largy' step.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,14 +261,15 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Strong downbeat with repetitive phrases matching the 4-count or 2-count step units..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right with the right foot (smaller step)
 NARRATION: Step 2: Join the left foot to the right
 NARRATION: Drill: Rhythmic clapping on counts 3 and 4
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -302,7 +303,7 @@ OPTIONS: Seated or supported option: Perform the side-to-side swaying of the tor
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular or serpentine; the entire group moves progressively to the left.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -315,9 +316,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Branle (France). Meter 2/4, 4/4, or 6/4. Tempo about 110 bpm. Rhythm pattern: Strong downbeat with repetitive phrases matching the 4-count or 2-count step units.. Instruments: Flute, Tambourin, Lute, Violin, Harpsichord. Vocal style: Originally sung by dancers in a call-and-response or choral fashion.. Form: Sectional suites (branles coupés) often ending in a gavotte.. Mood: stately, rhythmic, communal, playful. It should sound like this: A rhythmic, often modal melody supported by a steady drum beat. The music features clear cadences every two or four bars to signal the change in step direction. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Branle (France). Meter 2/4, 4/4, or 6/4. Rhythm pattern: Strong downbeat with repetitive phrases matching the 4-count or 2-count step units.. Instruments: Flute, Tambourin, Lute, Violin, Harpsichord. Vocal style: Originally sung by dancers in a call-and-response or choral fashion.. Form: Sectional suites (branles coupés) often ending in a gavotte.. Mood: stately, rhythmic, communal, playful. It should sound like this: A rhythmic, often modal melody supported by a steady drum beat. The music features clear cadences every two or four bars to signal the change in step direction. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 77 bpm); lesson_full (chapters: dance it to the music, 240 s, 110 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Suite Française — Francis Poulenc; Agon — Igor Stravinsky; Terpsichore — Michael Praetorius (2002)
 
@@ -338,9 +339,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (9): https://en.wikipedia.org/wiki/Branle; https://www.wikidata.org/wiki/Q898742; https://fr.wikipedia.org/wiki/Branle; https://es.wikipedia.org/wiki/Branle; https://de.wikipedia.org/wiki/Branle; https://it.wikipedia.org/wiki/Branle; https://archive.org/details/danceman056; https://archive.org/details/danceman160

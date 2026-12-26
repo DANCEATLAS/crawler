@@ -2,7 +2,7 @@
  "slug": "formation-dance",
  "name": "Formation dance",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-14T16:51:42Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Experienced formation dance coach with competition background",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Formation dance"
@@ -224,8 +223,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Learn basic ballroom steps and simple formations.",
-      "Level: Beginner. Difficulty of the dance overall: Intermediate to advanced.",
-      "Your instructor: Experienced formation dance coach with competition background"
+      "Level: Beginner. Difficulty of the dance overall: Intermediate to advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -272,7 +270,7 @@
       "Drill: Basic Cha Cha step"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -368,8 +366,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Perform synchronized patterns and transitions.",
-      "Level: Intermediate. Difficulty of the dance overall: Intermediate to advanced.",
-      "Your instructor: Experienced formation dance coach with competition background"
+      "Level: Intermediate. Difficulty of the dance overall: Intermediate to advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -414,7 +411,7 @@
       "Drill: Diamond formation"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -511,8 +508,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Master solo sections and complex choreography.",
-      "Level: Advanced. Difficulty of the dance overall: Intermediate to advanced.",
-      "Your instructor: Experienced formation dance coach with competition background"
+      "Level: Advanced. Difficulty of the dance overall: Intermediate to advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -558,7 +554,7 @@
       "Drill: Roundabout execution"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -788,40 +784,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "65 tutorial(s) of the ballroom-partner family studied",
-  "videos_studied": 65,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (ballroom-partner) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2-3, 2-2-3 (three counts a bar)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full",
-   "repetitions per step: about 3"
-  ],
-  "cues": [
-   "1-2-3",
-   "side close side",
-   "side together side",
-   "1 2 3",
-   "side",
-   "slow slow quick quick",
-   "triple step",
-   "man starts with right foot forward",
-   "lady starts with left foot back",
-   "schritt schrg zurck",
-   "doppel vorwrts",
-   "schritt links"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "recap",
-   "music_practice"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -837,6 +804,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "4def4895cb71920cf6bbedf6f334991e89ef89711ec5ebc300fc870b3b4cf407",
+ "input_fingerprint": "2832370f1a5f7a352232650184e8bdaa8260ae60ed203b5ee090e23f2ceca348",
  "hero_checked": "pass"
 }

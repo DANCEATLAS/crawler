@@ -1,11 +1,11 @@
 # Tourdion — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.65 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.65 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A meticulous Renaissance dancing master who emphasizes grace over height.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Tourdion, tordiglione, tordion, turdión, dordiglione
 
 ## Episode 1 · Meet Tourdion · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the starting postures.
 NARRATION: Level: The Stance. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A meticulous Renaissance dancing master who emphasizes grace over height.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +120,7 @@ NARRATION: Step 1: Start in posture gauche (left foot slightly forward, weight e
 NARRATION: Step 2: Pied en l'air droit: Small kick of right foot with a tiny hop on the left (Beat 1)
 NARRATION: Footwork from the sources: Cinq pas: four small kicks (pieds en l'air) with hops, followed by a jump (saut moyen) and landing (cadence).
 NARRATION: Drill: Practice Posture Droit (right foot forward)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the pied en l'air with a petit saut.
 NARRATION: Level: The Kicks. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A meticulous Renaissance dancing master who emphasizes grace over height.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +190,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Pied en l'air gauche: Repeat kick/hop (Beat 4)
 NARRATION: Step 2: Saut moyen: A small jump into the air (Beat 5)
 NARRATION: Drill: Small kick with the right foot while hopping on the left
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -243,7 +241,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Complete the five-step sequence.
 NARRATION: Level: The Cadence. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A meticulous Renaissance dancing master who emphasizes grace over height.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +262,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Saut moyen: A small jump into the air (Beat 5)
 NARRATION: Step 2: Cadence: Land in posture droit to finish the sequence (Beat 6)
 NARRATION: Drill: Four alternating kicks followed by a small jump (saut moyen)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -334,9 +331,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 88 tutorial(s) of the classical-court family studied · videos studied: 88
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (classical-court) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 2; shoulders down; sindhet; 1 2 3 4; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui
 
 Sources (6): https://en.wikipedia.org/wiki/Tourdion; https://www.wikidata.org/wiki/Q2141850; https://fr.wikipedia.org/wiki/Tourdion; https://es.wikipedia.org/wiki/Turdión; https://pt.wikipedia.org/wiki/Tourdion; https://de.wikipedia.org/wiki/Tourdion

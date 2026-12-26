@@ -2,7 +2,7 @@
  "slug": "orunyege-ntogoro",
  "name": "Orunyege-Ntogoro",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-04T18:57:35Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A respected community elder or a lead dancer from a traditional troupe who emphasizes both the physical demand and the cultural respect required.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Orunyege-Ntogoro",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Orunyege-Ntogoro.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A respected community elder or a lead dancer from a traditional troupe who emphasizes both the physical demand and the cultural respect required."
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -376,8 +374,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Orunyege-Ntogoro.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A respected community elder or a lead dancer from a traditional troupe who emphasizes both the physical demand and the cultural respect required."
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -523,8 +520,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Orunyege-Ntogoro.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A respected community elder or a lead dancer from a traditional troupe who emphasizes both the physical demand and the cultural respect required."
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -800,6 +796,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "the rhythm is dictated by the drum beats rather than verbal ",
@@ -872,6 +869,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "d7202bb489579b9b24cacc3deeeba2587d837efb0ab4e80e478140ac57e9f576",
+ "input_fingerprint": "4835c4b96a34b8fac3549a7d3d1e4e0e96990a9b72836f12a8cb79b4b55b434e",
  "hero_checked": "pass"
 }

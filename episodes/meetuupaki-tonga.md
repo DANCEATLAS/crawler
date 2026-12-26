@@ -1,11 +1,11 @@
 # Me'etu'upaki — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A focused, respectful cultural practitioner emphasizing precision, group unity, and rhythmic acceleration.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Me'etu'upaki, Meʻetuʻupaki, Paddle dance Tonga, Tu'upaki, Tapaki
 
 ## Episode 1 · Meet Me'etu'upaki · 9 min
@@ -95,7 +95,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master paki paddle rotations and basic posture.
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused, respectful cultural practitioner emphasizing precision, group unity, and rhythmic acceleration.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +118,7 @@ NARRATION: Step 1: Hold the paki paddle firmly with hand position centered.
 NARRATION: Step 2: Execute subtle head tilt paired with planted leg stance.
 NARRATION: Footwork from the sources: Stepping patterns supporting row realignment and sudden formation shifts.
 NARRATION: Drill: Practice wrist rotations holding the paddle.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Duple or simple repetitive meter governed by drum pulses bar out loud, then in pairs of bars · repetitions: 3
@@ -168,7 +167,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute step pattern and line realignment.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused, respectful cultural practitioner emphasizing precision, group unity, and rhythmic acceleration.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +189,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step out of unified row into spatial dispersal while continuing paddle rotations.
 NARRATION: Step 2: Re-align into strict single or double row formation on vocal cue.
 NARRATION: Drill: Step in rhythm to steady lali drum pulses.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Duple or simple repetitive meter governed by drum pulses bar out loud, then in pairs of bars · repetitions: 3
@@ -241,7 +239,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Full performance with tempo acceleration.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused, respectful cultural practitioner emphasizing precision, group unity, and rhythmic acceleration.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +261,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step out of unified row into spatial dispersal while continuing paddle rotations.
 NARRATION: Step 2: Re-align into strict single or double row formation on vocal cue.
 NARRATION: Drill: Execute full formation breakdown and re-alignment.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Duple or simple repetitive meter governed by drum pulses bar out loud, then in pairs of bars · repetitions: 3
@@ -332,9 +329,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the Duple or simple repetitive meter governed by drum pulses bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (3): https://en.wikipedia.org/wiki/Me%CA%BBetu%CA%BBupaki; https://www.wikidata.org/wiki/Q6802870; https://pt.wikipedia.org/wiki/Me'etu'upaki

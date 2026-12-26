@@ -1,11 +1,11 @@
 # Farandole — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A warm Provençal tambourinaire and dance leader fluent in regional festival traditions.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Farandole, farandola, farandoulo, farandoule, faraudole
 
 ## Episode 1 · Meet Farandole · 9 min
@@ -100,7 +100,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the rhythmic alternation of skips to a 6/8 compound pulse..
 NARRATION: Level: Level 1: The Basic Farandole Skip. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A warm Provençal tambourinaire and dance leader fluent in regional festival traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -124,7 +123,7 @@ NARRATION: Step 1: Skip on one foot on the strong beat while holding the opposit
 NARRATION: Step 2: Land with both feet together on the weak beat
 NARRATION: Footwork from the sources: Skips at every beat: strong beats land on one foot alternating left and right with the free foot in the air; weak beats land with both feet together; incorporates skipped side steps.
 NARRATION: Drill: Practice hopping on the right foot on beat 1 with left knee raised, landing on both feet together on beat 2.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
@@ -173,7 +172,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Maintain spacing and tempo while connected in a small group..
 NARRATION: Level: Level 2: Chain Link and Side Steps. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A warm Provençal tambourinaire and dance leader fluent in regional festival traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -195,7 +193,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Duck under uplifted partner arms during arched vault figures
 NARRATION: Drill: Form a three-person line holding hands or ribbons, maintaining the skip without breaking grip.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
@@ -245,7 +243,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Navigate group geometric figures at speed..
 NARRATION: Level: Level 3: Serpentine Figures and Arches. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A warm Provençal tambourinaire and dance leader fluent in regional festival traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +265,7 @@ NEEDS: tempo
 NARRATION: Step 1: Execute skipped side steps while maintaining hand, ribbon, or handkerchief hold with adjacent dancers
 NARRATION: Step 2: Duck under uplifted partner arms during arched vault figures
 NARRATION: Drill: Coil the chain inward into a spiral formation and unravel without tangling feet.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
@@ -336,9 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (7): https://en.wikipedia.org/wiki/Farandole; https://www.wikidata.org/wiki/Q1396228; https://fr.wikipedia.org/wiki/Farandole; https://es.wikipedia.org/wiki/Farandola_(danza); https://de.wikipedia.org/wiki/Farandole; https://it.wikipedia.org/wiki/Farandola; https://archive.org/details/31761122033863

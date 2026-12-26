@@ -2,7 +2,7 @@
  "slug": "tamzara",
  "name": "Tamzara",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:30Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-17T17:00:29Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Warm, rhythm-focused documentary host with deep appreciation for Caucasian and Anatolian folk traditions.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Tamzara",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Tamzara.",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: Warm, rhythm-focused documentary host with deep appreciation for Caucasian and Anatolian folk traditions."
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -371,8 +369,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Tamzara.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: Warm, rhythm-focused documentary host with deep appreciation for Caucasian and Anatolian folk traditions."
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -513,8 +510,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Tamzara.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: Warm, rhythm-focused documentary host with deep appreciation for Caucasian and Anatolian folk traditions."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -751,6 +747,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "1-2-3-4",
@@ -821,6 +818,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "a02199b63ed0102c139cf91e0e9bef330d57b8237810d4849aa7a80d88e4ca3b",
+ "input_fingerprint": "5ff447e59b222be58fc51db394376b3a95ccbdb83dc372dc3ded9f71ea1d7c94",
  "hero_checked": null
 }

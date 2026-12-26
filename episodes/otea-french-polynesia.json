@@ -2,7 +2,7 @@
  "slug": "otea-french-polynesia",
  "name": "Otea",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-30T23:36:08Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "A knowledgeable Tahitian dance researcher and practitioner emphasizing rhythmic precision and cultural context.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Otea",
    "Ote'a",
@@ -327,74 +324,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
-  "counting": "1-2-3-4-5",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front, back",
-   "tempo progression: slow → full"
-  ],
-  "cues": [
-   "keep your upper body still",
-   "move those hips",
-   "there you go",
-   "you're doing great",
-   "bent knees",
-   "push push push",
-   "keep going",
-   "control your upper house",
-   "breathe",
-   "turn"
-  ],
-  "common_mistakes": [
-   "moving upper body while doing hip movements",
-   "letting one knee turn in or out during varu",
-   "not keeping knees bent",
-   "failing to control the upper body"
-  ],
-  "segment_order": [
-   "intro",
-   "warmup",
-   "follow_along",
-   "breakdown",
-   "recap"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Tamau front and back count",
-    "counts": "1-2-3-4-5",
-    "description": "facing away, weight shifting; arms back, hips moving on counts",
-    "t": "3:40"
-   },
-   {
-    "name": "Tamau",
-    "counts": "1-2-3-4-5",
-    "description": "Hip sway and push from side to side"
-   },
-   {
-    "name": "Varu",
-    "counts": "1-2-3-4-5",
-    "description": "Figure eight hip motion"
-   },
-   {
-    "name": "'a'iri tamo",
-    "counts": "5-6-7-8",
-    "description": "Knee bending and hip movements with arms at hips or overhead."
-   },
-   {
-    "name": "pa'ucha",
-    "counts": "5-6-7-8",
-    "description": "Stepping out to the side with bent knees and hip movement."
-   },
-   {
-    "name": "varu",
-    "counts": "5-6-7-8",
-    "description": "Feet moving inward with hip figure-eight rotations."
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "meter",
@@ -409,6 +339,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "1a59712caf41ac882661ae039c8b0eff52aae7f99823827669f39e032c1d07b3",
+ "input_fingerprint": "3922d63a57baf988cdc552fee0c60c1e879e1439fdf208a5f4e0eaaf22b14275",
  "hero_checked": "pass"
 }

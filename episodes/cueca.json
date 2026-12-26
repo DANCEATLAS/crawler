@@ -2,7 +2,7 @@
  "slug": "cueca",
  "name": "Cueca",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-11T03:40:15Z",
  "qc_score": 9.5,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A knowledgeable folkloric dance instructor rooted in traditional Chilean cueca styling.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Cueca",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Learn basic handkerchief handling and circular tracing steps.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A knowledgeable folkloric dance instructor rooted in traditional Chilean cueca styling."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -381,8 +379,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate turns, half-turns, and musical phrasing.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A knowledgeable folkloric dance instructor rooted in traditional Chilean cueca styling."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -533,8 +530,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Perform the complete three-section cueca with stylistic flourish.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A knowledgeable folkloric dance instructor rooted in traditional Chilean cueca styling."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -863,6 +859,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3",
@@ -933,6 +930,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "98bd10ded648f7c5697d8cc6961f4c682543d813a08b4d0bac5896b66ea74d33",
+ "input_fingerprint": "b18cb8ba6d0b2e397c387b6627a0304e58ddd4305ae4c727f329f027c00e424f",
  "hero_checked": "pass"
 }

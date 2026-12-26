@@ -1,11 +1,11 @@
 # Ritual Dance of the Royal Drum — episode pack
 
-*Status: withheld-chapters · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Ritual Dance of the Royal Drum, Ingoma, Umurishu w'ingoma, Tambour rituel du Burundi
 
 ## Episode 1 · Meet Ritual Dance of the Royal Drum · 8 min
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: An ensemble typically consists of an odd number of at least a dozen heavy drums arranged in a semicircle.
 NARRATION: Positioned in the center is the inkiranya, which dictates the tempo and rhythms.
 NARRATION: Listen for the Inkiranya (central drum), Amashako (left baseline drums), Ibishikiso (right cadence drums).
-NARRATION: The pulse is Polyrhythmic / compound meter at about 125 beats a minute.
+NARRATION: The pulse is Polyrhythmic / compound meter.
 NARRATION: A resonant acoustic wall of deep wooden bass drums providing a steady continuous pulse, layered with sharp, accented solo drum beats, vocal declamations of heroic poetry, and energetic vocal responses.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Continuous steady base beat by amashako drums supporting accent patterns and lead cadences from inkiranya and ibishikiso drums
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Historically, performances took place in designated drum sanctuaries managed by hereditary sanctuary guards, as well as at court compounds.
@@ -92,9 +93,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Ritual Dance of the Royal Drum (Burundi). Meter Polyrhythmic / compound meter. Tempo about 125 bpm. Rhythm pattern: Continuous steady base beat by amashako drums supporting accent patterns and lead cadences from inkiranya and ibishikiso drums. Instruments: Inkiranya (central drum), Amashako (left baseline drums), Ibishikiso (right cadence drums). Vocal style: Heroic poetry declamation, call-and-response singing, and dynamic vocal shouts. Form: Semicircular polyrhythmic percussion ensemble with alternating soloists at the central drum. Mood: majestic, powerful, sacred, energetic, triumphant. It should sound like this: A resonant acoustic wall of deep wooden bass drums providing a steady continuous pulse, layered with sharp, accented solo drum beats, vocal declamations of heroic poetry, and energetic vocal responses. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Ritual Dance of the Royal Drum (Burundi). Meter Polyrhythmic / compound meter. Rhythm pattern: Continuous steady base beat by amashako drums supporting accent patterns and lead cadences from inkiranya and ibishikiso drums. Instruments: Inkiranya (central drum), Amashako (left baseline drums), Ibishikiso (right cadence drums). Vocal style: Heroic poetry declamation, call-and-response singing, and dynamic vocal shouts. Form: Semicircular polyrhythmic percussion ensemble with alternating soloists at the central drum. Mood: majestic, powerful, sacred, energetic, triumphant. It should sound like this: A resonant acoustic wall of deep wooden bass drums providing a steady continuous pulse, layered with sharp, accented solo drum beats, vocal declamations of heroic poetry, and energetic vocal responses. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 87 bpm); lesson_full (chapters: dance it to the music, 240 s, 125 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 
@@ -113,9 +114,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
-Counting: count the Polyrhythmic / compound meter bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
+None: the teaching of this dance is withheld.
 
 Sources (5): https://en.wikipedia.org/wiki/Ritual_dance_of_the_royal_drum; https://www.wikidata.org/wiki/Q96213183; https://fr.wikipedia.org/wiki/Danse_rituelle_au_tambour_royal; https://it.wikipedia.org/wiki/Danza_rituale_dei_tamburi_reali; https://ich.unesco.org/en/RL/00989

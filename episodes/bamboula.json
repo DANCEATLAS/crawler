@@ -2,7 +2,7 @@
  "slug": "bamboula",
  "name": "Bamboula",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:27Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-11-13T18:11:55Z",
  "qc_score": 8.5,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Musicologist or cultural historian",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Bamboula",
@@ -223,8 +222,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Bamboula.",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: Musicologist or cultural historian"
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -367,8 +365,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Bamboula.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: Musicologist or cultural historian"
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -511,8 +508,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Bamboula.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: Musicologist or cultural historian"
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -755,6 +751,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "5-6-7-8",
@@ -804,6 +801,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "073a4e2c172a4eaf14b2556974607cc09af824ed834958c816409dbee291ade5",
+ "input_fingerprint": "85ec7a54b7d1044778e4ddadc63e515c46c607bec2c3f3b0ef1c50270fe4ab2e",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "gwoka",
  "name": "Gwoka",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-18T15:55:41Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An experienced practitioner from a Guadeloupean drumming and dance collective who explains the historical significance of the rhythms with authority and clarity.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Gwoka",
@@ -231,8 +230,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Internalize the basic boula ostinato and respond to choral refrains within the circle..",
-      "Level: Level 1: The Pulse. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced practitioner from a Guadeloupean drumming and dance collective who explains the historical significance of the rhythms with authority and clarity."
+      "Level: Level 1: The Pulse. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -380,8 +378,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Differentiate movement textures across the seven core rhythms..",
-      "Level: Level 2: The Rhythmic Shift. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced practitioner from a Guadeloupean drumming and dance collective who explains the historical significance of the rhythms with authority and clarity."
+      "Level: Level 2: The Rhythmic Shift. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -531,8 +528,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Engage in spontaneous improvisational call-and-response with the makè drummer..",
-      "Level: Level 3: Drum Dialogue. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced practitioner from a Guadeloupean drumming and dance collective who explains the historical significance of the rhythms with authority and clarity."
+      "Level: Level 3: Drum Dialogue. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -777,6 +773,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "1-and-2 / 1-2-3-4-5-6-7-8",
@@ -843,6 +840,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "ab713407a21241d08f9a8617c1700ae4d80d7d0ecec003b36c803b85b088c1af",
+ "input_fingerprint": "aeccf7fb23a6d1cd4ba81d1ee99bcf0b509042c59d770794e3e688833f694e2f",
  "hero_checked": "pass"
 }

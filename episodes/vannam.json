@@ -2,7 +2,7 @@
  "slug": "vannam",
  "name": "Vannam",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:30Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-06T18:09:35Z",
  "qc_score": 8.95,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "A senior Kandyan dance master with deep knowledge of the traditional repertoire.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Vannam",
    "Wannam"
@@ -338,84 +335,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "6 tutorial(s) of this dance studied",
-  "videos_studied": 6,
-  "counting": "3+4 and 3+3 matrha",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front, back",
-   "tempo progression: full"
-  ],
-  "cues": [
-   "thath-thath-tha-nath-thath-tha-nena",
-   "thath-thath-tha-nath-tha-nena",
-   "thath-thath-tha-nath-tha-nena-thath-thath-tha-nath-tha-nena",
-   "tam tam dana tanam",
-   "kunda gachi gata",
-   "taku taku tari kitta",
-   "chin ga th go go"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "full_demo",
-   "breakdown",
-   "follow_along"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Hastha Walanaya",
-    "counts": "3+4 / 3+3",
-    "description": "Hand movement sequence for Musaladi Wannama"
-   },
-   {
-    "name": "1wana alankara manaya",
-    "counts": "3+4 / 3+3",
-    "description": "First decorative movement"
-   },
-   {
-    "name": "1wana kaviya",
-    "counts": "3+4 / 3+3",
-    "description": "First poetic verse movement"
-   },
-   {
-    "name": "2wana alankara manaya",
-    "counts": "3+4 / 3+3",
-    "description": "Second decorative movement"
-   },
-   {
-    "name": "3wana alankara manaya",
-    "counts": "3+4 / 3+3",
-    "description": "Third decorative movement"
-   },
-   {
-    "name": "4wana alankara manaya",
-    "counts": "3+4 / 3+3",
-    "description": "Fourth decorative movement"
-   },
-   {
-    "name": "Kasthirama",
-    "counts": "3+4 / 3+3",
-    "description": "Kasthiram transition sequence"
-   },
-   {
-    "name": "Siramaruwa",
-    "counts": "3+4 / 3+3",
-    "description": "Siramaruwa movement sequence"
-   },
-   {
-    "name": "Addiviya",
-    "counts": "3+4 / 3+3",
-    "description": "Addiviya movement sequence"
-   },
-   {
-    "name": "Thaanama - Hastha Walanaya",
-    "counts": "various",
-    "description": "A series of hand and body movements."
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "meter",
@@ -432,6 +352,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a0396311db623616c31ba7e451f04fd1437ce64906a0de9bff741f33932a35f2",
+ "input_fingerprint": "2f3d1cb003bfed02ae58d491ca1c1791fa7f31f0e25686cfcd03708e41b45de3",
  "hero_checked": "pass"
 }

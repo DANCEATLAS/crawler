@@ -1,11 +1,11 @@
 # Anglaise (dance) — episode pack
 
-*Status: withheld-chapters · built 2026-12-25 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An authoritative historical dance master emphasizing clarity of path, poise, and absolute rhythmic precision.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Anglaise (dance), anglois, angloise, contredanse anglaise
 
 ## Episode 1 · Meet Anglaise (dance) · 8 min
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music for the anglaise was strongly accented, specifically on the first beat of each measure.
 NARRATION: Compositions were set in duple or triple meter, using either simple or compound meter.
 NARRATION: Listen for the Harpsichord, Violin, Basso continuo, Strings.
-NARRATION: The pulse is 2/4, 3/4, 6/8 at about 125 beats a minute.
+NARRATION: The pulse is 2/4, 3/4, 6/8.
 NARRATION: Bright, strongly accented instrumental Baroque and Classical music marked by emphatic first beats, driving duple or triple rhythms, and clear binary structural phrasing.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Suite No. 3 in B minor, BWV 814: IV. Anglaise — Johann Sebastian Bach; Ouverture in F-sharp minor for strings and basso continuo: III. Anglaise — Georg Philipp Telemann; French Suites, BWV 812-817 — Johann Sebastian Bach, Andrew Arthur (2026)
 ON SCREEN: Waveform or rhythm-pattern graphic: Strong accent on the first beat of each measure in simple or compound meter
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The dance was performed in aristocratic ballrooms and courtly settings across Europe, including the French court at Versailles and grand ballrooms in Vienna.
@@ -91,9 +92,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Anglaise (dance) (France). Meter 2/4, 3/4, 6/8. Tempo about 125 bpm. Rhythm pattern: Strong accent on the first beat of each measure in simple or compound meter. Instruments: Harpsichord, Violin, Basso continuo, Strings. Vocal style: Instrumental dance form (occasional adaptation of English ballad melodies). Form: Binary or suite movement form, often with metric shifts in regional variants. Mood: Lively, Accented, Spirited, Social. It should sound like this: Bright, strongly accented instrumental Baroque and Classical music marked by emphatic first beats, driving duple or triple rhythms, and clear binary structural phrasing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Anglaise (dance) (France). Meter 2/4, 3/4, 6/8. Rhythm pattern: Strong accent on the first beat of each measure in simple or compound meter. Instruments: Harpsichord, Violin, Basso continuo, Strings. Vocal style: Instrumental dance form (occasional adaptation of English ballad melodies). Form: Binary or suite movement form, often with metric shifts in regional variants. Mood: Lively, Accented, Spirited, Social. It should sound like this: Bright, strongly accented instrumental Baroque and Classical music marked by emphatic first beats, driving duple or triple rhythms, and clear binary structural phrasing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 87 bpm); lesson_full (chapters: dance it to the music, 240 s, 125 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Suite No. 3 in B minor, BWV 814: IV. Anglaise — Johann Sebastian Bach; Ouverture in F-sharp minor for strings and basso continuo: III. Anglaise — Georg Philipp Telemann; French Suites, BWV 812-817 — Johann Sebastian Bach, Andrew Arthur (2026)
 
@@ -114,9 +115,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
+None: the teaching of this dance is withheld.
 
 Sources (2): https://en.wikipedia.org/wiki/Anglaise_(dance); https://www.wikidata.org/wiki/Q141353903

@@ -2,7 +2,7 @@
  "slug": "bhangra",
  "name": "Bhangra",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-22T17:06:10Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An experienced Punjabi folk dancer and dhol player who combines historical knowledge with energetic, ground-up rhythmic instruction.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Bhangra",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the syncopated knee bounce and upright posture matching the dhol beat..",
-      "Level: Level 1: The Pulse. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced Punjabi folk dancer and dhol player who combines historical knowledge with energetic, ground-up rhythmic instruction."
+      "Level: Level 1: The Pulse. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -381,8 +379,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate thrusting overhead arms and basic forward kicks..",
-      "Level: Level 2: Arms and Elevation. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced Punjabi folk dancer and dhol player who combines historical knowledge with energetic, ground-up rhythmic instruction."
+      "Level: Level 2: Arms and Elevation. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -533,8 +530,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute explosive leaps and respond to boli phrase changes..",
-      "Level: Level 3: Leaps and Transitions. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced Punjabi folk dancer and dhol player who combines historical knowledge with energetic, ground-up rhythmic instruction."
+      "Level: Level 3: Leaps and Transitions. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -846,6 +842,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "5-6-7-8",
@@ -927,6 +924,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "f5bbc323c5bf98f8300841f86f26a0ad1b225f13f3d0d7d57ca7b2c943d0bc88",
+ "input_fingerprint": "abd882f2b962ef0bee8a91f27c9fbb4af4aea0231d1956d249f42ea3471814c1",
  "hero_checked": null
 }

@@ -1,11 +1,11 @@
 # Kathak — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 5/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A disciplined Guru who emphasizes both the mathematical precision of the feet and the soulful storytelling of the eyes.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Kathak, Kathak Nritya, Katthak, Natwari Nritya
 
 ## Episode 1 · Meet Kathak · 8 min
@@ -112,10 +112,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: ta-thei-thei-tat / aa-thei-thei-tat
-Demonstration: views used by most teachers: front, side; tempo progression: slow → full
-Cues: heels together toes apart; body straight; shoulders down and back; look at your right; open your hands; chin up; 5 6 7 go; step cross step together; 1 2 3 4 5 6 7 8
-Common mistakes the studied teachers name: incorrect energy and pull during turns
+None: the teaching of this dance is withheld.
 
 Sources (7): https://en.wikipedia.org/wiki/Kathak; https://www.wikidata.org/wiki/Q949256; https://es.wikipedia.org/wiki/Kathak; https://fr.wikipedia.org/wiki/Kathak; https://pt.wikipedia.org/wiki/Kathak; https://de.wikipedia.org/wiki/Kathak; https://archive.org/details/kathakdance00cent

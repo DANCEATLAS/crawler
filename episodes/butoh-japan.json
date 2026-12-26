@@ -2,7 +2,7 @@
  "slug": "butoh-japan",
  "name": "Butoh",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-04T19:15:13Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A practitioner with experience in both Japanese and international butoh lineages.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Butoh",
@@ -221,8 +220,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Butoh.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A practitioner with experience in both Japanese and international butoh lineages."
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -364,8 +362,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Butoh.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A practitioner with experience in both Japanese and international butoh lineages."
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -507,8 +504,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Butoh.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A practitioner with experience in both Japanese and international butoh lineages."
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -822,6 +818,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "",
@@ -869,6 +866,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "cd22f3aac4d46e31be411ee3eaf5477f901321fc5abc60a88f1b2117d473d14c",
+ "input_fingerprint": "c3a7e75282a55934e195cbd7d49cbad492bedc38cee3f040b0565687ca64c44a",
  "hero_checked": "pass"
 }

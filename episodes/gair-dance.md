@@ -1,11 +1,11 @@
 # Gair dance — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced Rajasthani folk master who emphasizes communal coordination, rhythmic precision, and martial presence.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Gair dance, Gair Ghalna, Gair Ghumna, Gair Khelna, Gair Nachna
 
 ## Episode 1 · Meet Gair dance · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master basic circle travel and stick strikes.
 NARRATION: Level: Novice. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Rajasthani folk master who emphasizes communal coordination, rhythmic precision, and martial presence.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +119,7 @@ NARRATION: Step 1: Form two concentric circles, with women in the inner circle a
 NARRATION: Step 2: Step rhythmically in a clockwise direction while striking khanda sticks in time with the drums
 NARRATION: Footwork from the sources: Series of intricate pattern steps and directional circle changes
 NARRATION: Drill: Step to a steady drum beat in a clockwise ring
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -167,7 +166,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Incorporate half-swirls and directional switching.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Rajasthani folk master who emphasizes communal coordination, rhythmic precision, and martial presence.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +187,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Switch circle layers, moving men into the inner circle and women to the outer ring
 NARRATION: Drill: Execute a controlled half-swirl turn while maintaining foot placement
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -236,7 +234,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Perform intricate footwork and martial styling.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Rajasthani folk master who emphasizes communal coordination, rhythmic precision, and martial presence.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,7 +256,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Execute half-swirl turns to flare the pleated tunic or skirt
 NARRATION: Step 2: Switch circle layers, moving men into the inner circle and women to the outer ring
 NARRATION: Drill: Accelerate footwork to complex rhythmic patterns
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -325,9 +322,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Gair_dance; https://www.wikidata.org/wiki/Q5517326

@@ -2,7 +2,7 @@
  "slug": "mens-fancy-dance",
  "name": "Men's Fancy Dance",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-10T18:40:39Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Experienced powwow dancer.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Men's Fancy Dance",
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Learn basic rhythmic stepping..",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: Experienced powwow dancer."
+      "Level: Beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -374,8 +372,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Men's Fancy Dance.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: Experienced powwow dancer."
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -521,8 +518,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Men's Fancy Dance.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: Experienced powwow dancer."
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -775,6 +771,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "",
@@ -783,11 +780,7 @@
    "views used by most teachers: front",
    "tempo progression: full"
   ],
-  "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
-  ],
+  "cues": [],
   "common_mistakes": [],
   "segment_order": [
    "intro",
@@ -811,6 +804,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ba709ac5575104b0faf908368afc46d07e2b4aa5d1b309556620e5efc905615c",
+ "input_fingerprint": "3e1b8b68374d0364168c43dc93f5d835c30e746fcfcb1e9928bb7bfefe7e26df",
  "hero_checked": "pass"
 }

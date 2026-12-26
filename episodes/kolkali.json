@@ -2,7 +2,7 @@
  "slug": "kolkali",
  "name": "Kolkali",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-14T15:59:45Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A traditional practitioner grounded in regional folk arts and martial conditioning.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Kolkali"
@@ -231,8 +230,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Learn the basic circular walking step and rhythm..",
-      "Level: Level 1. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A traditional practitioner grounded in regional folk arts and martial conditioning."
+      "Level: Level 1. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -380,8 +378,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Introduce stick striking in pairs..",
-      "Level: Level 2. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A traditional practitioner grounded in regional folk arts and martial conditioning."
+      "Level: Level 2. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -529,8 +526,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute deep bends and accelerated tempo..",
-      "Level: Level 3. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A traditional practitioner grounded in regional folk arts and martial conditioning."
+      "Level: Level 3. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -796,6 +792,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4",
@@ -838,6 +835,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "c7f74071a87d9ce0c41734d9ddc95b4725702a374c8eddcb06924c70d39ce066",
+ "input_fingerprint": "d52e1831340a61e9d1eca76d9dd00782c7d31655fb4e8320ea55aa83e335a67d",
  "hero_checked": "pass"
 }

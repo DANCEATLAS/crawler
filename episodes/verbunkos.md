@@ -1,11 +1,11 @@
 # Verbunkos — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An exacting Hungarian folk dancer and dance historian who treats every slap of the boot as both musical percussion and living military history.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Verbunkos, verbunk, verbounko, verbunko, verbunkas
 
 ## Episode 1 · Meet Verbunkos · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the proud military stance and slow dotted step of the opening section..
 NARRATION: Level: Lassú Stride and Posture. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An exacting Hungarian folk dancer and dance historian who treats every slap of the boot as both musical percussion and living military history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -123,7 +122,7 @@ NARRATION: Step 1: Lassú opening: step slowly and deliberately in place or alon
 NARRATION: Step 2: Spur-click accents: bring heels together sharply during pauses or at cadence points.
 NARRATION: Footwork from the sources: Slow measured steps transitioning to fast running-note footwork, spur clicks, and jumps
 NARRATION: Drill: Practice holding an upright spine with chest lifted and hands resting firmly at hips.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Coordinate hand strikes against boots while maintaining rhythmic consistency..
 NARRATION: Level: Boot-Slapping Cadence. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An exacting Hungarian folk dancer and dance historian who treats every slap of the boot as both musical percussion and living military history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +191,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Jump finale: perform elevated jumps with spur clicks in mid-air and landing into a solid stance.
 NARRATION: Drill: Drill standing single-hand slaps against the outer boot shaft on upbeat counts.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -241,7 +239,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute the high-energy jump finale with mid-air clicks and boot accents..
 NARRATION: Level: The Friss Acceleration. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An exacting Hungarian folk dancer and dance historian who treats every slap of the boot as both musical percussion and living military history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +262,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Boot-slap (csapás): execute percussive strikes with palms against the calves and leather boots during jump landings.
 NARRATION: Step 2: Jump finale: perform elevated jumps with spur clicks in mid-air and landing into a solid stance.
 NARRATION: Drill: Execute rapid running-step transitions matching accelerating music.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -330,9 +327,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (6): https://en.wikipedia.org/wiki/Verbunkos; https://www.wikidata.org/wiki/Q220535; https://es.wikipedia.org/wiki/Verbunkos; https://fr.wikipedia.org/wiki/Verbunkos; https://pt.wikipedia.org/wiki/Verbunkos; https://de.wikipedia.org/wiki/Verbunkos

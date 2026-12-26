@@ -2,7 +2,7 @@
  "slug": "hiplet",
  "name": "Hiplet",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-21T17:38:28Z",
  "qc_score": 9.5,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Encouraging, highly disciplined, technically rigorous master teacher dedicated to cultural inclusion.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Hiplet"
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master fundamental ballet alignment and pointe stability.",
-      "Level: Foundation. Difficulty of the dance overall: advanced.",
-      "Your instructor: Encouraging, highly disciplined, technically rigorous master teacher dedicated to cultural inclusion."
+      "Level: Foundation. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -376,8 +374,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Introduce torso isolations while en pointe.",
-      "Level: Fusion. Difficulty of the dance overall: advanced.",
-      "Your instructor: Encouraging, highly disciplined, technically rigorous master teacher dedicated to cultural inclusion."
+      "Level: Fusion. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -525,8 +522,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute full syncopated Hiplet choreography.",
-      "Level: Performance. Difficulty of the dance overall: advanced.",
-      "Your instructor: Encouraging, highly disciplined, technically rigorous master teacher dedicated to cultural inclusion."
+      "Level: Performance. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -780,6 +776,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "5-6-7-8",
@@ -788,23 +785,9 @@
    "views used by most teachers: front, back",
    "tempo progression: full"
   ],
-  "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
-  ],
+  "cues": [],
   "common_mistakes": [],
-  "segment_order": [
-   "welcome",
-   "body",
-   "count",
-   "step",
-   "step",
-   "combine",
-   "mistakes",
-   "music",
-   "recap"
-  ],
+  "segment_order": [],
   "steps_as_taught": []
  },
  "gaps": [
@@ -820,6 +803,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "c21be4b5797054f6901736b0558796ac15b139edd39d545b19854a7ea073b470",
+ "input_fingerprint": "ef33997a3ccbc6024af8ff71a81187e4066671df755248bd91fc90ad14ebb7d5",
  "hero_checked": "pass"
 }

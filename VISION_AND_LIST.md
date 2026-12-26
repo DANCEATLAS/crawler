@@ -1,6 +1,6 @@
 # Dance Atlas: what it is for, and the whole list
 
-_The machine wrote this page on 2026-12-25 from `pipeline/purpose.py` and `pipeline_state/checklist.json`. It is made to be read in full at the start of every session (`LEDGER.md`, rule 19): first what the product is for, then every line of the list kept by hand, with its state. Having read it, the session says, unasked, what brings the product closer to the vision. Nothing here is written by hand. The longer copies: `LEDGER.md`, "What this is for"; `CHECKLIST.md`, every line with what is not understood about it._
+_The machine wrote this page on 2026-12-26 from `pipeline/purpose.py` and `pipeline_state/checklist.json`. It is made to be read in full at the start of every session (`LEDGER.md`, rule 19): first what the product is for, then every line of the list kept by hand, with its state. Having read it, the session says, unasked, what brings the product closer to the vision. Nothing here is written by hand. The longer copies: `LEDGER.md`, "What this is for"; `CHECKLIST.md`, every line with what is not understood about it._
 
 ## What it is for
 
@@ -72,8 +72,8 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
-| **L0.1** The best teacher | partial | 270 | 11 | 211 | 48 |
-| **L0.2** The widest knowledge | partial | 301 | 24 | 90 | 187 |
+| **L0.1** The best teacher | partial | 271 | 11 | 212 | 48 |
+| **L0.2** The widest knowledge | partial | 305 | 24 | 90 | 191 |
 | **L0.3** Its behaviour fitted to each person | nothing | 113 | 4 | 28 | 81 |
 | **L0.4** People want to keep using it | nothing | 63 | 2 | 8 | 53 |
 
@@ -111,7 +111,7 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 72, worse: 11, new: 126, gone: 0
+better: 62, worse: 11, new: 135, gone: 0
 - better: **X.chair.motion_engineer** from nothing to partial (2026-12-25)
 - better: **N.stage.pedagogy** from partial to nightly (2026-12-25)
 - better: **X.chair.glasses_engineer** from nothing to partial (2026-12-24)
@@ -122,7 +122,7 @@ better: 72, worse: 11, new: 126, gone: 0
 - better: **T.topic.reading_a_feeling_from_a_voice** from nothing to partial (2026-12-23)
 - better: **T.topic.the_smallest_reactions** from nothing to partial (2026-12-23)
 - better: **X.chair.teacher_of_thirty_years** from nothing to partial (2026-12-23)
-- and 73 more: `CHECKLIST.md` has each
+- and 63 more: `CHECKLIST.md` has each
 
 ## What waits for a session
 
@@ -134,7 +134,7 @@ better: 72, worse: 11, new: 126, gone: 0
   - **X1.6.1.m1** Each fact carries its precise geographic place, date of record, cultural group, and specific dance variant version.
   - and 11 more: `CHECKLIST.md` has each
 - Candidates of the red team waiting for a judgement: 41.
-- Lines never gone over by a session: 796.
+- Lines never gone over by a session: 799.
 - What only the owner can decide, and is not decided:
   - **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? (never put to him)
   - **Q4** In which countries first? (never put to him)
@@ -142,7 +142,7 @@ better: 72, worse: 11, new: 126, gone: 0
   - **Q6** When the learner is a child of five, who wears the device: is the learner then the adult who leads the children? (never put to him)
   - **Q8** May the repository be connected to the assistant's own platform, so that the assistant can change the machine when his browser is closed, and later be given regular work without him? (put to him on 2026-12-19, no answer)
 
-## Every line kept by hand (603), by domain
+## Every line kept by hand (608), by domain
 
 `[x]` works (made every night, shown, or a rule kept), `[~]` works in part, `[ ]` does not work, is on paper only, or is not known. A line longer than 140 characters is cut here at a word and ends in …; `CHECKLIST.md` has it whole. Lines that work, stand side by side under one line and have nothing beneath them are given together, by what they are called. Lines of which nothing exists or nothing is known, standing the same way, are given together too, each by its first words: read the domain in `CHECKLIST.md`, in full, before working in it.
 
@@ -233,11 +233,12 @@ better: 72, worse: 11, new: 126, gone: 0
 - [ ] **P8** Remembering the person: what is kept, with consent, and carried to another platform
 - [~] **P9** The person's language and manners: the mother tongue; praise and correction differ between cultures
 
-### T. The mentor: how dancing is taught (41 lines: 2 work, 16 in part, 23 do not)
+### T. The mentor: how dancing is taught (42 lines: 2 work, 17 in part, 23 do not)
 - [~] **T1** The crowd wisdom of the best teachers: lessons studied, practices drawn, the mavericks found
   - [~] **T1.1** The learner's voice without the video service's comments: what teachers say on film, studies, our own learners
   - [x] **T1.2** When it is hard: the difficulty as teachers name it on film, what they do at the hard moment, what they offer; three teachers or more
   - [~] **T1.3** What still stands on learners' comments alone is named and counted, so that its removal can be put to the owner exactly
+  - [~] **T1.4** No sentence about how to teach is typed into a pack: a pack names where the research stands and copies none of it
 - [ ] **T10** The culture taught beside the steps without slowing the lesson
 - [ ] **T11** Teaching a group; teaching a child with a parent
 - [ ] **T12** The examination: a bank of conversations that any future BDF must pass before it meets a person
@@ -285,7 +286,7 @@ better: 72, worse: 11, new: 126, gone: 0
 - [~] **V8** Arms, hands, head: what makes it look like the dance
 - [ ] **V9** The feel: what makes steps into dancing
 
-### M. The music school (25 lines: 0 work, 6 in part, 19 do not)
+### M. The music school (26 lines: 0 work, 7 in part, 19 do not)
   - [ ] **M.go.1** The owner's go, written in …; **M.go.2** A maker; **M.go.3** The maker's adapter, one small …; **M.go.4** A measure of our own; **M.go.5** A place for the sound that is not …; **M.go.6** The first pieces are heard by a …; **M.go.7** A piece is offered only with its … (7 lines of which nothing exists or is known; `CHECKLIST.md` has each)
 - [~] **M1** The music a dance is danced to, by its own name, with two witnesses
 - [ ] **M10** The judgement of those who know the style
@@ -298,6 +299,7 @@ better: 72, worse: 11, new: 126, gone: 0
 - [~] **M6** Teaching music of our own: orders, levels, the gate, the line, what the go day needs
   - [ ] **M6.1** The score is ours, and every instrument has its own track
   - [ ] **M6.2** What a maker of music may be given to listen to, and the rights in that
+  - [~] **M6.3** A tempo stands in a text the writer was given, beside a word of tempo, or the profile states none
 - [ ] **M7** A playlist in the person's own …; **M8** Teaching the music itself …; **M9** Music fitted to the person: a … (3 lines of which nothing exists or is known; `CHECKLIST.md` has each)
 
 ### W. The worlds (16 lines: 0 work, 3 in part, 13 do not)
@@ -461,7 +463,7 @@ better: 72, worse: 11, new: 126, gone: 0
   - [~] **X8.7** The candidates are judged
   - [ ] **X8.8** Two wordings of one thing are known to be one
 
-### C. Care and law (22 lines: 2 work, 4 in part, 16 do not)
+### C. Care and law (23 lines: 2 work, 5 in part, 16 do not)
 - [ ] **C1** Children and machines that befriend: the law of each place, a parent's tools, the age assured
   - [ ] **C1.m1** The age of the person is known …; **C1.m2** A parent's tools: to allow, to …; **C1.m3** What of a child's voice, picture … (3 lines of which nothing exists or is known; `CHECKLIST.md` has each)
 - [ ] **C10** A person in distress: what BDF does, and what it never does
@@ -480,10 +482,11 @@ better: 72, worse: 11, new: 126, gone: 0
   - [x] **C7.1** A ruling belongs to a context and rests on the community's own published words; among entries of one dance, withheld wins
   - [ ] **C7.2** A dance held back is opened by a reading against what its own community published; no such reading exists
   - [x] **C7.3** No page calls sacred a dance it teaches: a dance filed under ritual and sacred and read as open shows no family in the open files
+  - [~] **C7.4** A withheld dance carries no teaching in any file: no formula in its pack, no pattern of its own in the study of lessons
 - [ ] **C8** Who answers when someone is hurt; the terms a person accepts
 - [ ] **C9** BDF says it is a machine, and says what it does not know
 
-### O. Money and organisation (48 lines: 22 work, 13 in part, 13 do not)
+### O. Money and organisation (49 lines: 22 work, 14 in part, 13 do not)
 - [ ] **O1** Grants: which funders, and the proof each asks for
 - [ ] **O10** The people a launch cannot do without, in a company that is to stay lean
 - [x] **O11** Now: only instruments that cost no money
@@ -501,6 +504,7 @@ better: 72, worse: 11, new: 126, gone: 0
   - [x] **O14.22** The owner's other project on the window's platform costs nothing: its jobs stay paused
   - [ ] **O14.23** Before an action that cannot be undone, it is certain that nothing breaks as a result (the owner, 17 November)
   - [x] **O14.24** No public file holds a learner's sentence, a contact from a film's title or a score; no comment is asked for
+  - [~] **O14.25** The description of a film or a picture from an open archive keeps no address for mail; the door counts one and fails the run
 - [ ] **O15** So complete that nobody thinks it is easy to copy (30 November)
 - [ ] **O16** A lean company that works by small means and large quantities
 - [ ] **O2** What the go day for music costs
@@ -520,12 +524,13 @@ better: 72, worse: 11, new: 126, gone: 0
 - [ ] **O8** The body that receives grants: its legal form
 - [ ] **O9** The names: Dance Atlas, BDF: whether they are free to use
 
-### N. The machine (19 lines: 1 work, 13 in part, 5 do not)
+### N. The machine (20 lines: 1 work, 14 in part, 5 do not)
 - [~] **N1** The night runs by itself; a failure is seen and said
   - [~] **N1.1** The record of runs holds real runs and nothing else
   - [~] **N1.2** GitHub switches a public repository's schedules off after 60 days with no activity: the night's own commits, and a keeper in the watchdog …
   - [ ] **N1.3** Two runs can wait at once: a run that waits is not cancelled when another comes to wait
   - [x] **N1.9** The night's first step reaches no network: a test that would is refused there and named, and the step fails on the name
+  - [~] **N1.10** A pack is rewritten only when what it carries changed: a lesson studied in a family moves no pack but the dance's own
   - [~] **N1.m1** A stage's error is seen without opening the record: a stage that raises makes the run fail; an error a stage writes in its own record …
 - [ ] **N10** The records stay short enough to be read
   - [~] **N10.1** One page made to be read in full at the start of every session: what the product is for, and every line of this list kept by hand with its …
@@ -636,13 +641,13 @@ better: 72, worse: 11, new: 126, gone: 0
 - [ ] **A8** Teaching for the dances nobody filmed a lesson of: from written descriptions
 - [~] **A9** The films each dance rests on: still there, how old, the moments to show
 
-## The lines the machine counts (721), by kind
+## The lines the machine counts (726), by kind
 
 Each is bound to a thing the machine makes or keeps (a stage of the night, a subject of study, a hole, an open item of the ledger) and takes its state from it. `CHECKLIST.md` writes each one out.
 - `topic`: 147 lines: 0 work, 144 in part, 3 do not
-- `hole`: 119 lines: 0 work, 0 in part, 119 do not
+- `hole`: 123 lines: 0 work, 0 in part, 123 do not
 - `board`: 110 lines: 41 work, 35 in part, 34 do not
-- `ledger`: 88 lines: 0 work, 0 in part, 88 do not
+- `ledger`: 89 lines: 0 work, 0 in part, 89 do not
 - `stage`: 47 lines: 31 work, 12 in part, 4 do not
 - `need`: 44 lines: 0 work, 16 in part, 28 do not
 - `practice`: 43 lines: 0 work, 43 in part, 0 do not
@@ -652,4 +657,4 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `watch`: 14 lines: 0 work, 8 in part, 6 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 74291 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 74954 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

@@ -1,11 +1,11 @@
 # Awa Odori — episode pack
 
-*Status: withheld-chapters · built 2026-12-24 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A spirited 'ren' leader from Tokushima, wearing a colorful happi, who emphasizes energy over perfection.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Awa Odori, Awa Dance, Fool's Dance, Aho Odori, Awaodori
 
 ## Episode 1 · Meet Awa Odori · 8 min
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The music is a two-beat rhythm called 'zomeki.' Key instruments include the shamisen (lute), taiko (drum), shinobue (flute), and kane (bell).
 NARRATION: The central song is 'Awa Yoshikono,' a localized folk song.
 NARRATION: Listen for the Shamisen, Taiko, Shinobue, Kane.
-NARRATION: The pulse is 2/4 at about 120 beats a minute.
+NARRATION: The pulse is 2/4.
 NARRATION: A high-pitched, piercing shinobue flute melody floats over a dense layer of rapid taiko drumming and the constant, metronomic 'ching' of the kane bell. The shamisen provides a percussive melodic drive, punctuated by loud, rhythmic shouts from the dancers.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Awa Yoshikono Bushi — Traditional
 ON SCREEN: Waveform or rhythm-pattern graphic: Driving, syncopated two-beat rhythm with sharp metallic accents on the off-beat.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Men wear 'happi' (short jackets) or 'yukata' with 'tenugui' headbands and 'tabi' socks.
@@ -92,9 +93,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Awa Odori (Japan). Meter 2/4. Tempo about 120 bpm. Rhythm pattern: Driving, syncopated two-beat rhythm with sharp metallic accents on the off-beat.. Instruments: Shamisen, Taiko, Shinobue, Kane. Vocal style: Chanted call-and-response (hayashi kotoba) and melodic folk singing (Yoshikono-bushi).. Form: Continuous processional loop with alternating sung verses and rhythmic chanting.. Mood: frenzied, exuberant, rhythmic, anarchic. It should sound like this: A high-pitched, piercing shinobue flute melody floats over a dense layer of rapid taiko drumming and the constant, metronomic 'ching' of the kane bell. The shamisen provides a percussive melodic drive, punctuated by loud, rhythmic shouts from the dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Awa Odori (Japan). Meter 2/4. Rhythm pattern: Driving, syncopated two-beat rhythm with sharp metallic accents on the off-beat.. Instruments: Shamisen, Taiko, Shinobue, Kane. Vocal style: Chanted call-and-response (hayashi kotoba) and melodic folk singing (Yoshikono-bushi).. Form: Continuous processional loop with alternating sung verses and rhythmic chanting.. Mood: frenzied, exuberant, rhythmic, anarchic. It should sound like this: A high-pitched, piercing shinobue flute melody floats over a dense layer of rapid taiko drumming and the constant, metronomic 'ching' of the kane bell. The shamisen provides a percussive melodic drive, punctuated by loud, rhythmic shouts from the dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Awa Yoshikono Bushi — Traditional
 
@@ -115,9 +116,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 2-beat rhythm
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: 2-beat rhythm; leg movements; arm movements; let's dance awaodori; raise your leg slightly higher than knee-length; raise both your arms up high
+None: the teaching of this dance is withheld.
 
 Sources (6): https://en.wikipedia.org/wiki/Awa_Dance_Festival; https://www.wikidata.org/wiki/Q1185363; https://es.wikipedia.org/wiki/Awa_Odori; https://fr.wikipedia.org/wiki/Awa-odori; https://de.wikipedia.org/wiki/Awa_Odori; https://it.wikipedia.org/wiki/Awa_Odori

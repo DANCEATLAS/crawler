@@ -1,11 +1,11 @@
 # Buchaechum — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An elegant, precise master instructor of traditional Korean dance focusing on spatial harmony, wrist control, and floor lightness.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Buchaechum, Fan dance, Korean fan dance, Buchae chum
 
 ## Episode 1 · Meet Buchaechum · 9 min
@@ -45,12 +45,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Buchaechum is performed to traditional Korean musical styles, most frequently minyo (folk song) or sanjo (instrumental solo compositions).
 NARRATION: Court orchestra pieces and shamanic ritual music are also utilized depending on the setting.
 NARRATION: Listen for the Mulberry paper fans (percussive acoustic snap), Traditional Korean folk ensemble instruments.
-NARRATION: The pulse is 3/4 or 6/8 traditional Korean rhythmic cycles (jangdan) at about 90 beats a minute.
+NARRATION: The pulse is 3/4 or 6/8 traditional Korean rhythmic cycles (jangdan).
 NARRATION: Bright folk song or instrumental solo music combined with the sharp unison cracking sound of rigid mulberry paper fans snapping open.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Traditional folk minyo or instrumental sanjo phrasing punctuated by unison fan snaps
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The performance costume is based on traditional Korean royal court attire.
@@ -95,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master fan hold and the face reveal gesture.
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An elegant, precise master instructor of traditional Korean dance focusing on spatial harmony, wrist control, and floor lightness.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,8 +111,9 @@ NARRATION: Count: 1-2-3-4-5. The meter is 3/4 or 6/8 traditional Korean rhythmic
 NARRATION: Rhythm pattern: Traditional folk minyo or instrumental sanjo phrasing punctuated by unison fan snaps.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Seated posture with face obscured by folded fan
@@ -155,7 +156,7 @@ OPTIONS: Seated or supported option: Perform fan opening, closing, face reveal, 
 NARRATION: Count-in: 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -171,7 +172,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the gliding tiptoe step with steady upper body.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An elegant, precise master instructor of traditional Korean dance focusing on spatial harmony, wrist control, and floor lightness.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,8 +187,9 @@ NARRATION: Count: 1-2-3-4-5. The meter is 3/4 or 6/8 traditional Korean rhythmic
 NARRATION: Rhythm pattern: Traditional folk minyo or instrumental sanjo phrasing punctuated by unison fan snaps.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Group formation into flower blossom, wave, or butterfly patterns
@@ -230,7 +231,7 @@ OPTIONS: Seated or supported option: Perform fan opening, closing, face reveal, 
 NARRATION: Count-in: 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Troupe formation creating dynamic floral blossoms, wave ripples, and organic nature shapes
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -246,7 +247,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Perform complex group formations and wave ripples.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An elegant, precise master instructor of traditional Korean dance focusing on spatial harmony, wrist control, and floor lightness.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,8 +262,9 @@ NARRATION: Count: 1-2-3-4-5. The meter is 3/4 or 6/8 traditional Korean rhythmic
 NARRATION: Rhythm pattern: Traditional folk minyo or instrumental sanjo phrasing punctuated by unison fan snaps.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Synchronized fan snap opening to produce mulberry paper acoustic accent
@@ -305,7 +306,7 @@ OPTIONS: Seated or supported option: Perform fan opening, closing, face reveal, 
 NARRATION: Count-in: 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Troupe formation creating dynamic floral blossoms, wave ripples, and organic nature shapes
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -318,9 +319,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Buchaechum (South Korea). Meter 3/4 or 6/8 traditional Korean rhythmic cycles (jangdan). Tempo about 90 bpm. Rhythm pattern: Traditional folk minyo or instrumental sanjo phrasing punctuated by unison fan snaps. Instruments: Mulberry paper fans (percussive acoustic snap), Traditional Korean folk ensemble instruments. Vocal style: Optional minyo traditional folk singing. Form: Sectional form transitioning from slow introductory rising movement to animated group formations. Mood: joyful, elegant, flowing, spring-like, percussive. It should sound like this: Bright folk song or instrumental solo music combined with the sharp unison cracking sound of rigid mulberry paper fans snapping open. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Buchaechum (South Korea). Meter 3/4 or 6/8 traditional Korean rhythmic cycles (jangdan). Rhythm pattern: Traditional folk minyo or instrumental sanjo phrasing punctuated by unison fan snaps. Instruments: Mulberry paper fans (percussive acoustic snap), Traditional Korean folk ensemble instruments. Vocal style: Optional minyo traditional folk singing. Form: Sectional form transitioning from slow introductory rising movement to animated group formations. Mood: joyful, elegant, flowing, spring-like, percussive. It should sound like this: Bright folk song or instrumental solo music combined with the sharp unison cracking sound of rigid mulberry paper fans snapping open. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 62 bpm); lesson_full (chapters: dance it to the music, 240 s, 90 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 
@@ -339,7 +340,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 5
 Cues: five times; put your right leg out; open; one-two-three-four; stop

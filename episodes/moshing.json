@@ -2,7 +2,7 @@
  "slug": "moshing",
  "name": "moshing",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-20T19:20:43Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An aging hardcore veteran with a background in physics, blending street-smarts with crowd dynamics theory.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "moshing",
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the vertical pogo and basic pit awareness.",
-      "Level: The Foundation. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An aging hardcore veteran with a background in physics, blending street-smarts with crowd dynamics theory."
+      "Level: The Foundation. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -374,8 +372,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Navigate the Circle Pit and the Two-Step.",
-      "Level: The Flow. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An aging hardcore veteran with a background in physics, blending street-smarts with crowd dynamics theory."
+      "Level: The Flow. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -525,8 +522,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Safe collision and the Wall of Death.",
-      "Level: The Interaction. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An aging hardcore veteran with a background in physics, blending street-smarts with crowd dynamics theory."
+      "Level: The Interaction. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -809,6 +805,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "5-6-7-8",
@@ -861,6 +858,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "e64043a6d56d2f64f0eeb0685cd8bbbd5da534600fd8d46bd78f224001d1b9bb",
+ "input_fingerprint": "4173533129037c4415a1ef7939ecb1b2a2db391093cd2eab2b4ef57726e84a49",
  "hero_checked": "pass"
 }

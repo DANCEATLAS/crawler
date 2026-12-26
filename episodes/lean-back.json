@@ -2,7 +2,7 @@
  "slug": "lean-back",
  "name": "Lean Back",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-03T12:11:18Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An urban dance historian with a deep knowledge of 2000s hip-hop club culture",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Lean Back"
@@ -220,8 +219,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Lean Back.",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: An urban dance historian with a deep knowledge of 2000s hip-hop club culture"
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -365,8 +363,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Lean Back.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: An urban dance historian with a deep knowledge of 2000s hip-hop club culture"
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -510,8 +507,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Lean Back.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: An urban dance historian with a deep knowledge of 2000s hip-hop club culture"
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -741,6 +737,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-1-2 / 1-2-3",
@@ -808,6 +805,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "02e3c69d0cdc6b2187140683ce2c7f73b728c14cb2ca542ee8a972b2dae98cea",
+ "input_fingerprint": "8eb4439188bb7936de207569132e7646bc5571599b12459f16802eda2a2734bb",
  "hero_checked": "pass"
 }

@@ -1,11 +1,11 @@
 # Tranky Doo — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A seasoned swing historian with a focus on rhythmic precision and joy.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Tranky Doo, Trunky Doo
 
 ## Episode 1 · Meet Tranky Doo · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the Fall off the Log and basic rhythm.
 NARRATION: Level: The Foundation. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned swing historian with a focus on rhythmic precision and joy.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute Apple Jacks and Shorty George.
 NARRATION: Level: The Jazz Vocabulary. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned swing historian with a focus on rhythmic precision and joy.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -245,7 +243,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Perform the 32-bar sequence with music.
 NARRATION: Level: The Full Routine. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned swing historian with a focus on rhythmic precision and joy.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -337,7 +334,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
 Cues: apple jacks; fall off the log; rock step rocks; boogie back; shorty george; break step; here we go; that's crazy again; 8 and 1; 2 3 4 5 6 7 8

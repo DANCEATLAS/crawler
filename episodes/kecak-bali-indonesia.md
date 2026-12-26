@@ -1,11 +1,11 @@
 # Kecak — episode pack
 
-*Status: withheld-chapters · built 2026-12-23 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): instruments; a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced Balinese performer and scholar knowledgeable in classical dance-drama and traditional vocal percussion.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Kecak, Cak, Ramayana monkey chant, Ketjak, Kechak
 
 ## Episode 1 · Meet Kecak · 8 min
@@ -114,9 +114,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: the teacher uses rhythmic vocal syllables like 'yangir', 'ca
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: yangir yangur yanger yangsir; cak-e cak-cak-e; cak-e cak-e cak-e; cakcak-cak-e; cak-ecak ecak ecak-ecak; silakan disimak dengan baik
+None: the teaching of this dance is withheld.
 
 Sources (5): https://en.wikipedia.org/wiki/Kecak; https://www.wikidata.org/wiki/Q1737691; https://es.wikipedia.org/wiki/Kechak; https://fr.wikipedia.org/wiki/Kecak; https://de.wikipedia.org/wiki/Kecak

@@ -1,25 +1,26 @@
 # Aerial dance — episode pack
 
-*Status: draft · built 2026-12-23 · judge 9.85 · 6/6 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced aerial choreographer emphasizing safety, core engagement, and spatial awareness.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Aerial dance, Aerial modern dance, Vertical dance, Telas acrobáticas, Danza aérea en telas
 
 ## Episode 1 · Meet Aerial dance · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: This is aerial dance, spanning the 1970s to the present.
+NARRATION: Dancing on Air: The Vertical Stage
+NARRATION: This is Aerial dance. 1970s–present.
 ON SCREEN: Hero video, first 10 seconds (gLt_4CBdqlA)
 ON SCREEN: Title card: Aerial dance · United States · 1970s–present
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Aerial modern dance is first recognized in the United States in the 1970s.
-NARRATION: Trisha Brown pioneers suspended movement with her equipment pieces between 1968 and 1971, placing pedestrian dancers on vertical walls.
-NARRATION: In the San Francisco Bay Area, Terry Sendgraff develops single-point trapeze dance in the early 1970s, establishing the motivity trapeze before retiring in 2005.
+NARRATION: Aerial modern dance was first recognized in the United States in the 1970s.
+NARRATION: Trisha Brown pioneered suspended movement with her 'equipment pieces' between 1968 and 1971, placing pedestrian dancers on vertical walls.
+NARRATION: In the San Francisco Bay Area, Terry Sendgraff developed single-point trapeze dance in the early 1970s, establishing the 'motivity' trapeze before retiring in 2005.
 ON SCREEN: Map: United States · Global
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
@@ -32,9 +33,9 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Performers interact with suspended apparatuses such as low-flying trapezes, vertical ropes, or aerial silks.
-NARRATION: Dancers engage low-stretch fabrics, often 40 denier nylon measuring 153 to 250 cm wide, using manual grips, foot locks, and torso wraps.
+NARRATION: Dancers engage low-stretch fabrics (often 40 denier nylon measuring 153 to 250 cm wide) using manual grips, foot locks, and torso wraps.
 NARRATION: In vertical dance, dancers wear harnesses attached to ropes, rebounding off walls or executing contemporary extensions while suspended.
-NARRATION: Watch for the motivity trapeze spin and the vertical rebound.
+NARRATION: Watch for Motivity trapeze spin, Vertical rebound.
 ON SCREEN: Hero video full screen, 30–45 s (gLt_4CBdqlA)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Three-dimensional spatial paths, vertical walls, black box rigging, outdoor architectural facades.
@@ -42,7 +43,7 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
 NARRATION: Music ranges from modern theatrical soundscapes to contemporary instrumental scores.
-NARRATION: In large-scale aerial dance theatre shows, such as those by De La Guarda, music integrates with immersive performance art and physical staging.
+NARRATION: In large-scale aerial dance theatre shows, such as those by De La Guarda, music is integrated with immersive performance art and physical staging.
 NARRATION: Choreographic scores range from quiet ambient sounds to high-energy theatrical performance art music supporting aerial momentum.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
@@ -52,22 +53,22 @@ NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Apparatuses include silks, low trapezes, lyra, bungees, and climbing harnesses.
-NARRATION: Silks are typically 16 meters long, folded to 8 meters, and suspended from heights of 6 to 9 meters.
+NARRATION: Silks are typically 16 meters long, folded to 8 meters, suspended from heights of 6 to 9 meters.
 NARRATION: Settings vary from traditional black-box stages to public site-specific architecture like bridges, office buildings, and cliff faces.
 ON SCREEN: Image gallery: 5 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
-NARRATION: Key pioneers include Trisha Brown, Terry Sendgraff, Wanda Moretti, Joanna Haigood of Zaccho Dance Theatre, Amelia Rudolph of Project Bandaloop, and Sally Jacques of Blue Lapis Light.
-NARRATION: Variants include vertical dance, aerial silks or telas acrobáticas, site-specific architectural dance, and single-point low-flying trapeze.
-NARRATION: The form evolves from modern dance experimentalism and European circus arts, including French rope and trapeze traditions.
+NARRATION: Key pioneers include Trisha Brown, Terry Sendgraff, Wanda Moretti, Joanna Haigood (Zaccho Dance Theatre), Amelia Rudolph (Project Bandaloop), and Sally Jacques (Blue Lapis Light).
+NARRATION: Variants include vertical dance (building and cliff harness dance), aerial silks (telas acrobáticas), site-specific architectural dance, and single-point low-flying trapeze.
+NARRATION: Evolved from modern dance experimentalism (Trisha Brown, Terry Sendgraff) and European circus arts (French rope and trapeze traditions).
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Aerial modern dance evolves directly out of 1960s and 1970s contemporary dance exploration.
+NARRATION: Aerial dance is parent of Modern dance: Aerial modern dance evolved out of 1960s-1970s contemporary dance exploration.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
@@ -87,16 +88,15 @@ MUSIC: theme (20 s)
 ## Chapter 1 · First steps — the first steps of Aerial dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 focuses on first steps. Today, we explore the first steps of aerial dance.
-NARRATION: The level is beginner. The overall difficulty of the dance is advanced.
-NARRATION: Your instructor is an experienced aerial choreographer emphasizing safety, core engagement, and spatial awareness.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Aerial dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Your orientation alters depending on harness or apparatus suspension.
-NARRATION: Use a manual grip on fabrics or ropes, selecting a 40 denier fabric width according to your hand size.
-NARRATION: Engage your core for wraps, suspensions, and inversions.
+NARRATION: Altered orientation dependent on harness or apparatus suspension.
+NARRATION: Manual grip on fabrics or ropes; 40 denier fabric width selected according to hand size.
+NARRATION: Engaged core for wraps, suspensions, and inversions.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -155,16 +155,15 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Aerial dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 focuses on building the dance. Today, we build upon our aerial practice.
-NARRATION: The level is intermediate. The overall difficulty of the dance is advanced.
-NARRATION: Your instructor is an experienced aerial choreographer emphasizing safety, core engagement, and spatial awareness.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Aerial dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Your orientation alters depending on harness or apparatus suspension.
-NARRATION: Use a manual grip on fabrics or ropes, selecting a 40 denier fabric width according to your hand size.
-NARRATION: Engage your core for wraps, suspensions, and inversions.
+NARRATION: Altered orientation dependent on harness or apparatus suspension.
+NARRATION: Manual grip on fabrics or ropes; 40 denier fabric width selected according to hand size.
+NARRATION: Engaged core for wraps, suspensions, and inversions.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -184,8 +183,8 @@ COUNTS: none · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: The motivity trapeze spin uses a single-point attachment that allows the trapeze to spin, twist, and fly in circles.
-NARRATION: The vertical rebound uses a harness and a wall surface to push off and explore altered gravity.
+NARRATION: Motivity trapeze spin: Single-point attachment allowed trapeze to spin, twist, and fly in circles.
+NARRATION: Vertical rebound: Dancer in harness uses wall surface to push off and explore altered gravity.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -225,16 +224,15 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Aerial dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 focuses on dancing it fully. Today, we master the complete execution of aerial dance.
-NARRATION: The level is advanced. The overall difficulty of the dance is advanced.
-NARRATION: Your instructor is an experienced aerial choreographer emphasizing safety, core engagement, and spatial awareness.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Aerial dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Your orientation alters depending on harness or apparatus suspension.
-NARRATION: Use a manual grip on fabrics or ropes, selecting a 40 denier fabric width according to your hand size.
-NARRATION: Engage your core for wraps, suspensions, and inversions.
+NARRATION: Altered orientation dependent on harness or apparatus suspension.
+NARRATION: Manual grip on fabrics or ropes; 40 denier fabric width selected according to hand size.
+NARRATION: Engaged core for wraps, suspensions, and inversions.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -254,8 +252,8 @@ COUNTS: none · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: The motivity trapeze spin uses a single-point attachment that allows the trapeze to spin, twist, and fly in circles.
-NARRATION: The vertical rebound uses a harness and a wall surface to push off and explore altered gravity.
+NARRATION: Motivity trapeze spin: Single-point attachment allowed trapeze to spin, twist, and fly in circles.
+NARRATION: Vertical rebound: Dancer in harness uses wall surface to push off and explore altered gravity.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -317,7 +315,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: none
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full
 Cues: keep your feet pointed; use your core; lean your body back; bringing my knees to chest; straightening my legs; bring the left leg in; bending both legs; opening my left arm; lean down; knees up; legs straighten; engage your core

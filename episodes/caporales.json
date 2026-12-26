@@ -2,7 +2,7 @@
  "slug": "caporales",
  "name": "Caporales",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-10T01:03:36Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "A seasoned 'Caporal Mayor' from a historic La Paz fraternity, demanding precision and pride.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Caporales",
    "Caporal",
@@ -338,52 +335,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
-  "counting": "1-2-3-4",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front, back",
-   "tempo progression: slow → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "siempre reboto en ambos pies",
-   "siempre tus rodillas",
-   "siempre sonriendo siempre coqueta",
-   "puntero",
-   "abajo sol",
-   "arriba sol"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "full_demo",
-   "intro",
-   "context",
-   "layering",
-   "breakdown",
-   "music_practice",
-   "recap"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Paso básico de los Caporales",
-    "counts": "1-2-3-4",
-    "description": "Basic step with rebound on half-points alternating feet"
-   },
-   {
-    "name": "Paso básico",
-    "counts": "1-2",
-    "description": "basic bouncing step starting on the left foot"
-   },
-   {
-    "name": "Triángulo",
-    "counts": "1-2-3-4",
-    "description": "stepping in a triangular pattern with ankle and arm coordination"
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "a verified recording to listen to",
   "licensed images (3 needed)"
@@ -398,6 +350,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "395468ae0024bb9cadfed4136c58d3727f56ba0396d1c0f10f898f379910b546",
+ "input_fingerprint": "07c67c7be8c789c9c43a8f0282e6a5596341275681be7f2d4de695431229de3a",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "strip-the-willow",
  "name": "Strip the willow",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:05Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-25T19:40:05Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Warm, energetic Scottish ceilidh caller focused on social fun and clear counting",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Strip the willow"
@@ -218,8 +217,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master partner elbow spin for 16 counts.",
-      "Level: Basic. Difficulty of the dance overall: beginner.",
-      "Your instructor: Warm, energetic Scottish ceilidh caller focused on social fun and clear counting"
+      "Level: Basic. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -266,7 +264,7 @@
       "Drill: Practice linking right elbows and spinning in place for 16 beats"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -364,8 +362,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute single-person stripping down a 4-couple set.",
-      "Level: Intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: Warm, energetic Scottish ceilidh caller focused on social fun and clear counting"
+      "Level: Intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -411,7 +408,7 @@
       "Drill: Practice alternating left elbow turn with line dancer and right elbow turn with partner"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -511,8 +508,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute full joint stripping down the set simultaneously.",
-      "Level: Advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: Warm, energetic Scottish ceilidh caller focused on social fun and clear counting"
+      "Level: Advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -558,7 +554,7 @@
       "Drill: Both partners strip down opposing lines simultaneously without colliding in the aisle"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -751,40 +747,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "count the 9/8 or 6/8 bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -800,6 +767,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "960462a15c9fb6bc83acefc2ef9f7cc69ab59a84d0ee462ac9fead8a068447e8",
+ "input_fingerprint": "506f2dc48c2c372d58a3e363979d5a2c9cd1a591301db302ddb90fe895258fac",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "zapin",
  "name": "Zapin",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-09T21:04:53Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "Majid bin Rawino, a seasoned cultural practitioner and custodian of Zapin Lenga tradition",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Zapin",
    "Zapin dance"
@@ -381,92 +378,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
-  "counting": "1-2-3-4-5-6-7-8",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full"
-  ],
-  "cues": [
-   "sedia",
-   "maju 1 x 8",
-   "undur 1 x 8",
-   "gerak asas 1 x 8"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "breakdown",
-   "music_practice",
-   "recap"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "gerak asas perempuan",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "steps in place, alternating feet; arms bent, elbows at the sides, fists clenched, moving forearms up and down slightly",
-    "t": "0:58"
-   },
-   {
-    "name": "gerak asas lelaki",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "steps in place, alternating feet; arms bent at shoulder height, fists clenched, elbows moving slightly",
-    "t": "1:21"
-   },
-   {
-    "name": "ragam melingkar perempuan",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "steps in a circle, crossing feet; arms bent, elbows at sides, body turning in a circle",
-    "t": "1:44"
-   },
-   {
-    "name": "ragam melingkar lelaki",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "steps in a circle, crossing feet; arms bent at shoulder height, turning in a circle",
-    "t": "2:05"
-   },
-   {
-    "name": "ragam unta perempuan",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "walking steps in a circle; arms bent at sides, moving in a circle",
-    "t": "2:25"
-   },
-   {
-    "name": "ragam unta lelaki",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "walking steps in a circle; arms bent at shoulder height, moving in a circle",
-    "t": "2:46"
-   },
-   {
-    "name": "ragam tepuk perempuan",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "stepping and turning; clapping hands on specific counts while moving in a circle",
-    "t": "3:07"
-   },
-   {
-    "name": "ragam tepuk lelaki",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "stepping and turning; clapping hands on specific counts while moving in a circle",
-    "t": "3:26"
-   },
-   {
-    "name": "ragam gesek-gesek tendang-tendang perempuan",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "brushing and kicking steps; arms bent, hand positioning near shoulder and waist",
-    "t": "3:50"
-   },
-   {
-    "name": "ragam gesek-gesek tendang-tendang lelaki",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "brushing and kicking steps; arms bent at shoulder height, moving in a circle",
-    "t": "4:31"
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
@@ -485,6 +397,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "012f02d6baf152ef239d11977791cce28613b0f7634740a91d593f52f03f1d41",
+ "input_fingerprint": "9674ce124c44ede70b293f29f52211a92ebba7b8422b050632622a7623bc476c",
  "hero_checked": "pass"
 }

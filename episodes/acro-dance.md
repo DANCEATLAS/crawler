@@ -1,18 +1,18 @@
 # Acro dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.7 · 6/6 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-26 · judge 9.7 · 6/6 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the music & instruments section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A professional dancer with a background in both contemporary dance and circus arts.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Acro dance, acrobatic dance, gymnastic dance, acro
 
 ## Episode 1 · Meet Acro dance · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Acrobat of Vaudeville
-NARRATION: This is Acro dance. 20th century to present.
+NARRATION: The Acrobat of Vaudeville.
+NARRATION: This is Acro dance, spanning from the 20th century to the present.
 ON SCREEN: Hero video, first 10 seconds (KeqgvrUKRkQ)
 ON SCREEN: Title card: Acro dance · United States and Canada · 20th century to present
 MUSIC: theme (30 s)
@@ -26,7 +26,7 @@ ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Dancers perform in competitive dance, professional theater, and contemporary circus productions like Cirque du Soleil.
+NARRATION: It is performed in competitive dance, professional theater, and contemporary circus productions like Cirque du Soleil.
 NARRATION: Today it remains a living tradition.
 ON SCREEN: Footage: Show Time: On Stage Amazing (https://archive.org/details/PA6096870)
 MUSIC: underscore
@@ -34,8 +34,8 @@ MUSIC: underscore
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Acro dance requires fluid transitions between dance steps and acrobatic tricks.
 NARRATION: It relies on a foundation of ballet, jazz, or contemporary dance.
-NARRATION: Tricks are categorized as solo, partner, known as adagio, or group, known as pyramids.
-NARRATION: Watch for the pitch tuck, bridge pyramid, and triple cartwheel.
+NARRATION: Tricks are categorized as solo, partner (adagio), or group (pyramids).
+NARRATION: Watch for the Pitch tuck, Bridge pyramid, and Triple cartwheel.
 ON SCREEN: Hero video full screen, 30–45 s (KeqgvrUKRkQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Solo, pair, or group formations; requires fluid transitions across the performance space.
@@ -56,22 +56,22 @@ ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 
 MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
-NARRATION: Sherman Coates, Tommy Woods, Lulu Coates, and Miriam, the acrobatic tapper.
-NARRATION: The style has origins in North America, across the US and Canada, and is now practiced globally.
+NARRATION: The key figures are Sherman Coates, Tommy Woods, Lulu Coates, and Miriam, known as the acrobatic Tapper.
+NARRATION: It has origins in North America across the US and Canada, and is now practiced globally.
 NARRATION: It evolved from vaudeville variety acts into a modern discipline integrated with ballet and contemporary dance technique.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Acro dance feels the influence of ballet, which provides the foundational technique for modern acro dance.
-NARRATION: Acro dance also feels the influence of jazz dance, serving as a primary foundation for acro dance movements.
+NARRATION: Ballet is an influence on acro dance, providing the foundational technique for modern practice.
+NARRATION: Jazz dance is another primary foundation for acro dance movements.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Press up handstand
-NARRATION: Cartwheel
+NARRATION: Before we go, try one step: the press up handstand.
+NARRATION: Next, the cartwheel.
 NARRATION: Count it: 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
@@ -87,9 +87,8 @@ MUSIC: theme (20 s)
 ## Chapter 1 · First steps — Understand the importance of form-fitting attire and basic balance. · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 covers first steps. Today, understand the importance of form-fitting attire and basic balance.
-NARRATION: The level is beginner, while the difficulty of the dance overall is advanced.
-NARRATION: Your instructor is a professional dancer with a background in both contemporary dance and circus arts.
+NARRATION: Chapter 1 focuses on first steps. Today, understand the importance of form-fitting attire and basic balance.
+NARRATION: The level is beginner, with an overall dance difficulty of advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -124,9 +123,9 @@ MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Do Step A, then Step B, without stopping, keeping it slow first.
-NARRATION: Now try half tempo, then full tempo.
-NARRATION: The instructor faces you and mirrors your movements, so your right is your right.
+NARRATION: Perform Step A, then Step B, without stopping, starting slowly.
+NARRATION: Now try it at half tempo, then full tempo.
+NARRATION: The instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -156,9 +155,8 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — Execute smooth transitions between dance and floor work. · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 builds the dance. Today, execute smooth transitions between dance and floor work.
-NARRATION: The level is intermediate, while the difficulty of the dance overall is advanced.
-NARRATION: Your instructor is a professional dancer with a background in both contemporary dance and circus arts.
+NARRATION: Chapter 2 focuses on building the dance. Today, execute smooth transitions between dance and floor work.
+NARRATION: The level is intermediate, with an overall dance difficulty of advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,8 +184,8 @@ COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3 is the bridge pyramid.
-NARRATION: The pitch tuck has one dancer form a saddle with hands to propel a partner upward for a rotation.
-NARRATION: The bridge pyramid is a group trick involving multiple dancers forming a pyramid structure.
+NARRATION: A pitch tuck involves one dancer forming a saddle with hands to propel a partner upward for a rotation.
+NARRATION: A bridge pyramid is a group trick involving multiple dancers forming a pyramid structure.
 NARRATION: The drill focuses on controlled floor work.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
@@ -195,9 +193,9 @@ MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Do Step A, then Step B, without stopping, keeping it slow first.
-NARRATION: Now try half tempo, then full tempo.
-NARRATION: The instructor faces you and mirrors your movements, so your right is your right.
+NARRATION: Perform Step A, then Step B, without stopping, starting slowly.
+NARRATION: Now try it at half tempo, then full tempo.
+NARRATION: The instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -227,9 +225,8 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — Integrate complex tricks into a dance sequence. · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 dances it fully. Today, integrate complex tricks into a dance sequence.
-NARRATION: The level is advanced, and the difficulty of the dance overall is advanced.
-NARRATION: Your instructor is a professional dancer with a background in both contemporary dance and circus arts.
+NARRATION: Chapter 3 focuses on dancing it fully. Today, integrate complex tricks into a dance sequence.
+NARRATION: The level is advanced, with an overall dance difficulty of advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -249,7 +246,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1 is the cartwheel.
 NARRATION: Step 2 is the bridge pyramid.
-NARRATION: The drill focuses on the press up handstand.
+NARRATION: The drill features the press up handstand.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -264,9 +261,9 @@ MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Do Step A, then Step B, without stopping, keeping it slow first.
-NARRATION: Now try half tempo, then full tempo.
-NARRATION: The instructor faces you and mirrors your movements, so your right is your right.
+NARRATION: Perform Step A, then Step B, without stopping, starting slowly.
+NARRATION: Now try it at half tempo, then full tempo.
+NARRATION: The instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -316,7 +313,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front, side; tempo progression: slow; repetitions per step: about 3
 Cues: tight core; strong arms; push to the ceiling; split your legs

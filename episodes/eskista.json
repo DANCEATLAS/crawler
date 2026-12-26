@@ -2,7 +2,7 @@
  "slug": "eskista",
  "name": "Eskista",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-02T07:53:06Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A traditional Ethiopian dance performer",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Eskista",
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: learn simple steps and upper body posture.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A traditional Ethiopian dance performer"
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -372,8 +370,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Eskista.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A traditional Ethiopian dance performer"
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -519,8 +516,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Eskista.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A traditional Ethiopian dance performer"
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -754,6 +750,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "on the beat",
@@ -829,6 +826,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9208cf58994e0e8c4084d0fffb70b730f8e5bb53372223e70add24c8ce007658",
+ "input_fingerprint": "bfde2e2a542e4a4200a8a05c4d14e7563c69c66ba815061efaed842f5ce7f84d",
  "hero_checked": null
 }

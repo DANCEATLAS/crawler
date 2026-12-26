@@ -1,11 +1,11 @@
 # Batuque (Cape Verde) — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic, encouraging Cape Verdean batukadera explaining tradition and rhythm
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Batuque (Cape Verde), batuku, batuk
 
 ## Episode 1 · Meet Batuque (Cape Verde) · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master galion body swaying and downbeat leg movements.
 NARRATION: Level: Level 1. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic, encouraging Cape Verdean batukadera explaining tradition and rhythm
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +121,7 @@ NARRATION: Step 1: Stand in terreru circle facing center with a cloth sash tied 
 NARRATION: Step 2: Execute galion movement with subtle torso swaying and alternate leg steps on downbeats.
 NARRATION: Footwork from the sources: Alternate leg steps marking the downbeat during galion
 NARRATION: Drill: Practice alternate leg weight transfer to 2-beat downbeats.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the 3-over-2 polyrhythmic cloth slapping.
 NARRATION: Level: Level 2. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic, encouraging Cape Verdean batukadera explaining tradition and rhythm
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +192,7 @@ NEEDS: tempo
 NARRATION: Step 1: Stand in terreru circle facing center with a cloth sash tied around hips.
 NARRATION: Step 2: Execute galion movement with subtle torso swaying and alternate leg steps on downbeats.
 NARRATION: Drill: Practice basic two-beat hand clapping.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
@@ -244,7 +242,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Perform the da ku tornu hip swing.
 NARRATION: Level: Level 3. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic, encouraging Cape Verdean batukadera explaining tradition and rhythm
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +265,7 @@ NEEDS: tempo
 NARRATION: Step 1: Transition to txabéta phase upon drum acceleration.
 NARRATION: Step 2: Execute da ku tornu by rapidly flexing knees to oscillate hips to 3-over-2 polyrhythms.
 NARRATION: Drill: Isolate rapid knee flexions without moving the upper torso.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
@@ -336,9 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (4): https://en.wikipedia.org/wiki/Batuque_(Cape_Verde); https://www.wikidata.org/wiki/Q2891921; https://pt.wikipedia.org/wiki/Batuque_(Cabo_Verde); https://fr.wikipedia.org/wiki/Batuque_(Cap-Vert)

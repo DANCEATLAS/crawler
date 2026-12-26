@@ -1,11 +1,11 @@
 # Katrilli — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A seasoned folk musician who calls the figures with a sharp, rhythmic voice and a welcoming smile.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Katrilli, kadrilj, ruotsinkatrilli, venäjänkatrilli, kvadrille
 
 ## Episode 1 · Meet Katrilli · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic formation and walking figure..
 NARRATION: Level: The Square. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned folk musician who calls the figures with a sharp, rhythmic voice and a welcoming smile.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +120,7 @@ NARRATION: Step 1: Walking step in time with the music for introductory figures
 NARRATION: Step 2: Circle left and right (piiri) with joined hands
 NARRATION: Footwork from the sources: A mix of walking, half-running, and rhythmic steps like the polka, depending on the specific figure.
 NARRATION: Drill: Walking 8 steps to the center and back
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the 'läpikäynti' pass-through..
 NARRATION: Level: The Figure. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned folk musician who calls the figures with a sharp, rhythmic voice and a welcoming smile.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +190,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Polka or waltz step for the 'karkelo' or chorus sections
 NARRATION: Drill: Walking through the opposite couple without colliding
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -242,7 +240,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Transition into the polka-step chorus..
 NARRATION: Level: The Karkelo. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned folk musician who calls the figures with a sharp, rhythmic voice and a welcoming smile.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +262,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Pass-through (läpikäynti) changing places with the opposite couple
 NARRATION: Step 2: Polka or waltz step for the 'karkelo' or chorus sections
 NARRATION: Drill: Basic Finnish polka step in place
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -335,9 +332,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (3): https://en.wikipedia.org/wiki/V%C3%A4rttin%C3%A4_(album); https://www.wikidata.org/wiki/Q3565512; https://es.wikipedia.org/wiki/Värttinä_(álbum)

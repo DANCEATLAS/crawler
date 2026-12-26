@@ -1,11 +1,11 @@
 # Lesnoto — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** Encouraging folk dance master clear on rhythmic counts and spatial control.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Lesnoto, Lesno, Pravoto, Ramnoto, Za ramo
 
 ## Episode 1 · Meet Lesnoto · 9 min
@@ -95,7 +95,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master 7/8 footwork pattern solo.
 NARRATION: Level: Level 1. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: Encouraging folk dance master clear on rhythmic counts and spatial control.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +119,7 @@ NARRATION: Step 1: Measure 1 (Beat 1-3): Step right foot to the right.
 NARRATION: Step 2: Measure 1 (Beat 4-7): Step left foot across in front of right foot.
 NARRATION: Footwork from the sources: Side step right, cross step left in front, side step right, left leg lift or touch, side step left, right leg lift or touch.
 NARRATION: Drill: Count 3+2+2 rhythm with foot taps.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 7/8 (3+2+2), accelerating to 7/16 bar out loud, then in pairs of bars · repetitions: 3
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrate line connection and holds.
 NARRATION: Level: Level 2. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: Encouraging folk dance master clear on rhythmic counts and spatial control.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +191,7 @@ NEEDS: tempo
 NARRATION: Step 1: Measure 3 (Beat 1-3): Step left foot to the left.
 NARRATION: Step 2: Measure 3 (Beat 4-7): Raise right knee in front or touch right foot in front of left.
 NARRATION: Drill: Maintain W-handhold with neighbors while stepping.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 7/8 (3+2+2), accelerating to 7/16 bar out loud, then in pairs of bars · repetitions: 3
@@ -240,7 +238,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Lead line and adjust to accelerating tempo.
 NARRATION: Level: Level 3. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: Encouraging folk dance master clear on rhythmic counts and spatial control.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +261,7 @@ NEEDS: tempo
 NARRATION: Step 1: Measure 3 (Beat 1-3): Step left foot to the left.
 NARRATION: Step 2: Measure 3 (Beat 4-7): Raise right knee in front or touch right foot in front of left.
 NARRATION: Drill: Lead circular travel without breaking line continuity.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 7/8 (3+2+2), accelerating to 7/16 bar out loud, then in pairs of bars · repetitions: 3
@@ -332,9 +329,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the 7/8 (3+2+2), accelerating to 7/16 bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (3): https://en.wikipedia.org/wiki/Lesnoto; https://www.wikidata.org/wiki/Q3236733; https://fr.wikipedia.org/wiki/Lesnoto

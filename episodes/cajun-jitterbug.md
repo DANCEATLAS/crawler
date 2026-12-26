@@ -1,11 +1,11 @@
 # Cajun Jitterbug — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the occasions & meaning section; the music & instruments section; the costume & setting section; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An engaging, detail-oriented partner dance instructor focusing on social lead-follow mechanics and clear footwork weight shifts.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Cajun Jitterbug, Lake Charles Slide, Cowboy Jitterbug, Whiskey River Jitterbug
 
 ## Episode 1 · Meet Cajun Jitterbug · 9 min
@@ -90,7 +90,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master open-handed and cross-handed grips and basic alternating footwork.
 NARRATION: Level: Level 1: Hold and Stepping. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An engaging, detail-oriented partner dance instructor focusing on social lead-follow mechanics and clear footwork weight shifts.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,7 +112,7 @@ NARRATION: Step 1: Open-handed or cross-handed hold below waist level
 NARRATION: Step 2: Alternating stepping in time with the music
 NARRATION: Footwork from the sources: Alternating feet stepping or walking in time to the music; subtle weighting down of lead right leg / follower left leg to free the opposite leg.
 NARRATION: Drill: Practice joining hands below waist in open position
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 6-count bar out loud, then in pairs of bars · repetitions: 3
@@ -161,7 +160,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Refine weight shift to eliminate exaggerated hobble steps.
 NARRATION: Level: Level 2: Weight Mechanics. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An engaging, detail-oriented partner dance instructor focusing on social lead-follow mechanics and clear footwork weight shifts.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,7 +181,7 @@ NEEDS: tempo
 NARRATION: Step 1: Open-handed or cross-handed hold below waist level
 NARRATION: Step 2: Alternating stepping in time with the music
 NARRATION: Drill: Isolate weighting on lead right foot / follower left foot
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 6-count bar out loud, then in pairs of bars · repetitions: 3
@@ -234,7 +232,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Perform smooth underarm spins and cowboy-style jitterbug patterns.
 NARRATION: Level: Level 3: Turns and Swing. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An engaging, detail-oriented partner dance instructor focusing on social lead-follow mechanics and clear footwork weight shifts.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,7 +253,7 @@ NEEDS: tempo
 NARRATION: Step 1: Weighting down lead right leg / follower left leg
 NARRATION: Step 2: Freeing opposite leg for underarm turns and swings
 NARRATION: Drill: Lead underarm turn from open-handed position
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 6-count bar out loud, then in pairs of bars · repetitions: 3
@@ -324,9 +321,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 214 tutorial(s) of the street-urban family studied · videos studied: 214
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (street-urban) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the 6-count bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; let's go; cross; 5-6-7-8; bend your knees; 5 6 7 8; lean back; hit; 1 2 3 4; slow down; stop; shoulders back
 
 Sources (2): https://en.wikipedia.org/wiki/Cajun_Jitterbug; https://www.wikidata.org/wiki/Q5018008

@@ -1,11 +1,11 @@
 # Meke — episode pack
 
-*Status: withheld-chapters · built 2026-12-23 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Meke, Cibi, Seasea, Vakamalolo, Wesi
 
 ## Episode 1 · Meet Meke · 8 min
@@ -113,9 +113,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 5-6-7-8
-Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 8
-Cues: row row meke; vura vura vura
+None: the teaching of this dance is withheld.
 
 Sources (3): https://en.wikipedia.org/wiki/Meke; https://www.wikidata.org/wiki/Q6810549; https://fr.wikipedia.org/wiki/Meke

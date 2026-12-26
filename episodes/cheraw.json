@@ -2,7 +2,7 @@
  "slug": "cheraw",
  "name": "Cheraw (Bamboo dance)",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-15T04:23:09Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic cultural expert with precise timing, focusing on physical agility, counting discipline, and historical respect.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Cheraw (Bamboo dance)",
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master steady in-and-out stepping timing over stationary floor markers.",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: An energetic cultural expert with precise timing, focusing on physical agility, counting discipline, and historical respect."
+      "Level: Beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -378,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Synchronize hops and slides with slow-moving bamboo staves.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: An energetic cultural expert with precise timing, focusing on physical agility, counting discipline, and historical respect."
+      "Level: Intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -530,8 +527,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute full speed accelerating footwork and natural mimicry gestures.",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: An energetic cultural expert with precise timing, focusing on physical agility, counting discipline, and historical respect."
+      "Level: Advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -827,6 +823,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "",
@@ -835,11 +832,7 @@
    "views used by most teachers: front",
    "tempo progression: full"
   ],
-  "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
-  ],
+  "cues": [],
   "common_mistakes": [],
   "segment_order": [
    "intro",
@@ -902,6 +895,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "fa64e476eb6c76aa94abaf9cc21b0fdce1d04360b6aabbaaf0708610b498e250",
+ "input_fingerprint": "c4e3d73dd1eabb6d42411f48ba093ccd6c68c4e7a93a1c83e1a7fa553346ee7f",
  "hero_checked": "pass"
 }

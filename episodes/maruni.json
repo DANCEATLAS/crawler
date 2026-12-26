@@ -2,7 +2,7 @@
  "slug": "maruni",
  "name": "Maruni",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-22T17:32:59Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A Magar elder or a preservationist like the late Subi Shah, emphasizing history and rhythmic precision",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Maruni",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Maruni.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A Magar elder or a preservationist like the late Subi Shah, emphasizing history and rhythmic precision"
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -372,8 +370,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Maruni.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A Magar elder or a preservationist like the late Subi Shah, emphasizing history and rhythmic precision"
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -516,8 +513,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Maruni.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A Magar elder or a preservationist like the late Subi Shah, emphasizing history and rhythmic precision"
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -759,6 +755,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "5-6-7-8 and 1 through 16",
@@ -822,6 +819,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "2fd781ff914a62821edfa2a5438878e4b9f70ae1c35c9c1767e43577e3cba3f9",
+ "input_fingerprint": "3da5ff3d82861cea69aef00afbbc172bfa80d1af891e88240b4ad453e9aae232",
  "hero_checked": "pass"
 }

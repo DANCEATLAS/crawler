@@ -2,7 +2,7 @@
  "slug": "sammi",
  "name": "Sammi",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-22T18:19:45Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A traditional Punjabi dance guide",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Sammi",
@@ -223,8 +222,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Sammi.",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A traditional Punjabi dance guide"
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -365,8 +363,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Sammi.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A traditional Punjabi dance guide"
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -506,8 +503,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Sammi.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A traditional Punjabi dance guide"
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -733,6 +729,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4",
@@ -805,6 +802,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "12a209821998448515dbc0dd6314033f4ca0569e9129f9065346a350ad1ba9ae",
+ "input_fingerprint": "af6780269f7c2d391575cc7946bb5ccad39d38fda2ae36ee8b52505dc5ab8700",
  "hero_checked": "pass"
 }

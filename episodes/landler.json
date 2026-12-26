@@ -2,7 +2,7 @@
  "slug": "landler",
  "name": "Landler",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-22T18:15:28Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A traditional Austrian folk dance archivist with a focus on Alpine movement history.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Landler",
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Understand the 3/4 rhythm and basic stepping.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A traditional Austrian folk dance archivist with a focus on Alpine movement history."
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -371,8 +369,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Landler.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A traditional Austrian folk dance archivist with a focus on Alpine movement history."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -513,8 +510,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Landler.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A traditional Austrian folk dance archivist with a focus on Alpine movement history."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -756,6 +752,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "down-up-up",
@@ -820,6 +817,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b2ab7d06417a0c069947159a2b78bafe0e8288014fc527879eee3d698ea51f80",
+ "input_fingerprint": "01d4ab0342e20b596789cdd7e0d1bed3d4525b76ce664f12938fad8448487662",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "csardas",
  "name": "Csardas",
  "pack_version": "e2",
- "built_at": "2026-12-22T19:51:42Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-22T17:11:08Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic Hungarian folk dancer and táncház master who emphasizes connection, spatial rhythm, and expressive momentum.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Csardas",
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 2-step lateral csárdáslépés.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Hungarian folk dancer and táncház master who emphasizes connection, spatial rhythm, and expressive momentum."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -374,8 +372,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute shoulder-to-shoulder couple rotations and acceleration shifts.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Hungarian folk dancer and táncház master who emphasizes connection, spatial rhythm, and expressive momentum."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -520,8 +517,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Perform partner release (dobás) and solo boot slapping (csapásolás).",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Hungarian folk dancer and táncház master who emphasizes connection, spatial rhythm, and expressive momentum."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -766,6 +762,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "the teacher does not use a formal counting scheme, instead r",
@@ -830,6 +827,6 @@
  "claims_verified": 6,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "78a9ecf683467a8d677fda10c06816d90b1c61516e87a2db8f55592c7ce2f326",
+ "input_fingerprint": "f2656b2247e1a6f7bdee7f4c5bd667ccabdcedd5599061bc70fc21fdf40a852b",
  "hero_checked": "pass"
 }

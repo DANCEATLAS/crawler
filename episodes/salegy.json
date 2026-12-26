@@ -2,7 +2,7 @@
  "slug": "salegy",
  "name": "Salegy",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-09T20:23:21Z",
  "qc_score": 9.6,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A Malagasy musician and dancer fluent in salegy tradition, blending historical knowledge with practical teaching",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Salegy"
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Feel the basic salegy rhythm and bounce.",
-      "Level: Beginner. Difficulty of the dance overall: Beginner to intermediate for basic steps; advanced for polyrhythmic hand clapping and vocal interaction.",
-      "Your instructor: A Malagasy musician and dancer fluent in salegy tradition, blending historical knowledge with practical teaching"
+      "Level: Beginner. Difficulty of the dance overall: Beginner to intermediate for basic steps; advanced for polyrhythmic hand clapping and vocal interaction."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -380,8 +378,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Add polyrhythmic hand clapping and call-and-response vocals.",
-      "Level: Intermediate. Difficulty of the dance overall: Beginner to intermediate for basic steps; advanced for polyrhythmic hand clapping and vocal interaction.",
-      "Your instructor: A Malagasy musician and dancer fluent in salegy tradition, blending historical knowledge with practical teaching"
+      "Level: Intermediate. Difficulty of the dance overall: Beginner to intermediate for basic steps; advanced for polyrhythmic hand clapping and vocal interaction."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -529,8 +526,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Perform full salegy dance with intricate rhythms and group interaction.",
-      "Level: Advanced. Difficulty of the dance overall: Beginner to intermediate for basic steps; advanced for polyrhythmic hand clapping and vocal interaction.",
-      "Your instructor: A Malagasy musician and dancer fluent in salegy tradition, blending historical knowledge with practical teaching"
+      "Level: Advanced. Difficulty of the dance overall: Beginner to intermediate for basic steps; advanced for polyrhythmic hand clapping and vocal interaction."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -781,6 +777,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "5-6-7-8",
@@ -822,6 +819,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e27eee861cf208861bca131f0cd0548965f985db9f9b54c2d4a38046a6ffc813",
+ "input_fingerprint": "0675ee05281327a25d9cad08979847952070885e41b4facbcd98105190ad8165",
  "hero_checked": "pass"
 }

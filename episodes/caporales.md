@@ -1,11 +1,11 @@
 # Caporales — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A seasoned 'Caporal Mayor' from a historic La Paz fraternity, demanding precision and pride.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Caporales, Caporal, Saya Caporales, Caporales de Bolivia
 
 ## Episode 1 · Meet Caporales · 8 min
@@ -116,9 +116,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: siempre reboto en ambos pies; siempre tus rodillas; siempre sonriendo siempre coqueta; puntero; abajo sol; arriba sol
+None: the teaching of this dance is withheld.
 
 Sources (5): https://en.wikipedia.org/wiki/Caporales; https://www.wikidata.org/wiki/Q536422; https://es.wikipedia.org/wiki/Caporales; https://pt.wikipedia.org/wiki/Caporales; https://it.wikipedia.org/wiki/Caporales

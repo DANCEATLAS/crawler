@@ -2,7 +2,7 @@
  "slug": "oppana",
  "name": "Oppana",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-27T19:45:10Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Warm, encouraging community elder or Youth Festival folk mentor celebrating Mappila heritage.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Oppana"
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the circular stepping while keeping steady clapping rhythm..",
-      "Level: Basic. Difficulty of the dance overall: beginner.",
-      "Your instructor: Warm, encouraging community elder or Youth Festival folk mentor celebrating Mappila heritage."
+      "Level: Basic. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -376,8 +374,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate lead-and-chorus vocal responses into the circle movement..",
-      "Level: Intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: Warm, encouraging community elder or Youth Festival folk mentor celebrating Mappila heritage."
+      "Level: Intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -527,8 +524,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Oppana.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: Warm, encouraging community elder or Youth Festival folk mentor celebrating Mappila heritage."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -798,6 +794,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4",
@@ -842,6 +839,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "b819a98ec093fa64da93183b30240baa38c08f47b3d558d959aaa4bb5408e188",
+ "input_fingerprint": "57bfcf224ed4bd6f56098d17f17c223489438ea31df27f172557bc36a413e023",
  "hero_checked": "pass"
 }

@@ -1,11 +1,11 @@
 # Pontic Greek Folk Dance — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic diaspora master dancer focused on structural precision, rhythm retention, and expressive cultural pride.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Pontic Greek Folk Dance, Pontian dance, Ποντιακοί χοροί, Black Sea Greek dance, Pontic dance
 
 ## Episode 1 · Meet Pontic Greek Folk Dance · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the Omal monon 6-step walking pattern and 'W' hand grip frame..
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic diaspora master dancer focused on structural precision, rhythm retention, and expressive cultural pride.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -123,7 +122,7 @@ NARRATION: Step 1: Tik diplon 10-step sequence: Form line or circle holding hand
 NARRATION: Step 2: Step laterally to the right while maintaining upper body frame.
 NARRATION: Footwork from the sources: Precise lateral steps, rhythmic knee bends, short jumps, foot stamps, and quick direction shifts.
 NARRATION: Drill: Practice holding the 'W' grip frame in a stationary line without collapsing elbows.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 5/8, 7/16, 9/8, 2/4, 7/8 bar out loud, then in pairs of bars · repetitions: 3
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the 10-step Tik diplon with knee bends in 5/8 time..
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic diaspora master dancer focused on structural precision, rhythm retention, and expressive cultural pride.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -195,7 +193,7 @@ NEEDS: tempo
 NARRATION: Step 1: Tik diplon 10-step sequence: Form line or circle holding hands in 'W' grip with elbows bent.
 NARRATION: Step 2: Step laterally to the right while maintaining upper body frame.
 NARRATION: Drill: Count 5/8 asymmetric meter while pulsing knees on key beats.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 5/8, 7/16, 9/8, 2/4, 7/8 bar out loud, then in pairs of bars · repetitions: 3
@@ -246,7 +244,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Perform fast-paced Tik tromachton shoulder shimmers and Serra kneeling shifts..
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic diaspora master dancer focused on structural precision, rhythm retention, and expressive cultural pride.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -270,7 +267,7 @@ NEEDS: tempo
 NARRATION: Step 1: Perform rhythmic bends of the knee (tik so gonaton) on designated counts in 5/8 meter.
 NARRATION: Step 2: Execute synchronized shoulder tremors (tromachton) during steady traveling steps.
 NARRATION: Drill: Isolate rapid shoulder trembling (tromachton) while maintaining steady foot counts.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 5/8, 7/16, 9/8, 2/4, 7/8 bar out loud, then in pairs of bars · repetitions: 3
@@ -337,9 +334,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the 5/8, 7/16, 9/8, 2/4, 7/8 bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Pontic_Greek_folk_dance; https://www.wikidata.org/wiki/Q120705787

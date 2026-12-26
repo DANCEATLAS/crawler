@@ -1,11 +1,11 @@
 # An Dro — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced Breton fest-noz dancer who emphasizes communal rhythm, grounded steps, and gentle pinky connection rather than rigid formal posture.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** An Dro, en dro, an-dro, tour
 
 ## Episode 1 · Meet An Dro · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the asymmetric 8-count double branle footwork progression without arms..
 NARRATION: Level: Level 1: The Lateral Footwork. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An experienced Breton fest-noz dancer who emphasizes communal rhythm, grounded steps, and gentle pinky connection rather than rigid formal posture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the signature Baud hand and arm rotation in isolation..
 NARRATION: Level: Level 2: The Arm Roll Cycle. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An experienced Breton fest-noz dancer who emphasizes communal rhythm, grounded steps, and gentle pinky connection rather than rigid formal posture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -245,7 +243,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Synchronize footwork and arm motions while linked to partners in an advancing line..
 NARRATION: Level: Level 3: Full Chain Integration. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An experienced Breton fest-noz dancer who emphasizes communal rhythm, grounded steps, and gentle pinky connection rather than rigid formal posture.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -338,7 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3 / 1-2-3 hop
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
 Cues: 1-2-3 hop; carico e scarico

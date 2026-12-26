@@ -2,7 +2,7 @@
  "slug": "merengue-dance",
  "name": "Merengue (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-29T18:46:59Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An inviting, precise dance teacher emphasizing rhythmic accessibility, clear upper-body control, and joyful connection.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Merengue (dance)"
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic danced walk and partner hold posture.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: An inviting, precise dance teacher emphasizing rhythmic accessibility, clear upper-body control, and joyful connection."
+      "Level: Beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -381,8 +379,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate circular movement and turn transitions.",
-      "Level: Intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: An inviting, precise dance teacher emphasizing rhythmic accessibility, clear upper-body control, and joyful connection."
+      "Level: Intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -533,8 +530,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute complex pretzel handhold turns during the jaleo section.",
-      "Level: Advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: An inviting, precise dance teacher emphasizing rhythmic accessibility, clear upper-body control, and joyful connection."
+      "Level: Advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -790,6 +786,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4-5-6-7-8",
@@ -870,6 +867,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "b7d1babaa3b5f9a7cb5273d7eea88475102a426bf494f91fe3e819e499b58d42",
+ "input_fingerprint": "9bffe293ee0c961a2fe768b218353e4605bc3914bf4e62b428e81410f2c24550",
  "hero_checked": "pass"
 }

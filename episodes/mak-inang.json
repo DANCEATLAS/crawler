@@ -2,7 +2,7 @@
  "slug": "mak-inang",
  "name": "Mak Inang",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-25T19:35:54Z",
  "qc_score": 8.95,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Cultural historian and expert in traditional Malay court dance",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Mak Inang",
@@ -220,8 +219,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Mak Inang.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Cultural historian and expert in traditional Malay court dance"
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -362,8 +360,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Mak Inang.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Cultural historian and expert in traditional Malay court dance"
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -504,8 +501,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Mak Inang.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Cultural historian and expert in traditional Malay court dance"
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -757,6 +753,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "1-2-3-4-5-6-7-8",
@@ -854,6 +851,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "feca06b17dc297be4a2d85b83bfb0811cd2d2ade2327af5fee89563662290e78",
+ "input_fingerprint": "6015f53c8601f9f0870b71aaf09cadc86b6e28d34d593ea12782d871f1bfc8e7",
  "hero_checked": "pass"
 }

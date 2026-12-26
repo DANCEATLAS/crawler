@@ -1,11 +1,11 @@
 # Troika (dance) — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic rehearsal director focused on crisp timing, light footwork, and seamless trio transitions.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Troika (dance), Trojka
 
 ## Episode 1 · Meet Troika (dance) · 9 min
@@ -89,7 +89,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the forward trotting step in a three-person line around a counterclockwise circle..
 NARRATION: Level: Level 1: The Promenade. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An energetic rehearsal director focused on crisp timing, light footwork, and seamless trio transitions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,7 +112,7 @@ NARRATION: Step 1: Trotting run: Travel forward counterclockwise in a hand-held 
 NARRATION: Step 2: Right-under arch: Center dancer raises left arm to guide the right partner underneath, then follows through.
 NARRATION: Footwork from the sources: Trotting steps travelling counterclockwise around the circle, turning steps during trio circles, and deliberate foot stamps on the final beats of the third phase.
 NARRATION: Drill: Individual light trotting steps in place with proud, upright posture.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -160,7 +159,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Coordinate the under-arm ducks and the shoulder-hold trio wheel..
 NARRATION: Level: Level 2: Arches and Turns. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An energetic rehearsal director focused on crisp timing, light footwork, and seamless trio transitions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -182,7 +180,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Shoulder circle counterclockwise and release: Turn counterclockwise, then outer partners send the center dancer forward to the next pair.
 NARRATION: Drill: Slow walkthrough of the right-partner under-arm pass and center follow-through.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -230,7 +228,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Link all four phases and execute the forward partner exchange smoothly..
 NARRATION: Level: Level 3: Full Cycle and Ejection. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An energetic rehearsal director focused on crisp timing, light footwork, and seamless trio transitions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -253,7 +250,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Shoulder circle clockwise: Connect hands on shoulders and turn clockwise, finishing with two foot stamps on the last two beats.
 NARRATION: Step 2: Shoulder circle counterclockwise and release: Turn counterclockwise, then outer partners send the center dancer forward to the next pair.
 NARRATION: Drill: Counterclockwise shoulder turn leading directly into the forward push.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -318,9 +315,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (4): https://en.wikipedia.org/wiki/Troika_(dance); https://www.wikidata.org/wiki/Q2471215; https://fr.wikipedia.org/wiki/Troïka_(danse); https://it.wikipedia.org/wiki/Trojka_(danza)

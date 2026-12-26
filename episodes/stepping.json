@@ -2,7 +2,7 @@
  "slug": "stepping",
  "name": "stepping",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-21T18:04:21Z",
  "qc_score": 9.5,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic, disciplined step master with deep roots in collegiate Greek life and percussive performance.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "stepping",
@@ -231,8 +230,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the primary body-percussion strikes.",
-      "Level: Foundation. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic, disciplined step master with deep roots in collegiate Greek life and percussive performance."
+      "Level: Foundation. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -382,8 +380,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate spoken-word chants with percussive execution.",
-      "Level: Rhythm & Voice. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic, disciplined step master with deep roots in collegiate Greek life and percussive performance."
+      "Level: Rhythm & Voice. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -534,8 +531,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute precision line changes and group cadences.",
-      "Level: Formations. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic, disciplined step master with deep roots in collegiate Greek life and percussive performance."
+      "Level: Formations. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -788,6 +784,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "5-6-7-and",
@@ -837,6 +834,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "5fa85efbfde7af9d8d6425495b873c9a8c72868fcb3da26916bcbc9b5b893600",
+ "input_fingerprint": "ca5112be72d4895216c417791e84f95b14ac60a04f3de31e99ca675557535e47",
  "hero_checked": "pass"
 }

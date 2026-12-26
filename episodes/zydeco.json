@@ -2,7 +2,7 @@
  "slug": "zydeco",
  "name": "Zydeco",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-07T16:05:53Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An experienced Southwest Louisiana Creole social dancer who emphasizes floor connection, relaxed knees, and playing within the syncopated gaps of the music.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Zydeco",
@@ -220,8 +219,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 8-count weight transfers in place.",
-      "Level: Foundation. Difficulty of the dance overall: beginner.",
-      "Your instructor: An experienced Southwest Louisiana Creole social dancer who emphasizes floor connection, relaxed knees, and playing within the syncopated gaps of the music."
+      "Level: Foundation. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -372,8 +370,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Dance the basic pattern with a partner while moving sideways and turning.",
-      "Level: Partnering and Travel. Difficulty of the dance overall: beginner.",
-      "Your instructor: An experienced Southwest Louisiana Creole social dancer who emphasizes floor connection, relaxed knees, and playing within the syncopated gaps of the music."
+      "Level: Partnering and Travel. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -523,8 +520,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Replace pauses on beats 2 and 6 with dynamic rhythmic footwork.",
-      "Level: Eat-a-Beat Syncopation. Difficulty of the dance overall: beginner.",
-      "Your instructor: An experienced Southwest Louisiana Creole social dancer who emphasizes floor connection, relaxed knees, and playing within the syncopated gaps of the music."
+      "Level: Eat-a-Beat Syncopation. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -773,6 +769,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "5-6-7-8 / slow-quick-quick-slow / 1-2-3-4-5-6-7-8",
@@ -828,6 +825,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "f2e3216857de860a52854f89ff8f2c2868788d622a12ad199c58bd1eeaa945d7",
+ "input_fingerprint": "f2cc456d8564fb52c981748d666fe7733b8665ae5045b0cf6b00da07f5b4ca17",
  "hero_checked": "pass"
 }

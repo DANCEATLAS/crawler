@@ -2,7 +2,7 @@
  "slug": "dappankuthu",
  "name": "Dappankuthu",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-17T20:04:22Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic street dancer who emphasizes feeling and rhythm over technical perfection.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Dappankuthu",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Internalize the 6/8 rhythm.",
-      "Level: The Pulse. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic street dancer who emphasizes feeling and rhythm over technical perfection."
+      "Level: The Pulse. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -378,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Master the grounded posture.",
-      "Level: The Lungi Stance. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic street dancer who emphasizes feeling and rhythm over technical perfection."
+      "Level: The Lungi Stance. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -527,8 +524,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Add character and flair.",
-      "Level: The Expression. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic street dancer who emphasizes feeling and rhythm over technical perfection."
+      "Level: The Expression. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -780,6 +776,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "1-2-3-4 / 5-6-7-8",
@@ -867,6 +864,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "ed0b68b4c1c3a8eacff0ce3833c149014550732833a4c6ec4a0d113d76410d1f",
+ "input_fingerprint": "b00419b2fe530a10beb9b75237cccfa11e45e9dcbb282c63256fdb960c8e8510",
  "hero_checked": "pass"
 }

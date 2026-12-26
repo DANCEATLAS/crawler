@@ -2,7 +2,7 @@
  "slug": "bachatango",
  "name": "Bachatango",
  "pack_version": "e2",
- "built_at": "2026-12-24T19:37:23Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-24T18:04:37Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A precise European Latin dance instructor experienced in both traditional bachata aesthetics and tango technique.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Bachatango",
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 4-step bachata timing and basic closed embrace posture.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A precise European Latin dance instructor experienced in both traditional bachata aesthetics and tango technique."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -378,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Incorporate upper body waves and basic turns.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A precise European Latin dance instructor experienced in both traditional bachata aesthetics and tango technique."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -529,8 +526,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Integrate tango ornaments without breaking the flow.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A precise European Latin dance instructor experienced in both traditional bachata aesthetics and tango technique."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -776,6 +772,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "5-6-7-8 and 1-2-3-4-5-6-7-8",
@@ -819,6 +816,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "82b508350e00e61ef0cdbbd43eaea7a5de498a22a55f3992070c607b511a5681",
+ "input_fingerprint": "afedf817221d38abdbdec7dee468ba39a9c84875f5bc2840ab303b98ef5de542",
  "hero_checked": "pass"
 }

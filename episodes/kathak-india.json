@@ -2,7 +2,7 @@
  "slug": "kathak-india",
  "name": "Kathak",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-02T03:55:16Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "A disciplined Guru who emphasizes both the mathematical precision of the feet and the soulful storytelling of the eyes.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Kathak",
    "Kathak Nritya",
@@ -418,60 +415,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
-  "counting": "ta-thei-thei-tat / aa-thei-thei-tat",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front, side",
-   "tempo progression: slow → full"
-  ],
-  "cues": [
-   "heels together toes apart",
-   "body straight",
-   "shoulders down and back",
-   "look at your right",
-   "open your hands",
-   "chin up",
-   "5 6 7 go",
-   "step cross step together",
-   "1 2 3 4 5 6 7 8"
-  ],
-  "common_mistakes": [
-   "incorrect energy and pull during turns"
-  ],
-  "segment_order": [
-   "intro",
-   "breakdown",
-   "music_practice",
-   "layering",
-   "context",
-   "mistakes"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Namaskar",
-    "counts": "16",
-    "description": "A formal, structured greeting and opening movement in Kathak."
-   },
-   {
-    "name": "Footwork chaal",
-    "counts": "1-8",
-    "description": "Stepping and crossing footwork pattern"
-   },
-   {
-    "name": "Hand movements chaal",
-    "counts": "1-8",
-    "description": "Arm and hand placement coordinated with chaal"
-   },
-   {
-    "name": "Diagonal chaal with spin",
-    "counts": "1-8",
-    "description": "Diagonal step, toe point, and spin"
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "a verified recording to listen to"
  ],
@@ -487,6 +431,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "24fc753b932710f0eb5c14b0ef2370033d72bab5199634f2c58d17bae5a272e6",
+ "input_fingerprint": "b301dcbacdafb8218ac35f69e194830dd4c223c7a6265b3c4c561247697f1d30",
  "hero_checked": "pass"
 }

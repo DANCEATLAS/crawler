@@ -1,11 +1,11 @@
 # Noh — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A senior iemoto (headmaster) of the Kanze school, emphasizing precision and internal stillness.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Noh, Nō, Nogaku, Noh theatre, Sarugaku no nō
 
 ## Episode 1 · Meet Noh · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Establish the grounded center of gravity..
 NARRATION: Level: The Kamae Posture. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A senior iemoto (headmaster) of the Kanze school, emphasizing precision and internal stillness.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -172,7 +171,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Master the sliding step..
 NARRATION: Level: The Suriashi Walk. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A senior iemoto (headmaster) of the Kanze school, emphasizing precision and internal stillness.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -245,7 +243,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Noh.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A senior iemoto (headmaster) of the Kanze school, emphasizing precision and internal stillness.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -336,9 +333,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: count the Flexible/Free (governed by breath and drum calls rather than a fixed bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, mirror; tempo progression: full
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (6): https://en.wikipedia.org/wiki/Noh; https://www.wikidata.org/wiki/Q226887; https://es.wikipedia.org/wiki/Nō; https://fr.wikipedia.org/wiki/Nô; https://pt.wikipedia.org/wiki/Noh; https://de.wikipedia.org/wiki/Nō

@@ -1,11 +1,11 @@
 # Bunny hop (dance) — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a hero video; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic social dance historian who breaks down retro group dances with clear counts and rhythmic enthusiasm.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Bunny hop (dance)
 
 ## Episode 1 · Meet Bunny hop (dance) · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the side foot taps in rhythm..
 NARRATION: Level: Step 1: Tap Sequence. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An energetic social dance historian who breaks down retro group dances with clear counts and rhythmic enthusiasm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -123,7 +122,7 @@ NARRATION: Step 1: Tap the right foot on the floor twice.
 NARRATION: Step 2: Tap the left foot on the floor twice.
 NARRATION: Footwork from the sources: Two right foot taps, two left foot taps, single hop forward, single hop backward, three hops forward.
 NARRATION: Drill: Practice two right foot taps on count.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -172,7 +171,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the directional jumps safely..
 NARRATION: Level: Step 2: Hop Sequence. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An energetic social dance historian who breaks down retro group dances with clear counts and rhythmic enthusiasm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -195,7 +193,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hop forward with both feet together three times.
 NARRATION: Drill: Single two-footed hop forward and single hop backward.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -245,7 +243,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Dance the complete routine in a moving line formation..
 NARRATION: Level: Step 3: Full Conga Line. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An energetic social dance historian who breaks down retro group dances with clear counts and rhythmic enthusiasm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -269,7 +266,7 @@ NEEDS: tempo
 NARRATION: Step 1: Hop backward with both feet together once.
 NARRATION: Step 2: Hop forward with both feet together three times.
 NARRATION: Drill: Align in a single file holding hips of the lead dancer.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -338,9 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Bunny_hop_(dance); https://www.wikidata.org/wiki/Q4997884

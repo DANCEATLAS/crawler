@@ -1,11 +1,11 @@
 # Vayia Strose kai Louloudia — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the music & instruments section; the costume & setting section; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A welcoming native Samian dance instructor with expertise in Aegean line dances and regional lore.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Vayia Strose kai Louloudia, Strose Vayia
 
 ## Episode 1 · Meet Vayia Strose kai Louloudia · 9 min
@@ -86,7 +86,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic Syrtos step progression in a line.
 NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A welcoming native Samian dance instructor with expertise in Aegean line dances and regional lore.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -108,7 +107,7 @@ NARRATION: Step 1: Form two concentric or parallel lines within a circular forma
 NARRATION: Step 2: Execute Syrtos-style walking and stepping sequences
 NARRATION: Footwork from the sources: Syrtos-style steps, moving in circular and line paths.
 NARRATION: Drill: Practice simple traveling steps in a circular line formation
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -153,7 +152,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the line-merging spatial transition.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A welcoming native Samian dance instructor with expertise in Aegean line dances and regional lore.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -174,7 +172,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Form two concentric or parallel lines within a circular formation
 NARRATION: Step 2: Execute Syrtos-style walking and stepping sequences
 NARRATION: Drill: Practice stepping from an inner/outer double line into a merged single file line on cue
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -221,7 +219,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Full performance synchronized with song cues.
 NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A welcoming native Samian dance instructor with expertise in Aegean line dances and regional lore.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -242,7 +239,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: On designated song cues, merge the two lines into a single line
 NARRATION: Step 2: On subsequent song cues, separate back out into two lines
 NARRATION: Drill: Perform complete cycles of line collapsing and expanding at musical intervals
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -305,9 +302,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Vayia_Strose_kai_Louloudia; https://www.wikidata.org/wiki/Q16916312

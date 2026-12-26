@@ -1,11 +1,11 @@
 # Setapa — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An elder or lead dancer from Kanye, teaching grounded footwork through acoustic clarity and tribal history.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Setapa, Setapa sa dipitse, Setapa sa phathisi, Setapa sa go goga maoto
 
 ## Episode 1 · Meet Setapa · 9 min
@@ -95,7 +95,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the primary go tapa-tapa ground strike and rattle resonance.
 NARRATION: Level: Foundations. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An elder or lead dancer from Kanye, teaching grounded footwork through acoustic clarity and tribal history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +117,7 @@ NARRATION: Step 1: Continuous ground stamping: Strike the ground firmly and repe
 NARRATION: Step 2: Galloping step (Setapa sa dipitse): Step with forward momentum in an alternating rhythmic cadence that produces the acoustic cadence of a galloping horse.
 NARRATION: Footwork from the sources: Rhythmic, continuous downward stamping into the ground; galloping acoustic footfalls imitating horses; dragging steps across the earth.
 NARRATION: Drill: Execute alternating downward foot stamps maintaining steady time.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -164,7 +163,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the galloping cadence of Setapa sa dipitse.
 NARRATION: Level: Rhythmic Variants. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An elder or lead dancer from Kanye, teaching grounded footwork through acoustic clarity and tribal history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +184,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Continuous ground stamping: Strike the ground firmly and repeatedly with alternate feet in rhythm with choral singing.
 NARRATION: Step 2: Galloping step (Setapa sa dipitse): Step with forward momentum in an alternating rhythmic cadence that produces the acoustic cadence of a galloping horse.
 NARRATION: Drill: Practice the triplet/gallop footfall timing to mimic equestrian strides.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -234,7 +232,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Integrate the dragged-foot dynamic of Setapa sa go goga maoto.
 NARRATION: Level: Regional Nuance. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An elder or lead dancer from Kanye, teaching grounded footwork through acoustic clarity and tribal history.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,7 +253,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Galloping step (Setapa sa dipitse): Step with forward momentum in an alternating rhythmic cadence that produces the acoustic cadence of a galloping horse.
 NARRATION: Step 2: Foot dragging (Setapa sa go goga maoto): Drag the soles along the earth while maintaining steady rhythmic contact with the ground.
 NARRATION: Drill: Transition from a downward stamp into a lateral floor drag.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -321,9 +318,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Setapa; https://www.wikidata.org/wiki/Q48783520

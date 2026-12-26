@@ -2,7 +2,7 @@
  "slug": "bomba",
  "name": "Bomba",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-15T04:35:59Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A 'Bailador' from the Cepeda lineage—authoritative, rhythmic, and deeply connected to ancestral history.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Bomba",
@@ -126,7 +125,7 @@
      "Features 'barriles de bombas' (rum barrels with goatskin), 'cuás' (wooden sticks), and maracas.",
      "The 'primo' drum improvises while 'buleadores' keep the steady beat.",
      "Listen for the Barril Primo (Subidor), Barril Buleador (Seguidor), Cuás, Maraca.",
-     "The pulse is 2/4, 4/4, or 6/8 at about 115 beats a minute.",
+     "The pulse is 2/4, 4/4, or 6/8.",
      "A dense percussion-driven sound characterized by the sharp, high-pitched 'repique' of the lead drum mimicking a dancer's feet, over a steady, deep thumping of support drums and the clicking of wooden sticks."
     ],
     "on_screen": [
@@ -134,7 +133,10 @@
      "Listen later: Bombazos — Hermanos Emmanueli Náter",
      "Waveform or rhythm-pattern graphic: 3-3-2 (Sicá) or compound 6/8 (Yubá)"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -224,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the Sicá basic step.",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A 'Bailador' from the Cepeda lineage—authoritative, rhythmic, and deeply connected to ancestral history."
+      "Level: Beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -257,9 +258,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 80 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -339,7 +343,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 115 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -372,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Introduction to Piquetes.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A 'Bailador' from the Cepeda lineage—authoritative, rhythmic, and deeply connected to ancestral history."
+      "Level: Intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -405,9 +408,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 80 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -486,7 +492,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 115 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -519,8 +525,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: The Drum-Dance Challenge.",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A 'Bailador' from the Cepeda lineage—authoritative, rhythmic, and deeply connected to ancestral history."
+      "Level: Advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -552,9 +557,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 80 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -634,7 +642,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 115 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -660,7 +668,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 115,
+  "tempo_bpm": null,
   "meter": "2/4, 4/4, or 6/8",
   "rhythm_pattern": "3-3-2 (Sicá) or compound 6/8 (Yubá)",
   "instruments": [
@@ -681,7 +689,7 @@
   "listen_before_composing": [
    "Bombazos — Hermanos Emmanueli Náter"
   ],
-  "prompt": "Original instrumental composition in the musical world of Bomba (Puerto Rico). Meter 2/4, 4/4, or 6/8. Tempo about 115 bpm. Rhythm pattern: 3-3-2 (Sicá) or compound 6/8 (Yubá). Instruments: Barril Primo (Subidor), Barril Buleador (Seguidor), Cuás, Maraca. Vocal style: Antiphonal call-and-response; lead singer (cantador) improvises verses.. Form: Verse-chorus alternation with improvised lyrics.. Mood: defiant, communal, energetic, rhythmic. It should sound like this: A dense percussion-driven sound characterized by the sharp, high-pitched 'repique' of the lead drum mimicking a dancer's feet, over a steady, deep thumping of support drums and the clicking of wooden sticks. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Bomba (Puerto Rico). Meter 2/4, 4/4, or 6/8. Rhythm pattern: 3-3-2 (Sicá) or compound 6/8 (Yubá). Instruments: Barril Primo (Subidor), Barril Buleador (Seguidor), Cuás, Maraca. Vocal style: Antiphonal call-and-response; lead singer (cantador) improvises verses.. Form: Verse-chorus alternation with improvised lyrics.. Mood: defiant, communal, energetic, rhythmic. It should sound like this: A dense percussion-driven sound characterized by the sharp, high-pitched 'repique' of the lead drum mimicking a dancer's feet, over a steady, deep thumping of support drums and the clicking of wooden sticks. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -697,13 +705,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 80
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 115
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -791,6 +799,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4-5-6-7-8",
@@ -848,6 +857,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the hero video's vision check",
   "licensed reference footage"
@@ -864,6 +874,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "e130c985aa51fe841ed5b28175c6eaef60afcf3b653a551c5bb54bb8e1076c61",
+ "input_fingerprint": "c1bb011bcca5ae2a06e929ec553dd353d264c3f1a066edf61aeeb0b344e09455",
  "hero_checked": null
 }

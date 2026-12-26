@@ -1,11 +1,11 @@
 # Tsakonikos — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; lineage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An authoritative Peloponnesian folk dancer passionate about Arcadian music and mythology.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Tsakonikos, Tsakonikos horos, Τσακώνικος χορός
 
 ## Episode 1 · Meet Tsakonikos · 9 min
@@ -95,7 +95,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the 5/4 (3+2) footwork count in a straight line..
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An authoritative Peloponnesian folk dancer passionate about Arcadian music and mythology.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +118,7 @@ NARRATION: Step 1: Join hands/arms in high angaze (elbow hook) hold with neighbo
 NARRATION: Step 2: Step laterally along the line maintaining the 5/4 (3+2) rhythmic timing
 NARRATION: Footwork from the sources: Lateral continuous steps following a 5/4 (3+2) meter
 NARRATION: Drill: Tap out 3+2 rhythm with feet while standing.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 5/4 (3+2) bar out loud, then in pairs of bars · repetitions: 3
@@ -166,7 +165,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrate the upper body 'angaze' arm connection..
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An authoritative Peloponnesian folk dancer passionate about Arcadian music and mythology.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +187,7 @@ NEEDS: tempo
 NARRATION: Step 1: Join hands/arms in high angaze (elbow hook) hold with neighboring dancers
 NARRATION: Step 2: Step laterally along the line maintaining the 5/4 (3+2) rhythmic timing
 NARRATION: Drill: Link elbows with partners keeping hands high while stepping.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 5/4 (3+2) bar out loud, then in pairs of bars · repetitions: 3
@@ -237,7 +235,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute the full labyrinth spiral progression..
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An authoritative Peloponnesian folk dancer passionate about Arcadian music and mythology.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -260,7 +257,7 @@ NEEDS: tempo
 NARRATION: Step 1: Step laterally along the line maintaining the 5/4 (3+2) rhythmic timing
 NARRATION: Step 2: Follow the lead dancer as the open line winds inward into a spiral snail-shaped formation
 NARRATION: Drill: Lead the line into a tightening spiral circle without breaking tempo.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 5/4 (3+2) bar out loud, then in pairs of bars · repetitions: 3
@@ -327,9 +324,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the 5/4 (3+2) bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Tsakonikos; https://www.wikidata.org/wiki/Q7849335

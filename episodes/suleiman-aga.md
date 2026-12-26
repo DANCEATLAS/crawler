@@ -1,11 +1,11 @@
 # Suleiman Aga — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An engaging folk dance ethnographer and dancer focused on cross-cultural Balkan and Anatolian heritage.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Suleiman Aga
 
 ## Episode 1 · Meet Suleiman Aga · 9 min
@@ -92,7 +92,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master counting the 9/8 meter (2+2+2+3).
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An engaging folk dance ethnographer and dancer focused on cross-cultural Balkan and Anatolian heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +114,7 @@ NARRATION: Step 1: Step 1 (duration 2 counts): Small step forward or side facing
 NARRATION: Step 2: Step 2 (duration 2 counts): Small step matching rhythm
 NARRATION: Footwork from the sources: Four small steps per measure following a 2+2+2+3 duration scheme
 NARRATION: Drill: Clap the 9/8 rhythm emphasizing beat 7 (the 3-count step)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 9/8 bar out loud, then in pairs of bars · repetitions: 3
@@ -163,7 +162,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Dance face-to-face with a partner.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An engaging folk dance ethnographer and dancer focused on cross-cultural Balkan and Anatolian heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +183,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step 1 (duration 2 counts): Small step forward or side facing partner
 NARRATION: Step 2: Step 2 (duration 2 counts): Small step matching rhythm
 NARRATION: Drill: Maintain open alignment while executing basic four-step movement
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 9/8 bar out loud, then in pairs of bars · repetitions: 3
@@ -234,7 +232,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Suleiman Aga.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An engaging folk dance ethnographer and dancer focused on cross-cultural Balkan and Anatolian heritage.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,7 +252,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step 3 (duration 2 counts): Small step maintaining face-to-face orientation
 NARRATION: Step 2: Step 4 (duration 3 counts): Slightly extended step resolving the 9/8 measure
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 9/8 bar out loud, then in pairs of bars · repetitions: 3
@@ -320,9 +317,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the 9/8 bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Karsilamas; https://www.wikidata.org/wiki/Q16939287

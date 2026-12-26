@@ -1,11 +1,11 @@
 # Volta (La Volta) — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An authoritative Renaissance dance historian and precision choreographer.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Volta (La Volta), la volta, lavolta, volte, la volte
 
 ## Episode 1 · Meet Volta (La Volta) · 9 min
@@ -84,7 +84,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master footwork rhythm without turns.
 NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An authoritative Renaissance dance historian and precision choreographer.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -108,7 +107,7 @@ NARRATION: Step 1: Spring onto outside foot while lifting inside foot and turnin
 NARRATION: Step 2: Take a long smooth step forward onto the inside foot keeping low to the floor
 NARRATION: Footwork from the sources: Springing off outside foot, low sliding step on inside foot, explosive two-foot jump landing
 NARRATION: Drill: Practice 3-beat springing steps solo
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -155,7 +154,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the 90-degree turning step with a partner.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An authoritative Renaissance dance historian and precision choreographer.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -178,7 +176,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Spring onto outside foot while lifting inside foot and turning body 90 degrees
 NARRATION: Step 2: Take a long smooth step forward onto the inside foot keeping low to the floor
 NARRATION: Drill: Partner closed-hold positioning
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -227,7 +225,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Perform full 3/4 turn with airborne thigh lift.
 NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An authoritative Renaissance dance historian and precision choreographer.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -250,7 +247,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Spring upward into air while leader lifts follower supported on his free thigh
 NARRATION: Step 2: Land simultaneously on both feet with feet together on the final beat
 NARRATION: Drill: Thigh leverage weight-bearing practice
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -317,9 +314,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1206 tutorials across the atlas studied · videos studied: 1206
+Basis: atlas. no lesson of this dance or of its family has been studied; what the studied teachers across the atlas do stands in pedagogy/teaching_patterns.json (global) and is not copied here
 Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; one two three four; bend your knees; 1 2 3; let's go; un dos tres; one two three; cross
 
 Sources (6): https://en.wikipedia.org/wiki/Volta_(dance); https://www.wikidata.org/wiki/Q1527755; https://it.wikipedia.org/wiki/Volta_(danza); https://es.wikipedia.org/wiki/Volta_(danza); https://fr.wikipedia.org/wiki/Volte; https://de.wikipedia.org/wiki/Volte_(Tanz)

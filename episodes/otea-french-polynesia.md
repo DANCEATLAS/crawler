@@ -1,11 +1,11 @@
 # Otea — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A knowledgeable Tahitian dance researcher and practitioner emphasizing rhythmic precision and cultural context.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Otea, Ote'a, 'ote'a, Tahitian drum dance, hip dance
 
 ## Episode 1 · Meet Otea · 8 min
@@ -112,10 +112,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4-5
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: keep your upper body still; move those hips; there you go; you're doing great; bent knees; push push push; keep going; control your upper house; breathe; turn
-Common mistakes the studied teachers name: moving upper body while doing hip movements; letting one knee turn in or out during varu; not keeping knees bent; failing to control the upper body
+None: the teaching of this dance is withheld.
 
 Sources (3): https://en.wikipedia.org/wiki/%27ote%27a; https://www.wikidata.org/wiki/Q3357584; https://fr.wikipedia.org/wiki/Otea

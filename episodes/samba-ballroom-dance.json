@@ -2,7 +2,7 @@
  "slug": "samba-ballroom-dance",
  "name": "Samba (ballroom dance)",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-29T18:57:51Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Precision-focused dancesport instructor emphasizing timing, posture, and clean joint mechanics",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Samba (ballroom dance)",
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the Samba bounce and basic stationary whisks.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Precision-focused dancesport instructor emphasizing timing, posture, and clean joint mechanics"
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -376,8 +374,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute traveling figures along the line of dance.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Precision-focused dancesport instructor emphasizing timing, posture, and clean joint mechanics"
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -529,8 +526,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Perform complex syllabus locks and fast syncopation.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Precision-focused dancesport instructor emphasizing timing, posture, and clean joint mechanics"
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -775,6 +771,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3 / tum-tum / trás-frente-trás",
@@ -844,6 +841,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "b3c3755e9d7a8bfea83a53a6bac7c518f29536c566594809e7abbd5fc473ab4b",
+ "input_fingerprint": "fa6647d344dc72947521a5c2759bb6ea043eee6f710800df116cdef1fadd8652",
  "hero_checked": "pass"
 }

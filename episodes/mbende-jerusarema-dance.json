@@ -2,7 +2,7 @@
  "slug": "mbende-jerusarema-dance",
  "name": "Mbende Jerusarema dance",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:04Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-19T15:32:14Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A senior Murewa dance club elder who balances technical precision in pelvic isolation with historical pride in anti-colonial resistance.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Mbende Jerusarema dance",
@@ -231,8 +230,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the ground stance and mole-mimicry kick.",
-      "Level: Foundations. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A senior Murewa dance club elder who balances technical precision in pelvic isolation with historical pride in anti-colonial resistance."
+      "Level: Foundations. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -283,7 +281,7 @@
       "Drill: Practice dropping into a stable low crouch with weight grounded over the left leg."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -383,8 +381,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Isolate the rapid waist and hip shaking.",
-      "Level: Hip Mechanics. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A senior Murewa dance club elder who balances technical precision in pelvic isolation with historical pride in anti-colonial resistance."
+      "Level: Hip Mechanics. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -433,7 +430,7 @@
       "Drill: Isolate lateral waist vibrations without shifting shoulder levels."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -534,8 +531,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Coordinate the full sequence and culminating pelvic thrust.",
-      "Level: Partner Sync. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A senior Murewa dance club elder who balances technical precision in pelvic isolation with historical pride in anti-colonial resistance."
+      "Level: Partner Sync. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -585,7 +581,7 @@
       "Drill: Time the entrance from the perimeter line onto the master drum accent."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -782,40 +778,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "",
   "counting_basis": "missing",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -835,6 +802,6 @@
  "claims_verified": 10,
  "claims": 10,
  "polished": false,
- "input_fingerprint": "097c89b72f171bbb56f84c365fe018230631f5e3b6a13a71f255963e87e506f7",
+ "input_fingerprint": "0de4f9e526b869dee9708ab1a74c86dd1640718286662e6d9bfaf8f64850930f",
  "hero_checked": null
 }

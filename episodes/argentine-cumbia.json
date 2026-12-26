@@ -2,7 +2,7 @@
  "slug": "argentine-cumbia",
  "name": "Argentine cumbia",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-11-19T18:35:18Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A seasoned bailanta regular who knows the history of every regional style.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Argentine cumbia",
@@ -125,7 +124,7 @@
      "Instrumentation varies by style and era.",
      "Early groups used accordions, guitars, and flutes.",
      "Listen for the Synthesizer keyboards, Electronic percussion, Accordion, Electric guitar.",
-     "The pulse is 4/4 at about 90 beats a minute.",
+     "The pulse is 4/4.",
      "A dense mix of electronic synthesizers and traditional tropical percussion, often featuring a bright accordion or a sharp electric guitar lead over a steady, driving cumbia beat."
     ],
     "on_screen": [
@@ -133,7 +132,10 @@
      "Listen later: Corazón Valiente — Gilda; Para los pibes — Damas Gratis; Corazón valiente — Gilda (1995)",
      "Waveform or rhythm-pattern graphic: Constant güiro scrape and electronic percussion with syncopated basslines"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -226,8 +228,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Argentine cumbia.",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A seasoned bailanta regular who knows the history of every regional style."
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -258,9 +259,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 62 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -268,7 +272,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -333,7 +337,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 90 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -366,8 +370,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Argentine cumbia.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A seasoned bailanta regular who knows the history of every regional style."
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -398,9 +401,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 62 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -408,7 +414,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -473,7 +479,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 90 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -506,8 +512,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Argentine cumbia.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A seasoned bailanta regular who knows the history of every regional style."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -538,9 +543,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 62 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -548,7 +556,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -613,7 +621,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 90 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -639,7 +647,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 90,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Constant güiro scrape and electronic percussion with syncopated basslines",
   "instruments": [
@@ -666,7 +674,7 @@
    "Corazón valiente — Gilda (1995)",
    "Para los pibes — Damas Gratis (2000)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Argentine cumbia (Argentina). Meter 4/4. Tempo about 90 bpm. Rhythm pattern: Constant güiro scrape and electronic percussion with syncopated basslines. Instruments: Synthesizer keyboards, Electronic percussion, Accordion, Electric guitar, Güiro, Trumpets. Vocal style: Charged with vocal harmonies; ranges from romantic/sensual to aggressive/explicit. Form: Verse-chorus structure often featuring instrumental solos (accordion or keyboard). Mood: romantic, humorous, aggressive, festive, urban. It should sound like this: A dense mix of electronic synthesizers and traditional tropical percussion, often featuring a bright accordion or a sharp electric guitar lead over a steady, driving cumbia beat. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Argentine cumbia (Argentina). Meter 4/4. Rhythm pattern: Constant güiro scrape and electronic percussion with syncopated basslines. Instruments: Synthesizer keyboards, Electronic percussion, Accordion, Electric guitar, Güiro, Trumpets. Vocal style: Charged with vocal harmonies; ranges from romantic/sensual to aggressive/explicit. Form: Verse-chorus structure often featuring instrumental solos (accordion or keyboard). Mood: romantic, humorous, aggressive, festive, urban. It should sound like this: A dense mix of electronic synthesizers and traditional tropical percussion, often featuring a bright accordion or a sharp electric guitar lead over a steady, driving cumbia beat. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -682,13 +690,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 62
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 90
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -739,43 +747,15 @@
   ]
  },
  "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -794,6 +774,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "857c4cf3ec2f64f51482568c99a32a40a52fc9952478b50c930d42bf07892c0d",
+ "input_fingerprint": "d0d9ce4ef00fb1372c7fea8522bcfad71af29e847708d8ddbb65dd9ee212aab8",
  "hero_checked": "pass"
 }

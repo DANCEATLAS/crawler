@@ -2,7 +2,7 @@
  "slug": "huayno",
  "name": "Huayno",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-12T03:16:38Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An experienced 'maestro' from Ayacucho, emphasizing both the technical precision of the feet and the 'pícaro' (roguish) spirit of the dance.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Huayno",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 2/4 Huayno pulse.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced 'maestro' from Ayacucho, emphasizing both the technical precision of the feet and the 'pícaro' (roguish) spirit of the dance."
+      "Level: 1. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -378,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Basic Zapateo and Invitation.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced 'maestro' from Ayacucho, emphasizing both the technical precision of the feet and the 'pícaro' (roguish) spirit of the dance."
+      "Level: 2. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -525,8 +522,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: The Fuga and Performance.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced 'maestro' from Ayacucho, emphasizing both the technical precision of the feet and the 'pícaro' (roguish) spirit of the dance."
+      "Level: 3. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -784,6 +780,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4-5-hey",
@@ -874,6 +871,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c7af33d628217599d44ddea5f82c572fd5361ec967fd6acabf4a6401cdf78b0f",
+ "input_fingerprint": "37815d75184b4407f6d1076d7f8601609a91136040ff865182aa85d4f7b8af2a",
  "hero_checked": "pass"
 }

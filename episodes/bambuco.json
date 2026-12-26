@@ -2,7 +2,7 @@
  "slug": "bambuco",
  "name": "Bambuco",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-24T18:06:25Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An experienced Colombian folkloric dance instructor who emphasises respectful partnering, graceful posture, and rhythmic precision.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Bambuco",
@@ -232,8 +231,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic weight shift and toe-slide step..",
-      "Level: Foundation. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced Colombian folkloric dance instructor who emphasises respectful partnering, graceful posture, and rhythmic precision."
+      "Level: Foundation. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -383,8 +381,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate the raboegallo handkerchief into partner framing..",
-      "Level: Development. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced Colombian folkloric dance instructor who emphasises respectful partnering, graceful posture, and rhythmic precision."
+      "Level: Development. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -533,8 +530,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Combine footwork with zapateo accents and musical phrasing..",
-      "Level: Mastery. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced Colombian folkloric dance instructor who emphasises respectful partnering, graceful posture, and rhythmic precision."
+      "Level: Mastery. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -786,6 +782,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "4-count / descriptive timing",
@@ -881,6 +878,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "920b2dc36ffe78d514191ec8b71529cb05d21a31468be9ce056c8c021ee71a79",
+ "input_fingerprint": "e04cbbbdc5119fe11069907354e57fad90415be2f002c8c1f72e2c9eb66778a6",
  "hero_checked": "pass"
 }

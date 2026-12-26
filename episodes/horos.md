@@ -1,11 +1,11 @@
 # Horos — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced regional dance master who respects both the strict village etiquette of line ordering and the vibrant improvisational spirit of the line leader.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Horos, Greek dance, choros, χορός
 
 ## Episode 1 · Meet Horos · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master steady traveling steps in an open line formation with proper weight distribution..
 NARRATION: Level: Level 1: Grounded Line Foundations. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced regional dance master who respects both the strict village etiquette of line ordering and the vibrant improvisational spirit of the line leader.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -167,7 +166,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Differentiate between heavy mainland balance and light island buoyancy..
 NARRATION: Level: Level 2: Regional Stylistic Transitions. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced regional dance master who respects both the strict village etiquette of line ordering and the vibrant improvisational spirit of the line leader.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -240,7 +238,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute sharp Pontic rhythms and line-leader improvisations..
 NARRATION: Level: Level 3: Lead and Martial Execution. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced regional dance master who respects both the strict village etiquette of line ordering and the vibrant improvisational spirit of the line leader.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -328,7 +325,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7
 Demonstration: views used by most teachers: back; tempo progression: full
 Cues: slide to the right; forward tap brush kick; back kick twice; sway right left back and heel; toe out together

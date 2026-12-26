@@ -2,7 +2,7 @@
  "slug": "peacock-dance-china",
  "name": "Peacock Dance (Dai)",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-17T16:43:54Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "A village elder from Dehong who emphasizes the spiritual connection to the bird.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Peacock Dance (Dai)",
    "Kongque wu",
@@ -367,56 +364,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
-  "counting": "1-2-3-4-5-6-7-8",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front, side, back",
-   "tempo progression: slow → full",
-   "repetitions per step: about 2"
-  ],
-  "cues": [
-   "tangan seperti ini",
-   "kaki naik ke atas",
-   "kepala lihat ke atas",
-   "seperti ini",
-   "kemudian",
-   "buka ke kanan",
-   "mundur"
-  ],
-  "common_mistakes": [
-   "the teacher corrects the posture of the back and the position of the arms"
-  ],
-  "segment_order": [
-   "intro",
-   "breakdown",
-   "context"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Hand Pattern 1",
-    "counts": "1-8",
-    "description": "Four fingers closed, thumb at 45 degrees facing up."
-   },
-   {
-    "name": "Hand Pattern 2",
-    "counts": "1-8",
-    "description": "Thumb and index finger joined, three fingers open."
-   },
-   {
-    "name": "Footwork",
-    "counts": "1-8",
-    "description": "Heel-toe movement with knee flexion."
-   },
-   {
-    "name": "Peacock arm and foot combination",
-    "counts": "5-6-7-8 1-2-3-4",
-    "description": "Three-bends posture with arm extension and toe point"
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "meter",
@@ -430,6 +378,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "164afa04d7b9bcf677297a7a62c1742250f53b82b568dff2c40d57c9aab4ee9d",
+ "input_fingerprint": "a042693d3e5c078ae255bb4928a04d3b9c869e829c14c327115f3e9540e8383a",
  "hero_checked": "pass"
 }

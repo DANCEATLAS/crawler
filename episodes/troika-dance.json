@@ -2,7 +2,7 @@
  "slug": "troika-dance",
  "name": "Troika (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:05Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-12T02:40:55Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic rehearsal director focused on crisp timing, light footwork, and seamless trio transitions.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Troika (dance)",
@@ -221,8 +220,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the forward trotting step in a three-person line around a counterclockwise circle..",
-      "Level: Level 1: The Promenade. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic rehearsal director focused on crisp timing, light footwork, and seamless trio transitions."
+      "Level: Level 1: The Promenade. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -272,7 +270,7 @@
       "Drill: Individual light trotting steps in place with proud, upright posture."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -372,8 +370,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Coordinate the under-arm ducks and the shoulder-hold trio wheel..",
-      "Level: Level 2: Arches and Turns. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic rehearsal director focused on crisp timing, light footwork, and seamless trio transitions."
+      "Level: Level 2: Arches and Turns. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -421,7 +418,7 @@
       "Drill: Slow walkthrough of the right-partner under-arm pass and center follow-through."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -522,8 +519,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Link all four phases and execute the forward partner exchange smoothly..",
-      "Level: Level 3: Full Cycle and Ejection. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic rehearsal director focused on crisp timing, light footwork, and seamless trio transitions."
+      "Level: Level 3: Full Cycle and Ejection. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -572,7 +568,7 @@
       "Drill: Counterclockwise shoulder turn leading directly into the forward push."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -751,40 +747,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "",
   "counting_basis": "missing",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -806,6 +773,6 @@
  "claims_verified": 10,
  "claims": 10,
  "polished": false,
- "input_fingerprint": "7b3fb6ef13814ab018073529581018eccf9cb1ae5703d1beba1d30b4bafc52ee",
+ "input_fingerprint": "b0b4258e822a1228ae110e9ed66d846abe8f914e870a579c3e0515a7c06a966c",
  "hero_checked": "pass"
 }

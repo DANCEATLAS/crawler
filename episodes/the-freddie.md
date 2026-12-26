@@ -1,11 +1,11 @@
 # The Freddie — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic 1960s variety show host with high enthusiasm and a crisp suit.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** The Freddie, The Freddy
 
 ## Episode 1 · Meet The Freddie · 9 min
@@ -91,7 +91,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the arm and leg coordination..
 NARRATION: Level: The Basic Jack. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An energetic 1960s variety show host with high enthusiasm and a crisp suit.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +114,7 @@ NARRATION: Step 1: Stand in a neutral position with feet together.
 NARRATION: Step 2: On the beat, extend the left leg outward to the side.
 NARRATION: Footwork from the sources: Alternating lateral leg extensions on the beat.
 NARRATION: Drill: Slow motion arm raises with feet together.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -164,7 +163,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Perform the move at the song's full tempo..
 NARRATION: Level: The Rhythm Match. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An energetic 1960s variety show host with high enthusiasm and a crisp suit.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,7 +185,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: On the next beat, extend the right leg outward to the side.
 NARRATION: Step 2: Simultaneously raise both arms above the head again.
 NARRATION: Drill: Bouncing in place to the beat of 'Do the Freddie'.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -237,7 +235,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Add the characteristic energy and flair..
 NARRATION: Level: The 60s Style. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An energetic 1960s variety show host with high enthusiasm and a crisp suit.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -260,7 +257,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Simultaneously raise both arms above the head again.
 NARRATION: Step 2: Repeat the cycle in rhythm with the music.
 NARRATION: Drill: Adding a slight head tilt or smile.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -336,9 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 214 tutorial(s) of the street-urban family studied · videos studied: 214
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (street-urban) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; let's go; cross; 5-6-7-8; bend your knees; 5 6 7 8; lean back; hit; 1 2 3 4; slow down; stop; shoulders back
 
 Sources (2): https://en.wikipedia.org/wiki/Freddie_(dance); https://www.wikidata.org/wiki/Q7735184

@@ -2,7 +2,7 @@
  "slug": "akdagmadeni-halay",
  "name": "Akdağmadeni halay",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-11-22T18:33:21Z",
  "qc_score": 8.65,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A focused, ground-connected Anatolian folk dance specialist emphasizing precise foot placement and community sync.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Akdağmadeni halay",
@@ -124,7 +123,6 @@
      "The dance is traditionally accompanied by a musical ensemble comprising the violin, oud, zurna, and davul.",
      "The music begins slowly and gradually accelerates, driving the unison footwork of the line.",
      "Listen for the violin, oud, zurna, davul.",
-     "The tempo sits around 95 beats a minute.",
      "A rich Central Anatolian acoustic blend featuring the resonant bowed tone of the violin and plucked oud, punctuated by the sharp, driving double-reed blast of the zurna and the booming bass rhythm of the davul drum."
     ],
     "on_screen": [
@@ -134,6 +132,7 @@
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
     "needs": [
+     "tempo",
      "meter"
     ]
    },
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 6-count footwork sequence in isolation.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A focused, ground-connected Anatolian folk dance specialist emphasizing precise foot placement and community sync."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -260,10 +258,11 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 66 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
      "music": "lesson_slow (clicks only until the step lands)",
      "needs": [
+      "tempo",
       "meter"
      ]
     },
@@ -278,7 +277,7 @@
       "Drill: Practice three diagonal steps to the right"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -345,7 +344,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 95 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -378,8 +377,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate knee bends and hold line formation with partners.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A focused, ground-connected Anatolian folk dance specialist emphasizing precise foot placement and community sync."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -411,10 +409,11 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 66 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
      "music": "lesson_slow (clicks only until the step lands)",
      "needs": [
+      "tempo",
       "meter"
      ]
     },
@@ -428,7 +427,7 @@
       "Drill: Execute footwork while holding fingers or shoulders in a line"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -494,7 +493,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 95 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -527,8 +526,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Dance at full speed while holding mendil lead role.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A focused, ground-connected Anatolian folk dance specialist emphasizing precise foot placement and community sync."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -560,10 +558,11 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 66 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
      "music": "lesson_slow (clicks only until the step lands)",
      "needs": [
+      "tempo",
       "meter"
      ]
     },
@@ -577,7 +576,7 @@
       "Drill: Lead the line using mendil handkerchief cues"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -643,7 +642,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 95 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -669,7 +668,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 95,
+  "tempo_bpm": null,
   "meter": null,
   "rhythm_pattern": "Slow rhythmic pattern featuring deliberate foot strikes, accelerating gradually",
   "instruments": [
@@ -688,7 +687,7 @@
   ],
   "sound_description": "A rich Central Anatolian acoustic blend featuring the resonant bowed tone of the violin and plucked oud, punctuated by the sharp, driving double-reed blast of the zurna and the booming bass rhythm of the davul drum.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Akdağmadeni halay (Turkey). Tempo about 95 bpm. Rhythm pattern: Slow rhythmic pattern featuring deliberate foot strikes, accelerating gradually. Instruments: violin, oud, zurna, davul. Vocal style: Refrain singing by accompanying dancers or musicians. Form: Strophic song structure with repetitive refrain sections that accelerate over time. Mood: deliberate, rhythmic, festive, community. It should sound like this: A rich Central Anatolian acoustic blend featuring the resonant bowed tone of the violin and plucked oud, punctuated by the sharp, driving double-reed blast of the zurna and the booming bass rhythm of the davul drum. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Akdağmadeni halay (Turkey). Rhythm pattern: Slow rhythmic pattern featuring deliberate foot strikes, accelerating gradually. Instruments: violin, oud, zurna, davul. Vocal style: Refrain singing by accompanying dancers or musicians. Form: Strophic song structure with repetitive refrain sections that accelerate over time. Mood: deliberate, rhythmic, festive, community. It should sound like this: A rich Central Anatolian acoustic blend featuring the resonant bowed tone of the violin and plucked oud, punctuated by the sharp, driving double-reed blast of the zurna and the booming bass rhythm of the davul drum. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -704,13 +703,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 66
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 95
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -760,43 +759,15 @@
   ]
  },
  "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "",
   "counting_basis": "missing",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
   "licensed images (3 needed)",
@@ -809,6 +780,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "22811caf88ffb03c598c557c503d150d46a5a517cb17814f1cac97e4ee827529",
+ "input_fingerprint": "1229cf12d454808afff897ea1a91ba89c7cf7c29689abc60046ae10aa9029013",
  "hero_checked": "pass"
 }

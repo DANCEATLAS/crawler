@@ -2,7 +2,7 @@
  "slug": "gay-gordons",
  "name": "Gay Gordons",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-20T17:59:19Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An encouraging Scottish ceilidh caller who emphasizes steady rhythmic timing and inclusive social enjoyment.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Gay Gordons"
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the forward and backward march steps in circle formation.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: An encouraging Scottish ceilidh caller who emphasizes steady rhythmic timing and inclusive social enjoyment."
+      "Level: Beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -375,8 +373,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate the allemande hold and lady turn.",
-      "Level: Intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: An encouraging Scottish ceilidh caller who emphasizes steady rhythmic timing and inclusive social enjoyment."
+      "Level: Intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -525,8 +522,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute the progressive partner change seamlessly.",
-      "Level: Advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: An encouraging Scottish ceilidh caller who emphasizes steady rhythmic timing and inclusive social enjoyment."
+      "Level: Advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -767,6 +763,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4",
@@ -828,6 +825,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "caa3184de2245d7c537be4e287d7c234944303fa2a808af7cb06c2ef3892b0d9",
+ "input_fingerprint": "72e29f41ec96a16119c416d5a840a89887cced186c2245a8ac2e6d9343c02488",
  "hero_checked": "pass"
 }

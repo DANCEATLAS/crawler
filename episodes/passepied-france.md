@@ -1,11 +1,11 @@
 # Passepied — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A dance historian specializing in Baroque and Breton traditions.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Passepied, Paspy, Pach-pi, Passepîd, Passe-pied
 
 ## Episode 1 · Meet Passepied · 9 min
@@ -93,7 +93,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic ronde walking step..
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A dance historian specializing in Baroque and Breton traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +115,7 @@ NARRATION: Step 1: Walking or galloping steps moving to the left in a circle.
 NARRATION: Step 2: Stationary crossing step (pass-foot) performed in place.
 NARRATION: Footwork from the sources: Walking or galloping steps; crossing steps (pass-foot).
 NARRATION: Drill: Walking in a circle to a 3/8 beat.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars · repetitions: 3
@@ -163,7 +162,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the crossing step..
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A dance historian specializing in Baroque and Breton traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +183,7 @@ NEEDS: tempo
 NARRATION: Step 1: Walking or galloping steps moving to the left in a circle.
 NARRATION: Step 2: Stationary crossing step (pass-foot) performed in place.
 NARRATION: Drill: Practicing the cross-over foot movement in place.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars · repetitions: 3
@@ -233,7 +231,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Passepied.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A dance historian specializing in Baroque and Breton traditions.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,7 +251,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Walking or galloping steps moving to the left in a circle.
 NARRATION: Step 2: Stationary crossing step (pass-foot) performed in place.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars · repetitions: 3
@@ -321,9 +318,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (8): https://en.wikipedia.org/wiki/Passepied; https://www.wikidata.org/wiki/Q902965; https://fr.wikipedia.org/wiki/Passepied; https://es.wikipedia.org/wiki/Paspié; https://pt.wikipedia.org/wiki/Passepied; https://de.wikipedia.org/wiki/Passepied; https://archive.org/details/modernpianocompo02unse; https://archive.org/details/concertfoliofoli00elma

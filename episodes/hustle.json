@@ -2,7 +2,7 @@
  "slug": "hustle",
  "name": "Hustle",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-15T16:48:42Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An authentic New York social dancer carrying the living history of South Bronx street footwork and smooth nightclub elegance.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Hustle",
@@ -232,8 +231,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the '&1 2 3' rhythm without swinging or rocking the hips aggressively..",
-      "Level: Level 1: The Syncopated Basic. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An authentic New York social dancer carrying the living history of South Bronx street footwork and smooth nightclub elegance."
+      "Level: Level 1: The Syncopated Basic. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -384,8 +382,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute clean 180-degree clockwise turns and side breaks with partner connection..",
-      "Level: Level 2: Directional Turns and Breaks. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An authentic New York social dancer carrying the living history of South Bronx street footwork and smooth nightclub elegance."
+      "Level: Level 2: Directional Turns and Breaks. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -536,8 +533,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Combine the bellows-action Wheel with dynamic inside loop spins..",
-      "Level: Level 3: Rotational Figures and Styling. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An authentic New York social dancer carrying the living history of South Bronx street footwork and smooth nightclub elegance."
+      "Level: Level 3: Rotational Figures and Styling. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -794,6 +790,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4 / and-1-and-2",
@@ -877,6 +874,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "8c656587b871ccd8efd3f6b90598c2f84d7e26fcf8c281f992b758b1d3973b61",
+ "input_fingerprint": "639fe89b36dbdc80a9949cb9819375acba79613cbda70b15221fa2240c546d48",
  "hero_checked": "pass"
 }

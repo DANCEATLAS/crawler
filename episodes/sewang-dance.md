@@ -1,11 +1,11 @@
 # Pendet dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-23 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; the music & instruments section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A patient Balinese dance teacher experienced in temple rituals and tourism performances.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Pendet dance, Pendet dance
 
 ## Episode 1 · Meet Pendet dance · 8 min
@@ -107,9 +107,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 4 tutorial(s) of this dance studied · videos studied: 4
-Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 2
-Cues: agem kanan; agem kiri; tutup kaki; ngesah; lier; kaki bentuk v; posisi tangan sejajar dengan bahu; siku ditarik ke belakang; posisi kaki agem; pandangan mata ke depan
+None: the teaching of this dance is withheld.
 
 Sources (3): https://en.wikipedia.org/wiki/Pendet_dance; https://www.wikidata.org/wiki/Q3034630; https://pt.wikipedia.org/wiki/Pendet

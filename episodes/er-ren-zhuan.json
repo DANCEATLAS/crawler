@@ -2,7 +2,7 @@
  "slug": "er-ren-zhuan",
  "name": "Er ren zhuan",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-21T17:29:34Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic Northeastern Chinese folk performer skilled in prop twirling and quyi comedy timing.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Er ren zhuan",
@@ -224,8 +223,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Er ren zhuan.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Northeastern Chinese folk performer skilled in prop twirling and quyi comedy timing."
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -366,8 +364,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Er ren zhuan.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Northeastern Chinese folk performer skilled in prop twirling and quyi comedy timing."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -509,8 +506,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Er ren zhuan.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic Northeastern Chinese folk performer skilled in prop twirling and quyi comedy timing."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -770,6 +766,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-go",
@@ -813,6 +810,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "27855cc04f57a811e9b7e88636964f6725b648b46b885f3f8bbc12e10e846398",
+ "input_fingerprint": "e3b9b3363c69e89c66fef34ca4e33cc75b814a6f54178ade0d78c36a0758d150",
  "hero_checked": "pass"
 }

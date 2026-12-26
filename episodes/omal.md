@@ -1,11 +1,11 @@
 # Omal — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced Pontian diaspora community instructor whose calm, grounded coaching emphasizes precision of touch, collective rhythm, and ancestral reverence.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Omal, Omal monon, Omal aplon, Omal garasaris, Omal trapezountas
 
 ## Episode 1 · Meet Omal · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the 'W' grip hold and uniform group posture.
 NARRATION: Level: Level 1: The Circle Connection. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An experienced Pontian diaspora community instructor whose calm, grounded coaching emphasizes precision of touch, collective rhythm, and ancestral reverence.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +121,7 @@ NARRATION: Step 1: Face into the circle and link hands with neighbors in a 'W' g
 NARRATION: Step 2: Execute the smooth six-step pattern of omal monon traveling along the line.
 NARRATION: Footwork from the sources: Six simple, smooth steps in basic variants (omal monon), kept low and even without high leaps or stomping
 NARRATION: Drill: Establish elbow bend and secure hand clasp with partners on both sides
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the fundamental six-step pathway smoothly in 2/4 time.
 NARRATION: Level: Level 2: The Six-Step Omal Monon. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An experienced Pontian diaspora community instructor whose calm, grounded coaching emphasizes precision of touch, collective rhythm, and ancestral reverence.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +192,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Face into the circle and link hands with neighbors in a 'W' grip with elbows bent.
 NARRATION: Step 2: Execute the smooth six-step pattern of omal monon traveling along the line.
 NARRATION: Drill: Count out the six-step sequence slowly in place
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -246,7 +244,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Adapt the omal movement to asymmetrical 9/8 timing.
 NARRATION: Level: Level 3: Regional Flow & Meter. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An experienced Pontian diaspora community instructor whose calm, grounded coaching emphasizes precision of touch, collective rhythm, and ancestral reverence.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -269,7 +266,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Maintain a regular, unhurried cadence without jumping or forceful stomping.
 NARRATION: Step 2: Coordinate slight, subtle knee flexions in unison with the group line.
 NARRATION: Drill: Internalize the 9/8 dipat meter with clapping and listening exercises
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -337,9 +334,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Pontic_Greek_folk_dance; https://www.wikidata.org/wiki/Q120705787

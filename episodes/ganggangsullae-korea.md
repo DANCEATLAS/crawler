@@ -1,11 +1,11 @@
 # Ganggangsullae — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.65 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.65 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An encouraging master of Korean traditional folk arts who emphasizes group unity, historical storytelling, and joyful rhythm.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Ganggangsullae, Ganggang sullae, Ganggangsuwollae, Gwanggwangsullae, Gwanggwanggwangsuwollae
 
 ## Episode 1 · Meet Ganggangsullae · 9 min
@@ -84,7 +84,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the correct hand joining technique and heel-first walking step in a moving circle..
 NARRATION: Level: Step 1: The Circle Hand Grip and Heel Step. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An encouraging master of Korean traditional folk arts who emphasizes group unity, historical storytelling, and joyful rhythm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -108,7 +107,7 @@ NARRATION: Step 1: Form a circular chain holding hands with right hand palm down
 NARRATION: Step 2: Walk counterclockwise (wonmu) starting with the heel landing first on each step.
 NARRATION: Footwork from the sources: Heel-first contact during slow walking phases; knee-lifting steps with narrow leg stance during fast running phases
 NARRATION: Drill: Practice linking hands: right hand palm down, left hand palm up.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Flexible dynamic meter based on traditional jangdan patterns bar out loud, then in pairs of bars · repetitions: 3
@@ -156,7 +155,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Transition smoothly across the three core tempos (jinyangjo, jungmori, jajinmori)..
 NARRATION: Level: Step 2: Rhythmic Acceleration. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An encouraging master of Korean traditional folk arts who emphasizes group unity, historical storytelling, and joyful rhythm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -179,7 +177,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Form a circular chain holding hands with right hand palm down, left hand palm up.
 NARRATION: Step 2: Walk counterclockwise (wonmu) starting with the heel landing first on each step.
 NARRATION: Drill: Slow walking rotation during jinyangjo phase.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Flexible dynamic meter based on traditional jangdan patterns bar out loud, then in pairs of bars · repetitions: 3
@@ -230,7 +228,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute traditional group game shapes like gatekeeper play..
 NARRATION: Level: Step 3: Interlude Vignette Formations. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An encouraging master of Korean traditional folk arts who emphasizes group unity, historical storytelling, and joyful rhythm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -253,7 +250,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Accelerate step into a light run raising knees high while keeping legs close together.
 NARRATION: Step 2: Perform line-break game movements such as passing through paired arm gates.
 NARRATION: Drill: Form two-person raised arm gates (deongdeokgungsi).
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Flexible dynamic meter based on traditional jangdan patterns bar out loud, then in pairs of bars · repetitions: 3
@@ -319,9 +316,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the Flexible dynamic meter based on traditional jangdan patterns bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (6): https://en.wikipedia.org/wiki/Ganggangsullae; https://www.wikidata.org/wiki/Q499177; https://es.wikipedia.org/wiki/Ganggangsullae; https://fr.wikipedia.org/wiki/Ganggangsullae; https://de.wikipedia.org/wiki/Ganggangsullae; https://ich.unesco.org/en/RL/00188

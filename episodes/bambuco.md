@@ -1,11 +1,11 @@
 # Bambuco — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced Colombian folkloric dance instructor who emphasises respectful partnering, graceful posture, and rhythmic precision.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Bambuco, bambuco fiestero, aire nacional, sanjuanero, rajalena
 
 ## Episode 1 · Meet Bambuco · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic weight shift and toe-slide step..
 NARRATION: Level: Foundation. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Colombian folkloric dance instructor who emphasises respectful partnering, graceful posture, and rhythmic precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrate the raboegallo handkerchief into partner framing..
 NARRATION: Level: Development. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Colombian folkloric dance instructor who emphasises respectful partnering, graceful posture, and rhythmic precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -241,7 +239,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Combine footwork with zapateo accents and musical phrasing..
 NARRATION: Level: Mastery. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Colombian folkloric dance instructor who emphasises respectful partnering, graceful posture, and rhythmic precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -332,7 +329,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 4-count / descriptive timing
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full
 Cues: comenzamos con el pie izquierdo; haciendo un pequeo crculo; 1 2 3 posicion cero; derecho izquierdo; paso uno

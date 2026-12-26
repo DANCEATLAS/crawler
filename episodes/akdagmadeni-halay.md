@@ -1,11 +1,11 @@
 # Akdağmadeni halay — episode pack
 
-*Status: draft · built 2026-12-25 · judge 8.65 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 8.65 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A focused, ground-connected Anatolian folk dance specialist emphasizing precise foot placement and community sync.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Akdağmadeni halay, Khalái, Χαλάι
 
 ## Episode 1 · Meet Akdağmadeni halay · 9 min
@@ -45,13 +45,12 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The dance is traditionally accompanied by a musical ensemble comprising the violin, oud, zurna, and davul.
 NARRATION: The music begins slowly and gradually accelerates, driving the unison footwork of the line.
 NARRATION: Listen for the violin, oud, zurna, davul.
-NARRATION: The tempo sits around 95 beats a minute.
 NARRATION: A rich Central Anatolian acoustic blend featuring the resonant bowed tone of the violin and plucked oud, punctuated by the sharp, driving double-reed blast of the zurna and the booming bass rhythm of the davul drum.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Slow rhythmic pattern featuring deliberate foot strikes, accelerating gradually
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
-NEEDS: meter
+NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performed at community gatherings and festive celebrations, dancers link hands or shoulders in a line or semi-circle.
@@ -95,7 +94,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the 6-count footwork sequence in isolation.
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused, ground-connected Anatolian folk dance specialist emphasizing precise foot placement and community sync.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,16 +109,16 @@ NARRATION: Count: .
 NARRATION: Rhythm pattern: Slow rhythmic pattern featuring deliberate foot strikes, accelerating gradually.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 66 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: meter
+NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right diagonally right (Count 1)
 NARRATION: Step 2: Step left diagonally right (Count 2)
 NARRATION: Footwork from the sources: Diagonal steps to the right followed by center extensions and backward left-foot placements with toe inward and heel outward
 NARRATION: Drill: Practice three diagonal steps to the right
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -151,7 +149,7 @@ OPTIONS: Seated or supported option: Perform the 6-count sequence seated: tap ri
 NARRATION: Count-in: .
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 95 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -167,7 +165,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrate knee bends and hold line formation with partners.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused, ground-connected Anatolian folk dance specialist emphasizing precise foot placement and community sync.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,15 +180,15 @@ NARRATION: Count: .
 NARRATION: Rhythm pattern: Slow rhythmic pattern featuring deliberate foot strikes, accelerating gradually.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 66 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: meter
+NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step backward with left foot, placing toe inward and heel outward (Count 5)
 NARRATION: Step 2: Return left foot to the center-extended position of count 4 (Count 6)
 NARRATION: Drill: Execute footwork while holding fingers or shoulders in a line
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -221,7 +218,7 @@ OPTIONS: Seated or supported option: Perform the 6-count sequence seated: tap ri
 NARRATION: Count-in: .
 NARRATION: Full tempo, the whole sequence, twice. Formation: Semi-circular or line formation moving along a curved spatial path
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 95 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -237,7 +234,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Dance at full speed while holding mendil lead role.
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused, ground-connected Anatolian folk dance specialist emphasizing precise foot placement and community sync.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -253,15 +249,15 @@ NARRATION: Count: .
 NARRATION: Rhythm pattern: Slow rhythmic pattern featuring deliberate foot strikes, accelerating gradually.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 66 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: meter
+NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step backward with left foot, placing toe inward and heel outward (Count 5)
 NARRATION: Step 2: Return left foot to the center-extended position of count 4 (Count 6)
 NARRATION: Drill: Lead the line using mendil handkerchief cues
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -291,7 +287,7 @@ OPTIONS: Seated or supported option: Perform the 6-count sequence seated: tap ri
 NARRATION: Count-in: .
 NARRATION: Full tempo, the whole sequence, twice. Formation: Semi-circular or line formation moving along a curved spatial path
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 95 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -304,9 +300,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Akdağmadeni halay (Turkey). Tempo about 95 bpm. Rhythm pattern: Slow rhythmic pattern featuring deliberate foot strikes, accelerating gradually. Instruments: violin, oud, zurna, davul. Vocal style: Refrain singing by accompanying dancers or musicians. Form: Strophic song structure with repetitive refrain sections that accelerate over time. Mood: deliberate, rhythmic, festive, community. It should sound like this: A rich Central Anatolian acoustic blend featuring the resonant bowed tone of the violin and plucked oud, punctuated by the sharp, driving double-reed blast of the zurna and the booming bass rhythm of the davul drum. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Akdağmadeni halay (Turkey). Rhythm pattern: Slow rhythmic pattern featuring deliberate foot strikes, accelerating gradually. Instruments: violin, oud, zurna, davul. Vocal style: Refrain singing by accompanying dancers or musicians. Form: Strophic song structure with repetitive refrain sections that accelerate over time. Mood: deliberate, rhythmic, festive, community. It should sound like this: A rich Central Anatolian acoustic blend featuring the resonant bowed tone of the violin and plucked oud, punctuated by the sharp, driving double-reed blast of the zurna and the booming bass rhythm of the davul drum. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 66 bpm); lesson_full (chapters: dance it to the music, 240 s, 95 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 
@@ -325,9 +321,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Halay; https://www.wikidata.org/wiki/Q24913871

@@ -2,7 +2,7 @@
  "slug": "para-para",
  "name": "Para Para",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-29T19:25:18Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A veteran paralist and club event organizer with precise, crisp arm movements and an encouraging teaching style.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Para Para",
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master basic side-to-side steps and simple hand cues.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A veteran paralist and club event organizer with precise, crisp arm movements and an encouraging teaching style."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -379,8 +377,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute song-specific arm choreography sections (intro, melos, sabi).",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A veteran paralist and club event organizer with precise, crisp arm movements and an encouraging teaching style."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -529,8 +526,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Perform complex official or maniac routines at full Eurobeat speed.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A veteran paralist and club event organizer with precise, crisp arm movements and an encouraging teaching style."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -787,6 +783,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "5-6-7-8",
@@ -829,6 +826,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "8b7614485bb6dd18090b3390b074f839d7b627695cc3af314157d4568cb026fa",
+ "input_fingerprint": "4ddee8f8347fbb4a5cbe52c2e5d461da5fa10edbfbc0596dd2f9daefce46fc1c",
  "hero_checked": "pass"
 }

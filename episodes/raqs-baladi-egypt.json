@@ -2,7 +2,7 @@
  "slug": "raqs-baladi-egypt",
  "name": "Baladi (Raqs Baladi)",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-20T16:24:25Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Warm, rooted, and musically intuitive, guiding students through emotional listening and natural body posture.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Baladi (Raqs Baladi)",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master grounded posture and basic 4/4 Masmoudi Sogheir rhythm recognition..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Warm, rooted, and musically intuitive, guiding students through emotional listening and natural body posture."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -378,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Isolate vertical hip drops to drum accents while keeping torso steady..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Warm, rooted, and musically intuitive, guiding students through emotional listening and natural body posture."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -530,8 +527,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Improvise fluently through a full Baladi Taqsim musical progression..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Warm, rooted, and musically intuitive, guiding students through emotional listening and natural body posture."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -823,6 +819,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "4-3-2-1",
@@ -896,6 +893,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "5d47679154520e3ca5d97bb4a927ec0794d04745ea3e2386ac34b6aeff5acff3",
+ "input_fingerprint": "734750a36947afecb0871488cf24cb62294ff8f78e99cc70fdcb279a3e80022a",
  "hero_checked": "pass"
 }

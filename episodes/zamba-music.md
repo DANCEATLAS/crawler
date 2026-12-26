@@ -1,11 +1,11 @@
 # Zamba (music) — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 12/12 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 12/12 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a hero video; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced folklorist and bombo musician from northwestern Argentina who teaches through patient lyricism and rhythmic precision.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Zamba (music)
 
 ## Episode 1 · Meet Zamba (music) · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the paso simple and basic handkerchief waving patterns..
 NARRATION: Level: Level 1: The Handkerchief & The Walking Step. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced folklorist and bombo musician from northwestern Argentina who teaches through patient lyricism and rhythmic precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the vuelta entera and media vuelta with correct count structures..
 NARRATION: Level: Level 2: The Core Floor Figures. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced folklorist and bombo musician from northwestern Argentina who teaches through patient lyricism and rhythmic precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -247,7 +245,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Perform the sobrepaso, central arrestos, and the final crowning gesture..
 NARRATION: Level: Level 3: The Arresto and Final Coronation. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced folklorist and bombo musician from northwestern Argentina who teaches through patient lyricism and rhythmic precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -342,7 +339,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 8 compases / 4 compases
 Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full
 Cues: vuelta entera; arresto simple; media vuelta; arresto doble; paso caminado; sobrepaso o paso de zamba; pauelo; caminado; picado; quedo; cruza; abre

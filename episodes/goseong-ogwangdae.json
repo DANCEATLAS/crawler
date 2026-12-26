@@ -2,7 +2,7 @@
  "slug": "goseong-ogwangdae",
  "name": "Goseong ogwangdae",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-20T19:20:12Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "The National Human Treasure, a grounded and wise farmer-dancer",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Goseong ogwangdae",
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Goseong ogwangdae.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: The National Human Treasure, a grounded and wise farmer-dancer"
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -373,8 +371,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Goseong ogwangdae.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: The National Human Treasure, a grounded and wise farmer-dancer"
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -519,8 +516,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Goseong ogwangdae.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: The National Human Treasure, a grounded and wise farmer-dancer"
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -749,6 +745,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "다섯-여섯-일곱-여덟",
@@ -757,11 +754,7 @@
    "views used by most teachers: front, mirror",
    "tempo progression: slow → full"
   ],
-  "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
-  ],
+  "cues": [],
   "common_mistakes": [
    "박자가 안 맞았던 거요",
    "다른 생각해서",
@@ -815,6 +808,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9f240f2fc9dd0a5a7b740e0dc9927645d6592b532fcdcf40101fbd7d4ba2546d",
+ "input_fingerprint": "16a53f8bc697ba0620f3f5a692c336052d3ea4d099bb5127c278853a3159e743",
  "hero_checked": "pass"
 }

@@ -1,11 +1,11 @@
 # Paso Doble — episode pack
 
-*Status: draft · built 2026-12-24 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A disciplined but theatrical maestro who demands 'pride in the chest and fire in the feet.'
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Paso Doble, pasodoble, double step, marcha redoblada
 
 ## Episode 1 · Meet Paso Doble · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the March and the Appell.
 NARRATION: Level: Bronze. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A disciplined but theatrical maestro who demands 'pride in the chest and fire in the feet.'
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -172,7 +171,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: The Art of the Cape.
 NARRATION: Level: Silver. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A disciplined but theatrical maestro who demands 'pride in the chest and fire in the feet.'
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -246,7 +244,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Musical Phrasing and Highlights.
 NARRATION: Level: Gold. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A disciplined but theatrical maestro who demands 'pride in the chest and fire in the feet.'
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -339,7 +336,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
 Cues: appel; side close side close; walk walk close; small steps; lunge and slide

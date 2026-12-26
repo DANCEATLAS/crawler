@@ -1,11 +1,11 @@
 # Dance in Thailand — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the how-it-is-danced section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An exacting court-dance preceptor balancing strict anatomical precision with theatrical storytelling.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Dance in Thailand, nattasin, nattakam, Thai dance, dance of Thailand
 
 ## Episode 1 · Meet Dance in Thailand · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the grounded walking posture and basic arm extensions.
 NARRATION: Level: Level 1 (Foundations). Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An exacting court-dance preceptor balancing strict anatomical precision with theatrical storytelling.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -166,7 +165,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrate torso contortion with continuous marching.
 NARRATION: Level: Level 2 (Coordination). Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An exacting court-dance preceptor balancing strict anatomical precision with theatrical storytelling.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -238,7 +236,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute character-specific stage presence and theatrical tempo shifts.
 NARRATION: Level: Level 3 (Stylistic Application). Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An exacting court-dance preceptor balancing strict anatomical precision with theatrical storytelling.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -327,9 +324,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
 Demonstration: views used by most teachers: front; tempo progression: full
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (2): https://en.wikipedia.org/wiki/Dance_in_Thailand; https://www.wikidata.org/wiki/Q3015683

@@ -1,11 +1,11 @@
 # Murga — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A charismatic veteran murguero director from a Buenos Aires neighborhood club, blending infectious humor with deep working-class pride and sharp rhythmic precision.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Murga, Murga porteña, Murga uruguaya, Centro Murga
 
 ## Episode 1 · Meet Murga · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic rhythmic march and drum-responsive pulse..
 NARRATION: Level: Level 1: Fundamentals. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A charismatic veteran murguero director from a Buenos Aires neighborhood club, blending infectious humor with deep working-class pride and sharp rhythmic precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +120,7 @@ NARRATION: Step 1: Marching corso step: rhythmic bouncing forward walk along the
 NARRATION: Step 2: Grotesque parodic contortion: comedic torso bending and shoulder rolling mocking aristocratic formal posture.
 NARRATION: Footwork from the sources: Rhythmic, bouncing marching steps shifting into quick, agile springing footwork during drum breaks.
 NARRATION: Drill: Count the basic 4/4 pulse matching the bombo bass beat.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Incorporate parodic posture and comedic character gestures..
 NARRATION: Level: Level 2: Theatrical Styling. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A charismatic veteran murguero director from a Buenos Aires neighborhood club, blending infectious humor with deep working-class pride and sharp rhythmic precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +191,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Marching corso step: rhythmic bouncing forward walk along the parade line in sync with the bombo pulse.
 NARRATION: Step 2: Grotesque parodic contortion: comedic torso bending and shoulder rolling mocking aristocratic formal posture.
 NARRATION: Drill: Practice exaggerated shoulder rolls and upper-torso caricatures.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -245,7 +243,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute the climactic leaps safely with full energy..
 NARRATION: Level: Level 3: The Matanza Climax. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A charismatic veteran murguero director from a Buenos Aires neighborhood club, blending infectious humor with deep working-class pride and sharp rhythmic precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +265,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Matanza prep: rapid feet rebounds in place maintaining tempo with the redoblante snare roll.
 NARRATION: Step 2: The matanza leap: explosive vertical jump into the air with limbs extended, landing softly back on the balls of the feet.
 NARRATION: Drill: Drill explosive upward spring mechanics using arm swings.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -338,9 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (6): https://en.wikipedia.org/wiki/Murga; https://www.wikidata.org/wiki/Q1452181; https://es.wikipedia.org/wiki/Murga; https://fr.wikipedia.org/wiki/Murga_(musique); https://pt.wikipedia.org/wiki/Murga; https://de.wikipedia.org/wiki/Murga

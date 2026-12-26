@@ -2,7 +2,7 @@
  "slug": "jerkin",
  "name": "Jerkin'",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-27T20:08:22Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A street dance historian or experienced Jerk dancer.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Jerkin'",
@@ -227,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic 'Jerk' leg movement.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A street dance historian or experienced Jerk dancer."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -373,8 +371,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Jerkin'.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A street dance historian or experienced Jerk dancer."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -519,8 +516,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Jerkin'.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A street dance historian or experienced Jerk dancer."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -761,6 +757,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "",
@@ -858,6 +855,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a836f5532164046f0f4991fc7dff2c498fbd9339d2d2ebabc85511d078e49d47",
+ "input_fingerprint": "64994619803772e1f0c8e7e099ede355b131517cea3164dd45a9fa0b8e1cd618",
  "hero_checked": "pass"
 }

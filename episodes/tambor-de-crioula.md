@@ -1,11 +1,11 @@
 # Tambor de Crioula — episode pack
 
-*Status: withheld-chapters · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Tambor de Crioula, Tambor de punga
 
 ## Episode 1 · Meet Tambor de Crioula · 8 min
@@ -112,9 +112,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 88 tutorial(s) of the african-diaspora family studied · videos studied: 88
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; bend your knees; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; flexin de rodillas; movimiento de cadera; lado lado
+None: the teaching of this dance is withheld.
 
 Sources (5): https://en.wikipedia.org/wiki/Tambor_de_Crioula; https://www.wikidata.org/wiki/Q10378015; https://pt.wikipedia.org/wiki/Tambor_de_crioula; https://es.wikipedia.org/wiki/Tambor_de_crioula; https://fr.wikipedia.org/wiki/Tambour_de_crioula

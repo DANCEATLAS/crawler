@@ -1,11 +1,11 @@
 # Starotikveško — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the occasions & meaning section; the music & instruments section; the costume & setting section; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced Macedonian folklore master who emphasizes strict rhythmic progression and crisp communal alignment.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Starotikveško, Старотиквешко, The old Tikveš dance
 
 ## Episode 1 · Meet Starotikveško · 9 min
@@ -88,7 +88,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the initial formation, shoulder hold, and basic 2/4 pulse in slow tempo.
 NARRATION: Level: Level 1: Half Circle Foundation. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Macedonian folklore master who emphasizes strict rhythmic progression and crisp communal alignment.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -110,7 +109,7 @@ NARRATION: Step 1: Form a half circle and establish a shoulder-to-shoulder hold 
 NARRATION: Step 2: Execute slow opening footwork patterns in 2/4 rhythm while maintaining the shoulder grip
 NARRATION: Footwork from the sources: Fast and complex footwork progressing across five sections from slow to fast
 NARRATION: Drill: Shoulder grip alignment and maintaining line integrity in a half circle
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -158,7 +157,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the change of grip and spatial restructuring into a circle.
 NARRATION: Level: Level 2: The Transition. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Macedonian folklore master who emphasizes strict rhythmic progression and crisp communal alignment.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -178,7 +176,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform accelerated, complex footwork patterns in the final fast parts of the dance
 NARRATION: Drill: Controlled release of shoulder hold to loose hands without interrupting step rhythm
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -228,7 +226,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Maintain precise footwork through the fourth and fifth accelerated sections.
 NARRATION: Level: Level 3: Acceleration and Complex Footwork. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Macedonian folklore master who emphasizes strict rhythmic progression and crisp communal alignment.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -249,7 +246,7 @@ NEEDS: tempo
 NARRATION: Step 1: Adjust the spatial path from a half circle into a full circular formation, moving one dancer in front of the other
 NARRATION: Step 2: Perform accelerated, complex footwork patterns in the final fast parts of the dance
 NARRATION: Drill: Footwork speed-building drills matching the 2/4 acceleration
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -317,9 +314,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Starotikve%C5%A1ko; https://www.wikidata.org/wiki/Q7602178

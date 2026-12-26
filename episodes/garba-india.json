@@ -2,7 +2,7 @@
  "slug": "garba-india",
  "name": "Garba",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-30T23:29:27Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Garba",
    "Garbo",
@@ -356,86 +353,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
-  "counting": "5-6-7-8",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front",
-   "tempo progression: slow → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "right left right right",
-   "left right left left",
-   "1-2-3-4",
-   "5-6-7-8",
-   "1 and 2 and 3 and 4",
-   "step turn step turn"
-  ],
-  "common_mistakes": [
-   "putting the foot back on the wrong count"
-  ],
-  "segment_order": [
-   "intro",
-   "count_in",
-   "breakdown",
-   "music_practice"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Step 1",
-    "counts": "1-2-3-4",
-    "description": "A basic step involving alternating leg movements and arm swings."
-   },
-   {
-    "name": "Step 2",
-    "counts": "1-2-3-4",
-    "description": "A step involving a turn and arm movements."
-   },
-   {
-    "name": "Step 3",
-    "counts": "1-2-3-4",
-    "description": "A step involving alternating leg movements and arm swings."
-   },
-   {
-    "name": "Step 4",
-    "counts": "1-2-3-4",
-    "description": "A step involving a turn and arm movements."
-   },
-   {
-    "name": "Step 5",
-    "counts": "1-2-3-4",
-    "description": "A step involving a turn and arm movements."
-   },
-   {
-    "name": "Step 1",
-    "counts": "1-2-3-4",
-    "description": "Step right leg out and tap left toe, then alternate."
-   },
-   {
-    "name": "Step 2",
-    "counts": "1-2-3-4",
-    "description": "Step right leg forward and back with body framing to the side."
-   },
-   {
-    "name": "Step 3",
-    "counts": "1 to 8",
-    "description": "Travel to the sides with alternating arm positions."
-   },
-   {
-    "name": "Step 4",
-    "counts": "1-2",
-    "description": "Step forward and backward pushing hips out."
-   },
-   {
-    "name": "Step 5",
-    "counts": "1-2-3-4",
-    "description": "Step and turn on alternating counts."
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "meter",
@@ -452,6 +370,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "cf05c4eafb066d9042cd5a28031d5381142b4c1e525d5e3bfd4e16984659c0f3",
+ "input_fingerprint": "fb2abd7610d701aaafc148d608dd86dce025372b52a029cde5fa43471edcd8d1",
  "hero_checked": "pass"
 }

@@ -1,11 +1,11 @@
 # Kolo — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A veteran member of a state folklore ensemble, emphasizing precision and communal pride.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Kolo, Коло, Srpsko Kolo, Serbian Kolo, Slavic circle dance
 
 ## Episode 1 · Meet Kolo · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the grip and the circle formation.
 NARRATION: Level: The Link. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A veteran member of a state folklore ensemble, emphasizing precision and communal pride.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +120,7 @@ NARRATION: Step 1: Join the circle by grasping the neighbors' hands or waists
 NARRATION: Step 2: Maintain a steady, upright torso with minimal upper body movement
 NARRATION: Footwork from the sources: Small, quick steps; syncopated ornaments; rhythmic stamping in silent variants.
 NARRATION: Drill: Hand-holding vs waist-holding positions
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Basic 2/4 footwork.
 NARRATION: Level: The Pulse. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A veteran member of a state folklore ensemble, emphasizing precision and communal pride.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +191,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Join the circle by grasping the neighbors' hands or waists
 NARRATION: Step 2: Maintain a steady, upright torso with minimal upper body movement
 NARRATION: Drill: Small side-steps in rhythm
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -245,7 +243,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Syncopation and speed.
 NARRATION: Level: The Ornament. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A veteran member of a state folklore ensemble, emphasizing precision and communal pride.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +265,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Execute small, rhythmic steps following the lead dancer (kolovođa)
 NARRATION: Step 2: Incorporate syncopated accents or 'shaking' (drmeš) as the tempo increases
 NARRATION: Drill: Adding double-time steps
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -338,9 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (5): https://en.wikipedia.org/wiki/Kolo_(dance); https://www.wikidata.org/wiki/Q1076115; https://fr.wikipedia.org/wiki/Kolo_(danse); https://de.wikipedia.org/wiki/Kolo_(Tanz); https://it.wikipedia.org/wiki/Kolo_(danza)

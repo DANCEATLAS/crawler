@@ -2,7 +2,7 @@
  "slug": "tranky-doo",
  "name": "Tranky Doo",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-23T22:28:57Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A seasoned swing historian with a focus on rhythmic precision and joy.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Tranky Doo",
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the Fall off the Log and basic rhythm.",
-      "Level: The Foundation. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned swing historian with a focus on rhythmic precision and joy."
+      "Level: The Foundation. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -374,8 +372,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute Apple Jacks and Shorty George.",
-      "Level: The Jazz Vocabulary. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned swing historian with a focus on rhythmic precision and joy."
+      "Level: The Jazz Vocabulary. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -524,8 +521,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Perform the 32-bar sequence with music.",
-      "Level: The Full Routine. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A seasoned swing historian with a focus on rhythmic precision and joy."
+      "Level: The Full Routine. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -768,6 +764,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "5-6-7-8",
@@ -859,6 +856,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b72cce4b19032be00848a61db4072fd1a41b26da9d7ca1b97f8a12bdb5ac94a1",
+ "input_fingerprint": "0dd4851c3c28be314d24cac8ca40147c9f0d748851b3db3b15fe9312278fc105",
  "hero_checked": "pass"
 }

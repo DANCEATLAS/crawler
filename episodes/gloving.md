@@ -1,11 +1,11 @@
 # Gloving — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A veteran glover who speaks with the technical precision of a geometrician and the energy of a street dancer.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Gloving
 
 ## Episode 1 · Meet Gloving · 9 min
@@ -99,7 +99,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic finger roll..
 NARRATION: Level: The Wave. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A veteran glover who speaks with the technical precision of a geometrician and the energy of a street dancer.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -175,7 +174,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Introduction to finger-tutting..
 NARRATION: Level: The Grid. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A veteran glover who speaks with the technical precision of a geometrician and the energy of a street dancer.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -253,7 +251,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Combining liquid and tutting..
 NARRATION: Level: The Flow. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A veteran glover who speaks with the technical precision of a geometrician and the energy of a street dancer.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -347,7 +344,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 6 tutorial(s) of this dance studied · videos studied: 6
+Basis: this dance. 6 tutorial(s) of this dance studied · videos studied: 6
 Counting: the teacher does not use a formal counting scheme, but inste
 Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → full
 Cues: l-shaped sort of tut; roll it outwards; close it; bend your wrist as far back as possible; pinky out; index out; pointer to pinky; rotate over; point the thumb out; hit him; flip it; throw it

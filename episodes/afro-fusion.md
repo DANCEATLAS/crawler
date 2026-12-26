@@ -1,17 +1,17 @@
 # Afro fusion — episode pack
 
-*Status: draft · built 2026-12-23 · judge 8.7 · 6/6 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-26 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; posture, arms and hands; signature moves; the costume & setting section; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A contemporary dance historian or a former member of the Moving into Dance company.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Afro fusion, Afro-fusion, Afrofusion, Afrofusion pop, Afropop fusion
 
 ## Episode 1 · Meet Afro fusion · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Rhythm of Resistance: Afro Fusion.
+NARRATION: The Rhythm of Resistance: Afro Fusion
 NARRATION: This is Afro fusion. 20th and 21st century.
 ON SCREEN: Hero video, first 10 seconds (V003vlc4Joo)
 ON SCREEN: Title card: Afro fusion · South Africa · 20th and 21st century
@@ -19,7 +19,7 @@ MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
 NARRATION: Afro fusion emerged in South Africa during the 1970s, pioneered by Sylvia Glasser.
-NARRATION: It was developed as a contemporary dance vocabulary that challenged the racial segregation ofುತ್ತಿದ್ದ the apartheid era.
+NARRATION: It was developed as a contemporary dance vocabulary that challenged the racial segregation of the apartheid era.
 NARRATION: The musical style evolved from earlier South African jazz and mbaqanga traditions, gaining institutional support and global recognition by the early 2000s.
 ON SCREEN: Map: South Africa · Africa
 ON SCREEN: Image 1 with attribution
@@ -90,7 +90,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: the first steps of Afro fusion.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A contemporary dance historian or a former member of the Moving into Dance company.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -153,7 +152,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Afro fusion.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A contemporary dance historian or a former member of the Moving into Dance company.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -216,7 +214,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Afro fusion.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A contemporary dance historian or a former member of the Moving into Dance company.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -299,7 +296,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4 / 5-6-7-8
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full
 Cues: make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; side to side; pick up a key and place it down; wiggle wiggle

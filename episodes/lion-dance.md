@@ -1,11 +1,11 @@
 # Lion Dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-23 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A seasoned martial arts master and lion dance head performer demonstrating structural precision.
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Lion Dance, Wushi, 舞獅, Shishi, Múa Lân
 
 ## Episode 1 · Meet Lion Dance · 8 min
@@ -113,10 +113,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3-4-5 / dun-da-da-dun
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full
-Cues: prep jump is just a little jump; straight up like a rocket; make sure your legs are in sync; three bowls; hec; sam sing; five star; triplets; 1 2 3 4; r l r l r r l r l
-Common mistakes the studied teachers name: being out of sync and falling; pushing from the back or arms instead of legs; keeping legs back and risking kicking the partner; 鼓棒握法錯誤導致手很難整個舉起來
+None: the teaching of this dance is withheld.
 
 Sources (7): https://en.wikipedia.org/wiki/Lion_dance; https://www.wikidata.org/wiki/Q713866; https://es.wikipedia.org/wiki/Danza_del_león; https://fr.wikipedia.org/wiki/Danse_du_lion; https://pt.wikipedia.org/wiki/Dança_do_leão; https://de.wikipedia.org/wiki/Löwentanz; https://archive.org/details/chinesepapercutscatalogue

@@ -1,11 +1,11 @@
 # Forro — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An inviting, rhythm-focused teacher from Recife or São Paulo who balances social floor etiquette with relaxed partner connection.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Forro, forrobodó, forrobodança, forrobodão, pé-de-serra
 
 ## Episode 1 · Meet Forro · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the close embrace and the basic left-left-right-right xote shuffle..
 NARRATION: Level: Level 1: The Embrace and the Pulse. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An inviting, rhythm-focused teacher from Recife or São Paulo who balances social floor etiquette with relaxed partner connection.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -172,7 +171,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Transition into universitário linear stepping and walking patterns..
 NARRATION: Level: Level 2: Linear Travel and Direction. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An inviting, rhythm-focused teacher from Recife or São Paulo who balances social floor etiquette with relaxed partner connection.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -246,7 +244,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate partner turns (giros) and the comemoração balance..
 NARRATION: Level: Level 3: Turns and Spatial Mastery. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An inviting, rhythm-focused teacher from Recife or São Paulo who balances social floor etiquette with relaxed partner connection.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -341,7 +338,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-and / 1-2-3-chika-1-2-3
 Demonstration: views used by most teachers: back, front; tempo progression: slow → full; repetitions per step: about 4
 Cues: focus on your balance and your weight transfer; be as precise as you can with the music; try to imitate my movement

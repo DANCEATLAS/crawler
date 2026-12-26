@@ -1,11 +1,11 @@
 # Maypole dance — episode pack
 
-*Status: draft · built 2026-12-23 · judge 9.65 · 7/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.65 · 7/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An enthusiastic folk dancer and historian who explains rhythmic counts clearly while bringing historic community customs to life.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Maypole dance, Maypole, May Day dance, ribbon dance, Maibaum
 
 ## Episode 1 · Meet Maypole dance · 9 min
@@ -92,7 +92,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master circle orientation while holding the ribbon taut..
 NARRATION: Level: Level 1: Circle & Streamer Grip. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An enthusiastic folk dancer and historian who explains rhythmic counts clearly while bringing historic community customs to life.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -166,7 +165,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute basic touch-step timing to duple schottische music..
 NARRATION: Level: Level 2: Single Touch-Step. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An enthusiastic folk dancer and historian who explains rhythmic counts clearly while bringing historic community customs to life.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -242,7 +240,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Weave ribbons seamlessly into braided patterns around the pole..
 NARRATION: Level: Level 3: Synchronized Plaiting. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An enthusiastic folk dancer and historian who explains rhythmic counts clearly while bringing historic community customs to life.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -336,7 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4-5
 Demonstration: views used by most teachers: front; tempo progression: full
 Cues: even numbers go in odd numbers go out; concentration is important; cooperate with your partner

@@ -2,7 +2,7 @@
  "slug": "branle",
  "name": "Branle",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-08T00:13:52Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A knowledgeable Renaissance dancing master, precise in footwork but encouraging of communal joy.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Branle",
@@ -128,7 +127,7 @@
      "Originally sung by the dancers, the music evolved into instrumental forms for lute, virginals, and ensembles.",
      "Common time is standard for the double and simple, while the Branle Gay is in triple time (3/4).",
      "Listen for the Flute, Tambourin, Lute, Violin.",
-     "The pulse is 4/4 at about 110 beats a minute.",
+     "The pulse is 4/4.",
      "A steady, driving pulse often marked by a tambourin drum, featuring bright melodic lines on flute or violin that repeat in clear phrases to match the side-to-side steps."
     ],
     "on_screen": [
@@ -136,7 +135,10 @@
      "Listen later: Branle de l'Official — Thoinot Arbeau (Orchesography); Branles de Bourgogne — Francis Poulenc (Suite Française); Terpsichore — Michael Praetorius (2002)",
      "Waveform or rhythm-pattern graphic: Long-short-short-long"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -230,8 +232,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the Branle Double.",
-      "Level: The Foundation. Difficulty of the dance overall: beginner.",
-      "Your instructor: A knowledgeable Renaissance dancing master, precise in footwork but encouraging of communal joy."
+      "Level: The Foundation. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -263,9 +264,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -347,7 +351,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -380,8 +384,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Master the Branle Simple.",
-      "Level: The Shift. Difficulty of the dance overall: beginner.",
-      "Your instructor: A knowledgeable Renaissance dancing master, precise in footwork but encouraging of communal joy."
+      "Level: The Shift. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -413,9 +416,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -497,7 +503,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -530,8 +536,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Add the Burgundian Kick.",
-      "Level: The Ornament. Difficulty of the dance overall: beginner.",
-      "Your instructor: A knowledgeable Renaissance dancing master, precise in footwork but encouraging of communal joy."
+      "Level: The Ornament. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -563,9 +568,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -647,7 +655,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -673,7 +681,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Long-short-short-long",
   "instruments": [
@@ -697,7 +705,7 @@
    "Branles de Bourgogne — Francis Poulenc (Suite Française)",
    "Terpsichore — Michael Praetorius (2002)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Branle (France). Meter 4/4. Tempo about 110 bpm. Rhythm pattern: Long-short-short-long. Instruments: Flute, Tambourin, Lute, Violin, Harpsichord. Vocal style: Choral singing by dancers (rustic) or instrumental (courtly).. Form: Binary or suite (Branles coupés).. Mood: rhythmic, communal, stately, playful. It should sound like this: A steady, driving pulse often marked by a tambourin drum, featuring bright melodic lines on flute or violin that repeat in clear phrases to match the side-to-side steps. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Branle (France). Meter 4/4. Rhythm pattern: Long-short-short-long. Instruments: Flute, Tambourin, Lute, Violin, Harpsichord. Vocal style: Choral singing by dancers (rustic) or instrumental (courtly).. Form: Binary or suite (Branles coupés).. Mood: rhythmic, communal, stately, playful. It should sound like this: A steady, driving pulse often marked by a tambourin drum, featuring bright melodic lines on flute or violin that repeat in clear phrases to match the side-to-side steps. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -713,13 +721,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -790,6 +798,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "4-3-2-1 / step-tap",
@@ -841,6 +850,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -859,6 +869,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "16c64c4af70c37331ddd102637e409b7115e2171be09bb64c7f48f38349b74d5",
+ "input_fingerprint": "705bd7133bcb2d0d89eb8dd8abc5525962a46962f1ec8a9206e3a1b2773bc242",
  "hero_checked": null
 }

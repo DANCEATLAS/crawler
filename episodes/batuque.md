@@ -1,11 +1,11 @@
 # Batuque — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A seasoned Santiago batukadera with authoritative presence, warm cadence, and exacting rhythm.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Batuque, batuku, batuk
 
 ## Episode 1 · Meet Batuque · 9 min
@@ -99,7 +99,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Internalize the basic 2-beat downbeat and body sway.
 NARRATION: Level: Level 1: The Galion Walk. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned Santiago batukadera with authoritative presence, warm cadence, and exacting rhythm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -174,7 +173,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Master the knee flexions that power pelvic oscillation.
 NARRATION: Level: Level 2: The Knee Pump. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned Santiago batukadera with authoritative presence, warm cadence, and exacting rhythm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -251,7 +249,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Execute the full txabéta transition and sustained hip oscillation.
 NARRATION: Level: Level 3: The Da Ku Tornu Climax. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned Santiago batukadera with authoritative presence, warm cadence, and exacting rhythm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -346,7 +343,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: dois para lá, dois para cá / um para lá, um para cá
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
 Cues: controla respirao; solta o corpo; dois para l dois para c

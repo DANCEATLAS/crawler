@@ -1,11 +1,11 @@
 # Juego de mani — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A senior folkloric manisero trained in the lineage of Raíces Profundas, authoritative, grounded, and emphasizing precision and rhythmic synchrony over brute force.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Juego de mani, maní, baile de maní, bambosá, bambosa
 
 ## Episode 1 · Meet Juego de mani · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the grounded stomping footwork and defensive guard.
 NARRATION: Level: Level 1: Stomp and Guard. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A senior folkloric manisero trained in the lineage of Raíces Profundas, authoritative, grounded, and emphasizing precision and rhythmic synchrony over brute force.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +121,7 @@ NARRATION: Step 1: Stomping footwork base: ground the body with an earthy, conti
 NARRATION: Step 2: Deceptive contortion: twist the torso and feign a forward blow toward an adjacent dancer while shifting focus to another
 NARRATION: Footwork from the sources: Earthy stomping motion related in principle to the Brazilian ginga, combined with foot sweeps
 NARRATION: Drill: Practice continuous rhythm-matched stomping steps in place
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute deceptive body contortions and cartwheel escapes.
 NARRATION: Level: Level 2: Feints and Evasions. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A senior folkloric manisero trained in the lineage of Raíces Profundas, authoritative, grounded, and emphasizing precision and rhythmic synchrony over brute force.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +190,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Defensive clinch and takedown: close the distance to deliver an elbow, forearm, or palm strike leading to a takedown
 NARRATION: Drill: Feint a strike to the left before pivoting to drive an open palm to the right
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -240,7 +238,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Engage in call-and-response ring sparring matched to drum accents.
 NARRATION: Level: Level 3: Circle Sparring. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A senior folkloric manisero trained in the lineage of Raíces Profundas, authoritative, grounded, and emphasizing precision and rhythmic synchrony over brute force.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +261,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Low kick and foot sweep: drop level and extend the leg along the ground to sweep an opponent's standing leg
 NARRATION: Step 2: Defensive clinch and takedown: close the distance to deliver an elbow, forearm, or palm strike leading to a takedown
 NARRATION: Drill: Enter the ring and synchronize evasive steps to live drum accents
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -329,9 +326,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 88 tutorial(s) of the african-diaspora family studied · videos studied: 88
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (african-diaspora) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; bend your knees; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; flexin de rodillas; movimiento de cadera; lado lado
 
 Sources (3): https://en.wikipedia.org/wiki/Juego_de_man%C3%AD; https://www.wikidata.org/wiki/Q17002449; https://es.wikipedia.org/wiki/Mani_(danza_de_combate)

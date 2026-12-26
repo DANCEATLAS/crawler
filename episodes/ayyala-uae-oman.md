@@ -1,11 +1,11 @@
 # Al-Ayyala — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A master tradition-bearer carrying an inherited leadership mantle, commanding the lines with calm vocal authority and precise prop discipline.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Al-Ayyala, Yowlah, al-yawlah, al-ʿayyalah, al-ʿiyyalah
 
 ## Episode 1 · Meet Al-Ayyala · 9 min
@@ -98,7 +98,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the synchronized row hop and cane nod..
 NARRATION: Level: Level 1: The Line Foundation. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A master tradition-bearer carrying an inherited leadership mantle, commanding the lines with calm vocal authority and precise prop discipline.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -123,7 +122,7 @@ NARRATION: Step 1: Stand in a linear row facing an opposing row, placing hands a
 NARRATION: Step 2: Hold a thin bamboo stick upright in the hand to represent a spear or sword.
 NARRATION: Footwork from the sources: Rhythmic hopping from one foot to the other, advancing forward in Omani lines or maintaining grounded line cohesion.
 NARRATION: Drill: Practice transferring weight by hopping lightly from one foot to the other on counts 1 and 2.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -170,7 +169,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute regional stylistic nuances and hair-tossing technique..
 NARRATION: Level: Level 2: The Naash & Camel Sway. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A master tradition-bearer carrying an inherited leadership mantle, commanding the lines with calm vocal authority and precise prop discipline.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +191,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Chant poetic verses in call-and-response patterns matching the seven-tone melodic cycle.
 NARRATION: Drill: Isolate lateral neck and head mobility to swing hair cleanly side to side across shoulders.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -241,7 +239,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Handle props safely with rotation and catch mechanics..
 NARRATION: Level: Level 3: Central Weapon Tricks. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A master tradition-bearer carrying an inherited leadership mantle, commanding the lines with calm vocal authority and precise prop discipline.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +262,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Incline the head and tilt the bamboo stick up and down synchronously with the percussion rhythm.
 NARRATION: Step 2: Chant poetic verses in call-and-response patterns matching the seven-tone melodic cycle.
 NARRATION: Drill: Execute continuous two-handed horizontal rifle or stick twirling.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -331,9 +328,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (4): https://en.wikipedia.org/wiki/Yowlah; https://www.wikidata.org/wiki/Q12213610; https://it.wikipedia.org/wiki/Yowlah; https://ich.unesco.org/en/RL/01012

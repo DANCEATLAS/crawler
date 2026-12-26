@@ -1,11 +1,11 @@
 # Samba de Gafieira — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A knowledgeable, elegant dancer from Rio de Janeiro with a focus on tradition and technique.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Samba de Gafieira, gafieira, samba de salao, Brazilian tango
 
 ## Episode 1 · Meet Samba de Gafieira · 9 min
@@ -92,7 +92,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the Passo Básico.
 NARRATION: Level: Bronze. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A knowledgeable, elegant dancer from Rio de Janeiro with a focus on tradition and technique.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -164,7 +163,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the Saída Lateral.
 NARRATION: Level: Silver. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A knowledgeable, elegant dancer from Rio de Janeiro with a focus on tradition and technique.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -236,7 +234,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Advanced flow and musicality.
 NARRATION: Level: Gold. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A knowledgeable, elegant dancer from Rio de Janeiro with a focus on tradition and technique.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -325,7 +322,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3 / 4-5-6-7-8
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full
 Cues: 1-2-3 4-5-6-7-8; sada lateral; passo bsico

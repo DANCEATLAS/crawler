@@ -1,11 +1,11 @@
 # Jazz dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** Experienced jazz dance teacher with knowledge of history and technique, approachable and energetic
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Jazz dance, Broadway jazz, Jazz roots, Modern jazz, Street jazz
 
 ## Episode 1 · Meet Jazz dance · 9 min
@@ -99,7 +99,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Learn basic jazz footwork and shoulder isolations.
 NARRATION: Level: Beginner. Difficulty of the dance overall: beginner to advanced depending on style and choreography.
-NARRATION: Your instructor: Experienced jazz dance teacher with knowledge of history and technique, approachable and energetic
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -175,7 +174,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Develop torso mobility and rhythmic syncopation.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner to advanced depending on style and choreography.
-NARRATION: Your instructor: Experienced jazz dance teacher with knowledge of history and technique, approachable and energetic
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -250,7 +248,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Express theatrical style and complex choreography.
 NARRATION: Level: Advanced. Difficulty of the dance overall: beginner to advanced depending on style and choreography.
-NARRATION: Your instructor: Experienced jazz dance teacher with knowledge of history and technique, approachable and energetic
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -346,7 +343,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 4
 Cues: straight down; straight back up; find length in your spine; squeeze through your glute muscles; step together step; brush the foot; arms open close in a circle; lift up; keep going; don't forget to breathe; slow it down; hold it there

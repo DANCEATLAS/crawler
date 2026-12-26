@@ -2,7 +2,7 @@
  "slug": "troika",
  "name": "Troika",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:30Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-06T17:39:11Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An ethnographic dance specialist",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Troika"
@@ -215,8 +214,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Troika.",
-      "Level: beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: An ethnographic dance specialist"
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -356,8 +354,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Troika.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: An ethnographic dance specialist"
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -497,8 +494,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Troika.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: An ethnographic dance specialist"
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -727,6 +723,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "1-2-3-4-5-6-7-8 / left-right-left",
@@ -798,6 +795,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9c6828e725969e5503b408860f454bfe1e24896370a28e7ed8ac35670a48dfbb",
+ "input_fingerprint": "68a745bf892ec9fb689e750c311304439e2b2dde6fd49f113408c1bdbd2dcc5e",
  "hero_checked": "pass"
 }

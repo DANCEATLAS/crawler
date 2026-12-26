@@ -2,7 +2,7 @@
  "slug": "bunny-hop-dance",
  "name": "Bunny hop (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-05T18:31:38Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic social dance historian who breaks down retro group dances with clear counts and rhythmic enthusiasm.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Bunny hop (dance)"
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the side foot taps in rhythm..",
-      "Level: Step 1: Tap Sequence. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic social dance historian who breaks down retro group dances with clear counts and rhythmic enthusiasm."
+      "Level: Step 1: Tap Sequence. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -279,7 +277,7 @@
       "Drill: Practice two right foot taps on count."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -379,8 +377,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute the directional jumps safely..",
-      "Level: Step 2: Hop Sequence. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic social dance historian who breaks down retro group dances with clear counts and rhythmic enthusiasm."
+      "Level: Step 2: Hop Sequence. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -428,7 +425,7 @@
       "Drill: Single two-footed hop forward and single hop backward."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -529,8 +526,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Dance the complete routine in a moving line formation..",
-      "Level: Step 3: Full Conga Line. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic social dance historian who breaks down retro group dances with clear counts and rhythmic enthusiasm."
+      "Level: Step 3: Full Conga Line. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -579,7 +575,7 @@
       "Drill: Align in a single file holding hips of the lead dancer."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -765,40 +761,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -814,6 +781,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "df4da7ad585ed854a610f55c46609bd88b2fb90ee81da6d7476c030540c4428d",
+ "input_fingerprint": "8b25a717ea4d24f7b58ffc4f29ad3ae7931dfd5f316c738974edfc30fdf8db8b",
  "hero_checked": null
 }

@@ -1,11 +1,11 @@
 # Bossa Nova — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A cool, understated Carioca musician who speaks in a calm, rhythmic tone.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Bossa Nova, bossa, samba-jazz, batida diferente, new wave
 
 ## Episode 1 · Meet Bossa Nova · 9 min
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The primary instrument is the nylon-string classical guitar, played fingerstyle to mimic a samba percussion section.
 NARRATION: The thumb plays the bass (surdo) on beats 1 and 2, while other fingers pluck chords (tamborim) in syncopated patterns.
 NARRATION: Listen for the Nylon-string classical guitar, Piano, Drums (with brushes), Cabasa.
-NARRATION: The pulse is 2/4 at about 60 beats a minute.
+NARRATION: The pulse is 2/4.
 NARRATION: A minimalist, transparent sound dominated by a syncopated nylon-string guitar and whispered vocals, underpinned by a steady, soft percussion groove.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Chega de Saudade — João Gilberto; Garota de Ipanema — Stan Getz and João Gilberto; Canção do Amor Demais — Elizeth Cardoso (1958)
 ON SCREEN: Waveform or rhythm-pattern graphic: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Historically associated with the beach culture and urban apartments of Rio's South Zone (Copacabana and Ipanema).
@@ -99,7 +100,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the soft-knee bounce.
 NARRATION: Level: The Pulse. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A cool, understated Carioca musician who speaks in a calm, rhythmic tone.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,8 +115,9 @@ NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 42 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step forward with the left foot
@@ -157,7 +158,7 @@ OPTIONS: Seated or supported option: Perform the 'Belly and Wave' arm gestures a
 NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 60 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -173,7 +174,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the 8-beat basic step.
 NARRATION: Level: The Walk. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A cool, understated Carioca musician who speaks in a calm, rhythmic tone.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,8 +189,9 @@ NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 42 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Repeat the sequence starting with the right foot
@@ -230,7 +231,7 @@ OPTIONS: Seated or supported option: Perform the 'Belly and Wave' arm gestures a
 NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Can be danced solo or in pairs; generally stays in a small footprint (box step).
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 60 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -246,7 +247,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate signature arm gestures.
 NARRATION: Level: The Flair. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A cool, understated Carioca musician who speaks in a calm, rhythmic tone.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,8 +262,9 @@ NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 42 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step together with the left foot
@@ -304,7 +305,7 @@ OPTIONS: Seated or supported option: Perform the 'Belly and Wave' arm gestures a
 NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Can be danced solo or in pairs; generally stays in a small footprint (box step).
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 60 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -317,9 +318,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Bossa Nova (Brazil). Meter 2/4. Tempo about 60 bpm. Rhythm pattern: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2.. Instruments: Nylon-string classical guitar, Piano, Drums (with brushes), Cabasa, Surdo (simulated on guitar or drum kit). Vocal style: Quiet, nasal, intimate, 'canto-falado' (spoken-singing) without vibrato.. Form: A-B or A-B-A with complex harmonic progressions and jazz-influenced disonances.. Mood: Relaxed, Sophisticated, Swaying, Intimate, Optimistic. It should sound like this: A minimalist, transparent sound dominated by a syncopated nylon-string guitar and whispered vocals, underpinned by a steady, soft percussion groove. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Bossa Nova (Brazil). Meter 2/4. Rhythm pattern: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2.. Instruments: Nylon-string classical guitar, Piano, Drums (with brushes), Cabasa, Surdo (simulated on guitar or drum kit). Vocal style: Quiet, nasal, intimate, 'canto-falado' (spoken-singing) without vibrato.. Form: A-B or A-B-A with complex harmonic progressions and jazz-influenced disonances.. Mood: Relaxed, Sophisticated, Swaying, Intimate, Optimistic. It should sound like this: A minimalist, transparent sound dominated by a syncopated nylon-string guitar and whispered vocals, underpinned by a steady, soft percussion groove. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 42 bpm); lesson_full (chapters: dance it to the music, 240 s, 60 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Chega de Saudade — João Gilberto; Garota de Ipanema — Stan Getz and João Gilberto; Canção do Amor Demais — Elizeth Cardoso (1958); Chega de saudade — João Gilberto (1959); Getz/Gilberto #2 — Stan Getz, João Gilberto (1966); Jazz & Bossa — 渡辺貞夫 (1967)
 
@@ -340,7 +341,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8 / 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: back; tempo progression: slow → full; repetitions per step: about 3
 Cues: left together; left touch; right together; right kick; step cross side kick; behind side cross hold; side together side touch; side together side kick; side cross side kick; behind side cross; rumba forward rumba back; sailor quarter turn

@@ -1,11 +1,11 @@
 # Wotagei — episode pack
 
-*Status: draft · built 2026-12-23 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** Experienced wotagei performer and fan, enthusiastic and clear in teaching moves
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Wotagei, otagei
 
 ## Episode 1 · Meet Wotagei · 9 min
@@ -95,7 +95,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: the first steps of Wotagei.
 NARRATION: Level: beginner. Difficulty of the dance overall: beginner to advanced depending on choreography.
-NARRATION: Your instructor: Experienced wotagei performer and fan, enthusiastic and clear in teaching moves
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -161,7 +160,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Wotagei.
 NARRATION: Level: intermediate. Difficulty of the dance overall: beginner to advanced depending on choreography.
-NARRATION: Your instructor: Experienced wotagei performer and fan, enthusiastic and clear in teaching moves
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -229,7 +227,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Wotagei.
 NARRATION: Level: advanced. Difficulty of the dance overall: beginner to advanced depending on choreography.
-NARRATION: Your instructor: Experienced wotagei performer and fan, enthusiastic and clear in teaching moves
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -318,7 +315,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: count the not explicitly described; follows J-pop song structure bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
 Cues: first balance your arms like a straight line; move both of your arms clockwise and keep it as a straight line; spin towards yourself; put your left hand under your armpit

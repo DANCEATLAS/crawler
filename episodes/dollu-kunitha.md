@@ -1,11 +1,11 @@
 # Dollu Kunitha — episode pack
 
-*Status: withheld-chapters · built 2026-12-23 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; signature moves; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Dollu Kunitha, Dollina Kunitha, Drum Dance of Karnataka, Halu Kuruba drum dance
 
 ## Episode 1 · Meet Dollu Kunitha · 8 min
@@ -108,9 +108,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-1-2
-Demonstration: views used by most teachers: front, mirror; tempo progression: full
-Cues: let's start with baby steps; one two one two
+None: the teaching of this dance is withheld.
 
 Sources (2): https://en.wikipedia.org/wiki/Dollu_Kunitha; https://www.wikidata.org/wiki/Q4357997

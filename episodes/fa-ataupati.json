@@ -2,7 +2,7 @@
  "slug": "fa-ataupati",
  "name": "Fa’ataupati",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-04T18:57:58Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A physically imposing Samoan elder or lead dancer who emphasizes 'stability' and 'strength'.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Fa’ataupati",
@@ -224,8 +223,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic Pati and chest slap.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A physically imposing Samoan elder or lead dancer who emphasizes 'stability' and 'strength'."
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -376,8 +374,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Build speed and synchronization.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A physically imposing Samoan elder or lead dancer who emphasizes 'stability' and 'strength'."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -528,8 +525,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Fa’ataupati.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A physically imposing Samoan elder or lead dancer who emphasizes 'stability' and 'strength'."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -792,6 +788,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4 / lualua tongi e / a'a tongi e",
@@ -839,6 +836,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "1005df3ffdd1ec4f130f2ff62455cf866e7ec16e64b2a8ff13a7dbd7737118c7",
+ "input_fingerprint": "a51954ca5c945982dfef4a4176d68db1ab6c311a6669ef04b1bf130318d6b2a8",
  "hero_checked": "pass"
 }

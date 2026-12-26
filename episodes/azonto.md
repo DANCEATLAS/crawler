@@ -1,11 +1,11 @@
 # Azonto — episode pack
 
-*Status: draft · built 2026-12-24 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic Ghanaian dancer and choreographer who emphasizes humor, expressive freedom, and rhythmic precision.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Azonto, Apaa, Azonto dance, Azanto
 
 ## Episode 1 · Meet Azonto · 9 min
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Azonto music is characterized by fast-paced tempos, rhythmic electronic production, and expressive vocal delivery.
 NARRATION: The sound evolved from hiplife and modern Ghanaian urban production techniques.
 NARRATION: Listen for the Electronic synthesizers, Drum machine percussion, Bass synth, Vocal hooks.
-NARRATION: The pulse is 4/4 at about 120 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: Fast electronic urban dance production blending punchy drum machine beats, driving bass synth lines, syncopated Ghanaian percussion textures, and energetic vocal raps.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: U Go Kill Me — Sarkodie feat. E.L. (prod. by NshonnaMusick); Lapaz Toyota — Guru; Uncle Obama — Sister Deborah
 ON SCREEN: Waveform or rhythm-pattern graphic: Fast-paced uptempo electronic beat with syncopated West African percussion syncopations.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Azonto requires no traditional ceremonial attire and is performed in everyday street wear, casual clothing, or school uniforms.
@@ -99,7 +100,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the grounded stance and foot pivot mechanic..
 NARRATION: Level: Basic Stance & Pivot. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Ghanaian dancer and choreographer who emphasizes humor, expressive freedom, and rhythmic precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,8 +115,9 @@ NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Fast-paced uptempo electronic beat with syncopated West African percussion syncopations..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Plant one foot firmly while keeping the opposite foot on the ball to pivot and twist the leg.
@@ -157,7 +158,7 @@ OPTIONS: Seated or supported option: Perform hand mimes (driving, washing, ironi
 NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -173,7 +174,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Add arm patterns and mimetic storytelling..
 NARRATION: Level: Circular Arms & Mimes. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Ghanaian dancer and choreographer who emphasizes humor, expressive freedom, and rhythmic precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,8 +189,9 @@ NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Fast-paced uptempo electronic beat with syncopated West African percussion syncopations..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate mimetic gestures such as driving, washing, or ironing while maintaining foot pivots.
@@ -230,7 +231,7 @@ OPTIONS: Seated or supported option: Perform hand mimes (driving, washing, ironi
 NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Freestyle street circles, stages, video sets, or face-to-face battle setups.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -246,7 +247,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Integrate comedic facial expressions and playful battles..
 NARRATION: Level: Facial Expressiveness & Battles. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Ghanaian dancer and choreographer who emphasizes humor, expressive freedom, and rhythmic precision.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,8 +262,9 @@ NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Fast-paced uptempo electronic beat with syncopated West African percussion syncopations..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute flowing circular motions with both hands, tracing space from head level down to the waist.
@@ -303,7 +304,7 @@ OPTIONS: Seated or supported option: Perform hand mimes (driving, washing, ironi
 NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Freestyle street circles, stages, video sets, or face-to-face battle setups.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -316,9 +317,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Azonto (Ghana). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Fast-paced uptempo electronic beat with syncopated West African percussion syncopations.. Instruments: Electronic synthesizers, Drum machine percussion, Bass synth, Vocal hooks. Vocal style: Rapped and sung vocals in Twi, Ga, Pidgin, and English, featuring humorous hooks and rhythmic phrasing.. Form: Verse-chorus structure driven by repetitive dance-centric instrumental hooks.. Mood: energetic, playful, humorous, uptempo, expressive. It should sound like this: Fast electronic urban dance production blending punchy drum machine beats, driving bass synth lines, syncopated Ghanaian percussion textures, and energetic vocal raps. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Azonto (Ghana). Meter 4/4. Rhythm pattern: Fast-paced uptempo electronic beat with syncopated West African percussion syncopations.. Instruments: Electronic synthesizers, Drum machine percussion, Bass synth, Vocal hooks. Vocal style: Rapped and sung vocals in Twi, Ga, Pidgin, and English, featuring humorous hooks and rhythmic phrasing.. Form: Verse-chorus structure driven by repetitive dance-centric instrumental hooks.. Mood: energetic, playful, humorous, uptempo, expressive. It should sound like this: Fast electronic urban dance production blending punchy drum machine beats, driving bass synth lines, syncopated Ghanaian percussion textures, and energetic vocal raps. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): U Go Kill Me — Sarkodie feat. E.L. (prod. by NshonnaMusick); Lapaz Toyota — Guru; Uncle Obama — Sister Deborah; Azonto — Wizkid; Lapaz Toyota — Guru NKZ (2011)
 
@@ -339,7 +340,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
 Cues: pull bring in; down then up; let's go

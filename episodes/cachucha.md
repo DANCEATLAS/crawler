@@ -1,11 +1,11 @@
 # Cachucha — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.7 · 15/15 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.7 · 15/15 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); the costume & setting section; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A meticulous historical dance reconstruction specialist with a background in 19th-century ballet notation.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Cachucha
 
 ## Episode 1 · Meet Cachucha · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master basic footwork and weight shifts.
 NARRATION: Level: Level 1. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A meticulous historical dance reconstruction specialist with a background in 19th-century ballet notation.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +117,7 @@ NARRATION: Step 1: Step R. to 4th, front, hop on R, at same time kick L. to 4th,
 NARRATION: Step 2: L. down to 4th, and Pas Mar. on toes three steps
 NARRATION: Footwork from the sources: Step R. to 4th, front, hop on R, at same time kick L. to 4th, front, up, high, 1 bar, L. down to 4th, and Pas Mar. ou toes three steps, 1 bar, R. pirouette, 1 bar, R. travise, 1 bar
 NARRATION: Drill: Step to 4th front with hop and kick
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -166,7 +165,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrate arm and skirt movements.
 NARRATION: Level: Level 2. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A meticulous historical dance reconstruction specialist with a background in 19th-century ballet notation.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,7 +185,7 @@ NEEDS: tempo
 NARRATION: Step 1: Step R. to 4th, front, hop on R, at same time kick L. to 4th, front, up, high
 NARRATION: Step 2: L. down to 4th, and Pas Mar. on toes three steps
 NARRATION: Drill: Keep arms in motion in harmony with leg bends
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -237,7 +235,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Combine pirouettes and travel steps.
 NARRATION: Level: Level 3. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A meticulous historical dance reconstruction specialist with a background in 19th-century ballet notation.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,7 +255,7 @@ NEEDS: tempo
 NARRATION: Step 1: R. pirouette
 NARRATION: Step 2: R. travise
 NARRATION: Drill: Execute R. pirouette and R. travise
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -326,9 +323,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 88 tutorial(s) of the classical-court family studied · videos studied: 88
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (classical-court) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 2; shoulders down; sindhet; 1 2 3 4; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui
 
 Sources (9): https://en.wikipedia.org/wiki/Cachucha; https://www.wikidata.org/wiki/Q612561; https://es.wikipedia.org/wiki/Cachucha_(danza); https://fr.wikipedia.org/wiki/Cachucha; https://pt.wikipedia.org/wiki/Cachucha; https://de.wikipedia.org/wiki/Cachucha; https://archive.org/details/danceman123; https://archive.org/details/hartley00590996

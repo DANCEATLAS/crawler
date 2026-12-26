@@ -2,7 +2,7 @@
  "slug": "progressive-double-two",
  "name": "Progressive Double Two",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-26T19:45:39Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Experienced Texas country dance hall instructor",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Progressive Double Two",
@@ -224,8 +223,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 6-count shuffle rhythm.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Experienced Texas country dance hall instructor"
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -375,8 +373,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Connect shuffle to walking steps.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Experienced Texas country dance hall instructor"
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -525,8 +522,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Progressive Double Two.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Experienced Texas country dance hall instructor"
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -760,6 +756,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-and-2 3-and-4 5-6",
@@ -812,6 +809,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c9c951dd4affd4f26990c62b6efa84b8feeeaca9327f191ca66dd9b06790f3bc",
+ "input_fingerprint": "186992c379a9177a4c9c144c20c261306264ce564108572f91ee54147d1fe13b",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "pandanallur-style",
  "name": "Pandanallur style",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-26T19:42:50Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A rigorous traditional nattuvanar or lineage disciple emphasizing exactness and acoustic control",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Pandanallur style"
@@ -224,8 +223,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Understand linear adavu positioning.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A rigorous traditional nattuvanar or lineage disciple emphasizing exactness and acoustic control"
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -373,8 +371,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Control salangai sound through slow movement.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A rigorous traditional nattuvanar or lineage disciple emphasizing exactness and acoustic control"
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -521,8 +518,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute understated abhinaya and complex jatiswarams.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A rigorous traditional nattuvanar or lineage disciple emphasizing exactness and acoustic control"
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -785,6 +781,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "taiyum-tat-tat-taiyum-taha",
@@ -862,6 +859,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "65ab26484077f0954df1d528ce1012bb32ee92115089bd0ffd130fbd43593135",
+ "input_fingerprint": "6c6f5ae7a80774ef387a5e74324fe853aaaa7a3cc4fece85f69f1fe56555f0de",
  "hero_checked": "pass"
 }

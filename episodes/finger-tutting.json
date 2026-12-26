@@ -2,7 +2,7 @@
  "slug": "finger-tutting",
  "name": "Finger Tutting",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-21T18:34:35Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A technical 'architect' of movement who emphasizes precision and geometry.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Finger Tutting"
@@ -223,8 +222,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Finger Tutting.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A technical 'architect' of movement who emphasizes precision and geometry."
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -365,8 +363,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Finger Tutting.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A technical 'architect' of movement who emphasizes precision and geometry."
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -508,8 +505,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Finger Tutting.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A technical 'architect' of movement who emphasizes precision and geometry."
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -780,6 +776,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "4 tutorial(s) of this dance studied",
   "videos_studied": 4,
   "counting": "1-2-3-4-5-6-7-8",
@@ -876,6 +873,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "7a5c035f96936a2ac60905fc72d91f9985090df50328ab14b65c140b5d19a453",
+ "input_fingerprint": "412bcaa2665762790c6da8bd3fbc7fba1f728bd1f621dadc3eed08063277426a",
  "hero_checked": "pass"
 }

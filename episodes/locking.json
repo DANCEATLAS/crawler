@@ -2,7 +2,7 @@
  "slug": "locking",
  "name": "Locking",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-13T01:44:44Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "High-energy, theatrical, and rhythmic master locker who emphasizes humor, sharp precision, and dynamic audience engagement.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Locking",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master upper-body wrist rolls and basic locks on beats 2 and 4.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: High-energy, theatrical, and rhythmic master locker who emphasizes humor, sharp precision, and dynamic audience engagement."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -381,8 +379,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate travelling footwork with upper body accents.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: High-energy, theatrical, and rhythmic master locker who emphasizes humor, sharp precision, and dynamic audience engagement."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -532,8 +529,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Perform high-speed 6-count Skeeter Rabbit sequences and ground drops.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: High-energy, theatrical, and rhythmic master locker who emphasizes humor, sharp precision, and dynamic audience engagement."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -790,6 +786,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4",
@@ -873,6 +870,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "54984deddddefe11c3597f3c267ba476b9599ddbf6069c02d872cd671fac5b72",
+ "input_fingerprint": "723aca7519776dc6eb84a1691bcd72193aaa74125075233c47d7b18a0e63fca4",
  "hero_checked": null
 }

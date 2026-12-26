@@ -2,7 +2,7 @@
  "slug": "siguiriyas",
  "name": "siguiriyas",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-06T17:06:57Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A rigorous flamenco historian emphasizing emotional gravity, historical respect, and rhythmic precision.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "siguiriyas",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Understand the 12-count compás rhythm structure.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A rigorous flamenco historian emphasizing emotional gravity, historical respect, and rhythmic precision."
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -380,8 +378,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Align movement with the singer's letra.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A rigorous flamenco historian emphasizing emotional gravity, historical respect, and rhythmic precision."
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -527,8 +524,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Perform the solemn entrance and escobilla.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A rigorous flamenco historian emphasizing emotional gravity, historical respect, and rhythmic precision."
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -782,6 +778,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12",
@@ -838,6 +835,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e0d35dee5a16727f017ed17dcf9c3b6ba35acf26ce00117539889d7813f78834",
+ "input_fingerprint": "262925d11b96f89697859baa3ccadeb1deae18888f9c89dc2e7abf11708a8692",
  "hero_checked": "pass"
 }

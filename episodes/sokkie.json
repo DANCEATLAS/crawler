@@ -2,7 +2,7 @@
  "slug": "sokkie",
  "name": "Sokkie",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-27T19:48:34Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic social dance instructor from Southern Africa passionate about communal partner dancing.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Sokkie",
@@ -229,8 +228,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master basic lead and follow frame and two-step traveling feet.",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic social dance instructor from Southern Africa passionate about communal partner dancing."
+      "Level: Beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -380,8 +378,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Sokkie.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic social dance instructor from Southern Africa passionate about communal partner dancing."
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -531,8 +528,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Sokkie.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic social dance instructor from Southern Africa passionate about communal partner dancing."
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -767,6 +763,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "4 tutorial(s) of this dance studied",
   "videos_studied": 4,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
@@ -872,6 +869,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4359592b28d8d098156f1ac65a00e3bebd2db116fd1305263f40b9abb2851c23",
+ "input_fingerprint": "e0d28ab2b93b4874f1d8db1bb943f18b560d3394246bc6925d4860ce7247c06b",
  "hero_checked": "pass"
 }

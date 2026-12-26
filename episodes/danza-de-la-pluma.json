@@ -2,7 +2,7 @@
  "slug": "danza-de-la-pluma",
  "name": "Danza de la Pluma",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-16T05:34:53Z",
  "qc_score": 8.7,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A local cultural historian or community dance leader from the Central Valleys of Oaxaca.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Danza de la Pluma",
@@ -223,8 +222,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Danza de la Pluma.",
-      "Level: beginner. ",
-      "Your instructor: A local cultural historian or community dance leader from the Central Valleys of Oaxaca."
+      "Level: beginner. "
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -366,8 +364,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Danza de la Pluma.",
-      "Level: intermediate. ",
-      "Your instructor: A local cultural historian or community dance leader from the Central Valleys of Oaxaca."
+      "Level: intermediate. "
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -509,8 +506,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Danza de la Pluma.",
-      "Level: advanced. ",
-      "Your instructor: A local cultural historian or community dance leader from the Central Valleys of Oaxaca."
+      "Level: advanced. "
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -771,6 +767,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "",
@@ -854,6 +851,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "eb0f7d8b100fc9734064e5ed0d685150f83b4490eaaa84f7823590734264b8e1",
+ "input_fingerprint": "9e20bbdd82ddd91583eb2ccb9f710e120b2939bf92baa1746683e334dc2e6f70",
  "hero_checked": "pass"
 }

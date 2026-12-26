@@ -2,7 +2,7 @@
  "slug": "cendrawasih",
  "name": "Cendrawasih",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-11-19T19:35:02Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic, precise Balinese dance master emphasizing crisp hand work, stamina, and dramatic mimicry.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Cendrawasih",
@@ -224,8 +223,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master skirt wing positioning.",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: An energetic, precise Balinese dance master emphasizing crisp hand work, stamina, and dramatic mimicry."
+      "Level: Beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -374,8 +372,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute flight locomotion.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: An energetic, precise Balinese dance master emphasizing crisp hand work, stamina, and dramatic mimicry."
+      "Level: Intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -526,8 +523,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Integrate en pointe perching and full duet choreography.",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: An energetic, precise Balinese dance master emphasizing crisp hand work, stamina, and dramatic mimicry."
+      "Level: Advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -825,6 +821,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4-5-6-7-8",
@@ -878,6 +875,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e5ecda5a2837377bfcb57e869b51167f1e5db9894b9877e7aa3c6a52bd9d983f",
+ "input_fingerprint": "9f72f30d3dc184472e993be840de1dc5822b06e34e68c4fd2543e16c742eeafe",
  "hero_checked": "pass"
 }

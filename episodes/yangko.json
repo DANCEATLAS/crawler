@@ -2,7 +2,7 @@
  "slug": "yangko",
  "name": "Yangko",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:34Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-21T19:37:25Z",
  "qc_score": 8.9,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic community dance director who balances cultural history with clear, rhythmic counting and expansive street presence.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Yangko",
@@ -231,8 +230,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the core Struggle Yangge traveling step on flat ground.",
-      "Level: Level 1: The Cadence. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic community dance director who balances cultural history with clear, rhythmic counting and expansive street presence."
+      "Level: Level 1: The Cadence. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -385,8 +383,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Coordinate lateral torso swings with handheld waist ribbons or fans.",
-      "Level: Level 2: The Body Swing. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic community dance director who balances cultural history with clear, rhythmic counting and expansive street presence."
+      "Level: Level 2: The Body Swing. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -539,8 +536,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute collective floor pathways in procession.",
-      "Level: Level 3: Group Geometry. Difficulty of the dance overall: beginner.",
-      "Your instructor: An energetic community dance director who balances cultural history with clear, rhythmic counting and expansive street presence."
+      "Level: Level 3: Group Geometry. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -791,6 +787,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "5-6-7-8 / 1-2-3-4-5-6-7-8",
@@ -855,6 +852,6 @@
  "claims_verified": 6,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "28c25f8b7dd1f6ba12163bf6b11094157d4656520544ad08222dabe2f119aac0",
+ "input_fingerprint": "f97b16499956951a9284f5e06568f6d2954ed4b19c4e40c274bd9ad472a278d4",
  "hero_checked": null
 }

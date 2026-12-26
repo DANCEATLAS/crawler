@@ -2,7 +2,7 @@
  "slug": "coladeira",
  "name": "Coladeira",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-13T01:51:34Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Warm, rhythmically precise dancer and musician celebrating Cape Verdean social heritage.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Coladeira",
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the binary shoulder undulation and body swing in place..",
-      "Level: Level 1: Upper Body Sway. Difficulty of the dance overall: beginner.",
-      "Your instructor: Warm, rhythmically precise dancer and musician celebrating Cape Verdean social heritage."
+      "Level: Level 1: Upper Body Sway. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -274,7 +272,7 @@
       "Drill: Practice lateral shoulder rolling on beat 1 and beat 2."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -373,8 +371,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute side-step-tap patterns accurately without transferring weight on the tap..",
-      "Level: Level 2: Side-Tap Footwork. Difficulty of the dance overall: beginner.",
-      "Your instructor: Warm, rhythmically precise dancer and musician celebrating Cape Verdean social heritage."
+      "Level: Level 2: Side-Tap Footwork. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -420,7 +417,7 @@
       "Drill: Solo left side step with right tap."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -523,8 +520,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Dance coladeira in partner hold with fluid lateral progression..",
-      "Level: Level 3: Partner Connection. Difficulty of the dance overall: beginner.",
-      "Your instructor: Warm, rhythmically precise dancer and musician celebrating Cape Verdean social heritage."
+      "Level: Level 3: Partner Connection. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -570,7 +566,7 @@
       "Drill: Establish ballroom frame embrace."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -777,40 +773,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "65 tutorial(s) of the ballroom-partner family studied",
-  "videos_studied": 65,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (ballroom-partner) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "count the 2-beat bar (2/4) bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full",
-   "repetitions per step: about 3"
-  ],
-  "cues": [
-   "1-2-3",
-   "side close side",
-   "side together side",
-   "1 2 3",
-   "side",
-   "slow slow quick quick",
-   "triple step",
-   "man starts with right foot forward",
-   "lady starts with left foot back",
-   "schritt schrg zurck",
-   "doppel vorwrts",
-   "schritt links"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "recap",
-   "music_practice"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -826,6 +793,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "3c3d0b306c4588c83b7e9cf421a5195f74dd5007b465810aa500dc9842c764ca",
+ "input_fingerprint": "445102945a23244c691bf00674aa62d8b2de0ffd655badec40d0c0320885ffaf",
  "hero_checked": "pass"
 }

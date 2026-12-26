@@ -2,7 +2,7 @@
  "slug": "bon-odori",
  "name": "Bon Odori",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-12T03:17:16Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A local community leader or 'Ondo' master who emphasizes joy and community over technical perfection.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Bon Odori",
@@ -128,7 +127,7 @@
      "Music is performed by singers and musicians on the yagura.",
      "Key instruments include the taiko (drum), shamisen (lute), and kachi-kachi (wooden clappers).",
      "Listen for the Taiko, Shamisen, Fue (flute), Kachi-kachi (clappers).",
-     "The pulse is 2/4 or 4/4 at about 100 beats a minute.",
+     "The pulse is 2/4 or 4/4.",
      "A driving taiko drum beat provides the pulse, layered with the percussive pluck of the shamisen and high-pitched flute melodies. Singers perform regional folk lyrics, often interrupted by rhythmic shouts from the crowd."
     ],
     "on_screen": [
@@ -136,7 +135,10 @@
      "Listen later: Tokyo Ondo — Various; Tankō Bushi — Various",
      "Waveform or rhythm-pattern graphic: Strong downbeat on the first count, often punctuated by taiko strikes and rhythmic chanting (kakegoe)."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -227,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic rhythmic walk.",
-      "Level: The Pulse. Difficulty of the dance overall: beginner.",
-      "Your instructor: A local community leader or 'Ondo' master who emphasizes joy and community over technical perfection."
+      "Level: The Pulse. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -260,9 +261,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -275,7 +279,7 @@
       "Drill: Step-touch in time with the taiko downbeat"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -342,7 +346,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -375,8 +379,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Learn the mimetic arm gestures.",
-      "Level: The Story. Difficulty of the dance overall: beginner.",
-      "Your instructor: A local community leader or 'Ondo' master who emphasizes joy and community over technical perfection."
+      "Level: The Story. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -408,9 +411,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -421,7 +427,7 @@
       "Drill: The 'digging' motion (two counts)"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -489,7 +495,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -522,8 +528,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Combine steps and gestures in a continuous loop.",
-      "Level: The Unison. Difficulty of the dance overall: beginner.",
-      "Your instructor: A local community leader or 'Ondo' master who emphasizes joy and community over technical perfection."
+      "Level: The Unison. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -555,9 +560,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -569,7 +577,7 @@
       "Drill: Full sequence of Tankō Bushi at half speed"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -637,7 +645,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -663,7 +671,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 100,
+  "tempo_bpm": null,
   "meter": "2/4 or 4/4",
   "rhythm_pattern": "Strong downbeat on the first count, often punctuated by taiko strikes and rhythmic chanting (kakegoe).",
   "instruments": [
@@ -685,7 +693,7 @@
    "Tokyo Ondo — Various",
    "Tankō Bushi — Various"
   ],
-  "prompt": "Original instrumental composition in the musical world of Bon Odori (Japan). Meter 2/4 or 4/4. Tempo about 100 bpm. Rhythm pattern: Strong downbeat on the first count, often punctuated by taiko strikes and rhythmic chanting (kakegoe).. Instruments: Taiko, Shamisen, Fue (flute), Kachi-kachi (clappers). Vocal style: Min'yō style; robust, nasal, and melodic with call-and-response elements.. Form: Strophic; repeating verses with a consistent rhythmic refrain.. Mood: joyful, rhythmic, communal, festive. It should sound like this: A driving taiko drum beat provides the pulse, layered with the percussive pluck of the shamisen and high-pitched flute melodies. Singers perform regional folk lyrics, often interrupted by rhythmic shouts from the crowd. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Bon Odori (Japan). Meter 2/4 or 4/4. Rhythm pattern: Strong downbeat on the first count, often punctuated by taiko strikes and rhythmic chanting (kakegoe).. Instruments: Taiko, Shamisen, Fue (flute), Kachi-kachi (clappers). Vocal style: Min'yō style; robust, nasal, and melodic with call-and-response elements.. Form: Strophic; repeating verses with a consistent rhythmic refrain.. Mood: joyful, rhythmic, communal, festive. It should sound like this: A driving taiko drum beat provides the pulse, layered with the percussive pluck of the shamisen and high-pitched flute melodies. Singers perform regional folk lyrics, often interrupted by rhythmic shouts from the crowd. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -701,13 +709,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 70
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 100
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -877,43 +885,15 @@
   ]
  },
  "teaching_formula": {
-  "source": "523 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 523,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "remate",
-   "1 2 3",
-   "right left right",
-   "hop back",
-   "un dos",
-   "one two three four"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the hero video's vision check"
  ],
@@ -928,6 +908,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a0ce686f682698fe470cdca3b408994d6a82ea13e9906f0d58bcf0394e61914b",
+ "input_fingerprint": "e781ab67a2e1117027d3fa4916321c185af9c19f94ae792bccfb1d482738bd73",
  "hero_checked": null
 }

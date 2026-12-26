@@ -2,7 +2,7 @@
  "slug": "topeng-cirebon-java",
  "name": "Cirebonese Mask Dance",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:05Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-19T16:35:35Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A village elder from Gegesik who speaks in metaphors about the soul.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Cirebonese Mask Dance",
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the slow-motion control of Panji..",
-      "Level: The Delicate Soul. Difficulty of the dance overall: advanced.",
-      "Your instructor: A village elder from Gegesik who speaks in metaphors about the soul."
+      "Level: The Delicate Soul. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -375,8 +373,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Develop the swiftness of Samba..",
-      "Level: The Child's Mind. Difficulty of the dance overall: advanced.",
-      "Your instructor: A village elder from Gegesik who speaks in metaphors about the soul."
+      "Level: The Child's Mind. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -524,8 +521,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Channel the aggression of Klana..",
-      "Level: The Ego's Fire. Difficulty of the dance overall: advanced.",
-      "Your instructor: A village elder from Gegesik who speaks in metaphors about the soul."
+      "Level: The Ego's Fire. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -831,6 +827,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
@@ -895,6 +892,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "114017a23e96ca1097a7cd83c05c4d67886d84457cf02867388dc556eadca502",
+ "input_fingerprint": "6937935e40bdadd7e3504a5f204efae319b578cbb050f14beba2a033de73fe51",
  "hero_checked": "pass"
 }

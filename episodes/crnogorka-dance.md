@@ -1,11 +1,11 @@
 # Crnogorka (dance) — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the costume & setting section; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic Macedonian folklore instructor emphasizing crisp rhythm and communal connection.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Crnogorka (dance), Црногорка
 
 ## Episode 1 · Meet Crnogorka (dance) · 9 min
@@ -89,7 +89,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the handhold and elevated stance.
 NARRATION: Level: Level 1: Formation and Stance. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Macedonian folklore instructor emphasizing crisp rhythm and communal connection.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,7 +111,7 @@ NARRATION: Step 1: Begin in a half-circle formation holding hands with adjacent 
 NARRATION: Step 2: Step lightly on the balls of the feet with quick, small steps
 NARRATION: Footwork from the sources: Quick and small steps on half feet combined with jumps
 NARRATION: Drill: Establish the half-circle spacing with handholds
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -160,7 +159,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Coordinate rapid footwork across the chain.
 NARRATION: Level: Level 2: Quick Traveling Steps. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Macedonian folklore instructor emphasizing crisp rhythm and communal connection.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -182,7 +180,7 @@ NEEDS: tempo
 NARRATION: Step 1: Begin in a half-circle formation holding hands with adjacent dancers
 NARRATION: Step 2: Step lightly on the balls of the feet with quick, small steps
 NARRATION: Drill: Small directional traveling steps on balls of feet
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -233,7 +231,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate jumps cleanly into the quick steps.
 NARRATION: Level: Level 3: Jumps and Integration. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Macedonian folklore instructor emphasizing crisp rhythm and communal connection.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,7 +252,7 @@ NEEDS: tempo
 NARRATION: Step 1: Step lightly on the balls of the feet with quick, small steps
 NARRATION: Step 2: Execute vertical jumps while maintaining the handhold and half-circle shape
 NARRATION: Drill: Two-foot vertical spring in rhythm
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -323,9 +320,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Crnogorka_(dance); https://www.wikidata.org/wiki/Q5187002

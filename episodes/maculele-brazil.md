@@ -1,11 +1,11 @@
 # Maculelê — episode pack
 
-*Status: draft · built 2026-12-23 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced Bahian capoeira and Maculelê mestre, commanding yet playful, emphasizing timing, ancestral pride, and physical discipline.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Maculelê, Maculele
 
 ## Episode 1 · Meet Maculelê · 9 min
@@ -100,7 +100,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the perimeter stick rhythm and chorus call-and-response.
 NARRATION: Level: Level 1: Circle Pulse. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Bahian capoeira and Maculelê mestre, commanding yet playful, emphasizing timing, ancestral pride, and physical discipline.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -174,7 +173,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the self-to-partner strike sequence inside the circle.
 NARRATION: Level: Level 2: The Four-Count Dialogue. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Bahian capoeira and Maculelê mestre, commanding yet playful, emphasizing timing, ancestral pride, and physical discipline.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -247,7 +245,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Introduce dynamic floor touches, spins, and expressive combat improvisation.
 NARRATION: Level: Level 3: Athletic Roda Play. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Bahian capoeira and Maculelê mestre, commanding yet playful, emphasizing timing, ancestral pride, and physical discipline.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -339,7 +336,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front; tempo progression: slow → full
 Cues: perna esquerda para trs; vamos l; mais um; bate embaixo para cima

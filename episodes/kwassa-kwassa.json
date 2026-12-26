@@ -2,7 +2,7 @@
  "slug": "kwassa-kwassa",
  "name": "Kwassa kwassa",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-10T01:03:09Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A charismatic Kinshasa 'vedette' (star) who emphasizes the mechanical precision and rhythmic joy of the movement.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Kwassa kwassa",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Kwassa kwassa.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic Kinshasa 'vedette' (star) who emphasizes the mechanical precision and rhythmic joy of the movement."
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -372,8 +370,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Kwassa kwassa.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic Kinshasa 'vedette' (star) who emphasizes the mechanical precision and rhythmic joy of the movement."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -516,8 +513,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Kwassa kwassa.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A charismatic Kinshasa 'vedette' (star) who emphasizes the mechanical precision and rhythmic joy of the movement."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -748,6 +744,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4",
@@ -800,6 +797,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "0a49210d148379e6b5b71fa5863355fe21163f1800cad3830388d54433b9ed5a",
+ "input_fingerprint": "2f27c9b0195cb19e48f2d7655329240489179d1d9564f142ba28801510aabd7e",
  "hero_checked": null
 }

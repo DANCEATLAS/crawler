@@ -2,7 +2,7 @@
  "slug": "okayama-dance",
  "name": "Okayama (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-24T19:37:24Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-10T00:33:48Z",
  "qc_score": 8.95,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "An archival curator and specialist in medieval Japanese narrative performance who guides viewers through text, historical memory, and lost theatrical traditions.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Okayama (dance)"
   ]
@@ -290,44 +287,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "42 tutorial(s) of the stage-contemporary family studied",
-  "videos_studied": 42,
-  "counting": "",
-  "counting_basis": "missing",
-  "demonstration": [
-   "views used by most teachers: front, side, back",
-   "tempo progression: slow → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "split your legs",
-   "lets start with arms",
-   "make sure that you're grounded",
-   "feel yourself and just have fun",
-   "take your time",
-   "don't lose your balance",
-   "tight core",
-   "strong arms",
-   "push to the ceiling",
-   "rounded back over",
-   "up to your knees",
-   "stand all the way up"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "warmup",
-   "breakdown",
-   "follow_along",
-   "slow_practice",
-   "full_demo",
-   "music_practice",
-   "recap"
-  ],
-  "steps_as_taught": []
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "meter",
@@ -347,6 +307,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "cbe33773178ca10ddaecd3a99f8eccb5242d9cb80a882182b06faac918607fa0",
+ "input_fingerprint": "c9f1891f878d9b6892e1d3138ed95866a7bee5040e55aa98efe31b85361fc4d8",
  "hero_checked": null
 }

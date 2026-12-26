@@ -2,7 +2,7 @@
  "slug": "morenada",
  "name": "Morenada",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-13T01:50:01Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A respectful, knowledgeable cultural historian and processional dancer from the Andean altiplano.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Morenada",
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic processional march step.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A respectful, knowledgeable cultural historian and processional dancer from the Andean altiplano."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -370,8 +368,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate hand matraca rotation with footwork.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A respectful, knowledgeable cultural historian and processional dancer from the Andean altiplano."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -516,8 +513,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Morenada.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A respectful, knowledgeable cultural historian and processional dancer from the Andean altiplano."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -802,6 +798,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4 / 1-2-3-4-5-6",
@@ -894,6 +891,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "8d120aa39b96cc5cd9631b72341673097483f1969a028342fe7ea924b791d5c6",
+ "input_fingerprint": "9e7d8a1e4640c38024543c64b4b12940006644be101e7c5e2cd1e9b00c6dfc23",
  "hero_checked": "pass"
 }

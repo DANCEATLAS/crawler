@@ -1,11 +1,11 @@
 # Naleyo — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An authoritative Karamajong cultural practitioner guiding students through athletic jumping mechanics, community etiquette, and respectful partner interaction.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Naleyo, Naleyo dance, Naleyo Dance
 
 ## Episode 1 · Meet Naleyo · 9 min
@@ -93,7 +93,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Establish facing orientation and prepare the body for spring mechanics..
 NARRATION: Level: Level 1: Line Alignment and Posture. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An authoritative Karamajong cultural practitioner guiding students through athletic jumping mechanics, community etiquette, and respectful partner interaction.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +115,7 @@ NARRATION: Step 1: Form two opposing, parallel lines with men in one line and wo
 NARRATION: Step 2: Engage the core and bend both knees to prepare an explosive vertical rebound.
 NARRATION: Footwork from the sources: Two-footed takeoff and landing executing continuous high vertical jumps facing an opposing line.
 NARRATION: Drill: Stand facing an opposite partner at a distance of three meters with shoulders relaxed.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -163,7 +162,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute clean vertical jumps with controlled landings..
 NARRATION: Level: Level 2: The Vertical Rebound. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An authoritative Karamajong cultural practitioner guiding students through athletic jumping mechanics, community etiquette, and respectful partner interaction.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,7 +182,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Women step forward from their line to designate and dance facing their chosen partner.
 NARRATION: Drill: Perform two-foot vertical jumps focusing on upward spring rather than horizontal distance.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -230,7 +228,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Integrate line-based partner selection with continuous elevation..
 NARRATION: Level: Level 3: Partner Selection and Synchronization. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An authoritative Karamajong cultural practitioner guiding students through athletic jumping mechanics, community etiquette, and respectful partner interaction.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -252,7 +249,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Land softly on the balls of both feet with knees flexed, keeping the rhythm steady.
 NARRATION: Step 2: Women step forward from their line to designate and dance facing their chosen partner.
 NARRATION: Drill: Execute facing jumps while mirroring the elevation timing of the opposing line partner.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -317,9 +314,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 88 tutorial(s) of the african-diaspora family studied · videos studied: 88
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (african-diaspora) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; bend your knees; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; flexin de rodillas; movimiento de cadera; lado lado
 
 Sources (2): https://en.wikipedia.org/wiki/Naleyo; https://www.wikidata.org/wiki/Q124339531

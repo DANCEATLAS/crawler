@@ -1,11 +1,11 @@
 # Snoa — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.6 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.6 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An inviting, grounded Scandinavian social dance teacher focused on natural partner balance and effortless rotation.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Snoa
 
 ## Episode 1 · Meet Snoa · 9 min
@@ -87,7 +87,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Feel the 4/4 duple pulse while stepping in place with a partner..
 NARRATION: Level: Level 1: Pulse and Alignment. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An inviting, grounded Scandinavian social dance teacher focused on natural partner balance and effortless rotation.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -110,7 +109,7 @@ NARRATION: Step 1: Step into partner hold in duple meter (4/4 time)
 NARRATION: Step 2: Execute a simple pivot-spin step while turning continuously with a partner
 NARRATION: Footwork from the sources: Simple pivot-spin step in 4/4 time.
 NARRATION: Drill: March in place on counts 1, 2, 3, 4.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -158,7 +157,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Initiate rotation using half-turn pivot mechanics..
 NARRATION: Level: Level 2: The Half-Pivot. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An inviting, grounded Scandinavian social dance teacher focused on natural partner balance and effortless rotation.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -180,7 +178,7 @@ NEEDS: tempo
 NARRATION: Step 1: Step into partner hold in duple meter (4/4 time)
 NARRATION: Step 2: Execute a simple pivot-spin step while turning continuously with a partner
 NARRATION: Drill: Solo half-pivot turns across two counts.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -228,7 +226,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Sustain a fluid, unbroken Snoa pivot-spin in 4/4 time..
 NARRATION: Level: Level 3: Continuous Pivot-Spin. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An inviting, grounded Scandinavian social dance teacher focused on natural partner balance and effortless rotation.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -250,7 +247,7 @@ NEEDS: tempo
 NARRATION: Step 1: Step into partner hold in duple meter (4/4 time)
 NARRATION: Step 2: Execute a simple pivot-spin step while turning continuously with a partner
 NARRATION: Drill: Continuous rotation across 8 counts of 4/4 music.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -319,9 +316,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 523 tutorial(s) of the folk-circle family studied · videos studied: 523
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; un dos tres; remate; 1 2 3; right left right; hop back; un dos; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Snoa_(dance); https://www.wikidata.org/wiki/Q7547873

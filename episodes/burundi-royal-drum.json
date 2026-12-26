@@ -2,7 +2,7 @@
  "slug": "burundi-royal-drum",
  "name": "Ritual Dance of the Royal Drum",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-16T19:59:33Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Ritual Dance of the Royal Drum",
    "Ingoma",
@@ -127,7 +124,7 @@
      "An ensemble typically consists of an odd number of at least a dozen heavy drums arranged in a semicircle.",
      "Positioned in the center is the inkiranya, which dictates the tempo and rhythms.",
      "Listen for the Inkiranya (central drum), Amashako (left baseline drums), Ibishikiso (right cadence drums).",
-     "The pulse is Polyrhythmic / compound meter at about 125 beats a minute.",
+     "The pulse is Polyrhythmic / compound meter.",
      "A resonant acoustic wall of deep wooden bass drums providing a steady continuous pulse, layered with sharp, accented solo drum beats, vocal declamations of heroic poetry, and energetic vocal responses."
     ],
     "on_screen": [
@@ -135,7 +132,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Continuous steady base beat by amashako drums supporting accent patterns and lead cadences from inkiranya and ibishikiso drums"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -216,7 +216,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 125,
+  "tempo_bpm": null,
   "meter": "Polyrhythmic / compound meter",
   "rhythm_pattern": "Continuous steady base beat by amashako drums supporting accent patterns and lead cadences from inkiranya and ibishikiso drums",
   "instruments": [
@@ -235,7 +235,7 @@
   ],
   "sound_description": "A resonant acoustic wall of deep wooden bass drums providing a steady continuous pulse, layered with sharp, accented solo drum beats, vocal declamations of heroic poetry, and energetic vocal responses.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Ritual Dance of the Royal Drum (Burundi). Meter Polyrhythmic / compound meter. Tempo about 125 bpm. Rhythm pattern: Continuous steady base beat by amashako drums supporting accent patterns and lead cadences from inkiranya and ibishikiso drums. Instruments: Inkiranya (central drum), Amashako (left baseline drums), Ibishikiso (right cadence drums). Vocal style: Heroic poetry declamation, call-and-response singing, and dynamic vocal shouts. Form: Semicircular polyrhythmic percussion ensemble with alternating soloists at the central drum. Mood: majestic, powerful, sacred, energetic, triumphant. It should sound like this: A resonant acoustic wall of deep wooden bass drums providing a steady continuous pulse, layered with sharp, accented solo drum beats, vocal declamations of heroic poetry, and energetic vocal responses. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Ritual Dance of the Royal Drum (Burundi). Meter Polyrhythmic / compound meter. Rhythm pattern: Continuous steady base beat by amashako drums supporting accent patterns and lead cadences from inkiranya and ibishikiso drums. Instruments: Inkiranya (central drum), Amashako (left baseline drums), Ibishikiso (right cadence drums). Vocal style: Heroic poetry declamation, call-and-response singing, and dynamic vocal shouts. Form: Semicircular polyrhythmic percussion ensemble with alternating soloists at the central drum. Mood: majestic, powerful, sacred, energetic, triumphant. It should sound like this: A resonant acoustic wall of deep wooden bass drums providing a steady continuous pulse, layered with sharp, accented solo drum beats, vocal declamations of heroic poetry, and energetic vocal responses. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -251,13 +251,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 87
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 125
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -359,44 +359,9 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "122 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 122,
-  "counting": "count the Polyrhythmic / compound meter bar out loud, then in pairs of bars",
-  "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "one two three",
-   "scissors",
-   "uno dos",
-   "paso uno",
-   "deong-ttakki-deongtta-eolssu",
-   "satu dua tiga empat",
-   "patia",
-   "lua pati",
-   "le manu",
-   "turn to your right side"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
-  ],
-  "steps_as_taught": []
- },
+ "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed reference footage",
   "two or more connections"
@@ -411,6 +376,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "e294c9a81e93da32b81b672270e2c415d46fadd01f4f503eab8aa79e31eb9c45",
+ "input_fingerprint": "9493ab8f88c03a257b54df1b2e8c6f1fa70def6d2e867a3d9d78f9c2e7764258",
  "hero_checked": "pass"
 }

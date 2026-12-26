@@ -2,7 +2,7 @@
  "slug": "dunhuang-dance",
  "name": "Dunhuang dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-11-16T20:26:35Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A graceful researcher-performer who speaks with reverence for the Silk Road's history.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Dunhuang dance"
@@ -222,8 +221,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Mastering the S-Curve.",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A graceful researcher-performer who speaks with reverence for the Silk Road's history."
+      "Level: Beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -370,8 +368,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Ribbon and Prop Integration.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A graceful researcher-performer who speaks with reverence for the Silk Road's history."
+      "Level: Intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -517,8 +514,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Celestial Expression.",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A graceful researcher-performer who speaks with reverence for the Silk Road's history."
+      "Level: Advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -797,6 +793,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
@@ -847,6 +844,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "3c2b1a8476478c2c69e8d7757b0531d95605579a27696cedc8a9fb2f9986d093",
+ "input_fingerprint": "c485d9be95fe262b319761033aa91ee81c64c95a26be043cff6cf5f012f1efa3",
  "hero_checked": "pass"
 }

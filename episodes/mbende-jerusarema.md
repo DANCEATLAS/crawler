@@ -1,11 +1,11 @@
 # Mbende Jerusarema — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic Zezuru Shona master performer who balances historical storytelling with precise rhythmic instruction.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Mbende Jerusarema, Mbende Jerusarema dance, Mbende dance, Jerusarema dance
 
 ## Episode 1 · Meet Mbende Jerusarema · 9 min
@@ -84,7 +84,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the polyrhythmic clapping rhythm and basic lower stance..
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Zezuru Shona master performer who balances historical storytelling with precise rhythmic instruction.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -109,7 +108,7 @@ NARRATION: Step 1: Assume a deep crouched posture with feet grounded.
 NARRATION: Step 2: Jerk both arms rhythmically while stepping in place.
 NARRATION: Footwork from the sources: Forceful right leg ground kicking combined with minimal complex stamping, focusing instead on rapid position changes.
 NARRATION: Drill: Practice matching wooden clapper timing with handclaps.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
@@ -156,7 +155,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the mole kick and arm jerking combination..
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Zezuru Shona master performer who balances historical storytelling with precise rhythmic instruction.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -179,7 +177,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Advance toward a partner and complete the phrase with a direct pelvic thrust.
 NARRATION: Drill: Jerk arms rhythmically while maintaining a crouch.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
@@ -227,7 +225,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Combine waist-shaking with partner pelvic thrust timing..
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic Zezuru Shona master performer who balances historical storytelling with precise rhythmic instruction.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -251,7 +248,7 @@ NEEDS: tempo
 NARRATION: Step 1: Execute acrobatic waist-shaking and sensual hip rotation in sync with the polyrhythmic drumming.
 NARRATION: Step 2: Advance toward a partner and complete the phrase with a direct pelvic thrust.
 NARRATION: Drill: Isolate rapid waist-shaking transitions.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
@@ -317,9 +314,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ritual-sacred) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the polyrhythmic bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
 
 Sources (4): https://en.wikipedia.org/wiki/Mbende_Jerusarema_dance; https://www.wikidata.org/wiki/Q2285047; https://fr.wikipedia.org/wiki/Mbende-Jerusarema; https://ich.unesco.org/en/RL/00169

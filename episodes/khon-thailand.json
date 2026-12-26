@@ -2,7 +2,7 @@
  "slug": "khon-thailand",
  "name": "Khon",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-17T16:28:25Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A veteran master dancer from the Thammasat University tradition who balances strict preservation of court gesture with martial agility",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Khon",
@@ -229,8 +228,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Khon.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A veteran master dancer from the Thammasat University tradition who balances strict preservation of court gesture with martial agility"
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -373,8 +371,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Khon.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A veteran master dancer from the Thammasat University tradition who balances strict preservation of court gesture with martial agility"
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -518,8 +515,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Khon.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A veteran master dancer from the Thammasat University tradition who balances strict preservation of court gesture with martial agility"
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -844,6 +840,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "1-2-3-4",
@@ -937,6 +934,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "8579f2bdf3354d313578d8590bfede5d89795c9284d5a7a5df110288c8efdbbd",
+ "input_fingerprint": "609835e5ac5de68b86e32a9962bb6ff310dabb9c893d55a5d4f6af6f16980b3f",
  "hero_checked": "pass"
 }

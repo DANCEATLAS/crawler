@@ -2,7 +2,7 @@
  "slug": "an-dro",
  "name": "An Dro",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-25T17:12:06Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An experienced Breton fest-noz dancer who emphasizes communal rhythm, grounded steps, and gentle pinky connection rather than rigid formal posture.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "An Dro",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the asymmetric 8-count double branle footwork progression without arms..",
-      "Level: Level 1: The Lateral Footwork. Difficulty of the dance overall: beginner.",
-      "Your instructor: An experienced Breton fest-noz dancer who emphasizes communal rhythm, grounded steps, and gentle pinky connection rather than rigid formal posture."
+      "Level: Level 1: The Lateral Footwork. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -376,8 +374,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute the signature Baud hand and arm rotation in isolation..",
-      "Level: Level 2: The Arm Roll Cycle. Difficulty of the dance overall: beginner.",
-      "Your instructor: An experienced Breton fest-noz dancer who emphasizes communal rhythm, grounded steps, and gentle pinky connection rather than rigid formal posture."
+      "Level: Level 2: The Arm Roll Cycle. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -526,8 +523,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Synchronize footwork and arm motions while linked to partners in an advancing line..",
-      "Level: Level 3: Full Chain Integration. Difficulty of the dance overall: beginner.",
-      "Your instructor: An experienced Breton fest-noz dancer who emphasizes communal rhythm, grounded steps, and gentle pinky connection rather than rigid formal posture."
+      "Level: Level 3: Full Chain Integration. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -777,6 +773,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3 / 1-2-3 hop",
@@ -818,6 +815,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "3fa09afbaa18ca641944c24bcf3b62917985f0cb01a6495149a0505ede014d64",
+ "input_fingerprint": "a7cbc7b957fb4c2856b96499d3dc34dfd793352544cea8200b3c0c95cce2eea0",
  "hero_checked": "pass"
 }

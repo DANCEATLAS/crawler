@@ -1,11 +1,11 @@
 # Sogdian Whirl dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; the music & instruments section; the costume & setting section; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An exacting dance historian and movement reconstruction specialist focusing on Silk Road dance iconography and rotational mechanics.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Sogdian Whirl dance, Húxuăn, Húxuănwǔ, Huxuan, Huxuan wu
 
 ## Episode 1 · Meet Sogdian Whirl dance · 9 min
@@ -86,7 +86,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Establish axial orientation without spatial drift.
 NARRATION: Level: Level 1: Grounding the Center. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An exacting dance historian and movement reconstruction specialist focusing on Silk Road dance iconography and rotational mechanics.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -159,7 +158,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Build continuous spinning cadence using alternating pedal steps.
 NARRATION: Level: Level 2: Rotational Momentum. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An exacting dance historian and movement reconstruction specialist focusing on Silk Road dance iconography and rotational mechanics.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -233,7 +231,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Maintain rapid rotational speed across a lively rhythm inside the circle.
 NARRATION: Level: Level 3: Sustained Whirl. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An exacting dance historian and movement reconstruction specialist focusing on Silk Road dance iconography and rotational mechanics.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -324,7 +321,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 5-6-7-8 and 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
 Cues: 5678

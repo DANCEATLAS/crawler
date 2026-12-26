@@ -2,7 +2,7 @@
  "slug": "bulgarian-folk-dance",
  "name": "Bulgarian Folk Dance",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-25T17:06:15Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An experienced Bulgarian folk dance master who breaks down complex asymmetrical meters into intuitive quick-and-slow beat patterns.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Bulgarian Folk Dance",
@@ -125,7 +124,7 @@
      "Bulgarian dance music is renowned for asymmetrical meters created by combinations of short (quick) and long (slow) beats.",
      "Musical accompaniment traditionally features instruments such as the *gaida* (bagpipe) and *tŭpan* (drum).",
      "Listen for the gaida, tŭpan.",
-     "The pulse is Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16) at about 120 beats a minute.",
+     "The pulse is Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16).",
      "Distinctive Balkan traditional folk sound driven by bagpipe melodies, deep bass drum accents, and intricate asymmetrical rhythm patterns."
     ],
     "on_screen": [
@@ -133,7 +132,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2)"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -224,8 +226,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic line movement and step-hop pattern of Paydushko horo.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced Bulgarian folk dance master who breaks down complex asymmetrical meters into intuitive quick-and-slow beat patterns."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -257,9 +258,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -338,7 +342,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -371,8 +375,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Bulgarian Folk Dance.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced Bulgarian folk dance master who breaks down complex asymmetrical meters into intuitive quick-and-slow beat patterns."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -404,9 +407,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -484,7 +490,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -517,8 +523,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Bulgarian Folk Dance.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced Bulgarian folk dance master who breaks down complex asymmetrical meters into intuitive quick-and-slow beat patterns."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -550,9 +555,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -629,7 +637,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -655,7 +663,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16)",
   "rhythm_pattern": "Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2)",
   "instruments": [
@@ -672,7 +680,7 @@
   ],
   "sound_description": "Distinctive Balkan traditional folk sound driven by bagpipe melodies, deep bass drum accents, and intricate asymmetrical rhythm patterns.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Bulgarian Folk Dance (Bulgaria). Meter Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16). Tempo about 120 bpm. Rhythm pattern: Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2). Instruments: gaida, tŭpan. Vocal style: Traditional folk singing, often alternating with instrumental musical sections.. Form: Sectional structure alternating vocal melodies with faster instrumental phrases.. Mood: energetic, intricate, rhythmic, lively. It should sound like this: Distinctive Balkan traditional folk sound driven by bagpipe melodies, deep bass drum accents, and intricate asymmetrical rhythm patterns. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Bulgarian Folk Dance (Bulgaria). Meter Asymmetrical (2/4, 5/16, 7/16, 9/16, 11/16, 13/16, 15/16, 18/16, 25/16). Rhythm pattern: Combinations of quick (2) and slow (3) beat sub-divisions, e.g., quick-quick-slow (2+2+3) or quick-quick-slow-quick-quick (2+2+3+2+2). Instruments: gaida, tŭpan. Vocal style: Traditional folk singing, often alternating with instrumental musical sections.. Form: Sectional structure alternating vocal melodies with faster instrumental phrases.. Mood: energetic, intricate, rhythmic, lively. It should sound like this: Distinctive Balkan traditional folk sound driven by bagpipe melodies, deep bass drum accents, and intricate asymmetrical rhythm patterns. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -688,13 +696,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -810,6 +818,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4",
@@ -838,6 +847,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to"
  ],
  "sources": [
@@ -848,6 +858,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "2c9462db3ae97c78714a7277ef8ed9da89e5bd3fdac9496fce29d7dbdab980a5",
+ "input_fingerprint": "8803a105a25e7c6e020d4f75cdbcf43130db7a4dde0fcc1b2178f8f0d2a79c60",
  "hero_checked": "pass"
 }

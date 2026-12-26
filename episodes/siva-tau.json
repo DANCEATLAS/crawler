@@ -2,7 +2,7 @@
  "slug": "siva-tau",
  "name": "Siva Tau",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-13T17:52:57Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A Samoan rugby player experienced in performing the Siva Tau, emphasizing cultural pride and technique",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Siva Tau",
@@ -223,8 +222,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Siva Tau.",
-      "Level: beginner. Difficulty of the dance overall: Beginner to intermediate.",
-      "Your instructor: A Samoan rugby player experienced in performing the Siva Tau, emphasizing cultural pride and technique"
+      "Level: beginner. Difficulty of the dance overall: Beginner to intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -366,8 +364,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Siva Tau.",
-      "Level: intermediate. Difficulty of the dance overall: Beginner to intermediate.",
-      "Your instructor: A Samoan rugby player experienced in performing the Siva Tau, emphasizing cultural pride and technique"
+      "Level: intermediate. Difficulty of the dance overall: Beginner to intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -510,8 +507,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Siva Tau.",
-      "Level: advanced. Difficulty of the dance overall: Beginner to intermediate.",
-      "Your instructor: A Samoan rugby player experienced in performing the Siva Tau, emphasizing cultural pride and technique"
+      "Level: advanced. Difficulty of the dance overall: Beginner to intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -790,6 +786,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
   "counting": "chant-based",
@@ -859,6 +856,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "03126ace2490fe1365d4aed6c6ca4ac3c236489835da220f0d6b0d3a96d58cb4",
+ "input_fingerprint": "f84f68de48658c357ec11c24bcd1f6b8844e36693945e19a542d804456f1f677",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "step-dance-ireland",
  "name": "Irish stepdance",
  "pack_version": "e2",
- "built_at": "2026-12-24T19:37:25Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-21T20:29:55Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A certified CLRG teacher emphasizing precision and tradition.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Irish stepdance",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master basic posture and foot placement..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A certified CLRG teacher emphasizing precision and tradition."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -381,8 +379,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Irish stepdance.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A certified CLRG teacher emphasizing precision and tradition."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -531,8 +528,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Irish stepdance.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A certified CLRG teacher emphasizing precision and tradition."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -816,6 +812,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-2-2-3-3-2-3-4-2-3",
@@ -874,6 +871,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e80a5d65f48b162efccdf727f05b5aeb3e8dfce019f82c888c396d6bca0c86ee",
+ "input_fingerprint": "4a4d9dca638ac0f97bca733cdbf2f72360e3b39e3c75dfa6ed4e9bcae8b93b05",
  "hero_checked": "fail"
 }

@@ -2,7 +2,7 @@
  "slug": "wolosso",
  "name": "Wolosso",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:05Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-11-07T15:46:49Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic West African street dancer focusing on grounded rhythmic timing and anatomical safety during pelvic isolations.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Wolosso"
@@ -222,8 +221,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Wolosso.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic West African street dancer focusing on grounded rhythmic timing and anatomical safety during pelvic isolations."
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -264,7 +262,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -361,8 +359,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Wolosso.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic West African street dancer focusing on grounded rhythmic timing and anatomical safety during pelvic isolations."
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -403,7 +400,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -500,8 +497,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Wolosso.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic West African street dancer focusing on grounded rhythmic timing and anatomical safety during pelvic isolations."
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -542,7 +538,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -719,40 +715,11 @@
   ]
  },
  "teaching_formula": {
-  "source": "214 tutorial(s) of the street-urban family studied",
-  "videos_studied": 214,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (street-urban) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, side, mirror",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "one two three four",
-   "let's go",
-   "cross",
-   "5-6-7-8",
-   "bend your knees",
-   "5 6 7 8",
-   "lean back",
-   "hit",
-   "1 2 3 4",
-   "slow down",
-   "stop",
-   "shoulders back"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "layering",
-   "music_practice",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
@@ -772,6 +739,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "5b6ef7d1d6f88cbae873033cef350f8eebbc3be6ae358d544932377782fb082b",
+ "input_fingerprint": "b64d5f56180e45af44406daa686e2bdf1d2ce0f00d19349dd874f2a59e119f30",
  "hero_checked": "fail"
 }

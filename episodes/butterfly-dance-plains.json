@@ -2,7 +2,7 @@
  "slug": "butterfly-dance-plains",
  "name": "Women's Fancy Shawl Dance",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-11-10T18:57:02Z",
  "qc_score": 8.95,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Knowledgeable powwow dancer",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Women's Fancy Shawl Dance",
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Women's Fancy Shawl Dance.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Knowledgeable powwow dancer"
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -368,8 +366,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Women's Fancy Shawl Dance.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Knowledgeable powwow dancer"
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -511,8 +508,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Women's Fancy Shawl Dance.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: Knowledgeable powwow dancer"
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -761,6 +757,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "",
@@ -769,11 +766,7 @@
    "views used by most teachers: front",
    "tempo progression: full"
   ],
-  "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
-  ],
+  "cues": [],
   "common_mistakes": [],
   "segment_order": [
    "intro",
@@ -801,6 +794,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9257bec16e0950842fb9e74b59da97d4990d533f5e3629863924479d7da1bbb9",
+ "input_fingerprint": "cd7ab816274cb1a0dd77bc629bc84e9e6d944990f46261ad30ab742e6bc376ec",
  "hero_checked": "fail"
 }

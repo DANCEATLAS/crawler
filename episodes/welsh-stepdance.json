@@ -2,7 +2,7 @@
  "slug": "welsh-stepdance",
  "name": "Welsh stepdance (Clocsio)",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:05Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-20T16:48:05Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A knowledgeable eisteddfod competitor grounded in the emulation-based transmission style of Welsh masters",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Welsh stepdance (Clocsio)",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Produce basic percussive sounds with clog toes and heels.",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A knowledgeable eisteddfod competitor grounded in the emulation-based transmission style of Welsh masters"
+      "Level: Beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -377,8 +375,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute rhythmic stepping combinations.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A knowledgeable eisteddfod competitor grounded in the emulation-based transmission style of Welsh masters"
+      "Level: Intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -522,8 +519,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Perform signature theatrical tricks.",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A knowledgeable eisteddfod competitor grounded in the emulation-based transmission style of Welsh masters"
+      "Level: Advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -766,6 +762,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4",
@@ -821,6 +818,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "414ea55414ff0bfe27a0baa5d0d9192d8ffc0a87e14d82c1c7865b4ff7f93448",
+ "input_fingerprint": "8d08264c3d351b2330441a0b571daf9a2b981cde6f7afef7d8ae912ef34e2cec",
  "hero_checked": "pass"
 }

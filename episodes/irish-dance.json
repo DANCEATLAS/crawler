@@ -2,7 +2,7 @@
  "slug": "irish-dance",
  "name": "Irish dance",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-02T07:36:20Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A certified TCRG instructor with competitive adjudication experience",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Irish dance",
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master basic posture and light reel foot placement.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A certified TCRG instructor with competitive adjudication experience"
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -378,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute soft shoe crossing steps and light jumps.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A certified TCRG instructor with competitive adjudication experience"
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -532,8 +529,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Produce percussive hard shoe clicks and treble jigs.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A certified TCRG instructor with competitive adjudication experience"
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -887,6 +883,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-and",
@@ -974,6 +971,6 @@
  "claims_verified": 7,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "c12e33bc995b67280f2ff8fc993ccc0da03f35521224f54f6cfb469e4fe6b11e",
+ "input_fingerprint": "8e7afb1778377279688ad5de80d5db419613f28a5f14ecaccc534ef71268acd6",
  "hero_checked": "pass"
 }

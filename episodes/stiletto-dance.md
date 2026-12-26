@@ -1,11 +1,11 @@
 # Stiletto dance — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A professional commercial choreographer with a background in both jazz and hip-hop.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Stiletto dance, High Heels Dance
 
 ## Episode 1 · Meet Stiletto dance · 9 min
@@ -95,7 +95,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Mastering balance in heels.
 NARRATION: Level: Foundations. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A professional commercial choreographer with a background in both jazz and hip-hop.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -168,7 +167,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Separating upper and lower body movement.
 NARRATION: Level: Isolations. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A professional commercial choreographer with a background in both jazz and hip-hop.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -239,7 +237,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Combining levels and speed.
 NARRATION: Level: Performance. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A professional commercial choreographer with a background in both jazz and hip-hop.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -330,7 +327,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 3
 Cues: shoulders back; hips back; core lifted up; switch hips; ankles together; double out; sway it hip up; work the chest and back; step and flick; drive with it get low

@@ -1,11 +1,11 @@
 # Bwola — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-26 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; signature moves; notable figures; lineage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** none: the teaching of this dance is withheld
 **Say it:** Bwola, Acholi bwola, Bwola Dance
 
 ## Episode 1 · Meet Bwola · 8 min
@@ -101,9 +101,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: other
-Demonstration: views used by most teachers: front, side; tempo progression: full
-Cues: acel aryo; wot wot
+None: the teaching of this dance is withheld.
 
 Sources (2): https://en.wikipedia.org/wiki/Bwola; https://www.wikidata.org/wiki/Q124214913

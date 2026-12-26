@@ -2,7 +2,7 @@
  "slug": "pung-cholom",
  "name": "Pung Cholom",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:29Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-13T01:47:17Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "Disciplined master combining martial arts precision with high devotional energy.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Pung Cholom"
@@ -222,8 +221,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of Pung Cholom.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: Disciplined master combining martial arts precision with high devotional energy."
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -364,8 +362,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Pung Cholom.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: Disciplined master combining martial arts precision with high devotional energy."
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -505,8 +502,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Pung Cholom.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: Disciplined master combining martial arts precision with high devotional energy."
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -757,6 +753,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "5-6-7-8",
@@ -799,6 +796,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "16853ad1b8ce0c7494b65ee8bf36f20e2e2396f200b382b180a0d972bf667671",
+ "input_fingerprint": "6b720ccc011c67b21fd2561957c13f8fe42766b2f99a1b00ec0e8ddf967ef274",
  "hero_checked": "pass"
 }

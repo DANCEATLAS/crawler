@@ -2,7 +2,7 @@
  "slug": "agbadza-ghana",
  "name": "Agbadza",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:31Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-18T17:15:04Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An Ewe elder or master drummer who emphasizes the connection between the rhythm and the history of the people.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Agbadza",
@@ -231,8 +230,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the dooplé stance and the bell rhythm..",
-      "Level: Basics. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An Ewe elder or master drummer who emphasizes the connection between the rhythm and the history of the people."
+      "Level: Basics. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -382,8 +380,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Incorporate the shoulder contractions..",
-      "Level: The Wings. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An Ewe elder or master drummer who emphasizes the connection between the rhythm and the history of the people."
+      "Level: The Wings. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -531,8 +528,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Respond to the Sogo drum cues..",
-      "Level: The Conversation. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An Ewe elder or master drummer who emphasizes the connection between the rhythm and the history of the people."
+      "Level: The Conversation. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -814,6 +810,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "de-ka-e-ve / ka-e-ve",
@@ -874,6 +871,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "299047533f1ec7206383fdce48cdd9d2f12dff56f47774aae19ce5c1545bc983",
+ "input_fingerprint": "eb3901ab06b557d4105fdb2fd5e4bb286ba95cc1ff450f9ba3683946c1ee39a9",
  "hero_checked": "pass"
 }

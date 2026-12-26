@@ -2,7 +2,7 @@
  "slug": "allemande-germany",
  "name": "Allemande",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:31Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-17T17:03:20Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An authoritative historical dance reconstruction expert with a crisp, clear instructional voice.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Allemande",
@@ -125,7 +124,7 @@
     "duration_s": 70,
     "narration": [
      "Listen for the Harpsichord, Lute, Viola da gamba, Baroque guitar.",
-     "The pulse is 4/4 at about 90 beats a minute.",
+     "The pulse is 4/4.",
      "A serious, smooth duple-meter instrumental sound beginning on an upbeat, characterized by intricate counterpoint, arpeggiated broken chords, and steady, flowing pulse without syncopation."
     ],
     "on_screen": [
@@ -135,7 +134,8 @@
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
     "needs": [
-     "music_and_instruments"
+     "music_and_instruments",
+     "tempo"
     ]
    },
    {
@@ -227,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 4-count forward march with grève.",
-      "Level: Basic Processional Step. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An authoritative historical dance reconstruction expert with a crisp, clear instructional voice."
+      "Level: Basic Processional Step. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -260,9 +259,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 62 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -342,7 +344,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 90 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -374,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Execute held-hand partner turns.",
-      "Level: Arm Interlaces. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An authoritative historical dance reconstruction expert with a crisp, clear instructional voice."
+      "Level: Arm Interlaces. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -407,9 +408,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 62 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -487,7 +491,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 90 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -519,8 +523,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Add light hops to the processional steps.",
-      "Level: Allemande Courante Variant. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An authoritative historical dance reconstruction expert with a crisp, clear instructional voice."
+      "Level: Allemande Courante Variant. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -552,9 +555,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 62 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -633,7 +639,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 90 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -658,7 +664,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 90,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "One to three sixteenth-note upbeat leading into steady eighth-note walking motion",
   "instruments": [
@@ -681,7 +687,7 @@
    "Allemande from the fourth French Suite — Jean Rondeau",
    "The Queens Almaine — William Byrd"
   ],
-  "prompt": "Original instrumental composition in the musical world of Allemande (Germany). Meter 4/4. Tempo about 90 bpm. Rhythm pattern: One to three sixteenth-note upbeat leading into steady eighth-note walking motion. Instruments: Harpsichord, Lute, Viola da gamba, Baroque guitar. Vocal style: Instrumental dance form; vocal variants exist as short German songs. Form: Binary form (A-B) with repeated sections. Mood: Grave, Stately, Harmonious, Serene, Orderly. It should sound like this: A serious, smooth duple-meter instrumental sound beginning on an upbeat, characterized by intricate counterpoint, arpeggiated broken chords, and steady, flowing pulse without syncopation. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Allemande (Germany). Meter 4/4. Rhythm pattern: One to three sixteenth-note upbeat leading into steady eighth-note walking motion. Instruments: Harpsichord, Lute, Viola da gamba, Baroque guitar. Vocal style: Instrumental dance form; vocal variants exist as short German songs. Form: Binary form (A-B) with repeated sections. Mood: Grave, Stately, Harmonious, Serene, Orderly. It should sound like this: A serious, smooth duple-meter instrumental sound beginning on an upbeat, characterized by intricate counterpoint, arpeggiated broken chords, and steady, flowing pulse without syncopation. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -697,13 +703,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 62
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 90
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -765,6 +771,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-pause",
@@ -803,6 +810,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
@@ -828,6 +836,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "23395f6fd8e07763d66935e9d5d39125596e034f67c4f8cdab8a45f319dc5bfd",
+ "input_fingerprint": "cec90ba0b6e22e187404001b2955219bc8cf34279bd23407fcf6c3fce3a37b42",
  "hero_checked": "pass"
 }

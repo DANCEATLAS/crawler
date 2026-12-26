@@ -1,11 +1,11 @@
 # Hasaposerviko — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.1 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.1 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An experienced 'rebetis' who emphasizes the connection between the dancers and the driving rhythm.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Hasaposerviko, Grigoro hasapiko, Hassaposervico, Serbian hasapiko, Makellarikos horos
 
 ## Episode 1 · Meet Hasaposerviko · 9 min
@@ -100,7 +100,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the shoulder hold and 2/4 pulse.
 NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced 'rebetis' who emphasizes the connection between the dancers and the driving rhythm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -175,7 +174,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Synchronized lateral movement.
 NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced 'rebetis' who emphasizes the connection between the dancers and the driving rhythm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -251,7 +249,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Speed and Improvisation.
 NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced 'rebetis' who emphasizes the connection between the dancers and the driving rhythm.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -345,10 +342,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
 Common mistakes the studied teachers name: πιέζουμε τον διπλανό μας προς τα κάτω
 
 Sources (4): https://en.wikipedia.org/wiki/Hasapiko; https://www.wikidata.org/wiki/Q303377; https://es.wikipedia.org/wiki/Hasapiko; https://de.wikipedia.org/wiki/Chasapiko

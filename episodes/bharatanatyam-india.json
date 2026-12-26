@@ -2,7 +2,7 @@
  "slug": "bharatanatyam-india",
  "name": "Bharatanatyam",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:27Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-11-30T23:34:52Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Bharatanatyam",
    "Sadir",
@@ -436,89 +433,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
-  "counting": "ta-ka-di-mi-ta-ka-ja-nu",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front",
-   "tempo progression: slow → full",
-   "repetitions per step: about 2"
-  ],
-  "cues": [
-   "flag",
-   "scissors",
-   "peacock",
-   "half moon",
-   "fist",
-   "heroism",
-   "snake's head",
-   "lotus bud",
-   "ta-ka-di-mi-ta-ka-ja-nu",
-   "dhalangu thakadhi thakatha thikithathom",
-   "thakka dhimmi thakka jonnu"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "follow_along",
-   "breakdown",
-   "recap"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "pataaka",
-    "counts": "",
-    "description": "flag"
-   },
-   {
-    "name": "tripataaka",
-    "counts": "",
-    "description": "three parts of flag"
-   },
-   {
-    "name": "ardhapataaka",
-    "counts": "",
-    "description": "half flag"
-   },
-   {
-    "name": "kartareemukha",
-    "counts": "",
-    "description": "scissors"
-   },
-   {
-    "name": "mayura",
-    "counts": "",
-    "description": "peacock"
-   },
-   {
-    "name": "ardhachandra",
-    "counts": "",
-    "description": "half moon"
-   },
-   {
-    "name": "araala",
-    "counts": "",
-    "description": "peak of the mountain"
-   },
-   {
-    "name": "shukatunda",
-    "counts": "",
-    "description": "parrot's beak"
-   },
-   {
-    "name": "mushti",
-    "counts": "",
-    "description": "fist"
-   },
-   {
-    "name": "shikara",
-    "counts": "",
-    "description": "heroism"
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "meter",
@@ -536,6 +451,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "cf59b4f880899062f9b612205695a6dc5f623fe39b1a6ed2af35af9cae08e860",
+ "input_fingerprint": "a88264d573f15f26c7c1450f2698fa1ddaeb1d195d8638a42644a593c8621e5e",
  "hero_checked": "pass"
 }

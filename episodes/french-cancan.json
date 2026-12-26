@@ -2,7 +2,7 @@
  "slug": "french-cancan",
  "name": "French Cancan",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-21T19:17:55Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An exacting Parisian cabaret ballet mistress who balances technical acrobatic discipline with playful theatrical showmanship.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "French Cancan",
@@ -225,8 +224,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: the first steps of French Cancan.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: An exacting Parisian cabaret ballet mistress who balances technical acrobatic discipline with playful theatrical showmanship."
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -367,8 +365,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of French Cancan.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: An exacting Parisian cabaret ballet mistress who balances technical acrobatic discipline with playful theatrical showmanship."
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -510,8 +507,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of French Cancan.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: An exacting Parisian cabaret ballet mistress who balances technical acrobatic discipline with playful theatrical showmanship."
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -842,6 +838,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
@@ -934,6 +931,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "e991bca532648a5a7d85cfc9171ebcf1a4642b49634a69984f9a316f700af940",
+ "input_fingerprint": "bf991c13f92219e7f91bc750c5098a18f4c67640b4c60e58edf27644450a9dbb",
  "hero_checked": "pass"
 }

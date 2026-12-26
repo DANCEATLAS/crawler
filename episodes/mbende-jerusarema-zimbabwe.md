@@ -1,11 +1,11 @@
 # Mbende Jerusarema — episode pack
 
-*Status: draft · built 2026-12-25 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A respectful, energetic culture-bearer from Mashonaland East who emphasizes dynamic rhythm, historical pride, and animal mimicry.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Mbende Jerusarema, Jerusarema, Mbende, Jerusarema Mbende, Mbende Jerusarema dance
 
 ## Episode 1 · Meet Mbende Jerusarema · 9 min
@@ -96,7 +96,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the woodblock rhythm and basic low athletic crouch stance..
 NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respectful, energetic culture-bearer from Mashonaland East who emphasizes dynamic rhythm, historical pride, and animal mimicry.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +120,7 @@ NARRATION: Step 1: Low crouch posture with torso leaned forward.
 NARRATION: Step 2: Vigorous arm jerking paired with right-leg ground kick.
 NARRATION: Footwork from the sources: Vigorous right-leg ground kicks imitating a burrowing mole; rapid darting steps without heavy foot stamping.
 NARRATION: Drill: Practice holding a steady 4-beat rhythm with hand-clapping.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Execute the right-leg mole kick and arm jerking motion..
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respectful, energetic culture-bearer from Mashonaland East who emphasizes dynamic rhythm, historical pride, and animal mimicry.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +191,7 @@ NEEDS: tempo
 NARRATION: Step 1: Low crouch posture with torso leaned forward.
 NARRATION: Step 2: Vigorous arm jerking paired with right-leg ground kick.
 NARRATION: Drill: Combine low stance with right leg backward soil kick.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
@@ -244,7 +242,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Perform synchronized couple hip isolations and final pelvic thrust..
 NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respectful, energetic culture-bearer from Mashonaland East who emphasizes dynamic rhythm, historical pride, and animal mimicry.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +265,7 @@ NEEDS: tempo
 NARRATION: Step 1: Acrobatic waist-shaking and rapid hip rotation for women.
 NARRATION: Step 2: Synchronized pairing turn and forward pelvic thrust.
 NARRATION: Drill: Isolate waist shaking while maintaining steady forward steps.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
@@ -335,9 +332,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 122 tutorial(s) of the ritual-sacred family studied · videos studied: 122
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ritual-sacred) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: count the Polyrhythmic bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; one two three; scissors; uno dos; paso uno; deong-ttakki-deongtta-eolssu; satu dua tiga empat; patia; lua pati; le manu; turn to your right side
 
 Sources (4): https://en.wikipedia.org/wiki/Mbende_Jerusarema_dance; https://www.wikidata.org/wiki/Q2285047; https://fr.wikipedia.org/wiki/Mbende-Jerusarema; https://ich.unesco.org/en/RL/00169

@@ -2,7 +2,7 @@
  "slug": "dragon-dance",
  "name": "Dragon Dance",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-06T19:26:18Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Dragon Dance",
    "Longwu",
@@ -427,58 +424,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
-  "counting": "drum beats",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front, side",
-   "tempo progression: full"
-  ],
-  "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
-  ],
-  "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "breakdown"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "8-shape quick WuLong on the spot",
-    "counts": "drum beats",
-    "description": ""
-   },
-   {
-    "name": "To dance the dragon with one leg kneeling",
-    "counts": "drum beats",
-    "description": ""
-   },
-   {
-    "name": "Turning head with the dragon surrounded",
-    "counts": "drum beats",
-    "description": ""
-   },
-   {
-    "name": "Placing foot on the shoulders",
-    "counts": "drum beats",
-    "description": ""
-   },
-   {
-    "name": "Dancing the dragon with every two performers backing against each other",
-    "counts": "drum beats",
-    "description": ""
-   },
-   {
-    "name": "Passing the dragon under the feet when the performer jumps",
-    "counts": "drum beats",
-    "description": ""
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "meter",
@@ -495,6 +441,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "d9cf07c26c641583ecf8d121c0db78609958e44c57b44612c4d72b44de8da533",
+ "input_fingerprint": "0a6fb84df51223ec1705a5a5530575ddfdad209d05f815e2560e16b8e7acc519",
  "hero_checked": "pass"
 }

@@ -1,11 +1,11 @@
 # The Mule — episode pack
 
-*Status: draft · built 2026-12-25 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A high-energy 1960s 'dance master' who emphasizes the 'groove' and the 'accent.'
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** The Mule, Mule Walk
 
 ## Episode 1 · Meet The Mule · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the basic alternating knee lift..
 NARRATION: Level: The Stride. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A high-energy 1960s 'dance master' who emphasizes the 'groove' and the 'accent.'
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +121,7 @@ NARRATION: Step 1: Stand straight with feet a few inches apart facing a partner.
 NARRATION: Step 2: Lift right hand overhead with elbow bent and palms forward.
 NARRATION: Footwork from the sources: Alternating knee lifts to hip height with feet coming down to a neutral stance; later includes kicks.
 NARRATION: Drill: March in place to a 2/4 stride beat.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -171,7 +170,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Coordinate the upper body with the leg movement..
 NARRATION: Level: The Arm Strike. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A high-energy 1960s 'dance master' who emphasizes the 'groove' and the 'accent.'
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -195,7 +193,7 @@ NEEDS: tempo
 NARRATION: Step 1: Repeat the knee lift and arm strike on the left side.
 NARRATION: Step 2: Incorporate turns, kicks, and hand-flapping while maintaining the rhythm.
 NARRATION: Drill: Hold hands overhead with palms forward.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -245,7 +243,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Add improvisation while keeping the beat..
 NARRATION: Level: The Wild Mule. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A high-energy 1960s 'dance master' who emphasizes the 'groove' and the 'accent.'
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -269,7 +266,7 @@ NEEDS: tempo
 NARRATION: Step 1: Repeat the knee lift and arm strike on the left side.
 NARRATION: Step 2: Incorporate turns, kicks, and hand-flapping while maintaining the rhythm.
 NARRATION: Drill: Introduce a 360-degree turn over four counts.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -339,9 +336,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 214 tutorial(s) of the street-urban family studied · videos studied: 214
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (street-urban) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; let's go; cross; 5-6-7-8; bend your knees; 5 6 7 8; lean back; hit; 1 2 3 4; slow down; stop; shoulders back
 
 Sources (5): https://en.wikipedia.org/wiki/Mule_(dance); https://www.wikidata.org/wiki/Q7752610; https://archive.org/details/b10408654; https://archive.org/details/ADN_1917032901; https://archive.org/details/EPE_1917041201

@@ -2,7 +2,7 @@
  "slug": "jingle-dress",
  "name": "Jingle Dress",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-04T19:09:34Z",
  "qc_score": 9.7,
  "status": "withheld-chapters",
@@ -44,10 +44,7 @@
    "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
-  "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
-  },
+  "instructor": null,
   "pronunciation": [
    "Jingle Dress",
    "Jingle Dress Dance",
@@ -335,58 +332,7 @@
    "Licensed images and footage are shown with their attribution and licence text."
   ]
  },
- "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
-  "counting": "1-2 / 1-2 shuffle / 1-2-3",
-  "counting_basis": "studied dance-specific tutorial",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full"
-  ],
-  "cues": [
-   "tap body weight tap",
-   "keep it really basic",
-   "lift two three hop",
-   "keep it up"
-  ],
-  "common_mistakes": [
-   "going backwards",
-   "doing footwork",
-   "doing spins",
-   "contemporary jingle elements"
-  ],
-  "segment_order": [
-   "intro",
-   "context",
-   "slow_practice",
-   "warmup",
-   "breakdown",
-   "music_practice"
-  ],
-  "steps_as_taught": [
-   {
-    "name": "Basic step",
-    "counts": "1-2",
-    "description": "A alternating weight tap matching a basic one-two step rhythm."
-   },
-   {
-    "name": "Shuffle step",
-    "counts": "1-2 shuffle",
-    "description": "Basic steps interspersed with a shuffle switch between feet."
-   },
-   {
-    "name": "Switch step",
-    "counts": "1-2-3 hop",
-    "description": "Lifting heels up and down at alternating times with a hop on three."
-   },
-   {
-    "name": "Side step",
-    "counts": "up-apart down-together",
-    "description": "Stepping side to side while staying elevated on the calves."
-   }
-  ]
- },
+ "teaching_formula": null,
  "gaps": [
   "tempo (bpm)",
   "meter",
@@ -401,6 +347,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "d650b88cd7bfefea00865c4854d40d2dc89279cd26831aa116713e691266c412",
+ "input_fingerprint": "2e1740de7b2de7a2aa9539444fa2b87900a419d100eca6577f3c2b34814cd894",
  "hero_checked": "pass"
 }

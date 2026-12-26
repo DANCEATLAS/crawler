@@ -2,7 +2,7 @@
  "slug": "jarabe-tapatio",
  "name": "Jarabe Tapatio",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-05T19:16:01Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A proud 'Maestro de Danza' from Jalisco, emphasizing both technical precision and the 'chispa' (spark) of flirtation.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Jarabe Tapatio",
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Basic Zapateado.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A proud 'Maestro de Danza' from Jalisco, emphasizing both technical precision and the 'chispa' (spark) of flirtation."
+      "Level: 1. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -376,8 +374,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: The Courtship Path.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A proud 'Maestro de Danza' from Jalisco, emphasizing both technical precision and the 'chispa' (spark) of flirtation."
+      "Level: 2. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -527,8 +524,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: The Sombrero Sequence.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A proud 'Maestro de Danza' from Jalisco, emphasizing both technical precision and the 'chispa' (spark) of flirtation."
+      "Level: 3. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -841,6 +837,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
@@ -906,6 +903,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "69b3e68551a435e5effe2e61fc76d48210de8c16b715e97abba5001b50abe8fc",
+ "input_fingerprint": "6297d90e493f92ed1be0d73cb1debbacf2b8faa719e8946822563e58ff809ccc",
  "hero_checked": "pass"
 }

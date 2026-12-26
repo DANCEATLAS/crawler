@@ -2,7 +2,7 @@
  "slug": "highland-dance",
  "name": "Highland dance",
  "pack_version": "e2",
- "built_at": "2026-12-23T03:53:28Z",
+ "built_at": "2026-12-26T03:48:17Z",
  "researched_at": "2026-12-21T19:59:32Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An accredited championship adjudicator and veteran competitor, blending athletic discipline with historical knowledge of Highland traditions.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Highland dance",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the basic Highland stance and initial shedding movement..",
-      "Level: Level 1 (Foundation). Difficulty of the dance overall: advanced.",
-      "Your instructor: An accredited championship adjudicator and veteran competitor, blending athletic discipline with historical knowledge of Highland traditions."
+      "Level: Level 1 (Foundation). Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -378,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate stepping sequences and rhythm changes..",
-      "Level: Level 2 (Combinations). Difficulty of the dance overall: advanced.",
-      "Your instructor: An accredited championship adjudicator and veteran competitor, blending athletic discipline with historical knowledge of Highland traditions."
+      "Level: Level 2 (Combinations). Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -530,8 +527,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute precision footwork over crossed floor patterns..",
-      "Level: Level 3 (Championship Polish). Difficulty of the dance overall: advanced.",
-      "Your instructor: An accredited championship adjudicator and veteran competitor, blending athletic discipline with historical knowledge of Highland traditions."
+      "Level: Level 3 (Championship Polish). Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -842,6 +838,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3-4-5-6-7-8",
@@ -890,6 +887,6 @@
  "claims_verified": 10,
  "claims": 10,
  "polished": false,
- "input_fingerprint": "1ab07a12576683ba3259d7e3e639e9c0d0a70ab028d916bd0333b3eebd9b70b1",
+ "input_fingerprint": "95ecc46922ea2a32c11b26dd7a5f473e8abe96a6527a46850b813f83749f245c",
  "hero_checked": "pass"
 }

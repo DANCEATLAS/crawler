@@ -1,11 +1,11 @@
 # Montea — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A grounded Seychellois cultural keeper who emphasizes emotional weight, posture, and the respect of non-contact partnering.
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Montea, moutia, moutya
 
 ## Episode 1 · Meet Montea · 9 min
@@ -97,7 +97,6 @@ MUSIC: theme (20 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 — First steps. Today: Master the upright stance and grounded foot stamping.
 NARRATION: Level: Level 1: Foundation. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A grounded Seychellois cultural keeper who emphasizes emotional weight, posture, and the respect of non-contact partnering.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -169,7 +168,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: Integrate sensual hip motion and skirt manipulation.
 NARRATION: Level: Level 2: The Hip Roll and Skirt Sway. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A grounded Seychellois cultural keeper who emphasizes emotional weight, posture, and the respect of non-contact partnering.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -240,7 +238,6 @@ MUSIC: theme (10 s)
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: Sustain fluid non-contact partnering through progressive tempo increases.
 NARRATION: Level: Level 3: The Acceleration. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A grounded Seychellois cultural keeper who emphasizes emotional weight, posture, and the respect of non-contact partnering.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -329,9 +326,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
 Demonstration: views used by most teachers: front
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (4): https://en.wikipedia.org/wiki/Montea; https://www.wikidata.org/wiki/Q11693803; https://es.wikipedia.org/wiki/Moutya; https://fr.wikipedia.org/wiki/Moutya

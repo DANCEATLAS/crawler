@@ -2,7 +2,7 @@
  "slug": "khorezm-lazgi",
  "name": "Khorezm Lazgi",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-12-02T07:31:34Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A traditional Khorezmian dance expert",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Khorezm Lazgi",
@@ -226,8 +225,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master extremity isolations.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A traditional Khorezmian dance expert"
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -375,8 +373,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Khorezm Lazgi.",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A traditional Khorezmian dance expert"
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -519,8 +516,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Khorezm Lazgi.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A traditional Khorezmian dance expert"
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -749,6 +745,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "the teacher uses verbal cues and rhythmic counts to guide th",
@@ -808,6 +805,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "5bf014a5c212e2a1b76450d061199f50fe043bf5b666f29b52c6591f47a53c71",
+ "input_fingerprint": "25cf532766f92505f84702c6a8f2306864f14d11c4d7372a1ed4ea87451e667f",
  "hero_checked": "pass"
 }

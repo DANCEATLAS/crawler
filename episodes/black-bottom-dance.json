@@ -2,7 +2,7 @@
  "slug": "black-bottom-dance",
  "name": "Black Bottom (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-25T18:06:03Z",
+ "built_at": "2026-12-26T03:48:16Z",
  "researched_at": "2026-12-05T18:25:27Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An energetic vernacular jazz dance historian and stage performer who blends historical precision with infectious 1920s comedic timing.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Black Bottom (dance)",
@@ -123,7 +122,7 @@
      "The dance is performed to uptempo, syncopated 1920s jazz and traditional jazz ensemble arrangements.",
      "Central instruments include stride piano, cornet or trumpet, trombone, clarinet, banjo, tuba, and early jazz trap drums.",
      "Listen for the piano, cornet, trumpet, trombone.",
-     "The pulse is 4/4 at about 220 beats a minute.",
+     "The pulse is 4/4.",
      "Bright, driving 1920s jazz defined by two-beat ragtime bass patterns, syncopated horn fanfares, and jaunty stride piano lines. The rhythm drives dancers forward with crisp drum accents and sudden pauses tailored for physical comedic breaks."
     ],
     "on_screen": [
@@ -131,7 +130,10 @@
      "Listen later: Black Bottom Stomp — Jelly Roll Morton; Black Bottom — Ray Henderson, Buddy DeSylva, Lew Brown; Original Black Bottom Dance — Perry Bradford, Gus Horsley",
      "Waveform or rhythm-pattern graphic: Syncopated 4/4 with Charleston-derived offbeat accents and ragtime stride pulses"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -225,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the initial forward hop and sliding recovery in syncopated 4/4 time..",
-      "Level: Level 1: The Bounce and Doodle. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic vernacular jazz dance historian and stage performer who blends historical precision with infectious 1920s comedic timing."
+      "Level: Level 1: The Bounce and Doodle. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -258,9 +259,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 154 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -273,7 +277,7 @@
       "Drill: Practice 8 counts of relaxed, bent-knee forward hops landing softly on the balls of the feet."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -340,7 +344,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 220 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -373,8 +377,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Isolate hip movements to lead the shuffle and execute smooth pelvic circles..",
-      "Level: Level 2: The Mooch and Mess Around. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic vernacular jazz dance historian and stage performer who blends historical precision with infectious 1920s comedic timing."
+      "Level: Level 2: The Mooch and Mess Around. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -406,9 +409,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 154 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -420,7 +426,7 @@
       "Drill: Practice shifting hips left and right before allowing the feet to follow in a forward shuffle."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -488,7 +494,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 220 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -521,8 +527,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Integrate the low hobble step and posterior slap into a continuous stage-ready routine..",
-      "Level: Level 3: Breaking a Leg and Finishing Touches. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An energetic vernacular jazz dance historian and stage performer who blends historical precision with infectious 1920s comedic timing."
+      "Level: Level 3: Breaking a Leg and Finishing Touches. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -554,9 +559,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 154 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -568,7 +576,7 @@
       "Drill: Drill the 'break a leg' hobble, lowering the center of gravity while stepping side-to-side."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -636,7 +644,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 220 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -662,7 +670,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 220,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Syncopated 4/4 with Charleston-derived offbeat accents and ragtime stride pulses",
   "instruments": [
@@ -691,7 +699,7 @@
    "Original Black Bottom Dance — Perry Bradford, Gus Horsley",
    "Black Bottom Stomp / The Chant — Jelly Roll Morton’s Red Hot Peppers (1926)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Black Bottom (dance) (United States). Meter 4/4. Tempo about 220 bpm. Rhythm pattern: Syncopated 4/4 with Charleston-derived offbeat accents and ragtime stride pulses. Instruments: piano, cornet, trumpet, trombone, clarinet, banjo, tuba, drums. Vocal style: Vaudeville-style musical revue vocals or blues vocal refrains. Form: 32-bar verse-chorus form or multi-strain jazz stomp structure. Mood: exuberant, humorous, syncopated, provocative, boisterous. It should sound like this: Bright, driving 1920s jazz defined by two-beat ragtime bass patterns, syncopated horn fanfares, and jaunty stride piano lines. The rhythm drives dancers forward with crisp drum accents and sudden pauses tailored for physical comedic breaks. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Black Bottom (dance) (United States). Meter 4/4. Rhythm pattern: Syncopated 4/4 with Charleston-derived offbeat accents and ragtime stride pulses. Instruments: piano, cornet, trumpet, trombone, clarinet, banjo, tuba, drums. Vocal style: Vaudeville-style musical revue vocals or blues vocal refrains. Form: 32-bar verse-chorus form or multi-strain jazz stomp structure. Mood: exuberant, humorous, syncopated, provocative, boisterous. It should sound like this: Bright, driving 1920s jazz defined by two-beat ragtime bass patterns, syncopated horn fanfares, and jaunty stride piano lines. The rhythm drives dancers forward with crisp drum accents and sudden pauses tailored for physical comedic breaks. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -707,13 +715,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 154
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 220
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -792,43 +800,15 @@
   ]
  },
  "teaching_formula": {
-  "source": "88 tutorial(s) of the african-diaspora family studied",
-  "videos_studied": 88,
+  "basis": "family",
+  "source": "no lesson of this dance has been studied; what the studied teachers of its family (african-diaspora) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full",
-   "repetitions per step: about 4"
-  ],
-  "cues": [
-   "1-2-3",
-   "bend your knees",
-   "rock step",
-   "1-2-3-4",
-   "1 2 3 4 5 6 7 8",
-   "un dos tres",
-   "triple step",
-   "have fun",
-   "1-2-3-4-5-6-7-8",
-   "flexin de rodillas",
-   "movimiento de cadera",
-   "lado lado"
-  ],
   "common_mistakes": [],
-  "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "music_practice",
-   "follow_along",
-   "recap"
-  ],
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "licensed images (3 needed)"
  ],
  "sources": [
@@ -841,6 +821,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "200cce14ff9933467b45771c4fba5574ad42f3b58fc6b374750770f5dff9c0fc",
+ "input_fingerprint": "a65d4709f7e4ecc68e3e78534bb54b619d698d2602db44cc8739c8e904b37362",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "strathspey-scotland",
  "name": "Strathspey",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:19Z",
  "researched_at": "2026-12-16T20:30:19Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "An authoritative Scottish country dance master focused on rhythmic precision and formal posture.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Strathspey",
@@ -228,8 +227,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the dotted Scotch snap step timing in 4/4 meter.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An authoritative Scottish country dance master focused on rhythmic precision and formal posture."
+      "Level: Beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -378,8 +376,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Perform partner figures and turn mechanics.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An authoritative Scottish country dance master focused on rhythmic precision and formal posture."
+      "Level: Intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -527,8 +524,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Execute full four-person Highland Strathspey and Reel set.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An authoritative Scottish country dance master focused on rhythmic precision and formal posture."
+      "Level: Advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -768,6 +764,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
   "counting": "step-close-step-hop",
@@ -835,6 +832,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "3b1c635218b8868f73c26b01f240c4301d9f63d347768cccededb066216ec0b9",
+ "input_fingerprint": "3cfdd2deb2fe931d4be56a7366f2e05d168f9121269d1b253a999e9a450dab5a",
  "hero_checked": "pass"
 }

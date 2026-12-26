@@ -2,7 +2,7 @@
  "slug": "kuichaa",
  "name": "Kuichaa",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:33Z",
+ "built_at": "2026-12-26T03:48:18Z",
  "researched_at": "2026-11-24T21:06:03Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -45,8 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A village elder or local cultural practitioner who emphasizes the 'combined voice' over individual technique.",
-   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
   },
   "pronunciation": [
    "Kuichaa",
@@ -230,8 +229,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the vocal-rhythm connection.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A village elder or local cultural practitioner who emphasizes the 'combined voice' over individual technique."
+      "Level: 1. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -381,8 +379,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: Integrate arm and foot percussion.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A village elder or local cultural practitioner who emphasizes the 'combined voice' over individual technique."
+      "Level: 2. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -531,8 +528,7 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: Full energy performance.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A village elder or local cultural practitioner who emphasizes the 'combined voice' over individual technique."
+      "Level: 3. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -764,6 +760,7 @@
   ]
  },
  "teaching_formula": {
+  "basis": "this dance",
   "source": "1 tutorial(s) of this dance studied",
   "videos_studied": 1,
   "counting": "1-2-3 / 1-2-3-4",
@@ -815,6 +812,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "1e03cac4fd2d94a7adfcb5269b13e1471f26cd8cc4281c14c1a83ee835be4c87",
+ "input_fingerprint": "0bb605461a82f3fcfa5b7846d0aec16d165b4ea97c5563d5e6b60208ab62e5c6",
  "hero_checked": "pass"
 }
