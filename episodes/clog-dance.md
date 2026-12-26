@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -43,12 +43,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Accompaniment relies on strict rhythm, historically featuring string ensembles (fiddle, viola, cello, piano) or banjos.
 NARRATION: Classical arrangements like Percy Grainger's 'Handel in the Strand' prescribe tempos between 120 and 132 BPM.
 NARRATION: Listen for the Fiddle, Viola, Cello, Piano.
-NARRATION: The pulse is 2/4 or 4/4 at about 126 beats a minute.
+NARRATION: The pulse is 2/4 or 4/4.
 NARRATION: Bright, steady instrumental chamber or string music driven by strict temporal rigidity to support loud percussive wooden shoe striking.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Clog Dance: Handel in the Strand — Percy Aldridge Grainger; Wooden Shoe Clog Dance — Charles C. Bertholdt
 ON SCREEN: Waveform or rhythm-pattern graphic: Rigid in time, fast percussive pulse
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The defining attire consists of clogs with rigid wooden soles.
@@ -107,8 +108,9 @@ NARRATION: Count: go-two-three / step-brush-toe. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Rigid in time, fast percussive pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 88 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rigid foot strike on hard floor
@@ -146,7 +148,7 @@ OPTIONS: Seated or supported option: Perform rhythmic heel and toe strikes while
 NARRATION: Count-in: go-two-three / step-brush-toe.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 126 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -177,8 +179,9 @@ NARRATION: Count: go-two-three / step-brush-toe. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Rigid in time, fast percussive pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 88 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rigid foot strike on hard floor
@@ -215,7 +218,7 @@ OPTIONS: Seated or supported option: Perform rhythmic heel and toe strikes while
 NARRATION: Count-in: go-two-three / step-brush-toe.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stationary or linear progression on hard floors
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 126 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -246,8 +249,9 @@ NARRATION: Count: go-two-three / step-brush-toe. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Rigid in time, fast percussive pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 88 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rhythmic step accentuation
@@ -283,7 +287,7 @@ OPTIONS: Seated or supported option: Perform rhythmic heel and toe strikes while
 NARRATION: Count-in: go-two-three / step-brush-toe.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stationary or linear progression on hard floors
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 126 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -296,9 +300,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of clog dance (United Kingdom). Meter 2/4 or 4/4. Tempo about 126 bpm. Rhythm pattern: Rigid in time, fast percussive pulse. Instruments: Fiddle, Viola, Cello, Piano, Banjo. Vocal style: Instrumental performance. Form: Sectional dance arrangement. Mood: Fast, Merry, Rigid, Vigorous. It should sound like this: Bright, steady instrumental chamber or string music driven by strict temporal rigidity to support loud percussive wooden shoe striking. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of clog dance (United Kingdom). Meter 2/4 or 4/4. Rhythm pattern: Rigid in time, fast percussive pulse. Instruments: Fiddle, Viola, Cello, Piano, Banjo. Vocal style: Instrumental performance. Form: Sectional dance arrangement. Mood: Fast, Merry, Rigid, Vigorous. It should sound like this: Bright, steady instrumental chamber or string music driven by strict temporal rigidity to support loud percussive wooden shoe striking. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 88 bpm); lesson_full (chapters: dance it to the music, 240 s, 126 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Clog Dance: Handel in the Strand — Percy Aldridge Grainger; Wooden Shoe Clog Dance — Charles C. Bertholdt
 

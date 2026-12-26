@@ -160,12 +160,12 @@
    "lines": 1350,
    "by_hand": 608,
    "by_the_machine": 16,
-   "questions": 816,
+   "questions": 819,
    "questions_by_the_machine": 97,
    "ties": 1154,
    "hold": 12,
    "do_not_fit": 38,
-   "the_owner_said": 180,
+   "the_owner_said": 181,
    "day": "2026-12-26"
   }
  ],
@@ -240,7 +240,7 @@
   "T1.1": "partial",
   "T1.2": "nightly",
   "T1.3": "partial",
-  "T1.4": "partial",
+  "T1.4": "nightly",
   "T2": "partial",
   "T3": "partial",
   "T4": "paper",
@@ -1263,7 +1263,7 @@
   "A16.9": "nothing",
   "O14.23": "paper",
   "O14.24": "nightly",
-  "O14.25": "partial",
+  "O14.25": "nightly",
   "T21": "unknown",
   "T22": "nothing",
   "T23": "partial",
@@ -5679,6 +5679,20 @@
    "how": "new",
    "to": "gap",
    "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "T1.4",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "O14.25",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
   }
  ]
 }

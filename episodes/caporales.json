@@ -2,7 +2,7 @@
  "slug": "caporales",
  "name": "Caporales",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:16Z",
+ "built_at": "2026-12-26T04:19:43Z",
  "researched_at": "2026-12-10T01:03:36Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -124,7 +124,7 @@
      "The music is a mixture of African and European origins, characterized by a martial rhythm.",
      "It is typically performed by brass bands (bandas) or folk groups using drums.",
      "Listen for the Trumpets, Trombones, Tubas, Bombo (bass drum).",
-     "The pulse is 2/4 at about 100 beats a minute.",
+     "The pulse is 2/4.",
      "A driving, brass-heavy sound with a constant metallic jingle from the dancers' bells, punctuated by sharp drum hits."
     ],
     "on_screen": [
@@ -132,7 +132,10 @@
      "Listen later: Llorando se fue — Los Kjarkas",
      "Waveform or rhythm-pattern graphic: Strong downbeat emphasized by drums and boot bells"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -214,7 +217,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 100,
+  "tempo_bpm": null,
   "meter": "2/4",
   "rhythm_pattern": "Strong downbeat emphasized by drums and boot bells",
   "instruments": [
@@ -237,7 +240,7 @@
   "listen_before_composing": [
    "Llorando se fue — Los Kjarkas"
   ],
-  "prompt": "Original instrumental composition in the musical world of Caporales (Bolivia). Meter 2/4. Tempo about 100 bpm. Rhythm pattern: Strong downbeat emphasized by drums and boot bells. Instruments: Trumpets, Trombones, Tubas, Bombo (bass drum), Snare drum, Charango (in folk versions). Vocal style: Choral chanting, often repetitive and high-energy. Form: Intro-Verse-Chorus with frequent brass fanfares. Mood: energetic, martial, festive, triumphant. It should sound like this: A driving, brass-heavy sound with a constant metallic jingle from the dancers' bells, punctuated by sharp drum hits. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Caporales (Bolivia). Meter 2/4. Rhythm pattern: Strong downbeat emphasized by drums and boot bells. Instruments: Trumpets, Trombones, Tubas, Bombo (bass drum), Snare drum, Charango (in folk versions). Vocal style: Choral chanting, often repetitive and high-energy. Form: Intro-Verse-Chorus with frequent brass fanfares. Mood: energetic, martial, festive, triumphant. It should sound like this: A driving, brass-heavy sound with a constant metallic jingle from the dancers' bells, punctuated by sharp drum hits. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -253,13 +256,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 70
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 100
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -337,6 +340,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)"
  ],
@@ -350,6 +354,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "07c67c7be8c789c9c43a8f0282e6a5596341275681be7f2d4de695431229de3a",
+ "input_fingerprint": "71bd0b276d27e03427b5ff1f47b6e0987b4a4528622d8b04ad507a23f147ea8d",
  "hero_checked": "pass"
 }

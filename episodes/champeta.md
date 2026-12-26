@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Champeta arrangements place the rhythmic foundation above melodic or harmonic layers.
 NARRATION: A standard track is organized into three sequential sections: the introductory music, the melodic chorus, and el espeluque, which is characterized by heavy, repetitive rhythms and digitally inserted rhythmic counter-interruptions known as placas.
 NARRATION: Listen for the Voice, Electric guitar, Electric bass, Drum kit.
-NARRATION: The pulse is 4/4 at about 112 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A high-impact sound-system sound driven by prominent electric bass and repeating syncopated conga slaps beneath bright, high-register electric guitar riffs. Synthesizer accents and sharp audio effects punctuate the mix until the track collapses into the driving, frantic percussive loop of the espeluque.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Paola — El Sayayín; El Avioncito — Giblack; Yo soy Champetúo — El Michel
 ON SCREEN: Waveform or rhythm-pattern graphic: Heavy syncopated Afro-Caribbean pulse derived from soukous and chalupa, shifting into rapid repetitive percussive breaks (espeluque) with syncopated digital interruptions (placas)
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Champeta is centered around open-air street parties (perreos or verbenas) and dedicated music clubs.
@@ -113,8 +114,9 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Heavy syncopated Afro-Caribbean pulse derived from soukous and chalupa, shifting into rapid repetitive percussive breaks (espeluque) with syncopated digital interruptions (placas).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 78 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Base groove: Grounded bounce syncing weight transfers to the heavy bass line
@@ -154,7 +156,7 @@ OPTIONS: Seated or supported option: Perform hip rocks and upper body sways seat
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 112 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -185,8 +187,9 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Heavy syncopated Afro-Caribbean pulse derived from soukous and chalupa, shifting into rapid repetitive percussive breaks (espeluque) with syncopated digital interruptions (placas).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 78 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Espeluque acceleration: Fast rapid-fire footwork and shaking movements responding to repetitive percussive bursts
@@ -225,7 +228,7 @@ OPTIONS: Seated or supported option: Perform hip rocks and upper body sways seat
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Unrestricted open-air street or dance-floor layout arranged informally around large speaker stacks
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 112 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -256,8 +259,9 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Heavy syncopated Afro-Caribbean pulse derived from soukous and chalupa, shifting into rapid repetitive percussive breaks (espeluque) with syncopated digital interruptions (placas).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 78 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Cama: Close-partnered low-center-of-gravity syncopated rocking step
@@ -297,7 +301,7 @@ OPTIONS: Seated or supported option: Perform hip rocks and upper body sways seat
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Unrestricted open-air street or dance-floor layout arranged informally around large speaker stacks
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 112 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -310,9 +314,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Champeta (Colombia). Meter 4/4. Tempo about 112 bpm. Rhythm pattern: Heavy syncopated Afro-Caribbean pulse derived from soukous and chalupa, shifting into rapid repetitive percussive breaks (espeluque) with syncopated digital interruptions (placas). Instruments: Voice, Electric guitar, Electric bass, Drum kit, Congas, Synthesizer. Vocal style: Contestatory, storytelling, melodic choruses interspersed with rapid spoken calls and popular coastal vernacular. Form: Three-part structure: introduction, chorus, and el espeluque (repetitive driving climax). Mood: energetic, rebellious, sensual, festive, cathartic. It should sound like this: A high-impact sound-system sound driven by prominent electric bass and repeating syncopated conga slaps beneath bright, high-register electric guitar riffs. Synthesizer accents and sharp audio effects punctuate the mix until the track collapses into the driving, frantic percussive loop of the espeluque. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Champeta (Colombia). Meter 4/4. Rhythm pattern: Heavy syncopated Afro-Caribbean pulse derived from soukous and chalupa, shifting into rapid repetitive percussive breaks (espeluque) with syncopated digital interruptions (placas). Instruments: Voice, Electric guitar, Electric bass, Drum kit, Congas, Synthesizer. Vocal style: Contestatory, storytelling, melodic choruses interspersed with rapid spoken calls and popular coastal vernacular. Form: Three-part structure: introduction, chorus, and el espeluque (repetitive driving climax). Mood: energetic, rebellious, sensual, festive, cathartic. It should sound like this: A high-impact sound-system sound driven by prominent electric bass and repeating syncopated conga slaps beneath bright, high-register electric guitar riffs. Synthesizer accents and sharp audio effects punctuate the mix until the track collapses into the driving, frantic percussive loop of the espeluque. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 78 bpm); lesson_full (chapters: dance it to the music, 240 s, 112 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Paola — El Sayayín; El Avioncito — Giblack; Yo soy Champetúo — El Michel
 

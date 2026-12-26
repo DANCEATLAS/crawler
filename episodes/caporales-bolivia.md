@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The music features a martial rhythm with both African and European influences.
 NARRATION: While often confused with Saya, the Caporales rhythm is distinct and faster.
 NARRATION: Listen for the Trumpets, Trombones, Tuba, Bombo (bass drum).
-NARRATION: The pulse is 4/4 at about 120 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A powerful brass-heavy sound characterized by a driving martial rhythm and the constant metallic jingle of cascabeles (bells) from the dancers' boots.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Llorando se fue — Los Kjarkas
 ON SCREEN: Waveform or rhythm-pattern graphic: Strong, driving martial beat with syncopated percussion.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Male costumes include wide-brimmed hats, loose shirts, military-style trousers, and boots with large bells (cascabeles).
@@ -93,9 +94,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Caporales (Bolivia). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Strong, driving martial beat with syncopated percussion.. Instruments: Trumpets, Trombones, Tuba, Bombo (bass drum), Snare drum, Charango, Quena. Vocal style: Group chanting and melodic verses, often celebratory.. Form: Intro, verse, chorus, and extended percussion breaks for choreography.. Mood: energetic, martial, celebratory, powerful. It should sound like this: A powerful brass-heavy sound characterized by a driving martial rhythm and the constant metallic jingle of cascabeles (bells) from the dancers' boots. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Caporales (Bolivia). Meter 4/4. Rhythm pattern: Strong, driving martial beat with syncopated percussion.. Instruments: Trumpets, Trombones, Tuba, Bombo (bass drum), Snare drum, Charango, Quena. Vocal style: Group chanting and melodic verses, often celebratory.. Form: Intro, verse, chorus, and extended percussion breaks for choreography.. Mood: energetic, martial, celebratory, powerful. It should sound like this: A powerful brass-heavy sound characterized by a driving martial rhythm and the constant metallic jingle of cascabeles (bells) from the dancers' boots. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Llorando se fue — Los Kjarkas
 

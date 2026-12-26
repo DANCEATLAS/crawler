@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The music is driven by the mizmar, a conical double-reed instrument (shawm) that produces a sharp, nasal sound.
 NARRATION: It is accompanied by the tabl baladi (a large double-sided bass drum) and the khishba (a small, wasp-like hand drum).
 NARRATION: Listen for the Mizmar (conical shawm), Tabl Baladi (bass drum), Khishba (hand drum), Oud.
-NARRATION: The pulse is 4/4 at about 110 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A high-decibel outdoor sound dominated by the nasal, continuous melody of the mizmar and the sharp, 'wasp-like' rattle of the khishba drum over a deep bass pulse.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Choubi Choubi! Folk and Pop Sounds from Iraq — Various (Sublime Frequencies)
 ON SCREEN: Waveform or rhythm-pattern graphic: Heavy downbeats on the tabl with rapid, crisp fills from the khishba
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Chobi is most frequently performed outdoors at weddings, festivals, and public celebrations where the loud volume of the mizmar and drums can carry.
@@ -113,8 +114,9 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Heavy downbeats on the tabl with rapid, crisp fills from the khishba.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Join the line by locking shoulders or holding hands with neighbors
@@ -153,7 +155,7 @@ OPTIONS: Seated or supported option: Participants sit in a circle, holding hands
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -184,8 +186,9 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Heavy downbeats on the tabl with rapid, crisp fills from the khishba.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Watch the leader's handkerchief for tempo changes
@@ -222,7 +225,7 @@ OPTIONS: Seated or supported option: Participants sit in a circle, holding hands
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: A semi-circle or line that moves through the celebration space
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -253,8 +256,9 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Heavy downbeats on the tabl with rapid, crisp fills from the khishba.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain the semi-circle formation while moving laterally
@@ -292,7 +296,7 @@ OPTIONS: Seated or supported option: Participants sit in a circle, holding hands
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: A semi-circle or line that moves through the celebration space
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -305,9 +309,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Chobi (Iraq). Meter 4/4. Tempo about 110 bpm. Rhythm pattern: Heavy downbeats on the tabl with rapid, crisp fills from the khishba. Instruments: Mizmar (conical shawm), Tabl Baladi (bass drum), Khishba (hand drum), Oud, Keyboard. Vocal style: Often accompanied by rhythmic chanting or celebratory singing. Form: Strophic and repetitive to allow for long periods of dancing. Mood: energetic, piercing, celebratory, tribal, driving. It should sound like this: A high-decibel outdoor sound dominated by the nasal, continuous melody of the mizmar and the sharp, 'wasp-like' rattle of the khishba drum over a deep bass pulse. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Chobi (Iraq). Meter 4/4. Rhythm pattern: Heavy downbeats on the tabl with rapid, crisp fills from the khishba. Instruments: Mizmar (conical shawm), Tabl Baladi (bass drum), Khishba (hand drum), Oud, Keyboard. Vocal style: Often accompanied by rhythmic chanting or celebratory singing. Form: Strophic and repetitive to allow for long periods of dancing. Mood: energetic, piercing, celebratory, tribal, driving. It should sound like this: A high-decibel outdoor sound dominated by the nasal, continuous melody of the mizmar and the sharp, 'wasp-like' rattle of the khishba drum over a deep bass pulse. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 77 bpm); lesson_full (chapters: dance it to the music, 240 s, 110 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Choubi Choubi! Folk and Pop Sounds from Iraq — Various (Sublime Frequencies)
 

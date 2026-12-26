@@ -1,6 +1,6 @@
 # Adana — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.6 · 6/6 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -11,8 +11,8 @@
 ## Episode 1 · Meet Adana · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Pulse of Veles: Unlocking the Adana
-NARRATION: This is Adana. 20th century.
+NARRATION: This is the pulse of Veles. This is Adana.
+NARRATION: Danced through the 20th century.
 ON SCREEN: Hero video, first 10 seconds (BtIkXCTVM70)
 ON SCREEN: Title card: Adana · North Macedonia · 20th century
 MUSIC: theme (30 s)
@@ -26,7 +26,7 @@ MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: It is a traditional men's dance from the town of Veles.
-NARRATION: Today it is a living tradition.
+NARRATION: Today it remains a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 NARRATION: The dance begins in a half-circle formation with dancers holding shoulders.
 NARRATION: The initial phase involves balancing movements.
 NARRATION: As the dance accelerates, the dancers transition to holding hands and incorporate jumping, kneeling, and turning.
-NARRATION: Watch for Balancing, Jumping, Kneeling.
+NARRATION: Watch for balancing, jumping, and kneeling.
 ON SCREEN: Hero video full screen, 30–45 s (BtIkXCTVM70)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -61,7 +61,7 @@ MUSIC: underscore
 NEEDS: notable_figures
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Adana is parent of Macedonian Oro: Adana is a specific type of Macedonian Oro.
+NARRATION: Adana is a parent of Macedonian Oro, specifically as a distinct type.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
@@ -74,20 +74,20 @@ NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore the transition from shoulder-held balance to high-energy athleticism in this traditional Macedonian men's dance.
-NARRATION: Sources: 2 references are listed with the profile.
+NARRATION: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
 ## Chapter 1 · First steps — the first steps of Adana · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: the first steps of Adana.
+NARRATION: Chapter 1. Today we learn the first steps of Adana.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Initially holding shoulders, transitioning to holding hands.
+NARRATION: Dancers initially hold shoulders, then transition to holding hands.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -113,9 +113,9 @@ COUNTS: 2 fast, 4 slow · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Step A, then Step B, without stopping. Start slow.
+NARRATION: Now at half tempo. Now at full tempo.
+NARRATION: The instructor faces you and mirrors your movements, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -133,7 +133,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the first steps of Adana.
+NARRATION: You can now perform the first steps of Adana.
 NARRATION: It is a traditional men's dance from the town of Veles.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -143,13 +143,13 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Adana · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Adana.
+NARRATION: Chapter 2. Today we build on the dance of Adana.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Initially holding shoulders, transitioning to holding hands.
+NARRATION: Dancers initially hold shoulders, then transition to holding hands.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -169,17 +169,17 @@ COUNTS: 2 fast, 4 slow · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Balancing: Controlled movement performed in the initial phase.
-NARRATION: Jumping: Athletic movement performed during the faster phase.
+NARRATION: Balancing is a controlled movement performed in the initial phase.
+NARRATION: Jumping is an athletic movement performed during the faster phase.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 COUNTS: 2 fast, 4 slow · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Step A, then Step B, without stopping. Start slow.
+NARRATION: Now at half tempo. Now at full tempo.
+NARRATION: The instructor faces you and mirrors your movements, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -197,7 +197,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the building the dance of Adana.
+NARRATION: You can now build the dance of Adana.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -206,13 +206,13 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Adana · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Adana.
+NARRATION: Chapter 3. Today we dance Adana fully.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Initially holding shoulders, transitioning to holding hands.
+NARRATION: Dancers initially hold shoulders, then transition to holding hands.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -232,17 +232,17 @@ COUNTS: 2 fast, 4 slow · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Kneeling: Lowering to the ground during the faster phase.
-NARRATION: Turning: Rotation performed during the faster phase.
+NARRATION: Kneeling involves lowering to the ground during the faster phase.
+NARRATION: Turning is a rotation performed during the faster phase.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 COUNTS: 2 fast, 4 slow · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Step A, then Step B, without stopping. Start slow.
+NARRATION: Now at half tempo. Now at full tempo.
+NARRATION: The instructor faces you and mirrors your movements, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -260,7 +260,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the dancing it fully of Adana.
+NARRATION: You can now dance Adana fully.
 NARRATION: It is a subclass of the Macedonian Oro.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

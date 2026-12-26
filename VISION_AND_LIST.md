@@ -72,7 +72,7 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
-| **L0.1** The best teacher | partial | 271 | 11 | 212 | 48 |
+| **L0.1** The best teacher | partial | 271 | 12 | 211 | 48 |
 | **L0.2** The widest knowledge | partial | 305 | 24 | 90 | 191 |
 | **L0.3** Its behaviour fitted to each person | nothing | 113 | 4 | 28 | 81 |
 | **L0.4** People want to keep using it | nothing | 63 | 2 | 8 | 53 |
@@ -111,7 +111,9 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 62, worse: 11, new: 135, gone: 0
+better: 64, worse: 11, new: 135, gone: 0
+- better: **O14.25** from partial to nightly (2026-12-26)
+- better: **T1.4** from partial to nightly (2026-12-26)
 - better: **X.chair.motion_engineer** from nothing to partial (2026-12-25)
 - better: **N.stage.pedagogy** from partial to nightly (2026-12-25)
 - better: **X.chair.glasses_engineer** from nothing to partial (2026-12-24)
@@ -120,9 +122,7 @@ better: 62, worse: 11, new: 135, gone: 0
 - better: **T.topic.a_figure_almost_human** from nothing to partial (2026-12-23)
 - better: **T.topic.how_a_figure_moves_when_it_talks** from nothing to partial (2026-12-23)
 - better: **T.topic.reading_a_feeling_from_a_voice** from nothing to partial (2026-12-23)
-- better: **T.topic.the_smallest_reactions** from nothing to partial (2026-12-23)
-- better: **X.chair.teacher_of_thirty_years** from nothing to partial (2026-12-23)
-- and 63 more: `CHECKLIST.md` has each
+- and 65 more: `CHECKLIST.md` has each
 
 ## What waits for a session
 
@@ -233,12 +233,12 @@ better: 62, worse: 11, new: 135, gone: 0
 - [ ] **P8** Remembering the person: what is kept, with consent, and carried to another platform
 - [~] **P9** The person's language and manners: the mother tongue; praise and correction differ between cultures
 
-### T. The mentor: how dancing is taught (42 lines: 2 work, 17 in part, 23 do not)
+### T. The mentor: how dancing is taught (42 lines: 3 work, 16 in part, 23 do not)
 - [~] **T1** The crowd wisdom of the best teachers: lessons studied, practices drawn, the mavericks found
   - [~] **T1.1** The learner's voice without the video service's comments: what teachers say on film, studies, our own learners
   - [x] **T1.2** When it is hard: the difficulty as teachers name it on film, what they do at the hard moment, what they offer; three teachers or more
   - [~] **T1.3** What still stands on learners' comments alone is named and counted, so that its removal can be put to the owner exactly
-  - [~] **T1.4** No sentence about how to teach is typed into a pack: a pack names where the research stands and copies none of it
+  - [x] **T1.4** No sentence about how to teach is typed into a pack: a pack names where the research stands and copies none of it
 - [ ] **T10** The culture taught beside the steps without slowing the lesson
 - [ ] **T11** Teaching a group; teaching a child with a parent
 - [ ] **T12** The examination: a bank of conversations that any future BDF must pass before it meets a person
@@ -486,7 +486,7 @@ better: 62, worse: 11, new: 135, gone: 0
 - [ ] **C8** Who answers when someone is hurt; the terms a person accepts
 - [ ] **C9** BDF says it is a machine, and says what it does not know
 
-### O. Money and organisation (49 lines: 22 work, 14 in part, 13 do not)
+### O. Money and organisation (49 lines: 23 work, 13 in part, 13 do not)
 - [ ] **O1** Grants: which funders, and the proof each asks for
 - [ ] **O10** The people a launch cannot do without, in a company that is to stay lean
 - [x] **O11** Now: only instruments that cost no money
@@ -504,7 +504,7 @@ better: 62, worse: 11, new: 135, gone: 0
   - [x] **O14.22** The owner's other project on the window's platform costs nothing: its jobs stay paused
   - [ ] **O14.23** Before an action that cannot be undone, it is certain that nothing breaks as a result (the owner, 17 November)
   - [x] **O14.24** No public file holds a learner's sentence, a contact from a film's title or a score; no comment is asked for
-  - [~] **O14.25** The description of a film or a picture from an open archive keeps no address for mail; the door counts one and fails the run
+  - [x] **O14.25** The description of a film or a picture from an open archive keeps no address for mail; the door counts one and fails the run
 - [ ] **O15** So complete that nobody thinks it is easy to copy (30 November)
 - [ ] **O16** A lean company that works by small means and large quantities
 - [ ] **O2** What the go day for music costs
@@ -657,4 +657,4 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `watch`: 14 lines: 0 work, 8 in part, 6 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 74954 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 74903 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

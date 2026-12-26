@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The musical backdrop combines deep electronic sub-bass, minimalist drum-machine arrangements, and sampled African percussion loops derived from zouglou, youssoumba, and ndombolo.
 NARRATION: Central to the sound is the atalaku—a hype vocalist who chants repetitive phrases, creative slang in Nouchi or pseudo-Lingala, and live praises over the rhythm.
 NARRATION: Listen for the drum machine, synthesizer bass, sampled percussion, vocal microphone.
-NARRATION: The pulse is 4/4 at about 130 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A high-bpm electronic dance sound marked by continuous sub-bass, rapid snare hits, sampled West African percussion loops, and an energetic hype man (atalaku) shouting rhythmic slogans over the mix.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Sagacité — Douk Saga; Hommage à Jonathan — DJ Arafat; Grippe Aviaire — DJ Lewis
 ON SCREEN: Waveform or rhythm-pattern graphic: Minimalist digital pulse driven by repetitive snare-drum accents, kick bass, and percussive African samples
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 ON SCREEN: Images — MISSING
@@ -110,8 +111,9 @@ NARRATION: Count: 5-6-7-8 / 1-2-3. The meter is 4/4.
 NARRATION: Rhythm pattern: Minimalist digital pulse driven by repetitive snare-drum accents, kick bass, and percussive African samples.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 91 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Coupé-cloué baseline: bounce hips while shifting weight rapidly between feet
@@ -152,7 +154,7 @@ OPTIONS: Seated or supported option: Perform upper-body gestures while seated, i
 NARRATION: Count-in: 5-6-7-8 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 130 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -183,8 +185,9 @@ NARRATION: Count: 5-6-7-8 / 1-2-3. The meter is 4/4.
 NARRATION: Rhythm pattern: Minimalist digital pulse driven by repetitive snare-drum accents, kick bass, and percussive African samples.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 91 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Travaillement mimicry: reach into jacket and peel off imaginary bills over the floor
@@ -224,7 +227,7 @@ OPTIONS: Seated or supported option: Perform upper-body gestures while seated, i
 NARRATION: Count-in: 5-6-7-8 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Unpartnered group floor plan, dancers occupying a central circle or facing the DJ booth in a crowded club setting.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 130 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -255,8 +258,9 @@ NARRATION: Count: 5-6-7-8 / 1-2-3. The meter is 4/4.
 NARRATION: Rhythm pattern: Minimalist digital pulse driven by repetitive snare-drum accents, kick bass, and percussive African samples.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 91 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Grippe Aviaire gesture: flap elbows rhythmically while stepping side to side
@@ -297,7 +301,7 @@ OPTIONS: Seated or supported option: Perform upper-body gestures while seated, i
 NARRATION: Count-in: 5-6-7-8 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Unpartnered group floor plan, dancers occupying a central circle or facing the DJ booth in a crowded club setting.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 130 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -310,9 +314,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Coupe-Decale (Cote d'Ivoire). Meter 4/4. Tempo about 130 bpm. Rhythm pattern: Minimalist digital pulse driven by repetitive snare-drum accents, kick bass, and percussive African samples. Instruments: drum machine, synthesizer bass, sampled percussion, vocal microphone. Vocal style: Atalaku animation featuring spoken praise, shouting, Nouchi slang, pseudo-Lingala phrases, and onomatopoeia. Form: Loop-based electronic tracks featuring open percussive breakdowns for MC shouting and dance cues. Mood: hedonistic, energetic, celebratory, percussive, ostentatious. It should sound like this: A high-bpm electronic dance sound marked by continuous sub-bass, rapid snare hits, sampled West African percussion loops, and an energetic hype man (atalaku) shouting rhythmic slogans over the mix. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Coupe-Decale (Cote d'Ivoire). Meter 4/4. Rhythm pattern: Minimalist digital pulse driven by repetitive snare-drum accents, kick bass, and percussive African samples. Instruments: drum machine, synthesizer bass, sampled percussion, vocal microphone. Vocal style: Atalaku animation featuring spoken praise, shouting, Nouchi slang, pseudo-Lingala phrases, and onomatopoeia. Form: Loop-based electronic tracks featuring open percussive breakdowns for MC shouting and dance cues. Mood: hedonistic, energetic, celebratory, percussive, ostentatious. It should sound like this: A high-bpm electronic dance sound marked by continuous sub-bass, rapid snare hits, sampled West African percussion loops, and an energetic hype man (atalaku) shouting rhythmic slogans over the mix. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 91 bpm); lesson_full (chapters: dance it to the music, 240 s, 130 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Sagacité — Douk Saga; Hommage à Jonathan — DJ Arafat; Grippe Aviaire — DJ Lewis
 

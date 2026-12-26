@@ -2,7 +2,7 @@
  "slug": "dab",
  "name": "Dab",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T04:19:43Z",
  "researched_at": "2026-12-04T19:00:26Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -126,7 +126,7 @@
      "The dance is intrinsically linked to Atlanta trap and hip-hop music.",
      "Key tracks that popularized the move include 'Look at My Dab' by Migos and 'How Fast' by Skippa Da Flippa.",
      "Listen for the Synthesizer, Drum machine, 808 Bass.",
-     "The pulse is 4/4 at about 140 beats a minute.",
+     "The pulse is 4/4.",
      "The sound is defined by the Atlanta trap aesthetic: a slow, heavy tempo with aggressive bass and sharp, electronic percussion that creates a 'drop' perfect for punctuating with a gesture."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Listen later: Look at My Dab — Migos; How Fast — Skippa Da Flippa",
      "Waveform or rhythm-pattern graphic: Trap beat with heavy 808 kicks and rolling hi-hats."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -256,9 +259,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -338,7 +344,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -403,9 +409,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -481,7 +490,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -546,9 +555,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -625,7 +637,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -651,7 +663,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 140,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Trap beat with heavy 808 kicks and rolling hi-hats.",
   "instruments": [
@@ -672,7 +684,7 @@
    "Look at My Dab — Migos",
    "How Fast — Skippa Da Flippa"
   ],
-  "prompt": "Original instrumental composition in the musical world of Dab (United States). Meter 4/4. Tempo about 140 bpm. Rhythm pattern: Trap beat with heavy 808 kicks and rolling hi-hats.. Instruments: Synthesizer, Drum machine, 808 Bass. Vocal style: Rapped, often with rhythmic ad-libs.. Form: Verse-chorus with a distinct 'drop'.. Mood: triumphant, confident, energetic, playful. It should sound like this: The sound is defined by the Atlanta trap aesthetic: a slow, heavy tempo with aggressive bass and sharp, electronic percussion that creates a 'drop' perfect for punctuating with a gesture. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Dab (United States). Meter 4/4. Rhythm pattern: Trap beat with heavy 808 kicks and rolling hi-hats.. Instruments: Synthesizer, Drum machine, 808 Bass. Vocal style: Rapped, often with rhythmic ad-libs.. Form: Verse-chorus with a distinct 'drop'.. Mood: triumphant, confident, energetic, playful. It should sound like this: The sound is defined by the Atlanta trap aesthetic: a slow, heavy tempo with aggressive bass and sharp, electronic percussion that creates a 'drop' perfect for punctuating with a gesture. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -688,13 +700,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 98
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 140
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -841,6 +853,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the hero video's vision check",
   "licensed reference footage"
@@ -856,6 +869,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "fc98bf2d7416d63ae141011509fd4c96920b3b5382e3a9502c2febc887b17f7d",
+ "input_fingerprint": "f3a21edd4429be624323d79295dde22e9c836f7a4cdc21189108872ea537e0ba",
  "hero_checked": null
 }

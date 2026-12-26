@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music for contra dancing is played predominantly live, centered on the fiddle as the lead instrument.
 NARRATION: Bands include accompaniment instruments such as acoustic guitar, banjo, upright or electric bass, piano, mandolin, accordion, flute, and clarinet.
 NARRATION: Listen for the Fiddle, Acoustic guitar, Piano, Banjo.
-NARRATION: The pulse is 2/4, 4/4, or 6/8 at about 117 beats a minute.
+NARRATION: The pulse is 2/4, 4/4, or 6/8.
 NARRATION: A driving acoustic fiddle leads brisk reel or jig melodies over steady, percussive piano or guitar rhythm, structured in two repeating 16-beat strains (AABB) that clearly frame caller cues.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Driving regular 16-beat melodic strains structured AABB over 32 bars (64 counts total).
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Contra dances have no formal dress code.
@@ -113,8 +114,9 @@ NARRATION: Count: 1-2-3. The meter is 2/4, 4/4, or 6/8.
 NARRATION: Rhythm pattern: Driving regular 16-beat melodic strains structured AABB over 32 bars (64 counts total)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 81 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Smooth walking step placing ball of foot before heel in time with the music
@@ -156,7 +158,7 @@ OPTIONS: Seated or supported option: Perform walking figures by tapping feet on 
 NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 117 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -187,8 +189,9 @@ NARRATION: Count: 1-2-3. The meter is 2/4, 4/4, or 6/8.
 NARRATION: Rhythm pattern: Driving regular 16-beat melodic strains structured AABB over 32 bars (64 counts total)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 81 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Smooth walking step placing ball of foot before heel in time with the music
@@ -232,7 +235,7 @@ OPTIONS: Seated or supported option: Perform walking figures by tapping feet on 
 NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Two long facing lines (the set) traversing the length of the hall from stage to foot.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 117 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -263,8 +266,9 @@ NARRATION: Count: 1-2-3. The meter is 2/4, 4/4, or 6/8.
 NARRATION: Rhythm pattern: Driving regular 16-beat melodic strains structured AABB over 32 bars (64 counts total)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 81 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute figures with partner and neighbor couple over eight 8-beat phrases
@@ -305,7 +309,7 @@ OPTIONS: Seated or supported option: Perform walking figures by tapping feet on 
 NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Two long facing lines (the set) traversing the length of the hall from stage to foot.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 117 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -318,9 +322,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Contra Dance (United States). Meter 2/4, 4/4, or 6/8. Tempo about 117 bpm. Rhythm pattern: Driving regular 16-beat melodic strains structured AABB over 32 bars (64 counts total).. Instruments: Fiddle, Acoustic guitar, Piano, Banjo, Bass, Mandolin, Accordion, Flute. Vocal style: Spoken/chanted rhhythmic prompts and figures called over live instrumental music.. Form: AABB structure consisting of two 16-beat melodic parts repeated to form 64 beats.. Mood: lively, driving, rhythmic, uplifting, steady. It should sound like this: A driving acoustic fiddle leads brisk reel or jig melodies over steady, percussive piano or guitar rhythm, structured in two repeating 16-beat strains (AABB) that clearly frame caller cues. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Contra Dance (United States). Meter 2/4, 4/4, or 6/8. Rhythm pattern: Driving regular 16-beat melodic strains structured AABB over 32 bars (64 counts total).. Instruments: Fiddle, Acoustic guitar, Piano, Banjo, Bass, Mandolin, Accordion, Flute. Vocal style: Spoken/chanted rhhythmic prompts and figures called over live instrumental music.. Form: AABB structure consisting of two 16-beat melodic parts repeated to form 64 beats.. Mood: lively, driving, rhythmic, uplifting, steady. It should sound like this: A driving acoustic fiddle leads brisk reel or jig melodies over steady, percussive piano or guitar rhythm, structured in two repeating 16-beat strains (AABB) that clearly frame caller cues. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 81 bpm); lesson_full (chapters: dance it to the music, 240 s, 117 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.3 · 6/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -39,13 +39,13 @@ NEEDS: how_it_is_danced
 
 ### 5. Listen (70 s) · `music`
 NARRATION: Listen for the First violin (prím), Second violin / Viola (kontra), Double bass, Hurdy-gurdy (tekerőlant - historical).
-NARRATION: The pulse is 2/4 or 4/4 at about 70 beats a minute.
+NARRATION: The pulse is 2/4 or 4/4.
 NARRATION: Carpathian string band texture featuring a soaring lead violin, rhythmically accented viola chords on off-beats, and a grounding bowed double bass line that accelerates from a slow lament into an explosive, rapid-fire finale.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Csárdás for Violin and Piano — Vittorio Monti; Klänge der Heimat (Die Fledermaus) — Johann Strauss II
 ON SCREEN: Waveform or rhythm-pattern graphic: Basso continuo structure driven by double bass on strong downbeats, accented chordal fills on counter-beats by viola/kontra.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
-NEEDS: music_and_instruments
+NEEDS: music_and_instruments, tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 ON SCREEN: Image gallery: 1 licensed images with attribution
@@ -99,8 +99,9 @@ NARRATION: Count: the teacher does not use a formal counting scheme, instead r. 
 NARRATION: Rhythm pattern: Basso continuo structure driven by double bass on strong downbeats, accented chordal fills on counter-beats by viola/kontra..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 49 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right with right foot on beat 1
@@ -141,7 +142,7 @@ OPTIONS: Seated or supported option: Perform two side taps right and two side ta
 NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 70 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -171,8 +172,9 @@ NARRATION: Count: the teacher does not use a formal counting scheme, instead r. 
 NARRATION: Rhythm pattern: Basso continuo structure driven by double bass on strong downbeats, accented chordal fills on counter-beats by viola/kontra..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 49 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Repeat the sequence starting left: Step left, close right, step left, close right
@@ -211,7 +213,7 @@ OPTIONS: Seated or supported option: Perform two side taps right and two side ta
 NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples rotating on the spot, expanding into larger circular tracks, or executing dynamic partner separations.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 70 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -241,8 +243,9 @@ NARRATION: Count: the teacher does not use a formal counting scheme, instead r. 
 NARRATION: Rhythm pattern: Basso continuo structure driven by double bass on strong downbeats, accented chordal fills on counter-beats by viola/kontra..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 49 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Close left foot to right foot with tap or weight shift on beat 4
@@ -282,7 +285,7 @@ OPTIONS: Seated or supported option: Perform two side taps right and two side ta
 NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples rotating on the spot, expanding into larger circular tracks, or executing dynamic partner separations.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 70 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -294,9 +297,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Csardas (Hungary). Meter 2/4 or 4/4. Tempo about 70 bpm. Rhythm pattern: Basso continuo structure driven by double bass on strong downbeats, accented chordal fills on counter-beats by viola/kontra.. Instruments: First violin (prím), Second violin / Viola (kontra), Double bass, Hurdy-gurdy (tekerőlant - historical). Vocal style: Participatory folk singing by dancers during slow and fast transitions.. Form: Multi-sectional dynamic structure transitioning from slow (lassú) to fast (friss), with regional tempo variations (ritka, sűrű, szökős).. Mood: dramatic, passionate, spirited, accelerating, joyous. It should sound like this: Carpathian string band texture featuring a soaring lead violin, rhythmically accented viola chords on off-beats, and a grounding bowed double bass line that accelerates from a slow lament into an explosive, rapid-fire finale. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Csardas (Hungary). Meter 2/4 or 4/4. Rhythm pattern: Basso continuo structure driven by double bass on strong downbeats, accented chordal fills on counter-beats by viola/kontra.. Instruments: First violin (prím), Second violin / Viola (kontra), Double bass, Hurdy-gurdy (tekerőlant - historical). Vocal style: Participatory folk singing by dancers during slow and fast transitions.. Form: Multi-sectional dynamic structure transitioning from slow (lassú) to fast (friss), with regional tempo variations (ritka, sűrű, szökős).. Mood: dramatic, passionate, spirited, accelerating, joyous. It should sound like this: Carpathian string band texture featuring a soaring lead violin, rhythmically accented viola chords on off-beats, and a grounding bowed double bass line that accelerates from a slow lament into an explosive, rapid-fire finale. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 49 bpm); lesson_full (chapters: dance it to the music, 240 s, 70 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Csárdás for Violin and Piano — Vittorio Monti; Klänge der Heimat (Die Fledermaus) — Johann Strauss II
 

@@ -2,7 +2,7 @@
  "slug": "chobi",
  "name": "Chobi",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T04:19:43Z",
  "researched_at": "2026-12-15T04:30:48Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -127,7 +127,7 @@
      "The music is driven by the mizmar, a conical double-reed instrument (shawm) that produces a sharp, nasal sound.",
      "It is accompanied by the tabl baladi (a large double-sided bass drum) and the khishba (a small, wasp-like hand drum).",
      "Listen for the Mizmar (conical shawm), Tabl Baladi (bass drum), Khishba (hand drum), Oud.",
-     "The pulse is 4/4 at about 110 beats a minute.",
+     "The pulse is 4/4.",
      "A high-decibel outdoor sound dominated by the nasal, continuous melody of the mizmar and the sharp, 'wasp-like' rattle of the khishba drum over a deep bass pulse."
     ],
     "on_screen": [
@@ -135,7 +135,10 @@
      "Listen later: Choubi Choubi! Folk and Pop Sounds from Iraq — Various (Sublime Frequencies)",
      "Waveform or rhythm-pattern graphic: Heavy downbeats on the tabl with rapid, crisp fills from the khishba"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -261,9 +264,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -342,7 +348,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -407,9 +413,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -486,7 +495,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -551,9 +560,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -631,7 +643,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -657,7 +669,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Heavy downbeats on the tabl with rapid, crisp fills from the khishba",
   "instruments": [
@@ -680,7 +692,7 @@
   "listen_before_composing": [
    "Choubi Choubi! Folk and Pop Sounds from Iraq — Various (Sublime Frequencies)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Chobi (Iraq). Meter 4/4. Tempo about 110 bpm. Rhythm pattern: Heavy downbeats on the tabl with rapid, crisp fills from the khishba. Instruments: Mizmar (conical shawm), Tabl Baladi (bass drum), Khishba (hand drum), Oud, Keyboard. Vocal style: Often accompanied by rhythmic chanting or celebratory singing. Form: Strophic and repetitive to allow for long periods of dancing. Mood: energetic, piercing, celebratory, tribal, driving. It should sound like this: A high-decibel outdoor sound dominated by the nasal, continuous melody of the mizmar and the sharp, 'wasp-like' rattle of the khishba drum over a deep bass pulse. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Chobi (Iraq). Meter 4/4. Rhythm pattern: Heavy downbeats on the tabl with rapid, crisp fills from the khishba. Instruments: Mizmar (conical shawm), Tabl Baladi (bass drum), Khishba (hand drum), Oud, Keyboard. Vocal style: Often accompanied by rhythmic chanting or celebratory singing. Form: Strophic and repetitive to allow for long periods of dancing. Mood: energetic, piercing, celebratory, tribal, driving. It should sound like this: A high-decibel outdoor sound dominated by the nasal, continuous melody of the mizmar and the sharp, 'wasp-like' rattle of the khishba drum over a deep bass pulse. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -696,13 +708,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -772,6 +784,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -786,6 +799,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c6015ce4d20b382aaecc9ccf4e3a82dfe30ec50db253a173ccb933e23b56626a",
+ "input_fingerprint": "f0f32afae06026302460979cd814c9b468febd8b618591716d75b1c6056e1f19",
  "hero_checked": "pass"
 }

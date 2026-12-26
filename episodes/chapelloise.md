@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.65 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The dance is typically performed to lively 16-bar jigs in 6/8 time or marches in 4/4 time.
 NARRATION: In Denmark, the Swedish tune 'Gärdeby Gånglåt' by Hjort Anders Olsson is standard.
 NARRATION: Listen for the Accordion, Fiddle, Bagpipes, Hurdy-gurdy.
-NARRATION: The pulse is 6/8 or 4/4 at about 110 beats a minute.
+NARRATION: The pulse is 6/8 or 4/4.
 NARRATION: The music is characterized by driving, upbeat folk melodies, often played on accordion or fiddle, with a clear 8-measure or 16-measure structure to match the choreography.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: 't Smidje — Laïs; Gärdeby Gånglåt — Hjort Anders Olsson; Douce Victime — Laïs (2004)
 ON SCREEN: Waveform or rhythm-pattern graphic: Dotted rhythms typical of jigs or steady march beats
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: There is no specific traditional costume; it is danced in contemporary casual clothing at Balfolk events, festoù-noz, and social gatherings.
@@ -111,8 +112,9 @@ NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse 
 NARRATION: Rhythm pattern: Dotted rhythms typical of jigs or steady march beats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Walk 4 steps forward (CCW)
@@ -152,7 +154,7 @@ OPTIONS: Seated or supported option: Perform the forward and backward arm moveme
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -183,8 +185,9 @@ NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse 
 NARRATION: Rhythm pattern: Dotted rhythms typical of jigs or steady march beats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Spring together and apart
@@ -226,7 +229,7 @@ OPTIONS: Seated or supported option: Perform the forward and backward arm moveme
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Progressive double circle; leaders on the inside, followers on the outside.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -257,8 +260,9 @@ NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse 
 NARRATION: Rhythm pattern: Dotted rhythms typical of jigs or steady march beats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Spring together and apart
@@ -298,7 +302,7 @@ OPTIONS: Seated or supported option: Perform the forward and backward arm moveme
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Progressive double circle; leaders on the inside, followers on the outside.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -311,9 +315,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Chapelloise (France). Meter 6/8 or 4/4. Tempo about 110 bpm. Rhythm pattern: Dotted rhythms typical of jigs or steady march beats. Instruments: Accordion, Fiddle, Bagpipes, Hurdy-gurdy. Vocal style: Instrumental focus; occasionally accompanied by folk singing. Form: AABB (16 bars total). Mood: lively, social, energetic, rhythmic. It should sound like this: The music is characterized by driving, upbeat folk melodies, often played on accordion or fiddle, with a clear 8-measure or 16-measure structure to match the choreography. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Chapelloise (France). Meter 6/8 or 4/4. Rhythm pattern: Dotted rhythms typical of jigs or steady march beats. Instruments: Accordion, Fiddle, Bagpipes, Hurdy-gurdy. Vocal style: Instrumental focus; occasionally accompanied by folk singing. Form: AABB (16 bars total). Mood: lively, social, energetic, rhythmic. It should sound like this: The music is characterized by driving, upbeat folk melodies, often played on accordion or fiddle, with a clear 8-measure or 16-measure structure to match the choreography. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 77 bpm); lesson_full (chapters: dance it to the music, 240 s, 110 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): 't Smidje — Laïs; Gärdeby Gånglåt — Hjort Anders Olsson; Douce Victime — Laïs (2004)
 

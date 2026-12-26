@@ -1,6 +1,6 @@
 {
  "contract": "da_manifest_v1",
- "generated_at": "2026-12-26T03:48:22Z",
+ "generated_at": "2026-12-26T04:19:45Z",
  "library": "Dance Atlas",
  "what_this_is": "The whole Dance Atlas library, readable by a website or by any agent. Start here, read the rules, then index.json, then one file per dance.",
  "what_it_is_for": {
@@ -80,7 +80,7 @@
    "file": "manifest.json",
    "contract": "da_manifest_v1",
    "holds": "where to start: every file, its contract and the standing rules",
-   "bytes": 26458
+   "bytes": 26459
   },
   {
    "file": "index.json",
@@ -140,7 +140,7 @@
    "file": "experience.json",
    "contract": "da_experience_v1",
    "holds": "the scene the library exists for, line by line, and how many ready dances hold the data each line needs; the holes, counted",
-   "bytes": 100745
+   "bytes": 100724
   },
   {
    "file": "moves.json",
@@ -158,7 +158,7 @@
    "file": "dossier.json",
    "contract": "da_dossier_v1",
    "holds": "the dossier, counted: for every published dance, which kinds of source say something about each of thirteen subjects (words, a lesson, a film, a measure, a catalogue of music), and on which subjects anything in the machine compares them; a subject two kinds speak of is not a subject they agree on; a film whose reader had been told what the profile says is written down and is no second kind",
-   "bytes": 1279444
+   "bytes": 1278646
   },
   {
    "file": "places.json",
@@ -194,7 +194,7 @@
    "file": "checklist.json",
    "contract": "da_checklist_v1",
    "holds": "the checklist: every element BDF and Dance Atlas depend on, as one tree of lines with their state; the product as the owner defined it and what each of its four parts rests on; the conditions of the launch gate; the ties between lines (those that hold with what made them hold, those that do not fit, the open ones); the questions nobody has answered; the forecasts; what exists and has no line; an AI asked for a status reads this first, all of it",
-   "bytes": 863404
+   "bytes": 870565
   },
   {
    "file": "watch.json",
@@ -206,7 +206,7 @@
    "file": "returns.json",
    "contract": "da_returns_v1",
    "holds": "what each automation gave back for what it spent, by rule from the machine's own records every night: one sentence a stage and a mark on the stages that ran without error and gave little (the writer's new candidates that were not dances, lessons found and not watched, dances asked for a film with the same search, recordings gathered and read by nothing); the mark says where to look and is not a measure of quality",
-   "bytes": 17612
+   "bytes": 17841
   },
   {
    "file": "fit.json",
@@ -218,7 +218,7 @@
    "file": "choices.json",
    "contract": "da_choices_v1",
    "holds": "the choices a mentor can put before a person in order to learn what fits them (the owner, 16 December 2026: 'a very short demonstration and a very short question'): eleven axes (the part of the world with its places, the family of dances, and each group of needs: who is dancing, with whom, how much room, what the body does, how far along, what for, what mood, what kind, where care comes first); for each choice the dances on the starting line that answer it, counted, and up to three written out with what can be shown today: a moment of a teacher's lesson to the second, the name of a recording, whether three pictures may be shown. It decides nothing: not_known says what is not known (which choice is shown first, how a reaction is read, whether a moment shows the thing chosen) and which subjects of study each waits for",
-   "bytes": 216412
+   "bytes": 216413
   },
   {
    "file": "craft.json",
@@ -230,7 +230,7 @@
    "file": "near.json",
    "contract": "da_near_v1",
    "holds": "for every researched dance: the dances near it with the reasons, a first measure of how easy it is to begin, and what the library still lacks",
-   "bytes": 2695004
+   "bytes": 2692312
   },
   {
    "file": "retired.json",
@@ -241,7 +241,7 @@
    "file": "episodes.json",
    "contract": "dw_episodes_v1",
    "holds": "draft scripts per dance (a presentation asset, not proof of readiness)",
-   "bytes": 414000
+   "bytes": 414011
   },
   {
    "file": "dances.app.json",
@@ -253,14 +253,14 @@
    "file": "profiles_v2.json",
    "contract": "dw_profiles_v2",
    "holds": "the older single file of deep profiles; the same content is in d/<slug>.json",
-   "bytes": 18096970
+   "bytes": 18097170
   }
  ],
  "dance_file": {
   "pattern": "d/{slug}.json",
   "contract": "da_dance_v1",
   "count": 1890,
-  "bytes": 38355869,
+  "bytes": 38356062,
   "sections": {
    "card": "identity and the short story: names, places, era, family, hero video, pictures, sources",
    "profile": "the deep profile of a published dance: story sections, music, movement, connections, footage, checked claims",
@@ -299,7 +299,7 @@
   ]
  },
  "whole_library": {
-  "bytes_behind_this_door": 81443396,
+  "bytes_behind_this_door": 81447681,
   "copy": "A dated copy of the whole repository is published every month: https://github.com/DANCEATLAS/crawler/releases",
   "note": "Small enough to keep on a phone or to load into an agent that works without a connection."
  },

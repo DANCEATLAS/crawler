@@ -2,7 +2,7 @@
  "slug": "csardas",
  "name": "Csardas",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T04:19:43Z",
  "researched_at": "2026-12-22T17:11:08Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -123,7 +123,7 @@
     "duration_s": 70,
     "narration": [
      "Listen for the First violin (prím), Second violin / Viola (kontra), Double bass, Hurdy-gurdy (tekerőlant - historical).",
-     "The pulse is 2/4 or 4/4 at about 70 beats a minute.",
+     "The pulse is 2/4 or 4/4.",
      "Carpathian string band texture featuring a soaring lead violin, rhythmically accented viola chords on off-beats, and a grounding bowed double bass line that accelerates from a slow lament into an explosive, rapid-fire finale."
     ],
     "on_screen": [
@@ -133,7 +133,8 @@
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
     "needs": [
-     "music_and_instruments"
+     "music_and_instruments",
+     "tempo"
     ]
    },
    {
@@ -257,9 +258,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 49 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -340,7 +344,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 70 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -404,9 +408,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 49 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -485,7 +492,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 70 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -549,9 +556,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 49 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -631,7 +641,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 70 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -656,7 +666,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 70,
+  "tempo_bpm": null,
   "meter": "2/4 or 4/4",
   "rhythm_pattern": "Basso continuo structure driven by double bass on strong downbeats, accented chordal fills on counter-beats by viola/kontra.",
   "instruments": [
@@ -679,7 +689,7 @@
    "Csárdás for Violin and Piano — Vittorio Monti",
    "Klänge der Heimat (Die Fledermaus) — Johann Strauss II"
   ],
-  "prompt": "Original instrumental composition in the musical world of Csardas (Hungary). Meter 2/4 or 4/4. Tempo about 70 bpm. Rhythm pattern: Basso continuo structure driven by double bass on strong downbeats, accented chordal fills on counter-beats by viola/kontra.. Instruments: First violin (prím), Second violin / Viola (kontra), Double bass, Hurdy-gurdy (tekerőlant - historical). Vocal style: Participatory folk singing by dancers during slow and fast transitions.. Form: Multi-sectional dynamic structure transitioning from slow (lassú) to fast (friss), with regional tempo variations (ritka, sűrű, szökős).. Mood: dramatic, passionate, spirited, accelerating, joyous. It should sound like this: Carpathian string band texture featuring a soaring lead violin, rhythmically accented viola chords on off-beats, and a grounding bowed double bass line that accelerates from a slow lament into an explosive, rapid-fire finale. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Csardas (Hungary). Meter 2/4 or 4/4. Rhythm pattern: Basso continuo structure driven by double bass on strong downbeats, accented chordal fills on counter-beats by viola/kontra.. Instruments: First violin (prím), Second violin / Viola (kontra), Double bass, Hurdy-gurdy (tekerőlant - historical). Vocal style: Participatory folk singing by dancers during slow and fast transitions.. Form: Multi-sectional dynamic structure transitioning from slow (lassú) to fast (friss), with regional tempo variations (ritka, sűrű, szökős).. Mood: dramatic, passionate, spirited, accelerating, joyous. It should sound like this: Carpathian string band texture featuring a soaring lead violin, rhythmically accented viola chords on off-beats, and a grounding bowed double bass line that accelerates from a slow lament into an explosive, rapid-fire finale. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -695,13 +705,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 49
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 70
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -803,6 +813,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
@@ -827,6 +838,6 @@
  "claims_verified": 6,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "f2656b2247e1a6f7bdee7f4c5bd667ccabdcedd5599061bc70fc21fdf40a852b",
+ "input_fingerprint": "9389f05d124b7e0be3da387accddf9c2c2792436cccd5347c06d337f615fc969",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "carimbo-brazil",
  "name": "Carimbó",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:16Z",
+ "built_at": "2026-12-26T04:19:43Z",
  "researched_at": "2026-12-20T16:41:56Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -127,7 +127,7 @@
      "The central instrument is the curimbó drum, a hollowed tree trunk (siriubeira, ipê, or ingazeiro) approximately 1m tall, covered with animal hide (bull, deer, or capybara).",
      "The traditional 'Pau e Corda' style uses the drum, banjo, and maracas.",
      "Listen for the Curimbó drum, Banjo, Maracas, Flute.",
-     "The pulse is 2/4 at about 120 beats a minute.",
+     "The pulse is 2/4.",
      "A driving, earthy percussion base from the hollow-log drum, topped with the bright, percussive strumming of a banjo and the constant shimmer of maracas."
     ],
     "on_screen": [
@@ -135,7 +135,10 @@
      "Listen later: Carimbó e Sirimbó no Balanço do Pinduca — Pinduca",
      "Waveform or rhythm-pattern graphic: Syncopated African-influenced batuque with constant maraca pulse"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -262,9 +265,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -344,7 +350,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -409,9 +415,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -490,7 +499,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -555,9 +564,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -637,7 +649,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -663,7 +675,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "2/4",
   "rhythm_pattern": "Syncopated African-influenced batuque with constant maraca pulse",
   "instruments": [
@@ -686,7 +698,7 @@
   "listen_before_composing": [
    "Carimbó e Sirimbó no Balanço do Pinduca — Pinduca"
   ],
-  "prompt": "Original instrumental composition in the musical world of Carimbó (Brazil). Meter 2/4. Tempo about 120 bpm. Rhythm pattern: Syncopated African-influenced batuque with constant maraca pulse. Instruments: Curimbó drum, Banjo, Maracas, Flute, Saxophone (modern), Electric guitar (modern). Vocal style: Call and response or melodic storytelling about rural life. Form: Strophic with repetitive rhythmic hooks. Mood: sensual, energetic, festive, rhythmic. It should sound like this: A driving, earthy percussion base from the hollow-log drum, topped with the bright, percussive strumming of a banjo and the constant shimmer of maracas. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Carimbó (Brazil). Meter 2/4. Rhythm pattern: Syncopated African-influenced batuque with constant maraca pulse. Instruments: Curimbó drum, Banjo, Maracas, Flute, Saxophone (modern), Electric guitar (modern). Vocal style: Call and response or melodic storytelling about rural life. Form: Strophic with repetitive rhythmic hooks. Mood: sensual, energetic, festive, rhythmic. It should sound like this: A driving, earthy percussion base from the hollow-log drum, topped with the bright, percussive strumming of a banjo and the constant shimmer of maracas. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -702,13 +714,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -778,6 +790,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -792,6 +805,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "aba3c5907e02d91dee03fe3b63f3e1beb3e7d23cd536a82bba6510e1e77f337d",
+ "input_fingerprint": "9231e6670603d9a003dc44e19d5ef9113b6fd1cbd76d3259efdf416a9d7bf25c",
  "hero_checked": "pass"
 }

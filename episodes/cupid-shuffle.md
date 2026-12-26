@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -43,12 +43,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The music is a mid-tempo R&B track.
 NARRATION: The song itself contains the choreography instructions in the lyrics, serving as a guide for the dancers.
 NARRATION: Listen for the Synthesizer, Electronic drums, Vocals.
-NARRATION: The pulse is 4/4 at about 120 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A mid-tempo R&B track characterized by a prominent electronic beat and the artist's voice giving direct instructions for the dance steps.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Cupid Shuffle — Cupid; Time for a Change — Cupid (2007)
 ON SCREEN: Waveform or rhythm-pattern graphic: Steady four-on-the-floor R&B beat
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: There is no specific costume; it is performed in whatever attire is appropriate for the social event, from casual wear to wedding attire.
@@ -106,8 +107,9 @@ NARRATION: Count: 1-2-3-4 / 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Steady four-on-the-floor R&B beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step to the right four times
@@ -147,7 +149,7 @@ OPTIONS: Seated or supported option: Perform side-taps with feet while seated; u
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -178,8 +180,9 @@ NARRATION: Count: 1-2-3-4 / 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Steady four-on-the-floor R&B beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step to the right four times
@@ -222,7 +225,7 @@ OPTIONS: Seated or supported option: Perform side-taps with feet while seated; u
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers stand in rows, moving laterally and then rotating to face a new wall
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -253,8 +256,9 @@ NARRATION: Count: 1-2-3-4 / 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Steady four-on-the-floor R&B beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Alternate heel touches in place four times
@@ -294,7 +298,7 @@ OPTIONS: Seated or supported option: Perform side-taps with feet while seated; u
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers stand in rows, moving laterally and then rotating to face a new wall
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -307,9 +311,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Cupid Shuffle (United States). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Steady four-on-the-floor R&B beat. Instruments: Synthesizer, Electronic drums, Vocals. Vocal style: Melodic R&B with instructional 'calling'. Form: Verse-chorus with instructional bridge. Mood: Celebratory, Upbeat, Social, Instructional. It should sound like this: A mid-tempo R&B track characterized by a prominent electronic beat and the artist's voice giving direct instructions for the dance steps. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Cupid Shuffle (United States). Meter 4/4. Rhythm pattern: Steady four-on-the-floor R&B beat. Instruments: Synthesizer, Electronic drums, Vocals. Vocal style: Melodic R&B with instructional 'calling'. Form: Verse-chorus with instructional bridge. Mood: Celebratory, Upbeat, Social, Instructional. It should sound like this: A mid-tempo R&B track characterized by a prominent electronic beat and the artist's voice giving direct instructions for the dance steps. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Cupid Shuffle — Cupid; Time for a Change — Cupid (2007)
 

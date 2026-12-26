@@ -1,6 +1,8 @@
 # Cotton-Eyed Joe — episode pack
 
-*Status: complete · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+
+**Gaps** (handed to the research queue): tempo (bpm)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -43,12 +45,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Musically, Cotton-Eyed Joe serves as a standard for instrumental banjo and bluegrass fiddle.
 NARRATION: It has been recorded in over 134 versions since 1950 across genres ranging from old-time country, square dance hoedowns, and bluegrass to modern Eurodance adaptations featuring electronic arrangements blended with traditional banjos and fiddles.
 NARRATION: Listen for the Fiddle, Banjo, Guitar, Bass.
-NARRATION: The pulse is 2/4 or 4/4 at about 137 beats a minute.
+NARRATION: The pulse is 2/4 or 4/4.
 NARRATION: A rapid, driving bluegrass beat led by virtuoso fiddle melodies, backed by energetic banjo picking and a sharp backbeat acoustic rhythm section.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Cotton-Eyed Joe (1941) — Adolph Hofner and his San Antonians; Cotton-Eyed Joe (1967) — Al Dean and The All Stars; Cotton Eye Joe (1994) — Rednex
 ON SCREEN: Waveform or rhythm-pattern graphic: Driving, fast double-time hoedown reel or polka beat
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Historically performed on Southern plantation grounds, community square dance halls, and Texas honky-tonks, the dance is strongly associated with Western wear, country-western dance halls, and social group gatherings.
@@ -105,8 +108,9 @@ NARRATION: Count: 5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Driving, fast double-time hoedown reel or polka beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 95 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Heel tap forward
@@ -146,7 +150,7 @@ OPTIONS: Seated or supported option: Perform seated heel taps forward and toe ta
 NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 137 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -177,8 +181,9 @@ NARRATION: Count: 5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Driving, fast double-time hoedown reel or polka beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 95 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Heel tap forward
@@ -220,7 +225,7 @@ OPTIONS: Seated or supported option: Perform seated heel taps forward and toe ta
 NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Concentric counter-rotating circles or structured line dance grid moving counter-clockwise around the room
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 137 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -251,8 +256,9 @@ NARRATION: Count: 5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Driving, fast double-time hoedown reel or polka beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 95 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Triple step polka glide
@@ -292,7 +298,7 @@ OPTIONS: Seated or supported option: Perform seated heel taps forward and toe ta
 NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Concentric counter-rotating circles or structured line dance grid moving counter-clockwise around the room
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 137 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -305,9 +311,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Cotton-Eyed Joe (United States). Meter 2/4 or 4/4. Tempo about 137 bpm. Rhythm pattern: Driving, fast double-time hoedown reel or polka beat. Instruments: Fiddle, Banjo, Guitar, Bass, Drums. Vocal style: High-energy country folk singing, call-and-response, or instrumental fiddle breakdown. Form: AABB verse-chorus hoedown structure. Mood: Exuberant, Uptempo, Festive, Driving. It should sound like this: A rapid, driving bluegrass beat led by virtuoso fiddle melodies, backed by energetic banjo picking and a sharp backbeat acoustic rhythm section. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Cotton-Eyed Joe (United States). Meter 2/4 or 4/4. Rhythm pattern: Driving, fast double-time hoedown reel or polka beat. Instruments: Fiddle, Banjo, Guitar, Bass, Drums. Vocal style: High-energy country folk singing, call-and-response, or instrumental fiddle breakdown. Form: AABB verse-chorus hoedown structure. Mood: Exuberant, Uptempo, Festive, Driving. It should sound like this: A rapid, driving bluegrass beat led by virtuoso fiddle melodies, backed by energetic banjo picking and a sharp backbeat acoustic rhythm section. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 95 bpm); lesson_full (chapters: dance it to the music, 240 s, 137 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Cotton-Eyed Joe (1941) — Adolph Hofner and his San Antonians; Cotton-Eyed Joe (1967) — Al Dean and The All Stars; Cotton Eye Joe (1994) — Rednex; Sex & Violins — Rednex (1994)
 

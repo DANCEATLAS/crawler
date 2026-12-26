@@ -2,7 +2,7 @@
  "slug": "contra-dance",
  "name": "Contra Dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T04:19:43Z",
  "researched_at": "2026-12-23T17:09:00Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -126,7 +126,7 @@
      "Music for contra dancing is played predominantly live, centered on the fiddle as the lead instrument.",
      "Bands include accompaniment instruments such as acoustic guitar, banjo, upright or electric bass, piano, mandolin, accordion, flute, and clarinet.",
      "Listen for the Fiddle, Acoustic guitar, Piano, Banjo.",
-     "The pulse is 2/4, 4/4, or 6/8 at about 117 beats a minute.",
+     "The pulse is 2/4, 4/4, or 6/8.",
      "A driving acoustic fiddle leads brisk reel or jig melodies over steady, percussive piano or guitar rhythm, structured in two repeating 16-beat strains (AABB) that clearly frame caller cues."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Driving regular 16-beat melodic strains structured AABB over 32 bars (64 counts total)."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -261,9 +264,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 81 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -345,7 +351,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 117 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -410,9 +416,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 81 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -496,7 +505,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 117 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -561,9 +570,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 81 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -644,7 +656,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 117 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -670,7 +682,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 117,
+  "tempo_bpm": null,
   "meter": "2/4, 4/4, or 6/8",
   "rhythm_pattern": "Driving regular 16-beat melodic strains structured AABB over 32 bars (64 counts total).",
   "instruments": [
@@ -694,7 +706,7 @@
   ],
   "sound_description": "A driving acoustic fiddle leads brisk reel or jig melodies over steady, percussive piano or guitar rhythm, structured in two repeating 16-beat strains (AABB) that clearly frame caller cues.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Contra Dance (United States). Meter 2/4, 4/4, or 6/8. Tempo about 117 bpm. Rhythm pattern: Driving regular 16-beat melodic strains structured AABB over 32 bars (64 counts total).. Instruments: Fiddle, Acoustic guitar, Piano, Banjo, Bass, Mandolin, Accordion, Flute. Vocal style: Spoken/chanted rhhythmic prompts and figures called over live instrumental music.. Form: AABB structure consisting of two 16-beat melodic parts repeated to form 64 beats.. Mood: lively, driving, rhythmic, uplifting, steady. It should sound like this: A driving acoustic fiddle leads brisk reel or jig melodies over steady, percussive piano or guitar rhythm, structured in two repeating 16-beat strains (AABB) that clearly frame caller cues. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Contra Dance (United States). Meter 2/4, 4/4, or 6/8. Rhythm pattern: Driving regular 16-beat melodic strains structured AABB over 32 bars (64 counts total).. Instruments: Fiddle, Acoustic guitar, Piano, Banjo, Bass, Mandolin, Accordion, Flute. Vocal style: Spoken/chanted rhhythmic prompts and figures called over live instrumental music.. Form: AABB structure consisting of two 16-beat melodic parts repeated to form 64 beats.. Mood: lively, driving, rhythmic, uplifting, steady. It should sound like this: A driving acoustic fiddle leads brisk reel or jig melodies over steady, percussive piano or guitar rhythm, structured in two repeating 16-beat strains (AABB) that clearly frame caller cues. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -710,13 +722,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 81
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 117
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -928,6 +940,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)"
  ],
@@ -943,6 +956,6 @@
  "claims_verified": 9,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "2dc9c80ff05a4afaafa2c255497b01413ec55d1e153d2e53b579730b5609f3e6",
+ "input_fingerprint": "83cb47a0805f0bca0d6cf5eae907f9520213dad23244abdca85cb579ababb119",
  "hero_checked": "pass"
 }

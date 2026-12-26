@@ -2,7 +2,7 @@
  "slug": "corridinho",
  "name": "Corridinho",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T04:19:43Z",
  "researched_at": "2026-12-25T17:17:15Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -125,7 +125,7 @@
      "The oldest recorded accompaniment for the corridinho consisted of small flutes or fifes (pífaro) and harmonicas (harmónica).",
      "The accordion was later introduced and became the dominant instrument.",
      "Listen for the Accordion, Pífaro (fife), Harmonica.",
-     "The pulse is 2/4 at about 140 beats a minute.",
+     "The pulse is 2/4.",
      "Bright accordion melodies driving a continuous, fast-paced duple rhythm punctuated by sudden rhythmic intensifications that prompt dynamic foot-stamping."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Driving duple pulse with sudden energetic accents and rhythmic repiques."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -260,9 +263,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -340,7 +346,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -405,9 +411,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -487,7 +496,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -551,9 +560,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -631,7 +643,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -656,7 +668,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 140,
+  "tempo_bpm": null,
   "meter": "2/4",
   "rhythm_pattern": "Driving duple pulse with sudden energetic accents and rhythmic repiques.",
   "instruments": [
@@ -674,7 +686,7 @@
   ],
   "sound_description": "Bright accordion melodies driving a continuous, fast-paced duple rhythm punctuated by sudden rhythmic intensifications that prompt dynamic foot-stamping.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Corridinho (Portugal). Meter 2/4. Tempo about 140 bpm. Rhythm pattern: Driving duple pulse with sudden energetic accents and rhythmic repiques.. Instruments: Accordion, Pífaro (fife), Harmonica. Vocal style: Plain sound and loud talking interspersed with instrumental melodies.. Form: Sectional structure shifting between running themes, intensified stamping beats, and fast spinning sections.. Mood: Lively, Energetic, Festive, Rhythmic. It should sound like this: Bright accordion melodies driving a continuous, fast-paced duple rhythm punctuated by sudden rhythmic intensifications that prompt dynamic foot-stamping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Corridinho (Portugal). Meter 2/4. Rhythm pattern: Driving duple pulse with sudden energetic accents and rhythmic repiques.. Instruments: Accordion, Pífaro (fife), Harmonica. Vocal style: Plain sound and loud talking interspersed with instrumental melodies.. Form: Sectional structure shifting between running themes, intensified stamping beats, and fast spinning sections.. Mood: Lively, Energetic, Festive, Rhythmic. It should sound like this: Bright accordion melodies driving a continuous, fast-paced duple rhythm punctuated by sudden rhythmic intensifications that prompt dynamic foot-stamping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -690,13 +702,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 98
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 140
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -754,6 +766,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
@@ -769,6 +782,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "1f2dd6f839a072a89a41dbfe5613329c2fc2ccc53d728069365309ddf7127c0a",
+ "input_fingerprint": "3dc6d755d116f9521f5213ef2220f8b1dc957f9d2134832faa06fec609bdd482",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "coupe-decale",
  "name": "Coupe-Decale",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T04:19:43Z",
  "researched_at": "2026-12-15T04:27:23Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -126,7 +126,7 @@
      "The musical backdrop combines deep electronic sub-bass, minimalist drum-machine arrangements, and sampled African percussion loops derived from zouglou, youssoumba, and ndombolo.",
      "Central to the sound is the atalaku—a hype vocalist who chants repetitive phrases, creative slang in Nouchi or pseudo-Lingala, and live praises over the rhythm.",
      "Listen for the drum machine, synthesizer bass, sampled percussion, vocal microphone.",
-     "The pulse is 4/4 at about 130 beats a minute.",
+     "The pulse is 4/4.",
      "A high-bpm electronic dance sound marked by continuous sub-bass, rapid snare hits, sampled West African percussion loops, and an energetic hype man (atalaku) shouting rhythmic slogans over the mix."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Listen later: Sagacité — Douk Saga; Hommage à Jonathan — DJ Arafat; Grippe Aviaire — DJ Lewis",
      "Waveform or rhythm-pattern graphic: Minimalist digital pulse driven by repetitive snare-drum accents, kick bass, and percussive African samples"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -258,9 +261,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 91 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -341,7 +347,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 130 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -406,9 +412,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 91 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -488,7 +497,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 130 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -553,9 +562,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 91 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -636,7 +648,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 130 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -662,7 +674,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 130,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Minimalist digital pulse driven by repetitive snare-drum accents, kick bass, and percussive African samples",
   "instruments": [
@@ -686,7 +698,7 @@
    "Hommage à Jonathan — DJ Arafat",
    "Grippe Aviaire — DJ Lewis"
   ],
-  "prompt": "Original instrumental composition in the musical world of Coupe-Decale (Cote d'Ivoire). Meter 4/4. Tempo about 130 bpm. Rhythm pattern: Minimalist digital pulse driven by repetitive snare-drum accents, kick bass, and percussive African samples. Instruments: drum machine, synthesizer bass, sampled percussion, vocal microphone. Vocal style: Atalaku animation featuring spoken praise, shouting, Nouchi slang, pseudo-Lingala phrases, and onomatopoeia. Form: Loop-based electronic tracks featuring open percussive breakdowns for MC shouting and dance cues. Mood: hedonistic, energetic, celebratory, percussive, ostentatious. It should sound like this: A high-bpm electronic dance sound marked by continuous sub-bass, rapid snare hits, sampled West African percussion loops, and an energetic hype man (atalaku) shouting rhythmic slogans over the mix. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Coupe-Decale (Cote d'Ivoire). Meter 4/4. Rhythm pattern: Minimalist digital pulse driven by repetitive snare-drum accents, kick bass, and percussive African samples. Instruments: drum machine, synthesizer bass, sampled percussion, vocal microphone. Vocal style: Atalaku animation featuring spoken praise, shouting, Nouchi slang, pseudo-Lingala phrases, and onomatopoeia. Form: Loop-based electronic tracks featuring open percussive breakdowns for MC shouting and dance cues. Mood: hedonistic, energetic, celebratory, percussive, ostentatious. It should sound like this: A high-bpm electronic dance sound marked by continuous sub-bass, rapid snare hits, sampled West African percussion loops, and an energetic hype man (atalaku) shouting rhythmic slogans over the mix. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -702,13 +714,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 91
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 130
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -845,6 +857,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
@@ -860,6 +873,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "ba34d957318ccfa7d5760902ed1ed9abfbab9a8c3b8a84e3c743f9eee7def22b",
+ "input_fingerprint": "fa8b8f2d1eb267e0541f2a5f31ec481c1c0fe64527706370f034624d94a9256c",
  "hero_checked": "pass"
 }

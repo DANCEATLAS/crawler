@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; lineage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; lineage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The oldest recorded accompaniment for the corridinho consisted of small flutes or fifes (pífaro) and harmonicas (harmónica).
 NARRATION: The accordion was later introduced and became the dominant instrument.
 NARRATION: Listen for the Accordion, Pífaro (fife), Harmonica.
-NARRATION: The pulse is 2/4 at about 140 beats a minute.
+NARRATION: The pulse is 2/4.
 NARRATION: Bright accordion melodies driving a continuous, fast-paced duple rhythm punctuated by sudden rhythmic intensifications that prompt dynamic foot-stamping.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Driving duple pulse with sudden energetic accents and rhythmic repiques.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Historically performed outdoors in open-air settings, the corridinho is strongly linked to Algarvian community life.
@@ -111,8 +112,9 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Driving duple pulse with sudden energetic accents and rhythmic repiques..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: O corrido: Travel side-by-side in a large circle while holding your partner close.
@@ -150,7 +152,7 @@ OPTIONS: Seated or supported option: Perform seated side-to-side torso sways to 
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -181,8 +183,9 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Driving duple pulse with sudden energetic accents and rhythmic repiques..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: O corrido: Travel side-by-side in a large circle while holding your partner close.
@@ -222,7 +225,7 @@ OPTIONS: Seated or supported option: Perform seated side-to-side torso sways to 
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open-air circle (dança de roda) with women typically on one side of the circular boundary (e.g., inside or outside depending on variant) and men on the other, traveling side by side.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -252,8 +255,9 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Driving duple pulse with sudden energetic accents and rhythmic repiques..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: O bailho é rebatido: Pause the circular travel when the beat intensifies and stamp your feet forcefully into the ground.
@@ -291,7 +295,7 @@ OPTIONS: Seated or supported option: Perform seated side-to-side torso sways to 
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open-air circle (dança de roda) with women typically on one side of the circular boundary (e.g., inside or outside depending on variant) and men on the other, traveling side by side.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -303,9 +307,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Corridinho (Portugal). Meter 2/4. Tempo about 140 bpm. Rhythm pattern: Driving duple pulse with sudden energetic accents and rhythmic repiques.. Instruments: Accordion, Pífaro (fife), Harmonica. Vocal style: Plain sound and loud talking interspersed with instrumental melodies.. Form: Sectional structure shifting between running themes, intensified stamping beats, and fast spinning sections.. Mood: Lively, Energetic, Festive, Rhythmic. It should sound like this: Bright accordion melodies driving a continuous, fast-paced duple rhythm punctuated by sudden rhythmic intensifications that prompt dynamic foot-stamping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Corridinho (Portugal). Meter 2/4. Rhythm pattern: Driving duple pulse with sudden energetic accents and rhythmic repiques.. Instruments: Accordion, Pífaro (fife), Harmonica. Vocal style: Plain sound and loud talking interspersed with instrumental melodies.. Form: Sectional structure shifting between running themes, intensified stamping beats, and fast spinning sections.. Mood: Lively, Energetic, Festive, Rhythmic. It should sound like this: Bright accordion melodies driving a continuous, fast-paced duple rhythm punctuated by sudden rhythmic intensifications that prompt dynamic foot-stamping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 98 bpm); lesson_full (chapters: dance it to the music, 240 s, 140 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

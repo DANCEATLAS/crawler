@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed images (3 needed); two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -42,12 +42,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 ### 5. Listen (70 s) · `music`
 NARRATION: The dance is performed to snap music characterized by a sparse, repetitive instrumental built on a steel drum (steelpan) loop, finger snaps, hi-hats, a fat-bottomed beat, and Soulja Boy's distinct called-out vocal chants.
 NARRATION: Listen for the Steel drum (steelpan), Finger snaps, Digital hi-hats, Synthesized bass drum.
-NARRATION: The pulse is 4/4 at about 140 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: Recognizable by its continuous looping steelpan melody over crisp finger snaps, rapid hi-hats, a thick sub-bass drum, and Soulja Boy shouting out dance instructions.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Crank That (Soulja Boy) — Soulja Boy Tell 'Em; Souljaboytellem.com — Soulja Boy (2007)
 ON SCREEN: Waveform or rhythm-pattern graphic: Sparse snap music pulse with hi-hats and heavy bass drum
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performed in informal street and party attire typical of late 2000s hip-hop culture, including oversized shirts and casual urban wear.
@@ -107,8 +108,9 @@ NARRATION: Count: 1-2-3. The meter is 4/4.
 NARRATION: Rhythm pattern: Sparse snap music pulse with hi-hats and heavy bass drum.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Bounce back on heels
@@ -147,7 +149,7 @@ OPTIONS: Seated or supported option: Perform hand ripples, motorcycle wrist rota
 NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -178,8 +180,9 @@ NARRATION: Count: 1-2-3. The meter is 4/4.
 NARRATION: Rhythm pattern: Sparse snap music pulse with hi-hats and heavy bass drum.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Bounce back on heels
@@ -220,7 +223,7 @@ OPTIONS: Seated or supported option: Perform hand ripples, motorcycle wrist rota
 NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Flexible; danced solo or facing outward in group settings
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -251,8 +254,9 @@ NARRATION: Count: 1-2-3. The meter is 4/4.
 NARRATION: Rhythm pattern: Sparse snap music pulse with hi-hats and heavy bass drum.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Crank wrists outward like revving motorcycle handlebars
@@ -289,7 +293,7 @@ OPTIONS: Seated or supported option: Perform hand ripples, motorcycle wrist rota
 NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Flexible; danced solo or facing outward in group settings
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -302,9 +306,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Crank That (Soulja Boy) (United States). Meter 4/4. Tempo about 140 bpm. Rhythm pattern: Sparse snap music pulse with hi-hats and heavy bass drum. Instruments: Steel drum (steelpan), Finger snaps, Digital hi-hats, Synthesized bass drum. Vocal style: Commanding, multitracked rap chants and vocal barks. Form: Verse-chorus structure driven by a looping synth hook. Mood: Energetic, Playful, Hyped, Repetitive. It should sound like this: Recognizable by its continuous looping steelpan melody over crisp finger snaps, rapid hi-hats, a thick sub-bass drum, and Soulja Boy shouting out dance instructions. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Crank That (Soulja Boy) (United States). Meter 4/4. Rhythm pattern: Sparse snap music pulse with hi-hats and heavy bass drum. Instruments: Steel drum (steelpan), Finger snaps, Digital hi-hats, Synthesized bass drum. Vocal style: Commanding, multitracked rap chants and vocal barks. Form: Verse-chorus structure driven by a looping synth hook. Mood: Energetic, Playful, Hyped, Repetitive. It should sound like this: Recognizable by its continuous looping steelpan melody over crisp finger snaps, rapid hi-hats, a thick sub-bass drum, and Soulja Boy shouting out dance instructions. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 98 bpm); lesson_full (chapters: dance it to the music, 240 s, 140 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Crank That (Soulja Boy) — Soulja Boy Tell 'Em; Souljaboytellem.com — Soulja Boy (2007)
 

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The central instrument is the curimbó drum, a hollowed tree trunk (siriubeira, ipê, or ingazeiro) approximately 1m tall, covered with animal hide (bull, deer, or capybara).
 NARRATION: The traditional 'Pau e Corda' style uses the drum, banjo, and maracas.
 NARRATION: Listen for the Curimbó drum, Banjo, Maracas, Flute.
-NARRATION: The pulse is 2/4 at about 120 beats a minute.
+NARRATION: The pulse is 2/4.
 NARRATION: A driving, earthy percussion base from the hollow-log drum, topped with the bright, percussive strumming of a banjo and the constant shimmer of maracas.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Carimbó e Sirimbó no Balanço do Pinduca — Pinduca
 ON SCREEN: Waveform or rhythm-pattern graphic: Syncopated African-influenced batuque with constant maraca pulse
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Women wear long, very wide, colorful floral skirts and often adorn their hair with flowers.
@@ -114,8 +115,9 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Syncopated African-influenced batuque with constant maraca pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Side-to-side swaying step following the syncopated drum beat
@@ -155,7 +157,7 @@ OPTIONS: Seated or supported option: Perform the 'molejo' sway and finger snappi
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -186,8 +188,9 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Syncopated African-influenced batuque with constant maraca pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The 'Peru' retrieval: male partner bends to pick up a handkerchief with his mouth
@@ -226,7 +229,7 @@ OPTIONS: Seated or supported option: Perform the 'molejo' sway and finger snappi
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Danced in a circle; partners interact within the circle.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -257,8 +260,9 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Syncopated African-influenced batuque with constant maraca pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Skirt manipulation: holding the edges and waving them in time with the music
@@ -298,7 +302,7 @@ OPTIONS: Seated or supported option: Perform the 'molejo' sway and finger snappi
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Danced in a circle; partners interact within the circle.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -311,9 +315,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Carimbó (Brazil). Meter 2/4. Tempo about 120 bpm. Rhythm pattern: Syncopated African-influenced batuque with constant maraca pulse. Instruments: Curimbó drum, Banjo, Maracas, Flute, Saxophone (modern), Electric guitar (modern). Vocal style: Call and response or melodic storytelling about rural life. Form: Strophic with repetitive rhythmic hooks. Mood: sensual, energetic, festive, rhythmic. It should sound like this: A driving, earthy percussion base from the hollow-log drum, topped with the bright, percussive strumming of a banjo and the constant shimmer of maracas. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Carimbó (Brazil). Meter 2/4. Rhythm pattern: Syncopated African-influenced batuque with constant maraca pulse. Instruments: Curimbó drum, Banjo, Maracas, Flute, Saxophone (modern), Electric guitar (modern). Vocal style: Call and response or melodic storytelling about rural life. Form: Strophic with repetitive rhythmic hooks. Mood: sensual, energetic, festive, rhythmic. It should sound like this: A driving, earthy percussion base from the hollow-log drum, topped with the bright, percussive strumming of a banjo and the constant shimmer of maracas. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Carimbó e Sirimbó no Balanço do Pinduca — Pinduca
 

@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The music is a mixture of African and European origins, characterized by a martial rhythm.
 NARRATION: It is typically performed by brass bands (bandas) or folk groups using drums.
 NARRATION: Listen for the Trumpets, Trombones, Tubas, Bombo (bass drum).
-NARRATION: The pulse is 2/4 at about 100 beats a minute.
+NARRATION: The pulse is 2/4.
 NARRATION: A driving, brass-heavy sound with a constant metallic jingle from the dancers' bells, punctuated by sharp drum hits.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Llorando se fue — Los Kjarkas
 ON SCREEN: Waveform or rhythm-pattern graphic: Strong downbeat emphasized by drums and boot bells
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Male dancers wear heeled boots with large bells (cascabeles), military-style trousers, a sash, a loose shirt, and a wide-brimmed hat.
@@ -93,9 +94,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Caporales (Bolivia). Meter 2/4. Tempo about 100 bpm. Rhythm pattern: Strong downbeat emphasized by drums and boot bells. Instruments: Trumpets, Trombones, Tubas, Bombo (bass drum), Snare drum, Charango (in folk versions). Vocal style: Choral chanting, often repetitive and high-energy. Form: Intro-Verse-Chorus with frequent brass fanfares. Mood: energetic, martial, festive, triumphant. It should sound like this: A driving, brass-heavy sound with a constant metallic jingle from the dancers' bells, punctuated by sharp drum hits. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Caporales (Bolivia). Meter 2/4. Rhythm pattern: Strong downbeat emphasized by drums and boot bells. Instruments: Trumpets, Trombones, Tubas, Bombo (bass drum), Snare drum, Charango (in folk versions). Vocal style: Choral chanting, often repetitive and high-energy. Form: Intro-Verse-Chorus with frequent brass fanfares. Mood: energetic, martial, festive, triumphant. It should sound like this: A driving, brass-heavy sound with a constant metallic jingle from the dancers' bells, punctuated by sharp drum hits. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 70 bpm); lesson_full (chapters: dance it to the music, 240 s, 100 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Llorando se fue — Los Kjarkas
 

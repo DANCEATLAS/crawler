@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The dance is intrinsically linked to Atlanta trap and hip-hop music.
 NARRATION: Key tracks that popularized the move include 'Look at My Dab' by Migos and 'How Fast' by Skippa Da Flippa.
 NARRATION: Listen for the Synthesizer, Drum machine, 808 Bass.
-NARRATION: The pulse is 4/4 at about 140 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: The sound is defined by the Atlanta trap aesthetic: a slow, heavy tempo with aggressive bass and sharp, electronic percussion that creates a 'drop' perfect for punctuating with a gesture.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Look at My Dab — Migos; How Fast — Skippa Da Flippa
 ON SCREEN: Waveform or rhythm-pattern graphic: Trap beat with heavy 808 kicks and rolling hi-hats.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: There is no specific costume for the Dab; it is performed in streetwear, athletic uniforms, and even formal political attire.
@@ -111,8 +112,9 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Trap beat with heavy 808 kicks and rolling hi-hats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand with feet shoulder-width apart.
@@ -152,7 +154,7 @@ OPTIONS: Seated or supported option: Perform the arm gestures while seated in a 
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -183,8 +185,9 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Trap beat with heavy 808 kicks and rolling hi-hats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hold the pose for a beat to emphasize the 'drop'.
@@ -220,7 +223,7 @@ OPTIONS: Seated or supported option: Perform the arm gestures while seated in a 
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Performed in place (solo).
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -251,8 +254,9 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Trap beat with heavy 808 kicks and rolling hi-hats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Extend the other arm straight out behind or to the side, parallel to the first arm.
@@ -289,7 +293,7 @@ OPTIONS: Seated or supported option: Perform the arm gestures while seated in a 
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Performed in place (solo).
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -302,9 +306,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Dab (United States). Meter 4/4. Tempo about 140 bpm. Rhythm pattern: Trap beat with heavy 808 kicks and rolling hi-hats.. Instruments: Synthesizer, Drum machine, 808 Bass. Vocal style: Rapped, often with rhythmic ad-libs.. Form: Verse-chorus with a distinct 'drop'.. Mood: triumphant, confident, energetic, playful. It should sound like this: The sound is defined by the Atlanta trap aesthetic: a slow, heavy tempo with aggressive bass and sharp, electronic percussion that creates a 'drop' perfect for punctuating with a gesture. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Dab (United States). Meter 4/4. Rhythm pattern: Trap beat with heavy 808 kicks and rolling hi-hats.. Instruments: Synthesizer, Drum machine, 808 Bass. Vocal style: Rapped, often with rhythmic ad-libs.. Form: Verse-chorus with a distinct 'drop'.. Mood: triumphant, confident, energetic, playful. It should sound like this: The sound is defined by the Atlanta trap aesthetic: a slow, heavy tempo with aggressive bass and sharp, electronic percussion that creates a 'drop' perfect for punctuating with a gesture. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 98 bpm); lesson_full (chapters: dance it to the music, 240 s, 140 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Look at My Dab — Migos; How Fast — Skippa Da Flippa
 

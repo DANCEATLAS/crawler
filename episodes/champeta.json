@@ -2,7 +2,7 @@
  "slug": "champeta",
  "name": "Champeta",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T04:19:43Z",
  "researched_at": "2026-12-23T17:15:46Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -126,7 +126,7 @@
      "Champeta arrangements place the rhythmic foundation above melodic or harmonic layers.",
      "A standard track is organized into three sequential sections: the introductory music, the melodic chorus, and el espeluque, which is characterized by heavy, repetitive rhythms and digitally inserted rhythmic counter-interruptions known as placas.",
      "Listen for the Voice, Electric guitar, Electric bass, Drum kit.",
-     "The pulse is 4/4 at about 112 beats a minute.",
+     "The pulse is 4/4.",
      "A high-impact sound-system sound driven by prominent electric bass and repeating syncopated conga slaps beneath bright, high-register electric guitar riffs. Synthesizer accents and sharp audio effects punctuate the mix until the track collapses into the driving, frantic percussive loop of the espeluque."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Listen later: Paola — El Sayayín; El Avioncito — Giblack; Yo soy Champetúo — El Michel",
      "Waveform or rhythm-pattern graphic: Heavy syncopated Afro-Caribbean pulse derived from soukous and chalupa, shifting into rapid repetitive percussive breaks (espeluque) with syncopated digital interruptions (placas)"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -261,9 +264,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 78 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -343,7 +349,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 112 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -408,9 +414,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 78 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -489,7 +498,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 112 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -554,9 +563,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 78 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -636,7 +648,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 112 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -662,7 +674,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 112,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Heavy syncopated Afro-Caribbean pulse derived from soukous and chalupa, shifting into rapid repetitive percussive breaks (espeluque) with syncopated digital interruptions (placas)",
   "instruments": [
@@ -688,7 +700,7 @@
    "El Avioncito — Giblack",
    "Yo soy Champetúo — El Michel"
   ],
-  "prompt": "Original instrumental composition in the musical world of Champeta (Colombia). Meter 4/4. Tempo about 112 bpm. Rhythm pattern: Heavy syncopated Afro-Caribbean pulse derived from soukous and chalupa, shifting into rapid repetitive percussive breaks (espeluque) with syncopated digital interruptions (placas). Instruments: Voice, Electric guitar, Electric bass, Drum kit, Congas, Synthesizer. Vocal style: Contestatory, storytelling, melodic choruses interspersed with rapid spoken calls and popular coastal vernacular. Form: Three-part structure: introduction, chorus, and el espeluque (repetitive driving climax). Mood: energetic, rebellious, sensual, festive, cathartic. It should sound like this: A high-impact sound-system sound driven by prominent electric bass and repeating syncopated conga slaps beneath bright, high-register electric guitar riffs. Synthesizer accents and sharp audio effects punctuate the mix until the track collapses into the driving, frantic percussive loop of the espeluque. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Champeta (Colombia). Meter 4/4. Rhythm pattern: Heavy syncopated Afro-Caribbean pulse derived from soukous and chalupa, shifting into rapid repetitive percussive breaks (espeluque) with syncopated digital interruptions (placas). Instruments: Voice, Electric guitar, Electric bass, Drum kit, Congas, Synthesizer. Vocal style: Contestatory, storytelling, melodic choruses interspersed with rapid spoken calls and popular coastal vernacular. Form: Three-part structure: introduction, chorus, and el espeluque (repetitive driving climax). Mood: energetic, rebellious, sensual, festive, cathartic. It should sound like this: A high-impact sound-system sound driven by prominent electric bass and repeating syncopated conga slaps beneath bright, high-register electric guitar riffs. Synthesizer accents and sharp audio effects punctuate the mix until the track collapses into the driving, frantic percussive loop of the espeluque. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -704,13 +716,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 78
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 112
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -780,6 +792,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -796,6 +809,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "3089005d501925df56b886f60915153eeeaa6ace39de2283ff48c613bef0f688",
+ "input_fingerprint": "c48e26558c008aea842f1d550e91b043d0e655e4d0bb6cb2e7ffa87606360bfd",
  "hero_checked": "pass"
 }

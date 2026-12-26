@@ -2,7 +2,7 @@
  "slug": "caporales-bolivia",
  "name": "Caporales",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:16Z",
+ "built_at": "2026-12-26T04:19:43Z",
  "researched_at": "2026-12-18T17:17:31Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -124,7 +124,7 @@
      "The music features a martial rhythm with both African and European influences.",
      "While often confused with Saya, the Caporales rhythm is distinct and faster.",
      "Listen for the Trumpets, Trombones, Tuba, Bombo (bass drum).",
-     "The pulse is 4/4 at about 120 beats a minute.",
+     "The pulse is 4/4.",
      "A powerful brass-heavy sound characterized by a driving martial rhythm and the constant metallic jingle of cascabeles (bells) from the dancers' boots."
     ],
     "on_screen": [
@@ -132,7 +132,10 @@
      "Listen later: Llorando se fue — Los Kjarkas",
      "Waveform or rhythm-pattern graphic: Strong, driving martial beat with syncopated percussion."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -214,7 +217,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Strong, driving martial beat with syncopated percussion.",
   "instruments": [
@@ -238,7 +241,7 @@
   "listen_before_composing": [
    "Llorando se fue — Los Kjarkas"
   ],
-  "prompt": "Original instrumental composition in the musical world of Caporales (Bolivia). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Strong, driving martial beat with syncopated percussion.. Instruments: Trumpets, Trombones, Tuba, Bombo (bass drum), Snare drum, Charango, Quena. Vocal style: Group chanting and melodic verses, often celebratory.. Form: Intro, verse, chorus, and extended percussion breaks for choreography.. Mood: energetic, martial, celebratory, powerful. It should sound like this: A powerful brass-heavy sound characterized by a driving martial rhythm and the constant metallic jingle of cascabeles (bells) from the dancers' boots. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Caporales (Bolivia). Meter 4/4. Rhythm pattern: Strong, driving martial beat with syncopated percussion.. Instruments: Trumpets, Trombones, Tuba, Bombo (bass drum), Snare drum, Charango, Quena. Vocal style: Group chanting and melodic verses, often celebratory.. Form: Intro, verse, chorus, and extended percussion breaks for choreography.. Mood: energetic, martial, celebratory, powerful. It should sound like this: A powerful brass-heavy sound characterized by a driving martial rhythm and the constant metallic jingle of cascabeles (bells) from the dancers' boots. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -254,13 +257,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -331,6 +334,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)"
  ],
@@ -344,6 +348,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "19b8bcfc66338e33abca006e7734b83195931e0eb147b9cbaa2de8c888c8cf83",
+ "input_fingerprint": "0b97fe0a2f8ebd18dd32d5ff3c136b56e3c0d9006f987783fca13977473cb81f",
  "hero_checked": "pass"
 }

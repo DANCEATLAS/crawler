@@ -2,10 +2,10 @@
  "slug": "cotton-eyed-joe",
  "name": "Cotton-Eyed Joe",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T04:19:43Z",
  "researched_at": "2026-12-02T03:25:55Z",
  "qc_score": 10.0,
- "status": "complete",
+ "status": "draft",
  "release_status": "not_validated",
  "sacred": false,
  "chapters_note": null,
@@ -123,7 +123,7 @@
      "Musically, Cotton-Eyed Joe serves as a standard for instrumental banjo and bluegrass fiddle.",
      "It has been recorded in over 134 versions since 1950 across genres ranging from old-time country, square dance hoedowns, and bluegrass to modern Eurodance adaptations featuring electronic arrangements blended with traditional banjos and fiddles.",
      "Listen for the Fiddle, Banjo, Guitar, Bass.",
-     "The pulse is 2/4 or 4/4 at about 137 beats a minute.",
+     "The pulse is 2/4 or 4/4.",
      "A rapid, driving bluegrass beat led by virtuoso fiddle melodies, backed by energetic banjo picking and a sharp backbeat acoustic rhythm section."
     ],
     "on_screen": [
@@ -131,7 +131,10 @@
      "Listen later: Cotton-Eyed Joe (1941) — Adolph Hofner and his San Antonians; Cotton-Eyed Joe (1967) — Al Dean and The All Stars; Cotton Eye Joe (1994) — Rednex",
      "Waveform or rhythm-pattern graphic: Driving, fast double-time hoedown reel or polka beat"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -251,9 +254,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 95 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -333,7 +339,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 137 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -398,9 +404,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 95 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -482,7 +491,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 137 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -547,9 +556,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 95 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -629,7 +641,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 137 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -655,7 +667,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 137,
+  "tempo_bpm": null,
   "meter": "2/4 or 4/4",
   "rhythm_pattern": "Driving, fast double-time hoedown reel or polka beat",
   "instruments": [
@@ -680,7 +692,7 @@
    "Cotton Eye Joe (1994) — Rednex",
    "Sex & Violins — Rednex (1994)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Cotton-Eyed Joe (United States). Meter 2/4 or 4/4. Tempo about 137 bpm. Rhythm pattern: Driving, fast double-time hoedown reel or polka beat. Instruments: Fiddle, Banjo, Guitar, Bass, Drums. Vocal style: High-energy country folk singing, call-and-response, or instrumental fiddle breakdown. Form: AABB verse-chorus hoedown structure. Mood: Exuberant, Uptempo, Festive, Driving. It should sound like this: A rapid, driving bluegrass beat led by virtuoso fiddle melodies, backed by energetic banjo picking and a sharp backbeat acoustic rhythm section. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Cotton-Eyed Joe (United States). Meter 2/4 or 4/4. Rhythm pattern: Driving, fast double-time hoedown reel or polka beat. Instruments: Fiddle, Banjo, Guitar, Bass, Drums. Vocal style: High-energy country folk singing, call-and-response, or instrumental fiddle breakdown. Form: AABB verse-chorus hoedown structure. Mood: Exuberant, Uptempo, Festive, Driving. It should sound like this: A rapid, driving bluegrass beat led by virtuoso fiddle melodies, backed by energetic banjo picking and a sharp backbeat acoustic rhythm section. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -696,13 +708,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 95
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 137
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -876,7 +888,9 @@
    }
   ]
  },
- "gaps": [],
+ "gaps": [
+  "tempo (bpm)"
+ ],
  "sources": [
   "https://en.wikipedia.org/wiki/Cotton-Eyed_Joe",
   "https://www.wikidata.org/wiki/Q314641",
@@ -886,6 +900,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "aeaaad6aead7cf4747dfbdcaabd93049c67a135cc116f5b756cd28675bea1076",
+ "input_fingerprint": "f7b585055e8f880927c3368036a7ed2de16a87aaeed5b9f9d08ab9119697c78b",
  "hero_checked": "pass"
 }

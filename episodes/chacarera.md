@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The sound is defined by the violin, guitar, and bombo legüero.
 NARRATION: Rhythmically complex, it features a constant hemiola where 6/8 and 3/4 meters overlap.
 NARRATION: Listen for the Guitar, Violin, Bombo legüero, Voice.
-NARRATION: The pulse is 6/8 and 3/4 at about 120 beats a minute.
+NARRATION: The pulse is 6/8 and 3/4.
 NARRATION: A driving, percussive folk sound characterized by the earthy thud of the bombo legüero and the agile, often minor-key melodies of the violin and guitar.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: La Vieja — Los Hermanos Ábalos; Chacarera de las piedras — Atahualpa Yupanqui
 ON SCREEN: Waveform or rhythm-pattern graphic: Hemiola syncopation with accents on the 2nd and 3rd beats.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Men typically wear 'bombachas' (wide trousers), boots, a 'rastra' (ornamental belt), a shirt, a neckerchief, and a hat.
@@ -112,8 +113,9 @@ NARRATION: Count: 1-2-3. The meter is 6/8 and 3/4.
 NARRATION: Rhythm pattern: Hemiola syncopation with accents on the 2nd and 3rd beats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Paso básico: A three-movement waltz-like step starting with the left foot.
@@ -153,7 +155,7 @@ OPTIONS: Seated or supported option: Perform the castañetas and palmas while se
 NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -184,8 +186,9 @@ NARRATION: Count: 1-2-3. The meter is 6/8 and 3/4.
 NARRATION: Rhythm pattern: Hemiola syncopation with accents on the 2nd and 3rd beats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Vuelta entera: A large circular path where partners exchange and return to places.
@@ -224,7 +227,7 @@ OPTIONS: Seated or supported option: Perform the castañetas and palmas while se
 NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partners occupy an 'imaginary rectangle', moving in circular and linear paths without touching.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -255,8 +258,9 @@ NARRATION: Count: 1-2-3. The meter is 6/8 and 3/4.
 NARRATION: Rhythm pattern: Hemiola syncopation with accents on the 2nd and 3rd beats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Avance y retroceso: Two steps forward and two steps back in a straight line.
@@ -295,7 +299,7 @@ OPTIONS: Seated or supported option: Perform the castañetas and palmas while se
 NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partners occupy an 'imaginary rectangle', moving in circular and linear paths without touching.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -308,9 +312,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Chacarera (Argentina). Meter 6/8 and 3/4. Tempo about 120 bpm. Rhythm pattern: Hemiola syncopation with accents on the 2nd and 3rd beats.. Instruments: Guitar, Violin, Bombo legüero, Voice. Vocal style: Sung in coplas, often bilingually in Spanish and Quichua.. Form: Binary: A (intro/interlude) and B (verse) in a fixed sequence (A-B-A-B-A-B-B).. Mood: festive, rhythmic, nostalgic, vigorous. It should sound like this: A driving, percussive folk sound characterized by the earthy thud of the bombo legüero and the agile, often minor-key melodies of the violin and guitar. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Chacarera (Argentina). Meter 6/8 and 3/4. Rhythm pattern: Hemiola syncopation with accents on the 2nd and 3rd beats.. Instruments: Guitar, Violin, Bombo legüero, Voice. Vocal style: Sung in coplas, often bilingually in Spanish and Quichua.. Form: Binary: A (intro/interlude) and B (verse) in a fixed sequence (A-B-A-B-A-B-B).. Mood: festive, rhythmic, nostalgic, vigorous. It should sound like this: A driving, percussive folk sound characterized by the earthy thud of the bombo legüero and the agile, often minor-key melodies of the violin and guitar. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): La Vieja — Los Hermanos Ábalos; Chacarera de las piedras — Atahualpa Yupanqui
 
